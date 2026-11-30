@@ -112,7 +112,7 @@ sections:
         image:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
-      - title: Ozgun Satıcı
+      - title: Özgün Satıcı
         tagline: Director de la oficina de Estambul
         actions:
           - variant: primary
@@ -121,7 +121,7 @@ sections:
             target: _blank
         image:
           src: ~/assets/images/ozgun-bio-team-9x8.webp
-          alt: Ozgun Satıcı
+          alt: Özgün Satıcı
   - wrapper: w-full grid grid-cols-1 md:grid-cols-2 gap-4
     members:
       - title: null
