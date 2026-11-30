@@ -112,7 +112,7 @@ sections:
         image:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
-      - title: Ozgun Satici
+      - title: Ozgun Satıcı
         tagline: Directeur du bureau d'Istanbul
         actions:
           - variant: primary
@@ -121,7 +121,7 @@ sections:
             target: _blank
         image:
           src: ~/assets/images/ozgun-bio-team-9x8.webp
-          alt: Ozgun Satici
+          alt: Ozgun Satıcı
   - wrapper: w-full grid grid-cols-1 md:grid-cols-2 gap-4
     members:
       - title: null
