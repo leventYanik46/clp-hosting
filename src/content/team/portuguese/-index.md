@@ -113,7 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        tagline: Diretor do Escritório de Istambul
+        subtitle: Crescimento de Clientes, Parcerias Estratégicas e Liderança do Escritório de Istambul
+        tagline: Diretor de Desenvolvimento de Negócios
         actions:
           - variant: primary
             text: Fale comigo
@@ -161,6 +162,9 @@ sections:
         tagline: Gerente de Casos
       - title: null
         subtitle: Bektas D.
+        tagline: Gerente de Casos
+      - title: null
+        subtitle: Asım S.
         tagline: Gerente de Casos
       - title: null
         subtitle: Busra G.

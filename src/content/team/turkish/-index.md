@@ -113,7 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        tagline: İstanbul Ofis Direktörü
+        subtitle: Müvekkil Portföyü Geliştirme, Stratejik İş Birlikleri ve İstanbul Ofis Yönetimi
+        tagline: İş Geliştirme Direktörü
         actions:
           - variant: primary
             text: İletişime Geç
@@ -161,6 +162,9 @@ sections:
         tagline: Dosya Yöneticisi
       - title: null
         subtitle: Bektas D.
+        tagline: Dosya Yöneticisi
+      - title: null
+        subtitle: Asım S.
         tagline: Dosya Yöneticisi
       - title: null
         subtitle: Busra G.

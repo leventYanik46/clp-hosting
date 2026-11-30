@@ -113,7 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Ozgun Satici
-        tagline: Istanbul Office Director
+        subtitle: Client Growth, Strategic Partnerships & Istanbul Office Leadership
+        tagline: Director of Business Development
         actions:
           - variant: primary
             text: Contact Me
@@ -161,6 +162,9 @@ sections:
         tagline: Case Manager
       - title: null
         subtitle: Bektas D.
+        tagline: Case Manager
+      - title: null
+        subtitle: Asim S.
         tagline: Case Manager
       - title: null
         subtitle: Busra G.

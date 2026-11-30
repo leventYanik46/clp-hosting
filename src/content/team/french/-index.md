@@ -113,7 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        tagline: Directeur du bureau d'Istanbul
+        subtitle: Développement de la clientèle, partenariats stratégiques et direction du bureau d'Istanbul
+        tagline: Directeur du développement commercial
         actions:
           - variant: primary
             text: Me contacter
@@ -161,6 +162,9 @@ sections:
         tagline: Responsable de dossiers
       - title: null
         subtitle: Bektas D.
+        tagline: Responsable de dossiers
+      - title: null
+        subtitle: Asım S.
         tagline: Responsable de dossiers
       - title: null
         subtitle: Busra G.
