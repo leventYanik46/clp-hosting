@@ -113,8 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        subtitle: Développement de la clientèle, partenariats stratégiques et direction du bureau d'Istanbul
-        tagline: Directeur du développement commercial
+        subtitle: Partenariats stratégiques et réussite client
+        tagline: Directeur du bureau d'Istanbul
         actions:
           - variant: primary
             text: Me contacter

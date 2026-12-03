@@ -113,8 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        subtitle: Crecimiento de Clientes, Alianzas Estratégicas y Dirección de la Oficina de Estambul
-        tagline: Director de desarrollo de negocio
+        subtitle: Alianzas Estratégicas y Éxito del Cliente
+        tagline: Director de la oficina de Estambul
         actions:
           - variant: primary
             text: Contácteme

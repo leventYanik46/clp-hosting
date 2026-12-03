@@ -113,8 +113,8 @@ sections:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
-        subtitle: Müvekkil Portföyü Geliştirme, Stratejik İş Birlikleri ve İstanbul Ofis Yönetimi
-        tagline: İş Geliştirme Direktörü
+        subtitle: Stratejik İş Birlikleri ve Müvekkil Başarısı
+        tagline: İstanbul Ofis Direktörü
         actions:
           - variant: primary
             text: İletişime Geç
