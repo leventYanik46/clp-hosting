@@ -2,6 +2,7 @@ import { createHmac } from 'node:crypto';
 import type { APIContext } from 'astro';
 import dotenv from 'dotenv';
 import { ANALYTICS } from 'astrowind:config';
+import { resolveClientIp } from '~/utils/clientIp';
 import { screenContactSubmission, type SpamVerdict } from '~/utils/contactSpam';
 import {
   META_EVENT_ID_PATTERN,
@@ -270,6 +271,8 @@ export async function POST(context: APIContext) {
   } catch {
     clientIp = request.headers.get('x-nf-client-connection-ip') ?? '';
   }
+  // Behind Cloudflare that address is Cloudflare's edge; the visitor's own is in CF-Connecting-IP.
+  clientIp = resolveClientIp(clientIp, request.headers);
   const metaIdentity = collectMetaIdentity({
     eventId,
     request,
