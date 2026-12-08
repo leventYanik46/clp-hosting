@@ -1,0 +1,55 @@
+---
+import { ANALYTICS } from 'astrowind:config';
+import { getPageContext } from '~/utils/analytics/pageContext';
+import type { SeoArticleData, SeoPageType } from '~/utils/seo/resolveSeo';
+
+// Google Tag Manager container (id in src/config.yaml). Rendered twice by Layout.astro: in <head> the page
+// details and the loader, right after <body> opens the <noscript> fallback. No id, or a malformed one,
+// renders nothing.
+// With a container set, Tag Manager owns every Google tag (GA4, Google Ads): Analytics.astro stops loading
+// gtag.js and the site only feeds the dataLayer. The contract is in docs/gtm/README.md.
+export interface Props {
+  part?: 'head' | 'body';
+  lang?: string;
+  pageType?: SeoPageType;
+  article?: SeoArticleData;
+}
+
+const { part = 'head', lang = 'en', pageType, article } = Astro.props;
+
+const rawId = ANALYTICS?.vendors?.googleTagManager?.id;
+const gtmId = typeof rawId === 'string' && /^GTM-[A-Z0-9]+$/.test(rawId.trim()) ? rawId.trim() : undefined;
+
+// Page details first, so every tag in the container can read them from its very first event.
+const pageContext = getPageContext({ pathname: Astro.url.pathname, lang, pageType, article });
+const pageContextJson = JSON.stringify(pageContext).replace(/</g, '\\u003c');
+const contextScript = `window.dataLayer = window.dataLayer || [];
+window.dataLayer.push(${pageContextJson});`;
+
+// Google's standard container loader.
+const loaderScript = gtmId
+  ? `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`
+  : '';
+---
+
+{
+  gtmId && part === 'head' && (
+    <>
+      <script is:inline set:html={contextScript} />
+      <script is:inline set:html={loaderScript} />
+    </>
+  )
+}
+{
+  gtmId && part === 'body' && (
+    <noscript>
+      <iframe
+        src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+        title="Google Tag Manager"
+      />
+    </noscript>
+  )
+}

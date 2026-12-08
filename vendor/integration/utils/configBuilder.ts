@@ -75,6 +75,9 @@ export interface AnalyticsConfig {
       id?: string;
       partytown?: boolean;
     };
+    googleTagManager: {
+      id?: string;
+    };
     googleAds: {
       id?: string;
     };
@@ -192,6 +195,9 @@ const getAnalytics = (config: Config) => {
       googleAnalytics: {
         id: undefined,
         partytown: false,
+      },
+      googleTagManager: {
+        id: undefined,
       },
       googleAds: {
         id: undefined,

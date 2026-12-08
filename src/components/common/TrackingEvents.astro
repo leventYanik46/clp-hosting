@@ -1,36 +1,190 @@
 ---
-import { ANALYTICS } from 'astrowind:config';
-
-// Phone and WhatsApp clicks go to GA4 (phone_call_click / whatsapp_click) and to Meta as the standard Contact event.
-const enabled = !!ANALYTICS?.vendors?.googleAnalytics?.id || !!ANALYTICS?.vendors?.metaPixel?.id;
+// Every visitor action the site reports. Full list, with parameters, in docs/gtm/README.md.
+// Google side: window.clpTrack (Analytics.astro) puts each event in the dataLayer for Tag Manager, or sends it
+// to GA4 directly when no container is set. Meta side: phone and WhatsApp clicks are the standard Contact event.
+// Links are recognised by where they point, not by which component drew them, so links written inside page
+// content (booking calendars, questionnaires) are tracked too. A data-track-location attribute on a link or
+// any of its parents names where it sits; otherwise the header, footer or page content is used.
+// The form events (contact_form_started, contact_form_error) are sent from Form.astro.
 ---
 
-{
-  enabled && (
-    <script>
-      document.addEventListener('click', (event) => {
-        const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
-        if (!(link instanceof HTMLAnchorElement)) return;
-        type Tracker = ((...args: unknown[]) => void) | undefined;
-        const gtag = (window as unknown as { gtag?: Tracker }).gtag;
-        const fbq = (window as unknown as { fbq?: Tracker }).fbq;
-        const ga = (name: string, params: Record<string, string>) => {
-          if (typeof gtag === 'function') gtag('event', name, params);
-        };
-        const meta = (channel: string) => {
-          if (typeof fbq === 'function') fbq('track', 'Contact', { content_name: channel });
-        };
+<script>
+  type Tracker = ((...args: unknown[]) => void) | undefined;
+  type Params = Record<string, string | number>;
 
-        const href = link.getAttribute('href') ?? '';
+  const google = (name: string, params: Params = {}) => {
+    const track = (window as unknown as { clpTrack?: Tracker }).clpTrack;
+    if (typeof track === 'function') track(name, params);
+  };
+  const meta = (channel: string) => {
+    const fbq = (window as unknown as { fbq?: Tracker }).fbq;
+    if (typeof fbq === 'function') fbq('track', 'Contact', { content_name: channel });
+  };
 
-        if (link.hasAttribute('data-analytics-announcement-phone') && href.startsWith('tel:')) {
-          ga('phone_call_click', { phone_number: href.replace(/^tel:/i, ''), source_component: 'announcement_bar' });
-          meta('phone');
-        } else if (link.hasAttribute('data-analytics-whatsapp')) {
-          ga('whatsapp_click', { link_url: href, source_component: 'chat_button' });
-          meta('whatsapp');
-        }
+  // Booking calendars and questionnaires, by the id in their link, so names stay the same in every language.
+  const BOOKING_CALENDARS: Record<string, string> = {
+    UGuCPvGbEV1b3acWA: 'cagatay',
+    j5WDBFZPNocPCB7CA: 'sena',
+    AcZssZ0Z6CRTA1TWJbfYHXdAeI69TxlYGLCNK34Tdyhm2oDBFHKX963S: 'firm_general',
+  };
+  const QUESTIONNAIRES: Record<string, string> = {
+    '1FAIpQLSc2kfzfZtMMtMg_6jqbXimctxLojZAYtvGkrP1tArAJeHl62Q': 'eb1',
+    '1FAIpQLSf4v-1uXNd20vROXq9TphhHQ5HQLmTkfKj5cvYCcnH7CdtHVg': 'eb2',
+    '1FAIpQLSd0YF4pkkX7e7ZkX51V695B2PZTQFtMxJpGqqplicuAD32qqg': 'o1',
+    '1FAIpQLSd2uIDJ0b7oTD8svanf2Z3eGdLaiv7aPMY0U5xxLlw2Ae_YEA': 'e1_e2',
+  };
+  const SOCIAL_NETWORKS = ['facebook', 'instagram', 'linkedin', 'twitter', 'x', 'youtube', 'tiktok'];
+  const LANGS = ['tr', 'es', 'pt', 'fr'];
+
+  const clickLocation = (element: Element): string => {
+    const marked = element.closest('[data-track-location]');
+    if (marked) return marked.getAttribute('data-track-location') || 'page_content';
+    if (element.closest('header, nav')) return 'header';
+    if (element.closest('footer')) return 'footer';
+    if (element.closest('aside')) return 'sidebar';
+    return 'page_content';
+  };
+  const linkText = (link: Element) =>
+    (link.textContent || link.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 100);
+  const pathWithoutLanguage = (pathname: string) => {
+    const parts = pathname.split('/').filter(Boolean);
+    if (parts.length && LANGS.includes(parts[0])) parts.shift();
+    return '/' + parts.join('/');
+  };
+
+  // Contact form accepted by the server. Form.astro leaves a note in sessionStorage, then redirects to the
+  // confirmation page; the note is removed as it is read, so a reload or a direct visit never counts.
+  const reportLead = () => {
+    try {
+      if (!/\/confirmation\/?$/.test(window.location.pathname)) return;
+      const note = sessionStorage.getItem('clp_lead_sent');
+      if (!note) return;
+      sessionStorage.removeItem('clp_lead_sent');
+      let lead: { id?: unknown; page?: unknown } = {};
+      try {
+        lead = JSON.parse(note) || {};
+      } catch {
+        lead = {};
+      }
+      google('contact_form_submitted', {
+        lead_id: typeof lead.id === 'string' ? lead.id : '',
+        form_page: typeof lead.page === 'string' ? lead.page : '',
       });
-    </script>
-  )
-}
+    } catch {
+      // Storage blocked: nothing to report.
+    }
+  };
+  reportLead();
+
+  const reportLinkClick = (link: HTMLAnchorElement) => {
+    const href = link.getAttribute('href') ?? '';
+    const location = clickLocation(link);
+    let url: URL;
+    try {
+      url = new URL(href, window.location.href);
+    } catch {
+      return;
+    }
+
+    if (url.protocol === 'tel:') {
+      google('phone_call_click', { phone_number: url.pathname, click_location: location });
+      meta('phone');
+      return;
+    }
+    if (url.protocol === 'mailto:') {
+      // mailto:? with no address is the "share by email" button, not a message to the firm.
+      if (url.pathname) google('email_click', { email_address: url.pathname, click_location: location });
+      return;
+    }
+
+    const host = url.hostname.replace(/^www\./, '');
+
+    // A WhatsApp link with a number opens a chat with the firm; wa.me/?text=… is a share button.
+    if ((host === 'wa.me' || host.endsWith('whatsapp.com')) && /\d{6,}/.test(url.pathname + url.search)) {
+      google('whatsapp_click', { click_location: location });
+      meta('whatsapp');
+      return;
+    }
+    if (host === 'calendar.app.google' || (host === 'calendar.google.com' && url.pathname.includes('/appointments/'))) {
+      const id = Object.keys(BOOKING_CALENDARS).find((key) => url.pathname.includes(key));
+      google('appointment_booking_click', {
+        booking_calendar: id ? BOOKING_CALENDARS[id] : 'unknown',
+        click_location: location,
+      });
+      return;
+    }
+    if (host === 'docs.google.com' && url.pathname.startsWith('/forms/')) {
+      const id = Object.keys(QUESTIONNAIRES).find((key) => url.pathname.includes(key));
+      google('evaluation_questionnaire_click', {
+        questionnaire: id ? QUESTIONNAIRES[id] : 'unknown',
+        click_location: location,
+      });
+      return;
+    }
+    if ((host === 'google.com' && url.pathname.startsWith('/maps')) || host === 'maps.app.goo.gl') {
+      google('map_directions_click', { click_location: location });
+      return;
+    }
+    if (host === 'share.google' || (host === 'g.page' && url.pathname.includes('review'))) {
+      google('google_reviews_click', { click_location: location });
+      return;
+    }
+    const network = SOCIAL_NETWORKS.find((name) => host === `${name}.com`);
+    if (network) {
+      google('social_profile_click', { social_network: network, click_location: location });
+      return;
+    }
+
+    // Buttons and links that lead to the three conversion pages of the site, in any language.
+    if (url.origin === window.location.origin) {
+      const destination = pathWithoutLanguage(url.pathname).replace(/\/$/, '');
+      const target = { '/contact': 'contact', '/schedule': 'schedule', '/evaluations': 'evaluations' }[destination];
+      if (target) {
+        google('cta_click', { cta_destination: target, cta_text: linkText(link), click_location: location });
+      }
+    }
+  };
+
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    if (!target) return;
+
+    const share = target.closest('[data-aw-social-share]');
+    if (share) {
+      google('content_share', { share_method: share.getAttribute('data-aw-social-share') || 'unknown' });
+      return;
+    }
+
+    const link = target.closest('a[href]');
+    if (link instanceof HTMLAnchorElement) reportLinkClick(link);
+  });
+
+  // Language menu in the header: the page changes as soon as a language is picked.
+  document.addEventListener('change', (event) => {
+    const select = event.target;
+    if (!(select instanceof HTMLSelectElement)) return;
+    if (select.id !== 'language-switcher' && select.id !== 'language-switcher-mobile') return;
+    if (!select.value) return;
+    let to = 'en';
+    try {
+      const first = new URL(select.value, window.location.href).pathname.split('/').filter(Boolean)[0];
+      if (first && LANGS.includes(first)) to = first;
+    } catch {
+      return;
+    }
+    google('language_switch', { language_from: document.documentElement.lang || 'en', language_to: to });
+  });
+
+  // Site search: global-search.ts announces each set of results; only the last one after a pause of
+  // 1.5 seconds is reported, so typing "asylum" sends one search, not six.
+  let searchTimer = 0;
+  document.addEventListener('clp:search', (event) => {
+    const detail = (event as CustomEvent<{ query?: string; count?: number }>).detail || {};
+    const query = (detail.query || '').trim().slice(0, 100);
+    window.clearTimeout(searchTimer);
+    if (!query) return;
+    searchTimer = window.setTimeout(() => {
+      google('site_search', { search_term: query, search_results: Number(detail.count) || 0 });
+    }, 1500);
+  });
+</script>

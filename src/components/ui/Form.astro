@@ -314,7 +314,6 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
 <script is:inline define:vars={{ supportedLangs, defaultLanguage, defaultLanguageInSubdir }}>
   (() => {
     const confirmationSlug = 'confirmation';
-    const trackingTimeoutMs = 2000;
 
     const buildConfirmationPath = () => {
       const pathParts = window.location.pathname.split('/').filter(Boolean);
@@ -329,6 +328,15 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
       }
 
       return `/${confirmationSlug}`;
+    };
+
+    // Analytics. window.clpTrack comes from Analytics.astro; without a Google tag it is missing and nothing is sent.
+    const track = (name, params) => {
+      try {
+        if (typeof window.clpTrack === 'function') window.clpTrack(name, params || {});
+      } catch {
+        // Analytics must never block the form.
+      }
     };
 
     const sendContactForm = async (form) => {
@@ -369,10 +377,19 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
             console.error('Failed to send the Meta Lead event.', pixelError);
           }
         }
+        // Tells TrackingEvents.astro on the confirmation page that this visit really sent a lead; it reports
+        // contact_form_submitted to Google from there, where the page stays open long enough for the hit to leave.
+        try {
+          sessionStorage.setItem('clp_lead_sent', JSON.stringify({ id: eventId, page: window.location.pathname }));
+        } catch {
+          // Storage blocked: the lead is sent either way, only the Google event is skipped.
+        }
         window.location.assign(buildConfirmationPath());
         return true;
       }
 
+      // 400 = the visitor's input was refused (missing field, bad email or phone); anything else = not sent.
+      track('contact_form_error', { error_type: response.status === 400 ? 'invalid_input' : 'not_sent' });
       alert('Error sending message: ' + result.error);
       return false;
     };
@@ -387,7 +404,6 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
       if (loadingMsg) loadingMsg.hidden = false;
 
       let hasStartedSubmission = false;
-      let trackingTimerId = 0;
 
       const resetFormState = () => {
         delete form.dataset.contactFormPending;
@@ -402,9 +418,6 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
         }
 
         hasStartedSubmission = true;
-        if (trackingTimerId) {
-          window.clearTimeout(trackingTimerId);
-        }
 
         void sendContactForm(form)
           .then((submitted) => {
@@ -414,24 +427,11 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
           })
           .catch((error) => {
             resetFormState();
+            track('contact_form_error', { error_type: 'network' });
             alert('An error occurred while sending your message.');
             console.error(error);
           });
       };
-
-      trackingTimerId = window.setTimeout(startSubmission, trackingTimeoutMs);
-
-      if (typeof gtag === 'function') {
-        try {
-          gtag('event', 'new_lead', {
-            event_callback: startSubmission,
-            event_timeout: trackingTimeoutMs,
-          });
-          return;
-        } catch (error) {
-          console.error('Failed to send the GA event.', error);
-        }
-      }
 
       startSubmission();
     };
@@ -444,6 +444,12 @@ const smsDisclaimerHtml = `${sms.before}<a href="${sms.privacyUrl}" class="under
 
         form.dataset.contactFormBound = 'true';
         form.dataset.contactFormStartedAt = String(Date.now());
+        // First time the visitor clicks or tabs into any field of this form.
+        form.addEventListener(
+          'focusin',
+          () => track('contact_form_started', { form_page: window.location.pathname }),
+          { once: true }
+        );
         form.addEventListener('submit', (event) => {
           const submitButton = form.querySelector('button[type="submit"]');
           if (!(submitButton instanceof HTMLButtonElement)) {

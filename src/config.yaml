@@ -69,6 +69,8 @@ analytics:
     googleAnalytics:
       id: 'G-7YV9JCGHPY'
       partytown: false
+    googleTagManager:
+      id: 'GTM-MXMW5HZZ' # Tag Manager container; with it set, GA4 runs from inside the container and the G- id above is only the fallback used when this is null
     metaPixel:
       id: '1667395125103753' # Meta dataset (pixel) id; the Conversions API token lives in Netlify env, not here
 

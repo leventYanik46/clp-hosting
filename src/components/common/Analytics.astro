@@ -1,19 +1,39 @@
 ---
 import { ANALYTICS } from 'astrowind:config';
 
+// Google tags. Two modes, chosen by src/config.yaml:
+//  - Tag Manager container set: GA4 and Google Ads live inside the container (see GoogleTagManager.astro).
+//    Nothing is loaded here; site events are pushed to the dataLayer as plain events for the container.
+//  - No container: GA4 is loaded directly with gtag.js, as before.
+// Either way the rest of the site reports an event with window.clpTrack(name, params) and nothing else.
 const gaId = ANALYTICS?.vendors?.googleAnalytics?.id;
 const adsId = ANALYTICS?.vendors?.googleAds?.id;
+const rawGtmId = ANALYTICS?.vendors?.googleTagManager?.id;
+const hasTagManager = typeof rawGtmId === 'string' && /^GTM-[A-Z0-9]+$/.test(rawGtmId.trim());
 
-const initScript = gaId ? `window.dataLayer = window.dataLayer || [];
+const tagManagerScript = `window.dataLayer = window.dataLayer || [];
+window.clpTrack = function (name, params) {
+  var message = { event: name };
+  for (var key in params || {}) message[key] = params[key];
+  window.dataLayer.push(message);
+};`;
+
+const gtagScript = gaId
+  ? `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', '${gaId}', { 'debug_mode': true });
-${adsId ? `gtag('config', '${adsId}');` : ''}` : '';
+${adsId ? `gtag('config', '${adsId}');` : ''}
+window.clpTrack = function (name, params) { gtag('event', name, params || {}); };`
+  : '';
 ---
 
-{gaId && (
-  <>
-    <script is:inline src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} async />
-    <script is:inline set:html={initScript} />
-  </>
-)}
+{hasTagManager && <script is:inline set:html={tagManagerScript} />}
+{
+  !hasTagManager && gaId && (
+    <>
+      <script is:inline src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} async />
+      <script is:inline set:html={gtagScript} />
+    </>
+  )
+}

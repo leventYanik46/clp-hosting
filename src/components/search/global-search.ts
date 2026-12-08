@@ -340,6 +340,9 @@ export const initGlobalSearch = (): void => {
     summaryTimeElement.textContent = elapsedSeconds;
     summaryElement.hidden = false;
 
+    // Picked up by TrackingEvents.astro, which reports the search once the visitor stops typing.
+    document.dispatchEvent(new CustomEvent('clp:search', { detail: { query, count: resultCount } }));
+
     if (resultCount === 0) {
       resultsElement.innerHTML = `
         <div class="rounded-2xl border border-dashed border-gray-300 bg-gray-50 px-6 py-10 text-center text-sm text-gray-600">

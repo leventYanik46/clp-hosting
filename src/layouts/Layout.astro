@@ -9,6 +9,7 @@ import CustomStyles from '~/components/CustomStyles.astro';
 import Seo from '~/components/common/Seo.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
+import GoogleTagManager from '~/components/common/GoogleTagManager.astro';
 import MetaPixel from '~/components/common/MetaPixel.astro';
 import TrackingEvents from '~/components/common/TrackingEvents.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
@@ -38,6 +39,7 @@ const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
 <html lang={htmlLang} dir={textDirection} class="2xl:text-[20px]">
   <head>
     <Analytics />
+    <GoogleTagManager lang={htmlLang} pageType={pageType} article={article} />
     <MetaPixel />
     <TrackingEvents />
     <CommonMeta />
@@ -58,6 +60,7 @@ const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
   </head>
 
   <body class="antialiased text-default bg-page tracking-tight">
+    <GoogleTagManager part="body" />
     <slot />
     <GlobalSearch lang={htmlLang} />
 
