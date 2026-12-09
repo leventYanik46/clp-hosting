@@ -5,6 +5,7 @@ import Headline from '~/components/ui/Headline.astro';
 import Button from '~/components/ui/Button.astro';
 import Image from '~/components/common/Image.astro';
 import { findImage } from '~/utils/images';
+import ProfileLinks from '~/components/common/ProfileLinks.astro';
 
 interface Props extends Widget {
   title?: string;
@@ -19,6 +20,8 @@ interface Props extends Widget {
     width?: number;
     height?: number;
   };
+  linkedin?: string;
+  instagram?: string;
 }
 
 const {
@@ -28,6 +31,8 @@ const {
   bottomtag = await Astro.slots.render('bottomtag'),
   actions = await Astro.slots.render('actions'),
   image,
+  linkedin,
+  instagram,
   id,
   classes = {},
   bg = await Astro.slots.render('bg'),
@@ -86,6 +91,12 @@ const portraitWidths = [1, 2, 3, 4]
           class="mx-auto rounded-md shadow-lg"
           style={`max-width: ${boxWidth}px;`}
         />
+      </div>
+    )}
+    {/* Every photo card reserves this row, with or without links, so the text below stays level across a row. */}
+    {(image || linkedin || instagram) && (
+      <div class="h-6 flex justify-center">
+        <ProfileLinks name={title || subtitle} sameAs={[linkedin, instagram]} iconOnly class="justify-center" />
       </div>
     )}
     {bottomtag && (

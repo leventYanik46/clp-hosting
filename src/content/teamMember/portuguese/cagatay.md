@@ -154,6 +154,9 @@ seo:
     personJobTitle: Fundador e Sócio-Diretor
     personImage: ~/assets/images/cagatay-bio-new.jpeg
     person:
+      sameAs:
+        - https://www.linkedin.com/in/ersoyesq/
+        - https://www.instagram.com/ersoyesq/
       givenName: Cagatay
       familyName: Ersoy
       jobTitle: Fundador e Sócio-Diretor

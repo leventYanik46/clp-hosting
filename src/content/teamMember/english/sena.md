@@ -137,6 +137,9 @@ seo:
     personJobTitle: Founder & Managing Partner
     personImage: ~/assets/images/sena-bio-new.jpeg
     person:
+      sameAs:
+        - https://www.linkedin.com/in/senasahin/
+        - https://www.instagram.com/attorneysenasahin/
       givenName: Sena
       familyName: Sahin
       jobTitle: Founder & Managing Partner

@@ -7,6 +7,8 @@ sections:
   - wrapper: flex flex-wrap justify-center gap-4
     members:
       - title: Çağatay Ersoy
+        linkedin: https://www.linkedin.com/in/ersoyesq/
+        instagram: https://www.instagram.com/ersoyesq/
         tagline: Kurucu ve Yönetici Ortak
         subtitle: Birlikte Çalışalım
         bottomtag: İş Göçmenliği | İş Hukuku | Marka Hukuku
@@ -23,6 +25,8 @@ sections:
           src: ~/assets/images/cagatay-bio-team-9x8.jpeg
           alt: Randevu planlayın
       - title: Sena Şahin
+        linkedin: https://www.linkedin.com/in/senasahin/
+        instagram: https://www.instagram.com/attorneysenasahin/
         tagline: Kurucu ve Yönetici Ortak
         subtitle: Birlikte Çalışalım
         bottomtag: İş Davası | Miras Planlaması | Federal Dava
@@ -55,6 +59,7 @@ sections:
           src: ~/assets/images/esra-bio-team-9x8.jpeg
           alt: Plan görseli
       - title: Omar Bississo
+        linkedin: https://www.linkedin.com/in/omarbississo/
         tagline: Ceza Savunma Avukatı
         subtitle: Birlikte Çalışalım
         bottomtag: Ceza Savunması | Hukuk Davaları
@@ -71,6 +76,7 @@ sections:
           src: ~/assets/images/omar-bio-team-9x8.jpeg
           alt: Omar Bississo
       - title: Volkan D.
+        linkedin: https://www.linkedin.com/in/volkandundar00/
         tagline: Hukuk Katibi
         subtitle: Birlikte Çalışalım
         bottomtag: Hukuki Araştırma | Dava Hazırlığı
@@ -96,6 +102,7 @@ sections:
   - wrapper: w-full grid grid-cols-1 md:grid-cols-2 gap-4
     members:
       - title: Deniz Simay Oral
+        linkedin: https://www.linkedin.com/in/denizsimayoral/
         subtitle: Müvekkil İlişkileri, Başvuru Koordinasyonu ve Dosya İletişimi
         tagline: Müvekkil İlişkileri Direktörü
         actions:
@@ -107,12 +114,14 @@ sections:
           src: ~/assets/images/deniz-bio-team-9x8.jpeg
           alt: Deniz Simay Oral
       - title: Levent Yanik
+        linkedin: https://www.linkedin.com/in/levent-yanik-891b85234/
         subtitle: Web Geliştirme, Arama Optimizasyonu ve Sistem Mühendisliği
         tagline: Teknik Lider
         image:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
+        linkedin: https://www.linkedin.com/in/%C3%B6zg%C3%BCn-satici-bb8287217/
         subtitle: Stratejik İş Birlikleri ve Müvekkil Başarısı
         tagline: İstanbul Ofis Direktörü
         actions:

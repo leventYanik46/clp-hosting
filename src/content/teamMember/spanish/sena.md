@@ -143,6 +143,9 @@ seo:
     personJobTitle: Fundadora y Socia Directora
     personImage: ~/assets/images/sena-bio-new.jpeg
     person:
+      sameAs:
+        - https://www.linkedin.com/in/senasahin/
+        - https://www.instagram.com/attorneysenasahin/
       givenName: Sena
       familyName: Sahin
       jobTitle: Fundadora y Socia Directora

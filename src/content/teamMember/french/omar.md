@@ -134,6 +134,8 @@ seo:
     personJobTitle: Avocat pénaliste
     personImage: ~/assets/images/omar-bio-new.jpeg
     person:
+      sameAs:
+        - https://www.linkedin.com/in/omarbississo/
       givenName: Omar
       familyName: Bississo
       jobTitle: Avocat pénaliste

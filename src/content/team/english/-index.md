@@ -7,6 +7,8 @@ sections:
   - wrapper: flex flex-wrap justify-center gap-4
     members:
       - title: Cagatay Ersoy
+        linkedin: https://www.linkedin.com/in/ersoyesq/
+        instagram: https://www.instagram.com/ersoyesq/
         tagline: Founder & Managing Partner
         subtitle: Let's Work Together
         bottomtag: Business Immigration | Business Law | Trademark Law
@@ -23,6 +25,8 @@ sections:
           src: ~/assets/images/cagatay-bio-team-9x8.jpeg
           alt: Schedule an appointment
       - title: Sena Sahin
+        linkedin: https://www.linkedin.com/in/senasahin/
+        instagram: https://www.instagram.com/attorneysenasahin/
         tagline: Founder & Managing Partner
         subtitle: Let's Work Together
         bottomtag: Business Litigation | Estate Planning | Federal Litigation
@@ -55,6 +59,7 @@ sections:
           src: ~/assets/images/esra-bio-team-9x8.jpeg
           alt: Blueprint Image
       - title: Omar Bississo
+        linkedin: https://www.linkedin.com/in/omarbississo/
         tagline: Criminal Defense Attorney
         subtitle: Let's Work Together
         bottomtag: Criminal Defense | Civil Litigation
@@ -71,6 +76,7 @@ sections:
           src: ~/assets/images/omar-bio-team-9x8.jpeg
           alt: Omar Bississo
       - title: Volkan D.
+        linkedin: https://www.linkedin.com/in/volkandundar00/
         tagline: Law Clerk
         subtitle: Let's Work Together
         bottomtag: Legal Research | Case Preparation
@@ -96,6 +102,7 @@ sections:
   - wrapper: w-full grid grid-cols-1 md:grid-cols-2 gap-4
     members:
       - title: Deniz Simay Oral
+        linkedin: https://www.linkedin.com/in/denizsimayoral/
         subtitle: Client Relations, Intake Coordination & Case Communication
         tagline: Director of Client Engagement
         actions:
@@ -107,12 +114,14 @@ sections:
           src: ~/assets/images/deniz-bio-team-9x8.jpeg
           alt: Deniz Simay Oral
       - title: Levent Yanik
+        linkedin: https://www.linkedin.com/in/levent-yanik-891b85234/
         subtitle: Web Development, Search Optimization & Systems Engineering
         tagline: Technical Lead
         image:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Ozgun Satici
+        linkedin: https://www.linkedin.com/in/%C3%B6zg%C3%BCn-satici-bb8287217/
         subtitle: Strategic Partnerships & Client Success
         tagline: Istanbul Office Director
         actions:

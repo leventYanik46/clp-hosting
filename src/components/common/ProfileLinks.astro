@@ -1,0 +1,56 @@
+---
+import { Icon } from 'astro-icon/components';
+
+export interface Props {
+  name?: string;
+  sameAs?: Array<string | undefined>;
+  /** Classes for the wrapper; the default suits the bio page, under the role line. */
+  class?: string;
+  /** Show only the logos (team cards). Each link keeps its accessible name. */
+  iconOnly?: boolean;
+}
+
+// Reads the same list that feeds the Person schema (seo.schema.person.sameAs in the
+// bio file), so the visible links and the structured data can never disagree.
+const { name, sameAs = [], class: className = '-mt-3 mb-6', iconOnly = false } = Astro.props;
+
+const NETWORKS = [
+  { label: 'LinkedIn', host: 'linkedin.com', icon: 'tabler:brand-linkedin' },
+  { label: 'Instagram', host: 'instagram.com', icon: 'tabler:brand-instagram' },
+];
+
+const hostOf = (href?: string) => {
+  try {
+    return href ? new URL(href).hostname : '';
+  } catch {
+    return '';
+  }
+};
+
+const links = NETWORKS.flatMap((network) => {
+  const href = sameAs.find((url) => {
+    const host = hostOf(url);
+    return host === network.host || host.endsWith(`.${network.host}`);
+  });
+  return href ? [{ ...network, href }] : [];
+});
+---
+
+{
+  links.length > 0 && (
+    <div class:list={['flex items-center gap-4', className]}>
+      {links.map((link) => (
+        <a
+          href={link.href}
+          target="_blank"
+          rel="me noopener"
+          aria-label={name ? `${name} ${link.label}` : link.label}
+          class="inline-flex items-center gap-1.5 p-1.5 -m-1.5 text-sm text-gray-600 hover:text-primary"
+        >
+          <Icon name={link.icon} class={iconOnly ? 'w-6 h-6' : 'w-5 h-5'} />
+          {!iconOnly && <span>{link.label}</span>}
+        </a>
+      ))}
+    </div>
+  )
+}

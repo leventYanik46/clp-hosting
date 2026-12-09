@@ -309,6 +309,9 @@ const teamCardSchema = z.object({
   description: z.string().optional(),
   actions: z.array(actionSchema).optional(),
   image: imageSchema.optional(),
+  /** Personal profiles; shown as small logos under the card's photo. */
+  linkedin: z.string().url().optional(),
+  instagram: z.string().url().optional(),
 });
 
 const teamSectionSchema = z.object({

@@ -7,6 +7,8 @@ sections:
   - wrapper: flex flex-wrap justify-center gap-4
     members:
       - title: Cagatay Ersoy
+        linkedin: https://www.linkedin.com/in/ersoyesq/
+        instagram: https://www.instagram.com/ersoyesq/
         tagline: Fondateur et associé gérant
         subtitle: Travaillons ensemble
         bottomtag: Immigration d’affaires | Droit des affaires | Droit des marques
@@ -23,6 +25,8 @@ sections:
           src: ~/assets/images/cagatay-bio-team-9x8.jpeg
           alt: Prendre rendez-vous
       - title: Sena Sahin
+        linkedin: https://www.linkedin.com/in/senasahin/
+        instagram: https://www.instagram.com/attorneysenasahin/
         tagline: Fondatrice et associée gérante
         subtitle: Travaillons ensemble
         bottomtag: Contentieux | Droit des sociétés | Droit de l’immigration
@@ -55,6 +59,7 @@ sections:
           src: ~/assets/images/esra-bio-team-9x8.jpeg
           alt: Image illustrative
       - title: Omar Bississo
+        linkedin: https://www.linkedin.com/in/omarbississo/
         tagline: Avocat en défense pénale
         subtitle: Travaillons ensemble
         bottomtag: Défense pénale | Contentieux civil
@@ -71,6 +76,7 @@ sections:
           src: ~/assets/images/omar-bio-team-9x8.jpeg
           alt: Omar Bississo
       - title: Volkan D.
+        linkedin: https://www.linkedin.com/in/volkandundar00/
         tagline: Clerc d'avocat
         subtitle: Travaillons ensemble
         bottomtag: Recherche juridique | Préparation des dossiers
@@ -96,6 +102,7 @@ sections:
   - wrapper: w-full grid grid-cols-1 md:grid-cols-2 gap-4
     members:
       - title: Deniz Simay Oral
+        linkedin: https://www.linkedin.com/in/denizsimayoral/
         subtitle: Relations clients, coordination de l'accueil et communication des dossiers
         tagline: Directrice de l'engagement client
         actions:
@@ -107,12 +114,14 @@ sections:
           src: ~/assets/images/deniz-bio-team-9x8.jpeg
           alt: Deniz Simay Oral
       - title: Levent Yanik
+        linkedin: https://www.linkedin.com/in/levent-yanik-891b85234/
         subtitle: Développement web, optimisation de recherche et ingénierie des systèmes
         tagline: Responsable technique
         image:
           src: ~/assets/images/levent-bio-team-9x8.jpeg
           alt: Levent Yanik
       - title: Özgün Satıcı
+        linkedin: https://www.linkedin.com/in/%C3%B6zg%C3%BCn-satici-bb8287217/
         subtitle: Partenariats stratégiques et réussite client
         tagline: Directeur du bureau d'Istanbul
         actions:

@@ -38,6 +38,8 @@ const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
 <!doctype html>
 <html lang={htmlLang} dir={textDirection} class="2xl:text-[20px]">
   <head>
+    {/* Must stay first: browsers only look for the charset in the first 1024 bytes. */}
+    <meta charset="UTF-8" />
     <Analytics />
     <GoogleTagManager lang={htmlLang} pageType={pageType} article={article} />
     <MetaPixel />

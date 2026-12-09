@@ -144,6 +144,9 @@ seo:
     personJobTitle: Kurucu ve Yönetici Ortak
     personImage: ~/assets/images/sena-bio-new.jpeg
     person:
+      sameAs:
+        - https://www.linkedin.com/in/senasahin/
+        - https://www.instagram.com/attorneysenasahin/
       givenName: Sena
       familyName: Şahin
       jobTitle: Kurucu ve Yönetici Ortak
