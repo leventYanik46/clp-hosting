@@ -1,11 +1,9 @@
 ---
 title: Green Card Başvurusu Nasıl Yapılır?
 excerpt: >-
-  Green Card olarak bilinen DV-2027 (Diversity Visa) için başvuru süreci için
-  adım adım rehber. Her yıl düzenlenen bu çekilişe yapacağınız başvuru süreci
-  DV-2027 (Green Card) hakkında bilinmesi gerekenleri ele alacağız. Uygunluk,
-  online form doldurma, fotoğraf kuralları ve diskalifiye riskleri gibi önemli
-  ayrıntılar da rehberde açıklanır.
+  Green card başvurusu ya aile, işveren veya kendi adınıza verilen bir dilekçeyle
+  ya da Çeşitlilik Vizesi (DV) çekilişiyle yapılır. DV-2027 kaydının son durumu,
+  katılım şartları, pasaport ve fotoğraf kuralları ile çekiliş dışındaki yollar.
 category: Green Card Başvurusu
 lang: tr
 service: immigration-law
@@ -16,184 +14,113 @@ image: /images/green-card-başvurusu-nasıl-yapılır-.jpg
 imageWidth: 3853
 imageHeight: 5779
 publishDate: 2025-11-26T17:48:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/green-card-basvurusu-nasil-yapilir
-  description: "Green Card Başvurusu Nasıl Yapılır? Online Başvuru\_Nasıl Yapılır? Green\_Card'a\_birden fazla başvuru yapabilir miyim?\_Adım Adım Uzman Yardımı. "
-  title: "Green Card Başvurusu Nasıl Yapılır? | Capitol Law Partners Blog"
+  description: >-
+    Green card başvurusu nasıl yapılır, DV-2027 kaydı açık mı? Çekilişin son durumu, pasaport ve fotoğraf kuralları, form adımları ve çekiliş dışındaki yollar.
+  title: "Green Card Başvurusu Nasıl Yapılır? DV-2027 Son Durum"
 seo:
-  description: "Green Card Başvurusu Nasıl Yapılır? Online Başvuru\_Nasıl Yapılır? Green\_Card'a\_birden fazla başvuru yapabilir miyim?\_Adım Adım Uzman Yardımı. "
+  description: >-
+    Green card başvurusu nasıl yapılır, DV-2027 kaydı açık mı? Çekilişin son durumu, pasaport ve fotoğraf kuralları, form adımları ve çekiliş dışındaki yollar.
   canonicalOverride: https://capitollawpartners.com/tr/green-card-basvurusu-nasil-yapilir
-  title: "Green Card Başvurusu Nasıl Yapılır? | Capitol Law Partners Blog"
+  title: "Green Card Başvurusu Nasıl Yapılır? DV-2027 Son Durum"
 ---
-1. Green Card Başvurusu Nasıl Yapılır? Online Başvuru 
+Green card başvurusu başlıca iki yoldan yapılır. Birincisinde göçmenlik idaresi USCIS'e bir dilekçe sunulur; dilekçeyi ABD vatandaşı veya green card sahibi bir akrabanız ya da bir işveren verir, bazı kategorilerde bunu kendiniz yapabilirsiniz. İkincisi, "green card çekilişi" denen Çeşitlilik Vizesi (Diversity Visa, DV) programına internetten kayıttır. Çekiliş kaydı şu anda kapalı: 31 Aralık 2026 itibarıyla DV-2027 için kayıt dönemi hiç açılmadı ve bir açılış tarihi duyurulmadı. Kayıt açılırsa tek resmî adres [dvprogram.state.gov](https://dvprogram.state.gov/) olacak; bugün sizi DV-2027'ye kaydedeceğini söyleyen sitelere güvenmeyin.
 
-2. Green Card Başvurusu Nereden Yapılır? 
+Bu yazı önce çekilişi, ardından diğer yolları anlatır. Bütün kategorileri bir arada [göçmenlik hukuku](/tr/practice-area/immigration-law) sayfamızda bulabilirsiniz.
 
-3. Green Card Başvuru Formu Nasıl Doldurulur? 
+## DV-2027 green card başvuruları ne zaman açılacak?
 
-### **DV-2026 Başvuru Süreci**  
+Kesin bir tarih yok. ABD Dışişleri Bakanlığı Kasım 2025'te [kayıt döneminin değişeceğini ve başlangıç tarihini daha sonra açıklayacağını duyurdu](https://travel.state.gov/content/travel/en/News/visas-news/changes-to-2027-dv-program-entry-period.html). Genellikle ekim ayında başlayan kayıt, 2026'nın sonuna gelindiğinde hâlâ açılmamıştı.
 
-ABD’nin başvuru kabul ettiği Green Card uygulaması bu anlamda ABD’ye yerleşmek isteyen pek çok insanın tercih ettiği bir seçenek olarak karşımıza çıkıyor. Green Card nedir?, başvuru tarihleri ne zaman?..gelin anlatalım. 
+Kaliforniya'daki federal hâkimler Ekim ve Aralık 2026'da üç ayrı davada kaydın açılmasına karar verdi, ancak bu kararların hiçbiri şu anda uygulanmıyor. Dokuzuncu Daire Temyiz Mahkemesi birincisini [29 Ekim 2026'da](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/29/26-6943.pdf) temyiz süresince, ikincisini 18 Aralık'ta geçici olarak durdurdu. Üçüncü kararı veren hâkim de 23 Aralık'ta kendi kararını temyiz sonuçlanana kadar askıya aldı. Kayıt yeni bir mahkeme kararının ardından kısa sürede açılabilir, hiç açılmayabilir de.
 
-Tek başvuru hakkınız vardır. Hatalı başvuru yapıp “yeniden doldurayım” seçeneği yoktur; sistem her kişiye yalnızca 1 başvuru kabul eder. Bu yüzden  
+[Yönetmeliğe göre](https://www.law.cornell.edu/cfr/text/22/42.33) kayıt dönemi en az 30 gün sürer. DV-2027 vizelerinin en geç 30 Eylül 2027'de verilmiş olması gerekir; kullanılmayan hak sonraki yıla geçmez.
 
-**\*Doğru bilgiler + doğru fotoğraf** dikkat etmeniz gereken en kritik detaylardır. 
+## Green card başvurusu nereden yapılır?
 
-Green Card Hakkındaki diğer yazılarımız:
+Çekiliş kaydı yalnızca dvprogram.state.gov üzerinden alınır; kâğıt başvuru kabul edilmez. Aile ve iş dilekçeleri (Form I-130 ve Form I-140) USCIS'e sunulur. Sonraki adım bulunduğunuz yere bağlıdır: ABD dışındaysanız Form DS-260 ile konsolosluğa, ABD'deyseniz ve koşulları karşılıyorsanız Form I-485 ile USCIS'e başvurursunuz. Koşulları karşılamak tek başına onay anlamına gelmez; I-485 kararı memurun takdirine bağlıdır.
 
-**🔗Green Card Kazandıktan Sonraki Süreç**  
+## Green card çekilişine kimler katılabilir?
 
-**🔗Green Card için Katılım Şartları Nelerdir?** 
+İki koşulu birlikte karşılamanız gerekir:
 
-**🔗Göçmenlik Sürecinde Profesyonel Desteğe mi İhtiyacınız Var?** 
+1. **Doğum yeri.** O yıl uygun sayılan bir ülkede doğmuş olmalısınız. Belirleyici olan vatandaşlığınız değil, doğduğunuz ülkedir. Türkiye, son yayımlanan [DV-2026 talimatlarında](https://www.govinfo.gov/content/pkg/FR-2024-10-01/html/2024-22482.htm) uygun ülkeler arasındaydı; DV-2027 için yeni talimatları kontrol edin. Uygun bir ülkede doğmadıysanız eşinizin, sınırlı durumlarda anne babanızın doğum ülkesini kullanabilirsiniz. Eşin ülkesini kullanmak için evliliğin kayıttan önce yapılmış olması ve ikinizin birlikte göç etmesi gerekir.
+2. **Eğitim veya iş deneyimi.** Lise mezunu olmalı ya da son beş yıl içinde, en az iki yıl eğitim veya deneyim gerektiren bir meslekte iki yıl çalışmış olmalısınız. [Dışişleri Bakanlığı'nın el kitabına](https://fam.state.gov/FAM/09FAM/09FAM050206.html) göre mesleğin SVP puanı 7,0 veya üzeri olmalıdır; bu puana ABD Çalışma Bakanlığı'nın O\*NET Online veri tabanından bakılır. Lise eğitiminizin 12 yıllık Amerikan eğitimine denk olduğunu siz kanıtlarsınız; GED gibi denklik sınavı belgeleri kabul edilmez.
 
- 
+## Çekiliş formu nasıl doldurulur?
 
-### Green Card Başvurusu Nereden Yapılır? Resmî ve Tek Site 
+Aşağıdaki kurallar yürürlükteki yönetmeliğe ve DV-2026 talimatlarına dayanır. Kayıt açılırsa formu doldurmadan önce o yılın talimatlarını okuyun. DV-2026'da form yarım bırakılıp sonra tamamlanamıyordu ve 60 dakika içinde gönderilmesi gerekiyordu; pasaport taramasını ve fotoğrafları bu yüzden önceden hazırlayın.
 
-Başvurular yalnızca şu adresten yapılır: 
+### Kimlik ve pasaport bilgileri
 
-🔗 [**dvprogram.state.gov**](https://dvprogram.state.gov/)
+Soyadınızı ve adınızı pasaportunuzda yazdığı gibi girin. Doğum yeri için şehri ve orası için bugün kullanılan ülke adını yazın. E-posta adresiniz, uzun süre erişebileceğiniz bir adres olsun.
 
-*Başvuru tamamen ücretsizdir.*  
+DV-2027'nin en önemli yeniliği pasaporttur. [10 Nisan 2026'da yürürlüğe giren kurala](https://www.govinfo.gov/content/pkg/FR-2026-03-11/html/2026-04737.htm) göre, çok dar istisnalar dışında, kayıt anında süresi dolmamış bir pasaportunuzun olması gerekir. Forma pasaport numarası, veren makam ve bitiş tarihi yazılır; kimlik ve imza sayfasının taraması JPEG olarak, en fazla 5 MB boyutunda yüklenir. PDF kabul edilmez, T.C. kimlik kartı da pasaportun yerine geçmez. Pasaportunuz yoksa kaydın açılmasını beklemeden başvurun.
 
- 
+### Fotoğraf kuralları
 
-#### **Tarayıcı Sorunu** 
+- Kayıttan önceki son altı ay içinde çekilmiş, renkli ve JPEG biçiminde olmalı.
+- Arka plan düz ve beyaz veya beyaza yakın, yüz kameraya dönük ve net olmalı.
+- Gözlük takılmaz. Başörtüsü gibi örtüler yalnızca dinî nedenle ve yüzün hiçbir bölümünü kapatmadan kabul edilir.
+- DV-2026 talimatlarında dosya kare, 600x600 piksel ve **en fazla** 240 KB olmak zorundaydı. 240 KB alt sınır değil, üst sınırdır.
+- Önceki yıl gönderdiğiniz fotoğrafı tekrar kullanmayın; DV-2026 talimatları bunu hak kaybı nedeni sayıyordu.
+- Eşiniz ve her çocuğunuz için ayrı fotoğraf gerekir. Bebek fotoğrafında başka kimse görünmemeli, bebeğin gözleri açık olmalıdır.
 
-Bazı tarayıcılarda işaretleme kutuları görünmeyebilir. Güncel ve yeterli bir cihaz tercih etmeye dikkat edin. 
+### Eğitim durumu
 
- 
+Bugün itibarıyla ulaştığınız en yüksek seviyeyi seçin. Hâlâ üniversitede okuyorsanız DV-2026 formunda bunun için ayrı bir seçenek vardı ("Some university courses"). Eğitim koşulu için lise mezuniyeti yeterlidir.
 
-### **Form Nasıl Doldurulur? Dikkat Etmeniz Gereken Noktalar** 
+### Medeni durum, eş ve çocuklar
 
- **1. İsim – Soyisim** 
+Bu bölümdeki eksik, seçildikten sonra vizenin reddine yol açabilir. Kayıt günü evliyseniz eşinizi, 21 yaşından küçük bekâr çocuklarınızın da tamamını yazın. Üvey ve evlat edinilmiş çocuklar buna dahildir; sizinle yaşamamaları veya ABD'ye gelmeyecek olmaları bir şeyi değiştirmez. Eşiniz ABD vatandaşı veya green card sahibiyse formda bunun için ayrı bir seçenek vardır ve eşinizin bilgileri istenmez; bu durumdaki çocukları yazmak da zorunlu değildir.
 
-* İlk kutuya **soyisim**, ikinciye **ad** yazılır. 
-* Orta isim yoksa **“No Middle Name”** işaretlenir. 
-* Sadece **İngilizce karakter** kullanılmalıdır. 
+Eşinizden fiilen ayrı yaşamanız yetmez. Mahkeme kararıyla ayrılık yoksa, boşanmayı planlasanız bile eşinizi yazmanız gerekir. Henüz evli değilseniz evlenmeyi planladığınız kişiyi eş olarak yazmayın; bu da hak kaybına yol açar. Kayıttan sonra evlenirseniz veya çocuğunuz olursa bu kişiler dosyaya sonradan eklenebilir.
 
- **2. Doğum Tarihi** 
+### Çekiliş ücretli mi?
 
-Format: **Ay – Gün – Yıl** 
+"Başvuru tamamen ücretsizdir" bilgisi artık doğru değil. Yönetmelik, kayıt sırasında resmî sitede alınan bir elektronik kayıt ücreti öngörüyor. Seçilenler ayrıca mülakat aşamasında Çeşitlilik Vizesi ücretini öder. Güncel tutarları yalnızca resmî siteden kontrol edin ve havale isteyen aracılara para göndermeyin.
 
- **3. Cinsiyet** 
+## Kayıttan sonra ne olur?
 
- **4. Doğum Yeri** 
+Onay sayfasındaki numarayı (confirmation number) saklayın. Seçilip seçilmediğinizi ancak dvprogram.state.gov üzerindeki "Entrant Status Check" bölümünden öğrenirsiniz. Dışişleri Bakanlığı seçilenlere e-posta veya mektupla haber vermez; "kazandınız" diyen bir ileti dolandırıcılık işaretidir.
 
-* Pasaport veya kimlikte yazdığı **resmî şekliyle** girilir. 
-* İl / ilçe farkı kritik değildir; konsolosluk bunu ret sebebi yapmaz. 
+Seçilmek vize almak değildir. Yılda en fazla 55.000 vize için yaklaşık 100.000 kişi seçilir. Seçilenler Form DS-260'ı doldurur, belgelerini ve sağlık muayenesini tamamlar, konsolosluk mülakatına girer ve vizeyi mali yıl bitmeden almak zorundadır. Geçerli bir statüyle ABD'de bulunanlar, koşulları karşılıyorsa Form I-485 ile USCIS'e başvurabilir.
 
- **5. Doğduğunuz Ülke** 
+## Çekiliş dışında green card başvurusu nasıl yapılır?
 
- Türkiye → “Yes” 
+Bugün başvurulabilen başlıca yollar şunlardır; hepsinde ilk adım bir dilekçedir:
 
- **6. Fotoğraf** 
+| Yol | Dilekçeyi kim verir? | İlk form |
+|---|---|---|
+| [Aile](/tr/practice-area/key-services/family-based-immigration) | ABD vatandaşı veya green card sahibi akraba | Form I-130 |
+| [İşveren sponsorluğu](/tr/practice-area/key-services/eb-3-green-card) | İşveren, çoğu zaman önce PERM iş sertifikasıyla | Form I-140 |
+| [EB-1A](/tr/practice-area/key-services/eb-1a-green-card) veya [EB-2 NIW](/tr/practice-area/key-services/eb-2-niw-green-card) | Kendiniz verebilirsiniz | Form I-140 |
+| [EB-5 yatırım](/tr/practice-area/key-services/eb-5-green-card) | Yatırımcının kendisi | Form I-526 veya I-526E |
 
- **En kritik bölüm:**
+Yolları [green card almak için 3 farklı yol](/tr/green-card-almak-icin-3-farkli-yol) yazımızda karşılaştırıyoruz; sıranın neden uzadığını [green card bekleme listesi](/tr/yesil-kart-bekleme-listesi) yazımız anlatıyor.
 
-Fotoğraf mutlaka resmî standartlara uygun olmalıdır. Fotoğrafın **son altı ay içinde** çekilmiş olması gerekir. Saç stili, kilo farklılıkları gibi görünüm değişiklikleri başvurunuzun reddedilmesine sebep olabilir. 
+## Sık sorulan sorular
 
-Işığın yeterli, arka fonun beyaz olması önemlidir. 2016’dan itibaren **gözlük** ile çekilen fotoğraflar kabul edilmemeye başlanmıştır. Dini nedenlerle kullanılan örtüler hariç hiçbir şapka, aksesuar kullanılmamalı. Yüz tamamen görünür pozisyonda olmalı. 
+### Yeşil kart nedir?
 
-Bebeklerde ise arka planın beyaz olması, fotoğrafta başka kimsenin olmaması, çocuğun gözlerinin açık ve kameraya bakıyor olması yeterlidir. 
+Yeşil kart (green card, resmî adıyla Permanent Resident Card), ABD'de süresiz yaşama ve çalışma hakkı veren daimi oturum belgesidir. Koşulları tamamlayanlar ileride ABD vatandaşlığına başvurabilir.
 
-Dijital fotoğrafı yüklerken; 
+### Green card'a birden fazla başvuru yapabilir miyim?
 
-\-**Formatın JPEG olması.** 
+Çekilişte hayır: her mali yıl için kişi başına tek kayıt hakkı vardır ve ikinci bir kayıt hepsini geçersiz kılar. Eşler, her biri koşulları karşılıyorsa ayrı ayrı kayıt yaptırabilir. Aile veya iş dilekçesi ise çekilişten bağımsızdır; biri diğerine engel olmaz.
 
-**\-Dosya boyutunun 240 KB ya da daha büyük boyutta olması.** 
+### İngilizce bilmek zorunlu mu?
 
-**\- Fotoğrafın çözünürlüğü en düşük 600×600 piksel, en yüksek 1200×1200 piksel olmalıdır.** 
+Çekiliş kuralları dil şartı aramaz. Aranan koşullar doğum yeri ile eğitim veya iş deneyimidir.
 
-*Deneyimli bir stüdyo tercih ederek olası birçok riski ortadan kaldırabilirsiniz.* 
+### Çekiliş kaydı için avukat gerekir mi?
 
-**7. Adres Bilgileri** 
+Hayır, kaydı kendiniz yapabilirsiniz ve bir avukat seçilme ihtimalinizi artıramaz. Hukuki destek, seçildikten sonra evlilik, çocuk, eski vize ihlali veya sabıka gibi bir konu varsa ya da çekiliş yerine aile veya iş yolunu değerlendiriyorsanız anlam kazanır.
 
-* Posta Türkiye içinde dağıtılacağı için adres **Türkçe** yazılabilir. 
-* İl, ilçe, posta kodu standart girilir. 
+Çekilişi beklemeden hangi green card yolunun size açık olduğunu öğrenmek istiyorsanız Capitol Law Partners ile bir görüşmede aile bağlarınızı, mesleğinizi ve göçmenlik geçmişinizi birlikte değerlendirebiliriz. [Görüşme planlayın](/tr/schedule).
 
-**8. İletişim Bilgileri** 
-
-* Telefon numarası: 0090 + numara 
-* **E-posta adresi çok önemli**, aktif ve erişilebilir olmalı. 
-
-**9. Eğitim Durumu** 
-
-Mevcut **tamamlanmış** seviyeniz seçilir. 
-
-Örnek: 
-
-* Hâlâ üniversite okuyorsanız → **Lise mezunu** seçmeniz gerekiyor 
-* Yüksek lisans tamamlandıysa → **Masters** kategorisi uygun olacaktır.  
-
- 
-
-DV Lottery başvurusu için **en az lise mezunu olmak veya** 
-
-son 5 yıl içinde **2 yıl süren ve SVP puanı 7+ olan bir işte çalışmış olmak** gerekir. 
-
- **10. Medeni Durum** 
-
-* Bekar → Single 
-* Evli → Married 
-* Eş ABD vatandaşı/Green Card sahibi ise farklı seçenek 
-* Ayrı yaşıyorsanız bunun **resmî ayrılık** olması gerekir. 
-
- **11. Çocuk Sayısı** 
-
-Varsa yazılır. Yoksa 0 veya boş geçilebilir. 
-
-
-
-#### **Başvuru Sonrası** 
-
-* Onay ekranını gördüğünüzde **Confirmation Number** kaydedilmelidir. 
-
- 
-
-Unutmayın, dikkat edilmesi gereken en önemli kısım fotoğrafınız. Kurallara uygun ve tam bir şekilde yüklediğinizde, başvurunuzun güvenilirliği yükselir ve **reddedilme riskiniz** düşer. 
-
- 
-
-### **Capitol Law Partners ile Profesyonel Göçmenlik Danışmanlığı** 
-
-Göçmenlik süreçleri, doğru bilgi ve dikkat gerektiren aşamalardan oluşur. Formların doğru doldurulması, belgelerin hazırlanması ve sürecin stratejik şekilde yönetilmesi, başvurunuzun sonucunu doğrudan etkileyebilir. [Capitol Law Partners](/tr) olarak; Amerika Birleşik Devletleri göçmenlik hukukunda uzman ekibimizle başvuru sürecinizin her aşamasında yanınızdayız. 
-
- 
-
-**EB-1A, EB-1C, EB-2 NIW, EB-3 ve EB-5** başta olmak üzere tüm yeşil kart kategorilerinde kapsamlı danışmanlık sunuyor; uygunluk değerlendirmesi, başvuru dosyası hazırlığı, güçlü bir hukuki strateji oluşturma ve süreç boyunca tüm iletişim adımlarında profesyonel destek sağlıyoruz. 
-
- 
-
-Her başvuru sahibinin dosyasını bireysel olarak değerlendiriyor, hedeflerinize ve mesleki geçmişinize uygun en doğru yolu belirliyoruz. 
-
-ABD’de kalıcı oturum ve kariyer planlarınız için **güvenilir, uzman ve sonuç odaklı** hukuki danışmanlık arıyorsanız Capitol Law Partners yanınızdadır. 
-
-## **Yeşil Kart Nedir?** 
-
-Yeşil Kart (Permanent Resident Card), yabancı uyruklu kişilere Amerika Birleşik Devletleri’nde **kalıcı oturum ve çalışma hakkı** tanıyan resmi kimlik belgesidir. Bu karta sahip olan kişiler, ABD’de süresiz olarak yaşayabilir, diledikleri işte çalışabilir, şirket kurabilir ve belirli şartlar sağlandığında ABD vatandaşlığına başvurma hakkı elde edebilir. Yeşil Kart, aile temelli, iş temelli (EB-1A, EB-1C, EB-2 NIW, EB-3, EB-5), yatırım temelli ve diğer özel kategoriler üzerinden alınabilir. ABD’de uzun vadeli bir gelecek planlayan herkes için Yeşil Kart, en güçlü ve en kapsamlı göçmenlik statüsüdür. 
-
-#### Green Card'a birden fazla başvuru yapabilir miyim? 
-
-Amerika Göçmenlik Yasası’na göre, her yıl Ekim –Kasım tarihleri arasında gerçekleşen **Green Card başvurul**arına aynı yıl içinde her şahısın sadece bir kez başvurmasına izin verilir. Birden fazla başvuru yapanlar diskalifiye edilir. Ancak kişinin bir sonraki yıl yapılan çekilişe de katılma hakkı vardır. 
-
-#### İngilizce bilmek zorunlu mu? 
-
-İngilizce bilme zorunluluğu **yoktur.** 
-
-
-
-[Şimdi Bizimle İletişime Geçin.](/tr/contact)
-
-[🟢](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Whatsapp [+1 (202) 440-2272](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)
-
-📞[](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Telefon [+1 (202) 440-2272](tel:+12024402272)
-
-[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
-
-[](mailto:info@capitollawpartners.com)
-
-![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 
 *Bu konuda yardıma mı ihtiyacınız var? [Göçmenlik Hukuku](/tr/practice-area/immigration-law) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

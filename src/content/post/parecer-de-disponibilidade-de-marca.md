@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-10-07T11:59:34.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Parecer de disponibilidade de marca: o que ele cobre"
   description: >-
@@ -38,7 +39,7 @@ O que a classificação nunca significa é uma garantia. Um usuário sem registr
 
 ## Questões de registrabilidade que o parecer deve apontar
 
-Um nome pode estar livre de conflitos e ainda assim fracassar no USPTO. O parecer deve dizer se a marca descreve de imediato os produtos, se é principalmente um sobrenome, se dá nome a um lugar associado aos produtos ou se uma parte dela é genérica e vai precisar de uma renúncia (disclaimer). Ele também deve apontar se a marca lembra uma marca famosa a ponto de provocar uma alegação de diluição, que não depende de produtos relacionados nem de confusão. Essas questões mudam a recomendação. Um nome descritivo que passa em todas as buscas de conflito continua sendo uma marca fraca, e o parecer deve dizer se vale a pena o esforço de buscar uma alternativa mais forte.
+Um nome pode estar livre de conflitos e ainda assim fracassar no USPTO. O parecer deve dizer se a marca descreve de imediato os produtos, se é principalmente um sobrenome, se é o nome de um lugar associado aos produtos ou se uma parte dela é genérica ou descritiva e pode exigir uma renúncia (disclaimer). Ele também deve apontar se a marca lembra uma marca famosa a ponto de provocar uma alegação de diluição, que não depende de produtos relacionados nem de confusão. Essas questões mudam a recomendação. Um nome descritivo que passa em todas as buscas de conflito continua sendo uma marca fraca, e o parecer deve dizer se vale a pena o esforço de buscar uma alternativa mais forte.
 
 ## O que o parecer recomenda quando o risco é moderado
 
@@ -48,7 +49,7 @@ O risco moderado é onde o parecer justifica os honorários, porque a recomenda�
 
 Decida e aja logo depois de decidir. Um parecer de disponibilidade é um retrato do registro na data da busca, e quanto mais você demora para fazer o pedido, maior a chance de um novo pedido chegar antes do seu. Se o parecer apoiar o pedido, o próximo passo é um [pedido de marca no USPTO](/pt/practice-area/key-services/trademark-and-intellectual-property-registration) redigido de acordo com o escopo que o parecer liberou.
 
-Guarde o parecer. Ele é uma orientação jurídica protegida pelo sigilo profissional (privilege) e também é uma prova. Se surgir uma disputa no futuro e a outra parte alegar que você adotou a marca de má-fé, um parecer escrito de um advogado, no qual você se apoiou antes do lançamento, é uma resposta concreta. Por fim, trate o parecer como algo que tem prazo de validade. Encomende uma nova busca antes de expandir para novos produtos, adotar um novo logotipo ou levar a marca ao exterior, já que o parecer original não cobre nada disso. O conjunto mais amplo de serviços de marcas que o parecer alimenta está descrito na nossa página de [direito marcário](/pt/practice-area/key-services/trademark-law).
+Guarde o parecer e não o faça circular. O parecer de um advogado geralmente é protegido pelo sigilo advogado-cliente (attorney-client privilege). Em um caso perante o Tribunal de Julgamento e Recursos de Marcas (TTAB), por exemplo, a outra parte [pode pedir o relatório de busca, mas não o parecer do advogado sobre ele](https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-9091f25a-6615-4d11-a390-28c396fc9966.html), a menos que tenha havido renúncia ao sigilo. O parecer também pode ajudar você: se surgir uma disputa no futuro e a outra parte alegar que você adotou a marca de má-fé, um parecer escrito de um advogado, no qual você se apoiou antes do lançamento, pode sustentar a sua resposta. Usá-lo dessa forma geralmente significa abrir mão do sigilo, então tome essa decisão com o seu advogado. Por fim, trate o parecer como algo que tem prazo de validade. Encomende uma nova busca antes de expandir para novos produtos, adotar um novo logotipo ou levar a marca ao exterior, já que o parecer original não cobre nada disso. O conjunto mais amplo de serviços de marcas que o parecer alimenta está descrito na nossa página de [direito marcário](/pt/practice-area/key-services/trademark-law).
 
 Se você tem um relatório de busca e quer saber o que ele significa para a sua marca, uma consulta com a Capitol Law Partners pode transformá-lo em uma decisão. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

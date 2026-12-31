@@ -36,7 +36,7 @@ post:
   title: "Trademark Search & Clearance Attorney: Availability Opinions"
   image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
   content: |
-    <p><strong>A trademark clearance search tells you, before you print packaging, buy domains or file with the USPTO, whether the name you have chosen is yours to use.</strong> Capitol Law Partners runs knockout and comprehensive searches, analyzes the results under the standard the USPTO and the courts apply, and delivers a written opinion you can act on. We clear marks for founders, brand owners and Turkish companies entering the U.S. market.</p>
+    <p><strong>A trademark clearance search tells you, before you print packaging, buy domains or file with the USPTO, how safe the name you have chosen is to use.</strong> Capitol Law Partners runs knockout and comprehensive searches, analyzes the results under the standard the USPTO and the courts apply, and delivers a written opinion you can act on. We clear marks for founders, brand owners and Turkish companies entering the U.S. market.</p>
 
     <h2>What a trademark clearance attorney does for you</h2>
     <p>A search report is a list of records; clearance is the legal judgment about what they mean for your mark. We:</p>
@@ -48,34 +48,34 @@ post:
     </ul>
 
     <h2>Why clearance comes before branding, filing or launch</h2>
-    <p>The USPTO does not check availability before you file, and fees are not refunded when the examiner cites an earlier mark. More important, use, not registration, creates trademark rights in the United States, so a business that has used a similar name for years without registering it can still defeat your application and sue for infringement. Clearance before you commit avoids a refusal that must be answered in an <a href="/practice-area/key-services/trademark-office-action-responses">office action response</a>, an opposition, a demand letter and a rebrand after customers already know you.</p>
+    <p>The USPTO does not check availability before you file, and <a href="https://www.uspto.gov/trademarks/search/federal-trademark-searching">fees are not refunded</a> when the examiner cites an earlier mark. More important, use, not registration, creates trademark rights in the United States, so a business that has used a similar name for years without registering it can still defeat your application and sue for infringement. Clearance before you commit lowers the risk of a refusal that must be answered in an <a href="/practice-area/key-services/trademark-office-action-responses">office action response</a>, an opposition, a demand letter and a rebrand after customers already know you.</p>
 
     <h2>Knockout searches and comprehensive searches</h2>
     <h3>Knockout search</h3>
     <p>A knockout search reviews the USPTO's database for identical and closely similar marks on related goods and services, including pending applications. It is quick, useful for narrowing candidate names, and not a basis for a final decision.</p>
     <h3>Comprehensive search</h3>
-    <p>A comprehensive search reaches the sources where unregistered rights hide:</p>
+    <p>A <a href="https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks">comprehensive search</a> reaches the sources where unregistered rights hide:</p>
     <ul>
       <li>Federal registrations and applications, including phonetic equivalents, variant spellings, translations and design marks.</li>
       <li>State trademark registrations.</li>
       <li>Common-law uses in business directories, industry publications, press and product listings.</li>
-      <li>Business entity names on file with state Secretaries of State.</li>
+      <li>Business entity names on file with state agencies, often the Secretary of State.</li>
       <li>Domain names and social media handles.</li>
     </ul>
     <p>We read the full report; the mark that causes problems is often a small company with no registration and real customers.</p>
 
     <h2>The legal standard: likelihood of confusion</h2>
-    <p>Section 2(d) of the Lanham Act bars registration of a mark that so resembles an earlier mark that it is likely to cause confusion. The USPTO and the Trademark Trial and Appeal Board apply the factors from <em>In re E. I. du Pont de Nemours &amp; Co.</em>; courts apply closely related tests. The factors that usually decide a clearance question:</p>
+    <p>Section 2(d) of the Lanham Act bars registration of a mark that so resembles an earlier mark that it is <a href="https://www.uspto.gov/trademarks/search/likelihood-confusion">likely to cause confusion</a>. The USPTO and the Trademark Trial and Appeal Board apply the factors from <em>In re E. I. du Pont de Nemours &amp; Co.</em>; courts apply closely related tests. The factors that usually decide a clearance question:</p>
     <ul>
       <li><strong>Similarity of the marks</strong> in sight, sound, meaning and overall commercial impression. Marks need not be identical; a shared dominant word is often enough.</li>
       <li><strong>Relatedness of the goods and services.</strong> They need not compete; it is enough that consumers would expect them to come from the same source.</li>
       <li><strong>Channels of trade</strong> and the classes of purchasers.</li>
       <li><strong>Consumer sophistication</strong> and the care taken in purchasing. Inexpensive impulse purchases raise the risk.</li>
       <li><strong>Strength of the prior mark.</strong> A famous or coined mark gets broad protection; a descriptive or crowded mark gets less.</li>
-      <li><strong>The number of similar marks already in use</strong>, which can show that consumers distinguish among them.</li>
+      <li><strong>The number of similar marks already in use on similar goods or services</strong>, which can show that consumers distinguish among them.</li>
     </ul>
     <h3>Descriptiveness and other registrability issues</h3>
-    <p>Clearance also asks whether the mark can be registered at all. Section 2(e) refuses marks that are merely descriptive, deceptively misdescriptive, primarily geographically descriptive or primarily merely a surname. A name that is available only because no one could register it is not a good result, and we say so.</p>
+    <p>Clearance also asks whether the mark can be registered at all. Section 2(e) bars registration on the Principal Register of marks that are merely descriptive, deceptively misdescriptive, primarily geographically descriptive or primarily merely a surname, unless they <a href="https://www.law.cornell.edu/uscode/text/15/1052">have become distinctive through use</a>. A name that is available only because no one could register it is not a good result, and we say so.</p>
     <h3>Dilution of famous marks</h3>
     <p>Owners of famous marks can stop uses that blur or tarnish them even without confusion or related goods. If a candidate name echoes a household brand, we flag that risk separately.</p>
 
@@ -83,22 +83,22 @@ post:
     <p>Our opinion identifies the marks that matter, explains why each does or does not present a conflict, assesses registrability and assigns a risk rating. Low means we found no mark an examining attorney or competitor would be likely to cite. Moderate means arguable conflicts that could be managed by narrowing the goods, adjusting the mark or negotiating with the prior owner. High means we expect a refusal, an opposition or a dispute and recommend a different mark. No search finds every unregistered use, so an opinion reduces risk rather than eliminating it.</p>
 
     <h2>Coexistence and consent agreements</h2>
-    <p>Where the only obstacle is a mark used in a different market, the prior owner may agree that the two marks can coexist. A consent agreement that spells out why confusion is unlikely and how the parties will avoid it carries significant weight with the USPTO; a bare statement of consent carries little. We draft and negotiate these agreements and advise when coexistence only postpones a fight.</p>
+    <p>Where the only obstacle is a mark used in a different market, the prior owner may agree that the two marks can coexist. A consent agreement that spells out why confusion is unlikely and how the parties will avoid it <a href="https://tmep.uspto.gov/RDMS/TMEP/print?version=current&href=TMEP-1200d1e6229.html">carries significant weight with the USPTO</a>; a bare statement of consent carries little. We draft and negotiate these agreements and advise when coexistence only postpones a fight.</p>
 
     <h2>Rebranding before launch or after</h2>
     <p>Before launch, changing a name costs a few design hours. After launch, it costs packaging, signage, domains, advertising and goodwill, and continuing to use a mark after learning of a conflict can be treated as evidence of bad faith in an infringement case. Clear two or three candidate names at the start, before anyone falls in love with one.</p>
 
     <h2>International clearance</h2>
-    <p>Trademark rights are territorial, so if you plan to sell abroad, clearance should cover those markets too. For Turkish companies, that means checking the Turkish Patent and Trademark Office register as well as the USPTO. A Madrid Protocol filing depends on a sound home application, so a conflict at home can undermine international protection. See <a href="/practice-area/key-services/trademark-renewal-and-international-registration">trademark renewal and international registration</a>.</p>
+    <p>Trademark rights are territorial, so if you plan to sell or manufacture abroad, clearance should cover those countries too. For Turkish companies, that means checking the Turkish Patent and Trademark Office register as well as the USPTO. A Madrid Protocol filing depends on a sound home application or registration, so a conflict at home can undermine international protection. See <a href="/practice-area/key-services/trademark-renewal-and-international-registration">trademark renewal and international registration</a>.</p>
 
     <h2>Monitoring after adoption</h2>
-    <p>Clearance is a snapshot. After adoption, we can watch new USPTO filings so you can oppose conflicting applications during the publication window, and watch marketplaces and domains for infringers. An early objection is far cheaper than <a href="/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">enforcement</a> after a competitor has built goodwill.</p>
+    <p>Clearance is a snapshot. After adoption, we can watch new USPTO filings so you can oppose conflicting applications during the publication window, and watch marketplaces and domains for infringers. An early objection is usually far cheaper than <a href="/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">enforcement</a> after a competitor has built goodwill.</p>
 
     <h2>Common problems we see</h2>
     <ul>
       <li>Relying on a free exact-match search and missing phonetic equivalents, plurals and design marks.</li>
       <li>Treating a dead registration as proof the mark is free when the owner may still use it.</li>
-      <li>Choosing a descriptive name that clears easily but cannot be registered or enforced.</li>
+      <li>Choosing a descriptive name that clears easily but is hard to register and to enforce.</li>
       <li>Clearing the name but not the logo or slogan, or forming the company before the name is cleared; our <a href="/practice-area/key-services/business-formation-structuring">business formation</a> team coordinates both.</li>
     </ul>
 
@@ -108,7 +108,7 @@ post:
     <h2>Learn more about trademarks and IP</h2>
     <ul>
       <li><a href="/small-business-intellectual-property-protection-types">Small business intellectual property protection types in the U.S.</a></li>
-      <li><a href="/intellectual-property-law">Intellectual property law: trademarks, copyrights and patents explained</a></li>
+      <li><a href="/practice-area/ip-law">Intellectual property law: trademarks, copyrights, trade secrets and patents</a></li>
     </ul>
 
     <h2>Clear your mark before you commit to it</h2>
@@ -125,12 +125,12 @@ faq:
       commit to a name.
   - question: Can I just search the USPTO database myself?
     answer: >-
-      You can, and it is a sensible first step. The limits are what you will
-      miss: phonetic equivalents, misspellings, translations, marks with design
-      elements, and every unregistered business using the same name under
-      common law. The USPTO's search tool also does not tell you how an examining
-      attorney would weigh a similar mark on related goods. A self-search that
-      comes back clean is encouraging; it is not clearance.
+      You can, and it is a sensible first step. The limits are what you are
+      likely to miss: phonetic equivalents, misspellings, translations, marks
+      with design elements, and every unregistered business using the same name
+      under common law. The USPTO's search tool also does not tell you how an
+      examining attorney would weigh a similar mark on related goods. A
+      self-search that comes back clean is encouraging; it is not clearance.
   - question: What does likelihood of confusion mean in a trademark search?
     answer: >-
       It is the test under Section 2(d) of the Lanham Act for whether consumers
@@ -159,19 +159,20 @@ faq:
   - question: Should I search before I form my company or buy the domain?
     answer: >-
       Yes. The company name, the domain and the trademark should be cleared
-      together, before you pay for any of them. A state will register a corporate
-      name without checking trademark conflicts, and a domain registrar checks
-      nothing at all. Clearing first lets you form the entity that will own the
-      mark, secure matching domains and handles, and file the application in the
-      right name from the start.
+      together, before you pay for any of them. States generally register a
+      corporate name without checking trademark conflicts, and a domain
+      registrar checks only whether the domain is free. Clearing first lets you
+      form the entity that will own the mark, secure matching domains and
+      handles, and file the application in the right name from the start.
   - question: Do I need to clear the mark outside the United States?
     answer: >-
-      Only if you plan to sell there, but if you do, clear early. Trademark
-      rights are territorial, so a mark that is available in the United States
-      may be taken in the European Union or Türkiye. For Turkish companies
-      expanding to the United States, we search both registers so that the home
-      application that will support a Madrid Protocol filing is sound and the
-      U.S. application does not collide with an earlier mark.
+      Only if you plan to sell or manufacture there, but if you do, clear early.
+      Trademark rights are territorial, so a mark that is available in the
+      United States may be taken in the European Union or Türkiye. For Turkish
+      companies expanding to the United States, we search both registers to
+      check that the home application that will support a Madrid Protocol filing
+      is sound and that the U.S. application does not collide with an earlier
+      mark.
   - question: How long does a trademark clearance search take?
     answer: >-
       A knockout search can usually be turned around in a few business days. A

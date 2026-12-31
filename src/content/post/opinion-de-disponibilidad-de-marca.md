@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-10-07T11:59:34.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Opinión de disponibilidad de marca: qué incluye"
   description: >-
@@ -38,7 +39,7 @@ Lo que la calificación nunca significa es una garantía. Un usuario sin registr
 
 ## Problemas de registrabilidad que la opinión debe señalar
 
-Un nombre puede estar libre de conflictos y aun así fracasar ante la USPTO. La opinión debe decirle si la marca describe de inmediato los productos, si es principalmente un apellido, si nombra un lugar asociado con los productos o si una parte es genérica y necesitará una renuncia (disclaimer). También debe indicar si la marca evoca una marca famosa lo bastante como para dar lugar a un reclamo por dilución, que no depende de que los productos estén relacionados ni de que haya confusión. Estos problemas cambian la recomendación. Un nombre descriptivo que supera todas las búsquedas de conflictos sigue siendo una marca débil, y la opinión debe decir si vale la pena buscar una alternativa más fuerte.
+Un nombre puede estar libre de conflictos y aun así fracasar ante la USPTO. La opinión debe decirle si la marca describe de inmediato los productos, si es principalmente un apellido, si nombra un lugar asociado con los productos o si una parte es genérica o descriptiva y puede requerir una renuncia (disclaimer). También debe indicar si la marca evoca una marca famosa lo bastante como para dar lugar a un reclamo por dilución, que no depende de que los productos estén relacionados ni de que haya confusión. Estos problemas cambian la recomendación. Un nombre descriptivo que supera todas las búsquedas de conflictos sigue siendo una marca débil, y la opinión debe decir si vale la pena buscar una alternativa más fuerte.
 
 ## Qué recomienda la opinión cuando el riesgo es moderado
 
@@ -48,7 +49,7 @@ El riesgo moderado es donde la opinión justifica sus honorarios, porque la reco
 
 Decida y actúe pronto según esa decisión. Una opinión de disponibilidad es una foto del registro en la fecha de la búsqueda, y cuanto más espere para presentar, más probable es que una nueva solicitud se adelante a la suya. Si la opinión respalda la presentación, el siguiente paso es una [solicitud de marca ante la USPTO](/es/practice-area/key-services/trademark-and-intellectual-property-registration) redactada para coincidir con el alcance que la opinión verificó.
 
-Conserve la opinión. Es asesoría protegida por el privilegio abogado-cliente y también es evidencia. Si más adelante surge una disputa y la otra parte alega que usted adoptó la marca de mala fe, una opinión escrita de un abogado en la que usted se apoyó antes del lanzamiento es una respuesta concreta. Por último, trate la opinión como algo que vence. Encargue una nueva búsqueda antes de extenderse a nuevos productos, adoptar un logotipo nuevo o llevar la marca al extranjero, ya que la opinión original no cubre nada de eso. El conjunto más amplio de servicios de marcas al que alimenta la opinión se describe en nuestra página de [derecho de marcas](/es/practice-area/key-services/trademark-law).
+Conserve la opinión y no la haga circular. La opinión de un abogado generalmente está protegida por el privilegio abogado-cliente (attorney-client privilege). En un caso ante la Junta de Juicios y Apelaciones de Marcas (TTAB), por ejemplo, la otra parte [puede pedir el informe de búsqueda, pero no la opinión del abogado sobre él](https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-9091f25a-6615-4d11-a390-28c396fc9966.html), salvo que se haya renunciado al privilegio. La opinión también puede ayudarle: si más adelante surge una disputa y la otra parte alega que usted adoptó la marca de mala fe, una opinión escrita de un abogado en la que usted se apoyó antes del lanzamiento puede respaldar su respuesta. Usarla de ese modo suele implicar la renuncia al privilegio, así que tome esa decisión con su abogado. Por último, trate la opinión como algo que vence. Encargue una nueva búsqueda antes de extenderse a nuevos productos, adoptar un logotipo nuevo o llevar la marca al extranjero, ya que la opinión original no cubre nada de eso. El conjunto más amplio de servicios de marcas al que alimenta la opinión se describe en nuestra página de [derecho de marcas](/es/practice-area/key-services/trademark-law).
 
 Si tiene un informe de búsqueda y quiere saber qué significa para su marca, una consulta con Capitol Law Partners puede convertirlo en una decisión. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

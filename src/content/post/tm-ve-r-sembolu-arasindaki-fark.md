@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-13T13:31:22.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "TM ve ® Sembolü: Markanızda Hangisini Kullanmalısınız?"
   description: >-
@@ -32,21 +33,21 @@ Sembollerin yaptığı şey niyetinizi göstermektir. Rakiplere, o terimi bir ta
 
 ® sembolü, USPTO tescil belgesini düzenledikten sonra ve yalnızca o tescilde listelenen mal ve hizmetlerle bağlantılı olarak kullanılabilir. Derdest bir başvuru bu şartı karşılamaz; [kullanım niyetine dayalı bir başvuruda](/tr/kullanim-niyetine-dayali-marka-basvurusu) verilen kabul bildirimi (Notice of Allowance) de karşılamaz, çünkü kullanım beyanı (Statement of Use) kabul edilip belge düzenlenene kadar marka tescilli değildir. Eyalet düzeyindeki bir marka tescili de yeterli değildir; ® sembolü federal bir bildirimdir.
 
-Lanham Yasası'nın 29. maddesi bildirim için iki yol tanır: ® sembolü ya da "Registered in U.S. Patent and Trademark Office" ifadesi veya "Reg. U.S. Pat. & Tm. Off." kısaltması. Bildirimin önemi şudur: Bildirim yoksa, ihlalcinin tescilinizden fiilen haberdar olduğunu ispatlamadıkça ondan kâr veya tazminat talep edemezsiniz. İhtiyati tedbir imkânı devam eder, ancak parasal talepler düşer; satış kaybına ilişkin bir davada ise asıl mesele budur.
+[Lanham Yasası'nın 29. maddesi](https://www.law.cornell.edu/uscode/text/15/1111) bildirim için iki yol tanır: ® sembolü ya da "Registered in U.S. Patent and Trademark Office" ifadesi veya "Reg. U.S. Pat. & Tm. Off." kısaltması. Bildirimin önemi şudur: Bildirim yoksa, ihlalcinin tescilinizden fiilen haberdar olduğunu ispatlamadıkça ondan kâr veya tazminat talep edemezsiniz. Kullanımın mahkeme kararıyla yasaklanması (injunction) hâlâ mümkündür, ancak parasal talepler düşer; satış kaybına ilişkin bir davada ise asıl mesele budur.
 
 Yardımcı Sicil'deki (Supplemental Register) tesciller de ® sembolünü kullanabilir. Hangi sicilde yer aldığınız, yararlanacağınız karineleri etkiler; verebileceğiniz bildirimi etkilemez.
 
 ## ® sembolünü erken kullanırsanız ne olur?
 
-® sembolünü tescilsiz bir markada kullanmak usule aykırıdır. Çoğu durumda sonucu bir düzeltmedir: Tescilli olmayan bir markanın kullanım örneğinde (specimen) ® gören bir inceleme uzmanı açıklama isteyebilir ve siz sembolü kaldırırsınız. Kullanım kasıtlı göründüğünde sorun ciddileşir. Tescilli olmayan bir markanın tescilli olduğunu bilerek iddia etmek kamuoyunu yanıltma olarak değerlendirilebilir ve karşı taraflar bu durumu, uyuşmazlığa "kirli ellerle" (unclean hands) geldiğinizi savunmak için [marka hakkının korunması ve TTAB işlemlerinde](/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) gündeme getirir. Bu argüman, aksi halde elde edeceğiniz hukuki imkânları kaybetmenize yol açabilir.
+® sembolünü tescilsiz bir markada kullanmak usule aykırıdır. Çoğu durumda sonucu bir düzeltmedir: Tescilli olmayan bir markanın kullanım örneğinde (specimen) ® gören bir inceleme uzmanı, sembolün tescilden önce kullanılamayacağını bildirir ve siz sembolü kaldırırsınız. Kullanım kasıtlı göründüğünde sorun ciddileşir. ® sembolünü tescilsiz bir markada kamuoyunu yanıltmak amacıyla bilerek kullanmak hiledir (fraud) ve karşı taraflar bu durumu, uyuşmazlığa "kirli ellerle" (unclean hands) geldiğinizi savunmak için [marka hakkının korunması ve TTAB işlemlerinde](/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) gündeme getirir. Bu argüman, aksi halde elde edeceğiniz hukuki imkânları kaybetmenize yol açabilir.
 
-Yabancı marka sahipleri de buna bağlı bir tuzağa düşer. Türkiye'de, Avrupa Birliği'nde veya başka bir yerde yapılmış bir tescil, Amerika Birleşik Devletleri'nde ® sembolünü kullanma hakkı vermez. Ambalajınızda kendi ülkenizdeki tescil nedeniyle ® varsa, USPTO tescili gerçekleşene kadar ABD pazarında TM kullanılmalıdır.
+Yabancı marka sahipleri de buna bağlı bir tuzağa düşer. Türkiye'de, Avrupa Birliği'nde veya başka bir yerde yapılmış bir tescil ABD tescili değildir ve kendi ülkenizde kullanabildiğiniz ® sembolü ABD hukuku bakımından tescil bildirimi sayılmaz. USPTO, yabancı bir başvuru sahibinin kullanım örneğindeki ® sembolünü, bu sembolü kullanan bir ülkedeki tescile dayanıyorsa kabul eder; ancak ABD'deki bir alıcı veya karşı taraf onu büyük olasılıkla federal tescil olarak algılar. Ambalajınızda kendi ülkenizdeki tescil nedeniyle ® varsa, USPTO tescili gerçekleşene kadar ABD pazarında TM kullanmak daha güvenlidir.
 
 ## Sembol nereye konmalı?
 
 Markanın her görüntülendiği yerde sembol kullanılmasını zorunlu kılan bir kural yoktur. Yaygın uygulama; bir sayfada, ambalajda veya ekranda markanın ilk ya da en belirgin kullanımında, markanın sağ üst köşesine üst simge olarak bir sembol koymak ve sayfa altına markanın şirketinizin tescilli markası olduğunu belirten bir bildirim eklemektir. Logolarda sembol tasarımın kenarında yer alır. Metin içinde kullanılan bir kelime markasında ilk geçtiği yere tek bir sembol koymak yeterlidir.
 
-Sembolü tescile uygun kullanın. Bir kelime markası tescil ettirdiyseniz ®'yi kelimeyle birlikte herhangi bir yazım stilinde kullanabilirsiniz. Yalnızca logoyu tescil ettirdiyseniz ® logoya aittir; kelimenin kendisi ise [marka tescili](/tr/practice-area/key-services/trademark-and-intellectual-property-registration) hizmetimiz aracılığıyla bir kelime markası tescili gerçekleşene kadar TM taşımalıdır.
+Sembolü tescile uygun kullanın. Standart karakterlerle bir kelime markası tescil ettirdiyseniz ®'yi kelimeyle birlikte herhangi bir yazım stilinde kullanabilirsiniz. Yalnızca logoyu tescil ettirdiyseniz ® logoya aittir; kelimenin kendisi ise [marka tescili](/tr/practice-area/key-services/trademark-and-intellectual-property-registration) hizmetimiz aracılığıyla bir kelime markası tescili gerçekleşene kadar TM taşımalıdır.
 
 ## Ambalajlarda ve web sitelerinde gördüğümüz hatalar
 

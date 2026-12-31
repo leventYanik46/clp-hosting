@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/manhattan-skyscrapers-flag.jpg
 publishDate: 2026-09-19T08:22:09.834-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Provas do EB-1A: documentos a reunir para cada critério"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     Lista de provas do EB-1A por critério: o que reunir sobre prêmios, imprensa, avaliação, contribuições, publicações, funções e salário, e o trabalho futuro.
 ---
-A diferença entre uma petição EB-1A aprovada e uma que recebe um pedido de provas adicionais (Request for Evidence, RFE) em geral não está no histórico do beneficiário. Está em saber se cada afirmação da petição é sustentada por um documento que a comprove, incluindo o contexto de que o USCIS precisa para ponderá-la: não apenas o prêmio, mas os critérios de seleção do prêmio; não apenas o artigo, mas a circulação da publicação. Esta lista de provas do EB-1A está organizada pelos dez critérios do 8 CFR 204.5(h)(3), mais os dois requisitos que se aplicam a toda petição. Nossa página de [autopetição de green card EB-1A por habilidade extraordinária](/pt/practice-area/key-services/eb-1a-green-card) apresenta o padrão jurídico; use este artigo para montar o processo.
+A diferença entre uma petição EB-1A aprovada e uma que recebe um pedido de provas adicionais (Request for Evidence, RFE) ou uma negativa muitas vezes não está no histórico do beneficiário. Está em saber se cada afirmação da petição é sustentada por um documento que a comprove, incluindo o contexto de que o USCIS precisa para ponderá-la: não apenas o prêmio, mas os critérios de seleção do prêmio; não apenas o artigo, mas a circulação da publicação. Um processo completo importa hoje mais do que antes: desde 5 de agosto de 2026, se o processo não comprovar a elegibilidade, o USCIS [pode negar a petição](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) sem enviar antes um RFE. Esta lista de provas do EB-1A está organizada pelos dez critérios do [8 CFR 204.5(h)(3)](https://www.law.cornell.edu/cfr/text/8/204.5), mais os dois requisitos que se aplicam a toda petição. Nossa página de [autopetição de green card EB-1A por habilidade extraordinária](/pt/practice-area/key-services/eb-1a-green-card) apresenta o padrão jurídico; use este artigo para montar o processo.
 
 ## Lista de provas do EB-1A para os cinco primeiros critérios
 
@@ -39,29 +40,29 @@ Cópias integrais de cada matéria, com título, data, autor e nome da publicaç
 
 ### Avaliação do trabalho de outras pessoas
 
-E-mails ou cartas-convite de periódicos, conferências, agências de fomento ou competições; a confirmação de que você concluiu a avaliação; nomeações para conselhos editoriais; e provas da relevância do periódico ou do evento. A documentação de revisões concluídas, como os registros de revisor do sistema de uma editora, tem mais peso do que apenas os convites.
+E-mails ou cartas-convite de periódicos, conferências, agências de fomento ou competições; a confirmação de que você concluiu a avaliação; nomeações para conselhos editoriais; e provas da relevância do periódico ou do evento. Só o convite não basta: você precisa demonstrar que de fato fez a avaliação, por exemplo com os registros de revisor do sistema de uma editora.
 
 ### Contribuições originais de grande relevância
 
-É neste critério que as petições mais deixam a desejar. Reúna relatórios de citações com comparações normalizadas pela área; provas de que artigos, métodos, produtos ou patentes específicos foram adotados, licenciados ou desenvolvidos por outras pessoas; cartas de especialistas independentes que descrevam uma contribuição específica e o seu efeito; e qualquer cobertura da imprensa ou prêmio ligado a essa contribuição. A pergunta é sobre influência, e não sobre produtividade.
+As petições muitas vezes deixam a desejar neste critério. Reúna relatórios de citações com comparações normalizadas pela área; provas de que artigos, métodos, produtos ou patentes específicos foram adotados, licenciados ou desenvolvidos por outras pessoas; cartas de especialistas independentes que descrevam uma contribuição específica e o seu efeito; e qualquer cobertura da imprensa ou prêmio ligado a essa contribuição. A pergunta é sobre influência, e não sobre produtividade.
 
 ## Os cinco critérios restantes
 
 ### Artigos acadêmicos
 
-Uma lista completa de publicações com veículo, data e coautores; cópias das primeiras páginas; dados de impacto dos periódicos ou taxas de aceitação; e, para profissionais da indústria, artigos em publicações setoriais com provas do alcance da publicação. A autoria atende aos termos literais do critério; o histórico de citações faz o trabalho depois, na análise final de mérito.
+Uma lista completa de publicações com veículo, data e coautores; cópias das primeiras páginas; dados de impacto dos periódicos ou taxas de aceitação; e, para profissionais da indústria, artigos em grandes publicações setoriais, escritos para leitores versados na área, com provas do alcance da publicação. A autoria de um artigo assim atende aos termos literais do critério; o histórico de citações faz o trabalho depois, na análise final de mérito.
 
 ### Exposições ou mostras artísticas
 
-Catálogos de exposições, programas, convites, documentação do local e críticas, com provas da relevância do local. Este critério se aplica a trabalhos artísticos; apresentações empresariais ou científicas em geral se encaixam melhor como provas equivalentes.
+Catálogos de exposições, programas, convites, documentação do local e críticas, com provas da relevância do local. Este critério se aplica a trabalhos artísticos; o USCIS [considera apresentações empresariais ou científicas](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) apenas como parte de uma alegação de provas equivalentes devidamente fundamentada.
 
 ### Função de liderança ou essencial
 
-Organogramas, contratos de trabalho, cartas da organização que descrevam a função e o seu efeito nos resultados e provas independentes da reputação destacada da organização, como rankings, cobertura da imprensa ou histórico de captação de recursos. As duas metades são exigidas: a função precisa ser essencial, e a organização precisa ser de destaque.
+Organogramas, contratos de trabalho, cartas da organização que descrevam a função e o seu efeito nos resultados e provas independentes da reputação destacada da organização, como rankings, cobertura da imprensa ou histórico de captação de recursos. As duas metades são exigidas: a função precisa ser de liderança ou essencial, e a organização precisa ter reputação destacada.
 
 ### Salário ou remuneração elevada
 
-Contracheques, documentos fiscais ou contratos, ao lado de dados salariais comparativos confiáveis para a sua ocupação e localidade, como pesquisas salariais do governo ou relatórios salariais do setor. Para fundadores, a participação societária e a remuneração total podem ser documentadas, mas a comparação continua sendo necessária.
+Contracheques, documentos fiscais ou contratos, ao lado de dados salariais comparativos confiáveis para a sua ocupação e localidade, como pesquisas salariais do governo ou relatórios salariais do setor. Se o critério do salário não se aplica com facilidade a você como fundador, uma participação societária de alto valor pode ser apresentada como prova equivalente, mas a comparação continua sendo necessária.
 
 ### Sucesso comercial nas artes cênicas
 
@@ -69,7 +70,7 @@ Receitas de bilheteria, números de vendas, dados de streaming e posições em p
 
 ## Provas de que toda petição EB-1A precisa
 
-Dois requisitos ficam fora dos critérios. Primeiro, o 8 CFR 204.5(h)(5) exige provas de que você vai continuar trabalhando nos Estados Unidos na área da sua habilidade extraordinária: contratos de trabalho, cartas de oferta, cartas de possíveis empregadores ou clientes, ou uma declaração detalhada dos seus planos com documentos de apoio. Segundo, toda petição precisa de um currículo completo, das páginas de identificação do passaporte, de provas do status atual se você estiver nos Estados Unidos e do próprio Formulário I-140.
+Dois requisitos ficam fora dos critérios. Primeiro, o 8 CFR 204.5(h)(5) exige provas de que você vai continuar trabalhando nos Estados Unidos na área da sua habilidade extraordinária: contratos de trabalho, cartas de oferta, cartas de possíveis empregadores ou clientes, ou uma declaração detalhada dos seus planos com documentos de apoio. Essas mesmas provas devem mostrar que o seu trabalho vai beneficiar substancialmente os Estados Unidos, o que a INA 203(b)(1)(A) também exige. Segundo, toda petição precisa do próprio Formulário I-140, completo e assinado. As [instruções do formulário](https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf) não pedem currículo nem cópia do passaporte a quem apresenta uma petição EB-1A, mas os dois ajudam: o currículo dá ao oficial um resumo da sua carreira e, se você estiver nos Estados Unidos, o formulário pede os dados do seu passaporte e do seu Formulário I-94. O USCIS também pede um índice que mostre quais anexos sustentam cada critério.
 
 Quando um critério não se aplica com facilidade à sua ocupação, o 8 CFR 204.5(h)(4) admite provas equivalentes (comparable evidence), mas você precisa explicar por que o critério padrão não se encaixa e por que a prova substituta demonstra a mesma coisa.
 

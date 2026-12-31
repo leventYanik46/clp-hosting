@@ -11,6 +11,7 @@ tags:
   - L-1
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-09-15T17:01:58.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "L-1A Yönetici Sıfatı: Personel ve Fonksiyon Yöneticisi"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     USCIS'in L-1A yönetici sıfatını nasıl yorumladığı, personel yöneticisi ile fonksiyon yöneticisi farkı ve küçük şirketlerin bu rolü nasıl belgeleyebileceği.
 ---
-L-1A vizesi için yönetici sıfatı (managerial capacity) bir iş unvanına bağlı değildir. Gününü müşteri e-postalarını yanıtlayarak, müşterilere fatura keserek ve depoyu işleterek geçiren bir "Genel Müdür", göçmenlik hukuku açısından yönetici sayılmaz ve USCIS bunu açıkça belirtir. Önemli olan, çalışanın iş gününü nasıl geçirdiği, operasyonel işi kimin yaptığı ve kişinin gerçek bir yetki kullanıp kullanmadığıdır. Bu, L-1A uygulamasında en çok uyuşmazlık konusu olan sorudur; bu nedenle iş tanımını yazmadan önce L-1A yönetici sıfatının tanımını anlamak büyük fayda sağlar.
+L-1A vizesi için yönetici sıfatı (managerial capacity) bir iş unvanına bağlı değildir. Gününü müşteri e-postalarını yanıtlayarak, müşterilere fatura keserek ve depoyu işleterek geçiren bir "Genel Müdür", göçmenlik hukuku açısından yönetici sayılmaz ve USCIS bunu açıkça belirtir. Önemli olan, çalışanın iş gününü nasıl geçirdiği, operasyonel işi kimin yaptığı ve kişinin gerçek bir yetki kullanıp kullanmadığıdır. Bu, L-1A uygulamasında en çok uyuşmazlık yaratan konulardan biridir; bu nedenle iş tanımını yazmadan önce L-1A yönetici sıfatının tanımını anlamak büyük fayda sağlar.
 
 ## L-1A yönetici sıfatının yasal tanımı
 
@@ -47,19 +48,19 @@ Fonksiyon yöneticisi (function manager), bir ekibi denetlemesi şart olmaksız�
 
 ## Küçük şirket sorunu
 
-L-1A retlerinin çoğu küçük ABD ofislerini ilgilendirir. İki veya üç çalışanı olan bir şirkette USCIS haklı bir soru sorar: satışı, muhasebeyi ve müşteri hizmetlerini yönetici yapmıyorsa kim yapıyor? Kanun bu konuda bir miktar koruma sağlar. Personel sayısı bir faktör olarak kullanıldığında USCIS, kuruluşun genel amacı ve gelişim aşaması ışığında makul ihtiyaçlarını dikkate almak zorundadır. Bordro, lojistik ve muhasebe işlerini dış tedarikçilere veren bir şirket, bu tedarikçileri faaliyet yapısının bir parçası olarak gösterebilir.
+L-1A retleri sıklıkla küçük ABD ofislerini ilgilendirir. İki veya üç çalışanı olan bir şirkette USCIS haklı bir soru sorar: satışı, muhasebeyi ve müşteri hizmetlerini yönetici yapmıyorsa kim yapıyor? Kanun bu konuda bir miktar koruma sağlar. Personel sayısı bir faktör olarak kullanıldığında USCIS, kuruluşun genel amacı ve gelişim aşaması ışığında makul ihtiyaçlarını dikkate almak zorundadır. Bordro, lojistik ve muhasebe işlerini dış tedarikçilere veren bir şirket, bu tedarikçileri faaliyet yapısının bir parçası olarak gösterebilir.
 
 Bu koruma ancak delille işe yarar. Faydalı belgeler arasında tedarikçi sözleşmeleri ve faturaları, lehtarın görevlerinin her birine ayrılan zaman yüzdesiyle birlikte dökümü ve şirketin iş modelinin geniş bir kadro olmadan nasıl işlediğine dair bir açıklama yer alır. "Operasyonları denetler" ve "başarıyı sağlar" gibi belirsiz ifadeler hiçbir şey katmaz. Somut ifadeler ise katkı sağlar: "ABD yan kuruluşunun yıllık bütçesini onaylar", "satış direktörünü ve mali kontrolörü işe almıştır ve denetler", "Kuzey Amerika pazarı için fiyatlandırmayı belirler".
 
 ## Yurt dışındaki görev de şartları karşılamalıdır
 
-Tanım iki kez uygulanır. Lehtarın nitelikli yıl boyunca yabancı şirketteki işi yöneticilik veya üst düzey yöneticilik niteliğinde olmalıdır; ABD'deki görev için de aynı şart geçerlidir. Birçok dilekçe ABD'deki işe sayfalar ayırırken yabancı şirketteki işe tek bir paragraf ayırır. Yurt dışındaki görevi de aynı ayrıntıyla ele alın: yabancı kuruluşun organizasyon şeması, lehtarın orada denetlediği kişiler ve lehtarın verdiği kararlar.
+ABD'deki görev her zaman yöneticilik veya üst düzey yöneticilik niteliğinde olmalıdır. Lehtarın nitelikli yıl boyunca yabancı şirkette yaptığı iş de incelenir, ancak ölçüt her zaman aynı değildir: yeni ofis dosyalarında bu iş de yöneticilik veya üst düzey yöneticilik niteliğinde olmalıdır; yerleşik bir ABD ofisi için ise [özel bilgi gerektiren bir görevde geçen bir yıl yeterlidir](https://www.uscis.gov/policy-manual/volume-2-part-l-chapter-2) ve iki işin aynı olması gerekmez. EB-1C green card kategorisi ise yurt dışında yalnızca yönetici veya üst düzey yönetici olarak geçirilen bir yılı kabul eder. Birçok dilekçe ABD'deki işe sayfalar ayırırken yabancı şirketteki işe tek bir paragraf ayırır. Yurt dışındaki görevi de aynı ayrıntıyla ele alın: yabancı kuruluşun organizasyon şeması, lehtarın orada denetlediği kişiler ve lehtarın verdiği kararlar.
 
 Çalışanın asıl değeri yönetimden çok ürün veya süreçlere ilişkin derin uzmanlığıysa, [L-1B özel bilgi dilekçesi](/tr/practice-area/key-services/l-1b-visa) daha uygun olabilir. L-1A ile L-1B arasındaki tercih, bu iki vizenin yan yana karşılaştırılmasıyla yapılmalıdır.
 
 ## Bu konu green card için neden önemlidir
 
-Aynı tanımlar EB-1C çok uluslu yönetici green card'ı için de belirleyicidir. Zayıf bir dosyayla L-1A incelemesinden geçen bir dilekçe, USCIS'in ABD şirketini daha fazla zaman ayırarak ve farklı bir memurla yeniden incelediği I-140 aşamasında yine de başarısız olabilir. Yöneticilik kaydını en baştan özenle oluşturmak, ileride EB-1C dilekçesinin şartlarını karşılamayı kolaylaştırır ve bu arada uzatmaları da korur.
+Aynı tanımlar EB-1C çok uluslu yönetici green card'ı için de belirleyicidir. Zayıf bir dosyayla L-1A incelemesinden geçen bir dilekçe, I-140 aşamasında yine de başarısız olabilir; çünkü USCIS green card dilekçesini kendi delillerine göre değerlendirir ve L-1A onayıyla bağlı değildir. Yöneticilik kaydını en baştan özenle oluşturmak, ileride [EB-1C dilekçesinin şartlarını](/tr/practice-area/key-services/eb-1c-green-card) karşılamayı kolaylaştırır ve bu arada uzatmalara da yardımcı olur.
 
 Bir L-1A dilekçesi hazırlıyorsanız ve ABD'deki görevin yöneticilik olarak değerlendirilip değerlendirilmeyeceğinden emin değilseniz, Capitol Law Partners başvurudan önce görevleri, organizasyon şemasını ve delilleri inceleyebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

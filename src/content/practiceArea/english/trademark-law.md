@@ -46,13 +46,13 @@ post:
     <p>In the United States, rights come from use, not registration, so a company that has used a similar name for years without filing can still block your application or sue. Our <a href="/practice-area/key-services/trademark-search-and-clearance">trademark search and clearance</a> service runs a knockout search to eliminate obvious conflicts, then a comprehensive search of federal and state registers, common-law uses, business names, domains and social handles, and delivers a written opinion with a risk rating. Clear two or three candidate names before anyone designs a logo.</p>
 
     <h3>2. Trademark registration</h3>
-    <p>A registration on the Principal Register gives you nationwide priority from the filing date, a legal presumption that you own a valid mark, the right to use the ® symbol, recordation with U.S. Customs and a basis for enforcement in federal court and before the Trademark Trial and Appeal Board. Our <a href="/practice-area/key-services/trademark-and-intellectual-property-registration">trademark registration</a> service chooses the correct owner, filing basis and classes, drafts the identification of goods and services, reviews specimens and carries the application through publication to registration.</p>
+    <p>A registration on the Principal Register gives you nationwide priority from the filing date, a legal presumption that you own a valid mark, the right to use the ® symbol, the option to record the mark with U.S. Customs and a basis for enforcement in federal court and before the Trademark Trial and Appeal Board. Our <a href="/practice-area/key-services/trademark-and-intellectual-property-registration">trademark registration</a> service chooses the correct owner, filing basis and classes, drafts the identification of goods and services, reviews specimens and carries the application through publication to registration.</p>
 
     <h3>3. Office action responses</h3>
-    <p>If the examining attorney finds a problem, the USPTO issues an office action, and the response deadline is short and firm. Our <a href="/practice-area/key-services/trademark-office-action-responses">trademark office action response</a> service answers likelihood of confusion, descriptiveness, surname, specimen and ornamental refusals with evidence rather than opinion, satisfies the procedural requirements in the same filing, and handles reconsideration, appeals and petitions to revive an abandoned application, including applications first filed without a lawyer.</p>
+    <p>If the examining attorney finds a problem, the USPTO issues an office action, and the response deadline is short: <a href="https://www.uspto.gov/trademarks/maintain/responding-office-actions">three months in most cases</a>, with one three-month extension available for a fee. Our <a href="/practice-area/key-services/trademark-office-action-responses">trademark office action response</a> service answers likelihood of confusion, descriptiveness, surname, specimen and ornamental refusals with evidence rather than opinion, satisfies the procedural requirements in the same filing, and handles reconsideration, appeals and petitions to revive an abandoned application, including applications first filed without a lawyer.</p>
 
     <h3>4. Renewal, maintenance and international registration</h3>
-    <p>A registration must be maintained with a declaration of continued use between the fifth and sixth year, then a combined declaration and renewal between the ninth and tenth year and every ten years after that. Miss the window and its grace period and the registration is gone. Our <a href="/practice-area/key-services/trademark-renewal-and-international-registration">trademark renewal and international registration</a> service dockets those deadlines, answers USPTO post-registration audits, records assignments and licenses, and extends protection abroad through the Madrid Protocol or direct national filings.</p>
+    <p>A registration must be maintained with a <a href="https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive">declaration of continued use</a> between the fifth and sixth year, then a combined declaration and renewal between the ninth and tenth year and every ten years after that (for a Madrid-based registration, the declaration still goes to the USPTO and the renewal to WIPO, each on its own date). Miss the window and its grace period and the registration is gone. Our <a href="/practice-area/key-services/trademark-renewal-and-international-registration">trademark renewal and international registration</a> service dockets those deadlines, answers USPTO post-registration audits, records assignments and licenses, and extends protection abroad through the Madrid Protocol or direct national filings.</p>
 
     <h3>5. Enforcement and TTAB proceedings</h3>
     <p>A registration is only as valuable as your willingness to defend it. Our <a href="/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">trademark enforcement and TTAB proceedings</a> service runs watch services, sends and answers cease-and-desist letters, files and defends oppositions and cancellations before the Trademark Trial and Appeal Board, uses expungement and reexamination to clear unused blocking registrations, pursues domain name and marketplace takedowns, and litigates Lanham Act claims in federal court.</p>
@@ -61,17 +61,17 @@ post:
     <ul>
       <li><strong>You are choosing a name</strong> for a company, product or line. Start with <a href="/practice-area/key-services/trademark-search-and-clearance">search and clearance</a>, before the logo, the domain and the packaging.</li>
       <li><strong>You have a name and want to protect it.</strong> File a <a href="/practice-area/key-services/trademark-and-intellectual-property-registration">USPTO application</a>, on a use basis if you are already selling or an intent-to-use basis if launch is ahead.</li>
-      <li><strong>You received a letter from the USPTO.</strong> It is an office action, not a denial, and the clock is running. See <a href="/practice-area/key-services/trademark-office-action-responses">office action responses</a>.</li>
-      <li><strong>Your registration is approaching its fifth or tenth anniversary.</strong> A maintenance filing is due. See <a href="/practice-area/key-services/trademark-renewal-and-international-registration">renewal and maintenance</a>.</li>
+      <li><strong>You received a letter from the USPTO.</strong> First make sure it is real: <a href="https://www.uspto.gov/trademarks/protect/recognizing-common-scams">official USPTO letters also appear in its online file (TSDR)</a>. An office action does not end the application, but the clock is usually running. See <a href="/practice-area/key-services/trademark-office-action-responses">office action responses</a>.</li>
+      <li><strong>Your registration is approaching its fifth or tenth anniversary.</strong> A maintenance filing is coming due. See <a href="/practice-area/key-services/trademark-renewal-and-international-registration">renewal and maintenance</a>.</li>
       <li><strong>Someone is copying your mark</strong>, or you have been accused of copying theirs. See <a href="/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">enforcement and TTAB proceedings</a>.</li>
       <li><strong>You are expanding abroad</strong>, or bringing a foreign brand into the United States. See <a href="/practice-area/key-services/trademark-renewal-and-international-registration">Madrid Protocol and international registration</a>.</li>
     </ul>
 
     <h2>Copyright, trade secrets and IP litigation</h2>
-    <p>Trademarks protect the signs that identify your business. Other rights protect what the business makes and knows. <a href="/practice-area/key-services/copyright-registration">Copyright registration</a> covers logo artwork, website content, software, photographs and marketing copy, and registration is a prerequisite to suing for infringement of a U.S. work. <a href="/practice-area/key-services/trade-secret-protection">Trade secret protection</a> covers formulas, customer lists, processes and other confidential information through agreements, access controls and, when needed, claims under the Defend Trade Secrets Act. When a dispute spans several of these rights, our <a href="/practice-area/key-services/ip-litigation-and-dispute-resolution">IP litigation and dispute resolution</a> team handles it as one matter. The full practice is described on our <a href="/practice-area/ip-law">intellectual property law</a> hub.</p>
+    <p>Trademarks protect the signs that identify your business. Other rights protect what the business makes and knows. <a href="/practice-area/key-services/copyright-registration">Copyright registration</a> covers logo artwork, website content, software, photographs and marketing copy, and the Copyright Office has to register or refuse the claim before you can sue for infringement of a U.S. work. <a href="/practice-area/key-services/trade-secret-protection">Trade secret protection</a> covers formulas, customer lists, processes and other confidential information through agreements, access controls and, when needed, claims under the Defend Trade Secrets Act. When a dispute spans several of these rights, our <a href="/practice-area/key-services/ip-litigation-and-dispute-resolution">IP litigation and dispute resolution</a> team handles it as one matter. The full practice is described on our <a href="/practice-area/ip-law">intellectual property law</a> hub.</p>
 
     <h2>For founders and Turkish businesses</h2>
-    <p>Two rules catch new brand owners by surprise. First, the applicant must be the party that controls the quality of the goods or services, usually the company rather than the founder, and an application filed in the wrong name is void. We coordinate the trademark filing with our <a href="/practice-area/key-services/business-formation-structuring">business formation and structuring</a> practice so the entity exists and owns the mark from the start. Second, since 2019 every applicant, registrant or TTAB party domiciled outside the United States must be represented by an attorney licensed in a U.S. state, and the USPTO will not register the mark until one appears. Capitol Law Partners serves as U.S. counsel for companies in Türkiye, works with their Turkish trademark agents, aligns TÜRKPATENT and USPTO filings to preserve Paris Convention priority, and handles the matter in Turkish and English through our <a href="/locations/istanbul">Istanbul office</a>.</p>
+    <p>Two rules catch new brand owners by surprise. First, the applicant must be the party that controls the quality of the goods or services, usually the company rather than the founder, and an application filed by the wrong party is void and cannot be cured by assigning it later. We coordinate the trademark filing with our <a href="/practice-area/key-services/business-formation-structuring">business formation and structuring</a> practice so the entity exists and owns the mark from the start. Second, since 2019 every applicant, registrant or TTAB party domiciled outside the United States <a href="https://www.uspto.gov/trademarks/laws/trademark-rule-requires-foreign-applicants-and-registrants-have-us">must be represented by a U.S.-licensed attorney</a>. A direct application cannot proceed to registration without one; a Madrid application needs one as soon as it draws an office action. Capitol Law Partners serves as U.S. counsel for companies in Türkiye, works with their Turkish trademark agents, aligns TÜRKPATENT and USPTO filings to preserve Paris Convention priority, and handles the matter in Turkish and English through our <a href="/locations/istanbul">Istanbul office</a>.</p>
 
     <h2>Your trademark attorney</h2>
     <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and advises brand owners on trademark clearance, registration, maintenance and enforcement alongside the firm's business and immigration practices. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French. We serve trademark clients nationwide from our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, with an office in <a href="/locations/istanbul">Istanbul</a>.</p>
@@ -79,7 +79,7 @@ post:
     <h2>Learn more about trademarks and IP</h2>
     <ul>
       <li><a href="/small-business-intellectual-property-protection-types">Small business intellectual property protection types in the U.S.</a></li>
-      <li><a href="/intellectual-property-law">Intellectual property law: trademarks, copyrights and patents explained</a></li>
+      <li><a href="/practice-area/ip-law">Intellectual property law: trademarks, copyrights, trade secrets and patents</a></li>
     </ul>
 
     <h2>Talk to a trademark attorney</h2>
@@ -89,10 +89,10 @@ faq:
     answer: >-
       No. Rights arise from using the mark in commerce, so an unregistered mark
       has common-law protection in the area where it is actually used and known.
-      A federal registration adds nationwide priority from the filing date, a
-      legal presumption that the mark is valid and yours, the right to use the ®
-      symbol, and access to U.S. Customs recordation and marketplace brand
-      registries. Most businesses that plan to grow should register.
+      A federal registration on the Principal Register adds nationwide priority
+      from the filing date, a legal presumption that the mark is valid and yours,
+      the right to use the ® symbol, and access to U.S. Customs recordation and
+      marketplace brand registries. Most businesses that plan to grow should register.
   - question: What is the difference between TM and the ® symbol?
     answer: >-
       TM, or SM for services, signals that you claim a term or logo as a
@@ -102,12 +102,12 @@ faq:
       switch and on how to mark goods, packaging and websites correctly.
   - question: How long does it take to register a trademark with the USPTO?
     answer: >-
-      A use-based application that draws no office action or opposition
-      typically registers in roughly a year, and an intent-to-use application
-      registers only after you begin use and file a Statement of Use. An office
-      action, an opposition or a suspension behind an earlier application can add
-      months. We set expectations at filing and track each deadline so the
-      application is never abandoned for lack of a response.
+      Timing depends on the USPTO's workload and on whether your application
+      draws an office action or an opposition; the USPTO publishes its current
+      average wait times on its website. An intent-to-use application registers
+      only after you begin use and file a Statement of Use. An office action, an
+      opposition or a suspension behind an earlier application can add months. We
+      set expectations at filing and track each response deadline.
   - question: Does a U.S. trademark registration protect my brand in other countries?
     answer: >-
       No. Trademark rights are territorial, and a USPTO registration protects the
@@ -128,17 +128,20 @@ faq:
     answer: >-
       A declaration of continued use is due between the fifth and sixth
       anniversary of registration, and a combined declaration and renewal is due
-      between the ninth and tenth anniversary and every ten years after that.
-      Each deadline has a six-month grace period with an additional fee; after
-      the grace period the registration is cancelled and cannot be revived. We
-      docket these dates for every client registration.
+      between the ninth and tenth anniversary and every ten years after that
+      (for a Madrid-based registration, the declaration goes to the USPTO and the
+      renewal to WIPO, each on its own date). Each deadline has a six-month grace
+      period with an additional fee; after that the registration is cancelled or
+      expires, and you would have to apply again. We docket these dates for every
+      client registration.
   - question: Can a company based in Turkey register a trademark in the United States?
     answer: >-
       Yes. A Turkish company can file directly with the USPTO or designate the
       United States through a Madrid Protocol international registration based on
-      its TÜRKPATENT mark. Either way, an applicant domiciled outside the United
-      States must be represented by an attorney licensed in a U.S. state. Capitol
-      Law Partners acts as U.S. counsel, coordinates with your Turkish agent and
+      its TÜRKPATENT mark. An applicant domiciled outside the United States must
+      be represented by a U.S.-licensed attorney: from the start for a direct
+      filing, and from the first office action for a Madrid filing. Capitol Law
+      Partners acts as U.S. counsel, coordinates with your Turkish agent and
       handles the matter in Turkish and English.
   - question: What should I do if someone is using my trademark?
     answer: >-
@@ -179,5 +182,4 @@ seo:
       - /practice-area/key-services/trademark-enforcement-and-ttab-proceedings
       - /practice-area/ip-law
       - /small-business-intellectual-property-protection-types
-      - /intellectual-property-law
 ---

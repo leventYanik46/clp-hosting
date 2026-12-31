@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-10-07T11:59:34.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Marka Kullanılabilirlik Görüşü: Neleri Kapsar?"
   description: >-
@@ -38,7 +39,7 @@ Derecelendirme hiçbir zaman bir garanti anlamına gelmez. İnternette varlığ�
 
 ## Görüşün işaret etmesi gereken tescil edilebilirlik sorunları
 
-Bir isim çakışmalardan arınmış olup yine de USPTO'da başarısız olabilir. Görüş size markanın malları doğrudan tanımlayıp tanımlamadığını, esas olarak bir soyadı olup olmadığını, mallarla ilişkilendirilen bir yerin adı olup olmadığını veya bir kısmının jenerik olup olmadığını ve bu nedenle bir hak feragati (disclaimer) gerektirip gerektirmeyeceğini söylemelidir. Ayrıca markanın, ilgili mallara veya karışıklığa bağlı olmayan bir sulandırma (dilution) iddiasına yol açacak kadar tanınmış bir markayı andırıp andırmadığını da belirtmelidir. Bu sorunlar tavsiyeyi değiştirir. Tüm çakışma aramalarından geçen tanımlayıcı bir isim yine de zayıf bir markadır ve görüş, daha güçlü bir alternatifin zahmete değip değmeyeceğini söylemelidir.
+Bir isim çakışmalardan arınmış olup yine de USPTO'da başarısız olabilir. Görüş size markanın malları doğrudan tanımlayıp tanımlamadığını, esas olarak bir soyadı olup olmadığını, mallarla ilişkilendirilen bir yerin adı olup olmadığını veya bir kısmının jenerik ya da tanımlayıcı olduğu için hak feragati (disclaimer) gerektirip gerektirmeyeceğini söylemelidir. Ayrıca markanın, ilgili mallara veya karıştırılmaya bağlı olmayan bir sulandırma (dilution) iddiasına yol açacak kadar tanınmış bir markayı andırıp andırmadığını da belirtmelidir. Bu sorunlar tavsiyeyi değiştirir. Tüm çakışma aramalarından geçen tanımlayıcı bir isim yine de zayıf bir markadır ve görüş, daha güçlü bir alternatifin zahmete değip değmeyeceğini söylemelidir.
 
 ## Risk orta düzeydeyken görüş ne tavsiye eder?
 
@@ -48,7 +49,7 @@ Görüş ücretini asıl orta risk durumunda hak eder, çünkü tavsiye bir evet
 
 Karar verin, ardından kararınızı vakit kaybetmeden uygulayın. Ön inceleme görüşü, arama tarihindeki sicilin bir anlık görüntüsüdür ve başvuruyu ne kadar geciktirirseniz yeni bir başvurunun sizinkinden önce gelme ihtimali o kadar artar. Görüş başvuruyu destekliyorsa bir sonraki adım, görüşün onayladığı kapsamla uyumlu şekilde hazırlanmış bir [USPTO marka başvurusudur](/tr/practice-area/key-services/trademark-and-intellectual-property-registration).
 
-Görüşü saklayın. Avukat-müvekkil gizliliği kapsamındaki (privileged) bir hukuki görüştür ve aynı zamanda bir delildir. İleride bir uyuşmazlık çıkar ve karşı taraf markayı kötü niyetle benimsediğinizi iddia ederse, lansmandan önce dayandığınız yazılı bir avukat görüşü somut bir cevaptır. Son olarak görüşü süresi dolan bir belge olarak görün. Yeni mallara genişlemeden, yeni bir logo benimsemeden veya markayı yurt dışına taşımadan önce yeni bir araştırma isteyin; çünkü asıl görüş bunların hiçbirini kapsamaz. Görüşün beslediği daha geniş marka hizmetleri yelpazesi [marka hukuku](/tr/practice-area/key-services/trademark-law) sayfamızda anlatılmaktadır.
+Görüşü saklayın ve başkalarıyla paylaşmayın. Avukat görüşü genellikle avukat-müvekkil gizliliği (attorney-client privilege) kapsamındadır. Örneğin Marka Yargılama ve Temyiz Kurulu (TTAB) önündeki bir uyuşmazlıkta karşı taraf, gizlilikten feragat edilmiş olmadıkça, [arama raporunu isteyebilir ancak avukatın bu rapora ilişkin görüşünü isteyemez](https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-9091f25a-6615-4d11-a390-28c396fc9966.html). Görüş size yardımcı da olabilir: İleride bir uyuşmazlık çıkar ve karşı taraf markayı kötü niyetle benimsediğinizi iddia ederse, lansmandan önce dayandığınız yazılı bir avukat görüşü savunmanızı destekleyebilir. Görüşü bu şekilde kullanmak genellikle gizlilikten feragat anlamına gelir; bu nedenle bu kararı avukatınızla birlikte verin. Son olarak görüşü süresi dolan bir belge olarak görün. Yeni mallara genişlemeden, yeni bir logo benimsemeden veya markayı yurt dışına taşımadan önce yeni bir araştırma isteyin; çünkü asıl görüş bunların hiçbirini kapsamaz. Görüşün beslediği daha geniş marka hizmetleri yelpazesi [marka hukuku](/tr/practice-area/key-services/trademark-law) sayfamızda anlatılmaktadır.
 
 Elinizde bir arama raporu varsa ve bunun markanız için ne anlama geldiğini öğrenmek istiyorsanız Capitol Law Partners ile yapacağınız bir görüşme, raporu bir karara dönüştürebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

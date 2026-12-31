@@ -54,17 +54,17 @@ post:
     <h3>Les mises en demeure</h3>
     <p>Une mise en demeure coûte peu et constitue souvent la bonne première étape face à un petit contrefacteur qui peut tout simplement cesser. Elle peut aussi se retourner contre vous en provoquant une action en jugement déclaratoire devant le tribunal choisi par le destinataire, en suscitant une contre-attaque contre votre enregistrement ou en créant un problème d’image : nous pesons donc ces risques avant tout envoi.</p>
     <h3>Les oppositions devant le TTAB</h3>
-    <p>Une fois la marque publiée à l’Official Gazette, toute personne qui estime qu’elle lui porterait préjudice peut former opposition dans un délai de 30 jours. Des prolongations peuvent porter ce délai à 180 jours à compter de la publication, les dernières exigeant un motif valable ou le consentement du déposant. L’opposant doit avoir qualité pour agir : un intérêt réel et une croyance raisonnable en un préjudice. Les motifs courants sont le risque de confusion avec une marque antérieure, le caractère simplement descriptif, la dilution d’une marque célèbre et l’absence d’intention sincère d’utiliser la marque au moment du dépôt.</p>
+    <p>Une fois la marque publiée à l’Official Gazette, toute personne qui estime qu’elle lui porterait préjudice peut former opposition dans un délai de 30 jours. Des <a href="https://www.uspto.gov/trademarks/ttab/index-estta-forms#extension">prolongations</a>, à demander avant l’expiration du délai en cours, peuvent le porter à 180 jours à compter de la publication : les 30 premiers jours sont accordés sur simple demande, les 60 suivants exigent un motif valable et les 60 derniers exigent le consentement du déposant ou des circonstances extraordinaires. L’opposant doit avoir qualité pour agir : un intérêt réel et une croyance raisonnable en un préjudice. Les motifs courants sont le risque de confusion avec une marque antérieure, le caractère simplement descriptif, la dilution d’une marque célèbre et l’absence d’intention sincère d’utiliser la marque au moment du dépôt.</p>
     <h3>Les actions en annulation</h3>
-    <p>Dans les cinq ans suivant l’enregistrement, une requête en annulation peut se fonder sur tout motif qui aurait fait obstacle à l’enregistrement. Après cinq ans, les motifs se limitent à ceux de la section 14 du Lanham Act, principalement l’abandon, le caractère générique et la fraude. Trois années consécutives de non-usage constituent une présomption d’abandon (prima facie evidence), et le Trademark Modernization Act a ajouté un motif visant les marques jamais utilisées dans le commerce.</p>
+    <p>Dans les cinq ans suivant l’enregistrement, une requête en annulation peut se fonder sur tout motif qui aurait fait obstacle à l’enregistrement. Après cinq ans au registre principal (Principal Register), les motifs se limitent à ceux de la <a href="https://www.law.cornell.edu/uscode/text/15/1064">section 14 du Lanham Act</a>, principalement l’abandon, le caractère générique, la fonctionnalité et la fraude. Trois années consécutives de non-usage constituent une présomption d’abandon (prima facie evidence), et le Trademark Modernization Act a ajouté un motif visant les marques jamais utilisées dans le commerce, invocable une fois que l’enregistrement a trois ans.</p>
     <h3>Radiation et réexamen</h3>
-    <p>Le Trademark Modernization Act de 2020 a aussi créé deux procédures ex parte. La radiation (expungement) vise une marque jamais utilisée pour tout ou partie des produits ou services enregistrés et peut être demandée entre la troisième et la dixième année suivant l’enregistrement. Le réexamen (reexamination) vise un enregistrement fondé sur l’usage dont la marque n’était pas utilisée à la date pertinente, en général la date de dépôt ou la date à laquelle l’usage a été allégué, et doit être demandé dans un délai de cinq ans. Si l’USPTO ouvre la procédure au vu des preuves d’une enquête raisonnable fournies par le requérant, le titulaire doit prouver l’usage ou perdre les produits et services contestés. Ce sont les premiers outils que nous envisageons lorsqu’un enregistrement bloquant semble inexploité.</p>
+    <p>Le Trademark Modernization Act de 2020 a aussi créé <a href="https://www.uspto.gov/trademarks/laws/2020-modernization-act">deux procédures ex parte</a>. La radiation (expungement) vise une marque jamais utilisée dans le commerce pour tout ou partie des produits ou services enregistrés et peut être demandée entre trois et dix ans après l’enregistrement. Le réexamen (reexamination) vise un enregistrement fondé sur l’usage dont la marque n’était pas utilisée à la date pertinente (la date de dépôt ou, pour une demande fondée sur l’intention d’usage (intent-to-use), la date du dépôt de la modification alléguant l’usage ou la fin du délai de dépôt de la déclaration d’usage) et doit être demandé dans les cinq ans suivant l’enregistrement. Si l’USPTO ouvre la procédure au vu des preuves d’une enquête raisonnable fournies par le requérant, le titulaire doit prouver l’usage ou perdre les produits et services contestés ; en matière de radiation, le titulaire d’un enregistrement fondé uniquement sur un enregistrement étranger ou international (Madrid) peut à la place établir un non-usage excusable (excusable nonuse). Ces procédures sont les premiers outils que nous envisageons lorsqu’un enregistrement bloquant semble inexploité.</p>
     <h3>Les lettres de protestation</h3>
-    <p>Pendant l’examen d’une demande conflictuelle, un tiers peut déposer une lettre de protestation (letter of protest) accompagnée de preuves pertinentes pour l’enregistrabilité, comme un enregistrement antérieur ou la preuve que le terme est descriptif. L’USPTO décide s’il la transmet à l’examinateur ; l’auteur de la lettre ne participe plus à la suite, mais une lettre déposée à temps peut éviter complètement une opposition.</p>
+    <p>Pendant l’examen d’une demande conflictuelle, un tiers peut déposer une lettre de protestation (letter of protest) accompagnée de preuves pertinentes pour l’enregistrabilité, comme un enregistrement antérieur ou la preuve que le terme est descriptif. L’USPTO décide s’il la transmet à l’examinateur ; l’auteur de la lettre ne participe plus à la suite, mais une lettre déposée à temps peut éviter complètement une opposition. Elle ne prolonge pas le délai d’opposition.</p>
 
     <h2>Procédure et calendrier devant le TTAB</h2>
     <ol>
-      <li><strong>Actes introductifs.</strong> L’acte d’opposition ou la requête en annulation expose les motifs ; le défendeur répond, souvent par une demande reconventionnelle contre l’enregistrement du demandeur.</li>
+      <li><strong>Actes introductifs.</strong> L’acte d’opposition ou la requête en annulation expose les motifs ; le défendeur répond au plus tard à la date fixée dans l’ordonnance d’ouverture de la Commission, <a href="https://www.govinfo.gov/content/pkg/FR-2025-09-04/html/2025-16930.htm">normalement 60 jours après cette ordonnance</a>, souvent en formant une demande reconventionnelle contre l’enregistrement du demandeur.</li>
       <li><strong>Échange de preuves (discovery).</strong> Après une conférence préparatoire et les communications initiales, les parties échangent questionnaires écrits, demandes de documents, demandes d’aveux et dépositions selon le calendrier fixé par la Commission.</li>
       <li><strong>Procès sur dossier écrit.</strong> Chaque partie produit des témoignages par déclaration ou déposition et des documents par voie de notices of reliance, puis plaide l’affaire par écrit devant une formation de juges administratifs spécialisés en marques.</li>
       <li><strong>Recours.</strong> Devant le Federal Circuit sur la base du dossier, ou par une action civile devant un tribunal fédéral de district, où de nouvelles preuves peuvent être produites.</li>
@@ -73,7 +73,7 @@ post:
 
     <h2>Noms de domaine, plateformes et frontières</h2>
     <ul>
-      <li><strong>Noms de domaine.</strong> Selon les Principes directeurs régissant le règlement uniforme des litiges relatifs aux noms de domaine (UDRP), un titulaire de marque peut obtenir le transfert ou la radiation d’un nom de domaine semblable au point de prêter à confusion avec sa marque lorsque le titulaire du nom n’a aucun intérêt légitime et a agi de mauvaise foi. Le système de suspension uniforme et rapide (Uniform Rapid Suspension) est une procédure plus rapide et plus étroite, réservée aux abus manifestes, qui suspend le nom de domaine sans le transférer ; les actions pour cybersquattage peuvent aussi être portées devant les tribunaux fédéraux.</li>
+      <li><strong>Noms de domaine.</strong> Selon les <a href="https://www.wipo.int/amc/fr/domains/guide/">Principes directeurs régissant le règlement uniforme des litiges relatifs aux noms de domaine (UDRP)</a>, un titulaire de marque peut obtenir le transfert ou la radiation d’un nom de domaine identique à sa marque, ou semblable au point de prêter à confusion avec elle, lorsque le titulaire du nom n’a aucun intérêt légitime et a enregistré et utilise ce nom de mauvaise foi. Le système de suspension uniforme et rapide (Uniform Rapid Suspension) est une procédure plus rapide et plus étroite, réservée aux abus manifestes, qui suspend le nom de domaine sans le transférer et ne couvre pas les noms en .com. Les actions pour cybersquattage peuvent aussi être portées devant les tribunaux fédéraux.</li>
       <li><strong>Places de marché et réseaux sociaux.</strong> Amazon Brand Registry, le programme VeRO d’eBay, Etsy, Meta et TikTok disposent de canaux de signalement qui exigent en général une marque enregistrée. Nous préparons les signalements et gérons les contre-notifications et les contrefacteurs récidivistes.</li>
       <li><strong>Douanes américaines (U.S. Customs and Border Protection).</strong> L’inscription d’un enregistrement fédéral auprès de la CBP permet aux agents de retenir et de saisir les importations contrefaisantes ; nous nous chargeons de l’inscription et des guides d’identification des produits.</li>
     </ul>
@@ -98,7 +98,7 @@ post:
     </ul>
 
     <h2>Pourquoi Capitol Law Partners</h2>
-    <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School et conseille les titulaires de marques sur la recherche d’antériorités, l’enregistrement et la défense des marques. La même équipe gère les <a href="/fr/practice-area/key-services/trademark-office-action-responses">réponses aux office actions</a> et les litiges, de sorte que les arguments avancés pendant l’examen ne contredisent jamais la position défendue devant la Commission. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français, et nous représentons nos clients dans tous les États-Unis depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, ainsi que depuis notre bureau d’<a href="/fr/locations/istanbul">Istanbul</a>.</p>
+    <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School et conseille les titulaires de marques sur la recherche d’antériorités, l’enregistrement et la défense des marques. La même équipe gère les <a href="/fr/practice-area/key-services/trademark-office-action-responses">réponses aux office actions</a> et les litiges, de sorte que les arguments avancés pendant l’examen sont rédigés en tenant compte de la position défendue devant la Commission. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français, et nous représentons nos clients dans tous les États-Unis depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, ainsi que depuis notre bureau d’<a href="/fr/locations/istanbul">Istanbul</a>.</p>
 
     <h2>Parlez à un avocat en défense des marques</h2>
     <p>Si vous avez repéré une marque conflictuelle, reçu une mise en demeure ou été mis en cause dans une procédure devant le TTAB, envoyez-nous les numéros d’enregistrement et ce que vous savez de l’usage de l’autre partie. <a href="/fr/schedule">Prenez rendez-vous pour une consultation</a> ou appelez le <a href="tel:+12024402272">+1 (202) 440-2272</a>.</p>
@@ -107,9 +107,10 @@ faq:
     answer: >-
       L’acte d’opposition doit être déposé dans les 30 jours suivant la
       publication de la marque à l’Official Gazette de l’USPTO. Vous pouvez
-      demander des prolongations, et la durée totale du délai d’opposition peut
-      atteindre 180 jours à compter de la publication, les dernières
-      prolongations exigeant un motif valable ou le consentement du déposant.
+      demander des prolongations avant l’expiration du délai. Les 30 premiers
+      jours sont accordés sur simple demande, les 60 suivants exigent un motif
+      valable et les 60 derniers, jusqu’à 180 jours à compter de la publication,
+      exigent le consentement du déposant ou des circonstances extraordinaires.
       Un service de surveillance des marques est le moyen pratique de repérer
       les publications à temps.
   - question: "Quelle est la différence entre une opposition et une annulation ?"
@@ -118,10 +119,10 @@ faq:
       avant la délivrance de l’enregistrement. Une annulation conteste un
       enregistrement déjà délivré. Dans les cinq ans suivant l’enregistrement,
       une annulation peut se fonder sur tout motif qui aurait fait obstacle à
-      l’enregistrement. Après cinq ans, les motifs sont limités, principalement
-      l’abandon, le caractère générique, la fraude et, depuis le Trademark
-      Modernization Act, une marque qui n’a jamais été utilisée dans le
-      commerce.
+      l’enregistrement. Après cinq ans au registre principal, les motifs sont
+      limités, principalement l’abandon, le caractère générique, la
+      fonctionnalité, la fraude et, depuis le Trademark Modernization Act, une
+      marque qui n’a jamais été utilisée dans le commerce.
   - question: "Le TTAB peut-il interdire à quelqu’un d’utiliser une marque ou accorder des dommages-intérêts ?"
     answer: >-
       Non. Le Trademark Trial and Appeal Board décide seulement si une marque
@@ -136,11 +137,12 @@ faq:
       Ce sont deux procédures ex parte devant l’USPTO créées par le Trademark
       Modernization Act. La radiation (expungement) vise un enregistrement
       dont la marque n’a jamais été utilisée dans le commerce pour tout ou
-      partie des produits enregistrés et peut être demandée entre la troisième
-      et la dixième année suivant l’enregistrement. Le réexamen
-      (reexamination) vise un enregistrement fondé sur l’usage dont la marque
-      n’était pas utilisée à la date de dépôt pertinente et doit être demandé
-      dans un délai de cinq ans. Ces procédures conviennent aux enregistrements
+      partie des produits enregistrés et peut être demandée entre trois et dix
+      ans après l’enregistrement. Le réexamen (reexamination) vise un
+      enregistrement fondé sur l’usage dont la marque n’était pas utilisée à la
+      date pertinente, qui est la date de dépôt ou, pour les demandes fondées sur
+      l’intention d’usage, une date ultérieure, et doit être demandé dans un
+      délai de cinq ans. Ces procédures conviennent aux enregistrements
       inexploités qui bloquent votre demande.
   - question: "Dois-je envoyer une mise en demeure avant d’engager une procédure ?"
     answer: >-
@@ -169,19 +171,22 @@ faq:
       point de prêter à confusion avec votre marque, si son titulaire n’a aucun
       intérêt légitime et si le nom a été enregistré et utilisé de mauvaise
       foi. Le système Uniform Rapid Suspension offre une voie plus rapide pour
-      les cas manifestes, mais il ne fait que suspendre le nom de domaine. Les
-      actions pour cybersquattage peuvent aussi être portées devant un tribunal
-      fédéral.
+      les cas manifestes, mais il ne fait que suspendre le nom de domaine et ne
+      couvre pas les noms en .com. Les actions pour cybersquattage peuvent aussi
+      être portées devant un tribunal fédéral.
   - question: "J’ai reçu un acte d’opposition contre ma demande. Que se passe-t-il ensuite ?"
     answer: >-
-      Vous devez déposer une réponse avant la date fixée dans l’ordonnance
-      d’ouverture de la Commission, faute de quoi l’opposition sera accueillie
-      par défaut et votre demande refusée. Nous examinons les motifs et la
-      qualité pour agir de l’opposant, envisageons des demandes
-      reconventionnelles contre son enregistrement, et ouvrons des discussions
-      transactionnelles lorsqu’un accord de coexistence ou une modification de
-      vos produits et services réglerait le conflit. À défaut, nous défendons
-      le dossier pendant l’échange de preuves et le procès.
+      Vous devez déposer une réponse au plus tard à la date fixée dans
+      l’ordonnance d’ouverture de la Commission, normalement 60 jours après
+      cette ordonnance. Sans réponse, la Commission peut statuer par défaut
+      contre vous et votre demande peut être refusée. Si la date est déjà
+      passée, agissez immédiatement : la Commission peut accepter une réponse
+      tardive pour motif valable. Nous examinons les motifs et la qualité pour
+      agir de l’opposant, envisageons des demandes reconventionnelles contre son
+      enregistrement, et ouvrons des discussions transactionnelles lorsqu’un
+      accord de coexistence ou une modification de vos produits et services
+      réglerait le conflit. À défaut, nous défendons le dossier pendant
+      l’échange de preuves et le procès.
 seo:
   title: "Avocat défense des marques | Oppositions devant le TTAB"
   description: >-

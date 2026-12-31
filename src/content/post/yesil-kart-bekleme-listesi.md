@@ -1,7 +1,7 @@
 ---
 title: "Green Card Bekleme Listesi: Neden Bazı Başvurular Yıllarca Sürer"
 excerpt: >-
-  Ülke başına kotaların, vize bülteninin ve geri çekilmenin green card bekleme sürelerini nasıl yıllara veya on yıllara uzattığını anlatan kapsamlı rehber.
+  Green card başvuruları çoğu zaman yıllık kotalar yüzünden uzar. Kimin sıra beklemediği, öncelik tarihi, ülke kotası, Vize Bülteni ve beklerken yapabilecekleriniz.
 category: Immigration Law
 lang: tr
 tags:
@@ -9,73 +9,100 @@ tags:
   - Green Card
 image: /images/yesil-kart-bekleme-listesi.jpg
 publishDate: 2026-10-20T09:01:05.323-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/yesil-kart-bekleme-listesi
   description: >-
-    Ülke başına kotaların, vize bülteninin ve geri çekilmenin green card bekleme sürelerini nasıl uzattığını ve neler yapabileceğinizi öğrenin.
+    Green card bekleme listesi nasıl işler? Yıllık kotalar, öncelik tarihi, Vize Bülteni, Türkiye doğumlular için Ocak 2027 tarihleri ve beklerken yapılacaklar.
   title: "Green Card Bekleme Listesi: Bazı Başvurular Yıllarca Sürer"
 seo:
   description: >-
-    Ülke başına kotaların, vize bülteninin ve geri çekilmenin green card bekleme sürelerini nasıl uzattığını ve neler yapabileceğinizi öğrenin.
+    Green card bekleme listesi nasıl işler? Yıllık kotalar, öncelik tarihi, Vize Bülteni, Türkiye doğumlular için Ocak 2027 tarihleri ve beklerken yapılacaklar.
   canonicalOverride: https://capitollawpartners.com/tr/yesil-kart-bekleme-listesi
   title: "Green Card Bekleme Listesi: Bazı Başvurular Yıllarca Sürer"
 ---
-## Green Card Süreci Neden Bu Kadar Uzun Sürüyor
+Bazı green card başvurularının yıllarca sürmesinin asıl nedeni çoğu zaman dosyanın incelenmesi değil, yıllık kotadır. Kongre birçok kategori için sınırlı sayıda göçmen vizesi ayırır; talep bu sayıyı aşınca sıra oluşur. Sıradaki yerinizi üç şey belirler: kategoriniz, öncelik tarihiniz ve doğduğunuz ülke.
 
-ABD green card sistemi, yapısal bir arz-talep sorununa sahiptir. Kongre, her kategoride kaç göçmen vizesi verilebileceğine yıllık sınırlar koyar ve birçok kategoride talep arzı çok aşar. Sonuç, bazı başvuru sahiplerini yıllarca hatta on yıllarca beklemeye zorlayan bir birikim.
+Herkes sıra beklemez. ABD vatandaşının eşi, 21 yaşından küçük bekâr çocuğu ve (vatandaş en az 21 yaşındaysa) anne babası kotaya tabi değildir. Diğer aile kategorileri ile çalışma kategorileri kotaya tabidir; bunların tamamını [göçmenlik hukuku](/tr/practice-area/immigration-law) sayfamızda bulabilirsiniz.
 
-Green card başvurusu yaptıysanız veya düşünüyorsanız, bu birikimin nasıl çalıştığını anlamak gerçekçi beklentiler oluşturmanıza ve davanız hakkında daha iyi stratejik kararlar almanıza yardımcı olacaktır.
+## Yıllık sınırlar birikimi nasıl oluşturur
 
-## Yıllık Sınırlar ve Birikimi Nasıl Oluşturur
+USCIS'e göre [aile tercih kategorileri yılda 226.000, istihdam kategorileri 140.000 vizeyle sınırlıdır](https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates). Önceki yıldan kullanılmayan vizeler bu sayıları artırabilir. Yasadaki 480.000'lik aile rakamı sizi yanıltmasın: vatandaşların kotasız yakın akrabaları bu toplamdan düşülür, geriye en az 226.000 kalır.
 
-Federal yasa, istihdam bazlı green kartları yılda yaklaşık 140.000 ve aile bazlı green kartları yaklaşık 480.000 ile sınırlar. Bu sayılar ana başvuru sahibini ve bakmakla yükümlü olduklarını (eş ve çocuklar) içerir, dolayısıyla hizmet verilen gerçek işçi veya aile dilekçe sahibi sayısı başlık rakamından düşüktür.
+Bu sayılara asıl başvuru sahibinin eşi ve çocukları da dahildir. Dört kişilik bir aile dört vize kullanır; yani her yıl kotadan yararlanabilen dosya sayısı bu rakamların epey altında kalır.
 
-Belirli bir kategoride mevcut vizelerden daha fazla kişi başvurduğunda sıra oluşur. Sıradaki yeriniz öncelik tarihinizle belirlenir: istihdam davaları için bu genellikle PERM iş sertifikasyonunun dosyalandığı tarih veya bazı kategorilerde I-140'ın dosyalandığı tarihtir. Aile davaları için I-130'un USCIS tarafından alındığı tarihtir.
+## Öncelik tarihi nedir
 
-## Ülke Başına Kotalar: Birçok Başvuru Sahibi İçin En Büyük Faktör
+Öncelik tarihi (priority date) sıraya girdiğiniz gündür:
 
-Tek bir ülke, belirli bir tercih kategorisinde verilen toplam green kartların yüzde 7'sinden fazlasını alamaz. Bu kural Hindistan (nüfusu 1,4 milyar) ve İzlanda (nüfusu 380.000) için eşit olarak uygulanır. Pratik etkisi, talebi yüksek ülkelerden gelen başvuru sahiplerinin çok daha uzun süreler beklemesidir.
+- Aile dosyalarında, Form I-130'un USCIS'e usulüne uygun olarak sunulduğu tarih.
+- PERM gerektiren iş dosyalarında, Çalışma Bakanlığı'nın iş sertifikası başvurusunu kabul ettiği tarih.
+- PERM gerektirmeyen dosyalarda (EB-1 ve EB-2 NIW gibi), dilekçenin USCIS'e usulüne uygun olarak sunulduğu tarih.
 
-EB-2 ve EB-3 istihdam kategorilerindeki Hint vatandaşları için birikim şu anda uzun yıllara uzanmaktadır. Çinli vatandaşlar da benzer ancak biraz daha kısa gecikmelerle karşılaşır. Diğer ülkelerde doğan başvuru sahipleri genellikle kategorilerinin "güncel" olduğunu görür, bu da normal işlem süresinin ötesinde bir bekleme olmadığı anlamına gelir.
+Onaylanmış bir EB-1, EB-2 veya EB-3 dilekçesinin öncelik tarihi, bu üç kategoride sonradan verilen dilekçelere genellikle taşınabilir. Sahtecilik veya onayın esaslı bir hataya dayanması gibi durumlarda bu hak kaybedilir.
 
-## Vize Bülteni Nasıl Okunur
+## Ülke kotası: vatandaşlık değil doğum yeri
 
-Dışişleri Bakanlığı Vize Bültenini aylık olarak yayınlar ve her kategori için iki tablo içerir: Nihai İşlem Tarihleri ve Başvuru Tarihleri.
+Kural olarak tek bir ülkede doğanlara, bir yılda aile tercih ve istihdam vizelerinin [toplamının en fazla yüzde 7'si verilebilir](https://www.law.cornell.edu/uscode/text/8/1152). Ülkenin nüfusu dikkate alınmaz. Bu yüzden talebin çok yüksek olduğu Hindistan, Çin, Meksika ve Filipinler doğumlular birçok kategoride daha uzun bekler.
 
-**Nihai İşlem Tarihleri**, bir vize numarasının gerçekten verilmeye hazır olduğu zamanları gösterir. Öncelik tarihiniz, kategoriniz ve ülkeniz için gösterilen tarihten önceyse, vize mevcuttur.
+Türkiye'nin ayrı bir sütunu yoktur; Türkiye doğumlular bültende genel sütuna ("All Chargeability Areas Except Those Listed") bakar. Bu, sıra beklenmediği anlamına gelmez. Eşiniz başka bir ülkede doğduysa ve birlikte göç ediyorsanız, onun doğum ülkesinin sırasını kullanabilirsiniz.
 
-**Başvuru Tarihleri**, nihai vize numarası henüz mevcut olmasa bile statü değişikliği başvurunuzu (I-485) veya konsolosluk sürecini ne zaman başlatabileceğinizi gösterir.
+## Türkiye doğumlular için Ocak 2027 başvuru tarihleri
 
-Aradaki fark önemlidir. Başvuru Tarihleri tablosunu kullanmak I-485'inizi daha erken dosyalamanızı sağlar, bu da çalışma izninizi (EAD) ve seyahat belgenizi (Advance Parole) daha çabuk almanız anlamına gelir.
+[USCIS'in Ocak 2027 tablosuna](https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-132) göre genel sütundaki başvuru tarihleri (Dates for Filing) şöyledir:
 
-## Geri Çekilme (Retrogression): Tarihlerin Geriye Gitmesi
+| Kategori | Kimler için | Öncelik tarihi şundan önce olanlar |
+|---|---|---|
+| F1 | Vatandaşın 21 yaş ve üzeri bekâr çocuğu | 1 Şubat 2021 |
+| F2A | Green card sahibinin eşi ve 21 yaşından küçük bekâr çocuğu | Güncel (tarih sınırı yok) |
+| F2B | Green card sahibinin 21 yaş ve üzeri bekâr çocuğu | 1 Eylül 2020 |
+| F3 | Vatandaşın evli çocuğu | 1 Kasım 2015 |
+| F4 | Vatandaşın kardeşi | 1 Kasım 2012 |
+| EB-1 | Olağanüstü yetenek, araştırmacı, çok uluslu yönetici | Güncel (tarih sınırı yok) |
+| EB-2 | İleri derece, istisnai yetenek, NIW | 15 Ağustos 2026 |
+| EB-3 | Nitelikli işçi ve lisans gerektiren meslekler | 1 Kasım 2024 |
+| EB-3 diğer işçiler | İki yıldan az eğitim gerektiren işler | 1 Eylül 2022 |
 
-Sistemin en sinir bozucu yönlerinden biri geri çekilmedir. Bu, Dışişleri Bakanlığı yıllık arza göre çok fazla vize numarası sunduğunu fark ettiğinde gerçekleşir. Düzeltme için kesme tarihlerini geri taşır, bazen aylar veya yıllar kadar.
+Bu tarihler her ay değişebilir ve yalnızca başvurunun ne zaman sunulabileceğini gösterir. Onay için, aşağıda anlattığımız ve çoğu zaman daha geride olan Nihai İşlem Tarihleri tablosuna bakılır. Tablodaki tarih ile bugün arasındaki fark, yeni başvuran birinin de aynı süre bekleyeceği anlamına gelmez: sıra kimi zaman hızlanır, kimi zaman durur. Kardeş dosyalarının ayrıntıları [F4 bekleme süresi](/tr/f4-kardes-vizesi-oncelik-tarihi-bekleme-suresi) yazımızda.
 
-Geçen ay başvurmaya uygunduysanız ancak bu ay tarih geriye gittiyse, artık uygun olmayabilirsiniz. I-485'ini zaten dosyalayan başvuru sahipleri için geri çekilme genellikle bekleyen başvuruyu etkilemez, ancak nihai green card, tarih tekrar güncel olana kadar verilemez.
+## Vize Bülteni nasıl okunur
 
-Geri çekilme en çok mali yıl sonunda (Eylül/Ekim) yaygındır ve istihdam kategorilerindeki Hintli ve Çinli vatandaşları orantısız şekilde etkiler.
+Dışişleri Bakanlığı Vize Bülteni'ni her ay yayımlar. Bültende iki tablo vardır:
 
-## Bekleme Süresi Hakkında Neler Yapabilirsiniz
+- **Nihai İşlem Tarihleri (Final Action Dates):** green card'ın veya göçmen vizesinin verilebileceği tarih. Öncelik tarihiniz bu tarihten önceyse vize numarası vardır.
+- **Başvuru Tarihleri (Dates for Filing):** belgelerin ve başvurunun daha erken sunulabileceği tarih.
 
-Sırayı atlamanın bir yolu yoktur, ancak yardımcı olabilecek stratejik kararlar vardır.
+ABD'den Form I-485 sunacaksanız hangi tablonun geçerli olduğuna USCIS karar verir ve bunu [her ay duyurur](https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin). Ocak 2027'de hem aile hem istihdam dosyaları için Başvuru Tarihleri tablosu geçerlidir. Başka bir ayda bu tabloya güvenerek başvurmadan önce duyuruyu kontrol edin.
 
-EB-3 kategorisindeyseniz, ileri bir dereceniz varsa işvereniniz EB-2 kategorisi için yeni bir PERM dosyalamaya istekli olabilir. EB-1 kategorisine (olağanüstü yetenek, seçkin araştırmacı veya çok uluslu yönetici) uygunsanız, bu kategori genellikle günceldir veya çok daha kısa bir birikime sahiptir.
+Erken başvurunun yararı, I-485 beklerken çalışma izni (EAD) ve seyahat izni (advance parole) isteyebilmenizdir. Advance parole her riski ortadan kaldırmaz: geçmişte 180 günden fazla yasa dışı bulunduysanız, bu belgeyle bile ülkeden çıkmak [üç veya on yıllık giriş yasağını başlatır](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Böyle bir dönem varsa yola çıkmadan önce bir avukatla görüşün.
 
-EB-2 Ulusal Çıkar Muafiyeti (NIW) kendi başvurusu yapılır ve işveren sponsorluğu veya PERM gerektirmez, ancak normal EB-2 ile aynı ülke başına sırayı paylaşır.
+## Tarihler neden geriye gider (retrogression)
 
-Beklerken göçmen olmayan statünüzü korumak kritiktir. H-1B sahipleri, onaylanmış bir I-140'ları varsa ve öncelik tarihleri güncel değilse, altı yıllık sınırın ötesinde bir yıllık veya üç yıllık artışlarla uzatma yapabilir.
+Bir kategorinin veya ülkenin yıllık payı tükenmeye yaklaştığında Dışişleri Bakanlığı tarihi geriye çeker. Bu genellikle 30 Eylül'de biten mali yılın son aylarında olur. 1 Ekim'de yeni vizeler kullanıma girer ve tarihler çoğu zaman, ama her zaman değil, eski yerine döner.
 
-Aile davaları için, dilekçe sahibinin vatandaşlığa geçişinin sizi daha hızlı bir kategoriye taşıyıp taşımayacağını kontrol edin.
+Tablodaki tarih bu ay öncelik tarihinizin gerisine düştüyse, geçen ay başvurabilecek durumda olsanız bile I-485 sunamazsınız. Başvurunuzu daha önce sunduysanız dosyanız sırf bu yüzden reddedilmez; vize yeniden kullanılabilir olana kadar bekletilir.
 
-## Genel Tablo
+## Beklerken neler yapabilirsiniz
 
-Ülke başına kotaları kaldırmak veya artırmak için yasa teklifleri Kongre'de düzenli olarak gündeme gelir ancak henüz geçmemiştir. Birikim bilinen bir yapısal sorundur ve herhangi bir önemli değişiklik yeni yasa gerektirir.
+Sırayı atlamanın bir yolu yoktur, ama daha kısa bir sıraya geçmek bazen mümkündür:
 
-Bu olana kadar, pratik yaklaşım mümkün olan en erken zamanda başvuru yaparak öncelik tarihinizi sabitlemek, geçerli statünüzü korumak ve daha hızlı bir kategori kullanılabilir hale gelirse tüm seçenekleri açık tutmaktır.
+- **EB-3'ten EB-2'ye geçiş.** Yüksek lisansınızın olması yetmez; işin kendisi ileri derece gerektirmelidir. İşveren bunun için genellikle yeni bir PERM süreci yürütür. Eski öncelik tarihiniz çoğu durumda korunur.
+- **EB-2 NIW.** Ulusal Çıkar Muafiyeti'nde (NIW) dilekçeyi kendi adınıza verebilirsiniz; işveren sponsorluğu ve PERM gerekmez. Ancak [NIW](/tr/practice-area/key-services/eb-2-niw-green-card) sizi ayrı bir sıraya sokmaz: diğer EB-2 dosyalarıyla aynı kotayı ve aynı tarihleri kullanır.
+- **EB-1.** Koşulları daha ağırdır, fakat Ocak 2027'de Türkiye doğumlular için sıra yoktur. [EB-1A ile EB-2 NIW'i karşılaştırdığımız yazı](/tr/eb-1a-ve-eb-2-niw-karsilastirmasi) farkı açıklar.
+- **Dilekçe sahibinin vatandaş olması.** Green card sahibi eşiniz vatandaş olursa F2A dosyanız kotasız yakın akraba dosyasına dönüşür. Ancak yakın akraba dosyasına çocuklar türev lehtar olarak eklenemez; her biri için ayrı bir I-130 gerekir. 21 yaşını geçmiş bekâr çocuk F2B'den F1'e geçer ve öncelik tarihini korur. F1 her zaman daha hızlı olmadığından iki tarihi karşılaştırın: çocuk, USCIS'e yazılı bildirimde bulunarak [F2B'de kalmayı seçebilir](https://www.law.cornell.edu/uscode/text/8/1154).
 
-Green card davanızın birikimde nerede durduğunu anlamak için yardım istiyorsanız, [Capitol Law Partners ile görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Dosyayı bozabilecek adımlardan da kaçının. Green card sahibi anne babasının dilekçesini bekleyen bir çocuk evlenirse [dilekçe kendiliğinden düşer](https://www.law.cornell.edu/cfr/text/8/205.1). 21 yaşına yaklaşan çocuklar için [CSPA yaş hesabını](/tr/cspa-yas-hesaplama-21-yas-siniri) erkenden yapın.
 
-*Bu makale yalnızca bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Göçmenlik yasaları ve prosedürleri sık sık değişmektedir. Durumunuza özel rehberlik için nitelikli bir göçmenlik avukatıyla görüşün.*
+Bekleyen veya onaylanmış bir I-130 ya da I-140 size ABD'de kalma hakkı vermez; geçerli statünüzü ayrıca korumanız gerekir. H-1B sahipleri için altı yıllık sınırın istisnası vardır: I-140'ı onaylanmış ama vize sırası gelmemiş olanlar en fazla üç yıllık, PERM veya I-140 başvurusu en az 365 gün önce yapılmış ve reddedilmemiş olanlar en fazla bir yıllık uzatma isteyebilir.
+
+## Yakında değişir mi?
+
+Yıllık sayıları ve yüzde 7 sınırını yasa belirler; bunları USCIS veya bir mahkeme değil, ancak Kongre değiştirebilir. Bugün yapabileceğiniz en yararlı şey, uygun olduğunuz kategoride öncelik tarihinizi bir an önce almak, statünüzü korumak ve bülteni ayda bir kontrol etmektir.
+
+Dosyanızın sıranın neresinde olduğunu ve daha kısa bir yol olup olmadığını öğrenmek istiyorsanız Capitol Law Partners ile bir görüşmede öncelik tarihinizi ve kategorinizi birlikte inceleyebiliriz. [Görüşme planlayın](/tr/schedule).
+
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 
 *Bireyler, aileler ve işletme sahipleri için net tavsiyeler.*
+
+*Bu konuda yardıma mı ihtiyacınız var? [Göçmenlik Hukuku](/tr/practice-area/immigration-law) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-13T13:31:22.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Símbolo TM o ®: cuándo usar cada uno en su marca"
   description: >-
@@ -32,21 +33,21 @@ Lo que hacen los símbolos es indicar una intención. Les dicen a los competidor
 
 El símbolo ® puede usarse una vez que la USPTO emite el certificado de registro, y solo en relación con los productos y servicios indicados en ese registro. Una solicitud pendiente no cuenta, y tampoco un aviso de aceptación (Notice of Allowance) en una [solicitud con intención de uso](/es/solicitud-de-marca-con-intencion-de-uso), porque la marca no queda registrada hasta que se acepta la Declaración de Uso y se emite el certificado. Un registro de marca estatal tampoco cuenta; el símbolo ® es un aviso federal.
 
-La Sección 29 de la Ley Lanham ofrece dos formas de dar aviso: el símbolo ®, o las palabras "Registered in U.S. Patent and Trademark Office" o la abreviatura "Reg. U.S. Pat. & Tm. Off." El aviso importa porque, sin él, usted no puede recuperar las ganancias ni los daños de un infractor a menos que demuestre que este tenía conocimiento efectivo de su registro. La orden judicial que prohíbe seguir usando la marca sigue disponible, pero el dinero no, y en un caso por ventas perdidas eso es lo que importa.
+La [Sección 29 de la Ley Lanham](https://www.law.cornell.edu/uscode/text/15/1111) ofrece dos formas de dar aviso: el símbolo ®, o las palabras "Registered in U.S. Patent and Trademark Office" o la abreviatura "Reg. U.S. Pat. & Tm. Off." El aviso importa porque, sin él, usted no puede recuperar las ganancias ni los daños de un infractor a menos que demuestre que este tenía conocimiento efectivo de su registro. La orden judicial que prohíbe seguir usando la marca sigue disponible, pero el dinero no, y en un caso por ventas perdidas eso es lo que importa.
 
 Los registros en el Registro Suplementario también pueden usar el símbolo ®. El registro en el que usted figura afecta las presunciones que obtiene, no el aviso que puede dar.
 
 ## Qué pasa si usa el ® antes de tiempo
 
-Usar el símbolo ® en una marca no registrada es indebido. En la mayoría de los casos, la consecuencia es una corrección: un abogado examinador que ve el ® en una muestra de uso de una marca no registrada puede pedir una explicación, y usted retira el símbolo. El problema se vuelve grave cuando el uso parece deliberado. Afirmar a sabiendas que una marca está registrada cuando no lo está puede considerarse una tergiversación ante el público, y las partes contrarias lo plantean en los [procedimientos de defensa de marcas y ante la TTAB](/es/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) para argumentar que usted llegó a la disputa con las manos sucias (unclean hands). Ese argumento puede costarle remedios que de otro modo habría obtenido.
+Usar el símbolo ® en una marca no registrada es indebido. En la mayoría de los casos, la consecuencia es una corrección: un abogado examinador que ve el ® en una muestra de uso de una marca no registrada le señalará que el símbolo no puede usarse antes del registro, y usted lo retira. El problema se vuelve grave cuando el uso parece deliberado. Usar a propósito el ® en una marca no registrada para engañar al público es fraude, y las partes contrarias lo plantean en los [procedimientos de defensa de marcas y ante la TTAB](/es/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) para argumentar que usted llegó a la disputa con las manos sucias (unclean hands). Ese argumento puede costarle remedios que de otro modo habría obtenido.
 
-Los titulares de marcas extranjeras caen en una trampa relacionada. Un registro en Türkiye, en la Unión Europea o en cualquier otro lugar no permite usar el símbolo ® en Estados Unidos. Si su empaque lleva el ® por un registro en su país de origen, en el mercado estadounidense debería llevar TM hasta que se emita el registro ante la USPTO.
+Los titulares de marcas extranjeras caen en una trampa relacionada. Un registro en Türkiye, en la Unión Europea o en cualquier otro lugar no es un registro estadounidense, y el ® que usted pueda usar en su país no cuenta como aviso de registro según la ley de EE. UU. La USPTO acepta el ® en la muestra de uso de un solicitante extranjero cuando refleja un registro en un país que usa ese símbolo, pero es probable que un comprador o una parte contraria en Estados Unidos lo interprete como un registro federal. Si su empaque lleva el ® por un registro en su país de origen, el TM es la opción más segura en el mercado estadounidense hasta que se emita el registro ante la USPTO.
 
 ## Dónde colocar el símbolo
 
 Ninguna regla exige el símbolo en cada aparición de la marca. La práctica habitual es un símbolo en superíndice en la esquina superior derecha de la marca, en su primer uso o en el más destacado de una página, un empaque o una pantalla, con un aviso al pie que indique que la marca es una marca registrada de su empresa. En un logotipo, el símbolo va en el borde del diseño. En una marca denominativa usada dentro de un texto, basta un solo símbolo en la primera mención.
 
-Mantenga el símbolo coherente con el registro. Si registró una marca denominativa, puede usar el ® con la palabra en cualquier estilización. Si registró solo un logotipo, el ® va con el logotipo, y la palabra sola debe llevar TM hasta que se emita un registro de la marca denominativa a través de nuestra práctica de [registro de marcas ante la USPTO](/es/practice-area/key-services/trademark-and-intellectual-property-registration).
+Mantenga el símbolo coherente con el registro. Si registró una marca denominativa en caracteres estándar, puede usar el ® con la palabra en cualquier estilización. Si registró solo un logotipo, el ® va con el logotipo, y la palabra sola debe llevar TM hasta que se emita un registro de la marca denominativa a través de nuestra práctica de [registro de marcas ante la USPTO](/es/practice-area/key-services/trademark-and-intellectual-property-registration).
 
 ## Errores que vemos en empaques y sitios web
 

@@ -47,13 +47,13 @@ post:
     <p>Nos Estados Unidos, os direitos nascem do uso, não do registro, por isso uma empresa que usa um nome parecido há anos sem nunca ter feito o pedido ainda pode bloquear o seu pedido ou processar você. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-search-and-clearance">busca de anterioridade e análise de disponibilidade</a> faz uma busca preliminar (knockout) para eliminar conflitos óbvios, depois uma busca completa nos registros federais e estaduais, em usos de direito consuetudinário (common law), nomes empresariais, domínios e perfis em redes sociais, e entrega um parecer escrito com uma classificação de risco. Verifique dois ou três nomes candidatos antes que alguém desenhe um logotipo.</p>
 
     <h3>2. Registro de marca</h3>
-    <p>Um registro no Principal Register garante prioridade em todo o território nacional a partir da data do pedido, uma presunção legal de que você é o titular de uma marca válida, o direito de usar o símbolo ®, o cadastro na Alfândega dos EUA e uma base para a defesa da marca na Justiça Federal e perante o Tribunal de Julgamento e Recursos de Marcas (TTAB). O nosso serviço de <a href="/pt/practice-area/key-services/trademark-and-intellectual-property-registration">registro de marcas</a> escolhe o titular correto, o fundamento do pedido e as classes, redige a especificação de produtos e serviços, revisa as provas de uso (specimens) e acompanha o pedido da publicação até o registro.</p>
+    <p>Um registro no Principal Register garante prioridade em todo o território nacional a partir da data do pedido, uma presunção legal de que você é o titular de uma marca válida, o direito de usar o símbolo ®, a possibilidade de cadastrar a marca na Alfândega dos EUA e uma base para a defesa da marca na Justiça Federal e perante o Tribunal de Julgamento e Recursos de Marcas (TTAB). O nosso serviço de <a href="/pt/practice-area/key-services/trademark-and-intellectual-property-registration">registro de marcas</a> escolhe o titular correto, o fundamento do pedido e as classes, redige a especificação de produtos e serviços, revisa as provas de uso (specimens) e acompanha o pedido da publicação até o registro.</p>
 
     <h3>3. Respostas a office actions</h3>
-    <p>Se o examinador encontra um problema, o USPTO emite uma office action (exigência ou recusa do examinador), e o prazo de resposta é curto e rígido. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-office-action-responses">resposta a office actions</a> rebate recusas por probabilidade de confusão, caráter descritivo, sobrenome, prova de uso e caráter meramente ornamental com provas, e não com opiniões, cumpre os requisitos formais na mesma petição e cuida de pedidos de reconsideração, recursos e petições para reativar um pedido abandonado, inclusive pedidos feitos originalmente sem advogado.</p>
+    <p>Se o examinador encontra um problema, o USPTO emite uma office action (exigência ou recusa do examinador), e o prazo de resposta é curto: <a href="https://www.uspto.gov/trademarks/maintain/responding-office-actions">três meses na maioria dos casos</a>, com uma única prorrogação de três meses mediante taxa. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-office-action-responses">resposta a office actions</a> rebate recusas por probabilidade de confusão, caráter descritivo, sobrenome, prova de uso e caráter meramente ornamental com provas, e não com opiniões, cumpre os requisitos formais na mesma petição e cuida de pedidos de reconsideração, recursos e petições para reativar um pedido abandonado, inclusive pedidos feitos originalmente sem advogado.</p>
 
     <h3>4. Renovação, manutenção e registro internacional</h3>
-    <p>Um registro precisa ser mantido com uma declaração de uso contínuo entre o quinto e o sexto ano e, depois, com uma declaração combinada com a renovação entre o nono e o décimo ano e a cada dez anos a partir daí. Se você perder o prazo e o seu período de tolerância, o registro deixa de existir. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação de marcas e registro internacional</a> controla esses prazos, responde às auditorias pós-registro do USPTO, registra cessões e licenças e estende a proteção ao exterior pelo Protocolo de Madri ou por pedidos nacionais diretos.</p>
+    <p>Um registro precisa ser mantido com uma <a href="https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive">declaração de uso contínuo</a> entre o quinto e o sexto ano e, depois, com uma declaração combinada com a renovação entre o nono e o décimo ano e a cada dez anos a partir daí (em um registro baseado no Protocolo de Madri, a declaração continua sendo apresentada ao USPTO, e a renovação, à Organização Mundial da Propriedade Intelectual (OMPI), cada uma na sua própria data). Se você perder o prazo e o seu período de tolerância, o registro deixa de existir. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação de marcas e registro internacional</a> controla esses prazos, responde às auditorias pós-registro do USPTO, registra cessões e licenças e estende a proteção ao exterior pelo Protocolo de Madri ou por pedidos nacionais diretos.</p>
 
     <h3>5. Defesa da marca e procedimentos no TTAB</h3>
     <p>Um registro só vale tanto quanto a sua disposição de defendê-lo. O nosso serviço de <a href="/pt/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">defesa de marcas e procedimentos no TTAB</a> faz o monitoramento de marcas, envia e responde notificações extrajudiciais (cease-and-desist), apresenta e defende oposições e cancelamentos perante o Trademark Trial and Appeal Board, usa os procedimentos de expungement e reexamination para eliminar registros sem uso que bloqueiam o seu pedido, busca a remoção de domínios e de anúncios em marketplaces e litiga ações baseadas no Lanham Act na Justiça Federal.</p>
@@ -62,17 +62,17 @@ post:
     <ul>
       <li><strong>Você está escolhendo um nome</strong> para uma empresa, produto ou linha. Comece pela <a href="/pt/practice-area/key-services/trademark-search-and-clearance">busca de anterioridade</a>, antes do logotipo, do domínio e da embalagem.</li>
       <li><strong>Você já tem um nome e quer protegê-lo.</strong> Faça um <a href="/pt/practice-area/key-services/trademark-and-intellectual-property-registration">pedido no USPTO</a>, com base no uso se você já vende ou com base na intenção de uso se o lançamento ainda vai acontecer.</li>
-      <li><strong>Você recebeu uma carta do USPTO.</strong> É uma office action, não uma negativa, e o prazo está correndo. Veja <a href="/pt/practice-area/key-services/trademark-office-action-responses">respostas a office actions</a>.</li>
-      <li><strong>Seu registro está chegando ao quinto ou ao décimo aniversário.</strong> Há um protocolo de manutenção a fazer. Veja <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação e manutenção</a>.</li>
+      <li><strong>Você recebeu uma carta do USPTO.</strong> Primeiro, confirme que ela é verdadeira: <a href="https://www.uspto.gov/trademarks/protect/recognizing-common-scams">as cartas oficiais do USPTO também aparecem no processo on-line (TSDR)</a>. Uma office action não encerra o pedido, mas em geral o prazo já está correndo. Veja <a href="/pt/practice-area/key-services/trademark-office-action-responses">respostas a office actions</a>.</li>
+      <li><strong>Seu registro está chegando ao quinto ou ao décimo aniversário.</strong> Em breve você precisará fazer um protocolo de manutenção. Veja <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação e manutenção</a>.</li>
       <li><strong>Alguém está copiando a sua marca</strong>, ou você foi acusado de copiar a de outra pessoa. Veja <a href="/pt/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">defesa de marcas e procedimentos no TTAB</a>.</li>
       <li><strong>Você está expandindo para o exterior</strong>, ou trazendo uma marca estrangeira para os Estados Unidos. Veja <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">Protocolo de Madri e registro internacional</a>.</li>
     </ul>
 
     <h2>Direitos autorais, segredos comerciais e litígios de PI</h2>
-    <p>As marcas protegem os sinais que identificam o seu negócio. Outros direitos protegem o que o negócio cria e sabe. O <a href="/pt/practice-area/key-services/copyright-registration">registro de direitos autorais</a> cobre a arte do logotipo, o conteúdo do site, softwares, fotografias e textos de marketing, e o registro é pré-requisito para processar por violação de uma obra americana. A <a href="/pt/practice-area/key-services/trade-secret-protection">proteção de segredos comerciais</a> cobre fórmulas, listas de clientes, processos e outras informações confidenciais por meio de contratos, controles de acesso e, quando necessário, ações com base no Defend Trade Secrets Act. Quando uma disputa envolve vários desses direitos, a nossa equipe de <a href="/pt/practice-area/key-services/ip-litigation-and-dispute-resolution">litígios e resolução de disputas de PI</a> cuida dela como um único caso. A prática completa está descrita na nossa página de <a href="/pt/practice-area/ip-law">direito de propriedade intelectual</a>.</p>
+    <p>As marcas protegem os sinais que identificam o seu negócio. Outros direitos protegem o que o negócio cria e sabe. O <a href="/pt/practice-area/key-services/copyright-registration">registro de direitos autorais</a> cobre a arte do logotipo, o conteúdo do site, softwares, fotografias e textos de marketing, e o U.S. Copyright Office precisa ter registrado ou recusado o pedido antes que você possa processar por violação de uma obra americana. A <a href="/pt/practice-area/key-services/trade-secret-protection">proteção de segredos comerciais</a> cobre fórmulas, listas de clientes, processos e outras informações confidenciais por meio de contratos, controles de acesso e, quando necessário, ações com base no Defend Trade Secrets Act. Quando uma disputa envolve vários desses direitos, a nossa equipe de <a href="/pt/practice-area/key-services/ip-litigation-and-dispute-resolution">litígios e resolução de disputas de PI</a> cuida dela como um único caso. A prática completa está descrita na nossa página de <a href="/pt/practice-area/ip-law">direito de propriedade intelectual</a>.</p>
 
     <h2>Para fundadores e empresas turcas</h2>
-    <p>Duas regras costumam surpreender novos titulares de marcas. Primeiro, o requerente deve ser quem controla a qualidade dos produtos ou serviços, geralmente a empresa e não o fundador, e um pedido feito no nome errado é nulo. Coordenamos o pedido de marca com a nossa prática de <a href="/pt/practice-area/key-services/business-formation-structuring">constituição e estruturação de empresas</a> para que a pessoa jurídica exista e seja titular da marca desde o início. Segundo, desde 2019 todo requerente, titular de registro ou parte no TTAB domiciliado fora dos Estados Unidos deve ser representado por um advogado habilitado em um estado americano, e o USPTO não registra a marca até que um advogado se apresente. A Capitol Law Partners atua como advogada nos EUA para empresas da Turquia, trabalha com os seus agentes de marcas turcos, alinha os pedidos no TÜRKPATENT e no USPTO para preservar a prioridade da Convenção de Paris e conduz o caso em turco e inglês pelo nosso <a href="/pt/locations/istanbul">escritório de Istambul</a>.</p>
+    <p>Duas regras costumam surpreender novos titulares de marcas. Primeiro, o requerente deve ser quem controla a qualidade dos produtos ou serviços, geralmente a empresa e não o fundador, e um pedido feito pela parte errada é nulo e não pode ser corrigido por uma cessão posterior. Coordenamos o pedido de marca com a nossa prática de <a href="/pt/practice-area/key-services/business-formation-structuring">constituição e estruturação de empresas</a> para que a pessoa jurídica exista e seja titular da marca desde o início. Segundo, desde 2019 todo requerente, titular de registro ou parte no TTAB domiciliado fora dos Estados Unidos <a href="https://www.uspto.gov/trademarks/laws/trademark-rule-requires-foreign-applicants-and-registrants-have-us">deve ser representado por um advogado habilitado nos EUA</a>. Um pedido direto não pode chegar ao registro sem esse advogado; um pedido pelo Protocolo de Madri passa a precisar de um assim que recebe uma office action. A Capitol Law Partners atua como advogada nos EUA para empresas da Turquia, trabalha com os seus agentes de marcas turcos, alinha os pedidos no TÜRKPATENT e no USPTO para preservar a prioridade da Convenção de Paris e conduz o caso em turco e inglês pelo nosso <a href="/pt/locations/istanbul">escritório de Istambul</a>.</p>
 
     <h2>Seu advogado de marcas</h2>
     <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e assessora titulares de marcas em busca de anterioridade, registro, manutenção e defesa, junto com as práticas empresarial e de imigração do escritório. Nossos advogados e equipe trabalham em inglês, turco, espanhol, português e francês. Atendemos clientes de marcas em todo o país a partir dos nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>, além de um escritório em <a href="/pt/locations/istanbul">Istambul</a>.</p>
@@ -84,7 +84,8 @@ faq:
     answer: >-
       Não. Os direitos nascem do uso da marca no comércio, então uma marca não
       registrada tem proteção de direito consuetudinário (common law) na região
-      em que é efetivamente usada e conhecida. Um registro federal acrescenta
+      em que é efetivamente usada e conhecida. Um registro federal no
+      Principal Register acrescenta
       prioridade em todo o país a partir da data do pedido, uma presunção legal
       de que a marca é válida e sua, o direito de usar o símbolo ® e acesso ao
       cadastro na Alfândega dos EUA e aos programas de registro de marcas dos
@@ -99,13 +100,14 @@ faq:
       corretamente produtos, embalagens e sites.
   - question: Quanto tempo leva para registrar uma marca no USPTO?
     answer: >-
-      Um pedido baseado em uso que não receba office action nem oposição
-      costuma ser registrado em cerca de um ano, e um pedido com base em
-      intenção de uso só é registrado depois que você começa a usar a marca e
-      apresenta uma declaração de uso (Statement of Use). Uma office action, uma
-      oposição ou uma suspensão por causa de um pedido anterior podem acrescentar
-      meses. Alinhamos as expectativas no protocolo e acompanhamos cada prazo
-      para que o pedido nunca seja abandonado por falta de resposta.
+      O prazo depende do volume de trabalho do USPTO e de o seu pedido receber
+      ou não uma office action ou uma oposição; o USPTO publica no seu site os
+      tempos médios de espera atuais. Um pedido com base em intenção de uso só é
+      registrado depois que você começa a usar a marca e apresenta uma
+      declaração de uso (Statement of Use). Uma office action, uma oposição ou
+      uma suspensão por causa de um pedido anterior podem acrescentar meses.
+      Alinhamos as expectativas no protocolo e acompanhamos cada prazo de
+      resposta.
   - question: O registro de marca nos EUA protege a minha marca em outros países?
     answer: >-
       Não. Os direitos de marca são territoriais, e um registro no USPTO protege
@@ -126,20 +128,23 @@ faq:
     answer: >-
       Uma declaração de uso contínuo é devida entre o quinto e o sexto
       aniversário do registro, e uma declaração combinada com a renovação é
-      devida entre o nono e o décimo aniversário e a cada dez anos a partir daí.
-      Cada prazo tem um período de tolerância de seis meses mediante taxa
-      adicional; depois desse período, o registro é cancelado e não pode ser
-      restabelecido. Controlamos essas datas para todos os registros dos nossos
+      devida entre o nono e o décimo aniversário e a cada dez anos a partir daí
+      (em um registro baseado no Protocolo de Madri, a declaração é apresentada
+      ao USPTO, e a renovação, à OMPI, cada uma na sua própria data). Cada prazo
+      tem um período de tolerância de seis meses mediante taxa adicional; depois
+      desse período, o registro é cancelado ou expira, e você teria de fazer um
+      novo pedido. Controlamos essas datas para todos os registros dos nossos
       clientes.
   - question: Uma empresa sediada na Turquia pode registrar uma marca nos Estados Unidos?
     answer: >-
       Sim. Uma empresa turca pode fazer o pedido diretamente no USPTO ou designar
       os Estados Unidos em um registro internacional pelo Protocolo de Madri com
-      base na sua marca no TÜRKPATENT. Em qualquer caso, um requerente
-      domiciliado fora dos Estados Unidos deve ser representado por um advogado
-      habilitado em um estado americano. A Capitol Law Partners atua como
-      advogada nos EUA, coordena com o seu agente turco e conduz o caso em turco
-      e inglês.
+      base na sua marca no TÜRKPATENT. Um requerente domiciliado fora dos
+      Estados Unidos deve ser representado por um advogado habilitado nos EUA:
+      desde o início, no caso de um pedido direto, e a partir da primeira office
+      action, no caso de um pedido pelo Protocolo de Madri. A Capitol Law
+      Partners atua como advogada nos EUA, coordena com o seu agente turco e
+      conduz o caso em turco e inglês.
   - question: O que devo fazer se alguém estiver usando a minha marca?
     answer: >-
       Não envie uma notificação antes de conhecer os direitos dos dois lados.

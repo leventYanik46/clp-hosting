@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-05T08:45:39.468-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Tescilsiz Marka Hakkı: ABD'de Size Ne Sağlar?"
   description: >-
@@ -38,12 +39,12 @@ ABD Patent ve Marka Ofisi'nin (USPTO) Asıl Sicili'ne (Principal Register) yapı
 - Yasal karine. Tescil belgesi; markanın geçerli olduğuna, sahibinin siz olduğunuza ve markayı listelenen mal ve hizmetlerde kullanma konusunda münhasır hakkınız bulunduğuna dair ilk bakışta delildir. Haklarınızı sıfırdan ispatlamak yerine mahkemeye bir belge sunarsınız.
 - Yalnızca tescilli bir markanın taşıyabileceği ® sembolü. Sembol kamuoyunu uyarır ve haklarınızdan başka bir yolla haberdar olmayan bir ihlalciden kâr ve tazminat talep etme imkânınızı korur. [TM sembolü ile ® sembolü arasındaki farkı](/tr/tm-ve-r-sembolu-arasindaki-fark) anlatan yazımız, her birinin ne zaman kullanılabileceğini açıklar.
 - Sicilde bir yer. USPTO inceleme uzmanları tescilli markaları sonraki başvurulara karşı engel olarak gösterir; böylece tesciliniz, uyuşmazlık size hiç ulaşmadan bir rakibin başvurusunu durdurabilir.
-- ABD Gümrükleri'ne kayıt ve çevrimiçi pazar yerlerinin marka kayıt programlarına erişim; her ikisi de bir tescil numarası gerektirir.
-- İtiraz edilemezlik (incontestability). Tescilden sonra beş yıl kesintisiz kullanımın ardından, bir rakibin ileride tescile saldırabileceği gerekçelerin birçoğunu ortadan kaldıran bir Section 15 beyanı sunabilirsiniz.
+- Yalnızca Asıl Sicil'deki markalara açık olan ABD Gümrükleri kaydına erişim ve çevrimiçi pazar yerlerinin marka kayıt programlarında daha güçlü bir konum.
+- İtiraz edilemezlik (incontestability). Tescilden sonra beş yıl kesintisiz kullanımın ardından, bir rakibin ileride tescile saldırabileceği gerekçelerin bir kısmını ortadan kaldıran bir Section 15 beyanı sunabilirsiniz.
 
 ## Tescilsiz bir marka için dava açabilir misiniz?
 
-Evet. Lanham Yasası'nın 43(a) maddesi, tescilsiz bir markanın sahibine yanıltıcı menşe gösterimi (false designation of origin) gerekçesiyle federal dava açma imkânı tanır; eyalet haksız rekabet hukuku da benzer talepler sunar. Sorun ispat yüküdür. Tescil olmadan markanızın ayırt edici olduğunu, onu ilk sizin kullandığınızı ve haklarınızın davalının faaliyet gösterdiği bölgeye ulaştığını kanıtlamanız gerekir. Tescilli marka sahibi ise davaya bu hususlar karine olarak kabul edilmiş şekilde başlar; markayı sizin başvuru tarihinizden sonra benimseyen bir davalı da iyi niyetle hareket ettiğini ileri süremez.
+Evet. Lanham Yasası'nın 43(a) maddesi, tescilsiz bir markanın sahibine yanıltıcı menşe gösterimi (false designation of origin) gerekçesiyle federal dava açma imkânı tanır; eyalet haksız rekabet hukuku da benzer talepler sunar. Sorun ispat yüküdür. Tescil olmadan markanızın ayırt edici olduğunu, onu ilk sizin kullandığınızı ve haklarınızın davalının faaliyet gösterdiği bölgeye ulaştığını kanıtlamanız gerekir. Tescilli marka sahibi ise davaya bu hususlar karine olarak kabul edilmiş şekilde başlar; markayı sizin başvuru tarihinizden sonra benimseyen bir davalı da iyi niyetle hareket ettiğini göstererek yerel bir bölgeyi elinde tutamaz.
 
 ## Tescil maliyetine ne zaman değer?
 
@@ -53,9 +54,9 @@ Tescilsiz kalmayı haklı kılan durumlar sınırlıdır: büyüme planı olmaya
 
 ## Halihazırda sahip olduğunuz hakları nasıl korursunuz?
 
-Bir markayı yıllardır tescil ettirmeden kullanıyorsanız henüz bir şey kaybetmiş değilsiniz. İlk kullanım tarihlerinizi belgeleyin ve delilleri saklayın: tarihli fotoğraflar, faturalar, reklamlar ve web sayfası kayıtları. Hak iddianızı göstermek için TM sembolünü kullanın. Ardından mevcut önceliğinizi ülke çapında bir kayda dönüştüren, kullanıma dayalı bir başvuruyu [USPTO marka tescili](/tr/practice-area/key-services/trademark-and-intellectual-property-registration) hizmetimiz aracılığıyla yapın.
+Bir markayı yıllardır tescil ettirmeden kullanıyorsanız henüz bir şey kaybetmemiş olabilirsiniz. İlk kullanım tarihlerinizi belgeleyin ve delilleri saklayın: tarihli fotoğraflar, faturalar, reklamlar ve web sayfası kayıtları. Hak iddianızı göstermek için TM sembolünü kullanın. Ardından [USPTO marka tescili](/tr/practice-area/key-services/trademark-and-intellectual-property-registration) hizmetimiz aracılığıyla kullanıma dayalı bir başvuru yapın. Marka tescil edildiğinde bu başvuru, zaten sahip olduğunuz yerel haklara başvuru tarihinden itibaren ülke çapında öncelik ekler.
 
-Uzun süredir kullananlar için bir not daha. Siz kullanmaya başladıktan sonra başka biri aynı markayı tescil ettirdiyse, önceki kullanımınız o tescilin iptali için bir dilekçeyi destekleyebilir; ancak bu dilekçe için en açık gerekçe, yalnızca o tescilin tarihinden itibaren beş yıl içinde ileri sürülebilir. Beklemek seçeneklerinizi daraltır.
+Uzun süredir kullananlar için bir not daha. Siz kullanmaya başladıktan sonra başka biri aynı markayı tescil ettirdiyse, önceki kullanımınız o tescilin iptali için bir dilekçeyi destekleyebilir; ancak bu dilekçe için en açık gerekçe, yalnızca o tescilin tarihinden itibaren [beş yıl içinde](https://www.law.cornell.edu/uscode/text/15/1064) ileri sürülebilir. Beklemek seçeneklerinizi daraltır.
 
 Halihazırda kullandığınız bir markayı tescil ettirip ettirmemeyi değerlendiriyorsanız Capitol Law Partners ile yapacağınız bir görüşme, durumunuza uygun yolu belirlemenize yardımcı olabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

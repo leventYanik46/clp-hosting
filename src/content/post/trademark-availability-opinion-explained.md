@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-10-07T11:59:34.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Trademark Availability Opinion: What It Covers"
   description: >-
@@ -38,7 +39,7 @@ What the rating never means is a guarantee. An unregistered user with no web pre
 
 ## Registrability issues the opinion should flag
 
-A name can be free of conflicts and still fail at the USPTO. The opinion should tell you if the mark immediately describes the goods, if it is primarily a surname, if it names a place associated with the goods, or if part of it is generic and will need a disclaimer. It should also note whether the mark echoes a famous brand closely enough to raise a dilution claim, which does not depend on related goods or on confusion. These issues change the recommendation. A descriptive name that clears every conflict search is still a weak brand, and the opinion should say whether a stronger alternative is worth the trouble.
+A name can be free of conflicts and still fail at the USPTO. The opinion should tell you if the mark immediately describes the goods, if it is primarily a surname, if it names a place associated with the goods, or if part of it is generic or descriptive and may have to be disclaimed. It should also note whether the mark echoes a famous brand closely enough to raise a dilution claim, which does not depend on related goods or on confusion. These issues change the recommendation. A descriptive name that clears every conflict search is still a weak brand, and the opinion should say whether a stronger alternative is worth the trouble.
 
 ## What the opinion recommends when risk is moderate
 
@@ -48,7 +49,7 @@ Moderate risk is where the opinion earns its fee, because the recommendation is 
 
 Decide, then act on the decision promptly. A clearance opinion is a snapshot of the register on the search date, and the longer you wait to file, the more likely a new application lands ahead of yours. If the opinion supports filing, the next step is a [USPTO trademark application](/practice-area/key-services/trademark-and-intellectual-property-registration) drafted to match the scope the opinion cleared.
 
-Keep the opinion. It is privileged advice, and it is also evidence. If a dispute arises later and the other side claims you adopted the mark in bad faith, a written opinion from counsel that you relied on before launch is a concrete answer. Finally, treat the opinion as expiring. Order a fresh search before you expand into new goods, adopt a new logo or extend the brand abroad, since the original opinion covers none of those. The broader set of trademark services the opinion feeds into is described on our [trademark law](/practice-area/key-services/trademark-law) page.
+Keep the opinion, and do not pass it around. A lawyer's opinion is generally privileged. In a case before the Trademark Trial and Appeal Board, for example, the other side [can ask for the search report but not for the attorney's opinion of it](https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-9091f25a-6615-4d11-a390-28c396fc9966.html), unless the privilege has been waived. The opinion can also help you: if a dispute arises later and the other side claims you adopted the mark in bad faith, a written opinion from counsel that you relied on before launch can support your answer. Using it that way usually gives up the privilege, so make that choice with your lawyer. Finally, treat the opinion as expiring. Order a fresh search before you expand into new goods, adopt a new logo or extend the brand abroad, since the original opinion covers none of those. The broader set of trademark services the opinion feeds into is described on our [trademark law](/practice-area/key-services/trademark-law) page.
 
 If you have a search report and want to know what it means for your mark, a consultation with Capitol Law Partners can turn it into a decision. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

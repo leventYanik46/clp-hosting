@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Marka Araştırması ve Ön İnceleme Avukatı | Kullanılabilirlik Görüşü"
+  title: "Marka Araştırması Avukatı | Kullanılabilirlik Görüşü"
   description: >-
     Marka araştırması ve ön inceleme avukatları: kapsamlı araştırma ve yazılı
     kullanılabilirlik görüşü. Washington DC, Virginia ve New York ofisleri.
@@ -36,7 +36,7 @@ post:
   title: "Marka Araştırması ve Ön İnceleme Avukatı: Kullanılabilirlik Görüşleri"
   image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
   content: |
-    <p><strong>Marka ön inceleme araştırması, ambalaj bastırmadan, alan adı satın almadan veya ABD Patent ve Marka Ofisi'ne (USPTO) başvurmadan önce seçtiğiniz ismi kullanma hakkınız olup olmadığını size söyler.</strong> Capitol Law Partners ön tarama ve kapsamlı araştırmalar yürütür, sonuçları USPTO'nun ve mahkemelerin uyguladığı standarda göre analiz eder ve üzerine karar verebileceğiniz yazılı bir görüş sunar. Girişimciler, marka sahipleri ve ABD pazarına giren Türk şirketleri için marka ön incelemesi yapıyoruz.</p>
+    <p><strong>Marka ön inceleme araştırması, ambalaj bastırmadan, alan adı satın almadan veya ABD Patent ve Marka Ofisi'ne (USPTO) başvurmadan önce seçtiğiniz ismi kullanmanın ne kadar güvenli olduğunu size gösterir.</strong> Capitol Law Partners ön tarama ve kapsamlı araştırmalar yürütür, sonuçları USPTO'nun ve mahkemelerin uyguladığı standarda göre analiz eder ve üzerine karar verebileceğiniz yazılı bir görüş sunar. Girişimciler, marka sahipleri ve ABD pazarına giren Türk şirketleri için marka ön incelemesi yapıyoruz.</p>
 
     <h2>Marka ön inceleme avukatı sizin için ne yapar?</h2>
     <p>Bir araştırma raporu kayıtların listesidir; ön inceleme ise bu kayıtların markanız için ne anlama geldiğine dair hukuki değerlendirmedir. Biz:</p>
@@ -48,34 +48,34 @@ post:
     </ul>
 
     <h2>Ön inceleme neden markalaşma, başvuru veya lansmandan önce gelir?</h2>
-    <p>USPTO başvurudan önce kullanılabilirliği kontrol etmez ve inceleme uzmanı önceki bir markayı gerekçe gösterdiğinde harçlar iade edilmez. Daha da önemlisi, ABD'de marka hakları tescilden değil kullanımdan doğar; bu nedenle yıllardır benzer bir ismi tescil ettirmeden kullanan bir işletme bile başvurunuzu boşa çıkarabilir ve ihlal davası açabilir. Bağlanmadan önce yapılan ön inceleme; bir <a href="/tr/practice-area/key-services/trademark-office-action-responses">ofis eylemi yanıtıyla</a> karşılanması gereken bir reddi, bir itirazı, bir ihtarnameyi ve müşteriler sizi tanıdıktan sonra marka değişikliğini önler.</p>
+    <p>USPTO başvurudan önce kullanılabilirliği kontrol etmez ve inceleme uzmanı önceki bir markayı gerekçe gösterdiğinde <a href="https://www.uspto.gov/trademarks/search/federal-trademark-searching">harçlar iade edilmez</a>. Daha da önemlisi, ABD'de marka hakları tescilden değil kullanımdan doğar; bu nedenle yıllardır benzer bir ismi tescil ettirmeden kullanan bir işletme bile başvurunuzu boşa çıkarabilir ve ihlal davası açabilir. Bağlanmadan önce yapılan ön inceleme; bir <a href="/tr/practice-area/key-services/trademark-office-action-responses">ofis eylemi yanıtıyla</a> karşılanması gereken bir ret, bir itiraz, bir ihtarname ve müşteriler sizi tanıdıktan sonra marka değişikliği riskini azaltır.</p>
 
     <h2>Ön tarama ve kapsamlı araştırma</h2>
     <h3>Ön tarama (knockout search)</h3>
     <p>Ön tarama, bekleyen başvurular dahil olmak üzere ilgili mal ve hizmetlerdeki aynı ve çok benzer markalar için USPTO veri tabanını inceler. Hızlıdır, aday isimleri daraltmak için yararlıdır, ancak nihai karar için dayanak değildir.</p>
     <h3>Kapsamlı araştırma</h3>
-    <p>Kapsamlı araştırma, tescilsiz hakların saklandığı kaynaklara ulaşır:</p>
+    <p><a href="https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks">Kapsamlı araştırma</a>, tescilsiz hakların saklandığı kaynaklara ulaşır:</p>
     <ul>
       <li>Fonetik karşılıklar, farklı yazımlar, çeviriler ve şekil markaları dahil federal tesciller ve başvurular.</li>
       <li>Eyalet marka tescilleri.</li>
       <li>İşletme rehberlerinde, sektör yayınlarında, basında ve ürün listelerinde tescilsiz (common-law) kullanımlar.</li>
-      <li>Eyalet Secretary of State kayıtlarındaki şirket unvanları.</li>
+      <li>Eyalet makamlarının, çoğu zaman Secretary of State ofisinin, kayıtlarındaki şirket unvanları.</li>
       <li>Alan adları ve sosyal medya hesapları.</li>
     </ul>
     <p>Raporun tamamını okuruz; sorun çıkaran marka çoğu zaman tescili olmayan ama gerçek müşterileri olan küçük bir şirkettir.</p>
 
     <h2>Hukuki standart: karıştırılma ihtimali</h2>
-    <p>Lanham Yasası'nın 2(d) maddesi, önceki bir markaya karıştırılmaya yol açabilecek ölçüde benzeyen bir markanın tescilini yasaklar. USPTO ve Marka Yargılama ve Temyiz Kurulu (TTAB) <em>In re E. I. du Pont de Nemours &amp; Co.</em> kararındaki faktörleri uygular; mahkemeler de çok benzer testler kullanır. Bir ön inceleme sorusunu genellikle belirleyen faktörler şunlardır:</p>
+    <p>Lanham Yasası'nın 2(d) maddesi, önceki bir markaya <a href="https://www.uspto.gov/trademarks/search/likelihood-confusion">karıştırılma ihtimali doğuracak</a> ölçüde benzeyen bir markanın tescilini yasaklar. USPTO ve Marka Yargılama ve Temyiz Kurulu (TTAB) <em>In re E. I. du Pont de Nemours &amp; Co.</em> kararındaki faktörleri uygular; mahkemeler de çok benzer testler kullanır. Bir ön inceleme sorusunu genellikle belirleyen faktörler şunlardır:</p>
     <ul>
       <li><strong>Markaların benzerliği:</strong> görünüş, ses, anlam ve genel ticari izlenim. Markaların aynı olması gerekmez; ortak bir baskın kelime çoğu zaman yeterlidir.</li>
       <li><strong>Mal ve hizmetlerin ilişkisi.</strong> Rekabet etmeleri gerekmez; tüketicilerin bunların aynı kaynaktan geldiğini düşünmesi yeterlidir.</li>
       <li><strong>Ticaret kanalları</strong> ve alıcı grupları.</li>
       <li><strong>Tüketicinin bilinç düzeyi</strong> ve satın alırken gösterilen özen. Ucuz, anlık alımlar riski artırır.</li>
       <li><strong>Önceki markanın gücü.</strong> Tanınmış veya türetilmiş (uydurma) bir marka geniş koruma görür; tanımlayıcı veya kalabalık bir alandaki marka daha az koruma görür.</li>
-      <li><strong>Halihazırda kullanılan benzer markaların sayısı</strong>; bu, tüketicilerin bunları birbirinden ayırt ettiğini gösterebilir.</li>
+      <li><strong>Benzer mal veya hizmetlerde halihazırda kullanılan benzer markaların sayısı</strong>; bu, tüketicilerin bunları birbirinden ayırt ettiğini gösterebilir.</li>
     </ul>
     <h3>Tanımlayıcılık ve diğer tescil edilebilirlik sorunları</h3>
-    <p>Ön inceleme, markanın hiç tescil edilip edilemeyeceğini de sorar. 2(e) maddesi, salt tanımlayıcı, yanıltıcı biçimde yanlış tanımlayıcı, öncelikle coğrafi olarak tanımlayıcı veya öncelikle salt bir soyadı olan markaları reddeder. Yalnızca kimse tescil ettiremediği için boşta olan bir isim iyi bir sonuç değildir ve bunu açıkça söyleriz.</p>
+    <p>Ön inceleme, markanın hiç tescil edilip edilemeyeceğini de sorar. 2(e) maddesi, salt tanımlayıcı, yanıltıcı biçimde yanlış tanımlayıcı, öncelikle coğrafi olarak tanımlayıcı veya öncelikle salt bir soyadı olan markaların, <a href="https://www.law.cornell.edu/uscode/text/15/1052">kullanım yoluyla ayırt edicilik kazanmadıkça</a> Asıl Sicil'e (Principal Register) tescil edilmesini engeller. Yalnızca kimse tescil ettiremediği için boşta olan bir isim iyi bir sonuç değildir ve bunu açıkça söyleriz.</p>
     <h3>Tanınmış markaların sulandırılması</h3>
     <p>Tanınmış marka sahipleri, karıştırılma veya ilişkili mallar olmasa bile markalarını bulanıklaştıran veya itibarını zedeleyen kullanımları durdurabilir. Aday bir isim herkesin bildiği bir markayı çağrıştırıyorsa bu riski ayrıca belirtiriz.</p>
 
@@ -83,22 +83,22 @@ post:
     <p>Görüşümüz önemli markaları belirler, her birinin neden çakışma oluşturduğunu veya oluşturmadığını açıklar, tescil edilebilirliği değerlendirir ve bir risk derecesi verir. Düşük risk, bir inceleme uzmanının veya rakibin gerekçe göstermesi muhtemel bir marka bulmadığımız anlamına gelir. Orta risk; malları daraltarak, markayı düzenleyerek veya önceki sahiple müzakere ederek yönetilebilecek tartışmalı çakışmalar demektir. Yüksek risk ise bir ret, itiraz veya uyuşmazlık beklediğimiz ve farklı bir marka önerdiğimiz anlamına gelir. Hiçbir araştırma tescilsiz her kullanımı bulamaz; bu nedenle görüş riski ortadan kaldırmaz, azaltır.</p>
 
     <h2>Birlikte var olma ve muvafakat sözleşmeleri</h2>
-    <p>Tek engel farklı bir pazarda kullanılan bir marka olduğunda, önceki sahip iki markanın birlikte var olabileceğini kabul edebilir. Karıştırılmanın neden muhtemel olmadığını ve tarafların bundan nasıl kaçınacağını açıkça ortaya koyan bir muvafakat sözleşmesi USPTO nezdinde önemli ağırlık taşır; yalın bir muvafakat beyanı ise çok az ağırlık taşır. Bu sözleşmeleri hazırlar ve müzakere ederiz; birlikte var olmanın yalnızca bir kavgayı ertelediği durumlarda da sizi uyarırız.</p>
+    <p>Tek engel farklı bir pazarda kullanılan bir marka olduğunda, önceki sahip iki markanın birlikte var olabileceğini kabul edebilir. Karıştırılmanın neden muhtemel olmadığını ve tarafların bundan nasıl kaçınacağını açıkça ortaya koyan bir muvafakat sözleşmesi <a href="https://tmep.uspto.gov/RDMS/TMEP/print?version=current&href=TMEP-1200d1e6229.html">USPTO nezdinde önemli ağırlık taşır</a>; yalın bir muvafakat beyanı ise çok az ağırlık taşır. Bu sözleşmeleri hazırlar ve müzakere ederiz; birlikte var olmanın yalnızca bir kavgayı ertelediği durumlarda da sizi uyarırız.</p>
 
     <h2>Lansmandan önce veya sonra marka değişikliği</h2>
     <p>Lansmandan önce bir ismi değiştirmek birkaç saatlik tasarım işine mal olur. Lansmandan sonra ise ambalaja, tabelalara, alan adlarına, reklama ve itibara mal olur; ayrıca bir çakışmayı öğrendikten sonra markayı kullanmaya devam etmek, ihlal davasında kötü niyet delili olarak değerlendirilebilir. Henüz kimse bir isme bağlanmadan, başlangıçta iki ya da üç aday ismi araştırın.</p>
 
     <h2>Uluslararası ön inceleme</h2>
-    <p>Marka hakları ülkeseldir; bu nedenle yurt dışında satış yapmayı planlıyorsanız ön inceleme o pazarları da kapsamalıdır. Türk şirketleri için bu, USPTO'nun yanı sıra Türk Patent ve Marka Kurumu (TÜRKPATENT) sicilinin de kontrol edilmesi demektir. Madrid Protokolü başvurusu sağlam bir ana başvuruya dayanır; bu nedenle ana ülkedeki bir çakışma uluslararası korumayı zayıflatabilir. <a href="/tr/practice-area/key-services/trademark-renewal-and-international-registration">Marka yenileme ve uluslararası tescil</a> sayfasına bakın.</p>
+    <p>Marka hakları ülkeseldir; bu nedenle yurt dışında satış veya üretim yapmayı planlıyorsanız ön inceleme o ülkeleri de kapsamalıdır. Türk şirketleri için bu, USPTO'nun yanı sıra Türk Patent ve Marka Kurumu (TÜRKPATENT) sicilinin de kontrol edilmesi demektir. Madrid Protokolü başvurusu sağlam bir ana başvuruya veya tescile dayanır; bu nedenle ana ülkedeki bir çakışma uluslararası korumayı zayıflatabilir. <a href="/tr/practice-area/key-services/trademark-renewal-and-international-registration">Marka yenileme ve uluslararası tescil</a> sayfasına bakın.</p>
 
     <h2>Benimsendikten sonra izleme</h2>
-    <p>Ön inceleme bir anlık görüntüdür. Markayı benimsedikten sonra, yayın döneminde çakışan başvurulara itiraz edebilmeniz için yeni USPTO başvurularını, ihlal edenler için de pazar yerlerini ve alan adlarını izleyebiliriz. Erken bir itiraz, bir rakip itibar kazandıktan sonra yapılacak <a href="/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">hak arama sürecinden</a> çok daha ucuzdur.</p>
+    <p>Ön inceleme bir anlık görüntüdür. Markayı benimsedikten sonra, yayın döneminde çakışan başvurulara itiraz edebilmeniz için yeni USPTO başvurularını, ihlal edenler için de pazar yerlerini ve alan adlarını izleyebiliriz. Erken bir itiraz, bir rakip itibar kazandıktan sonra yapılacak <a href="/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">hak arama sürecinden</a> genellikle çok daha ucuzdur.</p>
 
     <h2>Sık gördüğümüz sorunlar</h2>
     <ul>
       <li>Ücretsiz birebir eşleşme aramasına güvenip fonetik karşılıkları, çoğul halleri ve şekil markalarını gözden kaçırmak.</li>
       <li>Sona ermiş bir tescili, sahibi markayı hâlâ kullanıyor olabilecekken markanın boşta olduğunun kanıtı saymak.</li>
-      <li>Kolayca temiz çıkan ancak tescil ettirilemeyen veya korunamayan tanımlayıcı bir isim seçmek.</li>
+      <li>Kolayca temiz çıkan ancak tescil ettirilmesi ve korunması zor olan tanımlayıcı bir isim seçmek.</li>
       <li>İsmi araştırıp logoyu veya sloganı araştırmamak ya da isim temiz çıkmadan şirketi kurmak; <a href="/tr/practice-area/key-services/business-formation-structuring">şirket kuruluşu</a> ekibimiz ikisini birlikte koordine eder.</li>
     </ul>
 
@@ -119,10 +119,10 @@ faq:
       araştırmayı öneririz.
   - question: USPTO veri tabanında kendim arama yapamaz mıyım?
     answer: >-
-      Yapabilirsiniz ve bu mantıklı bir ilk adımdır. Sınırı, gözden
-      kaçıracaklarınızdır: fonetik karşılıklar, yazım hataları, çeviriler,
-      şekil unsurlu markalar ve aynı ismi tescilsiz olarak kullanan tüm
-      işletmeler. USPTO'nun arama aracı, bir inceleme uzmanının ilişkili
+      Yapabilirsiniz ve bu mantıklı bir ilk adımdır. Sınırı, büyük olasılıkla
+      gözden kaçıracaklarınızdır: fonetik karşılıklar, yazım hataları,
+      çeviriler, şekil unsurlu markalar ve aynı ismi tescilsiz olarak kullanan
+      tüm işletmeler. USPTO'nun arama aracı, bir inceleme uzmanının ilişkili
       mallardaki benzer bir markayı nasıl değerlendireceğini de söylemez. Temiz
       çıkan bir kişisel arama cesaret vericidir, ancak ön inceleme değildir.
   - question: Marka araştırmasında karıştırılma ihtimali ne anlama gelir?
@@ -140,9 +140,9 @@ faq:
       profesyonel bir risk değerlendirmesidir. Tescilsiz kullanımlar
       keşfedilmeden kalabilir, araştırmanın ertesi günü başvurular yapılabilir
       ve inceleme uzmanları takdir yetkisi kullanır. Görüşün yaptığı,
-      bulunabilecek çakışmaları belirlemek, bunların nasıl değerlendirileceğini
-      açıklamak ve bir retten sonra değil, gözleriniz açık karar vermenizi
-      sağlamaktır.
+      bulunabilecek çakışmaları belirlemek, bunların muhtemelen nasıl
+      değerlendirileceğini açıklamak ve bir retten sonra değil, gözleriniz açık
+      karar vermenizi sağlamaktır.
   - question: Araştırma benzer bir marka bulursa ne olur?
     answer: >-
       Markaların ne kadar benzer ve malların ne kadar ilişkili olduğuna bağlıdır.
@@ -155,19 +155,21 @@ faq:
   - question: Şirketimi kurmadan veya alan adını almadan önce araştırma yapmalı mıyım?
     answer: >-
       Evet. Şirket unvanı, alan adı ve marka, hiçbirine ödeme yapmadan önce
-      birlikte araştırılmalıdır. Eyaletler marka çakışmalarını kontrol etmeden
-      şirket unvanı tescil eder, alan adı kayıt kuruluşları ise hiçbir şeyi
-      kontrol etmez. Önce araştırmak, markanın sahibi olacak şirketi kurmanızı,
-      uyumlu alan adlarını ve hesapları güvenceye almanızı ve başvuruyu en
-      baştan doğru isimle yapmanızı sağlar.
+      birlikte araştırılmalıdır. Eyaletler genellikle marka çakışmalarını
+      kontrol etmeden şirket unvanı tescil eder, alan adı kayıt kuruluşları ise
+      yalnızca alan adının boşta olup olmadığına bakar. Önce araştırmak,
+      markanın sahibi olacak şirketi kurmanızı, uyumlu alan adlarını ve
+      hesapları güvenceye almanızı ve başvuruyu en baştan doğru isimle yapmanızı
+      sağlar.
   - question: Markayı ABD dışında da araştırmam gerekir mi?
     answer: >-
-      Yalnızca orada satış yapmayı planlıyorsanız; ancak planlıyorsanız erken
-      araştırın. Marka hakları ülkeseldir; ABD'de boşta olan bir marka Avrupa
-      Birliği'nde veya Türkiye'de alınmış olabilir. ABD'ye açılan Türk
-      şirketleri için her iki sicili de araştırırız; böylece Madrid Protokolü
-      başvurusunu destekleyecek ana başvuru sağlam olur ve ABD başvurusu
-      önceki bir markayla çakışmaz.
+      Yalnızca orada satış veya üretim yapmayı planlıyorsanız; ancak
+      planlıyorsanız erken araştırın. Marka hakları ülkeseldir; ABD'de boşta
+      olan bir marka Avrupa Birliği'nde veya Türkiye'de alınmış olabilir. ABD'ye
+      açılan Türk şirketleri için her iki sicili de araştırırız; böylece Madrid
+      Protokolü başvurusunu destekleyecek ana başvurunun sağlam olup olmadığını
+      ve ABD başvurusunun önceki bir markayla çakışıp çakışmadığını kontrol
+      ederiz.
   - question: Marka ön inceleme araştırması ne kadar sürer?
     answer: >-
       Ön tarama genellikle birkaç iş günü içinde tamamlanabilir. Kapsamlı

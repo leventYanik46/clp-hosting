@@ -12,40 +12,41 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-14T12:50:10.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Examen final au fond EB-1A : la seconde étape Kazarian"
   description: >-
-    C'est à l'examen final au fond EB-1A qu'échouent la plupart des pétitions : ce que l'USCIS apprécie après les trois critères et comment bâtir un dossier solide.
+    Une pétition EB-1A peut remplir trois critères et être refusée. Ce que l'USCIS apprécie à l'examen final au fond et comment bâtir un dossier solide.
 seo:
   title: "Examen final au fond EB-1A : la seconde étape Kazarian"
   description: >-
-    C'est à l'examen final au fond EB-1A qu'échouent la plupart des pétitions : ce que l'USCIS apprécie après les trois critères et comment bâtir un dossier solide.
+    Une pétition EB-1A peut remplir trois critères et être refusée. Ce que l'USCIS apprécie à l'examen final au fond et comment bâtir un dossier solide.
 ---
-La plupart des pétitions EB-1A refusées ne l'ont pas été parce que les critères n'étaient pas remplis. Elles ont été refusées lors de l'examen final au fond (final merits determination), la seconde étape de l'analyse que l'USCIS applique depuis l'arrêt Kazarian v. USCIS : l'agent y met de côté la liste des critères et se demande si l'ensemble du dossier démontre une reconnaissance nationale ou internationale durable et une place parmi le petit pourcentage situé au sommet du domaine. Les pétitionnaires qui se préparent à la première étape mais pas à la seconde sont ceux qui reçoivent une décision reconnaissant trois critères et refusant tout de même le dossier. Notre page consacrée à la [green card EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card) décrit les dix critères ; cet article porte sur ce qui se passe une fois que vous les remplissez.
+Une pétition EB-1A peut remplir trois des critères et être tout de même refusée. Cela se produit lors de l'examen final au fond (final merits determination), la seconde étape de l'analyse que l'USCIS applique depuis l'arrêt Kazarian v. USCIS : l'agent y met de côté la liste des critères et se demande si l'ensemble du dossier démontre une reconnaissance nationale ou internationale durable et une place parmi le petit pourcentage situé au sommet absolu du domaine. Les pétitionnaires qui se préparent à la première étape mais pas à la seconde risquent de recevoir une décision qui reconnaît trois critères et refuse tout de même le dossier. Notre page consacrée à la [green card EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card) décrit les dix critères ; cet article porte sur ce qui se passe une fois que vous les remplissez.
 
 ## D'où vient l'examen final au fond
 
-Le 8 CFR 204.5(h)(3) énumère dix critères et prévoit que le pétitionnaire doit en remplir au moins trois. Pendant des années, les agents en ont déduit que chaque élément de preuve devait démontrer à lui seul une capacité extraordinaire, ce qui rendait les critères presque impossibles à satisfaire. Dans l'arrêt Kazarian v. USCIS, la cour d'appel fédérale du neuvième circuit (Ninth Circuit) a rejeté cette approche et séparé deux questions : d'abord, les preuves remplissent-elles les termes mêmes de chaque critère ; ensuite, le pétitionnaire a-t-il démontré une capacité extraordinaire au sens où la loi et la réglementation la définissent ? L'USCIS a repris ce cadre en deux étapes dans ses orientations (policy guidance) et l'applique dans chaque dossier EB-1A, ainsi que dans les dossiers EB-1B.
+Le [8 CFR 204.5(h)(3)](https://www.law.cornell.edu/cfr/text/8/204.5) énumère dix critères et demande des preuves pour au moins trois d'entre eux, sauf si le pétitionnaire détient un prix majeur reconnu internationalement. Dans l'affaire Kazarian v. USCIS (2010), l'administration avait exigé la preuve de la réaction d'autres chercheurs à un article avant même de le prendre en compte. La cour d'appel fédérale du neuvième circuit (Ninth Circuit) a jugé que l'administration ne peut pas ajouter ses propres exigences aux critères, et elle a séparé deux questions : d'abord, les preuves remplissent-elles les termes mêmes de chaque critère ; ensuite, le pétitionnaire a-t-il démontré une capacité extraordinaire au sens où la loi et la réglementation la définissent ? L'USCIS a repris ce cadre en deux étapes dans ses [orientations (policy guidance)](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) et l'applique aux pétitions EB-1A, ainsi qu'aux pétitions EB-1B. Les tribunaux ne sont pas unanimes : un juge fédéral du Nebraska a rejeté ce cadre en janvier 2026 (Mukherji v. Miller), mais la cour d'appel du onzième circuit (Eleventh Circuit) l'a validé le 11 décembre 2026 ([Pons-Puig](https://media.ca11.uscourts.gov/opinions/pub/files/202511236.pdf)), comme celle du cinquième circuit (Fifth Circuit) en 2022, et l'USCIS continue de l'appliquer.
 
-Conséquence pratique : les critères sont devenus plus faciles à remplir sur le papier, et la véritable bataille s'est déplacée vers la seconde étape.
+Conséquence pratique : chaque critère se lit selon ses termes mêmes, et la question de la force probante de l'ensemble est renvoyée à la seconde étape. Une pétition qui échoue à la première étape n'atteint jamais la seconde : préparez donc les deux.
 
 ## Ce que l'USCIS apprécie lors de la seconde étape
 
-Lors de l'examen final au fond d'un dossier EB-1A, l'agent réexamine les mêmes preuves, cette fois sous l'angle qualitatif. Il se demande notamment :
+Lors de l'examen final au fond d'un dossier EB-1A, l'agent examine l'ensemble du dossier, y compris les preuves qui ne relèvent d'aucun critère, cette fois sous l'angle qualitatif. Il se demande notamment :
 
 - Prix : étaient-ils attribués sur concours, de portée nationale ou internationale, et décernés pour l'excellence dans le domaine, ou s'agissait-il de distinctions internes, régionales ou de niveau étudiant ?
 - Presse : de grands médias ou des publications professionnelles ont-ils écrit sur vous et vos travaux, ou êtes-vous apparu dans une liste, une mention en passant ou un contenu payant ?
 - Évaluation : avez-vous relu occasionnellement pour des revues et des conférences, comme le font beaucoup de chercheurs, ou avez-vous exercé un rôle sélectif qui reflète votre stature ?
 - Contributions : d'autres ont-ils cité vos travaux, pris une licence, les ont-ils adoptés ou s'en sont-ils servis comme base, et cela peut-il être démontré par des données plutôt que par des adjectifs ?
-- Fonctions et rémunération : avez-vous joué un rôle déterminant au sein d'une organisation dont la réputation distinguée est documentée, et votre rémunération est-elle élevée par rapport à des données salariales fiables pour votre domaine et votre région ?
+- Fonctions et rémunération : avez-vous joué un rôle de direction ou un rôle déterminant au sein d'une organisation dont la réputation distinguée est documentée, et votre rémunération est-elle élevée par rapport à des données salariales fiables pour votre domaine et votre région ?
 
 L'agent vérifie aussi que la reconnaissance est durable. Un pic d'attention il y a cinq ans, suivi du silence, soulève la question de savoir si vous êtes toujours au sommet du domaine aujourd'hui. L'agent tient compte enfin du domaine lui-même : la comparaison se fait avec les autres membres de votre domaine, de sorte que la façon dont vous le définissez compte.
 
 ## Pourquoi les pétitions échouent à ce stade
 
-Le schéma le plus courant est un dossier bon selon tout critère ordinaire, mais qui se lit comme celui d'un professionnel productif typique. Un chercheur comptant vingt publications, des citations modestes, une activité d'évaluation courante et des lettres de collaborateurs remplit trois critères sans démontrer de reconnaissance. Un fondateur à la tête d'une société financée, avec une couverture de presse locale et un salaire élevé, remplit trois critères sans démontrer de reconnaissance. La pétition a traité les critères comme un objectif, et non comme le vocabulaire d'une argumentation sur la stature.
+Un schéma courant est un dossier bon selon tout critère ordinaire, mais qui se lit comme celui d'un professionnel productif typique. Un chercheur comptant vingt publications, des citations modestes, une activité d'évaluation courante et des lettres de collaborateurs peut remplir trois critères sans pour autant démontrer une reconnaissance durable. Un fondateur à la tête d'une société financée, avec des articles dans la presse professionnelle et un salaire élevé, peut remplir trois critères sans pour autant démontrer une reconnaissance durable. La pétition a traité les critères comme un objectif, et non comme le vocabulaire d'une argumentation sur la stature.
 
-Un deuxième schéma tient à la faiblesse des preuves comparatives. La réglementation demande si vous faites partie du petit pourcentage situé au sommet, ce qui suppose une comparaison ; pourtant, beaucoup de pétitions ne contiennent rien qui situe le bénéficiaire par rapport à ses pairs : aucun percentile de citations, aucun classement, aucun taux de sélection pour un prix, aucune donnée salariale. Sans comparaison, l'agent n'a aucune base pour conclure que vous êtes au sommet du domaine.
+Un deuxième schéma tient à la faiblesse des preuves comparatives. La réglementation demande si vous faites partie du petit pourcentage situé au sommet absolu, ce qui suppose une comparaison ; pourtant, beaucoup de pétitions ne contiennent rien qui situe le bénéficiaire par rapport à ses pairs : aucun percentile de citations, aucun classement, aucun taux de sélection pour un prix, aucune donnée salariale. Sans comparaison, l'agent n'a aucune base pour conclure que vous êtes au sommet du domaine.
 
 Un troisième schéma consiste à faire porter aux lettres le travail que devraient accomplir les documents. Notre article sur [ce qui fait la force d'une lettre de recommandation](/fr/lettres-de-recommandation-capacite-extraordinaire) explique pourquoi les lettres interprètent les preuves au lieu de les remplacer.
 

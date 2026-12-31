@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/manhattan-skyscrapers-flag.jpg
 publishDate: 2026-09-19T08:22:09.834-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Preuves EB-1A : les documents à réunir pour chaque critère"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     Liste des preuves EB-1A par critère : prix, presse, évaluation, contributions, publications, fonctions et rémunération, et preuve de votre activité future.
 ---
-Ce qui distingue une pétition EB-1A approuvée d'une pétition qui suscite une demande de preuves complémentaires (Request for Evidence) n'est généralement pas le parcours du bénéficiaire. C'est le fait que chaque affirmation de la pétition soit étayée par un document qui la prouve, avec le contexte dont l'USCIS a besoin pour l'apprécier : pas seulement le prix, mais ses critères de sélection ; pas seulement l'article, mais la diffusion de la publication. Cette liste des preuves EB-1A suit les dix critères du 8 CFR 204.5(h)(3), auxquels s'ajoutent les deux exigences applicables à toute pétition. Notre page consacrée à l'[auto-pétition EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card) expose le critère juridique ; servez-vous de cet article pour constituer le dossier.
+Ce qui distingue une pétition EB-1A approuvée d'une pétition qui suscite une demande de preuves complémentaires (Request for Evidence) ou un refus n'est souvent pas le parcours du bénéficiaire. C'est le fait que chaque affirmation de la pétition soit étayée par un document qui la prouve, avec le contexte dont l'USCIS a besoin pour l'apprécier : pas seulement le prix, mais ses critères de sélection ; pas seulement l'article, mais la diffusion de la publication. Un dossier complet compte aujourd'hui plus qu'avant : depuis le 5 août 2026, si le dossier n'établit pas l'admissibilité, l'USCIS [peut refuser la pétition](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) sans envoyer d'abord une demande de preuves. Cette liste des preuves EB-1A suit les dix critères du [8 CFR 204.5(h)(3)](https://www.law.cornell.edu/cfr/text/8/204.5), auxquels s'ajoutent les deux exigences applicables à toute pétition. Notre page consacrée à l'[auto-pétition EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card) expose le critère juridique ; servez-vous de cet article pour constituer le dossier.
 
 ## Liste des preuves EB-1A pour les cinq premiers critères
 
@@ -39,29 +40,29 @@ Des copies intégrales de chaque article, sur lesquelles le titre, la date, l'au
 
 ### Évaluation des travaux d'autrui
 
-Les courriels ou lettres d'invitation de revues, de conférences, d'organismes de financement ou de concours ; la confirmation que vous avez effectué l'évaluation ; les nominations à un comité de rédaction ; et la preuve de la stature de la revue ou de l'événement. Les justificatifs d'évaluations effectuées, comme les relevés tirés du système de l'éditeur, pèsent davantage que de simples invitations.
+Les courriels ou lettres d'invitation de revues, de conférences, d'organismes de financement ou de concours ; la confirmation que vous avez effectué l'évaluation ; les nominations à un comité de rédaction ; et la preuve de la stature de la revue ou de l'événement. Une invitation ne suffit pas à elle seule : vous devez prouver que vous avez réellement effectué l'évaluation, par exemple au moyen des relevés tirés du système de l'éditeur.
 
 ### Contributions originales d'importance majeure
 
-C'est sur ce critère que les pétitions échouent le plus souvent. Rassemblez des rapports de citations assortis de comparaisons normalisées par domaine ; la preuve que des articles, méthodes, produits ou brevets précis ont été adoptés, concédés sous licence ou repris par d'autres ; des lettres d'experts indépendants décrivant une contribution particulière et son effet ; ainsi que toute couverture médiatique ou tout prix liés à cette contribution. La question porte sur l'influence, et non sur la productivité.
+Les pétitions sont souvent insuffisantes sur ce critère. Rassemblez des rapports de citations assortis de comparaisons normalisées par domaine ; la preuve que des articles, méthodes, produits ou brevets précis ont été adoptés, concédés sous licence ou repris par d'autres ; des lettres d'experts indépendants décrivant une contribution particulière et son effet ; ainsi que toute couverture médiatique ou tout prix liés à cette contribution. La question porte sur l'influence, et non sur la productivité.
 
 ## Les cinq autres critères
 
 ### Articles scientifiques
 
-Une liste complète des publications indiquant la revue, la date et les coauteurs ; des copies des premières pages ; les facteurs d'impact des revues ou leurs taux d'acceptation ; et, pour les professionnels de l'industrie, des articles parus dans la presse professionnelle avec la preuve de leur portée. La qualité d'auteur suffit à remplir les termes mêmes du critère ; ce sont ensuite les citations qui font la différence à l'examen final au fond (final merits determination).
+Une liste complète des publications indiquant la revue, la date et les coauteurs ; des copies des premières pages ; les facteurs d'impact des revues ou leurs taux d'acceptation ; et, pour les professionnels de l'industrie, des articles parus dans de grandes publications professionnelles et rédigés pour des lecteurs avertis du domaine, avec la preuve de la portée de la publication. Être l'auteur d'un tel article suffit à remplir les termes mêmes du critère ; ce sont ensuite les citations qui font la différence à l'examen final au fond (final merits determination).
 
 ### Expositions ou présentations artistiques
 
-Catalogues d'exposition, programmes, invitations, documents relatifs au lieu et critiques, avec la preuve de la stature du lieu. Ce critère s'applique aux œuvres artistiques ; les présentations commerciales ou scientifiques relèvent généralement mieux des preuves comparables.
+Catalogues d'exposition, programmes, invitations, documents relatifs au lieu et critiques, avec la preuve de la stature du lieu. Ce critère s'applique aux œuvres artistiques ; l'USCIS [ne tient compte des présentations commerciales ou scientifiques](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) que dans le cadre d'une argumentation de preuves comparables dûment étayée.
 
 ### Rôle de direction ou rôle déterminant
 
-Organigrammes, contrats de travail, lettres de l'organisation décrivant le rôle et votre effet sur les résultats, et preuves indépendantes de la réputation distinguée de l'organisation, comme des classements, des articles de presse ou l'historique de ses financements. Les deux volets sont exigés : le rôle doit être déterminant, et l'organisation doit être distinguée.
+Organigrammes, contrats de travail, lettres de l'organisation décrivant le rôle et votre effet sur les résultats, et preuves indépendantes de la réputation distinguée de l'organisation, comme des classements, des articles de presse ou l'historique de ses financements. Les deux volets sont exigés : le rôle doit être un rôle de direction ou un rôle déterminant, et l'organisation doit jouir d'une réputation distinguée.
 
 ### Salaire ou rémunération élevés
 
-Bulletins de paie, documents fiscaux ou contrats, mis en regard de données salariales comparatives fiables pour votre profession et votre région, comme des enquêtes salariales publiques ou des rapports sectoriels sur les salaires. Pour les fondateurs, la participation au capital et la rémunération globale peuvent être documentées, mais la comparaison doit tout de même être faite.
+Bulletins de paie, documents fiscaux ou contrats, mis en regard de données salariales comparatives fiables pour votre profession et votre région, comme des enquêtes salariales publiques ou des rapports sectoriels sur les salaires. Si le critère du salaire ne s'applique pas aisément à vous en tant que fondateur, une participation au capital de grande valeur peut être présentée comme preuve comparable, mais la comparaison doit tout de même être faite.
 
 ### Succès commercial dans les arts du spectacle
 
@@ -69,7 +70,7 @@ Recettes de billetterie, chiffres de ventes, données de streaming et classement
 
 ## Les preuves exigées dans toute pétition EB-1A
 
-Deux exigences se situent en dehors des critères. D'abord, le 8 CFR 204.5(h)(5) exige la preuve que vous continuerez à travailler aux États-Unis dans votre domaine de capacité extraordinaire : contrats de travail, lettres d'offre, lettres d'employeurs ou de clients potentiels, ou un exposé détaillé de vos projets étayé par des pièces justificatives. Ensuite, toute pétition doit comporter un CV complet, les pages d'identité du passeport, la preuve de votre statut actuel si vous êtes aux États-Unis, et le formulaire I-140 lui-même.
+Deux exigences se situent en dehors des critères. D'abord, le 8 CFR 204.5(h)(5) exige la preuve que vous continuerez à travailler aux États-Unis dans votre domaine de capacité extraordinaire : contrats de travail, lettres d'offre, lettres d'employeurs ou de clients potentiels, ou un exposé détaillé de vos projets étayé par des pièces justificatives. Ces mêmes preuves doivent montrer que votre travail apportera un bénéfice substantiel aux États-Unis, ce que l'INA 203(b)(1)(A) exige également. Ensuite, toute pétition doit comporter le formulaire I-140 lui-même, complet et signé. Les [instructions du formulaire](https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf) n'exigent d'un pétitionnaire EB-1A ni CV ni copie du passeport, mais les deux sont utiles : le CV donne à l'agent les grandes lignes de votre carrière et, si vous êtes aux États-Unis, le formulaire demande les données de votre passeport et de votre formulaire I-94. L'USCIS demande aussi un index indiquant quelles pièces étayent chaque critère.
 
 Lorsqu'un critère ne s'applique pas aisément à votre profession, le 8 CFR 204.5(h)(4) admet des preuves comparables, mais vous devez expliquer pourquoi le critère standard ne convient pas et pourquoi l'élément de substitution démontre la même chose.
 

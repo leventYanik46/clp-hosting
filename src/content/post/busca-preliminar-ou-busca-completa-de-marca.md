@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-17T08:01:53.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Busca completa de marca ou preliminar: as diferenças"
   description: >-
@@ -20,15 +21,15 @@ seo:
   description: >-
     A busca completa de marca cobre fontes federais, estaduais, de common law e da web; a busca preliminar verifica só o USPTO. Qual você precisa em cada fase.
 ---
-Uma busca preliminar (knockout search) responde a uma pergunta: este nome está obviamente ocupado? Uma busca completa de marca (comprehensive search) responde a uma pergunta mais difícil: é seguro construir uma marca com este nome? A primeira leva horas e olha apenas a base de dados do USPTO. A segunda leva dias, alcança fontes que o USPTO nunca vê e termina em um parecer escrito. A maioria dos projetos de criação de nome precisa das duas, nessa ordem, e o erro que mais vemos no [serviço de busca de anterioridade de marca](/pt/practice-area/key-services/trademark-search-and-clearance) da CLP é tratar um resultado limpo na busca preliminar como se fosse a liberação do nome.
+Uma busca preliminar (knockout search) responde a uma pergunta: este nome está obviamente ocupado? Uma busca completa de marca (comprehensive search) responde a uma pergunta mais difícil: é seguro construir uma marca com este nome? A primeira é rápida e olha apenas a base de dados do USPTO. A segunda leva mais tempo, alcança fontes em que o USPTO não procura conflitos e termina em um parecer escrito. A maioria dos projetos de criação de nome precisa das duas, nessa ordem, e o erro que mais vemos no [serviço de busca de anterioridade de marca](/pt/practice-area/key-services/trademark-search-and-clearance) da CLP é tratar um resultado limpo na busca preliminar como se fosse a liberação do nome.
 
 ## O que uma busca preliminar cobre
 
-A busca preliminar analisa pedidos e registros federais em busca de marcas idênticas ou muito próximas da sua para produtos e serviços relacionados. Ela inclui pedidos pendentes, que importam porque um pedido anterior será citado contra o seu mesmo que ainda não tenha sido registrado. Uma boa busca preliminar também verifica equivalentes fonéticos óbvios e a palavra dominante da marca isoladamente.
+A busca preliminar analisa pedidos e registros federais em busca de marcas idênticas ou muito próximas da sua para produtos e serviços relacionados. Ela inclui pedidos pendentes, que importam porque um pedido conflitante protocolado antes do seu pode barrar você mesmo antes de ser registrado: o USPTO [suspende o seu pedido](https://www.uspto.gov/trademarks/search/federal-trademark-searching) até que o anterior seja registrado ou abandonado, e recusa o seu se o anterior for registrado. Uma boa busca preliminar também verifica equivalentes fonéticos óbvios e a palavra dominante da marca isoladamente.
 
-A função dela é eliminar. Se existir um resultado direto, o nome está morto e não se deve gastar mais nada com ele. Como é rápida e barata, a busca preliminar é a ferramenta certa para uma lista de cinco ou dez nomes candidatos, e normalmente elimina a maioria deles. O nosso guia sobre [como pesquisar uma marca](/pt/como-pesquisar-uma-marca-antes-do-registro) descreve como fazer você mesmo uma versão razoável dessa busca.
+A função dela é eliminar. Se existir um resultado direto, o nome geralmente está descartado e não se deve gastar mais nada com ele. Como é rápida e barata, a busca preliminar é a ferramenta certa para uma lista de cinco ou dez nomes candidatos, e normalmente elimina a maioria deles. O nosso guia sobre [como pesquisar uma marca](/pt/como-pesquisar-uma-marca-antes-do-registro) descreve como fazer você mesmo uma versão razoável dessa busca.
 
-O que a busca preliminar não consegue fazer é confirmar a disponibilidade. Ela deixa passar registros estaduais, usuários sem registro, marcas figurativas que conflitam com o seu logotipo e a longa lista de variações de grafia e de tradução que um examinador vai encontrar com ferramentas melhores e mais tempo.
+O que a busca preliminar não consegue fazer é confirmar a disponibilidade. Ela deixa passar registros estaduais, usuários sem registro, marcas figurativas que conflitam com o seu logotipo e a longa lista de variações de grafia e de tradução que um examinador ainda pode encontrar.
 
 ## O que uma busca completa de marca acrescenta
 
@@ -57,7 +58,7 @@ Nenhuma busca encontra todos os usos não registrados. Uma empresa com uma únic
 
 ## A relação entre custo e prazo
 
-A busca preliminar é barata o suficiente para ser feita em todos os candidatos. A busca completa custa mais e leva mais tempo, porque o relatório é compilado a partir de muitas fontes e depois analisado marca por marca, por isso ela fica reservada aos nomes que você está pronto para adotar. Comparada ao preço de uma [resposta a office action de marca](/pt/practice-area/key-services/trademark-office-action-responses) depois de uma recusa, de um procedimento de oposição ou de uma mudança de marca depois do lançamento, ela é a etapa mais barata do processo. Inclua a busca no cronograma de criação do nome, em vez de tratá-la como uma formalidade na semana anterior ao protocolo.
+A busca preliminar é barata o suficiente para ser feita em todos os candidatos. A busca completa custa mais e leva mais tempo, porque o relatório é compilado a partir de muitas fontes e depois analisado marca por marca, por isso ela fica reservada aos nomes que você está pronto para adotar. Comparada ao preço de uma [resposta a office action de marca](/pt/practice-area/key-services/trademark-office-action-responses) depois de uma recusa, de um procedimento de oposição ou de uma mudança de marca depois do lançamento, ela costuma ser a etapa mais barata do processo. Inclua a busca no cronograma de criação do nome, em vez de tratá-la como uma formalidade na semana anterior ao protocolo.
 
 Se você tem uma lista curta e quer saber quais nomes merecem uma busca completa, uma consulta com a Capitol Law Partners pode reduzir essa lista rapidamente. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

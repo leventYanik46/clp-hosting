@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-17T14:12:37.814-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Trademark Expungement vs Reexamination Under the TMA"
   description: >-
@@ -32,15 +33,15 @@ Expungement and reexamination changed that. A petitioner submits evidence of non
 
 ## Trademark expungement: the mark was never used
 
-Expungement applies when the mark was never used in commerce for some or all of the listed goods or services. It can be requested between the third and tenth anniversaries of the registration date. The typical target is a registration obtained under Section 44(e) on the basis of a foreign registration, or under Section 66(a) through the Madrid Protocol, because those owners were not required to show U.S. use before registering. A use-based registration can be expunged too if the claimed use never happened.
+Expungement applies when the mark was never used in commerce for some or all of the listed goods or services. It can be requested [between the third and tenth anniversaries of the registration date](https://www.uspto.gov/trademarks/laws/2020-modernization-act). The typical target is a registration obtained under Section 44(e) on the basis of a foreign registration, or under Section 66(a) through the Madrid Protocol, because those owners were not required to show U.S. use before registering. A use-based registration can be expunged too if the claimed use never happened.
 
-"Never" is the operative word. If the registrant sold the goods once, even briefly, expungement fails for those goods and your remedy shifts to a cancellation for abandonment, which we cover in our post on [trademark cancellation grounds](/trademark-cancellation-proceeding-grounds).
+"Never" is the operative word. If the registrant made genuine sales under the mark in U.S. commerce at any time before your petition, even briefly, expungement fails for those goods and your remedy usually shifts to a cancellation for abandonment, which we cover in our post on [trademark cancellation grounds](/trademark-cancellation-proceeding-grounds).
 
 ## Reexamination: the mark was not in use on the relevant date
 
-Reexamination applies only to registrations issued on a use basis under Section 1. The question is whether the mark was in use in commerce for the listed goods as of the relevant date. For an application filed on a use basis, that is the filing date. For an intent-to-use application, it is the date the applicant filed its amendment to allege use or the end of the period for filing a statement of use. A petition for reexamination must be filed within the first five years after registration.
+Reexamination applies only to registrations issued on a use basis under Section 1. The question is whether the mark was in use in commerce for the listed goods as of the relevant date. For an application filed on a use basis, that is the filing date. For an intent-to-use application, it is the date the applicant filed its amendment to allege use or the end of the period for filing a statement of use, extensions included. A petition for reexamination must be filed within the first five years after registration.
 
-Reexamination fits the case where a registrant launched late, or claimed use for an entire product line when only one item was on sale, or filed a specimen that was a mock-up rather than a photo of goods in commerce.
+Reexamination fits the case where a registrant launched late, or claimed use for an entire product line when only one item was on sale, or filed a mock-up as its specimen because the goods were not yet in commerce.
 
 ## What the petition must contain
 
@@ -55,15 +56,15 @@ One failed Google search is not enough. The Director institutes only if the evid
 
 ## What happens after institution
 
-If the Director institutes, the USPTO issues an office action to the registrant requiring proof of use for each challenged good or, for expungement, evidence of excusable nonuse. The registrant may instead delete the goods. As of this writing, the response period is short, generally three months with one extension available for a fee, so registrants who ignore USPTO mail lose quickly. If the registrant fails to respond, or its evidence falls short, the challenged goods are deleted from the registration. If every listed good falls, the registration is cancelled.
+If the Director institutes, the USPTO issues an office action to the registrant requiring proof of use for each challenged good or, in the expungement of a registration based only on a foreign or Madrid registration, evidence of excusable nonuse. The registrant may instead delete the goods. The response period is short, generally three months with a one-month extension available for a fee, so registrants who ignore USPTO mail lose quickly. If the registrant fails to respond, or its evidence falls short, the challenged goods are deleted from the registration. If every listed good falls, the registration is cancelled.
 
 The registrant can appeal an adverse decision to the Board and then to the Federal Circuit. The petitioner has no further role, which is the trade-off for a proceeding without discovery.
 
 ## Choosing between expungement, reexamination and cancellation
 
-Use this order of questions. Is the registration between three and ten years old and the goods never sold? Expungement. Is it under five years old, use-based, and the goods were not on sale as of the filing or use date? Reexamination. Does your complaint go beyond nonuse, to priority, descriptiveness, fraud or abandonment after real use? Only a cancellation before the Board can reach those.
+Use this order of questions. Is the registration between three and ten years old and the goods never sold? Expungement. Is it under five years old, use-based, and the goods were not on sale as of the relevant date? Reexamination. Does your complaint go beyond nonuse, to priority, descriptiveness, fraud or abandonment after real use, or have both windows closed? Then you need a cancellation, usually before the Board.
 
-Two more points. Once the USPTO has concluded an expungement or reexamination on particular goods, no further petition of that type may be brought on the same goods, so file once with everything you have. And a registrant facing one of these petitions should check its own maintenance file immediately; the proof of use you need to defend a reexamination is the same proof you will need for your next Section 8 filing, which we describe in [when a Section 8 declaration is due](/section-8-declaration-of-use-deadline). Owners who keep that evidence current, through a practice like our [trademark renewal and maintenance](/practice-area/key-services/trademark-renewal-and-international-registration) service, rarely lose goods they actually sell.
+Two more points. If a proceeding ends with a finding that the mark was used for particular goods, the door closes for everyone: after an expungement, no further expungement can be started on those goods, and after a reexamination, neither type can. So file once with everything you have. And a registrant facing one of these petitions should check its own maintenance file immediately; the records that defend a reexamination also help with your next Section 8 filing, although a reexamination looks at use by the relevant date and Section 8 at current use, as we describe in [when a Section 8 declaration is due](/section-8-declaration-of-use-deadline). Owners who keep that evidence current, through a practice like our [trademark renewal and maintenance](/practice-area/key-services/trademark-renewal-and-international-registration) service, are better placed to keep the goods they actually sell.
 
 If a registration that appears unused is blocking your application, Capitol Law Partners can run the investigation, choose the right petition and prepare the evidence the Director expects to see. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-17T08:01:53.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Búsqueda exhaustiva de marca vs preliminar: diferencias"
   description: >-
@@ -20,15 +21,15 @@ seo:
   description: >-
     Una búsqueda exhaustiva de marca cubre fuentes federales, estatales, de common law y web; la preliminar revisa solo la USPTO. Cuál necesita en cada etapa.
 ---
-Una búsqueda preliminar (knockout search) responde una sola pregunta: ¿este nombre está claramente tomado? Una búsqueda exhaustiva de marca (comprehensive search) responde una más difícil: ¿es seguro construir una marca sobre este nombre? La primera toma horas y revisa solo la base de datos de la USPTO. La segunda toma días, llega a fuentes que la USPTO nunca ve y termina en una opinión escrita. La mayoría de los proyectos de creación de nombres necesitan ambas, en ese orden, y el error que más vemos en el [servicio de búsqueda y disponibilidad de marcas](/es/practice-area/key-services/trademark-search-and-clearance) de CLP es tratar un resultado limpio de la búsqueda preliminar como si fuera una verificación de disponibilidad.
+Una búsqueda preliminar (knockout search) responde una sola pregunta: ¿este nombre está claramente tomado? Una búsqueda exhaustiva de marca (comprehensive search) responde una más difícil: ¿es seguro construir una marca sobre este nombre? La primera es rápida y revisa solo la base de datos de la USPTO. La segunda toma más tiempo, llega a fuentes en las que la USPTO no busca conflictos y termina en una opinión escrita. La mayoría de los proyectos de creación de nombres necesitan ambas, en ese orden, y el error que más vemos en el [servicio de búsqueda y disponibilidad de marcas](/es/practice-area/key-services/trademark-search-and-clearance) de CLP es tratar un resultado limpio de la búsqueda preliminar como si fuera una verificación de disponibilidad.
 
 ## Qué cubre una búsqueda preliminar
 
-Una búsqueda preliminar revisa solicitudes y registros federales en busca de marcas idénticas o muy parecidas a la suya para productos y servicios relacionados. Incluye las solicitudes pendientes, que importan porque una solicitud presentada antes se citará contra la suya aunque todavía no se haya registrado. Una buena búsqueda preliminar también revisa los equivalentes fonéticos evidentes y la palabra dominante de la marca por separado.
+Una búsqueda preliminar revisa solicitudes y registros federales en busca de marcas idénticas o muy parecidas a la suya para productos y servicios relacionados. Incluye las solicitudes pendientes, que importan porque una solicitud en conflicto presentada antes que la suya puede frenarlo incluso antes de registrarse: la USPTO [suspende su solicitud](https://www.uspto.gov/trademarks/search/federal-trademark-searching) hasta que la anterior se registre o se abandone, y rechaza la suya si la anterior se registra. Una buena búsqueda preliminar también revisa los equivalentes fonéticos evidentes y la palabra dominante de la marca por separado.
 
-Su función es la eliminación. Si aparece una coincidencia directa, el nombre está descartado y no se debe gastar más dinero en él. Como es rápida y económica, la búsqueda preliminar es la herramienta adecuada para una lista de cinco o diez nombres candidatos, y normalmente elimina la mayoría. Nuestra guía sobre [cómo buscar una marca](/es/como-buscar-una-marca-antes-de-registrarla) describe cómo hacer usted mismo una versión razonable de esta búsqueda.
+Su función es la eliminación. Si aparece una coincidencia directa, el nombre por lo general queda descartado y no se debe gastar más dinero en él. Como es rápida y económica, la búsqueda preliminar es la herramienta adecuada para una lista de cinco o diez nombres candidatos, y normalmente elimina la mayoría. Nuestra guía sobre [cómo buscar una marca](/es/como-buscar-una-marca-antes-de-registrarla) describe cómo hacer usted mismo una versión razonable de esta búsqueda.
 
-Lo que una búsqueda preliminar no puede hacer es confirmar la disponibilidad. Se le escapan los registros estatales, los usuarios sin registro, las marcas figurativas que chocan con su logotipo y la larga lista de variantes ortográficas y de traducción que un abogado examinador encontrará con mejores herramientas y más tiempo.
+Lo que una búsqueda preliminar no puede hacer es confirmar la disponibilidad. Se le escapan los registros estatales, los usuarios sin registro, las marcas figurativas que chocan con su logotipo y la larga lista de variantes ortográficas y de traducción que un abogado examinador sí puede encontrar.
 
 ## Qué agrega una búsqueda exhaustiva de marca
 
@@ -57,7 +58,7 @@ Ninguna búsqueda encuentra todos los usos no registrados. Un negocio con un sol
 
 ## El equilibrio entre costo y tiempo
 
-Una búsqueda preliminar es lo bastante económica como para hacerla con cada candidato. Una búsqueda exhaustiva cuesta más y tarda más, porque el informe se compila a partir de muchas fuentes y luego se analiza marca por marca, así que se reserva para los nombres que está listo para adoptar. Comparada con el precio de una [respuesta a una acción de oficina de marcas](/es/practice-area/key-services/trademark-office-action-responses) después de un rechazo, un procedimiento de oposición o un cambio de marca después del lanzamiento, es el paso menos costoso del proceso. Inclúyala en el calendario de creación del nombre en lugar de tratarla como una formalidad la semana antes de presentar la solicitud.
+Una búsqueda preliminar es lo bastante económica como para hacerla con cada candidato. Una búsqueda exhaustiva cuesta más y tarda más, porque el informe se compila a partir de muchas fuentes y luego se analiza marca por marca, así que se reserva para los nombres que está listo para adoptar. Comparada con el precio de una [respuesta a una acción de oficina de marcas](/es/practice-area/key-services/trademark-office-action-responses) después de un rechazo, un procedimiento de oposición o un cambio de marca después del lanzamiento, suele ser el paso menos costoso del proceso. Inclúyala en el calendario de creación del nombre en lugar de tratarla como una formalidad la semana antes de presentar la solicitud.
 
 Si tiene una lista corta y quiere saber qué nombres merecen una búsqueda completa, una consulta con Capitol Law Partners puede reducirla rápidamente. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

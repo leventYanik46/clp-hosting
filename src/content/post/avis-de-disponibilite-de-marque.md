@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-10-07T11:59:34.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Avis de disponibilité de marque : ce qu'il couvre"
   description: >-
@@ -38,7 +39,7 @@ La cotation ne signifie jamais une garantie. Un utilisateur non enregistré sans
 
 ## Les obstacles à l'enregistrement que l'avis doit signaler
 
-Un nom peut ne présenter aucun conflit et échouer malgré tout devant l'USPTO. L'avis doit vous dire si la marque décrit immédiatement les produits, s'il s'agit principalement d'un nom de famille, si elle désigne un lieu associé aux produits, ou si une partie de la marque est générique et nécessitera une renonciation (disclaimer). Il doit aussi indiquer si la marque rappelle une marque célèbre au point de faire naître une action pour dilution, qui ne dépend ni de produits liés ni d'une confusion. Ces questions modifient la recommandation. Un nom descriptif qui passe toutes les recherches de conflits reste une marque faible, et l'avis doit dire si une alternative plus forte vaut la peine d'être envisagée.
+Un nom peut ne présenter aucun conflit et échouer malgré tout devant l'USPTO. L'avis doit vous dire si la marque décrit immédiatement les produits, s'il s'agit principalement d'un nom de famille, si elle désigne un lieu associé aux produits, ou si une partie de la marque est générique ou descriptive et peut nécessiter une renonciation (disclaimer). Il doit aussi indiquer si la marque rappelle une marque célèbre au point de faire naître une action pour dilution, qui ne dépend ni de produits liés ni d'une confusion. Ces questions modifient la recommandation. Un nom descriptif qui passe toutes les recherches de conflits reste une marque faible, et l'avis doit dire si une alternative plus forte vaut la peine d'être envisagée.
 
 ## Ce que recommande l'avis lorsque le risque est modéré
 
@@ -48,7 +49,7 @@ C'est lorsque le risque est modéré que l'avis justifie ses honoraires, car la 
 
 Décidez, puis agissez rapidement. Un avis de disponibilité est une photographie du registre à la date de la recherche, et plus vous attendez pour déposer, plus il est probable qu'une nouvelle demande soit déposée avant la vôtre. Si l'avis est favorable au dépôt, l'étape suivante est une [demande d'enregistrement de marque auprès de l'USPTO](/fr/practice-area/key-services/trademark-and-intellectual-property-registration) rédigée pour correspondre au périmètre que l'avis a validé.
 
-Conservez l'avis. C'est un conseil couvert par le secret professionnel, et c'est aussi une preuve. Si un litige survient plus tard et que la partie adverse soutient que vous avez adopté la marque de mauvaise foi, un avis écrit d'un avocat sur lequel vous vous êtes appuyé avant le lancement est une réponse concrète. Enfin, considérez que l'avis a une date d'expiration. Commandez une nouvelle recherche avant de vous étendre à de nouveaux produits, d'adopter un nouveau logo ou d'étendre la marque à l'étranger, car l'avis initial ne couvre aucune de ces situations. L'ensemble des services en marques auxquels l'avis sert de point de départ est présenté sur notre page consacrée aux [services en droit des marques](/fr/practice-area/key-services/trademark-law).
+Conservez l'avis et ne le faites pas circuler. L'avis d'un avocat est généralement couvert par le secret professionnel avocat-client (attorney-client privilege). Dans une affaire devant la Commission de première instance et d'appel des marques (TTAB), par exemple, la partie adverse [peut demander le rapport de recherche, mais pas l'avis de l'avocat sur ce rapport](https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-9091f25a-6615-4d11-a390-28c396fc9966.html), sauf renonciation à cette protection. L'avis peut aussi vous aider : si un litige survient plus tard et que la partie adverse soutient que vous avez adopté la marque de mauvaise foi, un avis écrit d'un avocat sur lequel vous vous êtes appuyé avant le lancement peut étayer votre réponse. L'utiliser ainsi revient généralement à renoncer à cette protection : prenez donc cette décision avec votre avocat. Enfin, considérez que l'avis a une date d'expiration. Commandez une nouvelle recherche avant de vous étendre à de nouveaux produits, d'adopter un nouveau logo ou d'étendre la marque à l'étranger, car l'avis initial ne couvre aucune de ces situations. L'ensemble des services en marques auxquels l'avis sert de point de départ est présenté sur notre page consacrée aux [services en droit des marques](/fr/practice-area/key-services/trademark-law).
 
 Si vous avez un rapport de recherche et voulez savoir ce qu'il signifie pour votre marque, une consultation avec Capitol Law Partners permet d'en tirer une décision. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

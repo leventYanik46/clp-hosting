@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-05T08:45:39.468-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Trademark Rights Without Registration: What You Get"
   description: >-
@@ -38,24 +39,24 @@ Registration on the USPTO's Principal Register does not create the mark. It chan
 - A legal presumption. The registration certificate is prima facie evidence that the mark is valid, that you own it and that you have the exclusive right to use it on the listed goods and services. You hand the court a certificate instead of proving your rights from scratch.
 - The ® symbol, which only a registered mark may carry. The symbol puts the public on notice and preserves your ability to recover profits and damages from an infringer who had no other notice of your rights. Our post on [the TM symbol versus the ® symbol](/tm-vs-registered-trademark-symbol) explains when each is allowed.
 - A place on the register. USPTO examining attorneys cite registered marks against later applications, so your registration can block a competitor's filing before the dispute ever reaches you.
-- Access to U.S. Customs recordation and to marketplace brand registries, both of which require a registration number.
+- Access to U.S. Customs recordation, which is open only to marks on the Principal Register, and a stronger position with marketplace brand registries.
 - Incontestability. After five years of continuous use following registration, you may file a Section 15 declaration that removes several of the grounds on which a competitor could later attack the registration.
 
 ## Can you sue over an unregistered trademark?
 
-Yes. Section 43(a) of the Lanham Act lets the owner of an unregistered mark bring a federal claim for false designation of origin, and state unfair competition law offers similar claims. The catch is the burden. Without a registration you must establish that your mark is distinctive, that you used it first and that your rights reach the territory where the defendant operates. A registered owner starts the case with those points presumed, and a defendant who adopted the mark after your filing date cannot claim it acted in good faith.
+Yes. Section 43(a) of the Lanham Act lets the owner of an unregistered mark bring a federal claim for false designation of origin, and state unfair competition law offers similar claims. The catch is the burden. Without a registration you must establish that your mark is distinctive, that you used it first and that your rights reach the territory where the defendant operates. A registered owner starts the case with those points presumed, and a defendant who adopted the mark after your filing date cannot keep a local territory by showing that it acted in good faith.
 
 ## When registration is worth the cost
 
-Registration earns its filing fee when your business sells in more than one state, sells online, plans to license or franchise, raises outside money, or operates in a market where a competitor could plausibly adopt the same name. Investors and acquirers ask for the registration certificate in diligence, and a missing one becomes a negotiating point. For a broader view of how trademarks sit alongside copyrights and patents, see our overview of [intellectual property law in the U.S.](/intellectual-property-law-in-the-u-s).
+Registration earns its filing fee when your business sells in more than one state, sells online, plans to license or franchise, raises outside money, or operates in a market where a competitor could plausibly adopt the same name. Investors and acquirers ask for the registration certificate in diligence, and a missing one becomes a negotiating point. For a broader view of how trademarks sit alongside copyrights and patents, see our overview of [intellectual property law in the U.S.](/practice-area/ip-law).
 
 The case for staying unregistered is narrow: a single-location business with no plans to expand and a name so descriptive that the USPTO would refuse it anyway. Even then, a [trademark clearance search](/practice-area/key-services/trademark-search-and-clearance) is worth running so you know whether someone else already holds federal rights in the name you are using, because their registration can limit where you grow.
 
 ## How to protect the rights you already have
 
-If you have used a mark for years without registering, you have not lost anything yet. Document your first-use dates and keep the evidence: dated photographs, invoices, advertisements and web captures. Use the TM symbol to signal your claim. Then file a use-based application through a [USPTO trademark registration](/practice-area/key-services/trademark-and-intellectual-property-registration) practice, which converts your existing priority into a nationwide record.
+If you have used a mark for years without registering, you may not have lost anything yet. Document your first-use dates and keep the evidence: dated photographs, invoices, advertisements and web captures. Use the TM symbol to signal your claim. Then file a use-based application through a [USPTO trademark registration](/practice-area/key-services/trademark-and-intellectual-property-registration) practice. Once the mark registers, that adds nationwide priority from the filing date to the local rights you already have.
 
-One more point for long-time users. If someone else registered the same mark after you began using it, your earlier use may support a petition to cancel their registration, but the clearest ground for that petition is available only within five years of their registration date. Waiting narrows your options.
+One more point for long-time users. If someone else registered the same mark after you began using it, your earlier use may support a petition to cancel their registration, but the clearest ground for that petition is available [only within five years](https://www.law.cornell.edu/uscode/text/15/1064) of their registration date. Waiting narrows your options.
 
 If you are weighing whether to register a mark you already use, a consultation with Capitol Law Partners can map the right path for your situation. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

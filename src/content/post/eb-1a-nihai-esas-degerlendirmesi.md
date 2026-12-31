@@ -12,38 +12,39 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-14T12:50:10.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1A Nihai Esas Değerlendirmesi: Kazarian'ın İkinci Adımı"
   description: >-
-    EB-1A dilekçelerinin çoğu nihai esas değerlendirmesinde başarısız olur. USCIS üç kriterden sonra neyi tartar, bu aşamayı aşan sicil nasıl kurulur?
+    Üç kriteri karşılayan bir EB-1A dilekçesi yine de reddedilebilir. USCIS nihai esas değerlendirmesinde neyi tartar, bu aşamayı aşan sicil nasıl kurulur?
 seo:
   title: "EB-1A Nihai Esas Değerlendirmesi: Kazarian'ın İkinci Adımı"
   description: >-
-    EB-1A dilekçelerinin çoğu nihai esas değerlendirmesinde başarısız olur. USCIS üç kriterden sonra neyi tartar, bu aşamayı aşan sicil nasıl kurulur?
+    Üç kriteri karşılayan bir EB-1A dilekçesi yine de reddedilebilir. USCIS nihai esas değerlendirmesinde neyi tartar, bu aşamayı aşan sicil nasıl kurulur?
 ---
-Reddedilen EB-1A dilekçelerinin çoğu kriterleri karşılayamadığı için reddedilmez. Bu dilekçeler, USCIS'in Kazarian v. USCIS kararından bu yana uyguladığı analizin ikinci adımı olan nihai esas değerlendirmesinde (final merits determination) reddedilir. Bu aşamada memur kontrol listesini bir kenara bırakır ve dosyanın bütününün sürekli ulusal veya uluslararası tanınırlığı ve alanın en tepesindeki küçük yüzdelik dilimde bir yeri gösterip göstermediğini sorar. Birinci adıma hazırlanıp ikinci adıma hazırlanmayan dilekçe sahipleri, üç kriteri kabul eden ancak yine de dosyayı reddeden bir kararla karşılaşanlardır. [EB-1A olağanüstü yetenek green card](/tr/practice-area/key-services/eb-1a-green-card) sayfamız on kriteri anlatır; bu yazı ise bunları karşıladıktan sonra ne olduğuyla ilgilidir.
+Bir EB-1A dilekçesi kriterlerden üçünü karşılayıp yine de reddedilebilir. Bu, USCIS'in Kazarian v. USCIS kararından bu yana uyguladığı analizin ikinci adımı olan nihai esas değerlendirmesinde (final merits determination) olur. Bu aşamada memur kontrol listesini bir kenara bırakır ve dosyanın bütününün sürekli ulusal veya uluslararası tanınırlığı ve alanın en tepesindeki küçük yüzdelik dilimde bir yeri gösterip göstermediğini sorar. Birinci adıma hazırlanıp ikinci adıma hazırlanmayan dilekçe sahipleri, üç kriteri kabul eden ancak yine de dosyayı reddeden bir kararla karşılaşma riski taşır. [EB-1A olağanüstü yetenek green card](/tr/practice-area/key-services/eb-1a-green-card) sayfamız on kriteri anlatır; bu yazı ise bunları karşıladıktan sonra ne olduğuyla ilgilidir.
 
 ## Nihai esas değerlendirmesi nereden gelir
 
-8 CFR 204.5(h)(3) düzenlemesi on kriter sıralar ve dilekçe sahibinin en az üçünü karşılaması gerektiğini belirtir. Memurlar yıllarca bunu, her bir kanıtın olağanüstü yeteneği tek başına kanıtlaması gerektiği şeklinde yorumladı; bu da kriterlerin karşılanmasını neredeyse imkânsız hale getiriyordu. Kazarian v. USCIS kararında Dokuzuncu Daire (Ninth Circuit) bu yaklaşımı reddetti ve iki soruyu birbirinden ayırdı: birincisi, kanıtların her kriterin açık ifadesini karşılayıp karşılamadığı; ikincisi, dilekçe sahibinin kanun ve yönetmeliğin tanımladığı anlamda olağanüstü yeteneği gösterip göstermediği. USCIS bu iki aşamalı çerçeveyi politika rehberinde benimsedi ve her EB-1A dosyasında, ayrıca EB-1B dosyalarında da uygular.
+[8 CFR 204.5(h)(3)](https://www.law.cornell.edu/cfr/text/8/204.5) düzenlemesi on kriter sıralar ve uluslararası alanda tanınmış büyük bir ödülü olmayan dilekçe sahibinden en az üçü için kanıt ister. Kazarian v. USCIS (2010) dosyasında idare, bir makaleyi hesaba katmadan önce diğer araştırmacıların o makaleye nasıl tepki verdiğinin kanıtlanmasını istemişti. Dokuzuncu Daire (Ninth Circuit), idarenin kriterlere kendi şartlarını ekleyemeyeceğine karar verdi ve iki soruyu birbirinden ayırdı: birincisi, kanıtların her kriterin açık ifadesini karşılayıp karşılamadığı; ikincisi, dilekçe sahibinin kanun ve yönetmeliğin tanımladığı anlamda olağanüstü yeteneği gösterip göstermediği. USCIS bu iki aşamalı çerçeveyi [politika rehberinde](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) benimsedi ve EB-1A dilekçelerinde, ayrıca EB-1B dilekçelerinde de uygular. Mahkemeler bu konuda görüş birliği içinde değildir: Nebraska'daki bir federal yargıç bu çerçeveyi Ocak 2026'da reddetti (Mukherji v. Miller); ancak On Birinci Daire (Eleventh Circuit), Beşinci Daire'nin (Fifth Circuit) 2022'de yaptığı gibi, 11 Aralık 2026'da çerçeveyi hukuka uygun buldu ([Pons-Puig](https://media.ca11.uscourts.gov/opinions/pub/files/202511236.pdf)) ve USCIS onu uygulamaya devam ediyor.
 
-Bunun pratik sonucu, kriterlerin kâğıt üzerinde karşılanmasının kolaylaşması ve asıl mücadelenin ikinci adıma taşınmasıdır.
+Bunun pratik sonucu, her kriterin açık ifadesine göre okunması ve kanıtların neyi ne ölçüde ispatladığı sorusunun ikinci adıma taşınmasıdır. Birinci adımı geçemeyen bir dilekçe ikinci adıma hiç ulaşmaz; bu nedenle ikisine de hazırlanın.
 
 ## USCIS ikinci adımda neyi tartar
 
-Bir EB-1A dosyasındaki nihai esas değerlendirmesinde memur aynı kanıtlara bu kez niteliksel olarak yeniden bakar. Sorulardan bazıları şunlardır:
+Bir EB-1A dosyasındaki nihai esas değerlendirmesinde memur, hiçbir kritere uymayan kanıtlar da dahil olmak üzere dosyanın bütününe bu kez niteliksel olarak bakar. Sorulardan bazıları şunlardır:
 
 - Ödüller: rekabete dayalı, ulusal veya uluslararası kapsamlı ve alandaki mükemmellik için verilmiş miydi, yoksa kurumsal, bölgesel veya öğrenci düzeyinde miydi?
 - Basın: büyük medya kuruluşları veya mesleki yayınlar sizi ve çalışmanızı mı yazdı, yoksa bir listede, geçerken yapılan bir atıfta veya ücretli bir içerikte mi yer aldınız?
 - Jüri üyeliği ve hakemlik: birçok araştırmacının yaptığı gibi dergiler ve konferanslar için ara sıra hakemlik mi yaptınız, yoksa konumunuzu yansıtan seçici bir görev mi üstlendiniz?
 - Katkılar: başkaları çalışmanıza atıf yaptı mı, onu lisansladı mı, benimsedi mi veya üzerine yeni çalışmalar inşa etti mi; bu, sıfatlarla değil verilerle gösterilebilir mi?
-- Roller ve ücret: belgelenmiş seçkin bir itibara sahip bir kuruluş için kritik miydiniz ve ücretiniz alanınız ve bulunduğunuz yer için güvenilir ücret verileriyle karşılaştırıldığında yüksek mi?
+- Roller ve ücret: belgelenmiş seçkin bir itibara sahip bir kuruluşta öncü veya kritik bir rol üstlendiniz mi ve ücretiniz alanınız ve bulunduğunuz yer için güvenilir ücret verileriyle karşılaştırıldığında yüksek mi?
 
 Memur ayrıca tanınırlığın sürekli olup olmadığını da değerlendirir. Beş yıl önce yaşanan ve ardından sessizliğe gömülen kısa süreli bir ilgi, bugün hâlâ alanın zirvesinde olup olmadığınız sorusunu doğurur. Memur alanın kendisini de dikkate alır: karşılaştırma alanınızdaki diğer kişilerle yapılır; bu nedenle alanı nasıl tanımladığınız önemlidir.
 
 ## Dilekçeler neden bu aşamada başarısız olur
 
-Yaygın örüntü, her olağan ölçüte göre iyi olan ancak üretken bir profesyonel için tipik görünen bir sicildir. Yirmi yayını, mütevazı atıfları, rutin hakemlik deneyimi ve birlikte çalıştığı kişilerden mektupları olan bir araştırmacı üç kriteri karşılar, ancak tanınırlığı göstermez. Yatırım almış bir şirketi, yerel basında haberleri ve yüksek maaşı olan bir kurucu üç kriteri karşılar, ancak tanınırlığı göstermez. Dilekçe kriterleri, alandaki konuma ilişkin bir argümanın kelime dağarcığı olarak değil, hedefin kendisi olarak ele almıştır.
+Yaygın bir örüntü, her olağan ölçüte göre iyi olan ancak üretken bir profesyonel için tipik görünen bir sicildir. Yirmi yayını, mütevazı atıfları, rutin hakemlik deneyimi ve birlikte çalıştığı kişilerden mektupları olan bir araştırmacı üç kriteri karşılayabilir, ancak yine de tanınırlığı göstermeyebilir. Yatırım almış bir şirketi, sektör basınında haberleri ve yüksek maaşı olan bir kurucu üç kriteri karşılayabilir, ancak yine de tanınırlığı göstermeyebilir. Dilekçe kriterleri, alandaki konuma ilişkin bir argümanın kelime dağarcığı olarak değil, hedefin kendisi olarak ele almıştır.
 
 İkinci örüntü zayıf karşılaştırmalı kanıttır. Yönetmelik, en tepedeki küçük yüzdelik dilimde yer alıp almadığınızı sorar; bu bir karşılaştırmadır. Yine de birçok dilekçe lehtarı meslektaşlarına göre konumlandıran hiçbir şey içermez: ne atıf yüzdeliği, ne sıralama, ne bir ödülün seçicilik oranı, ne de ücret verisi. Karşılaştırma olmadan memurun alanın zirvesini tespit etmesi için bir dayanağı olmaz.
 

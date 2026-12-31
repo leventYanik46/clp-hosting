@@ -11,6 +11,7 @@ tags:
   - L-1
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-09-15T17:01:58.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "L-1A Managerial Capacity: Personnel and Function Managers"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     How USCIS reads L-1A managerial capacity, the difference between a personnel manager and a function manager, and how small companies can document the role.
 ---
-Managerial capacity for an L-1A visa does not depend on a job title. A "General Manager" who spends the day answering customer emails, invoicing clients and running the warehouse is not a manager for immigration purposes, and USCIS will say so. What matters is how the employee spends the working day, who does the operational work, and whether the person exercises real authority. This is the single most litigated question in L-1A practice, so it pays to understand the definition before writing the job description.
+Managerial capacity for an L-1A visa does not depend on a job title. A "General Manager" who spends the day answering customer emails, invoicing clients and running the warehouse is not a manager for immigration purposes, and USCIS will say so. What matters is how the employee spends the working day, who does the operational work, and whether the person exercises real authority. This is one of the most litigated questions in L-1A practice, so it pays to understand the definition before writing the job description.
 
 ## The legal definition of managerial capacity
 
@@ -47,19 +48,19 @@ A function manager manages an essential function, such as a product line, a regi
 
 ## The small company problem
 
-Most L-1A denials involve small U.S. offices. With two or three employees, USCIS asks a fair question: who is doing the selling, the bookkeeping and the customer service, if not the manager? The statute gives some protection. When staffing levels are used as a factor, USCIS must consider the reasonable needs of the organization in light of its overall purpose and stage of development. A company that outsources payroll, logistics and accounting to vendors can show those vendors as part of its operating structure.
+L-1A denials often involve small U.S. offices. With two or three employees, USCIS asks a fair question: who is doing the selling, the bookkeeping and the customer service, if not the manager? The statute gives some protection. When staffing levels are used as a factor, USCIS must consider the reasonable needs of the organization in light of its overall purpose and stage of development. A company that outsources payroll, logistics and accounting to vendors can show those vendors as part of its operating structure.
 
 That protection only works with evidence. Useful items include vendor contracts and invoices, a breakdown of the beneficiary's duties with the percentage of time spent on each, and an explanation of how the company's model works without a large in-house staff. Vague phrases like "oversees operations" and "ensures success" add nothing. Specific statements do: "approves the annual budget for the U.S. subsidiary," "hired and supervises the sales director and the controller," "sets pricing for the North American market."
 
 ## The role abroad must qualify too
 
-The definition applies twice. The beneficiary's job at the foreign company, during the qualifying year, must have been managerial or executive, and so must the U.S. role. Many petitions spend pages on the U.S. job and a single paragraph on the foreign one. Treat the foreign role with the same detail: an organizational chart of the foreign entity, the people the beneficiary supervised there, and the decisions the beneficiary made.
+The U.S. role must always be managerial or executive. The beneficiary's job at the foreign company during the qualifying year is tested too, but not always by the same standard: for a new office it must also have been managerial or executive, while for an established U.S. office [a year in a specialized knowledge job is enough](https://www.uscis.gov/policy-manual/volume-2-part-l-chapter-2), and the two jobs need not match. The EB-1C green card accepts only a managerial or executive year abroad. Many petitions spend pages on the U.S. job and a single paragraph on the foreign one. Treat the foreign role with the same detail: an organizational chart of the foreign entity, the people the beneficiary supervised there, and the decisions the beneficiary made.
 
 If the employee's real value is deep product or process expertise rather than management, an [L-1B specialized knowledge petition](/practice-area/key-services/l-1b-visa) may be the better fit. Our comparison of [L-1A and L-1B visas](/l-1a-vs-l-1b-comparison) explains how to choose between them.
 
 ## Why this matters for the green card
 
-The same definitions control the EB-1C multinational manager green card. A petition that clears L-1A review on a thin record can still fail at the I-140 stage, when USCIS looks at the U.S. company again with more time and a different officer. Building the managerial record carefully from the start makes the later [EB-1C petition requirements](/eb-1c-multinational-manager-requirements) easier to meet, and protects extensions in the meantime.
+The same definitions control the EB-1C multinational manager green card. A petition that clears L-1A review on a thin record can still fail at the I-140 stage, because USCIS judges the green card petition on its own evidence and is not bound by the L-1A approval. Building the managerial record carefully from the start makes the later [EB-1C petition requirements](/practice-area/key-services/eb-1c-green-card) easier to meet, and helps with extensions in the meantime.
 
 If you are preparing an L-1A petition and unsure whether the U.S. role will read as managerial, Capitol Law Partners can review the duties, the organizational chart and the evidence before you file. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

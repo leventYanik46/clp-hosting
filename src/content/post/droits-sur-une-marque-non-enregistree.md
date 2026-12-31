@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-05T08:45:39.468-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Marque non enregistrée : quels droits aux États-Unis ?"
   description: >-
@@ -38,12 +39,12 @@ L'enregistrement au registre principal (Principal Register) de l'USPTO ne crée 
 - Une présomption légale. Le certificat d'enregistrement fait présumer que la marque est valable, que vous en êtes titulaire et que vous avez le droit exclusif de l'utiliser pour les produits et services désignés. Vous remettez au tribunal un certificat au lieu de prouver vos droits à partir de zéro.
 - Le symbole ®, que seule une marque enregistrée peut porter. Le symbole avertit le public et préserve votre faculté d'obtenir la restitution des bénéfices et des dommages-intérêts d'un contrefacteur qui n'avait pas été informé de vos droits par un autre moyen. Notre article sur [le symbole TM et le symbole ®](/fr/symbole-tm-ou-r-quelle-difference) explique dans quels cas chacun est autorisé.
 - Une place dans le registre. Les examinateurs de l'USPTO (examining attorneys) opposent les marques enregistrées aux demandes ultérieures : votre enregistrement peut donc bloquer le dépôt d'un concurrent avant même que le litige n'arrive jusqu'à vous.
-- L'accès à l'inscription auprès des douanes américaines et aux registres de marques des places de marché, qui exigent tous deux un numéro d'enregistrement.
+- L'accès à l'inscription auprès des douanes américaines, ouverte aux seules marques du registre principal, et une position plus solide auprès des registres de marques des places de marché.
 - L'incontestabilité. Après cinq années d'usage continu à compter de l'enregistrement, vous pouvez déposer une déclaration selon la section 15, qui supprime plusieurs des motifs sur lesquels un concurrent pourrait ensuite attaquer l'enregistrement.
 
 ## Peut-on agir en justice pour une marque non enregistrée ?
 
-Oui. La section 43(a) du Lanham Act permet au titulaire d'une marque non enregistrée d'engager une action fédérale pour fausse indication d'origine (false designation of origin), et le droit de la concurrence déloyale des États offre des actions similaires. La difficulté tient à la charge de la preuve. Sans enregistrement, vous devez établir que votre marque est distinctive, que vous l'avez utilisée en premier et que vos droits s'étendent au territoire où le défendeur exerce son activité. Un titulaire enregistré commence le procès avec ces points présumés, et un défendeur qui a adopté la marque après votre date de dépôt ne peut pas prétendre avoir agi de bonne foi.
+Oui. La section 43(a) du Lanham Act permet au titulaire d'une marque non enregistrée d'engager une action fédérale pour fausse indication d'origine (false designation of origin), et le droit de la concurrence déloyale des États offre des actions similaires. La difficulté tient à la charge de la preuve. Sans enregistrement, vous devez établir que votre marque est distinctive, que vous l'avez utilisée en premier et que vos droits s'étendent au territoire où le défendeur exerce son activité. Un titulaire enregistré commence le procès avec ces points présumés, et un défendeur qui a adopté la marque après votre date de dépôt ne peut pas conserver un territoire local en démontrant sa bonne foi.
 
 ## Quand l'enregistrement vaut son coût
 
@@ -53,9 +54,9 @@ Les arguments en faveur de l'absence d'enregistrement sont limités : une entrep
 
 ## Comment protéger les droits que vous avez déjà
 
-Si vous utilisez une marque depuis des années sans l'avoir enregistrée, vous n'avez encore rien perdu. Documentez vos dates de premier usage et conservez les preuves : photographies datées, factures, publicités et captures de pages web. Utilisez le symbole TM pour signaler votre revendication. Déposez ensuite une demande fondée sur l'usage avec l'aide de notre service d'[enregistrement de marques auprès de l'USPTO](/fr/practice-area/key-services/trademark-and-intellectual-property-registration), qui transforme votre priorité existante en un droit inscrit à l'échelle nationale.
+Si vous utilisez une marque depuis des années sans l'avoir enregistrée, vous n'avez peut-être encore rien perdu. Documentez vos dates de premier usage et conservez les preuves : photographies datées, factures, publicités et captures de pages web. Utilisez le symbole TM pour signaler votre revendication. Déposez ensuite une demande fondée sur l'usage avec l'aide de notre service d'[enregistrement de marques auprès de l'USPTO](/fr/practice-area/key-services/trademark-and-intellectual-property-registration). Une fois la marque enregistrée, cette demande ajoute une priorité nationale à compter de la date de dépôt aux droits locaux que vous avez déjà.
 
-Un dernier point pour les utilisateurs de longue date. Si quelqu'un d'autre a enregistré la même marque après que vous avez commencé à l'utiliser, votre usage antérieur peut fonder une requête en annulation de son enregistrement, mais le motif le plus clair pour une telle requête n'est ouvert que dans les cinq ans suivant la date de cet enregistrement. Attendre réduit vos options.
+Un dernier point pour les utilisateurs de longue date. Si quelqu'un d'autre a enregistré la même marque après que vous avez commencé à l'utiliser, votre usage antérieur peut fonder une requête en annulation de son enregistrement, mais le motif le plus clair pour une telle requête n'est ouvert que [dans les cinq ans](https://www.law.cornell.edu/uscode/text/15/1064) suivant la date de cet enregistrement. Attendre réduit vos options.
 
 Si vous vous demandez s'il faut enregistrer une marque que vous utilisez déjà, une consultation avec Capitol Law Partners permet de définir la voie adaptée à votre situation. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

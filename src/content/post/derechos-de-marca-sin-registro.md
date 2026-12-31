@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-05T08:45:39.468-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Derechos de marca sin registro: qué protección tiene"
   description: >-
@@ -38,12 +39,12 @@ El registro en el Registro Principal de la USPTO no crea la marca. Cambia lo que
 - Una presunción legal. El certificado de registro es prueba prima facie de que la marca es válida, de que usted es su titular y de que tiene el derecho exclusivo de usarla en los productos y servicios indicados. Usted le entrega al tribunal un certificado en lugar de probar sus derechos desde cero.
 - El símbolo ®, que solo puede llevar una marca registrada. El símbolo advierte al público y preserva su posibilidad de recuperar las ganancias y los daños de un infractor que no tenía otro aviso de sus derechos. Nuestro artículo sobre [el símbolo TM frente al símbolo ®](/es/diferencia-entre-tm-y-r-en-una-marca) explica cuándo se permite cada uno.
 - Un lugar en el registro. Los abogados examinadores de la USPTO citan las marcas registradas contra solicitudes posteriores, así que su registro puede bloquear la solicitud de un competidor antes de que la disputa llegue a usted.
-- Acceso a la inscripción ante la Aduana de EE. UU. y a los registros de marcas de las plataformas de comercio electrónico, que exigen un número de registro.
+- Acceso a la inscripción ante la Aduana de EE. UU., abierta solo a las marcas del Registro Principal, y una posición más sólida ante los registros de marcas de las plataformas de comercio electrónico.
 - Incontestabilidad. Después de cinco años de uso continuo posterior al registro, puede presentar una declaración bajo la Sección 15 que elimina varios de los motivos por los que un competidor podría atacar el registro más adelante.
 
 ## ¿Puede demandar por una marca no registrada?
 
-Sí. La Sección 43(a) de la Ley Lanham permite al titular de una marca no registrada presentar un reclamo federal por falsa indicación de origen, y las leyes estatales de competencia desleal ofrecen reclamos similares. El problema es la carga de la prueba. Sin un registro, usted debe demostrar que su marca es distintiva, que la usó primero y que sus derechos llegan al territorio donde opera el demandado. Un titular registrado empieza el caso con esos puntos presumidos, y un demandado que adoptó la marca después de su fecha de presentación no puede alegar que actuó de buena fe.
+Sí. La Sección 43(a) de la Ley Lanham permite al titular de una marca no registrada presentar un reclamo federal por falsa indicación de origen, y las leyes estatales de competencia desleal ofrecen reclamos similares. El problema es la carga de la prueba. Sin un registro, usted debe demostrar que su marca es distintiva, que la usó primero y que sus derechos llegan al territorio donde opera el demandado. Un titular registrado empieza el caso con esos puntos presumidos, y un demandado que adoptó la marca después de su fecha de presentación no puede conservar un territorio local demostrando que actuó de buena fe.
 
 ## Cuándo vale la pena el costo del registro
 
@@ -53,9 +54,9 @@ El argumento para no registrar es limitado: un negocio con un solo local, sin pl
 
 ## Cómo proteger los derechos que ya tiene
 
-Si ha usado una marca durante años sin registrarla, todavía no ha perdido nada. Documente sus fechas de primer uso y conserve la evidencia: fotografías fechadas, facturas, anuncios y capturas de páginas web. Use el símbolo TM para indicar su reclamo. Luego presente una solicitud basada en el uso a través de un servicio de [registro de marcas ante la USPTO](/es/practice-area/key-services/trademark-and-intellectual-property-registration), lo que convierte su prioridad existente en un registro de alcance nacional.
+Si ha usado una marca durante años sin registrarla, es posible que todavía no haya perdido nada. Documente sus fechas de primer uso y conserve la evidencia: fotografías fechadas, facturas, anuncios y capturas de páginas web. Use el símbolo TM para indicar su reclamo. Luego presente una solicitud basada en el uso a través de un servicio de [registro de marcas ante la USPTO](/es/practice-area/key-services/trademark-and-intellectual-property-registration). Una vez registrada la marca, eso agrega prioridad nacional desde la fecha de presentación a los derechos locales que ya tiene.
 
-Un punto más para quienes usan una marca desde hace tiempo. Si otra persona registró la misma marca después de que usted empezó a usarla, su uso anterior puede respaldar una petición para cancelar ese registro, pero el fundamento más claro para esa petición solo está disponible dentro de los cinco años siguientes a la fecha de registro. Esperar reduce sus opciones.
+Un punto más para quienes usan una marca desde hace tiempo. Si otra persona registró la misma marca después de que usted empezó a usarla, su uso anterior puede respaldar una petición para cancelar ese registro, pero el fundamento más claro para esa petición solo está disponible [dentro de los cinco años siguientes](https://www.law.cornell.edu/uscode/text/15/1064) a la fecha de registro. Esperar reduce sus opciones.
 
 Si está evaluando si registrar una marca que ya usa, una consulta con Capitol Law Partners puede trazar el camino adecuado para su situación. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

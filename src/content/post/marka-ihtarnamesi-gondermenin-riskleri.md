@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/patent-agreement.jpg
 publishDate: 2026-09-29T08:12:20.573-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Marka İhtarnamesi: Ne Zaman ve Nasıl Gönderilmeli?"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Marka ihtarnamesinde neler yer almalı, ne zaman ters teper, menfi tespit davası riski nedir ve ihtarname size gönderildiyse ne yapmalısınız.
 ---
-Marka ihtarnamesi (cease and desist letter), bir davanın maliyetinin çok küçük bir kısmına mal olur ve şaşırtıcı sayıda uyuşmazlığı bir hafta içinde sona erdirir. Ancak alıcısına sizin vermeyi amaçlamadığınız bir seçim de sunar: durmak, müzakere etmek, sizi görmezden gelmek ya da kendi seçtiği bir mahkemede önce sizi dava etmek. [Marka hakkının korunması ve TTAB süreçleri](/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) alanındaki ekibimizden herhangi bir ihtarname çıkmadan önce, gönderenin konumunun bu cevapların her birine dayanacak kadar güçlü olup olmadığını sorarız.
+Marka ihtarnamesi (cease and desist letter), bir davanın maliyetinin çok küçük bir kısmına mal olur ve bir uyuşmazlığı erkenden sona erdirebilir. Ancak alıcısına sizin vermeyi amaçlamadığınız bir seçim de sunar: durmak, müzakere etmek, sizi görmezden gelmek ya da kendi seçtiği bir mahkemede önce sizi dava etmek. [Marka hakkının korunması ve TTAB süreçleri](/tr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) alanındaki ekibimizden herhangi bir ihtarname çıkmadan önce, gönderenin konumunun bu cevapların her birine dayanacak kadar güçlü olup olmadığını sorarız.
 
 İhtarname bir refleks değil, bir araçtır. Bu aracı kullanıp kullanmayacağınıza nasıl karar vereceğinizi, içine ne yazacağınızı ve ihtarname size geldiğinde ne yapacağınızı aşağıda bulabilirsiniz.
 
@@ -32,15 +33,15 @@ Yapamayacağı şey ise hiçbir şeyi zorla yaptırmaktır. Bir ihtarname, ancak
 
 ## Herhangi bir şey göndermeden önce kendi konumunuzu kontrol edin
 
-Alıcının ilk hamlesi tescilinizi bulup zayıf noktalarını aramak olacaktır. Bu yüzden önce siz bunu yapmalısınız. Tescilin geçerli olduğunu ve Section 8 beyanlarınızın güncel olduğunu teyit edin. Markayı alıcıdan önce kullandığınızı doğrulayın; öncelik onlardaysa ihtarnameniz size karşı bir iptal talebine davetiye çıkarır. Karıştırılma ihtimali (likelihood of confusion) ölçütlerini dürüstçe değerlendirin: markaların benzerliği, malların birbiriyle ilişkisi, satış kanalları, tüketicinin bilgi düzeyi, markanızın gücü ve fiili bir karışıklık yaşanıp yaşanmadığı. Zayıf bir iddiayı abartan bir ihtarname blöf gibi okunur ve blöflerin üstüne gidilir.
+Alıcının ilk hamlesi tescilinizi bulup zayıf noktalarını aramak olacaktır. Bu yüzden önce siz bunu yapmalısınız. Tescilin geçerli olduğunu ve Section 8 beyanlarınızın güncel olduğunu teyit edin. Kullanımdan veya başvuru tarihinizden doğan haklarınızın alıcınınkinden eski olduğunu doğrulayın; öncelik onlardaysa ve tesciliniz beş yılını doldurmadıysa, ihtarnameniz size karşı bir iptal talebine davetiye çıkarır. Karıştırılma ihtimali (likelihood of confusion) ölçütlerini dürüstçe değerlendirin: markaların benzerliği, malların birbiriyle ilişkisi, satış kanalları, tüketicinin bilgi düzeyi, markanızın gücü ve fiili bir karışıklık yaşanıp yaşanmadığı. Zayıf bir iddiayı abartan bir ihtarname blöf gibi okunur ve blöflerin üstüne gidilir.
 
-Tescil ettirmediyseniz bile markayı kullandığınız bölgede örf ve adete dayalı haklarınız (common-law rights) vardır; ancak ihtarname daha zayıf olur ve alıcı kendi başvurusunu yapmak için acele edebilir. [Marka araştırması ve ön inceleme](/tr/practice-area/key-services/trademark-search-and-clearance) ekibimiz, siz bir adım atmadan önce rakip hakların haritasını çıkarabilir.
+Tescil ettirmediyseniz bile markayı kullandığınız bölgede kullanımdan doğan tescilsiz haklarınız (common-law rights) olabilir; ancak ihtarname daha zayıf olur ve alıcı kendi başvurusunu yapmak için acele edebilir. [Marka araştırması ve ön inceleme](/tr/practice-area/key-services/trademark-search-and-clearance) ekibimiz, siz bir adım atmadan önce rakip hakların haritasını çıkarabilir.
 
 ## İhtarnamenin doğurduğu riskler
 
 Üç risk ayrı bir paragrafı hak ediyor.
 
-Menfi tespit davası (declaratory judgment). Dava açmakla tehdit eden bir ihtarname gerçek bir uyuşmazlık (actual controversy) yaratabilir; bu da alıcının, hak ihlali yapmadığının tespitini bir mahkemeden istemek üzere önce dava açmasına imkân tanır. Bu durumda siz onların bulunduğu yargı bölgesinde, onların takvimine göre dava yürütürsünüz. Daha yumuşak bir dil bu riski azaltır, ancak ihtarnamenin etkisini de azaltır; dengeyi alıcının kim olduğu belirler.
+Menfi tespit davası (declaratory judgment). Dava açmakla tehdit eden bir ihtarname [gerçek bir uyuşmazlık (actual controversy)](https://www.law.cornell.edu/uscode/text/28/2201) yaratabilir; bu da alıcının, hak ihlali yapmadığının tespitini bir mahkemeden istemek üzere önce dava açmasına imkân tanır. Bu durumda onların seçtiği bir mahkemede, onların takvimine göre dava yürütmek zorunda kalabilirsiniz. Daha yumuşak bir dil bu riski azaltır ama ortadan kaldırmaz, çünkü mahkemeler tüm koşullara birlikte bakar; ihtarnamenin etkisini de azaltır. Dengeyi alıcının kim olduğu belirler.
 
 Karşı saldırı. İmkânları olan bir alıcı, tescilinizi bir iptal gerekçesi bulmak için inceler: listelenen bazı mallarda kullanılmama, fazla geniş bir mal tanımı, kullanım örneğiyle ilgili bir sorun, bir ürün grubunun terk edilmesi. Bir tane bulurlarsa, tescilinizi ileri sürmek yerine onu savunmak zorunda kalabilirsiniz. Bu gerekçeleri [marka iptal talepleri](/tr/abd-marka-iptal-talebi-gerekceleri) hakkındaki yazımızda açıklıyoruz.
 
@@ -54,13 +55,13 @@ Yerine getirmeyeceğiniz tehditleri, sahip olmadığınız haklara ilişkin iddi
 
 ## İhtarnameyi atlayıp doğrudan başvurmanız gereken durumlar
 
-Bazı durumlar, önceden uyarı yapmadan başvuruda bulunmayı gerektirir. Çakışan bir başvuru yayımlanmışsa ve itiraz süresi yaklaşıyorsa, önce itiraz bildirimini veya süre uzatımı talebini sunun, sonra müzakere edin; süreç [marka başvurusuna itiraz](/tr/ttab-marka-basvurusuna-itiraz-sureci) rehberimizde anlatılıyor. Alıcı sahte ürün satıyorsa, ihtarname ona yalnızca stoklarını başka yere taşımasını söyler; doğru ilk adım bir platform kaldırma talebi veya federal sahtecilik (counterfeiting) davasıdır. Alıcı daha önceki iki ihtarnameyi görmezden geldiyse, üçüncüsü de işe yaramaz. Hesabın farklı olduğu telif hakkı ve ticari sır uyuşmazlıkları için [ihlal durumunda ne zaman ihtarname gönderilmesi gerektiği](/tr/ihtarname-ne-zaman-gonderilmeli-fikri-mulkiyet) yazımıza bakın. Sorun bir alan adıysa, bir UDRP şikâyeti yazışmadan daha hızlı sonuç verebilir; bu konuyu [UDRP şikâyetiyle alan adının nasıl geri alındığı](/tr/udrp-sikayeti-ile-alan-adi-geri-alma) yazımızda ele alıyoruz.
+Bazı durumlar, önceden uyarı yapmadan başvuruda bulunmayı gerektirir. Çakışan bir başvuru yayımlanmışsa ve itiraz süresi yaklaşıyorsa, önce itiraz bildirimini veya süre uzatımı talebini sunun, sonra müzakere edin; süreç [marka başvurusuna itiraz](/tr/ttab-marka-basvurusuna-itiraz-sureci) rehberimizde anlatılıyor. Alıcı sahte ürün satıyorsa, ihtarname ona yalnızca stoklarını başka yere taşımasını söyler; doğru ilk adım genellikle bir platform kaldırma talebi veya, markanız tescilliyse, federal sahtecilik (counterfeiting) davasıdır. Alıcı daha önceki iki ihtarnameyi görmezden geldiyse, üçüncüsü de büyük olasılıkla işe yaramaz. Hesabın farklı olduğu telif hakkı ve ticari sır uyuşmazlıkları için [ihlal durumunda ne zaman ihtarname gönderilmesi gerektiği](/tr/ihtarname-ne-zaman-gonderilmeli-fikri-mulkiyet) yazımıza bakın. Sorun bir alan adıysa, bir UDRP şikâyeti yazışmadan daha hızlı sonuç verebilir; bu konuyu [UDRP şikâyetiyle alan adının nasıl geri alındığı](/tr/udrp-sikayeti-ile-alan-adi-geri-alma) yazımızda ele alıyoruz.
 
 ## İhtarname size gönderildiyse
 
 Görmezden gelmeyin, ama aynı gün de cevap vermeyin. Son tarihi takviminize işleyin. Gönderenin iddia ettiği şeye gerçekten sahip olup olmadığını kontrol edin: tescil numarası, tescilin durumu, listelenen mallar ve gönderenin ilk kullanım tarihinin sizinkiyle karşılaştırması. Yukarıda anlatılan zayıf noktaları arayın, çünkü bunlar sizin savunmalarınızdır. Ardından uymaya, daha dar bir sonuç için müzakere etmeye veya karşı çıkmaya karar verin. Pek çok uyuşmazlık, bir birlikte var olma sözleşmesiyle ya da bir logoda veya ürün tanımında yapılacak, iki tarafın dava bütçesinden çok daha ucuza mal olan küçük bir değişiklikle sulhen çözülür.
 
-İhtarname dava açmakla tehdit ediyorsa ve gönderenin iddiası zayıfsa, kendi menfi tespit davanızı açmak mahkeme seçiminin kontrolünü elinize almanızı sağlayabilir. Bu ciddi bir adımdır ve [fikri mülkiyet davaları ve uyuşmazlık çözümü](/tr/practice-area/key-services/ip-litigation-and-dispute-resolution) ekibimizin danışmanlığıyla atılmalıdır.
+İhtarname dava açmakla tehdit ediyorsa ve gönderenin iddiası zayıfsa, kendi menfi tespit davanızı açmak mahkeme seçiminin kontrolünü elinize almanızı sağlayabilir; ancak mahkeme bu davaya bakıp bakmama konusunda takdir yetkisine sahiptir. Bu ciddi bir adımdır ve [fikri mülkiyet davaları ve uyuşmazlık çözümü](/tr/practice-area/key-services/ip-litigation-and-dispute-resolution) ekibimizin danışmanlığıyla atılmalıdır.
 
 İster bir marka ihtarnamesi hazırlıyor olun ister size gelen bir ihtarnameye nasıl cevap vereceğinize karar veriyor olun, Capitol Law Partners bir pozisyon almadan önce iki taraftaki hakları da değerlendirebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

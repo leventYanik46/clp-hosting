@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-13T13:31:22.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "When to Use TM vs the ® Symbol on Your Brand"
   description: >-
@@ -32,21 +33,21 @@ What the symbols do is signal intent. They tell competitors that you treat the t
 
 The ® symbol may be used once the USPTO issues the registration certificate, and only in connection with the goods and services listed in that registration. A pending application does not qualify, and neither does a Notice of Allowance on an [intent-to-use application](/intent-to-use-trademark-application-explained), because the mark is not registered until the Statement of Use is accepted and the certificate issues. A state trademark registration does not qualify either; the ® symbol is a federal notice.
 
-Section 29 of the Lanham Act gives you two ways to give notice: the ® symbol, or the words "Registered in U.S. Patent and Trademark Office" or the abbreviation "Reg. U.S. Pat. & Tm. Off." The notice matters because, without it, you cannot recover profits or damages from an infringer unless you prove the infringer had actual notice of your registration. Injunctive relief remains available, but the money does not, and in a case over lost sales that is the point.
+[Section 29 of the Lanham Act](https://www.law.cornell.edu/uscode/text/15/1111) gives you two ways to give notice: the ® symbol, or the words "Registered in U.S. Patent and Trademark Office" or the abbreviation "Reg. U.S. Pat. & Tm. Off." The notice matters because, without it, you cannot recover profits or damages from an infringer unless you prove the infringer had actual notice of your registration. Injunctive relief remains available, but the money does not, and in a case over lost sales that is the point.
 
 Registrations on the Supplemental Register may also use the ® symbol. The register you are on affects the presumptions you get, not the notice you may give.
 
 ## What happens if you use ® too early
 
-Using the ® symbol on an unregistered mark is improper. In most cases the consequence is a correction: an examining attorney who sees ® on a specimen for a mark that is not registered may ask for an explanation, and you remove the symbol. The problem becomes serious when the use looks deliberate. A knowing claim that a mark is registered when it is not can be treated as a misrepresentation to the public, and opposing parties raise it in [trademark enforcement and TTAB proceedings](/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) to argue that you came to the dispute with unclean hands. That argument can cost you remedies you would otherwise have earned.
+Using the ® symbol on an unregistered mark is improper. In most cases the consequence is a correction: an examining attorney who sees ® on a specimen for a mark that is not registered will point out that the symbol may not be used before registration, and you remove it. The problem becomes serious when the use looks deliberate. Using ® on an unregistered mark on purpose, to mislead the public, is fraud, and opposing parties raise it in [trademark enforcement and TTAB proceedings](/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) to argue that you came to the dispute with unclean hands. That argument can cost you remedies you would otherwise have earned.
 
-Foreign brand owners run into a related trap. A registration in Türkiye, the European Union or anywhere else does not permit the ® symbol in the United States. If your packaging carries ® because of a home-country registration, it should carry TM in the U.S. market until the USPTO registration issues.
+Foreign brand owners run into a related trap. A registration in Türkiye, the European Union or anywhere else is not a U.S. registration, and the ® you may use at home does not count as notice of registration under U.S. law. The USPTO accepts ® on a foreign applicant's specimen when it reflects a registration in a country that uses the symbol, but a buyer or opponent in the United States is likely to read it as a federal registration. If your packaging carries ® because of a home-country registration, TM is the safer choice in the U.S. market until the USPTO registration issues.
 
 ## Where to put the symbol
 
 There is no rule requiring the symbol on every appearance of the mark. Common practice is a superscript symbol at the upper right of the mark on its first or most prominent use on a page, package or screen, with a footer notice stating that the mark is a registered trademark of your company. For a logo, the symbol sits at the edge of the design. For a word mark used in body text, a single symbol on the first mention is enough.
 
-Keep the symbol consistent with the registration. If you registered a word mark, you may use ® with the word in any stylization. If you registered only a logo, the ® belongs with the logo, and the plain word should carry TM until a word-mark registration issues through our [trademark registration](/practice-area/key-services/trademark-and-intellectual-property-registration) practice.
+Keep the symbol consistent with the registration. If you registered a word mark in standard characters, you may use ® with the word in any stylization. If you registered only a logo, the ® belongs with the logo, and the plain word should carry TM until a word-mark registration issues through our [trademark registration](/practice-area/key-services/trademark-and-intellectual-property-registration) practice.
 
 ## Mistakes we see on packaging and websites
 

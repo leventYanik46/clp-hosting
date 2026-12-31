@@ -11,6 +11,7 @@ tags:
   - L-1
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-09-15T17:01:58.360-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Fonctions de gestionnaire L-1A : personnel ou fonction"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Fonctions de gestionnaire L-1A : lecture de l'USCIS, gestionnaire de personnel ou gestionnaire fonctionnel, et preuves utiles pour une petite société.
 ---
-Pour un visa L-1A, les fonctions de gestionnaire (managerial capacity) ne dépendent pas de l'intitulé du poste. Un « directeur général » (General Manager) qui passe ses journées à répondre aux courriels des clients, à établir les factures et à faire tourner l'entrepôt n'est pas un gestionnaire au sens du droit de l'immigration, et l'USCIS le dira. Ce qui compte, c'est la manière dont le salarié occupe sa journée de travail, la personne qui accomplit le travail opérationnel et l'exercice effectif d'une autorité. C'est la question la plus contentieuse de la pratique du L-1A : mieux vaut donc comprendre la définition avant de rédiger la description de poste.
+Pour un visa L-1A, les fonctions de gestionnaire (managerial capacity) ne dépendent pas de l'intitulé du poste. Un « directeur général » (General Manager) qui passe ses journées à répondre aux courriels des clients, à établir les factures et à faire tourner l'entrepôt n'est pas un gestionnaire au sens du droit de l'immigration, et l'USCIS le dira. Ce qui compte, c'est la manière dont le salarié occupe sa journée de travail, la personne qui accomplit le travail opérationnel et l'exercice effectif d'une autorité. C'est l'une des questions les plus contentieuses de la pratique du L-1A : mieux vaut donc comprendre la définition avant de rédiger la description de poste.
 
 ## La définition légale des fonctions de gestionnaire
 
@@ -47,19 +48,19 @@ Le gestionnaire fonctionnel (function manager) gère une fonction essentielle, c
 
 ## Le problème des petites sociétés
 
-La plupart des refus de L-1A concernent de petits bureaux américains. Avec deux ou trois salariés, l'USCIS pose une question légitime : qui s'occupe des ventes, de la comptabilité et du service client, si ce n'est le gestionnaire ? La loi offre une certaine protection. Lorsque l'effectif est pris en compte, l'USCIS doit tenir compte des besoins raisonnables de l'organisation au regard de son objet général et de son stade de développement. Une société qui confie la paie, la logistique et la comptabilité à des prestataires extérieurs peut présenter ces prestataires comme faisant partie de sa structure opérationnelle.
+Les refus de L-1A concernent souvent de petits bureaux américains. Avec deux ou trois salariés, l'USCIS pose une question légitime : qui s'occupe des ventes, de la comptabilité et du service client, si ce n'est le gestionnaire ? La loi offre une certaine protection. Lorsque l'effectif est pris en compte, l'USCIS doit tenir compte des besoins raisonnables de l'organisation au regard de son objet général et de son stade de développement. Une société qui confie la paie, la logistique et la comptabilité à des prestataires extérieurs peut présenter ces prestataires comme faisant partie de sa structure opérationnelle.
 
 Cette protection ne joue qu'avec des preuves. Parmi les pièces utiles figurent les contrats et factures des prestataires, une ventilation des fonctions du bénéficiaire avec le pourcentage de temps consacré à chacune, et une explication de la manière dont le modèle de la société fonctionne sans un important personnel interne. Des formules vagues comme « supervise les opérations » ou « assure la réussite » n'apportent rien. Les affirmations précises, elles, comptent : « approuve le budget annuel de la filiale américaine », « a recruté et encadre le directeur commercial et le contrôleur financier », « fixe les prix pour le marché nord-américain ».
 
 ## Le poste à l'étranger doit aussi remplir les conditions
 
-La définition s'applique deux fois. Le poste du bénéficiaire au sein de la société étrangère, pendant l'année de référence, doit avoir relevé de fonctions de gestionnaire ou de cadre dirigeant, et il en va de même du poste américain. De nombreuses pétitions consacrent des pages au poste américain et un seul paragraphe au poste à l'étranger. Traitez le poste à l'étranger avec le même niveau de détail : un organigramme de l'entité étrangère, les personnes que le bénéficiaire y encadrait et les décisions qu'il y prenait.
+Le poste américain doit toujours relever de fonctions de gestionnaire ou de cadre dirigeant. Le poste du bénéficiaire au sein de la société étrangère, pendant l'année de référence, est lui aussi examiné, mais pas toujours selon le même critère : pour un nouveau bureau, il doit également avoir relevé de fonctions de gestionnaire ou de cadre dirigeant, alors que pour un bureau américain déjà établi, [une année dans un poste fondé sur des connaissances spécialisées suffit](https://www.uscis.gov/policy-manual/volume-2-part-l-chapter-2), et les deux postes n'ont pas à être identiques. La green card EB-1C n'accepte à l'étranger qu'une année passée dans des fonctions de gestionnaire ou de cadre dirigeant. De nombreuses pétitions consacrent des pages au poste américain et un seul paragraphe au poste à l'étranger. Traitez le poste à l'étranger avec le même niveau de détail : un organigramme de l'entité étrangère, les personnes que le bénéficiaire y encadrait et les décisions qu'il y prenait.
 
 Si la véritable valeur du salarié tient à une expertise approfondie d'un produit ou d'un procédé plutôt qu'à la gestion, une [pétition L-1B pour connaissances spécialisées](/fr/practice-area/key-services/l-1b-visa) peut mieux convenir. Le choix entre le L-1A et le L-1B mérite alors d'être tranché avant le dépôt.
 
 ## Pourquoi c'est important pour la green card
 
-Les mêmes définitions régissent la green card EB-1C réservée aux gestionnaires de multinationales. Une pétition qui franchit l'examen L-1A avec un dossier mince peut tout de même échouer au stade de l'I-140, lorsque l'USCIS réexamine la société américaine avec plus de temps et un autre agent. Constituer soigneusement le dossier de gestion dès le départ facilite le respect ultérieur des conditions de la pétition EB-1C et protège, entre-temps, les prolongations.
+Les mêmes définitions régissent la green card EB-1C réservée aux gestionnaires de multinationales. Une pétition qui franchit l'examen L-1A avec un dossier mince peut tout de même échouer au stade de l'I-140, car l'USCIS juge la pétition de green card sur ses propres preuves et n'est pas lié par l'approbation du L-1A. Constituer soigneusement le dossier de gestion dès le départ facilite le respect ultérieur des [conditions de la pétition EB-1C](/fr/practice-area/key-services/eb-1c-green-card) et aide, entre-temps, pour les prolongations.
 
 Si vous préparez une pétition L-1A et ne savez pas si le poste américain sera considéré comme un poste de gestionnaire, Capitol Law Partners peut examiner les fonctions, l'organigramme et les preuves avant le dépôt. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

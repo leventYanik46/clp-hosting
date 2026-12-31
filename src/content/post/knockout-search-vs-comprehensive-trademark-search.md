@@ -11,6 +11,7 @@ tags:
   - Trademark
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-17T08:01:53.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Comprehensive Trademark Search vs Knockout: Differences"
   description: >-
@@ -20,15 +21,15 @@ seo:
   description: >-
     A comprehensive trademark search covers federal, state, common-law and web sources; a knockout search checks the USPTO only. Which one you need at each stage.
 ---
-A knockout search answers one question: is this name obviously taken? A comprehensive trademark search answers a harder one: is this name safe to build a brand on? The first takes hours and looks only at the USPTO database. The second takes days, reaches sources the USPTO never sees and ends in a written opinion. Most naming projects need both, in that order, and the mistake we see most often at CLP's [trademark clearance search service](/practice-area/key-services/trademark-search-and-clearance) is treating a clean knockout result as clearance.
+A knockout search answers one question: is this name obviously taken? A comprehensive trademark search answers a harder one: is this name safe to build a brand on? The first is quick and looks only at the USPTO database. The second takes longer, reaches sources the USPTO does not check for conflicts and ends in a written opinion. Most naming projects need both, in that order, and the mistake we see most often at CLP's [trademark clearance search service](/practice-area/key-services/trademark-search-and-clearance) is treating a clean knockout result as clearance.
 
 ## What a knockout search covers
 
-A knockout search reviews federal applications and registrations for marks identical or very close to yours on related goods and services. It includes pending applications, which matter because an earlier-filed application will be cited against yours even though it has not registered. A good knockout search also checks obvious phonetic equivalents and the dominant word of the mark on its own.
+A knockout search reviews federal applications and registrations for marks identical or very close to yours on related goods and services. It includes pending applications, which matter because a conflicting application filed before yours can stop you even before it registers: the USPTO [suspends your application](https://www.uspto.gov/trademarks/search/federal-trademark-searching) until the earlier one is registered or abandoned, and refuses yours if it registers. A good knockout search also checks obvious phonetic equivalents and the dominant word of the mark on its own.
 
-Its job is elimination. If a direct hit exists, the name is dead and no further money should be spent on it. Because it is quick and inexpensive, a knockout search is the right tool for a list of five or ten candidate names, and it typically removes most of them. Our guide to [how to search for a trademark](/how-to-search-for-a-trademark) describes how to run a reasonable version of this yourself.
+Its job is elimination. If a direct hit exists, the name is usually dead and no further money should be spent on it. Because it is quick and inexpensive, a knockout search is the right tool for a list of five or ten candidate names, and it typically removes most of them. Our guide to [how to search for a trademark](/how-to-search-for-a-trademark) describes how to run a reasonable version of this yourself.
 
-What a knockout search cannot do is confirm availability. It misses state registrations, unregistered users, design marks that conflict with your logo, and the long tail of spelling and translation variants that an examining attorney will find with better tools and more time.
+What a knockout search cannot do is confirm availability. It misses state registrations, unregistered users, design marks that conflict with your logo, and the long tail of spelling and translation variants that an examining attorney may still find.
 
 ## What a comprehensive trademark search adds
 
@@ -57,7 +58,7 @@ No search finds every unregistered use. A business with a single storefront and 
 
 ## The cost and timing tradeoff
 
-A knockout search is cheap enough to run on every candidate. A comprehensive search costs more and takes longer because the report is compiled from many sources and then analyzed mark by mark, so it is reserved for the names you are ready to adopt. Set against the price of a [trademark office action response](/practice-area/key-services/trademark-office-action-responses) after a refusal, an opposition proceeding, or a rebrand after launch, it is the least expensive step in the process. Build it into the naming timeline rather than treating it as a formality the week before filing.
+A knockout search is cheap enough to run on every candidate. A comprehensive search costs more and takes longer because the report is compiled from many sources and then analyzed mark by mark, so it is reserved for the names you are ready to adopt. Set against the price of a [trademark office action response](/practice-area/key-services/trademark-office-action-responses) after a refusal, an opposition proceeding, or a rebrand after launch, it is usually the least expensive step in the process. Build it into the naming timeline rather than treating it as a formality the week before filing.
 
 If you have a shortlist and want to know which names deserve a full search, a consultation with Capitol Law Partners can narrow it quickly. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

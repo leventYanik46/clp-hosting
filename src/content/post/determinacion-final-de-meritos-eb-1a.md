@@ -12,38 +12,39 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-14T12:50:10.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Determinación final de méritos EB-1A: el paso Kazarian"
   description: >-
-    En la determinación final de méritos fracasan la mayoría de las EB-1A. Qué pondera USCIS tras los tres criterios y cómo armar un expediente que la supere.
+    Una EB-1A puede cumplir tres criterios y aun así ser negada. Qué pondera USCIS en la determinación final de méritos y cómo armar un expediente que la supere.
 seo:
   title: "Determinación final de méritos EB-1A: el paso Kazarian"
   description: >-
-    En la determinación final de méritos fracasan la mayoría de las EB-1A. Qué pondera USCIS tras los tres criterios y cómo armar un expediente que la supere.
+    Una EB-1A puede cumplir tres criterios y aun así ser negada. Qué pondera USCIS en la determinación final de méritos y cómo armar un expediente que la supere.
 ---
-La mayoría de las peticiones EB-1A que se niegan no se niegan por no cumplir los criterios. Se niegan en la determinación final de méritos (final merits determination), el segundo paso del análisis que USCIS aplica desde Kazarian v. USCIS, en el que el oficial deja de lado la lista de verificación y pregunta si el expediente en su conjunto demuestra un reconocimiento nacional o internacional sostenido y un lugar entre el pequeño porcentaje que está en la cima misma del campo. Los peticionarios que se preparan para el primer paso y no para el segundo son los que reciben una decisión que reconoce tres criterios y, aun así, niega el caso. Nuestra página sobre la [green card EB-1A por habilidad extraordinaria](/es/practice-area/key-services/eb-1a-green-card) describe los diez criterios; este artículo trata de lo que ocurre después de cumplirlos.
+Una petición EB-1A puede cumplir tres de los criterios y aun así ser negada. Eso ocurre en la determinación final de méritos (final merits determination), el segundo paso del análisis que USCIS aplica desde Kazarian v. USCIS, en el que el oficial deja de lado la lista de verificación y pregunta si el expediente en su conjunto demuestra un reconocimiento nacional o internacional sostenido y un lugar entre el pequeño porcentaje que está en la cima misma del campo. Los peticionarios que se preparan para el primer paso y no para el segundo corren el riesgo de recibir una decisión que reconoce tres criterios y, aun así, niega el caso. Nuestra página sobre la [green card EB-1A por habilidad extraordinaria](/es/practice-area/key-services/eb-1a-green-card) describe los diez criterios; este artículo trata de lo que ocurre después de cumplirlos.
 
 ## De dónde surge la determinación final de méritos
 
-El reglamento, en 8 CFR 204.5(h)(3), enumera diez criterios y establece que el peticionario debe cumplir al menos tres. Durante años, los oficiales interpretaron que cada elemento de evidencia debía demostrar por sí solo la habilidad extraordinaria, lo que hacía casi imposible cumplir los criterios. En Kazarian v. USCIS, el Noveno Circuito rechazó ese enfoque y separó dos preguntas: primero, si la evidencia cumple los términos literales de cada criterio y, segundo, si el peticionario ha demostrado una habilidad extraordinaria tal como la definen la ley y el reglamento. USCIS adoptó ese marco de dos pasos en su guía de políticas y lo aplica en todos los casos EB-1A, y también en los casos EB-1B.
+El reglamento, en [8 CFR 204.5(h)(3)](https://www.law.cornell.edu/cfr/text/8/204.5), enumera diez criterios y pide evidencia de al menos tres, salvo que el peticionario tenga un premio importante reconocido internacionalmente. En Kazarian v. USCIS (2010), la agencia había exigido probar cómo habían reaccionado otros investigadores a un artículo antes de tomarlo en cuenta. El Noveno Circuito resolvió que la agencia no puede añadir requisitos propios a los criterios y separó dos preguntas: primero, si la evidencia cumple los términos literales de cada criterio y, segundo, si el peticionario ha demostrado una habilidad extraordinaria tal como la definen la ley y el reglamento. USCIS adoptó ese marco de dos pasos en su [guía de políticas](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) y lo aplica a las peticiones EB-1A, y también a las EB-1B. Los tribunales no han sido unánimes: un juez federal de Nebraska rechazó ese marco en enero de 2026 (Mukherji v. Miller), pero el Undécimo Circuito lo confirmó el 11 de diciembre de 2026 ([Pons-Puig](https://media.ca11.uscourts.gov/opinions/pub/files/202511236.pdf)), como lo había hecho el Quinto Circuito en 2022, y USCIS lo sigue aplicando.
 
-La consecuencia práctica es que los criterios se han vuelto más fáciles de cumplir en el papel, y la verdadera contienda se ha trasladado al segundo paso.
+La consecuencia práctica es que cada criterio se lee según sus términos literales, y la pregunta de cuánto prueba la evidencia pasa al segundo paso. Una petición que no supera el primer paso nunca llega al segundo, así que prepárese para ambos.
 
 ## Qué pondera USCIS en el segundo paso
 
-En la determinación final de méritos de un caso EB-1A, el oficial vuelve a examinar la misma evidencia, esta vez en términos cualitativos. Las preguntas incluyen:
+En la determinación final de méritos de un caso EB-1A, el oficial examina el expediente en su conjunto, incluida la evidencia que no encaja en ningún criterio, esta vez en términos cualitativos. Las preguntas incluyen:
 
 - Premios: ¿fueron competitivos, de alcance nacional o internacional y otorgados por excelencia en el campo, o fueron institucionales, regionales o de nivel estudiantil?
 - Prensa: ¿los grandes medios o las publicaciones profesionales escribieron sobre usted y su trabajo, o usted apareció en una lista, en una mención de pasada o en un espacio pagado?
 - Evaluación del trabajo de otros: ¿revisó artículos para revistas y congresos de forma ocasional, como hacen muchos investigadores, o cumplió una función selectiva que refleja su posición?
 - Contribuciones: ¿otros citaron, licenciaron, adoptaron o desarrollaron su trabajo, y puede demostrarse con datos y no con adjetivos?
-- Cargos y remuneración: ¿fue usted esencial para una organización con una reputación distinguida documentada, y su remuneración es alta en comparación con datos salariales confiables para su campo y su ubicación?
+- Cargos y remuneración: ¿desempeñó usted una función de liderazgo o crítica en una organización con una reputación distinguida documentada, y su remuneración es alta en comparación con datos salariales confiables para su campo y su ubicación?
 
 El oficial también considera si el reconocimiento es sostenido. Un estallido de atención hace cinco años seguido de silencio plantea la pregunta de si usted sigue hoy en la cima del campo. Y el oficial considera el campo en sí: la comparación se hace con otros profesionales de su campo, por lo que la forma en que se define el campo importa.
 
 ## Por qué fracasan aquí las peticiones
 
-El patrón común es un historial que es bueno según cualquier criterio ordinario, pero que se lee como el típico de un profesional productivo. Un investigador con veinte publicaciones, citas modestas, revisión por pares rutinaria y cartas de colaboradores cumple tres criterios y no demuestra reconocimiento. Un fundador con una empresa financiada, prensa local y un salario alto cumple tres criterios y no demuestra reconocimiento. La petición trató los criterios como el objetivo, en lugar de como el vocabulario de un argumento sobre su posición en el campo.
+Un patrón común es un historial que es bueno según cualquier criterio ordinario, pero que se lee como el típico de un profesional productivo. Un investigador con veinte publicaciones, citas modestas, revisión por pares rutinaria y cartas de colaboradores puede cumplir tres criterios y aun así no demostrar reconocimiento. Un fundador con una empresa financiada, artículos en la prensa especializada y un salario alto puede cumplir tres criterios y aun así no demostrar reconocimiento. La petición trató los criterios como el objetivo, en lugar de como el vocabulario de un argumento sobre su posición en el campo.
 
 Un segundo patrón es la evidencia comparativa débil. El reglamento pregunta si usted se encuentra entre el pequeño porcentaje que está en la cima misma, lo cual es una comparación, y sin embargo muchas peticiones no incluyen nada que ubique al beneficiario frente a sus pares: ningún percentil de citas, ninguna clasificación, ninguna tasa de selectividad de un premio, ningún dato salarial. Sin comparación, el oficial no tiene base para concluir que usted está en la cima del campo.
 

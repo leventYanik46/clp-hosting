@@ -1,6 +1,6 @@
 ---
-title: 'Amerika’da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekiyor? '
-excerpt: "Amerika’da Çalışma İzni Nasıl Alınır? Gerekli Vizeler Neler? H-1B Vizesi ve EB-2 Vizesi Gibi Programlar ve Şartları. Vize, Çalışma İzni ve Green Card Arasındaki Farklar Nelerdir? Bu rehber, hangi meslek gruplarının hangi başvuru yollarına daha uygun olduğunu ve sürecin nasıl planlanması gerektiğini açıklar."
+title: 'Amerika’da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekiyor?'
+excerpt: "Amerika'da çalışma izni; bir çalışma vizesi, çalışma izni kartı (EAD) veya green card ile alınır. H-1B, L-1, O-1, E-1, E-2 ve EB yollarının kimlere uyduğunu, şartlarını ve gereken belgeleri karşılaştırıyoruz."
 category: Vize & Green Card
 lang: tr
 service: business-employment-immigration-solutions
@@ -8,161 +8,109 @@ image: /images/amerika-da-nasil-calisma-vizesi-alinir.jpeg
 imageWidth: 1024
 imageHeight: 684
 publishDate: 2025-12-21T20:10:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/tr/amerikada-calisma-izni-nasil-alinir-hangi-vize-gerekiyor
-  description: "Amerika’da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekiyor? Vize İçin Gerekli Belgeler.  E-1 / E-2 mi, H-1B mi? Hangi Vize Kimler İçin Daha Uygun? Capitol\_Law\_Partners\_ile Amerika’da Çalışma ve Göçmenlik Sürecinizi Yönetmek.."
-  title: "Amerika’da Çalışma İzni Nasıl Alınır?"
+  description: "Amerika'da çalışma izni nasıl alınır, hangi vize gerekir? H-1B, L-1, O-1, E-1, E-2, çalışma izni kartı (EAD) ve green card şartlarını karşılaştırıyoruz."
+  title: "Amerika'da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekir?"
 seo:
-  description: "Amerika’da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekiyor? Vize İçin Gerekli Belgeler.  E-1 / E-2 mi, H-1B mi? Hangi Vize Kimler İçin Daha Uygun? Capitol\_Law\_Partners\_ile Amerika’da Çalışma ve Göçmenlik Sürecinizi Yönetmek.."
+  description: "Amerika'da çalışma izni nasıl alınır, hangi vize gerekir? H-1B, L-1, O-1, E-1, E-2, çalışma izni kartı (EAD) ve green card şartlarını karşılaştırıyoruz."
   canonicalOverride: >-
     https://capitollawpartners.com/tr/amerikada-calisma-izni-nasil-alinir-hangi-vize-gerekiyor
-  title: "Amerika’da çalışma izni için hangi vize gerekir?"
+  title: "Amerika'da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekir?"
 ---
-## **Amerika’da Çalışma İzni Nasıl Alınır?** 
+Amerika'da çalışma izni üç yoldan alınır: belirli bir işverene veya işletmeye bağlı bir çalışma vizesi (H-1B, L-1, O-1, E-1, E-2), USCIS'in verdiği çalışma izni kartı (EAD) veya green card. Türkiye'den başvurup her işte kullanabileceğiniz genel bir çalışma izni belgesi yoktur. Hangi vizenin gerektiği iş teklifinize, eğitiminize, Türkiye'deki şirketinizle bağınıza ve yatırımınıza bağlıdır.
 
-Amerika’da çalışma izni almak isteyen kişilerin, yalnızca bir iş bulmaları yeterli değildir. Amerika’da iş yapmayı planlayan kişilerin, ticari planlama yaparken aynı zamanda göçmenlik planlamasını da birlikte düşünmesi gerekir. Çünkü Amerika’da iş yapayım dediğinizde, ticaretin yanında göçmenlik ana bir unsur olarak karşınıza çıkar. Uzun süre Amerika’da nasıl bulunacağınız, giriş çıkışlarda problem yaşayıp yaşamayacağınız, sosyal güvenlik numarasını nasıl alacağınız ve çalışma iznini hangi statüyle elde edeceğiniz bu planlamanın temel parçalarıdır. 
+Ayrımı [8 CFR 274a.12](https://www.law.cornell.edu/cfr/text/8/274a.12) yapar. Green card sahipleri gibi bazı kişiler her işverenle çalışabilir. H-1B, L-1, O-1, E-1 ve E-2 sahipleri yalnızca statülerinin bağlı olduğu işveren veya işletme için çalışabilir. Statü düzeltme başvurusu bekleyenler gibi üçüncü bir grup ise işe başlamadan önce Form I-765 ile izin almak zorundadır. İşveren üzerinden yürüyen dosyaları [İş ve İstihdam Göçmenlik Çözümleri](/tr/practice-area/key-services/business-employment-immigration-solutions) sayfamızda anlatıyoruz.
 
-Bu nedenle Amerika’da çalışmak isteyen kişilerin, en başta hangi vizeyle Amerika’da bulunacaklarını netleştirmeleri gerekir. 
+## Amerika'da çalışmak için şartlar nelerdir, hangi vize gerekir?
 
+Temel şart, statünüzün çalışmaya izin vermesi ve yaptığınız işin bu statünün kapsamında kalmasıdır. Hangi vizeye bakmanız gerektiğini durumunuza uyan satır gösterir:
 
+| Durumunuz | Vize veya yol | Başvuruyu kim yapar? |
+|---|---|---|
+| ABD'li bir işverenden, lisans derecesi isteyen bir uzmanlık işi teklifi aldınız | [H-1B](/tr/practice-area/key-services/h-1b-visa) | İşveren |
+| Son üç yılda en az bir yıl kesintisiz olarak ABD dışında çalıştığınız şirket sizi ABD'deki bağlı şirketine yönetici olarak (L-1A) veya özel bilginiz nedeniyle (L-1B) gönderiyor | [L-1A](/tr/practice-area/key-services/l-1a-visa) veya [L-1B](/tr/practice-area/key-services/l-1b-visa) | Şirket |
+| Bilim, iş dünyası, spor, eğitim veya sanatta alanınızın üst düzeyinde tanınıyorsunuz | [O-1A](/tr/practice-area/key-services/o-1a-visa) veya [O-1B](/tr/practice-area/key-services/o-1b-visa) | ABD'li işveren veya acente |
+| Türkiye ile ABD arasında düzenli ve önemli ölçüde ticaret yapıyorsunuz | [E-1](/tr/practice-area/key-services/e-1-visa) | Siz veya şirketiniz |
+| ABD'de yöneteceğiniz bir işletmeye önemli miktarda yatırım yapıyorsunuz | [E-2](/tr/practice-area/key-services/e-2-visa) | Siz veya şirketiniz |
+| Tarım dışında mevsimlik veya geçici bir işe alınıyorsunuz | [H-2B](/tr/practice-area/key-services/h-2b-visa) | İşveren |
+| Türkiye'de en az bir dönemi tamamlamış tam zamanlı üniversite öğrencisisiniz, yazın çalışmak istiyorsunuz | [J-1](/tr/practice-area/key-services/j-1-visa) (Summer Work Travel) | Program sponsoru üzerinden siz |
+| Kalıcı bir iş teklifi aldınız | [EB-3](/tr/practice-area/key-services/eb-3-green-card) veya EB-2 green card | İşveren |
 
-### **Amerika’da Çalışmak İçin Şartlar** 
+## H-1B vizesi için ne gerekir?
 
- Amerika’da çalışabilmek için kişinin eğitim geçmişi, mesleki tecrübesi ve Amerika’da yapacağı işin bu geçmişle uyumlu olması beklenir. Aynı zamanda bir Amerikan işvereninin size uygun bir pozisyon için sponsor olması gerekir. 
+H-1B için ABD'li bir işverenin, doğrudan ilgili bir alanda en az lisans derecesi isteyen bir iş teklif etmesi gerekir. Sizin de bu dereceye, dengine veya mevzuatın denk saydığı eğitim ve deneyime sahip olmanız aranır. Mühendislik, bilişim, finans, mimarlık ve sağlık sık görülen alanlardır. Meslek için eyalet ruhsatı (license) aranıyorsa, genellikle dilekçe onaylanmadan önce o ruhsatı da almış olmanız gerekir.
 
- 
+İşveren önce ABD Çalışma Bakanlığı'na çalışma koşulları başvurusunu (Labor Condition Application) onaylatır, ardından USCIS'e Form I-129 sunar. Yıllık kotaya tabi işverenler bundan önce, genellikle mart ayında yapılan elektronik kayda katılır. Seçim artık düz bir kura değildir: Şubat 2026'dan bu yana [ücret düzeyine göre ağırlıklıdır](https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season). En yüksek ücret düzeyindeki aday havuza dört kez, en düşük düzeydeki bir kez girer. Kamu üniversiteleri, kâr amacı gütmeyen üniversiteler ve bazı araştırma kurumları kotadan muaftır; kâr amaçlı üniversiteler muaf değildir.
 
-“Amerika’da iş yapayım” düşüncesi ortaya çıktığında, bunun yalnızca ticari bir karar olmadığı; aynı zamanda göçmenlik statüsüyle doğrudan bağlantılı olduğu unutulmamalıdır. 
+ABD dışındaki çalışanlar için getirilen 100.000 dolarlık ödeme, Aralık 2026 itibarıyla [mahkeme kararları nedeniyle tahsil edilmiyor](https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations). Temyiz sürdüğü için bu durum değişebilir; işveren dilekçeyi sunmadan hemen önce güncel durumu kontrol etmelidir. Başvuru adımları ve işveren değişikliği kuralları [H-1B vizesi](/tr/practice-area/key-services/h-1b-visa) sayfamızdadır.
 
- 
+## E-1 / E-2 mi, H-1B mi?
 
-### **Amerika H-1B Vizesi ve EB-2 Vizesi Gibi Programlar** 
+Elinizde uzmanlık gerektiren bir iş teklifi varsa genellikle H-1B, kendi işinizi kuruyor veya Türkiye ile ticaret yapıyorsanız E-1 ya da E-2 daha uygundur. Türk vatandaşları E vizelerinin ikisine de başvurabilir: Türkiye, [ABD Dışişleri Bakanlığı'nın antlaşma listesinde](https://fam.state.gov/FAM/09FAM/09FAM040209.html) hem E-1 hem E-2 için yer alır.
 
-Amerika H-1B vizesi, Amerika’da bir sponsor işverenin size uygun bir pozisyon teklifi sunması sonucunda alınabilen bir çalışma vizesidir. Bu vize türü, profesyonel bir geçmişi olan ve en az dört yıllık üniversite mezuniyetine sahip kişiler için tasarlanmıştır. 
+| | E-1 / E-2 | H-1B |
+|---|---|---|
+| Temel şart | Uluslararası ticaretinin yarısından fazlası Türkiye ile ABD arasında olan bir şirket (E-1) veya riske atılmış, önemli miktarda yatırım (E-2); iki vizede de şirketin en az yarısı Türk vatandaşlarına ait olmalı | Lisans düzeyinde uzmanlık isteyen iş teklifi |
+| Eğitim şartı | Şirket sahibi için yok | İlgili alanda lisans veya dengi |
+| Yıllık kota | Yok | Var, bazı işverenler muaf |
+| Nerede çalışılır? | Vizenin dayandığı işletmede | Dilekçeyi sunan işverende |
+| Süre | Her seferinde en fazla iki yıl; uzatma sayısında sınır yok | Genellikle toplam altı yıl; green card süreci belirli bir aşamaya geldiyse daha uzun |
+| Eş çalışabilir mi? | Evet, ayrı bir izin kartı gerekmez | Yalnızca belirli durumlarda ve EAD alarak |
+| Green card | Doğrudan götürmez; statü bitince ayrılma niyeti aranır | Green card süreciyle birlikte yürütülebilir |
 
- 
+Şirketinizi kurmadan önce vizeyi de planlayın: ortaklık yapısı E vizesinin şartını baştan karşılamalıdır. ABD vatandaşı ortakların payı, çifte vatandaş olsalar bile, Türk ortaklığından sayılmaz; green card sahiplerininki de sayılmaz. İki E vizesi arasındaki seçimi [E-1 ve E-2 farkları](/tr/e-1-ve-e-2-vizesi-farklari) yazımızda ele aldık.
 
-Mühendislik, bilişim, finans, muhasebe, mimarlık, sağlık ve benzeri alanlarda uzmanlık gerektiren pozisyonlar için H-1B vizesi değerlendirilebilir. Burada en önemli kriter, kişinin eğitimi ve tecrübesi ile çalışacağı pozisyonun birbiriyle uyumlu olmasıdır. 
+## İş teklifi olmadan çalışma izni alınır mı?
 
- 
+Evet, ama yollar sınırlıdır. E-1 ve E-2 kendi işinize dayanır. EB-1A (olağanüstü yetenek) ve [EB-2 Ulusal Çıkar Muafiyeti (NIW)](/tr/practice-area/key-services/eb-2-niw-green-card) ise işveren olmadan, kendi adınıza green card dilekçesi vermenize izin verir. EB-2 için ileri derece, lisans üzerine giderek artan sorumluluk içeren beş yıllık deneyim veya istisnai yetenek gerekir; NIW'de ayrıca çalışmanızın ulusal önemi incelenir.
 
-İşverenin de ABD mevzuatına uygun şekilde iş ilanı, sözleşme ve resmi başvuruları yapması gerekir. H-1B vizesinde en büyük handikap ise çekiliş sürecidir. Çekiliş deyince insanlar tereddüt edebiliyor, çünkü başvuru sayısı oldukça yüksektir. Ancak doğru dosya hazırlığı ve uygun pozisyon tanımı sürecin en kritik aşamasıdır. 
+Bu dilekçenin onaylanması tek başına çalışma izni vermez. İzin; ABD'deyseniz I-485 başvurunuza bağlı EAD ile, yurt dışındaysanız göçmen vizesiyle girişten sonra başlar.
 
- 
+## Çalışma izni kartı (EAD) kimlere verilir?
 
-🔗[**H-1B Vizesi ile ilgili daha fazla bilgi için diğer yazımıza göz atabilirsiniz.** ](/tr/h-1-vize-sureci)
+EAD, ABD'de bulunan ve yönetmelikteki kategorilerden birine giren kişilere Form I-765 ile verilir. En sık görülenler:
 
- 
+- Statü düzeltme (Form I-485) başvurusu bekleyenler
+- İltica başvurusu bekleyenler: tam başvurudan 150 gün sonra talep edilebilir, en erken 180 gün dolunca verilebilir; sizin yol açtığınız gecikmeler süreyi durdurur
+- Mezuniyet sonrası uygulamalı eğitim (OPT) yapacak [F-1 öğrencileri](/tr/practice-area/key-services/f-1-visa)
+- Green card süreci belirli bir aşamaya gelmiş H-1B çalışanlarının H-4 statüsündeki eşleri
 
-## **E-1 / E-2 mi, H-1B mi? Hangi Vize Kimler İçin Daha Uygun?** 
+E-1, E-2 ve L-1 sahiplerinin eşleri genellikle karta ihtiyaç duymaz: [statüleri çalışma izni sağlar](https://www.uscis.gov/policy-manual/volume-10-part-b-chapter-2) ve I-94 kaydındaki E-1S, E-2S veya L-2S kodu bunu kanıtlar.
 
- 
+Kartınız varsa yenilemeyi son güne bırakmayın. 30 Ekim 2025'te veya sonrasında yapılan yenileme başvuruları, birkaç istisna dışında [eski kartın süresini artık otomatik olarak uzatmaz](https://www.uscis.gov/working-in-the-united-states/information-for-employers-and-employees/automatic-employment-authorization-document-ead-extension). Yeni kart gelmeden süre biterse, çalışma izniniz yalnızca bu karta dayanıyorsa çalışmayı bırakmanız gerekir.
 
-Ticaret ve yatırım söz konusu olduğunda E-1 ve E-2 vizeleri ilk akla gelen seçeneklerdir. Ancak özellikle Covid sonrası dönemde E-1 ve E-2 vizelerinde ciddi bekleme süreleri oluşmuştur. 
+## Turist vizesiyle Amerika'da çalışılır mı?
 
- 
+Hayır. B-2 statüsünde hiçbir işte çalışılamaz. B-1 toplantı, konferans veya sözleşme görüşmesi gibi işler içindir, ABD'de bir işe girme izni vermez. Turist olarak bulunduğunuz sırada iş teklifi alırsanız, dilekçe onaylanmadan ve çalışma statünüz başlamadan işe başlayamazsınız. İzinsiz çalışmak statünüzü ihlal eder ve birçok kategoride ABD içinden green card başvurusunun önünü kapatabilir. Vizenin sınırlarını [B-1/B-2 vizesi](/tr/b-1-b-2-vizesi-nedir-nasil-alinir) yazımızda bulabilirsiniz.
 
-Bu noktada kişinin ihtiyacı belirleyici olur. Eğer kişi Amerika’ya hızlı şekilde seyahat etmek, çalışmaya başlamak ve ailesini yanına almak istiyorsa H-1B vizesi daha avantajlı bir seçenek olabilir. H-1B vizesinde konsolosluk randevularının daha hızlı olması, birçok başvuru sahibi için önemli bir avantaj sağlamaktadır. 
+## Vize, çalışma izni ve green card arasındaki fark nedir?
 
- 
+- **Vize**, sınır kapısında belirli bir amaçla giriş talep etmenizi sağlar. Girişi garanti etmez; ne kadar kalacağınızı I-94 kaydı belirler.
+- **Çalışma izni**, kimin için ve hangi tarihe kadar çalışabileceğinizi gösterir. Statünüzden veya EAD'den doğar.
+- **Green card**, ABD'de kalıcı olarak yaşama ve işverene bağlı olmadan çalışma hakkı verir. Yollarını [Amerika'da oturma izni](/tr/amerikada-oturma-izni-nasil-alinir) yazımızda topladık.
 
-### **H-1B Vizesi: Uzmanlık Gerektiren Pozisyonlar** 
+## Çalışma vizesi için hangi belgeler gerekir?
 
-H-1B vizesi, profesyonel pozisyonlar için alınan bir çalışma vizesidir. Bu vize kapsamında konsolosluk mülakatları İngilizce yapılır ve adayın yaptığı işi gerçekten profesyonel düzeyde yapabilecek donanıma sahip olması beklenir. 
+Konsolosluk başvurusunda genellikle şunlar istenir:
 
- 
+- Geçerli pasaport, fotoğraf ve DS-160 onay sayfası
+- H-1B, L-1 ve O-1 için onaylanmış dilekçenin bildirimi (Form I-797)
+- İş teklifi veya görev, ücret ve iş yerini gösteren işveren yazısı
+- Diploma, transkript ve gerekiyorsa denklik raporu
+- Özgeçmiş ve deneyimi gösteren referans yazıları
+- E-1 ve E-2 için şirket ortaklığı, ticaret veya yatırım ve fon kaynağı belgeleri
 
-Mülakatta genellikle şu sorular sorulur: 
+Mülakatta görevinizi, işvereninizi, ücretinizi ve eğitiminizin işle bağını kendi cümlelerinizle anlatabilmelisiniz. Söyledikleriniz dilekçedeki bilgilerle aynı olmalıdır.
 
-* Pozisyonunuz nedir? 
-* Bu pozisyonda ne iş yapacaksınız? 
-* Hangi firmada çalışacaksınız? 
-* Ne kadar maaş alacaksınız? 
-* Eğitim ve geçmiş iş tecrübeleriniz nelerdir? 
+## Çalışma izni aldıktan sonra ne yapılır?
 
- 
+Sosyal güvenlik numarası (SSN) genellikle yalnızca çalışma izni olanlara verilir; numarayı Sosyal Güvenlik İdaresi (SSA) verir. İşiniz biterse H-1B, L-1, O-1, E-1 ve E-2 sahiplerinin genellikle en fazla 60 günü vardır, I-94 daha önce bitiyorsa o tarihe kadar; bu süre çalışma izni vermez. Neler yapabileceğinizi [60 günlük ek süre](/tr/h-1b-60-gunluk-ek-sure-secenekleri) yazımızda anlattık. İşveren değiştirmek de çoğu statüde yeni bir dilekçe gerektirir.
 
-Profesyonel bir vize olduğu için, İngilizce yeterliliği ve iş-eğitim uyumu büyük önem taşır. 
+İş teklifinizi, özgeçmişinizi veya iş planınızı getirin; hangi vizenin size uyduğunu ve green card hedefinizle nasıl birleşeceğini birlikte değerlendirelim. [Görüşme planlayın](/tr/schedule).
 
- 
-
-## **EB-1 ve EB-2 Vizeleri** 
-
-EB-1 ve EB-2 vizeleri, doğrudan Green Card sağlayan göçmen vize kategorileridir. EB-2 vizesi özellikle ileri dereceye sahip profesyoneller veya alanında olağanüstü yetenekli kişiler için tercih edilmektedir. **Bu vizeler, H-1B gibi geçici bir statüden ziyade** kalıcı oturum hedefi olan kişiler için değerlendirilir. 
-
-İşte size yardımcı olacak bir karşılaştırma tablosu:
-
-![](/images/img_1425.jpg)
-
- 
-
-#### **Amerika Çalışma İzni Belgesi Aldıktan Sonraki Süreç Nasıl İşler?**  
-
-Çalışma izni alındıktan sonra kişi Amerika’da yasal olarak çalışmaya başlayabilir. H-1B gibi vizelerde süreç çoğu zaman Green Card’a doğru ilerler. Halihazırda bir şirkette çalışıyor olmak ve işverenin sponsorluk konusunda istekli olması, Green Card sürecini ciddi şekilde kolaylaştırır. 
-
- 
-
-### **Vize, Çalışma İzni ve Green Card Arasındaki Farklar Nelerdir?** 
-
-**Vize**, Amerika’ya giriş yapmanızı sağlar. 
-
-**Çalışma izni**, Amerika’da yasal olarak çalışmanıza imkan tanır. 
-
-**Green Card** ise Amerika’da kalıcı olarak yaşama ve çalışma hakkı verir.  
-
-*Bu üç kavram birbirine bağlıdır ancak aynı şey değildir.* 
-
- 
-
-### **Amerika’da Ticaret & Göçmenlik İlişkisi** 
-
-Amerika’da ticaret yapmayı planlayan kişilerin, iş planı ile birlikte göçmenlik sürecini de ele alması gerekir. Amerika’da uzun süre bulunabilmek, işinizi sürdürebilmek ve giriş çıkışlarda problem yaşamamak için doğru vizeyle ilerlemek şarttır. 
-
-\*Ticaretin planlamasına başlanırken, aynı anda göçmenlik konusunun da konuşulması gerekir. 
-
- 
-
-## **Çalışma Vizesi İçin Gerekli Genel Belgeler** 
-
-* Geçerli pasaport 
-* Güncel biyometrik fotoğraf 
-* Detaylı özgeçmiş (CV) 
-* Vize başvuru formu ve onay çıktıları 
-* İş deneyimini gösteren referans yazıları 
-* Eğitim diplomaları ve varsa transkriptler 
-* Banka dökümleri ve finansal durum belgeleri 
-
- 
-
-#### **Amerika’daki Yaşam Koşulları ile İlgili Örnekler** 
-
- Amerika’da yaşam ve çalışma süreci, birçok kişi için sanıldığı kadar kolay olmayabilir. Özellikle ticaret yapanlar için regülasyonlar, denetimler ve kurallar oldukça sıkıdır. Ancak doğru planlama yapıldığında, Amerika’da iş kurmak ve çalışmak sürdürülebilir bir yapıya dönüşebilir. 
-
-
-
-## **Capitol Law Partners ile Amerika’da Çalışma ve Göçmenlik Sürecinizi Güvenle Yönetin** 
-
-Capitol Law Partners olarak, Amerika’da çalışma izni, iş vizeleri ve göçmenlik süreçlerinde müvekkillerimize kapsamlı hukuki danışmanlık sunuyoruz. H-1B, E-1, E-2, EB-1 ve EB-2 gibi çalışma ve göçmenlik vizelerinde, her başvuruyu kişinin eğitim geçmişi, mesleki deneyimi ve hedefleri doğrultusunda özel olarak değerlendiriyoruz. Süreci yalnızca teorik bilgilerle değil, gerçek başvuru deneyimleri ve vaka bazlı stratejilerle ele alarak, başvuruların en doğru şekilde ilerlemesini sağlıyoruz. 
-
- 
-
-Amerika ve Türkiye arasında güçlü bir bağlantıya sahip olan ekibimiz, özellikle Türkiye’den Amerika’ya çalışmak, yatırım yapmak veya ticari faaliyetlerini taşımak isteyen kişiler için bütüncül çözümler sunmaktadır. Ticari planlama ile göçmenlik sürecinin birlikte yürütülmesi gerektiğinin bilinciyle hareket ediyor, müvekkillerimizin hem kısa vadeli çalışma izinlerini hem de uzun vadeli Green Card hedeflerini güvenli ve sürdürülebilir bir şekilde planlıyoruz.
-
-🔗Bu konu hakkında daha kısa ve görsel bir açıklama için, Instagram hesabımızda paylaştığımız bilgilendirici gönderiye göz atabilirsiniz.
-
-[Daha Fazla Bilgi ve Danışmanlık İçin ](/tr/contact)[Bizimle İletişime Geçin.](/tr/contact)
-
-🟢[](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Whatsapp [+1 (202) 440-2272](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)
-
-📞[](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Telefon [+1 (202) 440-2272](tel:+12024402272)
-
-📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
-
-🔗 [Instagram](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==) 
-
-Göçmenlik, Green Card ve Vize ile ilgili hukuki gelişmelerden haberdar olmak için bizi sosyal medyadan da takip edin![](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)
-
-![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 
 *Bu konuda yardıma mı ihtiyacınız var? [İş ve İstihdam Göçmenlik Çözümleri](/tr/practice-area/key-services/business-employment-immigration-solutions) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

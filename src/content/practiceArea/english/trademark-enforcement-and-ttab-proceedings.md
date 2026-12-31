@@ -53,17 +53,17 @@ post:
     <h3>Cease-and-desist letters</h3>
     <p>A demand letter is cheap and often the right first step against a small infringer who may simply stop. It can also hurt by prompting a declaratory judgment suit in the recipient's chosen forum, inviting a counterattack on your registration, or creating a public relations problem, so we weigh those risks before anything is sent.</p>
     <h3>Oppositions before the TTAB</h3>
-    <p>Once a mark is published in the Official Gazette, anyone who believes it would be damaged may oppose within 30 days. Extensions can stretch the period to 180 days from publication, the later ones requiring good cause or the applicant's consent. The opposer needs standing: a real interest and a reasonable belief of damage. Common grounds are likelihood of confusion with a prior mark, mere descriptiveness, dilution of a famous mark, and lack of a bona fide intent to use the mark when the application was filed.</p>
+    <p>Once a mark is published in the Official Gazette, anyone who believes it would be damaged may oppose within 30 days. <a href="https://www.uspto.gov/trademarks/ttab/index-estta-forms#extension">Extensions</a>, each requested before the current period ends, can stretch it to 180 days from publication: the first 30 days are granted on request, the next 60 require good cause, and the final 60 require the applicant's consent or extraordinary circumstances. The opposer needs standing: a real interest and a reasonable belief of damage. Common grounds are likelihood of confusion with a prior mark, mere descriptiveness, dilution of a famous mark, and lack of a bona fide intent to use the mark when the application was filed.</p>
     <h3>Cancellation proceedings</h3>
-    <p>Within five years of registration, a petition to cancel may rest on any ground that would have barred registration. After five years the grounds narrow to those in Section 14 of the Lanham Act, chiefly abandonment, genericness and fraud. Three consecutive years of nonuse is prima facie evidence of abandonment, and the Trademark Modernization Act added a ground for marks never used in commerce.</p>
+    <p>Within five years of registration, a petition to cancel may rest on any ground that would have barred registration. After five years on the Principal Register, the grounds narrow to those in <a href="https://www.law.cornell.edu/uscode/text/15/1064">Section 14 of the Lanham Act</a>, chiefly abandonment, genericness, functionality and fraud. Three consecutive years of nonuse is prima facie evidence of abandonment, and the Trademark Modernization Act added a ground for marks never used in commerce, available once the registration is three years old.</p>
     <h3>Expungement and reexamination</h3>
-    <p>The Trademark Modernization Act of 2020 also created two ex parte proceedings. Expungement targets a mark never used for some or all listed goods or services and may be requested between the third and tenth year after registration. Reexamination targets a use-based registration whose mark was not in use as of the relevant date, generally the filing date or the date use was alleged, and must be requested within five years. If the USPTO institutes on the petitioner's evidence of a reasonable investigation, the registrant must prove use or lose the challenged items. They are the first tools we consider when a blocking registration looks unused.</p>
+    <p>The Trademark Modernization Act of 2020 also created <a href="https://www.uspto.gov/trademarks/laws/2020-modernization-act">two ex parte proceedings</a>. Expungement targets a mark never used in commerce for some or all listed goods or services and may be requested between three and ten years after registration. Reexamination targets a use-based registration whose mark was not in use as of the relevant date (the filing date or, for an intent-to-use application, the date the amendment to allege use was filed or the statement-of-use period ended) and must be requested within five years. If the USPTO institutes on the petitioner's evidence of a reasonable investigation, the registrant must prove use or lose the challenged items; in expungement, the owner of a registration based only on a foreign or international (Madrid) registration may instead show excusable nonuse. These proceedings are the first tools we consider when a blocking registration looks unused.</p>
     <h3>Letters of protest</h3>
-    <p>While a conflicting application is under examination, a third party may file a letter of protest with evidence bearing on registrability, such as a prior registration or proof that the term is descriptive. The USPTO decides whether to forward it to the examining attorney; the protester takes no further part, but a timely letter can avoid an opposition altogether.</p>
+    <p>While a conflicting application is under examination, a third party may file a letter of protest with evidence bearing on registrability, such as a prior registration or proof that the term is descriptive. The USPTO decides whether to forward it to the examining attorney; the protester takes no further part, but a timely letter can avoid an opposition altogether. It does not extend the deadline to oppose.</p>
 
     <h2>TTAB procedure and timeline</h2>
     <ol>
-      <li><strong>Pleadings.</strong> The notice of opposition or petition to cancel states the grounds; the defendant answers, often with a counterclaim against the plaintiff's registration.</li>
+      <li><strong>Pleadings.</strong> The notice of opposition or petition to cancel states the grounds; the defendant answers by the date in the Board's institution order, <a href="https://www.govinfo.gov/content/pkg/FR-2025-09-04/html/2025-16930.htm">normally 60 days after the order</a>, often with a counterclaim against the plaintiff's registration.</li>
       <li><strong>Discovery.</strong> After a discovery conference and initial disclosures, the parties exchange interrogatories, document requests, admissions and depositions on a Board schedule.</li>
       <li><strong>Trial by written record.</strong> Each side submits testimony by declaration or deposition and documents through notices of reliance, then briefs the case to a panel of administrative trademark judges.</li>
       <li><strong>Appeal.</strong> To the Federal Circuit on the record, or by civil action in district court where new evidence may be introduced.</li>
@@ -72,7 +72,7 @@ post:
 
     <h2>Domains, platforms and the border</h2>
     <ul>
-      <li><strong>Domain names.</strong> Under the Uniform Domain-Name Dispute-Resolution Policy (UDRP), a trademark owner can obtain transfer or cancellation of a domain confusingly similar to its mark where the registrant has no legitimate interest and acted in bad faith. The Uniform Rapid Suspension system is a faster, narrower procedure for clear-cut abuse that suspends rather than transfers the domain, and cybersquatting claims can be brought in federal court.</li>
+      <li><strong>Domain names.</strong> Under the <a href="https://www.icann.org/resources/pages/policy-2024-02-21-en">Uniform Domain-Name Dispute-Resolution Policy (UDRP)</a>, a trademark owner can obtain transfer or cancellation of a domain identical or confusingly similar to its mark where the registrant has no legitimate interest and registered and used the domain in bad faith. The Uniform Rapid Suspension system is a faster, narrower procedure for clear-cut abuse that suspends rather than transfers the domain and does not cover .com names. Cybersquatting claims can also be brought in federal court.</li>
       <li><strong>Marketplaces and social media.</strong> Amazon Brand Registry, eBay's VeRO program, Etsy, Meta and TikTok maintain reporting channels that generally require a registered mark. We prepare the submissions and handle counter-notices and repeat infringers.</li>
       <li><strong>U.S. Customs and Border Protection.</strong> Recording a federal registration with CBP allows officers to detain and seize counterfeit and infringing imports; we handle the recordation and product guides.</li>
     </ul>
@@ -97,12 +97,12 @@ post:
     </ul>
 
     <h2>Why Capitol Law Partners</h2>
-    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and advises brand owners on trademark clearance, registration and enforcement. The same team handles <a href="/practice-area/key-services/trademark-office-action-responses">office action responses</a> and disputes, so prosecution arguments never undercut the position taken before the Board. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French, and we represent clients nationwide from our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, with an <a href="/locations/istanbul">Istanbul</a> office.</p>
+    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and advises brand owners on trademark clearance, registration and enforcement. The same team handles <a href="/practice-area/key-services/trademark-office-action-responses">office action responses</a> and disputes, so prosecution arguments are written with the position before the Board in mind. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French, and we represent clients nationwide from our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, with an <a href="/locations/istanbul">Istanbul</a> office.</p>
 
     <h2>Learn more about protecting your brand</h2>
     <ul>
       <li><a href="/small-business-intellectual-property-protection-types">Small business intellectual property protection types in the U.S.</a></li>
-      <li><a href="/intellectual-property-law-in-the-u-s">Intellectual property law in the U.S.: protecting your ideas and innovations</a></li>
+      <li><a href="/practice-area/ip-law">Intellectual property law: which right protects your work</a></li>
     </ul>
 
     <h2>Talk to a trademark enforcement attorney</h2>
@@ -111,19 +111,20 @@ faq:
   - question: How long do I have to oppose a trademark application?
     answer: >-
       A notice of opposition must be filed within 30 days after the mark is
-      published in the USPTO Official Gazette. You can request extensions of
-      time, and the total opposition period can run up to 180 days from
-      publication, although the later extensions require good cause or the
-      applicant's consent. A trademark watch service is the practical way to
-      catch publications in time.
+      published in the USPTO Official Gazette. You can request extensions before
+      the period ends. The first 30 days are granted on request, the next 60
+      require good cause, and the final 60, up to 180 days from publication,
+      require the applicant's consent or extraordinary circumstances. A trademark
+      watch service is the practical way to catch publications in time.
   - question: What is the difference between an opposition and a cancellation?
     answer: >-
       An opposition challenges a pending application after publication and before
       a registration issues. A cancellation challenges a registration that has
       already issued. Within five years of registration, a cancellation can rest
-      on any ground that would have barred registration. After five years the
-      grounds are limited, chiefly abandonment, genericness, fraud and, under the
-      Trademark Modernization Act, a mark that has never been used in commerce.
+      on any ground that would have barred registration. After five years on the
+      Principal Register the grounds are limited, chiefly abandonment,
+      genericness, functionality, fraud and, under the Trademark Modernization
+      Act, a mark that has never been used in commerce.
   - question: Can the TTAB stop someone from using a mark or award damages?
     answer: >-
       No. The Trademark Trial and Appeal Board decides only whether a mark may be
@@ -136,11 +137,12 @@ faq:
     answer: >-
       Both are ex parte USPTO proceedings created by the Trademark Modernization
       Act. Expungement targets a registration whose mark was never used in
-      commerce for some or all listed goods and is available between the third
-      and tenth year after registration. Reexamination targets a use-based
-      registration whose mark was not in use as of the relevant filing date and
-      must be requested within five years. They suit unused registrations that
-      block your application.
+      commerce for some or all listed goods and is available between three and
+      ten years after registration. Reexamination targets a use-based
+      registration whose mark was not in use as of the relevant date, which is
+      the filing date or, for intent-to-use applications, a later one, and must be
+      requested within five years. They suit unused registrations that block your
+      application.
   - question: Should I send a cease-and-desist letter before filing anything?
     answer: >-
       Often, but not always. A letter is inexpensive and may resolve the matter
@@ -164,17 +166,20 @@ faq:
       result in transfer or cancellation of the domain if it is identical or
       confusingly similar to your mark, the registrant has no legitimate interest
       and the domain was registered and used in bad faith. The Uniform Rapid
-      Suspension system offers a faster route for clear-cut cases but only
-      suspends the domain. Cybersquatting claims may also be brought in federal
-      court.
+      Suspension system offers a faster route for clear-cut cases, but it only
+      suspends the domain and does not cover .com names. Cybersquatting claims may
+      also be brought in federal court.
   - question: I received a notice of opposition against my application. What happens next?
     answer: >-
-      You must file an answer by the deadline in the Board's institution order or
-      the opposition will be sustained by default and your application refused.
-      We review the opposer's grounds and standing, consider counterclaims against
-      the opposer's registration, and open settlement discussions where a
-      coexistence agreement or an amendment to your goods and services would
-      resolve the conflict. If not, we defend the case through discovery and trial.
+      You must file an answer by the deadline in the Board's institution order,
+      normally 60 days after the order. If you do not, the Board may decide the
+      opposition against you by default and your application can be refused. If the
+      date has already passed, act at once: the Board can accept a late answer for
+      good cause. We review the opposer's grounds and standing, consider
+      counterclaims against the opposer's registration, and open settlement
+      discussions where a coexistence agreement or an amendment to your goods and
+      services would resolve the conflict. If not, we defend the case through
+      discovery and trial.
 seo:
   title: "Trademark Enforcement Attorney | TTAB Opposition Lawyers"
   description: >-
@@ -204,5 +209,5 @@ seo:
       - /practice-area/key-services/trademark-search-and-clearance
       - /practice-area/key-services/ip-litigation-and-dispute-resolution
       - /small-business-intellectual-property-protection-types
-      - /intellectual-property-law-in-the-u-s
+      - /practice-area/ip-law
 ---

@@ -37,7 +37,7 @@ post:
   title: "Advogado de Busca de Anterioridade de Marca: Pareceres de Disponibilidade"
   image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
   content: |
-    <p><strong>Uma busca de anterioridade de marca diz a você, antes de imprimir embalagens, comprar domínios ou protocolar o pedido no USPTO, se o nome escolhido está realmente livre para uso.</strong> A Capitol Law Partners faz buscas preliminares e completas, analisa os resultados segundo o padrão aplicado pelo Escritório de Patentes e Marcas dos Estados Unidos (USPTO) e pelos tribunais e entrega um parecer escrito com o qual você pode tomar decisões. Fazemos a análise de disponibilidade de marcas para fundadores, titulares de marcas e empresas turcas que estão entrando no mercado americano.</p>
+    <p><strong>Uma busca de anterioridade de marca diz a você, antes de imprimir embalagens, comprar domínios ou protocolar o pedido no USPTO, o quanto é seguro usar o nome escolhido.</strong> A Capitol Law Partners faz buscas preliminares e completas, analisa os resultados segundo o padrão aplicado pelo Escritório de Patentes e Marcas dos Estados Unidos (USPTO) e pelos tribunais e entrega um parecer escrito com o qual você pode tomar decisões. Fazemos a análise de disponibilidade de marcas para fundadores, titulares de marcas e empresas turcas que estão entrando no mercado americano.</p>
 
     <h2>O que um advogado de busca de anterioridade faz por você</h2>
     <p>Um relatório de busca é uma lista de registros; a análise de disponibilidade é o juízo jurídico sobre o que eles significam para a sua marca. Nós:</p>
@@ -49,34 +49,34 @@ post:
     </ul>
 
     <h2>Por que a busca vem antes da criação da marca, do pedido ou do lançamento</h2>
-    <p>O USPTO não verifica a disponibilidade antes do protocolo, e as taxas não são devolvidas quando o examinador cita uma marca anterior. Mais importante: nos Estados Unidos, o que cria direitos de marca é o uso, não o registro, então uma empresa que usa um nome parecido há anos sem registrá-lo ainda pode derrubar o seu pedido e processar você por violação. Fazer a busca antes de se comprometer evita uma recusa que precisará ser respondida em uma <a href="/pt/practice-area/key-services/trademark-office-action-responses">resposta a office action</a>, uma oposição, uma notificação extrajudicial e uma troca de marca quando os clientes já conhecem você.</p>
+    <p>O USPTO não verifica a disponibilidade antes do protocolo, e <a href="https://www.uspto.gov/trademarks/search/federal-trademark-searching">as taxas não são devolvidas</a> quando o examinador cita uma marca anterior. Mais importante: nos Estados Unidos, o que cria direitos de marca é o uso, não o registro, então uma empresa que usa um nome parecido há anos sem registrá-lo ainda pode derrubar o seu pedido e processar você por violação. Fazer a busca antes de se comprometer reduz o risco de uma recusa que precisará ser respondida em uma <a href="/pt/practice-area/key-services/trademark-office-action-responses">resposta a office action</a>, de uma oposição, de uma notificação extrajudicial e de uma troca de marca quando os clientes já conhecem você.</p>
 
     <h2>Buscas preliminares e buscas completas</h2>
     <h3>Busca preliminar</h3>
     <p>A busca preliminar (knockout search) examina a base de dados do USPTO em busca de marcas idênticas ou muito parecidas para produtos e serviços relacionados, incluindo pedidos pendentes. É rápida, útil para reduzir a lista de nomes candidatos e não serve de base para uma decisão final.</p>
     <h3>Busca completa</h3>
-    <p>A busca completa (comprehensive search) alcança as fontes em que se escondem direitos não registrados:</p>
+    <p>A <a href="https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks">busca completa (comprehensive search)</a> alcança as fontes em que se escondem direitos não registrados:</p>
     <ul>
       <li>Registros e pedidos federais, incluindo equivalentes fonéticos, grafias alternativas, traduções e marcas figurativas.</li>
       <li>Registros estaduais de marcas.</li>
       <li>Usos de direito consuetudinário (common law) em catálogos de empresas, publicações setoriais, imprensa e anúncios de produtos.</li>
-      <li>Nomes empresariais registrados nas Secretarias de Estado (Secretaries of State) dos estados.</li>
+      <li>Nomes empresariais registrados nos órgãos estaduais, muitas vezes a Secretaria de Estado (Secretary of State).</li>
       <li>Nomes de domínio e perfis em redes sociais.</li>
     </ul>
     <p>Lemos o relatório inteiro; a marca que causa problemas muitas vezes é de uma pequena empresa sem registro, mas com clientes reais.</p>
 
     <h2>O padrão jurídico: probabilidade de confusão</h2>
-    <p>A Seção 2(d) do Lanham Act proíbe o registro de uma marca tão parecida com uma marca anterior que possa causar confusão. O USPTO e o Tribunal de Julgamento e Recursos de Marcas (TTAB) aplicam os fatores do caso <em>In re E. I. du Pont de Nemours &amp; Co.</em>; os tribunais aplicam testes muito semelhantes. Os fatores que normalmente decidem uma questão de disponibilidade:</p>
+    <p>A Seção 2(d) do Lanham Act proíbe o registro de uma marca tão parecida com uma marca anterior que <a href="https://www.uspto.gov/trademarks/search/likelihood-confusion">provavelmente causaria confusão</a>. O USPTO e o Tribunal de Julgamento e Recursos de Marcas (TTAB) aplicam os fatores do caso <em>In re E. I. du Pont de Nemours &amp; Co.</em>; os tribunais aplicam testes muito semelhantes. Os fatores que normalmente decidem uma questão de disponibilidade:</p>
     <ul>
       <li><strong>Semelhança entre as marcas</strong> na aparência, no som, no significado e na impressão comercial geral. As marcas não precisam ser idênticas; uma palavra dominante em comum muitas vezes basta.</li>
       <li><strong>Afinidade entre os produtos e serviços.</strong> Eles não precisam concorrer entre si; basta que o consumidor espere que venham da mesma origem.</li>
       <li><strong>Canais de comercialização</strong> e perfis de compradores.</li>
       <li><strong>Grau de sofisticação do consumidor</strong> e o cuidado na compra. Compras baratas e por impulso aumentam o risco.</li>
       <li><strong>Força da marca anterior.</strong> Uma marca famosa ou inventada recebe proteção ampla; uma marca descritiva ou em um segmento saturado recebe menos.</li>
-      <li><strong>Quantidade de marcas semelhantes já em uso</strong>, o que pode mostrar que os consumidores sabem diferenciá-las.</li>
+      <li><strong>Quantidade de marcas semelhantes já em uso em produtos ou serviços semelhantes</strong>, o que pode mostrar que os consumidores sabem diferenciá-las.</li>
     </ul>
     <h3>Caráter descritivo e outras questões de registrabilidade</h3>
-    <p>A análise também verifica se a marca pode ser registrada. A Seção 2(e) recusa marcas meramente descritivas, enganosamente descritivas, primordialmente descritivas de origem geográfica ou que sejam primordialmente apenas um sobrenome. Um nome que só está disponível porque ninguém conseguiria registrá-lo não é um bom resultado, e nós dizemos isso.</p>
+    <p>A análise também verifica se a marca pode ser registrada. A Seção 2(e) impede o registro, no Registro Principal (Principal Register), de marcas meramente descritivas, enganosamente descritivas, primordialmente descritivas de origem geográfica ou que sejam primordialmente apenas um sobrenome, a menos que <a href="https://www.law.cornell.edu/uscode/text/15/1052">tenham adquirido distintividade pelo uso</a>. Um nome que só está disponível porque ninguém conseguiria registrá-lo não é um bom resultado, e nós dizemos isso.</p>
     <h3>Diluição de marcas famosas</h3>
     <p>Titulares de marcas famosas podem impedir usos que as enfraqueçam ou maculem, mesmo sem confusão e sem produtos relacionados. Se um nome candidato lembra uma marca muito conhecida, apontamos esse risco separadamente.</p>
 
@@ -84,22 +84,22 @@ post:
     <p>O nosso parecer identifica as marcas relevantes, explica por que cada uma representa ou não um conflito, avalia a registrabilidade e atribui uma classificação de risco. Baixo significa que não encontramos nenhuma marca que um examinador ou concorrente provavelmente citaria. Moderado significa conflitos discutíveis, que podem ser administrados restringindo os produtos, ajustando a marca ou negociando com o titular anterior. Alto significa que esperamos uma recusa, uma oposição ou uma disputa e recomendamos outra marca. Nenhuma busca encontra todos os usos não registrados, então o parecer reduz o risco, mas não o elimina.</p>
 
     <h2>Acordos de coexistência e de consentimento</h2>
-    <p>Quando o único obstáculo é uma marca usada em outro mercado, o titular anterior pode concordar que as duas marcas coexistam. Um acordo de consentimento que explique por que a confusão é improvável e como as partes vão evitá-la tem peso significativo no USPTO; uma simples declaração de consentimento tem pouco. Redigimos e negociamos esses acordos e avisamos quando a coexistência apenas adia uma disputa.</p>
+    <p>Quando o único obstáculo é uma marca usada em outro mercado, o titular anterior pode concordar que as duas marcas coexistam. Um acordo de consentimento que explique por que a confusão é improvável e como as partes vão evitá-la <a href="https://tmep.uspto.gov/RDMS/TMEP/print?version=current&href=TMEP-1200d1e6229.html">tem peso significativo no USPTO</a>; uma simples declaração de consentimento tem pouco. Redigimos e negociamos esses acordos e avisamos quando a coexistência apenas adia uma disputa.</p>
 
     <h2>Trocar de marca antes ou depois do lançamento</h2>
     <p>Antes do lançamento, mudar um nome custa algumas horas de design. Depois do lançamento, custa embalagens, sinalização, domínios, publicidade e reputação, e continuar usando uma marca depois de saber de um conflito pode ser tratado como prova de má-fé em uma ação por violação. Faça a busca de dois ou três nomes candidatos logo no início, antes que alguém se apaixone por um deles.</p>
 
     <h2>Busca de anterioridade internacional</h2>
-    <p>Os direitos de marca são territoriais, por isso, se você pretende vender no exterior, a busca também deve cobrir esses mercados. Para empresas turcas, isso significa verificar o registro do Instituto Turco de Patentes e Marcas (TÜRKPATENT), além do USPTO. Um pedido pelo Protocolo de Madri depende de um pedido de origem sólido, então um conflito no país de origem pode comprometer a proteção internacional. Veja <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação de marcas e registro internacional</a>.</p>
+    <p>Os direitos de marca são territoriais, por isso, se você pretende vender ou fabricar no exterior, a busca também deve cobrir esses países. Para empresas turcas, isso significa verificar o registro do Instituto Turco de Patentes e Marcas (TÜRKPATENT), além do USPTO. Um pedido pelo Protocolo de Madri depende de um pedido ou registro de origem sólido, então um conflito no país de origem pode comprometer a proteção internacional. Veja <a href="/pt/practice-area/key-services/trademark-renewal-and-international-registration">renovação de marcas e registro internacional</a>.</p>
 
     <h2>Monitoramento após a adoção</h2>
-    <p>A busca é um retrato de um momento. Depois da adoção, podemos monitorar novos pedidos no USPTO para que você possa se opor a pedidos conflitantes durante o período de publicação, e monitorar marketplaces e domínios em busca de infratores. Uma objeção precoce é muito mais barata do que a <a href="/pt/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">defesa da marca</a> depois que um concorrente já construiu reputação.</p>
+    <p>A busca é um retrato de um momento. Depois da adoção, podemos monitorar novos pedidos no USPTO para que você possa se opor a pedidos conflitantes durante o período de publicação, e monitorar marketplaces e domínios em busca de infratores. Uma objeção precoce costuma ser muito mais barata do que a <a href="/pt/practice-area/key-services/trademark-enforcement-and-ttab-proceedings">defesa da marca</a> depois que um concorrente já construiu reputação.</p>
 
     <h2>Problemas comuns que vemos</h2>
     <ul>
       <li>Confiar em uma busca gratuita por correspondência exata e deixar passar equivalentes fonéticos, plurais e marcas figurativas.</li>
       <li>Tratar um registro extinto como prova de que a marca está livre, quando o titular ainda pode estar usando.</li>
-      <li>Escolher um nome descritivo que passa fácil na busca, mas não pode ser registrado nem defendido.</li>
+      <li>Escolher um nome descritivo que passa fácil na busca, mas é difícil de registrar e de defender.</li>
       <li>Verificar o nome, mas não o logotipo ou o slogan, ou constituir a empresa antes de verificar o nome; a nossa equipe de <a href="/pt/practice-area/key-services/business-formation-structuring">constituição de empresas</a> coordena as duas coisas.</li>
     </ul>
 
@@ -121,13 +121,13 @@ faq:
       você se comprometer com um nome.
   - question: Posso simplesmente pesquisar na base de dados do USPTO por conta própria?
     answer: >-
-      Pode, e é um primeiro passo sensato. O limite é o que você vai deixar
-      passar: equivalentes fonéticos, erros de grafia, traduções, marcas com
-      elementos figurativos e todas as empresas não registradas que usam o
-      mesmo nome com base no direito consuetudinário. A ferramenta de busca do
-      USPTO também não diz como um examinador avaliaria uma marca parecida para
-      produtos relacionados. Uma busca própria sem resultados é animadora, mas
-      não substitui a análise de disponibilidade.
+      Pode, e é um primeiro passo sensato. O limite é o que você provavelmente
+      vai deixar passar: equivalentes fonéticos, erros de grafia, traduções,
+      marcas com elementos figurativos e todas as empresas não registradas que
+      usam o mesmo nome com base no direito consuetudinário. A ferramenta de
+      busca do USPTO também não diz como um examinador avaliaria uma marca
+      parecida para produtos relacionados. Uma busca própria sem resultados é
+      animadora, mas não substitui a análise de disponibilidade.
   - question: O que significa probabilidade de confusão em uma busca de marca?
     answer: >-
       É o teste da Seção 2(d) do Lanham Act para saber se os consumidores
@@ -158,20 +158,21 @@ faq:
   - question: Devo fazer a busca antes de abrir a empresa ou comprar o domínio?
     answer: >-
       Sim. O nome da empresa, o domínio e a marca devem ser verificados em
-      conjunto, antes de você pagar por qualquer um deles. O estado registra um
-      nome empresarial sem verificar conflitos de marca, e o registrador de
-      domínios não verifica nada. Fazer a busca primeiro permite constituir a
-      pessoa jurídica que será titular da marca, garantir domínios e perfis
-      correspondentes e protocolar o pedido no nome correto desde o início.
+      conjunto, antes de você pagar por qualquer um deles. Em geral, os estados
+      registram um nome empresarial sem verificar conflitos de marca, e o
+      registrador de domínios só verifica se o domínio está livre. Fazer a busca
+      primeiro permite constituir a pessoa jurídica que será titular da marca,
+      garantir domínios e perfis correspondentes e protocolar o pedido no nome
+      correto desde o início.
   - question: Preciso verificar a marca fora dos Estados Unidos?
     answer: >-
-      Só se você pretende vender lá, mas, se pretende, faça isso cedo. Os
-      direitos de marca são territoriais, então uma marca disponível nos
-      Estados Unidos pode já estar ocupada na União Europeia ou na Turquia. Para
-      empresas turcas que se expandem para os Estados Unidos, fazemos a busca
-      nos dois registros para que o pedido de origem que vai sustentar um pedido
-      pelo Protocolo de Madri seja sólido e o pedido nos EUA não colida com uma
-      marca anterior.
+      Só se você pretende vender ou fabricar lá, mas, se pretende, faça isso
+      cedo. Os direitos de marca são territoriais, então uma marca disponível
+      nos Estados Unidos pode já estar ocupada na União Europeia ou na Turquia.
+      Para empresas turcas que se expandem para os Estados Unidos, fazemos a
+      busca nos dois registros para verificar se o pedido de origem que vai
+      sustentar um pedido pelo Protocolo de Madri é sólido e se o pedido nos EUA
+      não colide com uma marca anterior.
   - question: Quanto tempo leva uma busca de anterioridade de marca?
     answer: >-
       Uma busca preliminar normalmente fica pronta em poucos dias úteis. Uma

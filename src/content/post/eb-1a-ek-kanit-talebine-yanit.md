@@ -12,6 +12,7 @@ tags:
   - RFE
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-21T16:36:23.855-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1A RFE Yanıtı: USCIS'e Madde Madde Nasıl Cevap Verilir?"
   description: >-
@@ -21,11 +22,11 @@ seo:
   description: >-
     EB-1A ek delil talebine (RFE) yanıt: bildirimi okuyun, her noktayı sınıflandırın, sıfat değil belge ekleyin, süreye uyun, yaygın hatalardan kaçının.
 ---
-Bir EB-1A dosyasındaki ek delil talebi (Request for Evidence, RFE), memurun henüz ikna olmadığı noktaları sıralayan ve yanıtınız için bir süre belirleyen yazılı bir bildirimdir. Bir ret kararı değildir, ancak bir formalite de değildir. RFE, memurun sicilinizi şu anda tam olarak nasıl okuduğunu söyler; bu, hiçbir dilekçe sahibinin başvuru anında sahip olmadığı bir bilgidir. EB-1A ek delil talebine iyi bir yanıt vermek, bildirimi gündeme getirilen noktalarda ikinci ve daha iyi bir dilekçe için bir taslak olarak ele almak demektir. CLP'nin [EB-1A dilekçeleri](/tr/practice-area/key-services/eb-1a-green-card) alanındaki ekibi başka yerlerde hazırlanmış dilekçelere gelen RFE'leri de üstlenir; aşağıdaki yöntem uyguladığımız yöntemdir.
+Bir EB-1A dosyasındaki ek delil talebi (Request for Evidence, RFE), memurun henüz ikna olmadığı noktaları sıralayan ve yanıtınız için bir süre belirleyen yazılı bir bildirimdir. Bir ret kararı değildir, ancak bir formalite de değildir. Mutlaka geleceğine de güvenmeyin: 5 Ağustos 2026'dan beri USCIS, uygunluğu kanıtlamayan bir dilekçeyi önce ek delil istemeden [reddedebiliyor](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6). RFE, memurun sicilinizi şu anda tam olarak nasıl okuduğunu söyler; bu, hiçbir dilekçe sahibinin başvuru anında sahip olmadığı bir bilgidir. EB-1A ek delil talebine iyi bir yanıt vermek, bildirimi gündeme getirilen noktalarda ikinci ve daha iyi bir dilekçe için bir taslak olarak ele almak demektir. CLP'nin [EB-1A dilekçeleri](/tr/practice-area/key-services/eb-1a-green-card) alanındaki ekibi başka yerlerde hazırlanmış dilekçelere gelen RFE'leri de üstlenir; aşağıdaki yöntem uyguladığımız yöntemdir.
 
 ## EB-1A ek delil talebi geldiğinde ilk adımlar
 
-Bildirimin geldiği gün süreyi takviminize işleyin. USCIS yanıt süresini bildirimde belirler; yönetmelikler bir RFE için 12 haftaya kadar süre tanınmasına izin verir ve esas olan bildirimdir. Yanıtın bu tarihe kadar postaya verilmiş değil USCIS'e ulaşmış olması gerekir; geç gelen bir yanıt hiç yanıt verilmemiş sayılır ve bu genellikle mevcut dosya üzerinden bir ret kararıyla sonuçlanır. Süre uzatımı verilmez.
+Bildirimin geldiği gün süreyi takviminize işleyin. USCIS yanıt süresini bildirimde belirler; [yönetmelik](https://www.law.cornell.edu/cfr/text/8/103.2) bir RFE için en fazla 12 haftaya izin verir, memur daha kısa bir süre belirleyebilir ve esas olan bildirimdir. Yanıtın bu tarihe kadar postaya verilmiş değil USCIS'e ulaşmış olması gerekir; geç gelen bir yanıt hiç yanıt verilmemiş sayılır: USCIS dilekçeyi terk edilmiş sayarak, mevcut dosyaya dayanarak veya her iki gerekçeyle reddedebilir. Dilekçenin terk edilmiş sayılmasına dayanan bir ret kararına itiraz (appeal) edilemez; geriye dosyanın yeniden açılması talebi (motion to reopen) veya yeni bir dilekçe kalır. Süre uzatımı verilmez.
 
 Ardından bildirimi iki kez okuyun. İlk okuma yapı içindir: memur hangi kriterleri kabul ediyor, hangilerini reddediyor ve bildirim nihai esas değerlendirmesini (final merits determination) gündeme getiriyor mu? İkinci okuma ise her reddin arkasındaki gerekçe içindir. Bir ödülü seçim kriterleri belgelenmediği için reddeden memur, ödülü kurumsal olduğu için reddeden memurdan farklı bir kanıt ister. Birçok RFE bir şablonu izler, ancak yanıtın kazanıldığı yer kanıtlarınıza ilişkin özel cümlelerdir.
 
@@ -37,19 +38,19 @@ Memurun noktalarını üç gruba ayırın.
 - Nitelendirme anlaşmazlıkları: memur kanıtı okumuş ve nasıl tanımlandığına katılmamıştır. Organizasyon şemasının desteklemediği halde kritik olarak adlandırılan bir rol veya benimsenme kanıtı olmadan büyük olarak adlandırılan bir katkı. Bunlar yeni kanıt ve argüman gerektirir.
 - Nihai esas: memur üç kriteri kabul eder ancak sürekli tanınırlığı sorgular. Bu, aynı türden daha fazla belge yerine yeniden yazılmış bir hukuki dilekçe (brief) ve karşılaştırmalı kanıt gerektirir. [EB-1A nihai esas değerlendirmesi](/tr/eb-1a-nihai-esas-degerlendirmesi) hakkındaki yazımız memurun bu aşamada neyi tarttığını açıklar.
 
-Yalnızca kazanabileceğiniz noktalara yanıt vermeyin. Bildirim beş konu gündeme getiriyorsa, zayıf olanlar da dahil beşini de yanıtlayın; çünkü yanıtsız bırakılan bir nokta kabul edilmiş sayılır.
+Yalnızca kazanabileceğiniz noktalara yanıt vermeyin. Bildirim beş konu gündeme getiriyorsa, zayıf olanlar da dahil beşini de yanıtlayın ve her şeyi tek bir yanıtta birlikte gönderin. USCIS kısmi bir yanıtı, mevcut dosya üzerinden karar verilmesi talebi sayar; bu nedenle kalanını sonradan eklemeyi planlamayın.
 
 ## Neler eklenmeli, neler eklenmemeli
 
 Bildirimin eksik olduğunu söylediği şeyi sağlayan belgeleri ekleyin: ödülü veren kuruluşun kendi materyallerinden ödül seçim kriterleri, yayınlar için medya kitleri veya tiraj rakamları, jüri üyeliği ve hakemlik için davet mektupları ve tamamlanmış inceleme kayıtları, alana göre normalleştirilmiş karşılaştırmalar içeren atıf raporları, katkılar için lisans sözleşmeleri veya benimsenme mektupları ve ücret için maaş verileri. Memur bağımsızlığı sorguladığında, sizinle hiç çalışmamış ve her biri çalışmanızın belirli bir kullanımını ele alan uzmanlardan mektuplar ekleyin; [olağanüstü yetenek dosyalarında tavsiye mektupları](/tr/olaganustu-yetenek-tavsiye-mektuplari) hakkındaki yazımız onlara nasıl yön verileceğini açıklar.
 
-Sırf hacim olsun diye belge eklemeyin. Benzer yayınlardan elli sayfa daha eklemek, önem hakkındaki bir soruyu yanıtlamaz. Uygunluğu kanıtlamak için başvuru tarihinden sonraki olaylara dayanmayın; uygunluk başvuru tarihi itibarıyla değerlendirilir. Ancak sonraki kanıtlar o tarihte var olanı teyit edebilir; örneğin başvurudan önce yayımlanmış makaleler için şimdi alınan bir atıf raporu. Alanınızı veya dosyanın dayandığı teoriyi de sessizce değiştirmeyin. Dilekçede alanı bir şekilde tanımladıysanız yanıt ya bu tanımı korumalı ya da değişikliği açıklamalıdır.
+Sırf hacim olsun diye belge eklemeyin. Benzer yayınlardan elli sayfa daha eklemek, önem hakkındaki bir soruyu yanıtlamaz. Uygunluğu kanıtlamak için başvuru tarihinden sonraki olaylara dayanmayın; uygunluk başvuru tarihi itibarıyla değerlendirilir. Ancak sonraki kanıtlar o tarihte var olanı teyit edebilir; örneğin başvurudan önce yayımlanmış makaleler için şimdi alınan bir atıf raporu. Alanınızı veya dosyanın dayandığı teoriyi de sessizce değiştirmeyin. Dilekçede alanı bir şekilde tanımladıysanız yanıtta bu tanımı koruyun ve netleştirdiğiniz her noktayı açıklayın; çünkü dilekçe sahibi, yetersiz bir dilekçeyi kurtarmak için esaslı değişiklik yapamaz.
 
 ## Ön yazı değil, bir yanıt dilekçesi yazın
 
-Yanıt, ekte nelerin bulunduğuna dair kısa bir açıklamayla başlamalı ve ardından memurun noktalarını bildirimde gündeme getirildikleri sırayla, bildirimin kendi başlıklarını kullanarak ele almalıdır. Her nokta için ölçütü belirtin, yeni belgeyi sekme numarasıyla tanımlayın ve belgenin endişeyi neden giderdiğini bir veya iki paragrafta açıklayın. Bildirim nihai esası açıkça gündeme getirmemiş olsa bile, yeni karşılaştırmalı kanıtları içerecek şekilde yeniden yazılmış nihai esas argümanıyla bitirin; çünkü memur bir sonraki aşamada oraya varacaktır.
+Yanıt, ekte nelerin bulunduğuna dair kısa bir açıklamayla başlamalı ve ardından memurun noktalarını bildirimde gündeme getirildikleri sırayla, bildirimin kendi başlıklarını kullanarak ele almalıdır. Her nokta için ölçütü belirtin, yeni belgeyi dizindeki numarasıyla gösterin ve belgenin endişeyi neden giderdiğini bir veya iki paragrafta açıklayın. Bildirim nihai esası açıkça gündeme getirmemiş olsa bile, yeni karşılaştırmalı kanıtları içerecek şekilde yeniden yazılmış nihai esas argümanıyla bitirin; çünkü üç kriter karşılandığında memur bir sonraki aşamada oraya geçer.
 
-Talimatların gerektirdiği gibi orijinal RFE bildirimini paketin en üstüne koyun ve her belgeyi dizinleyin. Tarif ettiğiniz belgeyi bulamayan bir memur onu yok sayar.
+Talimatların gerektirdiği gibi orijinal RFE bildirimini paketin en üstüne koyun ve her belgeyi dizinleyin. USCIS, taramayı zorlaştırdığı için [ayırıcı sekme (tab) kullanılmamasını ister](https://www.uscis.gov/forms/all-forms/petition-filing-and-processing-procedures-for-form-i-140-immigrant-petition-for-alien-workers). Tarif ettiğiniz belgeyi bulamayan bir memur, o belge dosyada yokmuş gibi değerlendirme yapabilir.
 
 ## RFE daha büyük bir soruna işaret ettiğinde
 

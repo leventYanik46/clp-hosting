@@ -1,13 +1,9 @@
 ---
-title: Nasıl Amerika’da Üniversite Okunur?
+title: "Nasıl Amerika’da Üniversite Okunur?"
 excerpt: >-
-  Bu makale, Amerika’da üniversite okumak isteyen uluslararası öğrenciler için
-  başvuru sürecinin tüm aşamalarını kapsamlı şekilde açıklar. ABD’de kabul
-  süreçleri yalnızca sınav puanlarına değil; İngilizce yeterliliğine
-  (TOEFL/IELTS), SAT–ACT gibi akademik değerlendirme sınavlarına, lise not
-  ortalamasına, sosyal aktivitelere ve kişisel kompozisyonlara dayalı bütüncül
-  bir yaklaşım izler. Ayrıca okul seçimi, mali planlama, F-1 vizesi hazırlığı
-  ve başvuru takviminin doğru yönetilmesi gibi kritik konulara da odaklanır.
+  Amerika'da üniversite okumak isteyenler için kabul şartları, sınavlar,
+  başvuru takvimi, I-20 ve F-1 vizesi adımları. Okurken çalışma kurallarını ve
+  YÖK denkliğini de anlatıyoruz.
 category: Amerika'da Eğitim
 lang: tr
 service: f-1-visa
@@ -15,149 +11,89 @@ image: /images/amerika-da-nasıl-üniversite-okunur-.jpg
 imageWidth: 4416
 imageHeight: 2488
 publishDate: 2025-12-09T16:13:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/nasil-amerikada-universite-okunur
   description: >-
-    Nasıl Amerika'da Üniversite Okunur? Amerika'da Üniversite Okuyabilmek İçin
-    Girilmesi gereken Sınavlar. Dil Yeterliliği Gerekiyor Mu?
-  title: "Nasıl Amerika’da Üniversite Okunur? | Capitol Law Partners Blog"
+    Amerika'da üniversite okumak için gerekenler: TOEFL, SAT, notlar ve
+    kompozisyonlar, başvuru takvimi, I-20 ve F-1 vizesi, çalışma ve YÖK
+    denkliği.
+  title: "Amerika'da Üniversite Nasıl Okunur? Başvuru ve F-1 Vizesi"
 seo:
   description: >-
-    Nasıl Amerika'da Üniversite Okunur? Amerika'da Üniversite Okuyabilmek İçin
-    Girilmesi gereken Sınavlar. Dil Yeterliliği Gerekiyor Mu?
+    Amerika'da üniversite okumak için gerekenler: TOEFL, SAT, notlar ve
+    kompozisyonlar, başvuru takvimi, I-20 ve F-1 vizesi, çalışma ve YÖK
+    denkliği.
   canonicalOverride: https://capitollawpartners.com/tr/nasil-amerikada-universite-okunur
-  title: "Nasıl Amerika’da Üniversite Okunur? | Capitol Law Partners Blog"
+  title: "Amerika'da Üniversite Nasıl Okunur? Başvuru ve F-1 Vizesi"
 ---
-## **Nasıl Amerika’da** **Üniversite Okunur? | Capitol Law Partners** 
+Amerika'da üniversite okumak için sırasıyla beş adım gerekir: yabancı öğrenci kabul etmeye yetkili (SEVP onaylı) bir okuldan kabul almak, okulun düzenlediği Form I-20'yi almak, SEVIS ücretini ödemek, DS-160 formunu doldurup öğrenci vizesi (F-1) mülakatına girmek ve programın başlamasından en erken 30 gün önce ABD'ye giriş yapmak. ABD'de YKS gibi merkezi bir yerleştirme sınavı yoktur. Her üniversite kendi şartlarını koyar; çoğunda lise notları, İngilizce yeterliliği, ders dışı etkinlikler ve kompozisyonlar birlikte değerlendirilir.
 
-Amerika’da üniversite okumak, dünya çapında tanınan bir diplomaya sahip olmak, global iş fırsatlarına ulaşmak ve uluslararası bir çevre edinmek isteyen öğrenciler için en prestijli yollardan biridir. Ancak başvuru süreci, Türkiye’deki sistemden oldukça farklıdır ve birden fazla aşamadan oluşur. Bu nedenle ABD üniversite başvuru sürecini doğru planlamak çok önemlidir. 
+Kabul kararını üniversite, vize kararını konsolosluk verir. İkinci aşamada yaptığımız işi [F-1 vizesi](/tr/practice-area/key-services/f-1-visa) sayfamızda bulabilirsiniz.
 
-Aşağıda Amerikan üniversitelerine başvururken dikkat edilmesi gereken temel aşamaları Capitol Law Partners uzmanlığıyla derlenmiş şekilde bulabilirsiniz. 
+## Amerika'da üniversite okumak için hangi sınavlar gerekir?
 
- 
+Her okulda geçerli tek bir sınav yoktur: çoğu üniversite bir İngilizce sınavı, bir kısmı ayrıca SAT veya ACT ister.
 
-### **1. İngilizce Yeterlilik Sınavları: TOEFL ve Eşdeğerleri**  
+### Dil yeterliliği gerekiyor mu?
 
-Eğer uluslararası bir öğrenciyseniz ve: 
+Evet, çoğu üniversite ana dili İngilizce olmayan adaylardan TOEFL, IELTS veya kabul ettiği başka bir sınavın sonucunu ister. Kimin muaf olacağına okul karar verir; örneğin lisesini İngilizce okumuş adayları muaf tutan okullar vardır.
 
-\-İngilizce konuşulan bir ülkeden gelmiyorsanız, 
+TOEFL iBT, 21 Ocak 2026'dan beri [1 ile 6 arasında puanlanıyor](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html). Sonuç belgesi Ocak 2028'e kadar eski 120 puanlık ölçekteki karşılığı da gösteriyor. Üniversitenin istediği puanın hangi ölçeğe göre yazıldığına bakın.
 
-\-Amerikan vatandaşı değilseniz, 
+Dil puanınız yetmiyorsa bazı okullar önce dil eğitimi almanızı ister. Bu eğitimin I-20 belgenizde gösterilmesi gerekir.
 
-\-Uluslararası bir liseden mezun olmadıysanız, 
+### SAT veya ACT zorunlu mu?
 
- Amerikan üniversiteleri sizden **TOEFL, IELTS veya benzeri bir İngilizce yeterlilik sınavına** girmenizi ister. 
+Her üniversitede değil. Kimi okul SAT veya ACT ister, kimi [sonucu göndermeyi adaya bırakır](https://www.commonapp.org/apply/first-year-students). Bu yüzden önce okul listenizi çıkarın, sonra sınava girip girmeyeceğinize karar verin. SAT Subject Test'ler ise 2021'de [kaldırıldı](https://blog.collegeboard.org/what-are-sat-subject-tests). Lisenizde AP veya IB programı varsa bu dersler belirli bir alandaki düzeyinizi göstermenin iyi bir yoludur.
 
- 
+## Üniversiteler notlar dışında neye bakar?
 
-Bu sınavlar yalnızca İngilizce bilginizi değil, ABD’deki akademik ve sosyal hayata ne kadar iyi uyum sağlayabileceğinizi de ölçer. Çünkü Amerikan üniversiteleri, öğrencilerin dil bariyeri nedeniyle derslerde zorlanmasını veya kampüs yaşamına adapte olamamasını istemez. 
+- **Lise notları (GPA).** Ortalamanız kadar, yıllar içindeki gidişat ve aldığınız derslerin zorluğu da okunur. Transkriptin İngilizcesini lisenizden erken isteyin.
+- **Etkinlikler.** Kulüp, gönüllülük, staj, araştırma, spor, sanat, aile işinde çalışmak: uzun bir liste yerine, uzun süre emek verdiğiniz birkaç iş daha çok şey anlatır.
+- **Kompozisyonlar (essays).** Okul sizi buradan tanır. Edebi bir metin beklenmez; kendi sesinizle yazılmış, başka okula gönderilemeyecek kadar somut bir metin yazın.
+- **Tavsiye mektupları.** Kaç mektup ve kimden isteneceğini her okul kendi belirler.
 
- 
+## Başvuru takvimi nasıl işler?
 
-ABD üniversitelerinde dersler, projeler, kulüpler ve sosyal aktiviteler yoğun İngilizce iletişim gerektirir. Bu nedenle akıcı ve anlaşılır bir İngilizce, kabul süreçlerinde kritik önem taşır. Hafif bir aksan doğal kabul edilir; önemli olan akıcılık ve hakimiyettir. 
+Güz dönemi için hazırlık yaklaşık bir buçuk yıl önce başlar. Tarihler okula göre değişir, [genel sıra](https://bigfuture.collegeboard.org/help-center/when-are-applications-due-college) şöyledir:
 
- 
+| Dönem | Yapılacaklar |
+|---|---|
+| Lise 11. sınıfın ikinci yarısı ve yaz | Okul listesi, bütçe, dil sınavı, gerekiyorsa SAT veya ACT |
+| Kasım | Erken başvurular (early decision ile kabul edilirseniz kaydolmayı taahhüt edersiniz, early action bağlayıcı değildir) |
+| Ocak ve şubat | Çoğu okulda normal başvuruların son tarihi |
+| İlkbahar | Sonuçlar ve okul seçimi |
+| Yaz | I-20, SEVIS ücreti, vize mülakatı ve yolculuk |
 
-### **2. SAT ve ACT Sınavları** 
+Vize randevusunun ne zaman bulunacağı belli olmaz. I-20 elinize geçer geçmez başvurun.
 
-Amerika’da dört yıllık üniversitelere başvururken genellikle **SAT** veya **ACT** gibi akademik değerlendirme sınavları talep edilir. Bu sınavlar yıl içerisinde birçok kez düzenlendiği için öğrencilerin hazırlık ve tekrar yapma imkânı yüksektir. Fakat belirtelim ki,
+## Kabulden sonra F-1 öğrenci vizesi nasıl alınır?
 
-***SAT Subject Test’ler Kaldırıldı*** 
+1. **Okulu kontrol edin.** I-20'yi yalnızca SEVP onaylı okullar düzenleyebilir. Okulunuzu [ABD İç Güvenlik Bakanlığı'nın okul arama sayfasında](https://studyinthestates.dhs.gov/school-search) aratın.
+2. **I-20'yi alın.** Belgeyi okulun yetkilisi (DSO) düzenler. [İkinizin de imzalaması gerekir](https://studyinthestates.dhs.gov/students/prepare/students-and-the-form-i-20); 18 yaşından küçükseniz sizin yerinize anne babanız imzalar. Belgede okulun tahmini masrafları ve bunları hangi kaynakla karşılayacağınız da yazar.
+3. **SEVIS ücretini (Form I-901) ödeyin.** I-20'deki SEVIS numarasıyla, vize mülakatından önce ödenir.
+4. **DS-160'ı doldurup mülakata girin.** Türkiye'de Ankara veya İstanbul'da başvurabilirsiniz. I-20'nin aslını götürün.
+5. **ABD'ye giriş yapın.** F-1 ile en erken, I-20'deki başlangıç tarihinden 30 gün önce girebilirsiniz.
 
- Eskiden uygulanan SAT Subject testleri artık tamamen kaldırılmıştır. 
+Memur, ABD Dışişleri Bakanlığı'nın [konsolosluk el kitabına](https://fam.state.gov/fam/09FAM/09FAM040205.html) göre beş şeye bakar: okula kabul, yalnızca tam zamanlı öğrenim için gelme niyeti, okul bitince dönme niyeti, yeterli para ve programa hazırlık. İlk yılın masrafı hazır olmalı, sonraki yılların kaynağı belli olmalıdır. Burs, asistanlık ve okulun onayladığı kampüs içi iş kaynak sayılabilir; ileride staj veya mezuniyet sonrası çalışma izniyle (CPT, OPT) kazanmayı umduğunuz para ise sayılmaz. Az tanınan bir okul tek başına ret gerekçesi değildir, neden o okulu seçtiğiniz daha önemlidir. Haziran 2025'ten beri öğrenci vizesine başvuranlardan sosyal medya hesaplarını herkese açık yapmaları da isteniyor.
 
-ABD üniversiteleri bunun yerine aşağıdaki sınavları kabul edebilir: 
+Türkiye, öğrenci vizelerini de durduran [10998 sayılı Başkanlık Bildirisi'nin](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) ülke listesinde değildir. Başka bir ülkenin pasaportuyla başvuracaksanız önce o listeye bakın.
 
-**\-AP (Advanced Placement)** 
+Turist vizesiyle gidip derslere başlamayın. ABD'ye ziyaretçi olarak girdiyseniz dersler başlamadan önce [F-1 statüsüne geçmeniz](/tr/b-2-vizesinden-f-1-statusune-gecis) gerekir.
 
-**\-IB (International Baccalaureate)** 
+## F-1 ile ne kadar kalınır, okurken çalışılabilir mi?
 
-Bu sınavlar öğrencinin belirli bir alandaki akademik derinliğini gösterdiği için dosyanızı güçlü hâle getirir. 
+F-1 öğrencisi tam zamanlı okuduğu sürece ABD'de kalabilir, programını bitirince ayrılmak veya okul değiştirmek için 60 günü daha vardır. Tam zamanlı lisans öğrenimi, dönem başına en az 12 kredi demektir. Her girişi en çok dört yılla sınırlayan yeni kural 16 Kasım 2026'da [mahkeme kararıyla iptal edildi](https://www.ice.gov/sevis/whats-new); Aralık 2026 itibarıyla böyle bir üst sınır uygulanmıyor. Yine de I-20'nizin bitiş tarihi geçmeden okulunuzdan uzatma isteyin.
 
- 
+Dersler sürerken kampüste haftada en fazla 20 saat, tatillerde tam zamanlı çalışabilirsiniz. İlk akademik yıl dolmadan kampüs dışında çalışmak kural olarak yasaktır. Sonrası için [F-1 öğrencisinin kampüs dışında çalışması](/tr/f-1-ogrencisi-kampus-disinda-calisabilir-mi) ve [mezuniyet sonrası OPT](/tr/f-1-opt-basvurusu-sureler-ve-kurallar) yazılarımıza bakın. İzinsiz tek bir iş bile öğrenci statünüzü kaybettirebilir.
 
-### **3. Lise Not Ortalaması (GPA)**  
+## Amerika'dan alınan diploma Türkiye'de geçerli mi?
 
-Amerikan üniversiteleri, lise başarı ortalamasını değerlendirmede önemli bir kriter olarak görür. Notlarınız yalnızca akademik bilgi seviyenizi değil; disiplininizi, istikrarınızı ve çalışma alışkanlıklarınızı da temsil eder. 
+Kendiliğinden değil: Türkiye'deki bir diplomaya eşdeğer sayılması için Yükseköğretim Kurulu'ndan (YÖK) denklik almanız gerekir. [YÖK'ün 27 Temmuz 2026 tarihli duyurusuna](https://denklik.yok.gov.tr/tr/announcements-detail/347) göre üniversiteniz, öğrenime başladığınız yıl kabul edilen dört dünya sıralamasından en az ikisinde ilk 1000'deyse denklik için YKS'ye girmiş olmanız aranmaz. Değilse, liseyi Türkiye'de bitirenlerden tıp, diş hekimliği, eczacılık ve hukuk için YKS'de asgari başarı sırası istenir. Diğer alanlarda sıra şartı yoktur, ama denklik yine de otomatik verilmez. Bu kurallar Türk hukukuna aittir ve değişebilir, okul seçmeden önce YÖK'ten teyit edin.
 
- 
+Kabul aldıysanız ve vize aşamasında önceki bir ret, süre aşımı veya para kaynağıyla ilgili bir sorunuz varsa [görüşme planlayın](/tr/schedule).
 
-### **4. Sosyal Aktivite Neden Önemli?** 
-
- Türkiye’de pek yaygın olmasa da ABD üniversitelerine başvurmak, bir nevi **iş başvurusu** gibidir. Üniversiteler sadece sınav puanlarınıza bakmaz; sizi bir **bütün** olarak değerlendirir. 
-
- 
-
-Karakteriniz, üretkenliğiniz, liderlik potansiyeliniz, topluma katkılarınız ve hayata yaklaşımınız başvuru dosyanızda büyük yer tutar. Bu nedenle Amerikan üniversiteleri “**well-rounded student**” yani çok yönlü öğrenci profiline önem verir. 
-
- 
-
-Sizi öne çıkarabilecek aktiviteler arasında: 
-
-* Kulüp kurmak veya liderlik etmek 
-* Gönüllülük projeleri 
-* Staj deneyimleri 
-* Araştırma projeleri 
-* Blog, kitap, bilimsel yayın 
-* Kendi işinizi kurmak 
-* Sanatsal üretimler veya sergiler 
-
-yer alabilir. 
-
- 
-
-**Üniversiteler şu soruların cevaplarını görmek ister:** 
-
-* Bu öğrenci kampüse ne katabilir? 
-* Liderlik potansiyeli var mı? 
-* Üretken mi, girişken mi? 
-* Gelecekte başarı elde edip üniversitesine prestij kazandırabilir mi? 
-
- 
-
-ABD üniversiteleri büyük kurumlardır ve en iyi öğrencileri kabul edebilmek için birbirleriyle rekabet ederler. Bu nedenle sosyal aktiviteler, başvurunun en kritik değerlendirme alanlarından biridir. 
-
- 
-
-### **5. Üniversite Başvurularında Kompozisyonların (Essays) Rolü** 
-
-Amerikan üniversiteleri, adaylardan yalnızca not ve sınav sonucu istemez; aynı zamanda **kişisel kompozisyonlar (admissions essays)** talep eder. 
-
- 
-
-Her okulun kompozisyon soruları farklı olabilir ve çoğu zaman her bir okul için ayrı metin yazmak gerekir. 
-
- 
-
-Kompozisyon türleri şunlar olabilir: 
-
-* Kısa, yaratıcı sorular 
-* Uzun kişisel sorular 
-
-Bu kompozisyonların amacı: 
-
-* Sizin kim olduğunuzu anlamak 
-* Değerlerinizi görmek 
-* Okula nasıl katkı sağlayabileceğinizi ölçmek 
-* Düşünme biçiminizi ve ifade gücünüzü değerlendirmek 
-
-Bu metinler birer edebi eser değildir; samimi, tutarlı ve sizi doğru yansıtan kişisel anlatılardır. 
-
- Kompozisyonlar tamamlandığında dosyanızın en kişisel ve en önemli değerlendirme aşaması da tamamlanmış olur. 
-
-Tüm bu adımları doğru planlamak, Amerika’da üniversiteye kabul sürecinizi çok daha güçlü ve sorunsuz hale getirir
-
-
-Bize Ulaşın. 
-
-[Bizimle İletişime Geçin.](/tr/contact)
-
-🟢[](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Whatsapp [+1 (202) 440-2272](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)
-
-📞[](https://api.whatsapp.com/send/?phone=12024402272&text&type=phone_number&app_absent=0)Telefon [+1 (202) 440-2272](tel:+12024402272)
-
-📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
-
-![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 
 *Bu konuda yardıma mı ihtiyacınız var? [F-1 Vizesi](/tr/practice-area/key-services/f-1-visa) sayfamıza göz atın veya [randevu alın](/tr/schedule).*
