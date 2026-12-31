@@ -45,7 +45,7 @@ features:
         class="hover:underline">La <strong>visa O-1</strong> es una visa
         temporal de trabajo para personas con <strong>habilidad
         extraordinaria</strong> en <strong>ciencias, educación, negocios,
-        atletismo o artes</strong>. Los solicitantes deben demostrar
+        deportes o artes</strong>. Los solicitantes deben demostrar
         <strong>reconocimiento nacional o internacional sostenido</strong> en su
         área. A diferencia de muchas visas laborales, la O-1 no requiere
         certificación laboral, lo que la convierte en una excelente opción para

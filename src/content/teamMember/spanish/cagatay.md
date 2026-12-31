@@ -84,7 +84,7 @@ steps:
     classes:
       container: max-w-3xl
   - id: resume
-    title: Colegiaturas
+    title: Admisiones para ejercer
     items:
       - title: Colegio de Abogados de Nueva York
         icon: tabler:certificate

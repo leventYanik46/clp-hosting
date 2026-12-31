@@ -63,7 +63,7 @@ steps:
     classes:
       container: max-w-3xl
   - id: resume
-    title: Colegiaturas
+    title: Admisiones para ejercer
     items:
       - title: Nueva York
         icon: tabler:certificate

@@ -65,7 +65,7 @@ steps:
     title: Licencias y certificaciones
     items:
       - title: >-
-          Colegiaturas:<br /> DC, PA, TX; Tribunal de Distrito de EE. UU.,
+          Admisiones para ejercer:<br /> DC, PA, TX; Tribunal de Distrito de EE. UU.,
           Distrito Sur de Texas
         icon: tabler:certificate
       - title: Certified Information Privacy Professional - United States (CIPP/US)

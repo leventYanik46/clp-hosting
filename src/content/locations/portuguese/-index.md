@@ -8,7 +8,7 @@ locations:
     href: /pt/locations/herndon-va
     image:
       src: ~/assets/images/map-herndon.jpg
-      alt: Imagem da localização no mapa
+      alt: Mapa do escritório da Capitol Law Partners em Herndon, Virgínia
       href: >-
         https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   - title: Escritório em Washington, DC
@@ -16,7 +16,7 @@ locations:
     href: /pt/locations/washington-dc
     image:
       src: ~/assets/images/map-washington.png
-      alt: Imagem da localização no mapa
+      alt: Mapa do escritório da Capitol Law Partners em Washington, DC
       href: >-
         https://www.google.com/maps/place/Capitol+Law+Partners/@38.8981849,-77.0307687,17z/data=!3m2!4b1!5s0x89b7b7bdf11bb751:0xf9b2c66482b778ff!4m6!3m5!1s0x89b7b79fdc4c0afd:0x70647fab40f6ef1b!8m2!3d38.8981808!4d-77.0281938!16s%2Fg%2F11y23hfk14?entry=ttu&g_ep=EgoyMDI1MDUxMy4xIKXMDSoASAFQAw%3D%3D
   - title: Escritório em Nova York
@@ -24,7 +24,7 @@ locations:
     href: /pt/locations/new-york
     image:
       src: ~/assets/images/map-newyork.png
-      alt: Imagem da localização no mapa
+      alt: Mapa do escritório da Capitol Law Partners em Nova York
       href: >-
         https://www.google.com/maps/place/14+Wall+St+20th+Floor,+New+York,+NY+10005
   - title: Escritório em Istambul
@@ -32,7 +32,7 @@ locations:
     href: /pt/locations/istanbul
     image:
       src: ~/assets/images/map-istanbul-1.png
-      alt: Imagem da localização no mapa
+      alt: Mapa do escritório da Capitol Law Partners em Istambul
       href: >-
         https://www.google.com/maps/place/Trump+Towers/data=!4m2!3m1!1s0x0:0x9ce9fcc6cd43250?sa=X&ved=1t:2428&ictx=111
 callToAction:
