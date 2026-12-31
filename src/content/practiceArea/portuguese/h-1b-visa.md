@@ -69,7 +69,7 @@ post:
 
     <h2>Processo e prazos</h2>
     <ol>
-      <li><strong>Avaliação.</strong> Analisamos o cargo, as credenciais do candidato e o empregador e escolhemos entre um caso sujeito ao limite anual, um caso isento, uma transferência ou caminhos alternativos como o <a href="/pt/practice-area/key-services/o-1a-visa">O-1A</a>, o <a href="/pt/practice-area/key-services/tn-visa">TN</a>, o <a href="/pt/practice-area/key-services/h-1b1-visa">H-1B1</a> ou o <a href="/pt/practice-area/key-services/l-1a-visa">L-1A</a>.</li>
+      <li><strong>Avaliação.</strong> Analisamos o cargo, as credenciais do candidato e o empregador e escolhemos entre um caso sujeito ao limite anual, um caso isento, uma transferência ou caminhos alternativos como o <a href="/pt/practice-area/key-services/o-1a-visa">O-1A</a>, o <a href="/pt/practice-area/key-services/tn-visa">TN</a>, o <a href="/pt/practice-area/key-services/h-1b1-visa">H-1B1</a>, o <a href="/pt/practice-area/key-services/e-3-visa">E-3</a> ou o <a href="/pt/practice-area/key-services/l-1a-visa">L-1A</a>.</li>
       <li><strong>Registro</strong> (casos sujeitos ao limite anual), normalmente em março, com a indicação do nível salarial a que corresponde o salário oferecido, seguido, em caso de seleção, de uma janela de protocolo de pelo menos 90 dias.</li>
       <li><strong>Salário prevalecente e LCA</strong> no Departamento do Trabalho, que deve decidir sobre a LCA em até sete dias úteis.</li>
       <li><strong>Protocolo da petição.</strong> Formulário I-129 com o suplemento H, a LCA certificada, a carta de apoio e os anexos. Com processamento premium (premium processing), o USCIS se compromete a agir em uma petição I-129 em até 15 dias úteis; os prazos do processamento regular variam.</li>

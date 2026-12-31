@@ -194,7 +194,6 @@ seo:
     supportingQueries:
       - green card patrocinado pelo empregador
       - certificação trabalhista PERM
-      - advogado green card EB-3
       - como patrocinar funcionário para green card
       - portabilidade AC21
 ---

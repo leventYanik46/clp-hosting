@@ -192,6 +192,5 @@ seo:
       - işveren sponsorluğu ile green card
       - iş yoluyla green card
       - PERM iş gücü sertifikası nedir
-      - EB-3 green card avukatı
       - çalışan için green card sponsorluğu
 ---

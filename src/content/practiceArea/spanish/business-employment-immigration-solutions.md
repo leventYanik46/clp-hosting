@@ -196,6 +196,5 @@ seo:
       - abogado de inmigración laboral
       - certificación laboral PERM
       - abogado de visa patrocinada por empresa
-      - abogado de visa EB-3
       - patrocinar a un empleado para la green card
 ---

@@ -183,7 +183,6 @@ seo:
     supportingQueries:
       - employer sponsorship green card lawyer
       - PERM labor certification attorney
-      - EB-3 green card attorney
       - sponsor employee for green card
       - AC21 portability
     internalLinks:

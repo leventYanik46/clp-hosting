@@ -198,7 +198,6 @@ seo:
     supportingQueries:
       - avocat green card parrainage employeur
       - certification de travail PERM États-Unis
-      - avocat green card EB-3
       - parrainer un salarié pour une green card
       - changer d’employeur pendant la green card
     internalLinks:

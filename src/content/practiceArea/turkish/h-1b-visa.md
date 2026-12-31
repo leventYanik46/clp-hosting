@@ -68,7 +68,7 @@ post:
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
-      <li><strong>Değerlendirme.</strong> Pozisyonu, adayın niteliklerini ve işvereni inceler; kotaya tabi başvuru, kotadan muaf başvuru, transfer veya <a href="/tr/practice-area/key-services/o-1a-visa">O-1A</a>, <a href="/tr/practice-area/key-services/tn-visa">TN</a>, <a href="/tr/practice-area/key-services/h-1b1-visa">H-1B1</a> ya da <a href="/tr/practice-area/key-services/l-1a-visa">L-1A</a> gibi alternatif yollar arasında seçim yaparız.</li>
+      <li><strong>Değerlendirme.</strong> Pozisyonu, adayın niteliklerini ve işvereni inceler; kotaya tabi başvuru, kotadan muaf başvuru, transfer veya <a href="/tr/practice-area/key-services/o-1a-visa">O-1A</a>, <a href="/tr/practice-area/key-services/tn-visa">TN</a>, <a href="/tr/practice-area/key-services/h-1b1-visa">H-1B1</a>, <a href="/tr/practice-area/key-services/e-3-visa">E-3</a> ya da <a href="/tr/practice-area/key-services/l-1a-visa">L-1A</a> gibi alternatif yollar arasında seçim yaparız.</li>
       <li><strong>Kayıt</strong> (kotaya tabi dosyalar). Genellikle mart ayında, teklif edilen maaşın karşıladığı ücret düzeyi belirtilerek yapılır; seçilme halinde en az 90 günlük bir başvuru süresi başlar.</li>
       <li><strong>Geçerli ücret ve LCA.</strong> Bu aşama ABD Çalışma Bakanlığı nezdinde yürütülür; Bakanlık bir LCA hakkında yedi iş günü içinde karar vermek zorundadır.</li>
       <li><strong>Dilekçenin sunulması.</strong> H ekiyle birlikte Form I-129, onaylı LCA, destek mektubu ve ekler. Hızlandırılmış işlem (premium processing), USCIS'i bir I-129 dilekçesinde 15 iş günü içinde işlem yapmakla yükümlü kılar; normal işlem süreleri değişkendir.</li>

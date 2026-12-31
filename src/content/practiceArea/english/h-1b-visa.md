@@ -69,7 +69,7 @@ post:
 
     <h2>Process and timeline</h2>
     <ol>
-      <li><strong>Assessment.</strong> We review the position, the candidate's credentials and the employer, and choose between cap-subject, cap-exempt, transfer or alternative routes such as <a href="/practice-area/key-services/o-1a-visa">O-1A</a>, <a href="/practice-area/key-services/tn-visa">TN</a>, <a href="/practice-area/key-services/h-1b1-visa">H-1B1</a> or <a href="/practice-area/key-services/l-1a-visa">L-1A</a>.</li>
+      <li><strong>Assessment.</strong> We review the position, the candidate's credentials and the employer, and choose between cap-subject, cap-exempt, transfer or alternative routes such as <a href="/practice-area/key-services/o-1a-visa">O-1A</a>, <a href="/practice-area/key-services/tn-visa">TN</a>, <a href="/practice-area/key-services/h-1b1-visa">H-1B1</a>, <a href="/practice-area/key-services/e-3-visa">E-3</a> or <a href="/practice-area/key-services/l-1a-visa">L-1A</a>.</li>
       <li><strong>Registration</strong> (cap cases), usually in March, stating the wage level the offered salary meets, followed by a filing window of at least 90 days if selected.</li>
       <li><strong>Prevailing wage and LCA</strong> with the Department of Labor, which must decide on an LCA within seven working days.</li>
       <li><strong>Petition filing.</strong> Form I-129 with the H supplement, the certified LCA, the support letter and exhibits. Premium processing commits USCIS to act on an I-129 petition within 15 business days; standard processing times vary.</li>
