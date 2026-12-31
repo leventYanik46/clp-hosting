@@ -1,8 +1,8 @@
 ---
 title: >-
-  The 75-Country Immigrant Visa Pause: Who Is Affected and What Families Can Do
+  The 75-Country Immigrant Visa Pause Was Struck Down: What Families Can Do Now
 excerpt: >-
-  Since January 21, 2026, the State Department has paused immigrant visa issuance for nationals of 75 countries. Who is covered, what still proceeds, and options.
+  A federal court struck down the State Department's 75-country immigrant visa pause in August 2026. What happens to refused cases, and what can still cause delays.
 category: Immigration Law
 lang: en
 author: >-
@@ -11,87 +11,92 @@ tags:
   - Immigration
   - Green Card
 image: /images/75-country-immigrant-visa-pause.jpg
-publishDate: 2026-11-02T12:44:51.724-05:00
+publishDate: 2026-12-31T15:29:33.414-05:00
 metadata:
   canonical: https://capitollawpartners.com/75-country-immigrant-visa-pause
   description: >-
-    The State Department's 75-country immigrant visa pause explained: who is covered, what still proceeds, dual national rules, and options for families.
+    A federal court struck down the 75-country immigrant visa pause. What happens to refused cases, the March 2027 court deadline, and what families can do now.
   title: >-
-    75-Country Visa Pause: Who Is Affected
+    75-Country Visa Pause Struck Down: What to Do Now
 seo:
   description: >-
-    The State Department's 75-country immigrant visa pause explained: who is covered, what still proceeds, dual national rules, and options for families.
+    A federal court struck down the 75-country immigrant visa pause. What happens to refused cases, the March 2027 court deadline, and what families can do now.
   canonicalOverride: https://capitollawpartners.com/75-country-immigrant-visa-pause
   title: >-
-    75-Country Visa Pause: Who Is Affected
+    75-Country Visa Pause Struck Down: What to Do Now
 ---
-Effective January 21, 2026, the State Department paused the issuance of immigrant visas to nationals of 75 countries, citing concern about applicants becoming a "public charge." Interviews can still be scheduled and held, but no immigrant visa is issued to a covered national while the pause is in effect. For families waiting on a green card through a consulate abroad, this can stop a case at the final step.
+On August 21, 2026, a federal court in New York struck down the State Department's 75-country immigrant visa pause. The policy no longer applies, and consulates have been told to look again at visas that were refused only because of it. The government has appealed, and many families are still waiting, so here is what changed and what to do now.
 
-## What the 75-country visa pause covers
+## What the 75-country visa pause was
 
-The pause applies to **immigrant visas**, the visas used by people becoming permanent residents through consular processing. That includes family-based immigrant visas for spouses, parents, children, and siblings, employment-based immigrant visas, and diversity visas, for nationals of the listed countries.
+In January 2026, the State Department stopped issuing immigrant visas to nationals of 75 countries, citing concern that applicants could become a "public charge." It covered family-based and employment-based immigrant visas and diversity visas handled by consulates abroad. Interviews could still take place, but covered applicants were refused at the end. About 44,000 applications were refused for this reason alone.
 
-The State Department did not set an end date. It described the pause as lasting until it completes a review of screening and vetting procedures.
+Visitor, student, and work visas such as H-1B, L-1, O-1, and E visas were not part of the pause. Neither were green card applications filed inside the U.S. through adjustment of status.
 
-## What it does not cover
+## What the court decided
 
-- **Nonimmigrant visas.** Visitor, student, and work visas such as H-1B, L-1, O-1, and E visas are not part of this pause, though separate travel restrictions may apply to some nationalities.
-- **Visas already issued.** Valid immigrant visas were not revoked by the announcement.
-- **Dual nationals.** Applicants who hold a valid passport from a country not on the list are reported to be exempt.
-- **Adjustment of status inside the U.S.** The pause is a State Department action. USCIS processes adjustment of status, though other USCIS policies, including the May 2026 adjustment of status memo, affect those cases.
+The case is *CLINIC v. Rubio*, in the U.S. District Court for the Southern District of New York. The timeline so far:
 
-## What happens to cases in progress
+- **August 21, 2026.** The court held that the policy was contrary to law and set it aside. It also cancelled refusals based only on the policy and sent those cases back to the consulates.
+- **October 19, 2026.** An appeals court judge refused to bring the policy back while the appeal runs. The judge did put a temporary hold on the part of the ruling that cancelled the individual refusals.
+- **December 9, 2026.** The New York court ordered the State Department to take all reasonable steps to decide those refused applications again by March 19, 2027.
 
-For covered nationals, cases can move through USCIS approval of the petition, National Visa Center processing, document submission, and the interview. The final issuance is what stops. Some applicants have been refused under section 221(g) at the interview while the pause is in place.
+The government has asked the appeals court to stop that deadline too. As of late December 2026, the appeals court had not ruled on that request, and the 75-country policy remained blocked.
 
-Keep the case active. Respond to every NVC request and attend interviews. Abandoning the case or letting documents expire can create new problems once the pause lifts.
+## What this means if your visa was refused
 
-## Options for affected families
+Start with the refusal letter. The court's orders cover applications refused **only** because of the 75-country policy. If the consulate gave another reason, such as a missing document or a different ground of inadmissibility, you still have to resolve that reason.
 
-**Check dual nationality.** A second citizenship from a non-listed country may allow processing.
+A new decision is not the same as an approval. By December 3, 2026, the government reported that it had decided 6,106 of these cases again: 3,932 were approved and 2,174 were refused.
 
-**Consider whether adjustment of status is possible.** If the beneficiary is lawfully in the U.S., adjustment may be available, subject to eligibility and current USCIS discretion policies. This is rarely an option for someone outside the U.S.
+Consulates were instructed to write to applicants for missing documents, including updated medical exams, and were encouraged to interview applicants again in person. Check that the consulate and the National Visa Center have your current email and mailing address, and answer every request quickly.
 
-**Protect children who may age out.** The Child Status Protection Act can protect some children, but the rules require action within certain periods. A pause does not automatically freeze age calculations.
+## Why your case may still be delayed
 
-**Keep status valid for nonimmigrant alternatives.** A family member who qualifies for a temporary visa not covered by the pause may be able to come to the U.S. that way, if the visa's intent rules allow it.
+**Interviews.** In late August 2026, the State Department postponed immigrant visa interviews worldwide while officers completed training on public charge. At the end of December, it had not announced a date for full resumption. Some consulates are holding second interviews for cases refused under the pause while first interviews wait.
 
-**Watch for litigation and policy changes.** Pauses like this are often challenged in court and adjusted over time. Check the current status before making decisions.
+**Public charge review.** The ruling ended the 75-country policy, not public charge review itself. Officers still look at age, health, family status, finances, education, and skills in each case. A well-documented Form I-864 Affidavit of Support and, when needed, a joint sponsor matter as much as ever.
+
+**The travel ban.** Proclamation 10998 is a separate restriction. It suspends most immigrant visas for nationals of the countries it lists, and this court ruling does not change that. Some countries were on both lists, so check both.
+
+## What families can do now
+
+- **Keep the case active.** Respond to every National Visa Center or consulate request and attend any interview you are given.
+- **Update what has expired.** Medical exams, police certificates, and financial documents may need to be current when the consulate returns to your file.
+- **Check children close to 21.** The Child Status Protection Act protects some children, but a delay at the consulate does not stop the clock for everyone. Have the age calculation checked early.
+- **Ask whether adjustment of status is possible.** If the beneficiary is lawfully in the U.S., filing here may be an option, subject to eligibility and current USCIS policy.
+- **Follow the appeal.** A new ruling could change the situation, so check the current status before you make plans.
 
 ## What not to do
 
-- Do not withdraw an approved petition out of frustration. Rebuilding it costs time and may cost a priority date.
-- Do not travel to the U.S. on a visitor visa with the intent to stay. Misrepresenting your purpose can lead to a permanent bar.
-- Do not rely on informal social media lists. Confirm whether a country is covered on the State Department's official notice.
-
-## Public charge and the bigger picture
-
-The pause rests on public charge concerns, so strong evidence of financial support, including a well-documented Form I-864 Affidavit of Support and, when needed, a joint sponsor, will likely matter when issuance resumes.
+- Do not withdraw an approved petition out of frustration. Starting over costs time and may cost you a priority date.
+- Do not come to the U.S. on a visitor visa with a plan to stay. Misrepresenting your purpose can lead to a permanent bar.
+- Do not book travel or give up a job or home abroad until the visa is in your hands.
 
 ## Frequently asked questions
 
-### How do I know if my country is on the list?
-Check the State Department's official announcement and travel.state.gov for the current list. Lists circulated on social media may be outdated.
+### Is the 75-country visa pause still in effect?
+No. A federal court set it aside on August 21, 2026, and the appeals court refused to bring it back while the government appeals. That can change if a higher court rules for the government.
+
+### My visa was refused because of the pause. Do I need to apply again?
+Consulates were told to identify and review these cases themselves. Contact the consulate if you have heard nothing, and speak with a lawyer before you file a new case.
+
+### Will the consulate decide my case by March 19, 2027?
+That is the date in the court's order, but the government is trying to stop it, and the order requires reasonable steps rather than a guaranteed result in each case.
 
 ### Should I still attend my interview?
-Yes. Attend and keep the case active so it is ready when issuance resumes.
+Yes. Attend, bring updated documents, and be ready for detailed questions about financial support.
 
-### Will my fees be refunded?
-Generally no. Fees already paid stay with the case.
-
-### Can my U.S. citizen spouse sue to end the pause?
-Some families have joined or filed lawsuits. Whether a suit makes sense depends on current litigation and your facts.
-
-### Does the pause affect refugees or asylees?
-The pause concerns immigrant visas issued by consulates. Refugee processing and asylum follow different procedures and policies.
+### Did the pause affect refugees or asylees?
+No. It concerned immigrant visas issued by consulates. Refugee processing and asylum follow different procedures and policies.
 
 ### Can my relative visit on a tourist visa in the meantime?
-Possibly, but a pending immigrant case makes it harder to show non-immigrant intent, and refusals are common.
+Possibly, but a pending immigrant case makes it harder to show nonimmigrant intent, and refusals are common.
 
-### Does it affect K-1 fiancé visas?
-K-1 visas are technically nonimmigrant visas, but they are processed through immigrant visa units. Check the State Department's current guidance for K visas specifically.
+### Did it cover K-1 fiancé visas?
+A K-1 is technically a nonimmigrant visa, but consulates process it through their immigrant visa units. Ask the consulate how it is currently handling K-1 cases.
 
-If a family member's immigrant visa is affected by the 75-country pause, [schedule a consultation](https://capitollawpartners.com/schedule) with Capitol Law Partners to review your options.
+If your family's visa was refused or delayed because of the 75-country pause, [schedule a consultation](https://capitollawpartners.com/schedule) with Capitol Law Partners to review where your case stands.
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 
