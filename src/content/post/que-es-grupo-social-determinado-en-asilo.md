@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-11T11:56:37.848-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asilo por grupo social determinado: prueba de tres partes"
   description: >-
@@ -34,7 +35,7 @@ El rasgo debe ser uno que usted no pueda cambiar o que no deba verse obligado a 
 
 ### Particularidad
 
-El grupo necesita límites claros: una persona que lea la definición debe poder saber quién pertenece y quién no. Los grupos definidos con términos amplios o subjetivos fracasan. La Junta rechazó en Matter of S-E-G- un grupo de jóvenes que se resisten al reclutamiento de las pandillas, en parte por esta razón, porque la juventud, la resistencia y el reclutamiento carecen de contornos fijos. Las personas adineradas y las personas que regresaron del extranjero han fracasado por el mismo motivo. Un grupo definido por la nacionalidad más el género más una relación o una condición específica suele superar este elemento.
+El grupo necesita límites claros: una persona que lea la definición debe poder saber quién pertenece y quién no. Los grupos definidos con términos amplios o subjetivos fracasan. La Junta rechazó en Matter of S-E-G- un grupo de jóvenes que se resisten al reclutamiento de las pandillas, en parte por esta razón, porque la juventud, la resistencia y el reclutamiento carecen de contornos fijos. Las personas adineradas y las personas que regresaron del extranjero han fracasado por el mismo motivo. En julio de 2025, la Junta agregó que un grupo definido [solo por el sexo, o por el sexo y la nacionalidad](https://www.justice.gov/eoir/media/1408366/dl?inline), es demasiado amplio.
 
 ### Distinción social
 
@@ -42,7 +43,7 @@ La sociedad de que se trate debe percibir al grupo como un grupo diferenciado. E
 
 ## La trampa de la circularidad
 
-El error de redacción más común es definir el grupo por el daño. Una definición como personas perseguidas por el cártel, o mujeres amenazadas por sus ex parejas, fracasa porque el grupo no existiría sin la persecución, y la ley exige que el grupo exista con independencia de ella. La salida es describir la característica que lo convirtió a usted en blanco, no el hecho de haber sido atacado: la familia a la que pertenece, la relación en la que estaba y de la que no podía salir, el cargo que ocupaba. La conducta del persecutor puede servir entonces como evidencia de que la sociedad percibe al grupo como distinto, lo cual es un uso diferente de los mismos hechos.
+El error de redacción más común es definir el grupo por el daño. Una definición como personas perseguidas por el cártel, o mujeres amenazadas por sus ex parejas, fracasa porque el grupo no existiría sin la persecución, y la ley exige que el grupo exista con independencia de ella. La salida es describir la característica que lo convirtió a usted en blanco, no el hecho de haber sido atacado: la familia a la que pertenece, el cargo que ocupaba, la experiencia pasada que comparte con otras personas. La conducta del persecutor puede servir entonces como evidencia de que la sociedad percibe al grupo como distinto, lo cual es un uso diferente de los mismos hechos.
 
 ## El nexo: una razón central
 
@@ -50,9 +51,9 @@ Definir un grupo válido es la mitad del trabajo. Usted también debe demostrar 
 
 ## Grupos reconocidos y grupos todavía en disputa
 
-Algunos grupos se apoyan en precedentes consolidados. La orientación sexual se reconoce desde Matter of Toboso-Alfonso, en 1990. Las mujeres de una tribu determinada que se oponen a la mutilación genital femenina fueron reconocidas en Matter of Kasinga, en 1996. La familia como grupo social ha sido aceptada en muchos circuitos, aunque en los casos de familia la cuestión del nexo se discute con intensidad.
+Algunos grupos se apoyan en precedentes consolidados. La orientación sexual se reconoce desde Matter of Toboso-Alfonso, en 1990. Las mujeres de una tribu determinada que se oponen a la mutilación genital femenina fueron reconocidas en Matter of Kasinga, en 1996. La familia como grupo social ha sido aceptada en muchos circuitos, pero en septiembre de 2025 el Fiscal General [restableció una regla más estricta](https://www.justice.gov/eoir/media/1412686/dl?inline): la familia misma debe estar definida con particularidad y ser socialmente distinta. En los casos de familia, la cuestión del nexo también se discute con intensidad.
 
-Otros grupos han vivido una década turbulenta. Las solicitudes de sobrevivientes de violencia doméstica que no podían salir de la relación, y las de personas que se resistieron a las pandillas o las abandonaron, han visto precedentes emitidos, anulados y restablecidos más de una vez. Al momento de escribir este artículo, esas solicitudes se deciden caso por caso según su evidencia, con diferencias reales entre los circuitos. Eso no es una razón para abandonarlas; es una razón para construir el expediente sobre la distinción social y el nexo con más cuidado del que exigiría una solicitud en terreno consolidado.
+Otros grupos han vivido una década turbulenta. Las solicitudes de sobrevivientes de violencia doméstica que no podían salir de la relación, y las de personas que se resistieron a las pandillas o las abandonaron, han visto precedentes emitidos, anulados y restablecidos más de una vez, y las reglas actuales son estrictas. En septiembre de 2025, el Fiscal General [restableció Matter of A-B-](https://www.justice.gov/eoir/media/1412696/dl?inline) y dejó sin efecto la decisión que había reconocido a las mujeres que no podían salir de una relación violenta; en mayo de 2026, la Junta [rechazó por circular un grupo definido de esa manera](https://www.justice.gov/eoir/media/1439986/dl?inline). Si el persecutor es un particular, usted también debe demostrar que el gobierno no quiere o no puede protegerlo. Al momento de escribir este artículo, esas solicitudes todavía se deciden caso por caso según su evidencia, con diferencias reales entre los circuitos. Eso no es una razón para abandonarlas; es una razón para construir el expediente sobre la distinción social y el nexo con más cuidado del que exigiría una solicitud en terreno consolidado.
 
 ## Cómo definir su grupo antes de la audiencia
 

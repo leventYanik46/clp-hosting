@@ -56,18 +56,18 @@ post:
     <p>The spouse of a green card holder falls into the F2A preference category. The I-130 filing date becomes the priority date, and the spouse can file the I-485 or complete consular processing only when that date is current under the Visa Bulletin. A spouse adjusting inside the United States generally must also have maintained lawful status.</p>
 
     <h2>Adjustment of status or consular processing</h2>
-    <p><strong>Adjustment of status.</strong> A spouse of a U.S. citizen who was inspected and admitted can file Form I-485 inside the United States even after the authorized period of stay has expired. An overstay or unauthorized work does not bar adjustment for an immediate relative. We file the I-485 concurrently with the I-130, together with Form I-765 for a work permit and Form I-131 for advance parole.</p>
-    <p><strong>Consular processing.</strong> If the spouse is abroad or cannot adjust, USCIS approves the I-130 and sends it to the National Visa Center, which collects the DS-260, civil documents and the affidavit of support and schedules the interview at the U.S. embassy or consulate. The spouse enters on a CR-1 or IR-1 immigrant visa.</p>
+    <p><strong>Adjustment of status.</strong> A spouse of a U.S. citizen who was inspected and admitted can file Form I-485 inside the United States even after the authorized period of stay has expired. An overstay or unauthorized work does not bar adjustment for an immediate relative, but either can count against approval, which is discretionary: a <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">May 2026 USCIS memo</a> calls adjustment extraordinary relief (a lawsuit against the memo is pending as of December 2026). We file the I-485 concurrently with the I-130, together with Form I-765 for a work permit and Form I-131 for advance parole.</p>
+    <p><strong>Consular processing.</strong> If the spouse is abroad or cannot adjust, USCIS approves the I-130 and sends it to the National Visa Center, which collects the DS-260, civil documents and the affidavit of support and schedules the interview at the U.S. embassy or consulate. The spouse enters on a CR-1 or IR-1 immigrant visa. <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamation 10998</a> suspends most immigrant visas for nationals of the countries it lists, with no general exception for spouses of U.S. citizens, and many immigrant visa interviews have been delayed since August 2026.</p>
     <p><strong>Entry without inspection.</strong> A spouse who crossed the border without inspection generally cannot adjust status, even when married to a citizen, unless an older petition protects them under section 245(i). Instead, we obtain I-130 approval, file the Form I-601A provisional waiver for unlawful presence while the spouse is still in the United States, and finish the case at a consulate once the waiver is approved.</p>
 
     <h2>The Form I-864 affidavit of support</h2>
-    <p>The petitioning spouse must sign Form I-864 and show household income above the Federal Poverty Guidelines threshold for a household that includes the intending immigrant. Where income falls short, assets, a household member's income on Form I-864A or a joint sponsor who files a separate I-864 can close the gap. The affidavit is an enforceable contract, so we explain the obligations before anyone signs.</p>
+    <p>The petitioning spouse must sign Form I-864 and show household income above the Federal Poverty Guidelines threshold for a household that includes the intending immigrant. Where income falls short, assets, a household member's income on Form I-864A or a joint sponsor who files a separate I-864 can close the gap. The affidavit is an enforceable contract, so we explain the obligations before anyone signs. Meeting the income test does not settle the public charge question by itself; a <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">new rule</a> applies to Form I-485 filed since September 18, 2026.</p>
 
     <h2>Process and timeline</h2>
     <ol>
       <li><strong>Eligibility review.</strong> We confirm the petitioner's status, the marriage, the spouse's entry history and any inadmissibility issue.</li>
-      <li><strong>Filing.</strong> Spouses of citizens inside the United States file the I-130, I-130A, I-485, I-765 and I-131 together. F2A spouses file the I-130 first and wait for a current priority date. Consular cases begin with the I-130 alone.</li>
-      <li><strong>Biometrics and medical exam.</strong> USCIS schedules fingerprints and a civil surgeon completes Form I-693.</li>
+      <li><strong>Filing.</strong> Spouses of citizens inside the United States file the I-130, I-130A, I-485, I-765 and I-131 together. The medical exam on Form I-693, completed by a civil surgeon, must go in with the I-485, or USCIS may reject it. F2A spouses file the I-130 first and wait for a current priority date. Consular cases begin with the I-130 alone.</li>
+      <li><strong>Biometrics.</strong> USCIS schedules fingerprints after filing.</li>
       <li><strong>Interview and decision.</strong> We prepare both spouses and attend USCIS interviews with you.</li>
       <li><strong>After approval.</strong> We calendar the I-751 window for conditional residents.</li>
     </ol>
@@ -92,8 +92,8 @@ post:
     <h2>Common problems we help you avoid</h2>
     <ul>
       <li><strong>Marrying soon after a visitor entry.</strong> Someone who enters on a B-2 visa or under the Visa Waiver Program and marries or files within the first weeks may be suspected of misrepresenting their intent at entry. The Department of State applies a 90-day rule in consular cases.</li>
-      <li><strong>A prior fraud finding.</strong> Under INA section 204(c), a finding that a beneficiary ever entered or attempted a marriage to evade immigration law permanently bars approval of any later family petition for that person.</li>
-      <li><strong>Travel without advance parole</strong> while the I-485 is pending, which abandons the application.</li>
+      <li><strong>A prior fraud finding.</strong> Under INA section 204(c), a finding that a beneficiary ever entered or attempted a marriage to evade immigration law permanently bars approval of any later immigrant petition for that person, including one based on work.</li>
+      <li><strong>Travel while the I-485 is pending.</strong> Leaving without approved advance parole usually abandons the application; H-1B, L, K-3 and V holders and their families have exceptions. And since August 14, 2026, leaving after more than 180 days of unlawful presence triggers a three-year or ten-year bar on returning, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">even with advance parole</a>.</li>
       <li><strong>Marriage during removal proceedings.</strong> A couple who marries after a Notice to Appear must prove the marriage genuine by clear and convincing evidence before the immigration judge. Our <a href="/practice-area/key-services/removal-defense">removal defense</a> team handles these cases.</li>
       <li><strong>Choosing the wrong path from abroad.</strong> If you are not yet married, compare the <a href="/practice-area/key-services/k-1-fiance-visa">K-1 fiancé visa</a> with marrying abroad and applying for a CR-1 or IR-1 immigrant visa.</li>
     </ul>
@@ -113,12 +113,13 @@ post:
 faq:
   - question: Can my spouse get a green card after overstaying a visa?
     answer: >-
-      Yes, if your spouse is married to a U.S. citizen and was inspected and
-      admitted on arrival, for example on a visitor or student visa. An overstay
-      or unauthorized work does not bar adjustment of status for an immediate
-      relative. The spouse of a permanent resident is treated differently and
-      generally must have maintained lawful status to adjust inside the United
-      States. We review the full entry record before filing.
+      Yes, that is possible if your spouse is married to a U.S. citizen and was
+      inspected and admitted on arrival, for example on a visitor or student
+      visa. An overstay or unauthorized work does not bar adjustment of status
+      for an immediate relative, although approval is discretionary and either
+      can count against it. The spouse of a permanent resident is treated
+      differently and generally must have maintained lawful status to adjust
+      inside the United States. We review the full entry record before filing.
   - question: What is the difference between a CR-1 and an IR-1 visa?
     answer: >-
       Both are spousal immigrant visas issued at a U.S. consulate. A CR-1 is
@@ -136,12 +137,14 @@ faq:
       processing times, and we track your case against them.
   - question: Can my spouse work and travel while the I-485 is pending?
     answer: >-
-      Yes. We file Form I-765 for an employment authorization document and Form
-      I-131 for advance parole together with the I-485. Your spouse may work once
-      the work permit is issued and may travel abroad once advance parole is
-      approved. Leaving the United States without advance parole while the I-485
-      is pending abandons the application, so no travel should be booked before
-      the document arrives.
+      Your spouse may work once the work permit is issued; travel depends on
+      your spouse's history. We file Form I-765 for the work permit and Form
+      I-131 for advance parole together with the I-485. Leaving without an
+      approved advance parole document usually abandons the application, so no
+      travel should be booked before it arrives; H-1B, L, K-3 and V holders have
+      exceptions. If your spouse has more than 180 days of unlawful presence,
+      leaving triggers a three-year or ten-year bar even with advance parole, so
+      speak with a lawyer before any trip.
   - question: What happens if we divorce before filing Form I-751?
     answer: >-
       A conditional resident whose marriage has ended can still file Form I-751

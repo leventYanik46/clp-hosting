@@ -40,28 +40,28 @@ post:
 
     <h2>Bu alandaki hizmetlerimiz</h2>
     <ul>
-      <li><strong><a href="/tr/practice-area/key-services/affirmative-asylum-applications">Doğrudan (affirmative) iltica başvuruları</a>.</strong> Amerika Birleşik Devletleri'nde bulunan, sınır dışı etme sürecinde olmayan ve ırkı, dini, uyruğu, siyasi görüşü veya belirli bir sosyal gruba üyeliği nedeniyle zulümden korkan kişiler içindir. Form I-589'u ve delilleri hazırlar, ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS) mülakatına katılır, dosya mahkemeye sevk edilirse temsile devam ederiz.</li>
-      <li><strong><a href="/tr/practice-area/key-services/green-card-through-asylum">İltica yoluyla green card</a>.</strong> İltica hakkı tanındıktan bir yıl sonra siz ve iltica statüsünden yararlanan aile üyeleriniz Form I-485 ile daimi oturum (yeşil kart) başvurusu yapabilirsiniz. Başvuruyu hazırlar, kabul edilemezlik sorunlarını erkenden çözer ve dosya beklemede kaldığında USCIS nezdinde takip ederiz.</li>
+      <li><strong><a href="/tr/practice-area/key-services/affirmative-asylum-applications">Doğrudan (affirmative) iltica başvuruları</a>.</strong> Amerika Birleşik Devletleri'nde bulunan, sınır dışı etme sürecinde olmayan ve ırkı, dini, uyruğu, siyasi görüşü veya belirli bir sosyal gruba üyeliği nedeniyle zulümden korkan kişiler içindir. Form I-589'u ve delilleri hazırlar, mülakat planlanırsa ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS) mülakatına katılır, dosya mahkemeye sevk edilirse temsile devam ederiz.</li>
+      <li><strong><a href="/tr/practice-area/key-services/green-card-through-asylum">İltica yoluyla green card</a>.</strong> İltica hakkı tanındıktan sonra siz ve iltica statüsünden yararlanan aile üyeleriniz Form I-485 ile daimi oturum (yeşil kart) başvurusu yapabilirsiniz. Her birinizin Amerika Birleşik Devletleri'nde bir yıl fiziksel olarak bulunmuş olması gerekir; USCIS bu süreyi dosyaya karar verdiği tarihte ölçer. Başvuruyu hazırlar, kabul edilemezlik sorunlarını erkenden çözer ve dosya beklemede kaldığında USCIS nezdinde takip ederiz.</li>
       <li><strong><a href="/tr/practice-area/key-services/special-immigrant-juvenile-status">Özel Göçmen Çocuk Statüsü (SIJS)</a>.</strong> İstismar, ihmal veya terk nedeniyle bir ebeveyniyle güvenli şekilde yeniden bir araya gelemeyen 21 yaşından küçük çocuklar ve gençler içindir. Eyalet mahkemesi tespitlerini, Form I-360 dilekçesini, gencin vize numarası beklediği dönemdeki korumasını ve green card sürecini yürütürüz.</li>
       <li><strong><a href="/tr/practice-area/key-services/u-visa-vawa-humanitarian-protection">U vizesi, T vizesi ve VAWA</a>.</strong> Kendisine zarar veren kişiye bağlı olmayan bir statüye ihtiyaç duyan suç, insan ticareti ve aile içi şiddet mağdurları içindir. U vizesi dilekçelerini ve kolluk onay belgesini, T vizesi başvurularını, ABD vatandaşlarının ve daimi oturum sahiplerinin istismara uğrayan eşleri ve çocukları ile ABD vatandaşlarının istismara uğrayan ebeveynleri için VAWA kendi kendine dilekçelerini ve mahkemede VAWA kapsamında sınır dışı etmenin iptalini hazırlarız.</li>
-      <li><strong><a href="/tr/practice-area/key-services/immigration-detention-and-bond">Göçmenlik gözaltısı ve kefalet</a>.</strong> Göçmenlik ve Gümrük Muhafaza Dairesi (ICE) birini gözaltına aldığında kişinin yerini tespit eder, kefalet duruşması talep eder, göçmenlik hakimi önünde serbest bırakılmasını savunur, kefalet retlerini Göçmenlik Temyiz Kurulu'na (BIA) taşır ve esas dosyanın ilerlemesini sağlarız.</li>
-      <li><strong><a href="/tr/practice-area/key-services/removal-defense">Sınır dışı etme savunması</a>.</strong> Hazır Bulunma Bildirimi'nden (Notice to Appear) esas duruşmaya ve olası temyize kadar temsil; savunma amaçlı iltica, sınır dışı edilmeye karşı koruma (withholding of removal) ve İşkenceye Karşı Sözleşme (CAT) talepleri, sınır dışı etmenin iptali, hakim önünde statü düzeltme ve eski ya da gıyabi kararlar için yeniden açma talepleri dahil.</li>
+      <li><strong><a href="/tr/practice-area/key-services/immigration-detention-and-bond">Göçmenlik gözaltısı ve kefalet</a>.</strong> Göçmenlik ve Gümrük Muhafaza Dairesi (ICE) birini gözaltına aldığında kişinin yerini tespit eder, kefalet duruşması talep eder, göçmenlik hakimi önünde serbest bırakılmasını savunur, kefalet retlerini Göçmenlik İtiraz Kurulu'na (BIA) taşır ve esas dosyanın ilerlemesini sağlarız.</li>
+      <li><strong><a href="/tr/practice-area/key-services/removal-defense">Sınır dışı etme savunması</a>.</strong> Mahkemeye Çıkma Bildirimi'nden (Notice to Appear) esas duruşmaya ve olası temyize kadar temsil; savunma amaçlı iltica, sınır dışı etmenin durdurulması (withholding of removal) ve İşkenceye Karşı Sözleşme (CAT) talepleri, sınır dışı etmenin iptali, hakim önünde statü düzeltme ve eski ya da gıyabi kararlar için yeniden açma talepleri dahil.</li>
     </ul>
     <p>Yukarıdakilerin tamamını mahkeme tarafında iki araç destekler: federal bir hakimden gözaltının hukuka uygun olup olmadığını denetlemesini isteyen <a href="/tr/practice-area/key-services/habeas-corpus">habeas corpus dilekçesi</a> ve göçmenlik hakiminin veya USCIS'in kararına Kurul ve federal istinaf mahkemeleri nezdinde itiraz eden <a href="/tr/practice-area/key-services/bia-appeals-and-motions">BIA temyizleri ve talepleri</a>.</p>
 
     <h2>Durumunuza hangi yol uygun?</h2>
     <ul>
-      <li><strong>Ülkenize dönmekten korkuyorsunuz.</strong> Asıl yol ilticadır; green card'a ve eşiniz ile çocuklarınız için statüye giden bir yol sunar. İltica, çoğunlukla bir yıllık süre nedeniyle engellenirse, sınır dışı etmenin durdurulması ve İşkenceye Karşı Sözleşme koruması hâlâ mümkündür; ikisi de olası zararın daha yüksek düzeyde ispatını gerektirir ve yalnızca göçmenlik hakimi tarafından karara bağlanır.</li>
+      <li><strong>Ülkenize dönmekten korkuyorsunuz.</strong> Asıl yol ilticadır; green card'a ve eşiniz ile çocuklarınız için statüye giden bir yol sunar. İltica aynı zamanda takdire bağlıdır; <a href="https://www.justice.gov/eoir/media/1465531/dl">Göçmenlik İtiraz Kurulu'nun (BIA) Ekim 2026 tarihli bir kararı</a>, Avrupa Birliği ülkelerinin vatandaşlarının karine olarak ilticaya uygun olmadığını kabul ediyor ve hakimlere, Kanada ve Birleşik Krallık gibi diğer ileri düzeyde gelişmiş demokrasilerden gelen talepleri genel olarak reddetmelerini söylüyor. İltica, çoğunlukla bir yıllık süre nedeniyle engellenirse, sınır dışı etmenin durdurulması ve İşkenceye Karşı Sözleşme koruması mümkün olabilir; ikisi de olası zararın daha yüksek düzeyde ispatını gerektirir ve yalnızca göçmenlik hakimi tarafından karara bağlanır.</li>
       <li><strong>Bir suçun mağduru oldunuz ya da ABD vatandaşı veya daimi oturum sahibi eşiniz veya ebeveyniniz tarafından istismara uğradınız.</strong> U vizesi, kolluk kuvvetlerine yardımcı olmuş nitelikli suç mağdurlarını; T vizesi insan ticareti mağdurlarını kapsar; VAWA kendi kendine dilekçesi ise istismara uğrayan aile üyesinin, istismarcının haberi olmadan tek başına başvurmasını sağlar.</li>
       <li><strong>21 yaşından küçük bir çocuk bir ebeveyn tarafından istismar edilmiş, ihmal edilmiş veya terk edilmiş.</strong> Özel Göçmen Çocuk Statüsü tam olarak bu durum için tasarlanmıştır; eyalet mahkemesinin genç üzerinde yetkisi devam ederken karar vermesi gerektiğinden dosyaya erken başlanmalıdır.</li>
-      <li><strong>Zaten iltica statünüz var.</strong> Bir yıl sonra sıradaki adım, iltica statüsünden yararlanan eş ve çocuklar dahil, iltica yoluyla green card başvurusudur.</li>
+      <li><strong>Zaten iltica statünüz var.</strong> Sıradaki adım, iltica statüsünden yararlanan eş ve çocuklar dahil, iltica yoluyla green card başvurusudur; bunun için iltica kararından sonra bir yıl fiziksel bulunma şartı aranır.</li>
       <li><strong>Siz veya bir aile üyeniz gözaltındasınız.</strong> İşe kefalet duruşması talebiyle başlayın. Hakim kefaleti reddederse, talebi görmeye yetkili değilse veya gözaltı uzarsa federal mahkemede habeas corpus dilekçesi gelir.</li>
-      <li><strong>Hazır Bulunma Bildiriminiz veya duruşma tarihiniz var.</strong> Sınır dışı etme savunması, yukarıdaki korumaların sunulduğu çerçevedir; mahkeme süreci devam ederken U vizesi ve VAWA dilekçeleri yine USCIS'e yapılır.</li>
+      <li><strong>Mahkemeye Çıkma Bildiriminiz veya duruşma tarihiniz var.</strong> Sınır dışı etme savunması, yukarıdaki korumaların sunulduğu çerçevedir; mahkeme süreci devam ederken U vizesi ve VAWA dilekçeleri yine USCIS'e yapılır.</li>
     </ul>
     <p>Bu yollar çoğu zaman birbiriyle kesişir ve hangi sırayla izlendikleri önemlidir; bu nedenle herhangi bir başvuru yapmadan önce tüm seçenekleri haritalandırırız.</p>
 
     <h2>Bir yıllık iltica başvuru süresi</h2>
-    <p>Form I-589 kural olarak Amerika Birleşik Devletleri'ne son girişinizden itibaren bir yıl içinde sunulmalıdır. Yeni bir tehdit gibi koşullardaki değişiklikler ve ciddi hastalık ya da yasal statüde geçirilen bir dönem gibi olağanüstü koşullar için istisnalar vardır; ancak her biri ispatlanmalı ve başvuru bu durumdan sonra makul bir süre içinde yapılmalıdır. Bir yıllık sınıra yaklaştıysanız veya bu sınırı geçtiyseniz hemen bizimle iletişime geçin.</p>
+    <p>Form I-589 kural olarak Amerika Birleşik Devletleri'ne son girişinizden itibaren bir yıl içinde sunulmalıdır. Yeni bir tehdit gibi koşullardaki değişiklikler ve ciddi hastalık ya da yasal statüde geçirilen bir dönem gibi olağanüstü koşullar için istisnalar vardır; ancak her biri ispatlanmalı ve başvuru bu durumdan sonra makul bir süre içinde yapılmalıdır. Bu ispatı formla birlikte sunun: 28 Temmuz 2026'dan beri, <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm">halen mahkemede itiraz konusu olan bir kural</a> USCIS'e geç yapılmış bir başvuruyu mülakat yapmadan göçmenlik mahkemesine sevk etme imkânı veriyor. Form I-589 için ayrıca muafiyeti olmayan <a href="https://www.uscis.gov/g-1055">başvuru ücretleri</a> vardır. Bir yıllık sınıra yaklaştıysanız veya bu sınırı geçtiyseniz hemen bizimle iletişime geçin.</p>
 
     <h2>İlk görüşmede dosyanızı nasıl önceliklendiriyoruz?</h2>
     <p>İlk görüşme; giriş tarihlerinizin ve statünüzün, varsa bildirim veya duruşma tarihinin, gözaltında biri olup olmadığının, yaşadığınız veya korktuğunuz zararın, aile bağlarınızın, varsa tutuklama veya mahkumiyetlerin ve önceki başvuruların yapılandırılmış bir incelemesidir. Buradan hareketle bağlayıcı süreleri, gerçekçi olarak açık olan yolları ve her birinin gerektirdiği delilleri belirleriz. Elinizde ne varsa getirin: pasaportlar ve giriş kayıtları, USCIS'ten, ICE'tan veya göçmenlik mahkemesinden gelen yazılar, polis raporları, tıbbi ve psikolojik danışmanlık kayıtları, koruma kararları, bir çocuğa ilişkin mahkeme evrakı ve aile ilişkisini gösteren belgeler. Eksik belgeler gelmemek için bir neden değildir; birçok talep, hazırlamanıza yardımcı olduğumuz kendi anlatımınıza dayanır.</p>
@@ -85,8 +85,8 @@ faq:
     answer: >-
       İltica, korunan bir gerekçeye dayalı haklı bir zulüm korkusu gerektirir ve
       green card'a, eşiniz ile çocuklarınız için türev statüye ve seyahat
-      belgelerine götürür. Sınır dışı etmenin durdurulması ve İşkenceye Karşı
-      Sözleşme koruması ise zararın gerçekleşme ihtimalinin gerçekleşmeme
+      belgelerine götürebilir. Sınır dışı etmenin durdurulması ve İşkenceye
+      Karşı Sözleşme koruması ise zararın gerçekleşme ihtimalinin gerçekleşmeme
       ihtimalinden yüksek olduğunu göstermenizi gerektirir, yalnızca göçmenlik
       hakimi tarafından karara bağlanır ve zarar göreceğiniz ülkeye sınır dışı
       edilmenizi engeller; ancak daimi oturuma veya aile üyeleri için statüye
@@ -97,9 +97,11 @@ faq:
       yönetimin değişmesi gibi koşullardaki değişiklikler ve ciddi hastalık ya
       da yasal statüde geçirilen bir dönem gibi olağanüstü koşullar için
       istisnaları vardır; yeter ki başvurunuzu bu durum ortaya çıktıktan sonra
-      makul bir süre içinde yapın. Hiçbir istisna uygulanmazsa, sınır dışı etme
+      makul bir süre içinde yapın. İstisnanın ispatını formla birlikte sunun,
+      çünkü USCIS artık geç yapılmış bir başvuruyu mülakat yapmadan göçmenlik
+      mahkemesine sevk edebiliyor. Hiçbir istisna uygulanmazsa, sınır dışı etme
       sürecinde sınır dışı etmenin durdurulması ve İşkenceye Karşı Sözleşme
-      koruması hâlâ mümkündür. Süre meselesini ilk görüşmede değerlendiririz.
+      koruması mümkün olabilir. Süre meselesini ilk görüşmede değerlendiririz.
   - question: Zaten sınır dışı etme sürecindeyim. Yine de iltica, U vizesi veya VAWA başvurusu yapabilir miyim?
     answer: >-
       Evet. İltica, sınır dışı etmenin durdurulması ve İşkenceye Karşı Sözleşme
@@ -128,12 +130,14 @@ faq:
       devam ederken vermelidir.
   - question: İltica kazandıktan ne kadar sonra green card başvurusu yapabilirim, ailem de başvurur mu?
     answer: >-
-      İltica sahibi olarak Amerika Birleşik Devletleri'nde bir yıl fiziksel
-      olarak bulunduktan sonra Form I-485 sunabilirsiniz. Türev iltica statüsü
-      almış eş ve bekar çocuklar, aynı bir yıllık şartı karşıladıklarında kendi
-      başvurularını yapar. Başvuru için bir son tarih yoktur, ancak beklemek
-      risk taşır; bu nedenle uygun hale gelir gelmez başvurmanızı öneririz. Bir
-      kabul edilemezlik sorunu varsa feragat (waiver) mümkün olabilir.
+      İltica kararından sonra Amerika Birleşik Devletleri'nde bir yıl fiziksel
+      olarak bulunmuş olmanız gerekir. USCIS bu süreyi dosyaya karar verirken
+      ölçer; bu nedenle Form I-485'i daha erken de sunabilirsiniz, ancak USCIS
+      yılın dolmasını beklerseniz dosyanın daha hızlı ilerleyebileceğini
+      belirtiyor. Türev iltica statüsü almış eş ve bekar çocuklar kendi
+      başvurularını yapar ve kendi bir yıllık sürelerini doldurmaları gerekir. Başvuru
+      için bir son tarih yoktur, ancak beklemek risk taşır. Bir kabul
+      edilemezlik sorunu varsa feragat (waiver) mümkün olabilir.
   - question: ICE bir aile üyemi gözaltına aldı. İlk olarak ne yapmalıyız?
     answer: >-
       ICE'ın çevrimiçi gözaltındaki kişi bulma aracıyla kişinin yerini bulun ve

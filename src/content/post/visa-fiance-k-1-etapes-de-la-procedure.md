@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-18T13:05:44.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Procédure du visa K-1 : I-129F, NVC, entretien et entrée"
   description: >-
@@ -58,9 +59,9 @@ Le mariage peut être une simple cérémonie civile au tribunal. Ce qui compte, 
 
 ## Ce qui vient après le mariage
 
-Le K-1 ne représente que la moitié du dossier. Après le mariage, le nouveau conjoint dépose le formulaire I-485 auprès de l'USCIS pour l'ajustement de statut (adjustment of status), avec les formulaires I-864, I-765 et I-131. Aucun I-130 distinct n'est nécessaire, car l'I-129F approuvé et le mariage avec le pétitionnaire en constituent le fondement. Cette étape, y compris l'entretien et la résidence conditionnelle, est présentée dans [le fonctionnement de l'ajustement de statut K-1](/fr/ajustement-de-statut-k-1-apres-le-mariage).
+Le K-1 ne représente que la moitié du dossier. Après le mariage, le nouveau conjoint dépose le formulaire I-485 auprès de l'USCIS pour l'ajustement de statut (adjustment of status), avec l'examen médical sur le formulaire I-693 et les formulaires I-864, I-765 et I-131. Aucun I-130 distinct n'est nécessaire, car l'I-129F approuvé et le mariage avec le pétitionnaire en constituent le fondement. Cette étape, y compris l'entretien et la résidence conditionnelle, est présentée dans [le fonctionnement de l'ajustement de statut K-1](/fr/ajustement-de-statut-k-1-apres-le-mariage).
 
-Deux mises en garde pour la période entre l'entrée et l'ajustement. Ne quittez pas les États-Unis après les 90 jours avant l'approbation de l'advance parole ; le K-1 est un visa à entrée unique, et un conjoint qui part risque de ne pas pouvoir revenir. Et déposez l'I-485 dès la délivrance de l'acte de mariage : le statut K-1 prend fin avec les 90 jours, et si un mariage avec le pétitionnaire après cette date permet toujours l'ajustement, le retard doit être expliqué.
+Deux mises en garde pour la période entre l'entrée et l'ajustement. Ne quittez pas les États-Unis avant l'approbation de l'advance parole ; le K-1 est un visa à entrée unique, et un conjoint qui part risque de ne pas pouvoir revenir. L'advance parole ne protège pas un conjoint qui a accumulé plus de 180 jours de présence irrégulière (unlawful presence) : depuis le 14 août 2026, partir [peut déclencher une interdiction de trois ou dix ans même avec ce document](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Et déposez l'I-485 dès la délivrance de l'acte de mariage : le statut K-1 prend fin avec les 90 jours, et le dossier doit montrer que le mariage a eu lieu dans ces 90 jours. Un couple qui se marie plus tard doit consulter un avocat avant tout dépôt.
 
 Si vous commencez un I-129F ou si votre fiancé ou votre fiancée a un entretien programmé, une consultation avec Capitol Law Partners permet d'examiner le dossier à la recherche des lacunes que les agents consulaires repèrent. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

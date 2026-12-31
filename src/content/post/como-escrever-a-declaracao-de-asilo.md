@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-sunset-glow.jpg
 publishDate: 2026-10-15T08:13:36.582-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Declaração de asilo: estrutura, detalhes e provas"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     A declaração de asilo deve ser específica, cronológica, coerente com o I-589 e apoiada em provas. Como estruturá-la e fechar as lacunas que os oficiais notam.
 ---
-O Formulário I-589 oferece poucas linhas para explicar por que você teme voltar. É na declaração de asilo que você realmente conta a sua história: um depoimento assinado e datado, em geral de cinco a quinze páginas, que o oficial de asilo ou o juiz de imigração lê antes de ver você e com o qual o seu depoimento oral é comparado depois. Uma boa declaração transforma a entrevista em uma confirmação. Uma declaração ruim cria as inconsistências que derrubam casos. Nossa equipe de [pedidos de asilo pelo Formulário I-589](/pt/practice-area/key-services/affirmative-asylum-applications) dedica mais horas à declaração do que a qualquer outro documento do processo, e este artigo explica como ela é construída: o que precisa fazer, como estruturá-la, quanto detalhe deve conter e como lidar com as partes que você não consegue provar.
+O Formulário I-589 oferece poucas linhas para explicar por que você teme voltar. É na declaração de asilo que você realmente conta a sua história: um depoimento assinado e datado, em geral de cinco a quinze páginas, que o oficial de asilo ou o juiz de imigração lê antes de ver você e com o qual o seu depoimento oral é comparado depois. Uma boa declaração transforma a entrevista em uma confirmação. Uma declaração ruim cria as inconsistências que derrubam casos. Ela também pode ser tudo o que o oficial lê: desde 28 de julho de 2026, [uma norma atualmente contestada na Justiça](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permite que o USCIS encaminhe alguns casos ao tribunal de imigração sem entrevista, por exemplo quando o pedido foi feito fora do prazo. Nossa equipe de [pedidos de asilo pelo Formulário I-589](/pt/practice-area/key-services/affirmative-asylum-applications) dedica mais horas à declaração do que a qualquer outro documento do processo, e este artigo explica como ela é construída: o que precisa fazer, como estruturá-la, quanto detalhe deve conter e como lidar com as partes que você não consegue provar.
 
 ## O que uma declaração de asilo precisa fazer
 
@@ -57,7 +58,7 @@ O REAL ID Act permite que o julgador exija provas corroborativas para qualquer f
 
 ## Os erros que fazem perder casos
 
-A declaração não está assinada, não está datada ou não tem o certificado de tradução. Foi escrita por um notario ou por um preparador de documentos e reaproveitada para vários clientes. Exagera, de modo que o requerente acaba recuando dela quando é questionado. Omite um evento que depois aparece na entrevista. Nunca foi atualizada depois do protocolo, de modo que novas ameaças, um novo filho ou um novo endereço não aparecem em nenhum lugar do processo. Cada um desses erros pode ser evitado com mais uma revisão antes do protocolo e mais uma antes da [própria entrevista](/pt/entrevista-de-asilo-no-uscis-o-que-esperar).
+A declaração não está assinada, não está datada ou não tem o certificado de tradução. Foi escrita por um notario ou por um preparador de documentos e reaproveitada para vários clientes. Exagera, de modo que o requerente acaba recuando dela quando é questionado. Omite um evento que depois aparece na entrevista. Nunca foi atualizada depois do protocolo, de modo que novas ameaças, um novo filho ou um novo endereço não aparecem em nenhum lugar do processo. Cada um desses erros pode ser evitado com mais uma revisão antes do protocolo e mais uma antes da [própria entrevista](/pt/entrevista-de-asilo-no-uscis-o-que-esperar), com tempo para que qualquer atualização chegue ao escritório de asilo pelo menos 14 dias corridos antes.
 
 Se você está preenchendo o formulário pela primeira vez, lembre-se de que a declaração precisa corresponder a cada seção do I-589, e nossa página de [asilo e proteção humanitária](/pt/practice-area/key-services/asylum-and-humanitarian-protection) descreve os caminhos que restam se o próprio pedido de asilo estiver impedido.
 

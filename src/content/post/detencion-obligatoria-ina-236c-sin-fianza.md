@@ -1,7 +1,7 @@
 ---
 title: "¿Qué es la detención obligatoria según la INA 236(c)?"
 excerpt: >-
-  La INA 236(c) obliga a ICE a detener sin fianza a ciertas personas durante todo el caso de deportación. Qué condenas la activan y las dos formas de impugnarla.
+  La INA 236(c) obliga a ICE a detener sin fianza a ciertas personas durante todo el caso de deportación. Qué arrestos y condenas la activan y las dos formas de impugnarla.
 category: Immigration Law
 lang: es
 translationGroup: mandatory-detention-ina-236c
@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-12T15:55:21.373-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Detención obligatoria 236(c): quién queda sin fianza"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     La detención obligatoria de la INA 236(c) impide la fianza por ciertas causales penales. Qué delitos la activan, la audiencia Joseph y el habeas corpus.
 ---
-La mayoría de las personas que ICE arresta dentro de Estados Unidos pueden pedir a un juez de inmigración que fije una fianza. Un grupo más reducido no puede. La INA 236(c) obliga al gobierno a detener, sin fianza, a toda persona deportable por las causales penales y de seguridad que enumera la sección, durante toda la duración de su proceso de deportación. Eso puede significar muchos meses bajo custodia sin una audiencia sobre si la persona es peligrosa o si es probable que se fugue. Este artículo explica qué activa la detención obligatoria (mandatory detention) según la INA 236(c), qué añadió la ampliación de 2025 y las dos formas de impugnarla.
+Muchas de las personas que ICE arresta dentro de Estados Unidos pueden pedir a un juez de inmigración que fije una fianza. Un grupo no puede hacerlo en ningún estado. La INA 236(c) obliga al gobierno a detener, sin fianza, a toda persona deportable por las causales penales y de seguridad que enumera la sección, durante toda la duración de su proceso de deportación. Eso puede significar muchos meses bajo custodia sin una audiencia sobre si la persona es peligrosa o si es probable que se fugue. Este artículo explica qué activa la detención obligatoria (mandatory detention) según la INA 236(c), qué añadió la ampliación de 2025 y las dos formas de impugnarla.
 
 ## Qué exige la INA 236(c)
 
@@ -41,6 +42,8 @@ Cada una de estas causales tiene su propia jurisprudencia sobre qué delitos est
 ## La ampliación de la Ley Laken Riley
 
 Promulgada en enero de 2025, la Ley Laken Riley añadió una nueva categoría a la INA 236(c). Se aplica a las personas que son inadmisibles por estar presentes sin admisión, por tergiversación o por no tener documentos de entrada válidos, y que han sido acusadas, arrestadas o condenadas por robo con allanamiento (burglary), hurto, robo de mercancías en tiendas, agresión a un agente del orden o cualquier delito que cause la muerte o lesiones corporales graves, o que admiten haberlos cometido. La disposición destaca porque basta con un arresto o una acusación; no se exige una condena. Para una persona que entró sin inspección, un solo arresto por robo en una tienda que después fue desestimado puede significar ahora la detención sin fianza durante todo el caso. El enfoque categórico que rige las causales más antiguas no encaja con facilidad en esta nueva categoría, y el litigio sobre su alcance sigue en curso al momento de escribir este artículo.
+
+A quienes entraron sin inspección también se les puede negar la fianza sin ningún antecedente penal, porque el gobierno los detiene a todos según otra sección, la INA 235(b). Los tribunales federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) lo aceptan. Los de todos los demás estados, incluidos Nueva York, Virginia y Maryland, exigen una audiencia de fianza para las personas arrestadas cuando ya vivían en el país. [La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Lo decisivo es el estado donde esté detenida la persona, así que llame a un abogado de inmediato, antes de un traslado.
 
 ## La audiencia Joseph: argumentar que la sección no se aplica
 

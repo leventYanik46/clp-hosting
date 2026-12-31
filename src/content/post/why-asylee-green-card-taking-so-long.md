@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/immigration-newspaper.jpg
 publishDate: 2026-09-09T15:32:04.937-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylee Green Card Delays: Causes and What You Can Do"
   description: >-
@@ -27,15 +28,17 @@ If your asylee green card is taking so long that the USCIS processing-times page
 
 - Background and security checks. Fingerprint results, FBI name checks, and interagency checks run on every applicant, and they take longer for common names, prior aliases, travel to certain countries, or any record that needs manual resolution. This is the most frequent cause and the one you can do least about.
 - A review of the asylum file. USCIS compares the I-485 with the I-589, the declaration, and the interview record. A date that does not match, a trip abroad that was not disclosed, a new passport, or a change in country conditions can send the file to the asylum office for a termination review, which is slow and serious.
-- A missing or deficient Form I-693. An examination not submitted with the application, a civil surgeon's error, or an expired form produces a request for evidence and, until it is answered, nothing moves.
+- A missing or deficient Form I-693. An examination not submitted with the application can lead USCIS to reject or deny it. A civil surgeon's error can bring a request for evidence and, until it is answered, nothing moves.
 - Field office workload. Asylee adjustments are often adjudicated at the local field office, and the interview queue and officer availability vary by office. Cases also stall when the file is in transit between the National Benefits Center and the field office.
 - An unresolved issue in your record. A pending criminal charge, an unanswered question about a derivative relationship, or an inadmissibility ground that needs a Form I-602 waiver will hold the case until it is resolved.
+
+Nationals of the countries on the presidential travel lists faced a sixth cause: from December 2025, USCIS put their asylum and other benefit cases on hold. A federal court [blocked those holds](https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies) on August 24, 2026 and ordered USCIS to decide the cases in the normal course. USCIS said it would follow the order, but further review was possible, so ask a lawyer where the matter stands.
 
 ## Reading the signals
 
 The case status page and your mail tell you which cause is likely. A request for evidence means a content problem, and the fix is a complete response, by the deadline, that addresses every item. An interview notice means the case is moving and the file is being read closely; prepare as you would for the original asylum interview, with the I-589 in hand, because the officer will ask about it. A notice to appear at the asylum office, or a notice of intent to terminate, means the grant is under review, and that notice needs a lawyer the day it arrives. A status that has not changed in many months, with no mail, usually means security checks or a file that has not reached the right desk. A biometrics notice that never arrived, or that arrived for a date you missed, means the case may already be treated as abandoned, and a reschedule request should go in immediately.
 
-Three habits keep a slow case from becoming a lost one. Keep your address current with USCIS on Form AR-11 and with your attorney. Do not travel without a valid refugee travel document, and do not travel to your home country at all. And keep your asylum-based employment authorization renewed, because a pending I-485 does not by itself keep you working unless you filed Form I-765 with it.
+Three habits keep a slow case from becoming a lost one. Keep your address [current with USCIS](https://www.uscis.gov/addresschange) and with your attorney. Do not travel without a valid refugee travel document, and do not travel to your home country at all. And keep proof of your right to work in order: [asylees may work because of their status](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/benefits-and-responsibilities-of-asylees), with or without a work card, but a current card is the simplest proof to show an employer.
 
 ## The inquiry tools, in order
 

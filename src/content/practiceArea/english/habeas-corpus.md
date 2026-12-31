@@ -50,7 +50,7 @@ post:
     <h2>Who qualifies: the detention statutes</h2>
     <p>Four provisions govern immigration detention, and the argument depends on which one ICE invokes.</p>
     <ul>
-      <li><strong>INA 236(a)</strong> covers most people arrested inside the United States. An immigration judge can set bond, with the detainee bearing the burden under <em>Matter of Guerra</em> to show no danger and no flight risk.</li>
+      <li><strong>INA 236(a)</strong> covers people who were admitted and later arrested inside the United States and, in most federal circuits, people who entered without inspection and were arrested while living here. An immigration judge can set bond, with the detainee bearing the burden under <em>Matter of Guerra</em> to show no danger and no flight risk.</li>
       <li><strong>INA 236(c)</strong> requires detention without bond for people removable on specified criminal and security grounds. The only agency check is a <em>Matter of Joseph</em> hearing on whether the person belongs in the category.</li>
       <li><strong>INA 235(b)</strong> covers arriving aliens and other applicants for admission, who are detained for their proceedings and released only by ICE parole, not immigration judge bond.</li>
       <li><strong>INA 241(a)</strong> governs detention after a final order, mandatory during the 90 day removal period and permitted beyond it for certain categories.</li>
@@ -61,9 +61,10 @@ post:
     <p><em>Zadvydas v. Davis</em> (2001) read section 241(a)(6) to allow post-order detention only as long as reasonably necessary to carry out removal, with six months presumptively reasonable. After that, a detainee who shows good reason to believe there is no significant likelihood of removal in the reasonably foreseeable future must be released unless the government rebuts the showing.</p>
     <p><em>Jennings v. Rodriguez</em> (2018) held that sections 235(b), 236(a) and 236(c) do not themselves require periodic bond hearings during prolonged detention, leaving open whether the Constitution does. Prolonged-detention claims now proceed as individual due process challenges, and courts often order a hearing at which the government must justify continued custody. <em>Johnson v. Arteaga-Martinez</em> (2022) reached the same result for section 241(a)(6), again leaving the constitutional question open.</p>
 
-    <h2>The 2025 fight over bond for people who entered without inspection</h2>
+    <h2>The fight over bond for people who entered without inspection</h2>
     <p>For decades, people who entered without inspection and were later arrested inside the United States could ask an immigration judge for bond under section 236(a). In 2025 the government reversed course, asserting that anyone who entered without inspection is an applicant for admission detained under section 235(b)(2)(A) and ineligible for immigration judge bond. The Board of Immigration Appeals adopted that reading in <em>Matter of Yajure Hurtado</em> in September 2025, and immigration judges began denying bond hearings.</p>
-    <p>Federal district courts have divided sharply. Many have rejected the government's reading and ordered bond hearings; others have deferred to the Board. A surge of habeas petitions followed, and the law is moving week to week. We track the decisions in each district where our clients are held, confirm the current law at every consultation, and where Board precedent forecloses relief before the immigration judge, go directly to federal court.</p>
+    <p>Whether you get a bond hearing now depends on the state where you are detained. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) follow the government's reading. The appeals courts for all other states, including New York (Second Circuit) and Virginia and Maryland (Fourth Circuit), reject it and require a bond hearing for people arrested while living here. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">The Supreme Court hears the question on February 22, 2027</a>, and its ruling can change the rule everywhere.</p>
+    <p>Call a lawyer at once, before ICE moves the person to another state. We confirm the current law at every consultation, and where a judge refuses the hearing, we go directly to federal court.</p>
 
     <h2>Where to file: venue and the immediate custodian</h2>
     <p>Under <em>Rumsfeld v. Padilla</em> (2004), a habeas petition is generally filed in the district where the person is physically held and names the immediate custodian, usually the facility warden, along with the ICE field office director and the Secretary of Homeland Security. Our clients are most often detained within the Eastern District of Virginia, the District of Maryland and the Southern and Western Districts of New York. Because ICE frequently moves detainees, we file quickly and ask the court to bar transfer.</p>
@@ -71,7 +72,7 @@ post:
     <h2>What a federal court can order</h2>
     <ul>
       <li><strong>Release</strong>, immediately or on conditions, where detention has no lawful basis or removal is not reasonably foreseeable.</li>
-      <li><strong>A bond hearing</strong> before an immigration judge within a set number of days, often with the burden on the government to prove danger or flight risk.</li>
+      <li><strong>A bond hearing</strong> before an immigration judge within a set number of days, in some courts with the burden on the government to prove danger or flight risk.</li>
       <li><strong>An order prohibiting transfer</strong> out of the district, or removal, while the court decides.</li>
       <li><strong>Conditions</strong> such as release on recognizance or a deadline for an ICE parole decision.</li>
     </ul>
@@ -115,11 +116,11 @@ faq:
   - question: What is a habeas corpus petition in immigration detention?
     answer: >-
       A habeas petition is a lawsuit filed in federal district court under 28
-      U.S.C. 2241 asking a judge to decide whether your detention is lawful. It
-      does not decide your immigration case. It can result in release, an order
-      that an immigration judge hold a bond hearing, often with the burden on
-      the government, or an order barring ICE from transferring you while the
-      court decides.
+      U.S.C. 2241 asking a judge to decide whether your detention is lawful.
+      It does not decide your immigration case. It can result in release, an
+      order that an immigration judge hold a bond hearing, in some courts with
+      the burden on the government, or an order barring ICE from transferring
+      you while the court decides.
   - question: Who can file a habeas petition?
     answer: >-
       Anyone in ICE custody whose detention may be unlawful: people held without
@@ -146,13 +147,19 @@ faq:
       original court keeps jurisdiction.
   - question: I entered without inspection and the judge refused to hear my bond request. Can I file habeas?
     answer: >-
-      Yes, and in 2025 this is the most common habeas claim. The government and
-      the Board of Immigration Appeals now take the position that people who
-      entered without inspection are detained under INA 235(b) and cannot
-      receive bond from an immigration judge. Many federal courts have rejected
-      that reading and ordered bond hearings, while others have agreed with the
-      government. The outcome depends on your district, and we review the latest
-      decisions before filing.
+      Yes. The government and the Board of Immigration Appeals take the
+      position that people who entered without inspection are detained under
+      INA 235(b) and cannot receive bond from an immigration judge. The
+      federal appeals courts for Texas, Louisiana and Mississippi (Fifth
+      Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North
+      Dakota and South Dakota (Eighth Circuit) agree, which makes such a
+      petition much harder there. The appeals courts for all other states,
+      including New York, Virginia and Maryland, require a bond hearing for
+      people arrested while living here (except those in mandatory detention
+      because of certain criminal arrests or convictions), and a federal judge
+      can order it. The Supreme Court hears the question on February 22, 2027.
+      Do not wait for that ruling: call a lawyer at once, because the petition
+      is filed where the person is held and a transfer can change the answer.
   - question: What is the difference between habeas corpus and mandamus?
     answer: >-
       Mandamus asks a court to order an agency to perform a duty, usually to
@@ -165,11 +172,12 @@ faq:
     answer: >-
       After a removal order becomes final, ICE has a 90 day removal period
       during which detention is mandatory. In Zadvydas v. Davis the Supreme
-      Court held that detention beyond that period is presumptively reasonable
-      for six months. After six months, if you show good reason to believe
-      removal is not likely in the reasonably foreseeable future, for example
-      because your country will not issue travel documents, the government must
-      rebut that showing or release you.
+      Court held that six months of detention are presumptively reasonable.
+      They count from the start of the removal period, so the 90 days are
+      included. After six months, if you show good reason to believe removal
+      is not likely in the reasonably foreseeable future, for example because
+      your country will not issue travel documents, the government must rebut
+      that showing or release you.
   - question: Will a habeas petition stop my deportation?
     answer: >-
       Not by itself. Habeas challenges detention, and federal law sharply limits

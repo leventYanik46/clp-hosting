@@ -57,7 +57,7 @@ post:
     </ul>
 
     <h2>Süreler</h2>
-    <p>Buradaki süreler kısadır ve büyük ölçüde affedici değildir. Kurul'a itirazlar, İdari İtiraz Ofisi'ne itirazlar ve temyiz başvuruları dahil itirazların çoğu karardan itibaren 30 gün içinde yapılmalıdır ve Kurul postaya veriliş tarihini değil, teslim alınma tarihini esas alır. Yeniden değerlendirme talepleri genellikle kesinleşmiş karardan itibaren 30 gün, yeniden açma talepleri ise 90 gün içinde yapılmalıdır; gıyabi kararlar, ülke koşullarındaki değişiklikler, ortak talepler ve önceki avukatın etkisiz yardımı için istisnalar vardır. Mandamus, habeas ve FOIA için benzer bir süre yoktur, ancak gecikme her birini zayıflatır. Aleyhinize bir karar çıktığında günleri karar tarihinden itibaren sayın ve hemen bizi arayın.</p>
+    <p>Buradaki süreler kısadır ve büyük ölçüde affedici değildir. Kurul'a itirazlar, İdari İtiraz Ofisi'ne itirazlar ve temyiz başvuruları dahil itirazların çoğu karardan itibaren 30 gün içinde yapılmalıdır ve Kurul postaya veriliş tarihini değil, teslim alınma tarihini esas alır. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Kasım 2026 tarihli bir kural</a>, Kurul'a yapılan itirazların çoğunda süreyi 10 güne indirmeyi öngörüyor; federal bir mahkeme bu değişikliği 16 Aralık 2026'da askıya aldı, ancak değişiklik yine de yürürlüğe girebilir, bu nedenle 30. günü beklemeyin. Yeniden değerlendirme talepleri genellikle kesinleşmiş karardan itibaren 30 gün, yeniden açma talepleri ise 90 gün içinde yapılmalıdır; gıyabi kararlar, ülke koşullarındaki değişiklikler ve ortak talepler için istisnalar vardır. Önceki avukatın hataları nedeniyle ek süre elde etmek, Kurul'un Kasım 2026 tarihli bir kararından bu yana çok daha belirsizdir. Mandamus, habeas ve FOIA için benzer bir süre yoktur, ancak gecikme her birini zayıflatır. Aleyhinize bir karar çıktığında günleri karar tarihinden itibaren sayın ve hemen bizi arayın.</p>
 
     <h2>Müvekkillerimizin dava yürüttüğü mahkemeler</h2>
     <p>Federal davalar yetkili yerde açılır: genellikle yaşadığınız yerde, kurumun işlem yaptığı yerde ya da habeas için kişinin tutulduğu yerde. Müvekkillerimiz en sık Virginia Doğu Bölgesi, Maryland Bölgesi, New York Güney ve Doğu Bölgeleri ile District of Columbia ABD Bölge Mahkemelerinde, temyiz başvurularında ise Dördüncü, İkinci ve D.C. Daireleri istinaf mahkemelerinde yer alır.</p>
@@ -66,7 +66,7 @@ post:
     <p>Tüm alındı bildirimlerini, kararı veya ret yazısını zarfıyla birlikte, varsa Mahkemeye Çıkma Bildirimi (Notice to Appear), duruşma bildirimi veya kefalet kararını ve A numaranızı getirin. Gecikme dosyalarında kuruma yaptığınız başvuruları ve varsa Ombudsman veya Kongre dosya numaralarını ekleyin. Gözaltı dosyalarında aile, tutulan kişinin kimlik belgelerini, tesis adını ve topluma bağlılığını gösteren kanıtları toplamalıdır. İtirazlarda önceki avukattan alınacak tam dosya, süre dolmadan meseleleri değerlendirmemizi sağlar. Eksik belgeler olduğunda bir FOIA talebi boşlukları doldurur.</p>
 
     <h2>Gerçekçi beklentiler</h2>
-    <p>Her aracın sınırları vardır ve bunları siz karar vermeden önce açıklarız. Mandamus bir karar doğurur; asıl dosyada gerçek bir sorun varsa bu karar ret olabilir, bu nedenle önce esası inceleriz. Habeas sınır dışı etme dosyasının kendisini değil, gözaltını ele alır. Kurul'a zamanında yapılan itiraz sınır dışı etmeyi otomatik olarak durdurur; ancak temyiz başvurusu, gıyabi karar dışındaki yeniden açma talepleri, mandamus davası ve habeas dilekçesi durdurmaz, bu nedenle sınır dışı etme riski olan her durumda ayrıca durdurma talebinde bulunulur. İstinaf ve APA incelemesi mevcut dosya ve daha önce ileri sürülmüş meselelerle sınırlıdır; mahkemeler genellikle kanunun kurumun takdirine bıraktığı kararları denetleyemez. Devletin tutumu esaslı olarak haklı değilse, avukatlık ücretleri Equal Access to Justice Act (Adalete Eşit Erişim Kanunu) kapsamında geri alınabilir.</p>
+    <p>Her aracın sınırları vardır ve bunları siz karar vermeden önce açıklarız. Mandamus bir karar doğurur; asıl dosyada gerçek bir sorun varsa bu karar ret olabilir, bu nedenle önce esası inceleriz. Habeas sınır dışı etme dosyasının kendisini değil, gözaltını ele alır. Sınır dışı etme kararına karşı Kurul'a zamanında yapılan itiraz sınır dışı etmeyi otomatik olarak durdurur; ancak reddedilen bir yeniden açma talebine ilişkin itiraz, temyiz başvurusu, gıyabi karar dışındaki yeniden açma talepleri, mandamus davası ve habeas dilekçesi durdurmaz, bu nedenle sınır dışı etme riski olan her durumda ayrıca durdurma talebinde bulunulur. İstinaf ve APA incelemesi mevcut dosya ve daha önce ileri sürülmüş meselelerle sınırlıdır; mahkemeler genellikle kanunun kurumun takdirine bıraktığı kararları denetleyemez. Devletin tutumu esaslı olarak haklı değilse, avukatlık ücretleri Equal Access to Justice Act (Adalete Eşit Erişim Kanunu) kapsamında geri alınabilir.</p>
 
     <h2>Neden Capitol Law Partners</h2>
     <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve göçmenlik uygulamasını federal davacılıkla birleştirir; böylece asıl dosyanızı bilen avukat dava dilekçesini, habeas dilekçesini veya istinaf layihasını da kaleme alır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. Daha geniş <a href="/tr/practice-area/immigration-law">göçmenlik hukuku uygulamamızın</a> bir parçası olarak müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz.</p>
@@ -104,16 +104,19 @@ faq:
   - question: Bir göçmenlik hâkimi aleyhime karar verdikten sonra süreler nelerdir?
     answer: >-
       İtiraz Bildirimi (Notice of Appeal), karardan itibaren 30 takvim günü
-      içinde Göçmenlik İtiraz Kurulu'na ulaşmalıdır ve bu süre uzatılamaz.
+      içinde Göçmenlik İtiraz Kurulu'na ulaşmalıdır; sürenin uzatılacağına
+      güvenmeyin. Yeni bir kural çoğu dosyada bu süreyi 10 güne indirmeyi
+      öngörüyor; federal bir mahkeme kuralı 16 Aralık 2026'da askıya aldı.
       Yeniden değerlendirme talebi kesinleşmiş karardan itibaren 30 gün,
       yeniden açma talebi ise 90 gün içinde yapılmalıdır; sınırlı istisnalar
       vardır. Kurul itirazı reddederse, temyiz başvurusu Kurul kararından
       itibaren 30 gün içinde federal istinaf mahkemesine yapılmalıdır.
   - question: İtirazım veya davam devam ederken sınır dışı edilebilir miyim?
     answer: >-
-      Göçmenlik İtiraz Kurulu'na zamanında yapılan itiraz, gıyabi kararın
-      kaldırılması talebi gibi, sınır dışı etmeyi otomatik olarak durdurur.
-      Temyiz başvurusu, diğer durumlardaki yeniden açma talepleri, mandamus
+      Sınır dışı etme kararına karşı Göçmenlik İtiraz Kurulu'na zamanında
+      yapılan itiraz sınır dışı etmeyi otomatik olarak durdurur; gıyabi kararın
+      kaldırılması talebi de hâkim karar verene kadar aynı etkiyi doğurur.
+      Reddedilen bir yeniden açma talebine ilişkin itiraz, temyiz başvurusu, diğer durumlardaki yeniden açma talepleri, mandamus
       davası ve habeas dilekçesi ise tek başlarına sınır dışı etmeyi durdurmaz;
       bu nedenle sınır dışı etme gerçek bir risk olduğunda mahkemeye veya
       kuruma ayrıca durdurma talebinde bulunuruz.

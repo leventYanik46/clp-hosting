@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/passport-entry-stamps.jpg
 publishDate: 2026-10-18T09:02:19.248-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Presença Ilegal e Fora de Status: Principais Diferenças"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Estar fora de status e acumular presença ilegal não são a mesma coisa. Saiba quando cada um começa, os impedimentos de 180 dias e um ano e quem está protegido.
 ---
-O estudante F-1 que aceita um emprego fora do campus sem autorização fica fora de status (out of status) no dia em que o emprego começa, e mesmo assim esse emprego não acrescenta um único dia de presença ilegal (unlawful presence). O visitante que fica três semanas além da data do I-94 acumula presença ilegal desde a primeira manhã. São duas contas separadas, com consequências separadas, e as decisões migratórias dão errado quando as pessoas as tratam como uma só. Este artigo explica a diferença entre presença ilegal e estar fora de status, quando cada contagem começa, os impedimentos de 180 dias e de um ano e as exceções que protegem algumas pessoas.
+O estudante F-1 que aceita um emprego fora do campus sem autorização fica fora de status (out of status) no dia em que o emprego começa, e mesmo assim esse emprego, por si só, não acrescenta um único dia de presença ilegal (unlawful presence). O visitante que fica três semanas além da data do I-94 acumula presença ilegal desde a primeira manhã. São duas contas separadas, com consequências separadas, e as decisões migratórias dão errado quando as pessoas as tratam como uma só. Este artigo explica a diferença entre presença ilegal e estar fora de status, quando cada contagem começa, os impedimentos de 180 dias e de um ano e as exceções que protegem algumas pessoas.
 
 ## Fora de status: descumprir as condições da sua admissão
 
@@ -28,7 +29,7 @@ Toda admissão de não imigrante vem com condições: uma categoria de admissão
 
 ## Presença ilegal: uma contagem que pesa quando você sai
 
-Presença ilegal é um termo definido na INA 212(a)(9)(B). Ela conta os dias passados nos Estados Unidos depois do vencimento de um período de estadia autorizada, ou sem ter sido admitido ou recebido parole. A penalidade é um impedimento de retorno: acumule mais de 180 dias contínuos e depois saia do país, e você fica inadmissível por três anos; acumule um ano ou mais e saia, e o impedimento é de dez anos. Os impedimentos só são acionados pela saída, e é por isso que quem acumulou presença ilegal e tem um caminho para o green card de dentro do país muitas vezes ouve a recomendação de não viajar. Um impedimento permanente distinto, previsto na INA 212(a)(9)(C), se aplica a quem acumula mais de um ano de presença ilegal no total, sai do país e depois entra ou tenta entrar sem inspeção.
+Presença ilegal é um termo definido na INA 212(a)(9)(B). Ela conta os dias passados nos Estados Unidos depois do vencimento de um período de estadia autorizada, ou sem ter sido admitido ou recebido parole. A penalidade é um impedimento de retorno: acumule mais de 180 dias em uma mesma estadia e depois saia do país, e você fica inadmissível por três anos; acumule um ano ou mais e saia, e o impedimento é de dez anos. Os impedimentos só são acionados pela saída, e desde 14 de agosto de 2026 isso inclui a saída com advance parole; é por isso que quem acumulou presença ilegal e tem um caminho para o green card de dentro do país muitas vezes ouve a recomendação de não viajar. Um impedimento permanente distinto, previsto na INA 212(a)(9)(C), se aplica a quem acumula mais de um ano de presença ilegal no total, sai do país e depois entra ou tenta entrar sem inspeção.
 
 As duas contas divergem na data de início. A presença ilegal começa no dia seguinte ao vencimento de um I-94 com data certa. Uma violação de status que ocorre enquanto o I-94 ainda é válido, como o trabalho não autorizado, não dá início à contagem.
 
@@ -36,8 +37,8 @@ As duas contas divergem na data de início. A presença ilegal começa no dia se
 
 Vários grupos ficam protegidos da contagem mesmo estando fora de status:
 
-- Estudantes e intercambistas admitidos por duration of status, que, no momento em que este texto foi escrito, só acumulam presença ilegal a partir do dia em que o USCIS nega um benefício depois de constatar uma violação ou em que um juiz de imigração ordena a remoção, e não a partir do dia da própria violação.
-- Quem tem pendente um pedido de prorrogação ou de mudança de status protocolado no prazo e não frívolo; os dias em que o USCIS está decidindo não contam, mesmo depois que a data do I-94 passa.
+- Estudantes e intercambistas admitidos por duration of status. Pela política do USCIS, que o [manual de políticas (Policy Manual)](https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8) registra para os estudantes F-1, eles só acumulam presença ilegal a partir do dia seguinte àquele em que o USCIS ou um juiz de imigração constata a violação de status, e não a partir do dia da própria violação. Uma página geral do USCIS é mais rígida e fala do dia seguinte ao fim do status, portanto não conte com essa margem sem orientação jurídica.
+- Quem tem pendente um pedido de prorrogação ou de mudança de status protocolado no prazo e não frívolo, desde que tenha mantido o status e não tenha trabalhado sem autorização; os dias em que o USCIS está decidindo não contam, mesmo depois que a data do I-94 passa.
 - Requerentes com pedido de asilo pendente, desde que não trabalhem sem autorização.
 - Menores de 18 anos, cujos dias não contam até o aniversário de 18 anos.
 - Certos autopeticionários pela VAWA, beneficiários de TPS e outras pessoas amparadas por lei ou por política administrativa.
@@ -46,11 +47,11 @@ A proteção é estreita. Uma prorrogação pendente protege você da presença 
 
 ## Depois de uma negativa: onde as duas contas se encontram
 
-As contas convergem quando um pedido é negado. Se o seu I-94 venceu enquanto um Formulário I-539 protocolado no prazo estava pendente e o USCIS o nega, você fica fora de status na data da negativa e a presença ilegal começa nesse mesmo dia. Os dias anteriores à negativa não são contados. A partir desse momento, você tem menos de 180 dias para sair antes que a saída acione o impedimento de três anos. O nosso artigo sobre [o que acontece quando a mudança de status é negada](/pt/mudanca-de-status-negada-o-que-acontece) percorre as opções, e a nossa página de [mudança e prorrogação de status](/pt/practice-area/key-services/change-and-extension-of-status) explica como evitar a negativa desde o início.
+As contas convergem quando um pedido é negado. Se o seu I-94 venceu enquanto um Formulário I-539 protocolado no prazo estava pendente e o USCIS o nega, você fica fora de status e a presença ilegal em geral começa no dia seguinte. A partir desse momento, você tem menos de 180 dias para sair antes que a saída acione o impedimento de três anos. Os dias anteriores à negativa não são contados, a menos que o USCIS tenha negado o pedido por ser frívolo ou porque você trabalhou sem autorização; nesse caso, a contagem parte da data do I-94. O nosso artigo sobre [o que acontece quando a mudança de status é negada](/pt/mudanca-de-status-negada-o-que-acontece) percorre as opções, e a nossa página de [mudança e prorrogação de status](/pt/practice-area/key-services/change-and-extension-of-status) explica como evitar a negativa desde o início.
 
-## Dispensas e a exceção do advance parole
+## Dispensas e por que o advance parole deixou de ser uma exceção
 
-Duas ferramentas atenuam os impedimentos. A dispensa (waiver) pelo Formulário I-601 está disponível para quem consegue demonstrar dificuldade extrema (extreme hardship) para o cônjuge, o pai ou a mãe que seja cidadão americano ou residente permanente, e a versão provisória, pelo Formulário I-601A, permite que alguns requerentes obtenham a aprovação da dispensa antes de sair do país para a entrevista consular. A segunda ferramenta é o advance parole: pela decisão do Conselho de Apelações de Imigração (BIA) em Matter of Arrabally and Yerrabelly, o requerente de ajuste de status que sai com advance parole não faz o tipo de saída que aciona os impedimentos de três e de dez anos. O nosso artigo sobre [advance parole para quem tem pedido de green card pendente](/pt/advance-parole-com-green-card-pendente) explica os limites dessa regra. Ela não ajuda em nada com outros fundamentos de inadmissibilidade, e quem tem antecedentes criminais ou uma ordem de remoção anterior deve ter todo o histórico analisado pela nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) antes de viajar.
+A principal ferramenta que atenua os impedimentos é a dispensa (waiver). A dispensa pelo Formulário I-601 está disponível para quem consegue demonstrar dificuldade extrema (extreme hardship) para o cônjuge, o pai ou a mãe que seja cidadão americano ou residente permanente, e a versão provisória, pelo Formulário I-601A, permite que alguns requerentes obtenham a aprovação da dispensa antes de sair do país para a entrevista consular. O advance parole deixou de ser uma segunda ferramenta. Em Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), o Conselho de Apelações de Imigração (BIA) revogou Matter of Arrabally and Yerrabelly, a decisão que protegia os requerentes de ajuste de status, e, desde 14 de agosto de 2026, sair depois de mais de 180 dias de presença ilegal aciona um impedimento [mesmo com o documento aprovado](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). O nosso artigo sobre [advance parole para quem tem pedido de green card pendente](/pt/advance-parole-com-green-card-pendente) explica quem corre risco. Quem tem mais de 180 dias de presença ilegal, antecedentes criminais ou uma ordem de remoção anterior deve ter todo o histórico analisado pela nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) antes de viajar.
 
 ## Como manter as duas contas em ordem
 

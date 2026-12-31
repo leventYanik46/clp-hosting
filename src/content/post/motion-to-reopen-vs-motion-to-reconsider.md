@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-09-29T12:35:28.721-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Motion to Reopen vs Reconsider: Key Differences"
   description: >-
@@ -28,15 +29,15 @@ A motion to reconsider asks the body that decided your case, the immigration jud
 
 A good motion to reconsider identifies something concrete: the judge applied the wrong hardship standard, miscounted the years of continuous presence, overlooked an exhibit that was in the record, or relied on a precedent that had been overruled. Our [motions to reopen and reconsider](/practice-area/key-services/bia-appeals-and-motions) page describes how these motions fit with appeals.
 
-Because the 30-day window is the same as the appeal window, there is a strategic choice. An appeal to the Board gets a fresh look from a different decision-maker and automatically stays removal. A motion to reconsider asks the same judge to admit error and does not stay removal. In most cases where the judge ruled, an appeal is the stronger tool, and reconsideration is reserved for Board decisions, where no further administrative appeal exists.
+Because the 30-day window is the same as the appeal window, there is a strategic choice. (A [November 2026 rule](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) would cut the appeal window to 10 days in most cases; a federal court put it on hold on December 16, 2026.) An appeal of a removal order to the Board gets a fresh look from a different decision-maker and automatically stays removal. A motion to reconsider asks the same judge to admit error and does not stay removal. In most cases where the judge ruled, an appeal is the stronger tool, and reconsideration is reserved for Board decisions, where no further administrative appeal exists.
 
 ## Motion to reopen: 90 days, new facts and new evidence
 
-A motion to reopen asks to reopen a closed case because of facts that could not have been presented before. The general deadline is 90 days from the final administrative order, and again the general rule is one motion. The motion must state the new facts, attach the evidence that proves them, and include the application for relief you want to pursue, with its supporting documents. The evidence must be material, and it must have been unavailable and undiscoverable at the time of the earlier hearing. Evidence that existed and could have been gathered with reasonable effort does not qualify, no matter how persuasive it is now.
+A motion to reopen asks to reopen a closed case because of facts that could not have been presented before. The general deadline is 90 days from the final administrative order, and again the general rule is one motion, counted across the court and the Board. The motion must state the new facts, attach the evidence that proves them, and include the application for relief you want to pursue, with its supporting documents. The evidence must be material, and it must have been unavailable and undiscoverable at the time of the earlier hearing. Evidence that existed and could have been gathered with reasonable effort does not qualify, no matter how persuasive it is now.
 
-Common bases for a motion to reopen include an I-130 that was approved after the hearing, a marriage to a U.S. citizen, a new medical diagnosis for a qualifying relative, changed conditions in your home country, or the vacatur of a criminal conviction that was the basis for removal. The 90-day deadline has important exceptions for in absentia orders, changed country conditions, joint motions with DHS and ineffective assistance of counsel, which we cover in detail in [how long you have to file a motion to reopen](/motion-to-reopen-deadline-exceptions).
+Common bases for a motion to reopen include an I-130 that was approved after the hearing, a marriage to a U.S. citizen, a new medical diagnosis for a qualifying relative, changed conditions in your home country, or the vacatur of a criminal conviction that was the basis for removal. The 90-day deadline has important exceptions for in absentia orders, changed country conditions and joint motions with DHS. Extra time because of a prior lawyer's mistakes has been much less certain since a November 2026 Board decision. We cover each in detail in [how long you have to file a motion to reopen](/motion-to-reopen-deadline-exceptions).
 
-A motion to reopen does not stay removal by itself, with one exception: a motion to rescind an in absentia order does. For every other motion to reopen, a separate stay request should be filed with the motion if ICE could act on the order.
+A motion to reopen does not stay removal by itself, with one main exception: a motion to rescind an in absentia order does, until the judge decides it. For every other motion to reopen, a separate stay request should be filed with the motion if ICE could act on the order.
 
 ## Motion to reopen vs motion to reconsider: which fits your situation
 

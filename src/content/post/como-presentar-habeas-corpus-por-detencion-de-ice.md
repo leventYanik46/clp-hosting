@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-22T10:35:12.810-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petición de habeas para una persona detenida por ICE"
   description: >-
@@ -44,6 +45,8 @@ Si faltan registros, nuestra [práctica de solicitudes FOIA](/es/practice-area/k
 ## Paso 3: Decida si primero debe pedirse una audiencia de fianza
 
 Una corte de habeas preguntará si la persona intentó la vía administrativa. Si el detenido es elegible para una audiencia de fianza (bond hearing) conforme a la INA 236(a) y no la ha solicitado, pedirla suele ser el primer paso: es más rápido y, si se concede, ya no hace falta acudir a la corte federal. Si el juez de inmigración ya declinó la jurisdicción, o los precedentes de la Junta hacen inútil la solicitud, la petición puede explicar por qué debe dispensarse el agotamiento. Tomamos esta decisión en la primera consulta, y nuestro equipo de [detención migratoria y fianza](/es/practice-area/key-services/immigration-detention-and-bond) se encarga de la audiencia cuando está disponible. Para saber qué hacer cuando el juez ya dijo que no, consulte [qué hacer cuando un juez de inmigración niega una audiencia de fianza](/es/audiencia-de-fianza-negada-habeas-corpus).
+
+Para quien entró sin inspección y no está detenido conforme a la INA 236(c), lo decisivo es el lugar de detención. Las cortes federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) dicen que no hay audiencia de fianza. Las de todos los demás estados, incluidos Nueva York, Virginia y Maryland, exigen una para las personas arrestadas cuando ya vivían en el país. [La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Llame a un abogado de inmediato, antes de que ICE traslade a la persona a otro estado.
 
 ## Paso 4: Redacte y presente la petición de habeas
 

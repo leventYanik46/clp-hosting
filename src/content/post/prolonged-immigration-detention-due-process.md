@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-11T09:02:23.116-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Prolonged Immigration Detention and Due Process"
   description: >-
@@ -44,6 +45,8 @@ Courts in some circuits also ask whether the detainee's criminal history is of t
 ## Who the analysis applies to
 
 Prolonged-detention claims arise under every detention statute. For mandatory detainees under 236(c), the claim is that the premise of brief detention in *Demore* has failed in their case. For arriving aliens and others under 235(b), the claim is that parole review by ICE is no substitute for a neutral decision-maker once detention has lasted long enough. For 236(a) detainees who had a bond hearing long ago, the claim may be that a hearing where they carried the burden is not enough after extended detention, and that a new hearing with the burden on the government is required. For people with final orders, *Zadvydas* supplies a separate framework that we explain in [how long ICE can detain you after a final removal order](/ice-detention-after-final-removal-order).
+
+People who entered without inspection and were arrested while living here often do not have to wait for this argument. In most states, including New York, Virginia and Maryland, the federal appeals courts give them a bond hearing from the start. The exceptions are Texas, Louisiana and Mississippi (Fifth Circuit) and Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit), and in 2026 the full Fifth Circuit also rejected the due process claim for this group. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Call a lawyer at once instead of waiting for the six-month mark.
 
 ## What the remedy looks like
 

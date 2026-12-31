@@ -50,7 +50,7 @@ post:
 
     <h2>Aşamalara göre rehber</h2>
     <h3>Amerika Birleşik Devletleri'ndeyken statüyü korumak</h3>
-    <p>İzin verilen kalış süreniz vizenize göre değil, I-94 formundaki "admit-until" (kalış bitiş) tarihine göre belirlenir. Her türlü süre uzatımı veya statü değişikliği başvurusunu bu tarihten önce yapın; zamanında yapılan başvuru, USCIS karar verirken sizi izinli kalış süresi içinde tutar. H-1B, L-1, O-1, E ve TN statüsündeki çalışanlar, zamanında yapılmış bir uzatma başvurusu beklerken I-94 süresi dolduktan sonra 240 güne kadar aynı işveren için çalışmaya devam edebilir ve iş sona erdikten sonra 60 güne kadar ülkede kalabilir. F-1 öğrencilerinin programları veya OPT sonrasında 60 günlük ek süresi vardır; J-1 ve M-1 öğrencilerinin ise 30 günü vardır.</p>
+    <p>İzin verilen kalış süreniz vizenize göre değil, I-94 formundaki "admit-until" (kalış bitiş) tarihine göre belirlenir. Her türlü süre uzatımı veya statü değişikliği başvurusunu bu tarihten önce yapın; zamanında yapılan başvuru, USCIS karar verirken sizi izinli kalış süresi içinde tutar. H-1B, L-1, O-1, E ve TN statüsündeki çalışanlar, zamanında yapılmış bir uzatma başvurusu beklerken I-94 süresi dolduktan sonra 240 güne kadar aynı işveren için çalışmaya devam edebilir ve iş sona erdikten sonra genellikle 60 güne kadar, I-94 tarihi daha önce doluyorsa o tarihe kadar ülkede kalabilir. F-1 öğrencilerinin programları veya OPT sonrasında 60 günlük ek süresi vardır; J-1 ve M-1 öğrencilerinin ise 30 günü vardır.</p>
     <h3>Yurt dışındayken green card'ı korumak</h3>
     <p>Bir yıl veya daha uzun bir yokluktan sonra green card geçerli bir giriş belgesi değildir; 180 günü aşan bir yokluk ise ABD Gümrük ve Sınır Koruma'nın (CBP) ikametinizden vazgeçip vazgeçmediğinizi sorgulamasına imkân verir. Bir yıl veya daha uzun sürecek bir seyahat için ayrılmadan önce yeniden giriş izni alın; başvuruyu Amerika Birleşik Devletleri'nde yapmanız ve biyometrik işlemleri burada tamamlamanız gerekir. Bu izin ikametten vazgeçme iddiasına karşı koruma sağlar, ancak vatandaşlığa geçiş için gereken kesintisiz ikameti korumaz; ABD hükümeti veya belirli Amerikan işverenleri tarafından yurt dışına gönderilen mukimler, ayrılmadan önce N-470 formu ile kesintisiz ikametlerini koruyabilir.</p>
     <h3>Vatandaş olmak</h3>
@@ -60,8 +60,8 @@ post:
 
     <h2>Sık yapılan hatalar</h2>
     <ul>
-      <li><strong>Ret kararından sonra ülkede kalmak.</strong> I-94 süresi dolduktan sonra bir uzatma veya statü değişikliği reddedilirse, yasa dışı bulunma ret tarihinden itibaren işlemeye başlar; 180 günü aşan yasa dışı bulunma, ülkeden çıkışta üç yıllık, bir yıl veya daha fazlası ise on yıllık giriş yasağına yol açar.</li>
-      <li><strong>Advance parole olmadan seyahat etmek.</strong> Bekleyen bir I-485 başvurusu varken advance parole olmadan yurt dışına çıkmak, geçerli H veya L statüsünüz yoksa başvurudan vazgeçmiş sayılmanıza yol açar.</li>
+      <li><strong>Ret kararından sonra ülkede kalmak.</strong> I-94 süresi dolduktan sonra bir uzatma veya statü değişikliği reddedilirse, yasa dışı bulunma genellikle ret tarihinden sonraki gün işlemeye başlar; 180 günü aşan yasa dışı bulunma, ülkeden çıkışta üç yıllık, bir yıl veya daha fazlası ise on yıllık giriş yasağına yol açar.</li>
+      <li><strong>Advance parole olmadan seyahat etmek.</strong> Bekleyen bir I-485 başvurusu varken onaylanmış advance parole olmadan yurt dışına çıkmak, genellikle başvurudan vazgeçmiş sayılmanıza yol açar; geçerli bir vizeyle dönen H-1B, L, K-3 ve V sahipleri için istisnalar vardır. Advance parole süre aşımını ortadan kaldırmaz: 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ülkeden ayrılmak, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">onaylanmış belgeyle bile</a> üç veya on yıllık giriş yasağına yol açar.</li>
       <li><strong>Vatandaşlık öncesi uzun yurt dışı kalışları.</strong> Altı aydan uzun bir seyahatin kesintisiz ikameti bozduğu varsayılır; bir yıl veya daha uzun bir yokluk ise ikameti kesin olarak bozar ve süre baştan başlar.</li>
       <li><strong>B-2 vizesiyle eğitim almak.</strong> Ziyaretçiler, F-1'e geçiş onaylanana kadar bir eğitim programına kaydolamaz.</li>
     </ul>
@@ -108,12 +108,14 @@ faq:
   - question: Green card başvurum beklerken seyahat edebilir miyim?
     answer: >-
       Yalnızca onaylanmış bir advance parole belgesiyle veya sınırlı durumlarda
-      geçerli H ya da L statüsüyle. I-485 formu beklerken advance parole
-      olmadan ülkeden ayrılmak başvurudan vazgeçilmiş sayılmasına, I-131
-      başvurusu beklerken ayrılmak ise o talepten vazgeçilmesine yol açar.
-      Advance parole olsa bile, daha önce yasa dışı bulunması, sınır dışı etme
-      kararı veya adli sicil kaydı olan herkes bilet almadan önce seyahatini
-      bir avukata incelettirmelidir.
+      geçerli H, L, K-3 ya da V statüsüyle. I-485 formu beklerken onaylanmış bir
+      belge olmadan ülkeden ayrılmak genellikle başvurudan vazgeçilmiş
+      sayılmasına yol açar; I-131 başvurusunun beklemede olması yeterli
+      değildir. Advance parole sizi yasa dışı bulunma yasaklarından korumaz: 14
+      Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından
+      ayrılmak, belgeyle bile üç veya on yıllık giriş yasağına yol açar. Böyle
+      bir dönemi, sınır dışı etme kararı veya adli sicil kaydı olan herkes bilet
+      almadan önce seyahatini bir avukata incelettirmelidir.
   - question: J-1 iki yıllık ülkeye dönüş şartı nedir?
     answer: >-
       INA 212(e) uyarınca bazı değişim ziyaretçileri, Amerika Birleşik
@@ -133,13 +135,15 @@ faq:
       tarihinin ertelenmesi için okulla birlikte çalışırız.
   - question: I-94 sürem dolduktan sonra uzatma talebim reddedilirse ne olur?
     answer: >-
-      Ret tarihinde statü dışı kalırsınız ve yasa dışı bulunma o günden
-      itibaren işlemeye başlar. 180 günü aşan yasa dışı bulunma ülkeden
-      çıktığınızda üç yıllık, bir yıl veya daha fazlası ise on yıllık giriş
-      yasağına yol açar. USCIS ayrıca Mahkemeye Çıkma Bildirimi (Notice to
-      Appear) düzenleyebilir. Seçenekler arasında yeniden açma veya yeniden
-      değerlendirme talebi, ülkeden hızla ayrılıp konsolosluk başvurusu yapmak
-      ya da başka koruma yolları bulunur.
+      Statü dışı kalırsınız ve yasa dışı bulunma genellikle ret tarihinden
+      sonraki gün işlemeye başlar. USCIS talebi dayanaksız olduğu, geç yapıldığı
+      veya izinsiz çalıştığınız için reddettiyse günler I-94 tarihinden itibaren
+      sayılır. 180 günü aşan yasa dışı bulunma ülkeden çıktığınızda üç yıllık,
+      bir yıl veya daha fazlası ise on yıllık giriş yasağına yol açar. USCIS
+      ayrıca Mahkemeye Çıkma Bildirimi (Notice to Appear) düzenleyebilir.
+      Seçenekler arasında yeniden açma veya yeniden değerlendirme talebi,
+      ülkeden hızla ayrılıp konsolosluk başvurusu yapmak ya da başka koruma
+      yolları bulunur.
   - question: Çocuğum zaten ABD vatandaşı mı?
     answer: >-
       Olabilir. Yurt dışında ABD vatandaşı bir ebeveynden doğan çocuk, ebeveyn

@@ -51,26 +51,27 @@ post:
     <ul>
       <li><strong>En el hogar o en lugares públicos.</strong> Una orden administrativa, el Formulario I-200 o I-205, no autoriza a entrar en una vivienda sin consentimiento; una orden judicial sí.</li>
       <li><strong>En las citas de control.</strong> Cada vez más personas que se reportan bajo una orden de supervisión o el programa de Alternativas a la Detención son detenidas en la cita.</li>
-      <li><strong>En los tribunales.</strong> En 2025, ICE ha arrestado a personas en la corte de inmigración, a menudo justo después de que el DHS pide desestimar el caso para aplicar la deportación expedita.</li>
+      <li><strong>En los tribunales.</strong> Desde 2025, ICE arresta a personas en la corte de inmigración, a menudo justo después de que el DHS pide desestimar el caso para aplicar la deportación expedita.</li>
       <li><strong>Después de un arresto local.</strong> Conforme al 8 CFR 287.7, ICE emite una orden de retención (detainer), el Formulario I-247A, que pide a la cárcel retener a la persona hasta 48 horas después de su liberación.</li>
       <li><strong>En la frontera o en un aeropuerto.</strong> Quienes llegan sin documentos válidos pueden ser detenidos por la Oficina de Aduanas y Protección Fronteriza (CBP) y transferidos a ICE.</li>
     </ul>
 
     <h2>Las primeras 48 horas</h2>
-    <p>Según el 8 CFR 287.3, ICE debe decidir dentro de las 48 horas siguientes a un arresto sin orden judicial si emite una Notificación de Comparecencia (NTA) y si mantiene la custodia. El Localizador de Detenidos en Línea de ICE muestra el centro de detención si usted tiene el número A, impreso en cualquier documento migratorio, o el nombre exacto, la fecha de nacimiento y el país de nacimiento de la persona. La Notificación de Comparecencia, Formulario I-862, enumera los cargos, y la determinación de custodia en el Formulario I-286 indica si ICE la detendrá sin fianza, la liberará con fianza o la liberará bajo palabra, y contiene la casilla para pedir que un juez de inmigración revise la decisión. Nos aseguramos de que esa casilla quede marcada y de que no se firme nada más.</p>
+    <p>Según el 8 CFR 287.3, ICE debe decidir dentro de las 48 horas siguientes a una detención sin orden de arresto si emite una Notificación de Comparecencia (NTA) y si mantiene la custodia. El Localizador de Detenidos en Línea de ICE muestra el centro de detención si usted tiene el número A, impreso en cualquier documento migratorio, o el nombre exacto, la fecha de nacimiento y el país de nacimiento de la persona. La Notificación de Comparecencia, Formulario I-862, enumera los cargos, y la determinación de custodia en el Formulario I-286 indica si ICE la detendrá sin fianza, la liberará con fianza o la liberará bajo palabra, y contiene la casilla para pedir que un juez de inmigración revise la decisión. Nos aseguramos de que esa casilla quede marcada y de que no se firme nada más.</p>
 
     <h2>Audiencias de fianza ante el juez de inmigración</h2>
-    <p>Conforme a la INA 236(a), la mayoría de las personas arrestadas dentro de Estados Unidos pueden pedir a un juez de inmigración que revise la custodia en una audiencia aparte, que a menudo se celebra a los pocos días de la solicitud. Según <em>Matter of Guerra</em>, 24 I&amp;N Dec. 37 (BIA 2006), la persona debe demostrar que no es un peligro para las personas ni para la propiedad y que no hay riesgo de fuga. El juez considera un domicilio fijo y el tiempo de residencia, los lazos familiares, el empleo, el historial de comparecencias, los antecedentes penales y la rehabilitación, las infracciones migratorias y la forma de entrada, y la elegibilidad para algún alivio.</p>
-    <p>Una segunda audiencia exige un cambio sustancial de circunstancias, por lo que la primera debe prepararse con cuidado. Cualquiera de las partes puede apelar ante la Junta dentro de 30 días, y una apelación ante la Junta tarda meses, así que normalmente tramitamos una <a href="/es/practice-area/key-services/bia-appeals-and-motions">apelación de fianza</a> junto con una petición de hábeas corpus.</p>
+    <p>Conforme a la INA 236(a), las personas que fueron admitidas en Estados Unidos, por ejemplo con una visa, y arrestadas después dentro del país pueden pedir a un juez de inmigración que revise la custodia en una audiencia aparte, que a menudo se celebra a los pocos días de la solicitud. Para quienes entraron sin inspección, ese derecho depende del estado donde estén detenidos, como se explica más abajo. Según <em>Matter of Guerra</em>, 24 I&amp;N Dec. 37 (BIA 2006), la persona debe demostrar que no es un peligro para las personas ni para la propiedad y que no hay riesgo de fuga. El juez considera un domicilio fijo y el tiempo de residencia, los lazos familiares, el empleo, el historial de comparecencias, los antecedentes penales y la rehabilitación, las infracciones migratorias y la forma de entrada, y la elegibilidad para algún alivio.</p>
+    <p>Una segunda audiencia exige un cambio sustancial de circunstancias, por lo que la primera debe prepararse con cuidado. Cualquiera de las partes puede apelar y, por ahora, la Junta debe recibir la apelación dentro de los 30 días siguientes a la decisión. Una <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">norma de noviembre de 2026</a> que reduciría ese plazo a 10 días está suspendida por orden judicial, así que apelamos lo antes posible. Una apelación ante la Junta tarda meses, de modo que normalmente tramitamos una <a href="/es/practice-area/key-services/bia-appeals-and-motions">apelación de fianza</a> junto con una petición de hábeas corpus.</p>
 
     <h2>Detención obligatoria y la audiencia Joseph</h2>
     <p>La INA 236(c) exige la detención sin fianza de las personas deportables por ciertas causales penales y de seguridad, como delitos de sustancias controladas, delitos graves agravados (aggravated felonies), delitos con armas de fuego y ciertos delitos de vileza moral. La Ley Laken Riley, firmada en enero de 2025, extendió la detención obligatoria a quienes entraron sin inspección o mediante fraude y han sido arrestados, acusados o condenados por hurto, robo con allanamiento, robo, hurto en tiendas, agresión a un agente del orden, o un delito que cause la muerte o lesiones corporales graves. Una persona detenida conforme a la 236(c) puede pedir una audiencia <em>Matter of Joseph</em> para demostrar que es sustancialmente improbable que el DHS gane en el cargo que activa la detención, y primero analizamos cada condena con el enfoque categórico.</p>
 
-    <h2>La disputa de 2025 sobre la fianza para quienes entraron sin inspección</h2>
-    <p>En 2025, el gobierno adoptó la postura de que toda persona que entró sin inspección es un solicitante de admisión detenido conforme a la INA 235(b) y no a la 236(a), y que no puede recibir fianza de un juez de inmigración, sin importar cuánto tiempo haya vivido aquí. La Junta de Apelaciones de Inmigración adoptó esa postura en una decisión precedente de 2025. Las cortes federales de distrito están divididas: muchas han ordenado audiencias de fianza y algunas han dado la razón al gobierno. Confirmamos las reglas vigentes en cada consulta, solicitamos la audiencia de fianza para preservar el expediente y presentamos una petición de <a href="/es/practice-area/key-services/habeas-corpus">hábeas corpus</a> cuando el juez se niega a escuchar la solicitud de fianza.</p>
+    <h2>La disputa sobre la fianza para quienes entraron sin inspección</h2>
+    <p>Desde julio de 2025, el gobierno sostiene que toda persona que entró sin inspección es un solicitante de admisión detenido conforme a la INA 235(b) y no a la 236(a), y que no puede recibir fianza de un juez de inmigración, sin importar cuánto tiempo haya vivido aquí. La Junta de Apelaciones de Inmigración adoptó esa postura. Que se sostenga depende del estado donde esté detenida la persona. Las cortes federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) la aceptan. Las de todos los demás estados, incluidas las de Nueva York (Segundo Circuito) y de Virginia y Maryland (Cuarto Circuito), la rechazan y exigen una audiencia de fianza para las personas arrestadas cuando ya vivían en el país. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027</a>, y su decisión puede cambiar la regla en todo el país.</p>
+    <p>Llame a un abogado de inmediato, antes de que ICE traslade a la persona a otro estado. Confirmamos la regla vigente en cada consulta, solicitamos la audiencia de fianza y presentamos una petición de <a href="/es/practice-area/key-services/habeas-corpus">hábeas corpus</a> cuando el juez se niega a celebrarla.</p>
 
     <h2>El pago de la fianza</h2>
-    <p>La persona que deposita la fianza (el obligado) debe ser ciudadana estadounidense o residente permanente legal con una identificación válida. Las fianzas se pagan en línea mediante el sistema CeBONDS de ICE o en persona en una oficina de ICE que acepte fianzas, y confirmamos los métodos de pago aceptados antes de que el obligado se desplace. El obligado se compromete a que la persona asista a todas las audiencias y cumpla cualquier orden final, y recibe el reembolso al terminar el caso si se cumplieron esas condiciones.</p>
+    <p>Quien deposita la fianza (el obligado) debe ser un ciudadano estadounidense, un residente permanente legal, un bufete de abogados o una organización sin fines de lucro, y debe entregar a ICE un documento que lo demuestre. <a href="https://www.ice.gov/detain/detention-management/bonds">ICE exige el pago por transferencia bancaria</a> (Fedwire o ACH), normalmente en línea mediante su sistema CeBONDS. Solo acepta el pago en persona en una de sus oficinas caso por caso, y también para eso hace falta acceso a un banco. Una compañía de fianzas de inmigración también puede pagar la fianza, a cambio de una tarifa no reembolsable. El obligado se compromete a que la persona asista a todas las audiencias y cumpla cualquier orden final, y recibe el reembolso al terminar el caso si se cumplieron esas condiciones.</p>
 
     <h2>Herramientas de control migratorio de ICE</h2>
     <ul>
@@ -89,7 +90,7 @@ post:
     </ul>
 
     <h2>La detención y su caso pendiente</h2>
-    <p>Los casos de <a href="/es/practice-area/key-services/affirmative-asylum-applications">asilo</a> de personas detenidas pasan a un calendario acelerado, con audiencias en semanas y no en años. Un Formulario I-130 pendiente o aprobado presentado por un familiar ciudadano o residente permanente es una prueba de fianza sólida porque muestra un camino a la green card. Los jóvenes con peticiones de <a href="/es/practice-area/key-services/special-immigrant-juvenile-status">Estatus Especial de Inmigrante Juvenil</a> pendientes enfrentan un nuevo riesgo después de que el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) cambió en 2025 su política de acción diferida para SIJS, aunque un I-360 aprobado sigue siendo un factor favorable importante en la fianza y en el <a href="/es/practice-area/key-services/removal-defense">proceso de deportación</a>. Cuando la demora de USCIS es lo único que separa a un cliente detenido de su alivio, nuestra práctica de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus</a> puede forzar una decisión.</p>
+    <p>Los casos de <a href="/es/practice-area/key-services/affirmative-asylum-applications">asilo</a> de personas detenidas pasan a un calendario acelerado, con audiencias en semanas y no en años. Un Formulario I-130 pendiente o aprobado presentado por un familiar ciudadano o residente permanente es una prueba de fianza sólida porque muestra un camino a la green card, pero por sí solo no protege a nadie de la deportación. En las peticiones de <a href="/es/practice-area/key-services/special-immigrant-juvenile-status">Estatus Especial de Inmigrante Juvenil</a> presentadas a partir del 10 de mayo de 2026, el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) <a href="https://www.uscis.gov/working-in-US/eb4/SIJ">ya no considera automáticamente la acción diferida</a>, lo que deja a estos jóvenes más expuestos, aunque un I-360 aprobado sigue siendo un factor favorable importante en la fianza y en el <a href="/es/practice-area/key-services/removal-defense">proceso de deportación</a>. Cuando la demora de USCIS es lo único que separa a un cliente detenido de su alivio, nuestra práctica de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus</a> puede pedir a una corte federal que ordene una decisión.</p>
 
     <h2>Problemas comunes</h2>
     <ul>
@@ -124,32 +125,45 @@ faq:
       armar el expediente de fianza en lugar de llegar sin preparación.
   - question: ¿Quién puede pagar una fianza de inmigración?
     answer: >-
-      El obligado debe ser ciudadano estadounidense o residente permanente
-      legal, tener al menos 18 años y una identificación oficial válida. El pago
-      se hace en línea mediante el sistema CeBONDS de ICE o en persona en una
-      oficina de ICE que acepte fianzas. El obligado responde de que la persona
-      comparezca a las audiencias y cumpla cualquier orden final, y recupera la
-      fianza al terminar el caso si se cumplieron esas condiciones.
+      El obligado debe ser un ciudadano estadounidense, un residente
+      permanente legal, un bufete de abogados o una organización sin fines de
+      lucro, y debe entregar a ICE un documento que lo demuestre. ICE exige el
+      pago por transferencia bancaria (Fedwire o ACH), normalmente en línea
+      mediante su sistema CeBONDS. Solo acepta el pago en persona en una de
+      sus oficinas caso por caso, y también para eso hace falta acceso a un
+      banco. Una compañía de fianzas de inmigración también puede pagar la
+      fianza, a cambio de una tarifa no reembolsable. El obligado responde de
+      que la persona comparezca a las audiencias y cumpla cualquier orden
+      final, y recupera la fianza al terminar el caso si se cumplieron esas
+      condiciones.
   - question: ¿Qué es la detención obligatoria?
     answer: >-
       Según la INA 236(c), las personas deportables por ciertas causales
-      penales o de seguridad deben permanecer detenidas sin fianza durante todo
-      su proceso de deportación. La Ley Laken Riley de 2025 añadió delitos
-      relacionados con el robo y otros para quienes entraron sin inspección o
-      mediante fraude. Una audiencia Matter of Joseph le permite argumentar que
-      el cargo en realidad no se le aplica, y una detención obligatoria
-      prolongada puede impugnarse con una petición de hábeas corpus en la corte
-      federal.
+      penales o de seguridad deben permanecer detenidas sin fianza durante
+      todo su proceso de deportación. La Ley Laken Riley de 2025 añadió
+      delitos relacionados con el robo y otros para quienes entraron sin
+      inspección o mediante fraude; en su caso basta un arresto o una
+      acusación, sin condena. Una audiencia Matter of Joseph le permite
+      argumentar que el cargo en realidad no se le aplica, y una detención
+      obligatoria prolongada puede impugnarse con una petición de hábeas
+      corpus en la corte federal.
   - question: Entré sin visa hace años. ¿Todavía puedo obtener fianza?
     answer: >-
-      En 2025, el gobierno y la Junta de Apelaciones de Inmigración adoptaron la
-      postura de que las personas que entraron sin inspección están detenidas
-      conforme a la INA 235(b) y no pueden recibir fianza de un juez de
-      inmigración, sin importar cuánto tiempo hayan vivido aquí. Muchas cortes
-      federales han rechazado esa interpretación y han ordenado audiencias de
-      fianza; otras la han aceptado. Solicitamos la audiencia para preservar el
-      expediente y presentamos una petición de hábeas corpus si el juez se
-      niega, después de confirmar la ley vigente en su distrito.
+      En la mayoría de los estados puede pedírsela a un juez, salvo que
+      ciertos arrestos o condenas penales lo coloquen en detención obligatoria
+      conforme a la INA 236(c). El gobierno y la Junta de Apelaciones de
+      Inmigración sostienen que las personas que entraron sin inspección están
+      detenidas conforme a la INA 235(b) y no pueden recibir fianza de un juez
+      de inmigración, sin importar cuánto tiempo hayan vivido aquí. Las cortes
+      federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito)
+      y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y
+      Dakota del Sur (Octavo Circuito) están de acuerdo. Las de todos los
+      demás estados, incluidos Nueva York, Virginia y Maryland, exigen una
+      audiencia de fianza para las personas arrestadas cuando ya vivían en el
+      país. Lo que cuenta es dónde está detenido, no dónde vive. La Corte
+      Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de
+      2027, y la regla puede cambiar después. Llame a un abogado de inmediato,
+      antes de un traslado a otro estado.
   - question: ¿Qué debe hacer mi familia si ICE llega a la casa?
     answer: >-
       Mantenga la calma, no abra la puerta a menos que los agentes muestren una
@@ -160,13 +174,14 @@ faq:
       casa sepa dónde guarda sus documentos migratorios.
   - question: ¿ICE puede trasladar a mi familiar a otro estado?
     answer: >-
-      Sí. ICE traslada con frecuencia a los detenidos entre centros y a grandes
-      centros de detención en otros estados, a veces a los pocos días del
-      arresto y sin avisar a la familia. Un traslado cambia la corte de
+      Sí. ICE traslada con frecuencia a los detenidos entre centros y a
+      grandes centros de detención en otros estados, a veces a los pocos días
+      del arresto y sin avisar a la familia. Un traslado cambia la corte de
       inmigración que lleva el caso y la corte federal de distrito para
-      cualquier petición de hábeas corpus. Actuar rápido es importante, y una
-      petición de hábeas corpus puede pedir a la corte que prohíba el traslado
-      mientras decide el caso.
+      cualquier petición de hábeas corpus. Para quienes entraron sin
+      inspección, también puede decidir si hay audiencia de fianza. Actuar
+      rápido es importante, y una petición de hábeas corpus puede pedir a la
+      corte que prohíba el traslado mientras decide el caso.
   - question: ¿Qué pasa con mi caso de asilo o de green card mientras estoy detenido?
     answer: >-
       Sigue adelante, y más rápido. Los casos de asilo de personas detenidas se

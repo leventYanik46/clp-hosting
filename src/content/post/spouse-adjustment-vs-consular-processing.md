@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-01T08:45:21.885-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Adjustment of Status or Consular Processing for Spouses"
   description: >-
@@ -21,11 +22,11 @@ seo:
   description: >-
     Adjustment of status or consular processing for a spouse: how each route works, when the choice is made for you, and how work, travel and timing compare.
 ---
-Where your spouse is standing on the day you file decides more than any other fact in a spousal green card case. A spouse in the United States after a lawful admission can usually adjust status here. A spouse abroad goes through consular processing and arrives as a permanent resident. Some couples have a real choice between the two, and for them the question of adjustment of status or consular processing comes down to four things: where the spouse wants to wait, how soon they need to work, how much travel the family needs, and whether an old immigration problem makes one route unavailable.
+Where your spouse is standing on the day you file decides more than any other fact in a spousal green card case. A spouse in the United States after a lawful admission can usually apply to adjust status here. A spouse abroad goes through consular processing and arrives as a permanent resident. Some couples have a real choice between the two, and for them the question of adjustment of status or consular processing comes down to four things: where the spouse wants to wait, how soon they need to work, how much travel the family needs, and whether an old immigration problem makes one route unavailable.
 
 ## Adjustment of status or consular processing: how each route runs
 
-Adjustment of status is a single case with USCIS. The citizen spouse files Form I-130, and the foreign spouse files Form I-485 at the same time, with Form I-765 for a work permit and Form I-131 for advance parole. The spouse stays in the United States, attends biometrics and an interview at the local field office, and receives the green card by mail. Our step-by-step post on [marriage-based adjustment of status](/marriage-based-adjustment-of-status-steps) walks through the forms.
+Adjustment of status is a single case with USCIS. The citizen spouse files Form I-130, and the foreign spouse files Form I-485 at the same time, with Form I-765 for a work permit and Form I-131 for advance parole. The spouse stays in the United States, attends biometrics and an interview at the local field office, and, if the case is approved, receives the green card by mail. Approval is discretionary: a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) calls adjustment extraordinary relief and tells officers to weigh a failure to leave on time (a lawsuit against the memo is pending as of December 2026). Our step-by-step post on [marriage-based adjustment of status](/marriage-based-adjustment-of-status-steps) walks through the forms.
 
 Consular processing is two agencies in sequence. USCIS approves the I-130, then sends it to the National Visa Center, which collects fees, the DS-260 immigrant visa application, civil documents and the Form I-864 affidavit of support. The NVC schedules an interview at the U.S. embassy or consulate in the spouse's country. If the visa is issued, the spouse enters the United States as a permanent resident and the physical card follows. Our [marriage-based green card](/practice-area/key-services/marriage-based-green-card) practice handles both tracks and often runs them in parallel for couples who are not yet sure where they will be.
 
@@ -37,17 +38,19 @@ A spouse who entered the United States without inspection cannot adjust status, 
 
 A spouse of a permanent resident, in the F2A category, can adjust only when the priority date is current and only if they have kept lawful status. A spouse who fell out of status waits for consular processing or for the petitioner to naturalize. The two-chart system that governs the wait is explained in [priority date vs filing date](/priority-date-vs-filing-date).
 
-A spouse who is physically outside the United States has no adjustment option. Entering on a visitor visa in order to adjust risks a misrepresentation finding; the Department of State's 90-day rule treats a marriage or filing soon after a visitor entry as presumptive evidence of a misrepresented intent, and USCIS examines the same facts.
+Whether the petitioner is a citizen or a resident, more than 180 days of unlawful presence changes the consular route: leaving for the interview triggers a three-year bar, or a ten-year bar after a year or more, and a waiver is needed. That is why a citizen's spouse who was admitted and then overstayed usually applies here instead.
+
+A spouse who is physically outside the United States has no adjustment option. Entering on a visitor visa in order to adjust risks a misrepresentation finding; under the Department of State's 90-day rule, an officer [may presume misrepresentation](https://fam.state.gov/FAM/09FAM/09FAM030209.html) when a visitor marries a citizen or resident and settles here within 90 days of entry, and USCIS examines the same facts.
 
 ## Comparing the two when you do have a choice
 
 Work authorization. An adjusting spouse cannot work until the work permit arrives, and the wait depends on current USCIS processing. A consular spouse is authorized to work the day they enter as a resident; the endorsed immigrant visa in the passport serves as proof of residence for a year while the card is produced.
 
-Travel. An adjusting spouse is grounded until advance parole is approved, and even then travel is a risk if the trip overlaps an interview notice. A consular spouse waits abroad, can travel freely while waiting, and may visit the United States on a valid visitor visa only if they will actually return home for the interview.
+Travel. An adjusting spouse is grounded until advance parole is approved, and even then travel is a risk if the trip overlaps an interview notice. Advance parole does not lift the bars described above either: since August 14, 2026, a spouse with more than 180 days of unlawful presence [triggers them by leaving, even with advance parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). A consular spouse waits abroad, can travel freely while waiting, and may visit the United States on a valid visitor visa only if they will actually return home for the interview.
 
 Being together. Adjustment keeps the couple together in the United States during the wait. Consular processing means separation, or the citizen spouse living abroad for the duration, unless the couple already lives abroad together.
 
-Timing. Neither route is reliably faster. Adjustment depends on the field office; consular cases depend on USCIS, the NVC and the consulate's interview capacity. Check the USCIS processing times for the I-130 and I-485 and the NVC's published timeframes for the current picture.
+Timing. Neither route is reliably faster. Adjustment depends on the field office; consular cases depend on USCIS, the NVC and the consulate's interview capacity. Many immigrant visa interviews have been delayed since August 2026, and [Proclamation 10998](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) suspends most immigrant visas for nationals of the countries it lists, with no general exception for spouses of citizens. Check the USCIS processing times for the I-130 and I-485 and the NVC's published timeframes for the current picture.
 
 Cost and risk of error. Adjustment involves more forms and fees at once. Consular processing has a harder stop: a problem the consular officer finds at the interview leaves the spouse outside the United States while it is fixed, and a consular refusal has no formal appeal in the way a USCIS denial does.
 

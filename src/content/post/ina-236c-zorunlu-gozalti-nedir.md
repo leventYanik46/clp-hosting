@@ -1,7 +1,7 @@
 ---
 title: "INA 236(c) Zorunlu Gözaltı: Kimler Kefaletsiz Tutulur?"
 excerpt: >-
-  INA 236(c), ICE'ın belirli kişileri sınır dışı etme davası boyunca kefaletsiz tutmasını zorunlu kılar. Hangi mahkûmiyetler bunu tetikler ve itirazın iki yolu nedir?
+  INA 236(c), ICE'ın belirli kişileri sınır dışı etme davası boyunca kefaletsiz tutmasını zorunlu kılar. Hangi gözaltılar ve mahkûmiyetler bunu tetikler, itirazın iki yolu nedir?
 category: Immigration Law
 lang: tr
 translationGroup: mandatory-detention-ina-236c
@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-12T15:55:21.373-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "236(c) Zorunlu Gözaltı: Kimler Kefaletsiz Tutulur?"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     INA 236(c) kapsamında zorunlu gözaltı, sayılan suç sebepleriyle sınır dışı edilebilecek kişilere kefaleti yasaklar. Tetikleyen suçlar, Joseph duruşması, habeas.
 ---
-ICE'ın ABD içinde gözaltına aldığı kişilerin çoğu bir göçmenlik hakiminden kefalet belirlemesini isteyebilir. Daha küçük bir grup isteyemez. INA 236(c), hükmün saydığı suç ve güvenlik sebepleriyle sınır dışı edilebilir olan herkesin, sınır dışı etme işlemleri boyunca kefaletsiz olarak gözaltında tutulmasını zorunlu kılar. Bu, kişinin tehlikeli olup olmadığı veya kaçma ihtimali hakkında hiçbir duruşma yapılmadan aylarca gözaltında kalması anlamına gelebilir. Bu yazıda INA 236(c) kapsamında zorunlu gözaltıyı (mandatory detention) neyin tetiklediğini, 2025'teki genişlemenin neler eklediğini ve buna itiraz etmenin iki yolunu açıklıyoruz.
+ICE'ın ABD içinde gözaltına aldığı birçok kişi bir göçmenlik hakiminden kefalet belirlemesini isteyebilir. Bir grup ise hiçbir eyalette isteyemez. INA 236(c), hükmün saydığı suç ve güvenlik sebepleriyle sınır dışı edilebilir olan herkesin, sınır dışı etme işlemleri boyunca kefaletsiz olarak gözaltında tutulmasını zorunlu kılar. Bu, kişinin tehlikeli olup olmadığı veya kaçma ihtimali hakkında hiçbir duruşma yapılmadan aylarca gözaltında kalması anlamına gelebilir. Bu yazıda INA 236(c) kapsamında zorunlu gözaltıyı (mandatory detention) neyin tetiklediğini, 2025'teki genişlemenin neler eklediğini ve buna itiraz etmenin iki yolunu açıklıyoruz.
 
 ## INA 236(c) zorunlu gözaltı hükmü neyi gerektirir
 
@@ -41,6 +42,8 @@ Bu sebeplerin her birinin, hangi eyalet suçlarının kapsama girdiğine ilişki
 ## Laken Riley Act ile gelen genişleme
 
 Ocak 2025'te imzalanan Laken Riley Act, INA 236(c)'ye yeni bir kategori eklemiştir. Bu kategori, kabul edilmeden ülkede bulunma, yanlış beyan veya geçerli giriş belgelerinin bulunmaması nedeniyle kabul edilemez olan ve hırsızlık amacıyla bir yere girme (burglary), hırsızlık (theft, larceny), mağaza hırsızlığı (shoplifting), kolluk görevlisine saldırı ya da ölüme veya ağır bedensel yaralanmaya yol açan herhangi bir suçla suçlanan, bu suçlardan dolayı gözaltına alınan, mahkûm edilen ya da bunları işlediğini kabul eden kişilere uygulanır. Hüküm dikkat çekicidir, çünkü tek başına bir gözaltı veya suçlama yeterlidir; mahkûmiyet aranmaz. Denetimden geçmeden ülkeye girmiş bir kişi için, sonradan düşürülmüş tek bir mağaza hırsızlığı gözaltısı artık dava boyunca kefaletsiz gözaltı anlamına gelebilir. Eski sebepleri yöneten kategorik yaklaşım (categorical approach) bu yeni kategoriye tam olarak uymaz ve bu yazının yazıldığı tarih itibarıyla kapsamına ilişkin davalar sürmektedir.
+
+Denetimden geçmeden ülkeye girmiş kişilerin kefalet talebi, hiçbir sabıka kaydı olmadan da reddedilebilir; çünkü hükümet bu kişilerin tümünü başka bir hüküm, INA 235(b) kapsamında tutuyor. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri bunu kabul ediyor. New York, Virginia ve Maryland dahil diğer bütün eyaletlere bakan istinaf mahkemeleri ise ABD'de yaşarken gözaltına alınan kişiler için kefalet duruşması yapılmasını şart koşuyor. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Belirleyici olan kişinin tutulduğu eyalettir; bu nedenle nakil gerçekleşmeden önce hemen bir avukatı arayın.
 
 ## Joseph duruşması: hükmün uygulanmadığını savunmak
 

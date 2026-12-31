@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-sunset-glow.jpg
 publishDate: 2026-10-15T08:13:36.582-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Beyanı: Yapı, Ayrıntı ve Destekleyici Kanıtlar"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     İltica beyanı somut, kronolojik, I-589 ile tutarlı ve kanıtla desteklenmiş olmalıdır. Nasıl yapılandırılır, memurların gördüğü boşluklar nasıl kapatılır.
 ---
-Form I-589, geri dönmekten neden korktuğunuzu açıklamanız için size yalnızca birkaç satır ayırır. Hikayenizi asıl anlattığınız yer iltica beyanıdır (asylum declaration): iltica memurunun veya göçmenlik hakiminin sizi görmeden önce okuduğu ve ifadenizin daha sonra karşılaştırılacağı, genellikle beş ila on beş sayfalık, imzalı ve tarihli bir açıklama. İyi bir beyan mülakatı bir teyide dönüştürür. Kötü bir beyan ise davaları bitiren tutarsızlıkları yaratır. [I-589 iltica başvurusu ekibimiz](/tr/practice-area/key-services/affirmative-asylum-applications), dosyadaki diğer tüm belgelerden daha fazla saati beyana ayırır. Bu yazıda beyanın nasıl oluşturulduğunu anlatıyoruz: ne işe yaraması gerektiğini, nasıl yapılandırılacağını, ne kadar ayrıntı içermesi gerektiğini ve ispatlayamadığınız kısımların nasıl ele alınacağını.
+Form I-589, geri dönmekten neden korktuğunuzu açıklamanız için size yalnızca birkaç satır ayırır. Hikayenizi asıl anlattığınız yer iltica beyanıdır (asylum declaration): iltica memurunun veya göçmenlik hakiminin sizi görmeden önce okuduğu ve ifadenizin daha sonra karşılaştırılacağı, genellikle beş ila on beş sayfalık, imzalı ve tarihli bir açıklama. İyi bir beyan mülakatı bir teyide dönüştürür. Kötü bir beyan ise davaları bitiren tutarsızlıkları yaratır. Üstelik memurun okuyacağı tek anlatım da beyanınız olabilir: 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e bazı dosyaları, örneğin geç yapılmış başvuruları, mülakat yapmadan göçmenlik mahkemesine sevk etme imkanı veriyor. [I-589 iltica başvurusu ekibimiz](/tr/practice-area/key-services/affirmative-asylum-applications), dosyadaki diğer tüm belgelerden daha fazla saati beyana ayırır. Bu yazıda beyanın nasıl oluşturulduğunu anlatıyoruz: ne işe yaraması gerektiğini, nasıl yapılandırılacağını, ne kadar ayrıntı içermesi gerektiğini ve ispatlayamadığınız kısımların nasıl ele alınacağını.
 
 ## Bir iltica beyanı ne yapmalıdır
 
@@ -57,7 +58,7 @@ REAL ID Act, makul olarak elde edemeyeceğinizi göstermediğiniz sürece karar 
 
 ## Davaları kaybettiren hatalar
 
-Beyan imzasız, tarihsiz veya tercüme sertifikası eksiktir. Beyan, notario olarak bilinen lisanssız bir danışman veya bir belge hazırlayıcı tarafından yazılmış ve farklı müvekkiller için tekrar kullanılmıştır. Beyan abartılıdır ve başvurucu sorgulama sırasında anlattıklarından geri adım atmak zorunda kalır. Beyan, daha sonra mülakatta ortaya çıkan bir olayı atlamıştır. Beyan başvurudan sonra hiç güncellenmemiştir; bu nedenle yeni tehditler, yeni bir çocuk veya değişen bir adres kayıtta hiçbir yerde görünmez. Bunların her biri, başvurudan önce bir kez ve [mülakatın kendisinden](/tr/uscis-iltica-mulakatinda-sizi-neler-bekliyor) önce bir kez daha yapılacak bir gözden geçirmeyle önlenebilir.
+Beyan imzasız, tarihsiz veya tercüme sertifikası eksiktir. Beyan, notario olarak bilinen lisanssız bir danışman veya bir belge hazırlayıcı tarafından yazılmış ve farklı müvekkiller için tekrar kullanılmıştır. Beyan abartılıdır ve başvurucu sorgulama sırasında anlattıklarından geri adım atmak zorunda kalır. Beyan, daha sonra mülakatta ortaya çıkan bir olayı atlamıştır. Beyan başvurudan sonra hiç güncellenmemiştir; bu nedenle yeni tehditler, yeni bir çocuk veya değişen bir adres kayıtta hiçbir yerde görünmez. Bunların her biri, başvurudan önce bir kez ve [mülakatın kendisinden](/tr/uscis-iltica-mulakatinda-sizi-neler-bekliyor) önce bir kez daha yapılacak bir gözden geçirmeyle önlenebilir; güncellemelerin mülakattan en az 14 takvim günü önce iltica ofisine ulaşması gerekir.
 
 Formu ilk kez dolduruyorsanız, [ABD'de iltica başvurusu ve I-589 süreci](/tr/abd-iltica-basvurusu) hakkındaki açıklamamız beyanın uyumlu olması gereken bölümleri ele alır; [iltica ve insani koruma](/tr/practice-area/key-services/asylum-and-humanitarian-protection) sayfamız ise iltica talebinin kendisi engellenirse geriye kalan yolları açıklar.
 

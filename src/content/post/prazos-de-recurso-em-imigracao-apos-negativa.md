@@ -11,6 +11,7 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-04T12:29:19.459-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Prazos de recurso em imigração: regras de 30 e 90 dias"
   description: >-
@@ -24,7 +25,7 @@ A maioria dos prazos de recurso em imigração é de 30 dias, eles correm a part
 
 ## Recursos contra decisões do juiz de imigração: 30 dias para o Conselho
 
-Se um juiz de imigração ordena a sua remoção ou nega o benefício pedido, o Notice of Appeal no Formulário EOIR-26 precisa ser recebido pelo Conselho de Apelações de Imigração (BIA) em até 30 dias corridos da decisão. Recebido significa nas mãos do Conselho, e não apenas postado. Os regulamentos não dão ao Conselho nenhum poder para prorrogar o prazo. Se a decisão foi proferida oralmente na audiência, o prazo começa a correr nesse mesmo dia. Um recurso tempestivo tem uma grande vantagem além da revisão em si: suspende automaticamente a remoção enquanto o Conselho decide, o que outros protocolos não fazem. Veja [se um recurso de imigração impede a deportação](/pt/recurso-de-imigracao-suspende-a-deportacao).
+Se um juiz de imigração ordena a sua remoção ou nega o benefício pedido, o Notice of Appeal no Formulário EOIR-26 precisa ser recebido pelo Conselho de Apelações de Imigração (BIA) em até 30 dias corridos da decisão. Recebido significa nas mãos do Conselho, e não apenas postado. Os regulamentos não dão ao Conselho nenhum poder para prorrogar o prazo. Uma [norma de novembro de 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) o reduziria para 10 dias na maioria dos casos, com exceção de certas decisões de asilo. Um tribunal federal suspendeu essa mudança em 16 de dezembro de 2026, mas ela ainda pode entrar em vigor, por isso recorra o quanto antes. Se a decisão foi proferida oralmente na audiência, o prazo começa a correr nesse mesmo dia. Um recurso tempestivo contra uma ordem de remoção tem uma grande vantagem além da revisão em si: suspende automaticamente a remoção enquanto o Conselho decide, o que a maioria dos outros protocolos não faz. Veja [se um recurso de imigração impede a deportação](/pt/recurso-de-imigracao-suspende-a-deportacao).
 
 Os recursos contra decisões de custódia e de fiança seguem a mesma regra de 30 dias, mas tramitam separadamente do processo de remoção.
 
@@ -41,12 +42,12 @@ O limite de 90 dias tem exceções reais:
 - A moção de reabertura baseada em mudança nas condições do país, em um caso de asilo, pode ser apresentada a qualquer tempo se as provas não estavam disponíveis na audiência original.
 - A moção para anular uma ordem de remoção in absentia pode ser apresentada em até 180 dias se circunstâncias excepcionais impediram o seu comparecimento à audiência, e a qualquer tempo se você nunca recebeu a notificação adequada ou estava sob custódia do governo.
 - A moção conjunta, apresentada com a concordância do governo, não está sujeita a prazo.
-- A assistência ineficaz de advogado anterior pode justificar a suspensão do prazo por equidade (equitable tolling) em muitos circuitos, desde que você cumpra os requisitos processuais para alegá-la.
-- O Conselho e o juiz de imigração mantêm um poder limitado de reabrir o caso de ofício, embora o usem com parcimônia.
+- A assistência ineficaz de advogado anterior tem justificado a suspensão do prazo por equidade (equitable tolling) em muitos circuitos, desde que cumpridos os requisitos processuais para alegá-la. Em novembro de 2026, o Conselho decidiu que nem ele nem os juízes têm poder para estender prazos por razões de equidade, por isso esse caminho é muito menos seguro do que antes.
+- O Conselho e o juiz de imigração tinham até aqui um poder limitado de reabrir o caso de ofício, usado com parcimônia. Uma decisão do Procurador-Geral (Attorney General) de dezembro de 2026 põe esse poder em dúvida.
 
 ## Petições de revisão: 30 dias para o tribunal de apelação
 
-Se o Conselho negar provimento ao seu recurso, o passo seguinte é uma petição de revisão (petition for review) no tribunal federal de apelação do circuito onde o juiz de imigração concluiu o caso. A petição deve ser apresentada em até 30 dias da decisão do Conselho. Os tribunais tratam esse prazo como rígido e não o prorrogam. Apresentar uma moção de reabertura ao Conselho não suspende os 30 dias relativos à decisão original; cada decisão do Conselho tem seu próprio prazo de petição de revisão, e quem quer contestar as duas precisa apresentar as duas petições.
+Se o Conselho negar provimento ao seu recurso, o passo seguinte é uma petição de revisão (petition for review) no tribunal federal de apelação do circuito onde o juiz de imigração concluiu o caso. A petição deve ser apresentada em até 30 dias da decisão do Conselho. Os tribunais aplicam esse prazo com rigor. Não conte com uma prorrogação. Apresentar uma moção de reabertura ao Conselho não suspende os 30 dias relativos à decisão original; cada decisão do Conselho tem seu próprio prazo de petição de revisão, e quem quer contestar as duas precisa apresentar as duas petições.
 
 ## Ações federais e recursos em pedidos FOIA
 
@@ -60,7 +61,7 @@ Se um órgão retém registros ou diz que não os tem, você pode apresentar um 
 
 ## Como proteger um prazo de recurso em imigração
 
-Fotografe a decisão e o envelope no dia em que chegarem. Conte os dias em um calendário, tratando a data da decisão como dia zero. No caso do Conselho, envie o protocolo de forma que chegue com dias de folga e guarde o comprovante de entrega. Se o prazo vence em menos de uma semana, ligue para um advogado no mesmo dia; um protocolo curto que preserva o recurso pode ser complementado depois com as razões, enquanto razões impecáveis protocoladas no 31º dia não podem sequer ser examinadas.
+Fotografe a decisão e o envelope no dia em que chegarem. Conte os dias em um calendário, tratando a data da decisão como dia zero. No caso do Conselho, envie o protocolo de forma que chegue com dias de folga e guarde o comprovante de entrega. Se o prazo vence em menos de uma semana, ligue para um advogado no mesmo dia; um protocolo curto que aponte cada erro pode ser complementado depois com as razões, enquanto razões impecáveis protocoladas no 31º dia não podem sequer ser examinadas.
 
 Se uma decisão acabou de chegar e você não tem certeza de qual prazo se aplica, uma consulta com a Capitol Law Partners pode fixar a data e a instância antes que o prazo se esgote. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

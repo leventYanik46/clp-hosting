@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-28T08:46:20.568-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "BIA Kararı Sonrası Temyiz Başvurusu: Federal Mahkeme"
   description: >-
@@ -24,7 +25,7 @@ Temyiz başvurusu (petition for review), bir federal mahkemenin sınır dışı 
 
 ## Temyiz başvurusu nereye ve ne zaman yapılır
 
-INA 242 uyarınca temyiz başvurusu, şu anda yaşadığınız veya gözaltında tutulduğunuz yerin değil, göçmenlik hâkiminin yargılamayı tamamladığı yerin bağlı olduğu dairedeki ABD istinaf mahkemesine yapılır. Arlington veya Sterling, Virginia mahkemelerinde görülen davalar Dördüncü Daire'ye (Fourth Circuit), New York davaları ise İkinci Daire'ye (Second Circuit) gider. 30 günlük süre katıdır ve Kurul'a yeniden açma veya yeniden değerlendirme talebi sunmuş olmanız nedeniyle uzatılmaz. Böyle bir talep sunarsanız, Kurul'un bu talep hakkındaki kararı için kendi 30 günlük süresi olan ayrı bir temyiz başvurusuna ihtiyacınız olur.
+INA 242 uyarınca temyiz başvurusu, şu anda yaşadığınız veya gözaltında tutulduğunuz yerin değil, göçmenlik hâkiminin yargılamayı tamamladığı yerin bağlı olduğu dairedeki ABD istinaf mahkemesine yapılır. Annandale veya Sterling, Virginia mahkemelerinde görülen davalar Dördüncü Daire'ye (Fourth Circuit), New York davaları ise İkinci Daire'ye (Second Circuit) gider. [30 günlük süre](https://www.law.cornell.edu/uscode/text/8/1252) katıdır; uzatılacağına güvenmeyin. Kurul'a yeniden açma veya yeniden değerlendirme talebi sunmuş olmanız da süreyi uzatmaz. Böyle bir talep sunarsanız, Kurul'un bu talep hakkındaki kararı için kendi 30 günlük süresi olan ayrı bir temyiz başvurusuna ihtiyacınız olur. Bir tuzağa dikkat edin: hakkınızda zaten bir sınır dışı etme kararı varsa ve davanız yalnızca sınır dışı etmenin durdurulması (withholding of removal) veya İşkenceye Karşı Sözleşme hakkındaysa, 30 gün Kurul'un kararından değil, sınır dışı etme kararından itibaren işler (*Riley v. Bondi*, 2025).
 
 Federal bölge mahkemelerinin burada bir rolü yoktur. Kongre, sınır dışı etme kararlarının tüm denetimini istinaf mahkemelerine yönlendirmiştir; bu nedenle sınır dışı etme kararının kendisine itiraz etmek için habeas başvurusu veya APA davası kullanılamaz. Bununla birlikte, [göçmenlik gözaltısında habeas corpus](/tr/practice-area/key-services/habeas-corpus) ekibimiz, temyiz başvurusu sürerken gözaltınıza bölge mahkemesinde yine itiraz edebilir.
 
@@ -40,7 +41,7 @@ Bazı dairelerde, durdurma talebi derdestken devletin başvurucuyu sınır dış
 
 Mahkeme idari dosyayı, yani göçmenlik mahkemesinin ve Kurul'un tutanaklarını, delillerini ve kararlarını inceler. Tanık dinlemez ve yeni delil kabul etmez. Kanun idari başvuru yollarının tüketilmesini şart koştuğundan, yalnızca Kurul önünde ileri sürdüğünüz meseleleri inceler. Yüksek Mahkeme *Santos-Zacaria v. Garland* kararında, bu tüketme şartının yargı yetkisine ilişkin olmadığına ve Kurul'dan yeniden değerlendirme istemenizi gerektirmediğine hükmetmiştir; ancak Kurul'a hiç sunulmamış meseleler genellikle yine de kaybedilir.
 
-İnceleme standartları maddi vakıalar bakımından karar merciine saygılı, hukuki meseleler bakımından ise bağımsızdır. İnanılırlık dahil maddi vakıa tespitleri esaslı delille (substantial evidence) destekleniyorsa onanır; bu, mahkemenin ancak makul her karar merciinin tersi bir sonuca varmak zorunda kalacağı durumlarda kararı bozacağı anlamına gelir. Hukuki sorular de novo incelenir; yayımlanmış kararlarda Kurul'un belirsiz kanuni terimlere ilişkin makul yorumuna bir ölçüde saygı gösterilir.
+İnceleme standartları maddi vakıalar bakımından karar merciine saygılı, hukuki meseleler bakımından ise bağımsızdır. İnanılırlık dahil maddi vakıa tespitleri esaslı delille (substantial evidence) destekleniyorsa onanır; bu, mahkemenin ancak makul her karar merciinin tersi bir sonuca varmak zorunda kalacağı durumlarda kararı bozacağı anlamına gelir. Hukuki sorular de novo incelenir. Yüksek Mahkeme'nin 2024 tarihli *Loper Bright Enterprises v. Raimondo* kararından bu yana mahkeme, yalnızca kanun belirsiz olduğu için Kurul'un kanun yorumuna üstünlük tanımaz.
 
 ## Mahkemenin yargı yetkisinin sınırları
 

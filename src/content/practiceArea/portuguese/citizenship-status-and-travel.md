@@ -51,7 +51,7 @@ post:
 
     <h2>Um guia das etapas</h2>
     <h3>Manter o status enquanto estiver nos Estados Unidos</h3>
-    <p>A sua estadia autorizada é definida pela data "admit until" do Formulário I-94, e não pelo visto. Protocole qualquer pedido de prorrogação ou mudança de status antes dessa data; um pedido tempestivo mantém você em período de estadia autorizada enquanto o USCIS decide. Trabalhadores com status H-1B, L-1, O-1, E e TN podem continuar trabalhando para o mesmo empregador por até 240 dias após o vencimento do I-94 enquanto uma prorrogação tempestiva estiver pendente, e podem permanecer até 60 dias após o fim de um emprego. Estudantes F-1 têm um período de tolerância de 60 dias após o programa ou o OPT; estudantes J-1 e M-1 têm 30 dias.</p>
+    <p>A sua estadia autorizada é definida pela data "admit until" do Formulário I-94, e não pelo visto. Protocole qualquer pedido de prorrogação ou mudança de status antes dessa data; um pedido tempestivo mantém você em período de estadia autorizada enquanto o USCIS decide. Trabalhadores com status H-1B, L-1, O-1, E e TN podem continuar trabalhando para o mesmo empregador por até 240 dias após o vencimento do I-94 enquanto uma prorrogação tempestiva estiver pendente, e em geral podem permanecer até 60 dias após o fim de um emprego, ou até a data do I-94, se ela vier antes. Estudantes F-1 têm um período de tolerância de 60 dias após o programa ou o OPT; estudantes J-1 e M-1 têm 30 dias.</p>
     <h3>Proteger o green card enquanto estiver no exterior</h3>
     <p>O green card deixa de ser documento válido de entrada após uma ausência de um ano ou mais, e uma ausência superior a 180 dias permite que a Agência de Alfândega e Proteção de Fronteiras (CBP) questione se você abandonou a residência. Para uma viagem de um ano ou mais, obtenha um re-entry permit antes de partir; o pedido e a coleta de biometria precisam ser feitos nos Estados Unidos. O permit protege contra a alegação de abandono, mas não preserva a residência contínua para fins de naturalização; residentes enviados ao exterior pelo governo dos EUA ou por empregadores americanos qualificados podem protocolar o Formulário N-470 antes da partida para preservá-la.</p>
     <h3>Tornar-se cidadão</h3>
@@ -61,8 +61,8 @@ post:
 
     <h2>Erros comuns</h2>
     <ul>
-      <li><strong>Permanecer após uma negativa.</strong> Se a prorrogação ou a mudança for negada depois do vencimento do I-94, a presença ilegal começa na data da negativa; mais de 180 dias geram um impedimento de três anos ao sair do país, e um ano gera um impedimento de dez anos.</li>
-      <li><strong>Viajar sem advance parole.</strong> Sair do país com um I-485 pendente e sem advance parole significa abandonar o pedido, a menos que você tenha status H ou L válido.</li>
+      <li><strong>Permanecer após uma negativa.</strong> Se a prorrogação ou a mudança for negada depois do vencimento do I-94, a presença ilegal em geral começa no dia seguinte à negativa; mais de 180 dias geram um impedimento de três anos ao sair do país, e um ano gera um impedimento de dez anos.</li>
+      <li><strong>Viajar sem advance parole.</strong> Sair do país com um I-485 pendente e sem advance parole aprovado em geral significa abandonar o pedido; há exceções para titulares de H-1B, L, K-3 e V que voltam com visto válido. O advance parole não apaga uma permanência além do prazo: desde 14 de agosto de 2026, sair depois de mais de 180 dias de presença ilegal gera o impedimento de três ou de dez anos <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">mesmo com o documento aprovado</a>.</li>
       <li><strong>Ausências longas antes da naturalização.</strong> Uma viagem de mais de seis meses gera a presunção de interrupção da residência contínua; um ano ou mais a interrompe e reinicia a contagem.</li>
       <li><strong>Estudar com visto B-2.</strong> O visitante não pode se matricular em um curso até que a mudança para F-1 seja aprovada.</li>
     </ul>
@@ -108,12 +108,14 @@ faq:
   - question: Posso viajar enquanto meu pedido de green card está pendente?
     answer: >-
       Somente com um documento de advance parole aprovado ou, em casos
-      limitados, com status H ou L válido. Sair do país com o Formulário I-485
-      pendente e sem advance parole significa abandonar o pedido, e sair com o
-      próprio I-131 pendente significa abandonar esse pedido. Mesmo com advance
-      parole, quem tem presença ilegal anterior, ordem de remoção ou
-      antecedentes criminais deve submeter a viagem a uma análise antes de
-      comprar a passagem.
+      limitados, com status H, L, K-3 ou V válido. Sair do país com o Formulário
+      I-485 pendente, sem um documento aprovado, em geral significa abandonar o
+      pedido; não basta que o I-131 esteja em andamento. O advance parole não
+      protege você dos impedimentos por presença ilegal: desde 14 de agosto de
+      2026, sair depois de mais de 180 dias de presença ilegal gera um
+      impedimento de três ou de dez anos, mesmo com o documento. Quem tem um
+      período assim, uma ordem de remoção ou antecedentes criminais deve
+      submeter a viagem a uma análise antes de comprar a passagem.
   - question: O que é a exigência de residência de dois anos do J-1?
     answer: >-
       Pela INA 212(e), certos intercambistas precisam voltar ao país de origem
@@ -133,13 +135,15 @@ faq:
       escola para adiar a data de início, se necessário.
   - question: O que acontece se minha prorrogação for negada depois do vencimento do I-94?
     answer: >-
-      Você fica fora de status na data da negativa, e a presença ilegal começa a
-      contar a partir desse dia. Mais de 180 dias de presença ilegal geram um
-      impedimento de três anos quando você sair do país, e um ano ou mais gera
-      um impedimento de dez anos. O USCIS também pode emitir uma Notificação
-      para Comparecimento (Notice to Appear). As opções incluem uma moção de
-      reabertura ou reconsideração, a saída imediata seguida de pedido
-      consular, ou outras formas de alívio.
+      Você fica fora de status, e a presença ilegal em geral começa a contar no
+      dia seguinte à negativa. Se o USCIS negou o pedido por ser frívolo, por
+      ter sido protocolado fora do prazo ou porque você trabalhou sem
+      autorização, os dias são contados desde a data do I-94. Mais de 180 dias
+      de presença ilegal geram um impedimento de três anos quando você sair do
+      país, e um ano ou mais gera um impedimento de dez anos. O USCIS também
+      pode emitir uma Notificação para Comparecimento (Notice to Appear). As
+      opções incluem uma moção de reabertura ou reconsideração, a saída imediata
+      seguida de pedido consular, ou outras formas de alívio.
   - question: Meu filho já é cidadão americano?
     answer: >-
       Possivelmente. A criança nascida no exterior de pai ou mãe cidadão

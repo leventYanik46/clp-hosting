@@ -12,6 +12,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-10-04T10:09:21.820-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica, Sınır Dışı Etmenin Durdurulması ve CAT Koruması"
   description: >-
@@ -35,11 +36,11 @@ Yönetmeliklerde 8 CFR 1208.16 ile 1208.18 arasındaki hükümlerde düzenlenen 
 
 USCIS bünyesindeki bir iltica memuru olumlu (affirmative) bir başvuruda iltica verebilir; göçmenlik hakimi de sınır dışı etme yargılamasında (removal proceedings) iltica verebilir. Sınır dışı etmenin durdurulması ve CAT koruması ise farklıdır. İkisini de yalnızca göçmenlik hakimi verebilir, çünkü her ikisi de bir sınır dışı etme kararına karşı tanınan koruma türleridir.
 
-Bunun USCIS'e başvuranlar için pratik bir sonucu vardır. Memur ilticayı vermezse ve yasal bir statünüz yoksa dosya göçmenlik mahkemesine sevk edilir ve hakim aynı I-589 üzerinden üç koruma türünü birlikte değerlendirir. İlticadan men edilmiş olmasına rağmen yine de [olumlu iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) yapan bir kişi, aslında USCIS başvurusunu hakim önünde sınır dışı etmenin durdurulması veya CAT talebine geçişin giriş kapısı olarak kullanmaktadır. Bu doğru strateji olabilir, ancak tesadüfen değil, bilinçli bir kararla seçilmelidir.
+Bunun USCIS'e başvuranlar için pratik bir sonucu vardır. Memur ilticayı vermezse ve yasal bir statünüz yoksa dosya göçmenlik mahkemesine sevk edilir ve hakim aynı I-589 üzerinden üç koruma türünü birlikte değerlendirir. 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e, geç yapılmış başvurular gibi bazı dosyaları mülakat yapmadan sevk etme imkanı veriyor. İlticadan men edilmiş olmasına rağmen yine de [olumlu iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) yapan bir kişi, aslında USCIS başvurusunu hakim önünde sınır dışı etmenin durdurulması veya CAT talebine geçişin giriş kapısı olarak kullanmaktadır. Bu doğru strateji olabilir, ancak tesadüfen değil, bilinçli bir kararla seçilmelidir.
 
 ## Sonunda elinizde ne kalır
 
-İltica kararı size iltica sahibi (asylee) statüsü kazandırır: çalışabilir, Sosyal Güvenlik numarası için başvurabilir, iki yıl içinde I-730 formuyla eşiniz ve 21 yaşından küçük bekar çocuklarınız için dilekçe verebilir, mülteci seyahat belgesiyle (refugee travel document) seyahat edebilir ve bir yıl fiziksel olarak bulunduktan sonra green card başvurusu yapabilirsiniz. İltica aynı zamanda takdire bağlıdır: hakim veya memur, tanımı karşılayan bir kişiye bile ilticayı reddedebilir; ancak ciddi olumsuz unsurlar yoksa bu nadiren görülür.
+İltica kararı size iltica sahibi (asylee) statüsü kazandırır: çalışabilir, Sosyal Güvenlik numarası için başvurabilir, iki yıl içinde I-730 formuyla eşiniz ve 21 yaşından küçük bekar çocuklarınız için dilekçe verebilir, mülteci seyahat belgesiyle (refugee travel document) seyahat edebilir ve bir yıl fiziksel olarak bulunduktan sonra green card almaya hak kazanabilirsiniz. İltica aynı zamanda takdire bağlıdır: hakim veya memur, tanımı karşılayan bir kişiye bile ilticayı reddedebilir. Göçmenlik İtiraz Kurulu (BIA) Ekim 2026'da, Avrupa Birliği ülkelerinin vatandaşlarının [karine olarak ilticaya uygun olmadığına](https://www.justice.gov/eoir/media/1465531/dl) ve hakimlerin, demokrasisi ileri düzeyde gelişmiş ülkelerin vatandaşlarına genel olarak iltica vermemesi gerektiğine karar verdi.
 
 Sınır dışı etmenin durdurulması, standardı karşılıyorsanız zorunludur, ancak bir sınır dışı etme kararıyla birlikte gelir. Hakim sınır dışı edilmenize karar verir ve ardından zulümle karşılaşacağınız belirli ülkeye gönderilmenizi durdurur. Hükümet sizi, almayı kabul eden üçüncü bir ülkeye yine de gönderebilir. Yenilenmesi gereken bir çalışma izni alırsınız; aile üyeleriniz için dilekçe veremezsiniz, mülteci seyahat belgesi alamazsınız ve ABD'den ayrılmanız sınır dışı etme kararının infaz edilmesi anlamına gelir. Sınır dışı etmenin durdurulması kendi başına hiçbir zaman green card'a dönüşmez.
 
@@ -49,13 +50,13 @@ CAT iki biçimde karşımıza çıkar. CAT kapsamında sınır dışı etmenin d
 
 Üç koruma en keskin şekilde engeller konusunda ayrışır ve iltica yolu kapandıktan sonra sınır dışı etmenin durdurulması veya CAT talebinin başarılı olabilmesinin nedeni de budur.
 
-- Bir yıllık başvuru süresi yalnızca iltica için geçerlidir. Geç başvurduysanız ve hiçbir istisna uymuyorsa, sınır dışı etmenin durdurulması ve CAT tamamen kullanılabilir olmaya devam eder. [Bir yıllık iltica başvuru süresinin kaçırılması](/tr/bir-yillik-iltica-suresi-istisnalari) hakkındaki yazımız istisnaları açıklamaktadır.
+- Bir yıllık başvuru süresi yalnızca iltica için geçerlidir. Geç başvurduysanız ve hiçbir istisna uymuyorsa, sınır dışı etmenin durdurulması ve CAT kullanılabilir olmaya devam eder. [Bir yıllık iltica başvuru süresinin kaçırılması](/tr/bir-yillik-iltica-suresi-istisnalari) hakkındaki yazımız istisnaları açıklamaktadır.
 - Üçüncü bir ülkede kalıcı yerleşim (firm resettlement) ilticayı engeller; sınır dışı etmenin durdurulmasını veya CAT korumasını engellemez.
 - Özellikle ağır bir suçtan (particularly serious crime) mahkumiyet hem ilticayı hem de sınır dışı etmenin durdurulmasını engeller, ancak eşik farklıdır. İltica bakımından her ağırlaştırılmış ağır suç (aggravated felony) özellikle ağır suç sayılır; sınır dışı etmenin durdurulması bakımından ise ağırlaştırılmış ağır suç, ancak toplam ceza en az beş yıl ise otomatik olarak özellikle ağır suç sayılır ve daha hafif suçlar dosya bazında incelenir.
 - Zulme katılanlar engeli (persecutor bar), ciddi siyasi olmayan suç engeli ile güvenlik ve terörle ilgili engeller ilticaya ve sınır dışı etmenin durdurulmasına aynı şekilde uygulanır.
-- CAT kapsamında sınır dışı etmenin ertelenmesine hiçbir engel uygulanmaz, çünkü Sözleşme'nin bir kişiyi işkenceye maruz kalacağı yere geri göndermeyi yasaklaması mutlaktır.
+- Bu engellerin hiçbiri CAT kapsamında sınır dışı etmenin ertelenmesine uygulanmaz, çünkü Sözleşme'nin bir kişiyi işkenceye maruz kalacağı yere geri göndermeyi yasaklaması mutlaktır.
 
-Daha önceki bir iltica reddi, güvenli üçüncü ülke anlaşması ve takdir yetkisi de yalnızca iltica bakımından geçerlidir.
+Daha önceki bir iltica reddi ve takdir yetkisi de yalnızca iltica bakımından geçerlidir. Güvenli üçüncü ülke anlaşması ise farklıdır: böyle bir anlaşma sizi kapsıyorsa, o üçüncü ülkede zulüm veya işkence görmenizin görmemenizden daha muhtemel olduğunu göstermediğiniz sürece ABD'de [üç talebin de önünü kapatabilir](https://www.justice.gov/eoir/media/1416811/dl?inline).
 
 ## Uygulamada üçünü hangi sırayla ele alıyoruz
 

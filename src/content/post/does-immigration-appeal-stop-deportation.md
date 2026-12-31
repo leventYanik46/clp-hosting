@@ -1,7 +1,7 @@
 ---
 title: "Does an Immigration Appeal Stop Deportation While It Is Pending?"
 excerpt: >-
-  A timely appeal to the Board of Immigration Appeals stops removal automatically. A petition for review, a motion to reopen or a federal lawsuit does not.
+  A timely appeal of a removal order to the Board of Immigration Appeals stops removal automatically. A petition for review or a federal lawsuit does not.
 category: Immigration Law
 lang: en
 translationGroup: does-immigration-appeal-stop-deportation
@@ -11,26 +11,28 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-15T16:43:42.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Does an Appeal Stop Deportation? Stays of Removal"
   description: >-
-    Does an immigration appeal stop deportation? A timely BIA appeal does; a petition for review, motion to reopen or lawsuit does not. How to request a stay.
+    A timely BIA appeal of a removal order stops deportation while it is pending. A petition for review, a lawsuit and most motions do not. How to request a stay.
 seo:
   title: "Does an Appeal Stop Deportation? Stays of Removal"
   description: >-
-    Does an immigration appeal stop deportation? A timely BIA appeal does; a petition for review, motion to reopen or lawsuit does not. How to request a stay.
+    A timely BIA appeal of a removal order stops deportation while it is pending. A petition for review, a lawsuit and most motions do not. How to request a stay.
 ---
-A timely appeal to the Board of Immigration Appeals stops deportation automatically; almost nothing else does. People lose years of work, and sometimes the country, by assuming that any pending filing protects them. So does an immigration appeal stop deportation? Only one kind does on its own. For the rest, someone has to ask for a stay of removal and get it granted before ICE acts. The lawyers in CLP's [appeals, delays and federal court group](/practice-area/key-services/immigration-appeals-delays-and-federal-court) treat the stay question as the first question in every post-order case, because a winning legal argument is worth little if the client has already been removed.
+A timely appeal of a removal order to the Board of Immigration Appeals stops deportation automatically; almost nothing else does. People lose years of work, and sometimes the country, by assuming that any pending filing protects them. So does an immigration appeal stop deportation? Only one kind does on its own. For the rest, someone has to ask for a stay of removal and get it granted before ICE acts. The lawyers in CLP's [appeals, delays and federal court group](/practice-area/key-services/immigration-appeals-delays-and-federal-court) treat the stay question as the first question in every post-order case, because a winning legal argument is worth little if the client has already been removed.
 
 ## When an immigration appeal does stop deportation automatically
 
-Filing a Notice of Appeal with the Board within 30 days of the immigration judge's decision triggers an automatic stay under the regulations. ICE cannot execute the removal order while the appeal is pending. The protection lasts until the Board decides. It attaches only to a timely appeal; an appeal filed on day 31 is dismissed, and the order becomes final and executable. The same automatic protection applies to a timely motion to rescind an in absentia order, the order entered when a person missed a hearing. Filing that motion stays removal until the immigration judge rules on it.
+Filing a Notice of Appeal with the Board within 30 days of the immigration judge's decision ordering removal triggers an automatic stay under [the regulations](https://www.law.cornell.edu/cfr/text/8/1003.6). ICE cannot execute the removal order while the appeal is pending. The protection lasts until the Board decides. It attaches only to a timely appeal; an appeal filed on day 31 is normally dismissed, and the order becomes final and executable. A November 2026 rule would cut the 30 days to 10 in most cases; a federal court put it on hold on December 16, 2026, but it could still come, so file as early as you can. The same automatic protection applies to a timely motion to rescind an in absentia order, the order entered when a person missed a hearing. Filing that motion stays removal only until the immigration judge rules on it. If the judge denies it, the appeal to the Board does not continue the stay.
 
 ## Filings that do not stop removal by themselves
 
 The list of things that do not stay removal is longer than most people expect.
 
 - A petition for review in the federal court of appeals. Congress removed the automatic stay in 1996. You must file a separate motion for a stay with the court, and the government may remove you while that motion is pending unless the court or an arrangement with the government says otherwise. Practice varies by circuit, so ask what applies where your case sits.
+- An appeal to the Board from a denied motion to reopen or reconsider, including a denied motion to rescind an in absentia order. The Board may stay removal at its discretion, but only if you ask.
 - A motion to reopen or reconsider, other than the in absentia rescission motion. You may ask the Board or the immigration judge for a stay alongside the motion, but it is discretionary and takes time.
 - A mandamus or APA lawsuit in district court. These address delay or a denial of a benefit; they do nothing to a removal order, and the district court generally lacks power over the order itself.
 - A habeas corpus petition. It challenges detention, not removal, and a judge who orders release has not blocked ICE from carrying out a final order later.

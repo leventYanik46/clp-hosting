@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-28T08:46:20.568-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Requête en révision après le BIA : le recours fédéral"
   description: >-
@@ -24,7 +25,7 @@ La requête en révision (petition for review) est le seul moyen d'obtenir qu'un
 
 ## Où et quand déposer une requête en révision
 
-En vertu de l'article 242 de l'INA, la requête en révision est déposée devant la cour d'appel fédérale du circuit dans lequel le juge de l'immigration a clos la procédure, et non là où vous vivez aujourd'hui ni là où vous êtes détenu. Les affaires jugées par les tribunaux d'Arlington ou de Sterling, en Virginie, relèvent du quatrième circuit, et les affaires de New York du deuxième circuit. Le délai de 30 jours est strict et n'est pas prolongé parce que vous avez déposé une requête en réouverture ou en réexamen devant le BIA. Si vous déposez une telle requête, il vous faut une requête en révision distincte contre la décision du BIA qui la tranche, avec son propre délai de 30 jours.
+En vertu de l'article 242 de l'INA, la requête en révision est déposée devant la cour d'appel fédérale du circuit dans lequel le juge de l'immigration a clos la procédure, et non là où vous vivez aujourd'hui ni là où vous êtes détenu. Les affaires jugées par les tribunaux d'Annandale ou de Sterling, en Virginie, relèvent du quatrième circuit, et les affaires de New York du deuxième circuit. Le [délai de 30 jours](https://www.law.cornell.edu/uscode/text/8/1252) est strict, vous ne devez pas compter sur une prorogation, et il n'est pas prolongé parce que vous avez déposé une requête en réouverture ou en réexamen devant le BIA. Si vous déposez une telle requête, il vous faut une requête en révision distincte contre la décision du BIA qui la tranche, avec son propre délai de 30 jours. Attention à un piège : si vous faisiez déjà l'objet d'une mesure d'expulsion et que votre affaire ne portait que sur la suspension de l'expulsion (withholding of removal) ou sur la Convention contre la torture, les 30 jours courent à compter de la mesure d'expulsion, et non de la décision du BIA (*Riley v. Bondi*, 2025).
 
 Les tribunaux fédéraux de district n'ont aucun rôle à jouer. Le Congrès a réservé tout contrôle des mesures d'expulsion aux cours d'appel ; une requête en habeas corpus ou une action fondée sur l'APA ne peut donc pas servir à attaquer la mesure d'expulsion elle-même, même si notre pratique en [habeas corpus](/fr/practice-area/key-services/habeas-corpus) peut toujours contester votre détention devant le tribunal de district pendant l'examen de la requête en révision.
 
@@ -40,7 +41,7 @@ Certains circuits disposent d'arrangements permanents par lesquels le gouverneme
 
 La cour contrôle le dossier administratif, c'est-à-dire la transcription, les pièces et les décisions du tribunal de l'immigration et du BIA. Elle n'entend pas de témoins et n'accepte pas de nouvelles preuves. Elle n'examine que les questions que vous avez soulevées devant le BIA, car la loi exige l'épuisement des voies de recours administratives. La Cour suprême a jugé dans l'arrêt *Santos-Zacaria v. Garland* que cette exigence d'épuisement n'est pas une condition de compétence et ne vous oblige pas à demander un réexamen au BIA, mais les questions jamais soumises au BIA restent en général perdues.
 
-Le contrôle est restreint sur les faits et entier sur le droit. Les constatations de fait, y compris sur la crédibilité, sont confirmées si elles reposent sur des preuves substantielles (substantial evidence), ce qui signifie que la cour ne les infirme que si tout décideur raisonnable serait contraint de parvenir à la conclusion inverse. Les questions de droit sont réexaminées entièrement (de novo), avec une certaine déférence envers l'interprétation raisonnable que le BIA donne, dans ses décisions publiées, des termes ambigus de la loi.
+Le contrôle est restreint sur les faits et entier sur le droit. Les constatations de fait, y compris sur la crédibilité, sont confirmées si elles reposent sur des preuves substantielles (substantial evidence), ce qui signifie que la cour ne les infirme que si tout décideur raisonnable serait contraint de parvenir à la conclusion inverse. Les questions de droit sont réexaminées entièrement (de novo). Depuis l'arrêt de la Cour suprême *Loper Bright Enterprises v. Raimondo* de 2024, la cour ne s'en remet plus à la lecture que le BIA fait d'une loi au seul motif que cette loi est ambiguë.
 
 ## Les limites de la compétence de la cour
 

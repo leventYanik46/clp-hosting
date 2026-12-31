@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-10-04T14:47:05.665-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "De la visa E-2 a la green card: vías para inversionistas"
   description: >-
@@ -50,7 +51,7 @@ Algunos inversionistas E-2 califican por su propio historial para la categoría 
 
 ## Plazos y viajes mientras el caso de green card está pendiente
 
-Dos puntos prácticos toman por sorpresa a los inversionistas E-2. Primero, si presenta el Formulario I-485 para el ajuste de estatus (adjustment of status) en Estados Unidos, viajar al extranjero sin un permiso de viaje anticipado (advance parole) por lo general se considera un abandono de la solicitud. Los titulares de H-1B y L-1 tienen una excepción especial que les permite viajar con sus visas mientras un I-485 está pendiente; los titulares de E-2 no están cubiertos por ella. Obtenga el documento de advance parole antes de viajar.
+Dos puntos prácticos toman por sorpresa a los inversionistas E-2. Primero, si presenta el Formulario I-485 para el ajuste de estatus (adjustment of status) en Estados Unidos, viajar al extranjero sin un permiso de viaje anticipado (advance parole) por lo general se considera un abandono de la solicitud. Los titulares de H-1B y L-1 tienen una excepción especial que les permite viajar con sus visas mientras un I-485 está pendiente; los titulares de E-2 no están cubiertos por ella. Obtenga el documento de advance parole antes de viajar. Si alguna vez permaneció más de 180 días sin estatus legal, hable primero con un abogado, porque ese documento [no lo protege de las prohibiciones de tres y diez años](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Además, la aprobación del I-485 es discrecional, y un [memorando de USCIS de mayo de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) espera que la mayoría de las personas con estatus temporal obtengan la visa de inmigrante en el extranjero (en diciembre de 2026 sigue pendiente una demanda contra el memorando), así que considere también terminar el caso en un consulado.
 
 Segundo, mantenga el negocio E-2 en condiciones de calificar todo el tiempo. Su estatus E-2 es su respaldo si el caso de inmigrante se retrasa o se niega, y el negocio debe seguir cumpliendo los requisitos de la E-2 en cada renovación. Para una comparación más amplia de las vías temporales y permanentes para inversionistas, nuestra página de [visas de inversionista y de tratado](/es/practice-area/key-services/investor-and-treaty-visas) es un buen punto de partida.
 

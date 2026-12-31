@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-10-03T14:48:32.812-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Entrevista de asilo: como se preparar e o que é perguntado"
   description: >-
@@ -24,15 +25,15 @@ A entrevista de asilo é a única ocasião em que um oficial do USCIS ouve o seu
 
 ## Antes da entrevista de asilo
 
-No momento em que este texto foi escrito, o USCIS agenda as entrevistas começando pelos pedidos mais recentes e seguindo para os mais antigos, então um requerente recente pode ser chamado em poucos meses enquanto casos mais antigos aguardam. A notificação informa a data e o escritório de asilo. Requerentes de Washington, DC, e do norte da Virgínia são entrevistados no escritório de Arlington; requerentes de Nova York são designados conforme o endereço.
+Em geral, o USCIS agenda as entrevistas começando pelos pedidos mais recentes e seguindo para os mais antigos, então um requerente recente pode ser chamado enquanto casos mais antigos aguardam. A entrevista, porém, já não é certa: desde 28 de julho de 2026, [uma norma atualmente contestada na Justiça](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permite que o USCIS encaminhe alguns casos ao tribunal de imigração sem entrevistar o requerente, por exemplo quando o pedido foi feito fora do prazo, por isso as suas provas devem ir junto com o formulário. A notificação informa a data e o escritório de asilo. Requerentes da região de Washington, DC, incluindo o norte da Virgínia, são entrevistados no escritório de Arlington; requerentes de Nova York são designados conforme o endereço.
 
-Só peça a remarcação por um motivo real. A remarcação pedida pelo requerente interrompe o relógio de 180 dias do asilo (asylum clock), que controla a autorização de trabalho, e um segundo pedido é examinado com rigor. Se precisar remarcar, faça isso por escrito antes da data.
+Desde 21 de agosto de 2026, o USCIS só remarca uma entrevista de asilo por [circunstâncias excepcionais que você comprove](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/preparing-for-your-affirmative-asylum-interview), como uma doença grave. Ligue para a Central de Atendimento do USCIS antes da data ou, se você faltou à entrevista, no máximo 10 dias corridos depois, e tenha a prova em mãos. Faltar à entrevista pode levar ao arquivamento do pedido ou ao encaminhamento ao tribunal de imigração, e qualquer atraso que você causar interrompe o relógio de 180 dias do asilo (asylum clock), que controla a autorização de trabalho.
 
-Use as semanas anteriores à entrevista para atualizar o processo. Provas novas devem ser enviadas com antecedência, da forma indicada na notificação, e não entregues por cima da mesa. Revise o I-589 linha por linha e prepare uma lista escrita de correções: um novo endereço, um novo emprego, um filho nascido depois do protocolo, uma data que você agora percebe que estava errada. Os oficiais esperam correções e as respeitam; o que não respeitam é o requerente que confirma uma resposta que o próprio processo contradiz.
+Use as semanas anteriores à entrevista para atualizar o processo. Todas as provas precisam chegar ao escritório de asilo pelo menos 14 dias corridos antes da entrevista; o que chegar depois pode ficar fora do processo, ou adiar a entrevista e atrasar a sua autorização de trabalho. Revise o I-589 linha por linha e prepare uma lista escrita de correções: um novo endereço, um novo emprego, um filho nascido depois do protocolo, uma data que você agora percebe que estava errada. Os oficiais esperam correções e as respeitam; o que não respeitam é o requerente que confirma uma resposta que o próprio processo contradiz.
 
 ## Quem vai com você
 
-Você precisa levar o seu próprio intérprete se não for fluente em inglês. No momento em que este texto foi escrito, o regulamento exige um intérprete com pelo menos 18 anos, fluente em inglês e no seu idioma, que não seja o seu advogado, nem testemunha no seu caso, nem representante do governo do seu país de origem. O USCIS pode colocar um intérprete contratado por ele ao telefone para monitorar a interpretação, e interromperá a entrevista se o monitor relatar problemas. Escolha um intérprete capacitado, e não um parente que vá suavizar o que você diz.
+Você precisa levar o seu próprio intérprete se não for fluente em inglês; desde 13 de setembro de 2023, [o USCIS só fornece intérpretes de língua de sinais](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). O seu intérprete precisa ter pelo menos 18 anos e ser fluente em inglês e no seu idioma, e não pode ser o seu advogado, testemunha no seu caso, representante do governo do seu país de origem nem alguém com um pedido de asilo pendente que ainda não tenha sido entrevistado. Se você comparecer sem intérprete, o USCIS cancela a entrevista, atribui o atraso a você e pode tratar o caso como se você não tivesse comparecido. Um intérprete contratado pelo USCIS pode ouvir por telefone e intervir para corrigir erros. Escolha um intérprete capacitado, e não um parente que vá suavizar o que você diz.
 
 Seu advogado pode comparecer, sentar-se ao seu lado e fazer uma declaração no final, mas não pode responder às perguntas por você. O cônjuge ou o filho incluído no seu pedido precisa comparecer, porque também é requerente e pode ser entrevistado separadamente. Testemunhas podem comparecer, se isso for combinado com antecedência.
 
@@ -52,14 +53,14 @@ Preparar-se significa fazer uma simulação completa da entrevista com o seu adv
 
 - A notificação da entrevista e um documento oficial com foto, além do seu passaporte e de todos os documentos de viagem, inclusive os vencidos.
 - Os originais de todos os documentos que você apresentou com o I-589, com as traduções juramentadas, para que o oficial possa compará-los com as cópias.
-- Qualquer prova nova, em duas vias, se não tiver sido possível enviá-la antes.
+- Cópias das provas que você enviou ao escritório de asilo antes do prazo de 14 dias.
 - Seu intérprete e o documento de identidade dele.
 - Os passaportes, as certidões de nascimento e a certidão de casamento de qualquer cônjuge ou filho incluído no pedido.
 - Sua lista escrita de correções ao I-589.
 
 ## Depois da entrevista
 
-As decisões costumam ser enviadas pelo correio, e não entregues na hora. Os três resultados possíveis, a concessão, o encaminhamento ao tribunal de imigração ou uma notificação de intenção de negar (notice of intent to deny) para requerentes que ainda têm status legal, são explicados em nosso artigo sobre [o que acontece depois da entrevista de asilo](/pt/o-que-acontece-depois-da-entrevista-de-asilo). Se o caso for encaminhado, o I-589 continua perante um juiz de imigração, e o depoimento que você deu na entrevista passa a integrar o conjunto de registros com o qual o juiz compara o seu relato, mais um motivo para acertar da primeira vez. Nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) cuida dos casos encaminhados, e as opções mais amplas estão descritas na nossa página de [asilo e proteção humanitária](/pt/practice-area/key-services/asylum-and-humanitarian-protection).
+A decisão não é entregue na hora. Na maioria dos casos, você volta ao escritório de asilo para retirá-la; em outros, por exemplo quando você tem um status imigratório válido, ela chega pelo correio. Os três resultados possíveis, a concessão, o encaminhamento ao tribunal de imigração ou uma notificação de intenção de negar (notice of intent to deny) para requerentes que ainda têm status legal, são explicados em nosso artigo sobre [o que acontece depois da entrevista de asilo](/pt/o-que-acontece-depois-da-entrevista-de-asilo). Se o caso for encaminhado, o I-589 continua perante um juiz de imigração, e o depoimento que você deu na entrevista passa a integrar o conjunto de registros com o qual o juiz compara o seu relato, mais um motivo para acertar da primeira vez. Nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) cuida dos casos encaminhados, e as opções mais amplas estão descritas na nossa página de [asilo e proteção humanitária](/pt/practice-area/key-services/asylum-and-humanitarian-protection).
 
 Se a sua notificação de entrevista já chegou, uma consulta com a Capitol Law Partners pode transformar as semanas que faltam em uma simulação de entrevista e um processo corrigido. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

@@ -12,6 +12,7 @@ tags:
   - Waivers
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-17T13:58:11.809-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Kaçak Giriş Yapan Ebeveyn İçin Green Card: Seçenekler"
   description: >-
@@ -25,13 +26,13 @@ Bazen alabilir, ancak çoğu ailenin beklediği şekilde değil. Sınırı denet
 
 ## Kaçak giriş yapan bir ebeveyn neden statü düzeltmesi yapamaz
 
-Statü düzeltmesi, başvuru sahibinin denetlenerek kabul edilmiş veya şartlı giriş izniyle (parole) alınmış olmasını gerektirir. Yakın akrabalar vize süresi aşımı ve izinsiz çalışma engellerinden muaftır; turist vizesiyle gelip ülkede kalan bir ebeveynin statü düzeltmesi yapabilmesinin nedeni budur ve bunu [anne baba için statü düzeltmesi](/tr/anne-baba-icin-statu-duzenlemesi) yazımızda açıklıyoruz. Ancak kabul şartından muaf değildirler. Hiç denetimden geçmemiş bir ebeveynin bir kabulü yoktur ve I-485 yalnızca bu nedenle reddedilir.
+Statü düzeltmesi, başvuru sahibinin denetlenerek kabul edilmiş veya şartlı giriş izniyle (parole) alınmış olmasını gerektirir. Yakın akrabalar vize süresi aşımı ve izinsiz çalışma engellerinden muaftır; turist vizesiyle gelip ülkede kalan bir ebeveynin statü düzeltmesi başvurusu yapabilmesinin nedeni budur ve bunu [anne baba için statü düzeltmesi](/tr/anne-baba-icin-statu-duzenlemesi) yazımızda açıklıyoruz. Ancak kabul şartından muaf değildirler. Hiç denetimden geçmemiş bir ebeveynin bir kabulü yoktur ve I-485 yalnızca bu nedenle reddedilir.
 
 Geriye konsolosluk süreci kalır. Dilekçe yalnızca akrabalığı sınadığından Form I-130 olağan şekilde sunulur ve onaylanır. Sorun bir sonraki adımda ortaya çıkar. 180 günden fazla yasa dışı bulunmanın ardından Amerika Birleşik Devletleri'nden ayrılan bir kişinin ülkeye dönüşü üç yıl, bir yıl veya daha uzun süreden sonra ayrılan birinin dönüşü ise on yıl boyunca yasaklanır. Bu durumdaki ebeveynlerin neredeyse tamamı, mülakat için ülkeden ayrıldıkları anda on yıllık yasakla karşılaşır. [Anne-baba için green card](/tr/practice-area/key-services/green-card-for-parents) alanındaki ekibimiz, bu dosyalarda aile onaydan sonra ne olacağını anlamadan I-130'u sunmaz.
 
 ## Ebeveynler açısından I-601A sorunu
 
-Form I-601A, başvuru sahibi ülkeden ayrılmadan önce USCIS'ten yasa dışı bulunma yasağının affedilmesini ister; böylece aile sonucu önceden öğrenir. Genel işleyiş [I-601A geçici af nasıl işler](/tr/i-601a-gecici-af-basvurusu-nedir) yazımızda yer alır. Af, başvuru sahibinin ABD vatandaşı veya yasal daimi oturum sahibi eşinin ya da ebeveyninin aşırı mağduriyetini (extreme hardship) gerektirir. ABD vatandaşı bir oğul veya kız, yaşayacağı mağduriyet ne kadar ağır olursa olsun, nitelikli akraba sayılmaz.
+Form I-601A, başvuru sahibi ülkeden ayrılmadan önce USCIS'ten yasa dışı bulunma yasağının affedilmesini ister; böylece aile önceden geçici bir yanıt almış olur. Genel işleyiş [I-601A geçici af nasıl işler](/tr/i-601a-gecici-af-basvurusu-nedir) yazımızda yer alır. Af, başvuru sahibinin ABD vatandaşı veya yasal daimi oturum sahibi eşinin ya da ebeveyninin aşırı mağduriyetini (extreme hardship) gerektirir. ABD vatandaşı bir oğul veya kız, yaşayacağı mağduriyet ne kadar ağır olursa olsun, nitelikli akraba sayılmaz.
 
 Uygulamada bu, affın ancak ebeveyninizin ABD vatandaşlığına veya green card'a sahip bir eşi ya da ebeveyni olduğunda mümkün olduğu anlamına gelir. En yaygın hâli şudur: diğer ebeveyniniz vatandaş veya daimi oturum sahibidir ve o eşin yaşayacağı mağduriyet affı destekler. Ebeveyniniz dul, boşanmış ya da statüsü olmayan biriyle evliyse ve büyükanne ile büyükbabanızın statüsü yoksa, ne nitelikli akraba ne de I-601A vardır. Dilekçe yine onaylanabilir, ancak konsolosluk mülakatı yurt dışında geçecek on yıl anlamına gelir.
 

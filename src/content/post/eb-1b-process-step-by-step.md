@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/idea-magnifying-glass.jpg
 publishDate: 2026-09-09T08:02:21.858-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1B Process Step by Step: Offer, I-140, I-485"
   description: >-
@@ -27,7 +28,7 @@ An EB-1B case has two clients, the institution and the researcher, and the proce
 
 Everything depends on a qualifying permanent position. Before the researcher gathers a single exhibit, the department and the researcher should confirm that the offer is tenured, tenure-track or of indefinite duration with an expectation of continued employment, and that the offer letter says so. Our post on [what counts as a permanent job offer for EB-1B](/eb-1b-permanent-job-offer) covers the position types. At the same stage, the institution decides who will sign the I-140, who will pay, whether premium processing will be requested, and whether its general counsel or an outside firm will prepare the petition. Many universities have a sponsorship policy; read it early.
 
-The researcher, in parallel, should confirm the three years of post-degree teaching or research experience and gather employment verification letters for each position.
+The researcher, in parallel, should confirm the three years of teaching or research experience (years before the degree count only in limited cases) and gather employment verification letters for each position.
 
 ## Step 2: the case assessment
 
@@ -43,13 +44,13 @@ The brief ties the exhibits to the two-step analysis: the criteria first, then t
 
 The institution signs Form I-140 as petitioner, with the researcher as beneficiary, and the petition is filed with the current USCIS filing fee. Premium processing is available for EB-1B petitions; it commits USCIS to act within a short fixed window by approving, denying or issuing a Request for Evidence, and it is often worth requesting when the researcher's status or an H-1B extension depends on the outcome. The receipt date becomes the researcher's priority date.
 
-If the first preference is current for the researcher's country of birth under the Visa Bulletin and the researcher is in the United States in lawful status, Form I-485 can be filed concurrently, together with Form I-765 for employment authorization and Form I-131 for advance parole. Our post on [how the Visa Bulletin works for EB-1](/visa-bulletin-eb-1-first-preference) explains how to check.
+If the first preference is current for the researcher's country of birth under the Visa Bulletin and the researcher is in the United States in lawful status, Form I-485 can be filed concurrently, together with the medical exam on Form I-693, Form I-765 for employment authorization and Form I-131 for advance parole. Our post on [how the Visa Bulletin works for EB-1](/visa-bulletin-eb-1-first-preference) explains how to check.
 
 ## Step 5: the RFE, approval and the green card stage
 
-An RFE in an EB-1B case most often questions the permanence of the position, the private employer's research department, the three years of experience, or the final merits. The response deadline is stated in the notice and cannot be extended. The institution may need to supply a supplemental letter about the position; the researcher may need updated citation data or additional independent letters. Answer every point in the order raised, with documents.
+An RFE in an EB-1B case most often questions the permanence of the position, the private employer's research department, the three years of experience, or the final merits. The response deadline is stated in the notice and cannot be extended. An RFE is not guaranteed either: since August 5, 2026 USCIS [may deny without sending one](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) when required evidence is missing. The institution may need to supply a supplemental letter about the position; the researcher may need updated citation data or additional independent letters. Answer every point in the order raised, with documents.
 
-After approval, the path depends on where the researcher is and whether a visa number is available. Inside the United States with a current priority date, the I-485 proceeds through biometrics, the medical examination and possibly an interview to approval. Abroad, the approved petition goes to the National Visa Center, the researcher files Form DS-260 and attends a consular interview, and the green card is produced after admission. Our post on [what happens after an EB-1 I-140 is approved](/after-eb-1-i-140-approved) covers this stage in detail, including job changes: once the I-140 has been approved for 180 days a withdrawal does not automatically revoke it, and once the I-485 has been pending 180 days the researcher may port to a same or similar position with a new employer. The spouse and unmarried children under 21 file as derivatives at the same stage.
+After approval, the path depends on where the researcher is and whether a visa number is available. Inside the United States with a current priority date, the I-485, filed with the medical exam on Form I-693, proceeds through biometrics and possibly an interview to a decision. Approval is discretionary even with an approved I-140, so past overstays or unauthorized work matter (see the [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf), which is being challenged in court as of December 2026). Abroad, the approved petition goes to the National Visa Center, the researcher files Form DS-260 and attends a consular interview, and the green card is produced after admission. Our post on [what happens after an EB-1 I-140 is approved](/after-eb-1-i-140-approved) covers this stage in detail, including job changes: once the I-140 has been approved for 180 days a withdrawal does not automatically revoke it, and once the I-485 has been pending 180 days the researcher may port to a same or similar position with a new employer. The spouse and unmarried children under 21 file as derivatives at the same stage.
 
 ## What each party owes at each step
 

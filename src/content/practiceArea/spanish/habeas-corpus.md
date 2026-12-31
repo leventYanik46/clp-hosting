@@ -52,7 +52,7 @@ post:
     <h2>Quién califica: las leyes de detención</h2>
     <p>Cuatro disposiciones rigen la detención migratoria, y el argumento depende de cuál de ellas invoque ICE.</p>
     <ul>
-      <li><strong>La sección 236(a) de la INA</strong> cubre a la mayoría de las personas arrestadas dentro de Estados Unidos. Un juez de inmigración puede fijar una fianza, y el detenido tiene la carga, según <em>Matter of Guerra</em>, de demostrar que no es un peligro ni existe riesgo de fuga.</li>
+      <li><strong>La sección 236(a) de la INA</strong> cubre a las personas que fueron admitidas y arrestadas después dentro de Estados Unidos y, en la mayoría de los circuitos federales, a quienes entraron sin inspección y fueron arrestados cuando ya vivían en el país. Un juez de inmigración puede fijar una fianza, y el detenido tiene la carga, según <em>Matter of Guerra</em>, de demostrar que no es un peligro ni existe riesgo de fuga.</li>
       <li><strong>La sección 236(c) de la INA</strong> exige la detención sin fianza de personas deportables por ciertas causales penales y de seguridad. El único control de la agencia es una audiencia <em>Matter of Joseph</em> sobre si la persona realmente pertenece a esa categoría.</li>
       <li><strong>La sección 235(b) de la INA</strong> cubre a los extranjeros que llegan y a otros solicitantes de admisión, que permanecen detenidos durante su proceso y solo pueden salir mediante un parole de ICE, no con una fianza fijada por un juez de inmigración.</li>
       <li><strong>La sección 241(a) de la INA</strong> rige la detención después de una orden final; es obligatoria durante el período de deportación de 90 días y está permitida más allá de ese plazo para ciertas categorías.</li>
@@ -63,9 +63,10 @@ post:
     <p><em>Zadvydas v. Davis</em> (2001) interpretó la sección 241(a)(6) en el sentido de que permite la detención posterior a la orden solo mientras sea razonablemente necesaria para ejecutar la deportación, y se presume razonable un plazo de seis meses. Después de ese plazo, un detenido que demuestre una buena razón para creer que no existe una probabilidad significativa de deportación en un futuro razonablemente previsible debe ser liberado, salvo que el gobierno refute esa demostración.</p>
     <p><em>Jennings v. Rodriguez</em> (2018) resolvió que las secciones 235(b), 236(a) y 236(c) no exigen por sí mismas audiencias de fianza periódicas durante una detención prolongada, y dejó abierta la pregunta de si la Constitución sí las exige. Los reclamos por detención prolongada ahora se tramitan como impugnaciones individuales de debido proceso, y los tribunales a menudo ordenan una audiencia en la que el gobierno debe justificar la custodia continuada. <em>Johnson v. Arteaga-Martinez</em> (2022) llegó al mismo resultado para la sección 241(a)(6), dejando de nuevo abierta la cuestión constitucional.</p>
 
-    <h2>La disputa de 2025 sobre la fianza para quienes entraron sin inspección</h2>
+    <h2>La disputa sobre la fianza para quienes entraron sin inspección</h2>
     <p>Durante décadas, las personas que entraron sin inspección y luego fueron arrestadas dentro de Estados Unidos podían pedir una fianza a un juez de inmigración bajo la sección 236(a). En 2025 el gobierno cambió de postura y sostuvo que toda persona que entró sin inspección es un solicitante de admisión detenido bajo la sección 235(b)(2)(A) y no puede obtener una fianza de un juez de inmigración. La Junta de Apelaciones de Inmigración (BIA) adoptó esa interpretación en <em>Matter of Yajure Hurtado</em> en septiembre de 2025, y los jueces de inmigración comenzaron a negar las audiencias de fianza.</p>
-    <p>Los tribunales federales de distrito están profundamente divididos. Muchos han rechazado la interpretación del gobierno y ordenado audiencias de fianza; otros han dado deferencia a la Junta. Siguió una ola de peticiones de habeas, y el derecho cambia semana a semana. Damos seguimiento a las decisiones en cada distrito donde están detenidos nuestros clientes, confirmamos el derecho vigente en cada consulta y, cuando los precedentes de la Junta impiden obtener alivio ante el juez de inmigración, acudimos directamente al tribunal federal.</p>
+    <p>Que usted tenga una audiencia de fianza depende ahora del estado donde esté detenido. Los tribunales federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) siguen la interpretación del gobierno. Los de todos los demás estados, incluidos los de Nueva York (Segundo Circuito) y de Virginia y Maryland (Cuarto Circuito), la rechazan y exigen una audiencia de fianza para las personas arrestadas cuando ya vivían en el país. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027</a>, y su decisión puede cambiar la regla en todo el país.</p>
+    <p>Llame a un abogado de inmediato, antes de que ICE traslade a la persona a otro estado. Confirmamos el derecho vigente en cada consulta y, cuando un juez niega la audiencia, acudimos directamente al tribunal federal.</p>
 
     <h2>Dónde presentar: competencia territorial y custodio inmediato</h2>
     <p>Según <em>Rumsfeld v. Padilla</em> (2004), una petición de habeas se presenta, por lo general, en el distrito donde la persona está físicamente detenida y nombra al custodio inmediato, normalmente el director del centro de detención, junto con el director de la oficina local de ICE y el Secretario de Seguridad Nacional. Nuestros clientes suelen estar detenidos dentro del Distrito Este de Virginia, el Distrito de Maryland y los Distritos Sur y Oeste de Nueva York. Como ICE traslada a los detenidos con frecuencia, presentamos la petición con rapidez y pedimos al tribunal que prohíba el traslado.</p>
@@ -73,7 +74,7 @@ post:
     <h2>Qué puede ordenar un tribunal federal</h2>
     <ul>
       <li><strong>La liberación</strong>, inmediata o con condiciones, cuando la detención no tiene base legal o la deportación no es razonablemente previsible.</li>
-      <li><strong>Una audiencia de fianza</strong> ante un juez de inmigración dentro de un número determinado de días, a menudo con la carga sobre el gobierno de probar el peligro o el riesgo de fuga.</li>
+      <li><strong>Una audiencia de fianza</strong> ante un juez de inmigración dentro de un número determinado de días, en algunos tribunales con la carga sobre el gobierno de probar el peligro o el riesgo de fuga.</li>
       <li><strong>Una orden que prohíba el traslado</strong> fuera del distrito, o la deportación, mientras el tribunal decide.</li>
       <li><strong>Condiciones</strong>, como la liberación bajo palabra o un plazo para que ICE decida sobre un parole.</li>
     </ul>
@@ -109,12 +110,13 @@ post:
 faq:
   - question: ¿Qué es una petición de habeas corpus en la detención migratoria?
     answer: >-
-      Una petición de habeas es una demanda presentada ante un tribunal federal
-      de distrito bajo el 28 U.S.C. 2241 que pide a un juez decidir si su
-      detención es legal. No decide su caso migratorio. Puede dar lugar a su
-      liberación, a una orden para que un juez de inmigración celebre una
-      audiencia de fianza, a menudo con la carga sobre el gobierno, o a una
-      orden que prohíba a ICE trasladarlo mientras el tribunal decide.
+      Una petición de habeas es una demanda presentada ante un tribunal
+      federal de distrito bajo el 28 U.S.C. 2241 que pide a un juez decidir si
+      su detención es legal. No decide su caso migratorio. Puede dar lugar a
+      su liberación, a una orden para que un juez de inmigración celebre una
+      audiencia de fianza, en algunos tribunales con la carga sobre el
+      gobierno, o a una orden que prohíba a ICE trasladarlo mientras el
+      tribunal decide.
   - question: ¿Quién puede presentar una petición de habeas?
     answer: >-
       Cualquier persona bajo custodia de ICE cuya detención pueda ser ilegal:
@@ -144,14 +146,21 @@ faq:
       petición, argumentamos que el tribunal original conserva la jurisdicción.
   - question: Entré sin inspección y el juez se negó a escuchar mi solicitud de fianza. ¿Puedo presentar un habeas?
     answer: >-
-      Sí, y en 2025 este es el reclamo de habeas más común. El gobierno y la
-      Junta de Apelaciones de Inmigración sostienen ahora que las personas que
-      entraron sin inspección están detenidas bajo la sección 235(b) de la INA y
-      no pueden recibir una fianza de un juez de inmigración. Muchos tribunales
-      federales han rechazado esa interpretación y ordenado audiencias de
-      fianza, mientras que otros han coincidido con el gobierno. El resultado
-      depende de su distrito, y revisamos las decisiones más recientes antes de
-      presentar la petición.
+      Sí. El gobierno y la Junta de Apelaciones de Inmigración sostienen que
+      las personas que entraron sin inspección están detenidas bajo la sección
+      235(b) de la INA y no pueden recibir una fianza de un juez de
+      inmigración. Los tribunales federales de apelaciones de Texas, Luisiana
+      y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri,
+      Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) están de
+      acuerdo, lo que hace mucho más difícil una petición así en esos estados.
+      Los de todos los demás estados, incluidos Nueva York, Virginia y
+      Maryland, exigen una audiencia de fianza para las personas arrestadas
+      cuando ya vivían en el país (salvo quienes están en detención
+      obligatoria por ciertos arrestos o condenas penales), y un juez federal
+      puede ordenarla. La Corte Suprema escuchará los argumentos sobre esta
+      cuestión el 22 de febrero de 2027. No espere esa decisión: llame a un
+      abogado de inmediato, porque la petición se presenta donde está detenida
+      la persona y un traslado puede cambiar la respuesta.
   - question: ¿Cuál es la diferencia entre habeas corpus y mandamus?
     answer: >-
       El mandamus pide a un tribunal que ordene a una agencia cumplir un deber,
@@ -165,11 +174,13 @@ faq:
     answer: >-
       Una vez que una orden de deportación es final, ICE tiene un período de
       deportación de 90 días durante el cual la detención es obligatoria. En
-      Zadvydas v. Davis, la Corte Suprema resolvió que la detención más allá de
-      ese período se presume razonable durante seis meses. Después de seis
-      meses, si usted demuestra una buena razón para creer que la deportación no
-      es probable en un futuro razonablemente previsible, por ejemplo porque su
-      país no emite documentos de viaje, el gobierno debe refutarlo o liberarlo.
+      Zadvydas v. Davis, la Corte Suprema resolvió que seis meses de detención
+      se presumen razonables. Se cuentan desde el inicio del período de
+      deportación, así que los 90 días están incluidos. Después de seis meses,
+      si usted demuestra una buena razón para creer que la deportación no es
+      probable en un futuro razonablemente previsible, por ejemplo porque su
+      país no emite documentos de viaje, el gobierno debe refutarlo o
+      liberarlo.
   - question: ¿Una petición de habeas detendrá mi deportación?
     answer: >-
       No por sí sola. El habeas impugna la detención, y la ley federal limita

@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-28T08:46:20.568-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petition for Review Immigration: Federal Court Appeals"
   description: >-
@@ -24,7 +25,7 @@ A petition for review is the only way to get a federal court to examine a remova
 
 ## Where and when to file a petition for review
 
-Under INA 242, a petition for review is filed in the U.S. court of appeals for the circuit in which the immigration judge completed the proceedings, not where you live now or where you are detained. Cases heard by the Arlington or Sterling, Virginia courts go to the Fourth Circuit, and New York cases go to the Second Circuit. The 30-day deadline is strict and is not extended because you filed a motion to reopen or reconsider with the Board. If you file such a motion, you need a separate petition for review of the Board's ruling on it, with its own 30-day clock.
+Under INA 242, a petition for review is filed in the U.S. court of appeals for the circuit in which the immigration judge completed the proceedings, not where you live now or where you are detained. Cases heard by the Annandale or Sterling, Virginia courts go to the Fourth Circuit, and New York cases go to the Second Circuit. The [30-day deadline](https://www.law.cornell.edu/uscode/text/8/1252) is strict, you should not count on extending it, and it does not move because you filed a motion to reopen or reconsider with the Board. If you file such a motion, you need a separate petition for review of the Board's ruling on it, with its own 30-day clock. One trap: if you already had a removal order and your case was only about withholding of removal or the Convention Against Torture, the 30 days run from the removal order, not from the Board's decision (*Riley v. Bondi*, 2025).
 
 The federal district courts have no role. Congress channeled all review of removal orders into the courts of appeals, so a habeas petition or an APA suit cannot be used to attack the removal order itself, although our [habeas corpus practice](/practice-area/key-services/habeas-corpus) can still challenge your detention in district court while the petition for review proceeds.
 
@@ -40,7 +41,7 @@ Some circuits have standing arrangements under which the government agrees not t
 
 The court reviews the administrative record, meaning the transcript, exhibits and decisions from the immigration court and the Board. It does not take testimony or accept new evidence. It reviews only the issues you raised before the Board, because the statute requires exhaustion of administrative remedies. The Supreme Court held in *Santos-Zacaria v. Garland* that this exhaustion requirement is not jurisdictional and does not require you to seek reconsideration from the Board, but issues never presented to the Board are still generally lost.
 
-Standards of review are deferential on facts and independent on law. Factual findings, including credibility, are upheld if supported by substantial evidence, which means the court will reverse only if any reasonable adjudicator would be compelled to reach the opposite conclusion. Legal questions are reviewed de novo, with some deference to the Board's reasonable interpretation of ambiguous statutory terms in published decisions.
+Standards of review are deferential on facts and independent on law. Factual findings, including credibility, are upheld if supported by substantial evidence, which means the court will reverse only if any reasonable adjudicator would be compelled to reach the opposite conclusion. Legal questions are reviewed de novo. Since the Supreme Court's 2024 decision in *Loper Bright Enterprises v. Raimondo*, the court no longer defers to the Board's reading of a statute just because the statute is ambiguous.
 
 ## Limits on the court's jurisdiction
 

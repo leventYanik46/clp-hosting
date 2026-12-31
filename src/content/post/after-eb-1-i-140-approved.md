@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/globe-in-sunlight.jpg
 publishDate: 2026-09-28T10:58:31.367-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "After EB-1 I-140 Approval: Next Steps to the Green Card"
   description: >-
@@ -35,9 +36,9 @@ If your date is not current, you wait, and the waiting itself is the main variab
 
 ## Inside the United States: Form I-485
 
-If you are in lawful status in the United States and a visa number is available, you file Form I-485 to adjust status. Many EB-1 applicants file the I-485 concurrently with the I-140; if you did not, you file it now. Alongside it you may file Form I-765 for an employment authorization document and Form I-131 for advance parole, which together allow you to work and travel while the application is pending. You will attend a biometrics appointment, complete the medical examination on Form I-693 with a designated civil surgeon, and in some cases attend an interview. Our step-by-step post on [completing Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) covers the form itself.
+If you are in lawful status in the United States and a visa number is available, you file Form I-485 to adjust status. Many EB-1 applicants file the I-485 concurrently with the I-140; if you did not, you file it now. The medical examination on Form I-693, completed by a designated civil surgeon, goes in with it. You may also file Form I-765 for an employment authorization document and Form I-131 for advance parole, which together, once approved, allow you to work and travel while the application is pending. If you have ever stayed more than 180 days without lawful status, speak with a lawyer before any trip: advance parole [does not protect you from the three- and ten-year bars](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). You will attend a biometrics appointment and in some cases an interview. Approval is discretionary even with an approved I-140; a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) calls adjustment extraordinary relief (a lawsuit against the memo is pending as of December 2026). Our step-by-step post on [completing Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) covers the form itself.
 
-Two cautions. If you hold H-1B or L-1 status, continuing to work on that status rather than on the EAD keeps a fallback if the I-485 is denied, and a valid H or L visa lets you travel without relying on advance parole. If you hold O-1 status, the same logic applies, but leaving on advance parole returns you as a parolee rather than in O-1 status, so plan trips carefully. See our [H-1B visa](/practice-area/key-services/h-1b-visa) page for the dual intent rules that make this easier for H-1B holders.
+Two cautions. If you hold H-1B or L-1 status, continuing to work on that status rather than on the EAD keeps a fallback if the I-485 is denied, and a valid H or L visa lets you travel without relying on advance parole. If you hold O-1 status, the same logic applies to work but not to travel: an O-1 visa does not replace advance parole, so leaving without it usually abandons the I-485, and returning on it makes you a parolee rather than an O-1 holder. See our [H-1B visa](/practice-area/key-services/h-1b-visa) page for the dual intent rules that make this easier for H-1B holders.
 
 ## Outside the United States: consular processing
 
@@ -49,7 +50,7 @@ The answer depends on who filed. An approved EB-1A is yours; you may change empl
 
 ## Family members
 
-Your spouse and unmarried children under 21 are derivative beneficiaries. They file their own I-485 applications with yours or afterward, or complete consular processing alongside you. A child who turns 21 while waiting may be protected by the Child Status Protection Act, which subtracts the time the I-140 was pending from the child's age once a visa number is available; the calculation is specific, so raise it early if a child is approaching 21.
+Your spouse and unmarried children under 21 are derivative beneficiaries. They file their own I-485 applications with yours or afterward, or complete consular processing alongside you. A child who turns 21 while waiting may be protected by the Child Status Protection Act, which subtracts the time the I-140 was pending from the child's age once a visa number is available under the Final Action Dates chart; the calculation is specific, so raise it early if a child is approaching 21.
 
 If your EB-1 I-140 has been approved and you want a plan for the I-485 or consular stage, Capitol Law Partners can map the timing and the travel and work rules for your status. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

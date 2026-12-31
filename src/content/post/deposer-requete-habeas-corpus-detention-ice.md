@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-22T10:35:12.810-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Requête en habeas corpus pour un détenu de l'ICE : étapes"
   description: >-
@@ -44,6 +45,8 @@ Si des documents manquent, notre pratique en [demandes FOIA en immigration](/fr/
 ## Étape 3 : déterminer si une audience de caution doit précéder la requête
 
 Le juge de l'habeas voudra savoir si la personne a tenté la voie administrative. Si la personne détenue peut obtenir une audience de caution en vertu de l'article 236(a) de l'INA et ne l'a pas demandée, la demander est généralement la première démarche : c'est plus rapide, et une caution accordée rend inutile le recours au tribunal fédéral. Si le juge de l'immigration s'est déjà déclaré incompétent, ou si la jurisprudence du BIA rend la demande vaine, la requête peut expliquer pourquoi l'épuisement des voies de recours devrait être écarté. Nous tranchons cette question dès la première consultation, et notre équipe en [détention et caution d'immigration](/fr/practice-area/key-services/immigration-detention-and-bond) mène l'audience lorsqu'elle est possible. Si le juge a déjà refusé, consultez notre article sur [ce qu'il faut faire lorsqu'un juge de l'immigration refuse une audience de caution](/fr/audience-caution-refusee-habeas-corpus).
+
+Pour une personne entrée sans inspection et qui n'est pas détenue au titre de l'article 236(c) de l'INA, c'est le lieu de détention qui est déterminant. Les cours d'appel fédérales compétentes pour le Texas, la Louisiane et le Mississippi (cinquième circuit) et pour l'Arkansas, l'Iowa, le Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du Sud (huitième circuit) considèrent qu'il n'y a pas d'audience de caution. Celles de tous les autres États, dont New York, la Virginie et le Maryland, en exigent une pour les personnes arrêtées alors qu'elles vivaient déjà aux États-Unis. [La Cour suprême examinera cette question à l'audience du 22 février 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Appelez un avocat sans attendre, avant que l'ICE ne transfère la personne dans un autre État.
 
 ## Étape 4 : rédiger et déposer la requête en habeas corpus
 

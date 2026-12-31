@@ -1,7 +1,7 @@
 ---
 title: "Detenção obrigatória pela INA 236(c): quem fica preso sem fiança"
 excerpt: >-
-  A INA 236(c) obriga o ICE a manter certas pessoas detidas sem fiança durante todo o processo de remoção. Quais condenações a acionam e as duas formas de contestá-la.
+  A INA 236(c) obriga o ICE a manter certas pessoas detidas sem fiança durante todo o processo de remoção. Quais prisões e condenações a acionam e as duas formas de contestá-la.
 category: Immigration Law
 lang: pt
 translationGroup: mandatory-detention-ina-236c
@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-12T15:55:21.373-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Detenção obrigatória 236(c): quem fica detido sem fiança"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     A detenção obrigatória da INA 236(c) impede a fiança para quem é removível por causas criminais listadas. Crimes que a acionam, audiência Joseph e habeas.
 ---
-A maioria das pessoas presas pelo ICE dentro dos Estados Unidos pode pedir a um juiz de imigração que fixe uma fiança. Um grupo menor não pode. A INA 236(c) exige que o governo mantenha detida, sem fiança, qualquer pessoa removível pelas causas criminais e de segurança listadas na seção, durante todo o processo de remoção. Isso pode significar muitos meses sob custódia sem nenhuma audiência sobre se a pessoa é perigosa ou se tende a fugir. Este texto explica o que aciona a detenção obrigatória pela INA 236(c), o que a ampliação de 2025 acrescentou e as duas formas de contestá-la.
+Muitas das pessoas presas pelo ICE dentro dos Estados Unidos podem pedir a um juiz de imigração que fixe uma fiança. Um grupo não pode fazer isso em nenhum estado. A INA 236(c) exige que o governo mantenha detida, sem fiança, qualquer pessoa removível pelas causas criminais e de segurança listadas na seção, durante todo o processo de remoção. Isso pode significar muitos meses sob custódia sem nenhuma audiência sobre se a pessoa é perigosa ou se tende a fugir. Este texto explica o que aciona a detenção obrigatória pela INA 236(c), o que a ampliação de 2025 acrescentou e as duas formas de contestá-la.
 
 ## O que a INA 236(c) exige
 
@@ -41,6 +42,8 @@ Cada uma dessas causas tem sua própria jurisprudência sobre quais crimes estad
 ## A ampliação da Lei Laken Riley
 
 Sancionada em janeiro de 2025, a Lei Laken Riley acrescentou uma nova categoria à INA 236(c). Ela se aplica a pessoas inadmissíveis por estarem no país sem admissão, por declaração falsa (misrepresentation) ou por não terem documentos de entrada válidos, e que tenham sido acusadas, presas ou condenadas por arrombamento, furto, subtração, furto em loja, agressão a agente da lei ou qualquer crime que resulte em morte ou lesão corporal grave, ou que admitam tê-lo cometido. O dispositivo chama atenção porque basta uma prisão ou uma acusação; não se exige condenação. Para quem entrou sem inspeção, uma única prisão por furto em loja, depois arquivada, pode agora significar detenção sem fiança durante todo o caso. O método categórico (categorical approach) que rege as causas mais antigas não se ajusta bem a essa nova categoria, e há litígios em andamento sobre o seu alcance no momento em que este texto foi escrito.
+
+Quem entrou sem inspeção também pode ter a fiança recusada sem nenhum antecedente criminal, porque o governo detém todas essas pessoas com base em outra seção, a INA 235(b). Os tribunais federais de apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito) aceitam isso. Os de todos os outros estados, inclusive Nova York, Virgínia e Maryland, exigem uma audiência de fiança para quem foi preso quando já vivia no país. [A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). O decisivo é o estado em que a pessoa está detida, então procure um advogado imediatamente, antes de uma transferência.
 
 ## A audiência Joseph: argumentar que a seção não se aplica
 

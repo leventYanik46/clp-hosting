@@ -12,6 +12,7 @@ tags:
   - Waivers
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-17T13:58:11.809-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card para padres que entraron sin inspección"
   description: >-
@@ -25,13 +26,13 @@ A veces, pero no de la manera en que la mayoría de las familias espera. Un padr
 
 ## Por qué un padre que entró sin inspección no puede hacer el ajuste
 
-El ajuste de estatus exige que el solicitante haya sido inspeccionado y admitido o haya recibido un parole. Los familiares inmediatos están eximidos de los impedimentos por estadía excedida y por trabajo no autorizado, y por eso un padre que vino con una visa de turista y se quedó puede hacer el ajuste, como se explica en [ajuste de estatus para padres](/es/ajuste-de-estatus-para-padres-en-estados-unidos). No están eximidos del requisito de admisión. Un padre que nunca fue inspeccionado no tiene una admisión, y el I-485 se niega solo por esa razón.
+El ajuste de estatus exige que el solicitante haya sido inspeccionado y admitido o haya recibido un parole. Los familiares inmediatos están eximidos de los impedimentos por estadía excedida y por trabajo no autorizado, y por eso un padre que vino con una visa de turista y se quedó puede solicitar el ajuste, como se explica en [ajuste de estatus para padres](/es/ajuste-de-estatus-para-padres-en-estados-unidos). No están eximidos del requisito de admisión. Un padre que nunca fue inspeccionado no tiene una admisión, y el I-485 se niega solo por esa razón.
 
 Eso deja el proceso consular. El Formulario I-130 se presenta y se aprueba de la forma normal, ya que la petición evalúa solo la relación. El problema aparece en el paso siguiente. Una persona que sale de Estados Unidos después de más de 180 días de presencia ilegal tiene prohibido regresar durante tres años; después de un año o más, durante diez. Casi todos los padres en esta situación enfrentan la prohibición de diez años en el momento en que salen para la entrevista. Nuestra práctica de [green card para padres](/es/practice-area/key-services/green-card-for-parents) no presenta el I-130 en estos casos hasta que la familia entiende qué ocurre después de la aprobación.
 
 ## El problema del I-601A para los padres
 
-El Formulario I-601A pide a USCIS que perdone la prohibición por presencia ilegal antes de que el solicitante salga del país, para que la familia conozca el resultado de antemano. El funcionamiento general se explica en [cómo funciona el perdón provisional I-601A](/es/perdon-provisional-i-601a-como-funciona). El perdón exige una dificultad extrema para un cónyuge o un padre o madre del solicitante que sea ciudadano estadounidense o residente permanente legal. Un hijo o una hija ciudadano estadounidense, por grave que sea la dificultad que sufra, no califica.
+El Formulario I-601A pide a USCIS que perdone la prohibición por presencia ilegal antes de que el solicitante salga del país, para que la familia tenga una respuesta provisional de antemano. El funcionamiento general se explica en [cómo funciona el perdón provisional I-601A](/es/perdon-provisional-i-601a-como-funciona). El perdón exige una dificultad extrema para un cónyuge o un padre o madre del solicitante que sea ciudadano estadounidense o residente permanente legal. Un hijo o una hija ciudadano estadounidense, por grave que sea la dificultad que sufra, no califica.
 
 En la práctica, esto significa que el perdón solo está disponible cuando su padre o su madre tiene un cónyuge, o a su vez un padre o una madre, con ciudadanía estadounidense o green card. La versión más común: su otro padre es ciudadano o residente permanente, y la dificultad para ese cónyuge sustenta el perdón. Cuando su padre o su madre es viudo, divorciado o está casado con alguien sin estatus, y sus abuelos no tienen estatus, no hay familiar calificado ni I-601A. La petición todavía puede aprobarse, pero la entrevista consular significaría una década en el extranjero.
 

@@ -52,7 +52,7 @@ post:
     <h2>Quem pode recorrer: os dispositivos sobre detenção</h2>
     <p>Quatro dispositivos regem a detenção migratória, e a argumentação depende de qual deles o ICE invoca.</p>
     <ul>
-      <li><strong>INA 236(a)</strong> abrange a maioria das pessoas presas dentro dos Estados Unidos. Um juiz de imigração pode fixar fiança, cabendo ao detido, conforme <em>Matter of Guerra</em>, o ônus de demonstrar que não representa perigo nem risco de fuga.</li>
+      <li><strong>INA 236(a)</strong> abrange quem foi admitido e depois preso dentro dos Estados Unidos e, na maioria dos circuitos federais, quem entrou sem inspeção e foi preso quando já vivia no país. Um juiz de imigração pode fixar fiança, cabendo ao detido, conforme <em>Matter of Guerra</em>, o ônus de demonstrar que não representa perigo nem risco de fuga.</li>
       <li><strong>INA 236(c)</strong> exige detenção sem fiança para pessoas removíveis por determinados motivos criminais e de segurança. O único controle no âmbito administrativo é uma audiência <em>Matter of Joseph</em> sobre se a pessoa de fato pertence a essa categoria.</li>
       <li><strong>INA 235(b)</strong> abrange estrangeiros que chegam ao país e outros requerentes de admissão, que ficam detidos durante o processo e só são soltos por parole do ICE, e não por fiança fixada por juiz de imigração.</li>
       <li><strong>INA 241(a)</strong> rege a detenção após uma ordem final, obrigatória durante o período de remoção de 90 dias e permitida além dele para certas categorias.</li>
@@ -63,9 +63,10 @@ post:
     <p><em>Zadvydas v. Davis</em> (2001) interpretou a seção 241(a)(6) no sentido de permitir a detenção após a ordem final apenas pelo tempo razoavelmente necessário para executar a remoção, presumindo-se razoáveis seis meses. Depois disso, o detido que demonstrar bons motivos para crer que não há probabilidade significativa de remoção em futuro razoavelmente previsível deve ser solto, a menos que o governo refute essa demonstração.</p>
     <p><em>Jennings v. Rodriguez</em> (2018) decidiu que as seções 235(b), 236(a) e 236(c), por si sós, não exigem audiências periódicas de fiança durante a detenção prolongada, deixando em aberto se a Constituição as exige. Pedidos contra detenção prolongada hoje seguem como impugnações individuais com base no devido processo legal, e os tribunais muitas vezes ordenam uma audiência em que o governo precisa justificar a manutenção da custódia. <em>Johnson v. Arteaga-Martinez</em> (2022) chegou ao mesmo resultado para a seção 241(a)(6), novamente deixando a questão constitucional em aberto.</p>
 
-    <h2>A disputa de 2025 sobre fiança para quem entrou sem inspeção</h2>
+    <h2>A disputa sobre fiança para quem entrou sem inspeção</h2>
     <p>Durante décadas, pessoas que entraram sem inspeção e depois foram presas dentro dos Estados Unidos podiam pedir fiança a um juiz de imigração com base na seção 236(a). Em 2025 o governo mudou de posição, sustentando que quem entrou sem inspeção é requerente de admissão detido com base na seção 235(b)(2)(A) e não tem direito a fiança fixada por juiz de imigração. O Conselho de Apelações de Imigração (BIA) adotou essa interpretação em <em>Matter of Yajure Hurtado</em> em setembro de 2025, e os juízes de imigração passaram a negar audiências de fiança.</p>
-    <p>Os tribunais federais distritais se dividiram fortemente. Muitos rejeitaram a interpretação do governo e ordenaram audiências de fiança; outros acompanharam o Conselho. Seguiu-se uma onda de petições de habeas, e o direito muda semana a semana. Acompanhamos as decisões de cada distrito onde nossos clientes estão detidos, confirmamos o direito vigente em cada consulta e, quando os precedentes do Conselho impedem qualquer alívio perante o juiz de imigração, vamos diretamente à Justiça Federal.</p>
+    <p>Ter ou não uma audiência de fiança depende agora do estado em que você está detido. Os tribunais federais de apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito) seguem a interpretação do governo. Os de todos os outros estados, inclusive os de Nova York (Segundo Circuito) e de Virgínia e Maryland (Quarto Circuito), a rejeitam e exigem uma audiência de fiança para quem foi preso quando já vivia no país. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027</a>, e a decisão pode mudar a regra em todo o país.</p>
+    <p>Procure um advogado imediatamente, antes que o ICE transfira a pessoa para outro estado. Confirmamos o direito vigente em cada consulta e, quando um juiz recusa a audiência, vamos diretamente à Justiça Federal.</p>
 
     <h2>Onde protocolar: competência e a autoridade de custódia imediata</h2>
     <p>Conforme <em>Rumsfeld v. Padilla</em> (2004), a petição de habeas em geral é protocolada no distrito onde a pessoa está fisicamente detida e indica a autoridade de custódia imediata, normalmente o diretor da unidade, junto com o diretor do escritório local do ICE e o Secretário de Segurança Interna. Nossos clientes ficam detidos com mais frequência no Distrito Leste da Virgínia, no Distrito de Maryland e nos Distritos Sul e Oeste de Nova York. Como o ICE transfere detidos com frequência, protocolamos rapidamente e pedimos ao tribunal que proíba a transferência.</p>
@@ -73,7 +74,7 @@ post:
     <h2>O que um tribunal federal pode ordenar</h2>
     <ul>
       <li><strong>Soltura</strong>, imediata ou condicionada, quando a detenção não tem base legal ou a remoção não é razoavelmente previsível.</li>
-      <li><strong>Uma audiência de fiança</strong> perante um juiz de imigração em um número fixo de dias, muitas vezes com o ônus sobre o governo de provar perigo ou risco de fuga.</li>
+      <li><strong>Uma audiência de fiança</strong> perante um juiz de imigração em um número fixo de dias, em alguns tribunais com o ônus sobre o governo de provar perigo ou risco de fuga.</li>
       <li><strong>Uma ordem que proíbe a transferência</strong> para fora do distrito, ou a remoção, enquanto o tribunal decide.</li>
       <li><strong>Condições</strong>, como soltura sem fiança (release on recognizance) ou um prazo para que o ICE decida sobre o parole.</li>
     </ul>
@@ -109,12 +110,13 @@ post:
 faq:
   - question: O que é uma petição de habeas corpus na detenção migratória?
     answer: >-
-      A petição de habeas é uma ação ajuizada no tribunal federal distrital com
-      base no 28 U.S.C. 2241 pedindo que um juiz decida se a sua detenção é
-      legal. Ela não decide o seu caso de imigração. Pode resultar em soltura,
-      em uma ordem para que um juiz de imigração realize uma audiência de
-      fiança, muitas vezes com o ônus sobre o governo, ou em uma ordem que
-      proíbe o ICE de transferir você enquanto o tribunal decide.
+      A petição de habeas é uma ação ajuizada no tribunal federal distrital
+      com base no 28 U.S.C. 2241 pedindo que um juiz decida se a sua detenção
+      é legal. Ela não decide o seu caso de imigração. Pode resultar em
+      soltura, em uma ordem para que um juiz de imigração realize uma
+      audiência de fiança, em alguns tribunais com o ônus sobre o governo, ou
+      em uma ordem que proíbe o ICE de transferir você enquanto o tribunal
+      decide.
   - question: Quem pode protocolar uma petição de habeas?
     answer: >-
       Qualquer pessoa sob custódia do ICE cuja detenção possa ser ilegal:
@@ -144,13 +146,20 @@ faq:
       sustentamos que o tribunal original mantém a competência.
   - question: Entrei sem inspeção e o juiz se recusou a ouvir meu pedido de fiança. Posso protocolar habeas?
     answer: >-
-      Sim, e em 2025 esse é o pedido de habeas mais comum. O governo e o
-      Conselho de Apelações de Imigração hoje sustentam que quem entrou sem
-      inspeção está detido com base na INA 235(b) e não pode receber fiança de
-      um juiz de imigração. Muitos tribunais federais rejeitaram essa
-      interpretação e ordenaram audiências de fiança, enquanto outros
-      concordaram com o governo. O resultado depende do seu distrito, e
-      analisamos as decisões mais recentes antes de protocolar.
+      Sim. O governo e o Conselho de Apelações de Imigração sustentam que quem
+      entrou sem inspeção está detido com base na INA 235(b) e não pode
+      receber fiança de um juiz de imigração. Os tribunais federais de
+      apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de
+      Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota
+      do Sul (Oitavo Circuito) concordam, o que torna uma petição assim muito
+      mais difícil nesses estados. Os de todos os outros estados, inclusive
+      Nova York, Virgínia e Maryland, exigem uma audiência de fiança para quem
+      foi preso quando já vivia no país (exceto quem está em detenção
+      obrigatória por causa de certas prisões ou condenações criminais), e um
+      juiz federal pode ordená-la. A Suprema Corte ouvirá os argumentos sobre
+      essa questão em 22 de fevereiro de 2027. Não espere essa decisão:
+      procure um advogado imediatamente, porque a petição é protocolada onde a
+      pessoa está detida e uma transferência pode mudar a resposta.
   - question: Qual é a diferença entre habeas corpus e mandamus?
     answer: >-
       O mandamus pede a um tribunal que ordene a um órgão que cumpra um dever,
@@ -162,11 +171,12 @@ faq:
   - question: O que é a regra dos seis meses de Zadvydas v. Davis?
     answer: >-
       Depois que uma ordem de remoção se torna final, o ICE tem um período de
-      remoção de 90 dias durante o qual a detenção é obrigatória. Em Zadvydas v.
-      Davis, a Suprema Corte decidiu que a detenção além desse período é
-      presumidamente razoável por seis meses. Após seis meses, se você
-      demonstrar bons motivos para crer que a remoção não é provável em futuro
-      razoavelmente previsível, por exemplo porque o seu país não emite
+      remoção de 90 dias durante o qual a detenção é obrigatória. Em Zadvydas
+      v. Davis, a Suprema Corte decidiu que seis meses de detenção são
+      presumidamente razoáveis. Eles contam desde o início do período de
+      remoção, de modo que os 90 dias estão incluídos. Após seis meses, se
+      você demonstrar bons motivos para crer que a remoção não é provável em
+      futuro razoavelmente previsível, por exemplo porque o seu país não emite
       documentos de viagem, o governo precisa refutar essa demonstração ou
       soltar você.
   - question: Uma petição de habeas vai impedir minha deportação?

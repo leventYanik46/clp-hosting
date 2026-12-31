@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-10-16T13:00:55.381-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Détention de l'ICE : les 48 premières heures pour un proche"
   description: >-
@@ -36,7 +37,11 @@ Dites à votre proche, par téléphone via l'établissement, de déclarer claire
 
 ## Quatrième étape : quelle voie de sortie de la détention de l'ICE s'applique
 
-Toutes les personnes détenues par l'ICE ne peuvent pas prétendre au même type de libération. La plupart des personnes arrêtées à l'intérieur des États-Unis sont détenues en vertu de l'INA 236(a) et peuvent demander à un juge de l'immigration de fixer une caution lors d'une audience distincte, décrite dans notre article sur [le déroulement d'une audience de caution](/fr/audience-de-caution-detention-ice). Les personnes poursuivies pour certains motifs pénaux sont détenues sans caution en vertu de l'INA 236(c), et le combat porte alors sur la question de savoir si cet article s'applique réellement. Les personnes arrêtées à la frontière ou traitées comme des demandeurs d'admission sont détenues en vertu de l'INA 235(b), où la libération dépend d'une parole accordée par l'ICE plutôt que d'un juge ; à la date de rédaction, le gouvernement a étendu cette position à de nombreuses personnes entrées sans inspection il y a des années, et les tribunaux fédéraux sont divisés sur ce point. Les personnes qui font l'objet d'une ordonnance d'expulsion antérieure s'exposent à son rétablissement et peuvent être expulsées rapidement, à moins qu'elles n'expriment une crainte en cas de retour. Chaque voie a son propre décideur ; la première tâche juridique consiste donc à déterminer dans laquelle se trouve la personne et ce qu'en disent les propres documents de l'ICE.
+Toutes les personnes détenues par l'ICE ne peuvent pas prétendre au même type de libération. Les personnes admises aux États-Unis, par exemple avec un visa, puis arrêtées à l'intérieur du pays sont détenues en vertu de l'INA 236(a) et peuvent demander à un juge de l'immigration de fixer une caution lors d'une audience distincte, décrite dans notre article sur [le déroulement d'une audience de caution](/fr/audience-de-caution-detention-ice). Les personnes poursuivies pour certains motifs pénaux sont détenues sans caution en vertu de l'INA 236(c), et le combat porte alors sur la question de savoir si cet article s'applique réellement. Les personnes arrêtées à la frontière sont détenues en vertu de l'INA 235(b), où la libération dépend d'une parole accordée par l'ICE plutôt que d'un juge.
+
+Le gouvernement applique l'INA 235(b) à toutes les personnes entrées sans inspection, même il y a des années. Qu'un juge puisse encore fixer une caution pour elles dépend du lieu où elles sont détenues. Les cours d'appel fédérales compétentes pour le Texas, la Louisiane et le Mississippi (cinquième circuit) et pour l'Arkansas, l'Iowa, le Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du Sud (huitième circuit) répondent non. Celles de tous les autres États, dont New York, la Virginie et le Maryland, répondent oui pour les personnes arrêtées alors qu'elles vivaient déjà aux États-Unis. [La Cour suprême examinera cette question à l'audience du 22 février 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Appelez un avocat sans attendre, car l'ICE peut transférer la personne dans un État où aucune audience de caution n'est possible.
+
+Les personnes qui font l'objet d'une ordonnance d'expulsion antérieure s'exposent à son rétablissement et peuvent être expulsées rapidement, à moins qu'elles n'expriment une crainte en cas de retour. Chaque voie a son propre décideur ; la première tâche juridique consiste donc à déterminer dans laquelle se trouve la personne et ce qu'en disent les propres documents de l'ICE.
 
 ## Cinquième étape : constituer le dossier de libération
 

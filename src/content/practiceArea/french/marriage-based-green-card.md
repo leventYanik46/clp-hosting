@@ -56,18 +56,18 @@ post:
     <p>Le conjoint d'un titulaire de la green card relève de la catégorie préférentielle F2A. La date de dépôt de l'I-130 devient la date de priorité, et le conjoint ne peut déposer l'I-485 ou achever la procédure consulaire que lorsque cette date est atteinte selon le Visa Bulletin. Un conjoint qui demande l'ajustement aux États-Unis doit en général aussi avoir conservé un statut légal.</p>
 
     <h2>Ajustement de statut ou procédure consulaire</h2>
-    <p><strong>Ajustement de statut.</strong> Le conjoint d'un citoyen américain qui a été inspecté et admis peut déposer le formulaire I-485 aux États-Unis même après l'expiration de sa durée de séjour autorisée. Un dépassement de séjour ou un travail non autorisé n'empêche pas l'ajustement d'un proche immédiat. Nous déposons l'I-485 en même temps que l'I-130, avec le formulaire I-765 pour le permis de travail et le formulaire I-131 pour l'autorisation de voyage anticipée (advance parole).</p>
-    <p><strong>Procédure consulaire.</strong> Si le conjoint est à l'étranger ou ne peut pas demander l'ajustement, l'USCIS approuve l'I-130 et le transmet au National Visa Center (NVC), qui recueille le DS-260, les documents d'état civil et la déclaration de prise en charge, puis fixe l'entretien à l'ambassade ou au consulat des États-Unis. Le conjoint entre avec un visa d'immigrant CR-1 ou IR-1.</p>
+    <p><strong>Ajustement de statut.</strong> Le conjoint d'un citoyen américain qui a été inspecté et admis peut déposer le formulaire I-485 aux États-Unis même après l'expiration de sa durée de séjour autorisée. Un dépassement de séjour ou un travail non autorisé n'empêche pas l'ajustement d'un proche immédiat, mais l'un comme l'autre peuvent peser contre l'approbation, qui est discrétionnaire : une <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">note de service de l'USCIS de mai 2026</a> qualifie l'ajustement de mesure extraordinaire (un recours contre cette note est en cours en décembre 2026). Nous déposons l'I-485 en même temps que l'I-130, avec le formulaire I-765 pour le permis de travail et le formulaire I-131 pour l'autorisation de voyage anticipée (advance parole).</p>
+    <p><strong>Procédure consulaire.</strong> Si le conjoint est à l'étranger ou ne peut pas demander l'ajustement, l'USCIS approuve l'I-130 et le transmet au National Visa Center (NVC), qui recueille le DS-260, les documents d'état civil et la déclaration de prise en charge, puis fixe l'entretien à l'ambassade ou au consulat des États-Unis. Le conjoint entre avec un visa d'immigrant CR-1 ou IR-1. La <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">proclamation 10998</a> suspend la plupart des visas d'immigrant pour les ressortissants des pays qu'elle énumère, sans exception générale pour les conjoints de citoyens américains, et de nombreux entretiens de visa d'immigrant sont retardés depuis août 2026.</p>
     <p><strong>Entrée sans inspection.</strong> Un conjoint qui a franchi la frontière sans inspection ne peut en général pas demander l'ajustement de statut, même marié à un citoyen, sauf si une pétition plus ancienne le protège au titre de l'article 245(i). Dans ce cas, nous obtenons l'approbation de l'I-130, déposons la demande de dérogation provisoire I-601A pour présence irrégulière pendant que le conjoint est encore aux États-Unis, et terminons le dossier dans un consulat une fois la dérogation approuvée.</p>
 
     <h2>La déclaration de prise en charge I-864</h2>
-    <p>Le conjoint pétitionnaire doit signer le formulaire I-864 et démontrer des revenus du foyer supérieurs au seuil des Federal Poverty Guidelines pour un foyer qui inclut le futur immigrant. Si les revenus sont insuffisants, des actifs, les revenus d'un membre du foyer sur le formulaire I-864A ou un garant conjoint qui dépose son propre I-864 peuvent combler l'écart. La déclaration est un contrat exécutoire ; nous expliquons donc les obligations avant toute signature.</p>
+    <p>Le conjoint pétitionnaire doit signer le formulaire I-864 et démontrer des revenus du foyer supérieurs au seuil des Federal Poverty Guidelines pour un foyer qui inclut le futur immigrant. Si les revenus sont insuffisants, des actifs, les revenus d'un membre du foyer sur le formulaire I-864A ou un garant conjoint qui dépose son propre I-864 peuvent combler l'écart. La déclaration est un contrat exécutoire ; nous expliquons donc les obligations avant toute signature. Satisfaire au critère de revenus ne règle pas à lui seul la question de la charge publique (public charge) ; une <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">nouvelle règle</a> s'applique aux formulaires I-485 déposés depuis le 18 septembre 2026.</p>
 
     <h2>Procédure et délais</h2>
     <ol>
       <li><strong>Examen de l'admissibilité.</strong> Nous vérifions le statut du pétitionnaire, le mariage, l'historique d'entrée du conjoint et toute question d'inadmissibilité.</li>
-      <li><strong>Dépôt.</strong> Les conjoints de citoyens présents aux États-Unis déposent ensemble les formulaires I-130, I-130A, I-485, I-765 et I-131. Les conjoints F2A déposent d'abord l'I-130 et attendent que leur date de priorité soit atteinte. Les dossiers consulaires commencent par l'I-130 seul.</li>
-      <li><strong>Données biométriques et examen médical.</strong> L'USCIS fixe un rendez-vous pour les empreintes digitales et un médecin agréé (civil surgeon) remplit le formulaire I-693.</li>
+      <li><strong>Dépôt.</strong> Les conjoints de citoyens présents aux États-Unis déposent ensemble les formulaires I-130, I-130A, I-485, I-765 et I-131. L'examen médical sur le formulaire I-693, rempli par un médecin agréé (civil surgeon), doit accompagner l'I-485, faute de quoi l'USCIS peut rejeter le dossier. Les conjoints F2A déposent d'abord l'I-130 et attendent que leur date de priorité soit atteinte. Les dossiers consulaires commencent par l'I-130 seul.</li>
+      <li><strong>Données biométriques.</strong> L'USCIS fixe un rendez-vous pour les empreintes digitales après le dépôt.</li>
       <li><strong>Entretien et décision.</strong> Nous préparons les deux époux et assistons avec vous aux entretiens de l'USCIS.</li>
       <li><strong>Après l'approbation.</strong> Nous notons la période de dépôt de l'I-751 pour les résidents conditionnels.</li>
     </ol>
@@ -92,8 +92,8 @@ post:
     <h2>Les problèmes fréquents que nous vous aidons à éviter</h2>
     <ul>
       <li><strong>Se marier peu après une entrée en tant que visiteur.</strong> Une personne entrée avec un visa B-2 ou dans le cadre du programme d'exemption de visa (Visa Waiver Program) qui se marie ou dépose une demande dans les premières semaines peut être soupçonnée d'avoir dissimulé ses véritables intentions à l'entrée. Le département d'État applique une règle des 90 jours dans les dossiers consulaires.</li>
-      <li><strong>Une constatation de fraude antérieure.</strong> En vertu de l'article 204(c) de l'INA, la constatation qu'un bénéficiaire a un jour contracté ou tenté de contracter un mariage pour contourner la loi sur l'immigration interdit définitivement l'approbation de toute pétition familiale ultérieure en sa faveur.</li>
-      <li><strong>Voyager sans advance parole</strong> pendant l'examen de l'I-485, ce qui vaut abandon de la demande.</li>
+      <li><strong>Une constatation de fraude antérieure.</strong> En vertu de l'article 204(c) de l'INA, la constatation qu'un bénéficiaire a un jour contracté ou tenté de contracter un mariage pour contourner la loi sur l'immigration interdit définitivement l'approbation de toute pétition d'immigrant ultérieure en sa faveur, y compris fondée sur l'emploi.</li>
+      <li><strong>Voyager pendant l'examen de l'I-485.</strong> Partir sans advance parole approuvé vaut en général abandon de la demande ; des exceptions existent pour les titulaires d'un statut H-1B, L, K-3 ou V et leur famille. De plus, depuis le 14 août 2026, partir après plus de 180 jours de présence irrégulière entraîne une interdiction de retour de trois ou de dix ans, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">même avec un advance parole</a>.</li>
       <li><strong>Se marier pendant une procédure d'expulsion.</strong> Un couple qui se marie après un avis de comparution (Notice to Appear) doit prouver la sincérité du mariage par des preuves claires et convaincantes devant le juge de l'immigration. Notre équipe de <a href="/fr/practice-area/key-services/removal-defense">défense contre l'expulsion</a> traite ces dossiers.</li>
       <li><strong>Choisir la mauvaise voie depuis l'étranger.</strong> Si vous n'êtes pas encore mariés, comparez le <a href="/fr/practice-area/key-services/k-1-fiance-visa">visa de fiancé(e) K-1</a> avec un mariage à l'étranger suivi d'une demande de visa d'immigrant CR-1 ou IR-1.</li>
     </ul>
@@ -111,13 +111,15 @@ post:
 faq:
   - question: Mon conjoint peut-il obtenir une green card après avoir dépassé la durée de son visa ?
     answer: >-
-      Oui, si votre conjoint est marié à un citoyen américain et a été inspecté
-      et admis à son arrivée, par exemple avec un visa de visiteur ou
-      d'étudiant. Un dépassement de séjour ou un travail non autorisé n'empêche
-      pas l'ajustement de statut d'un proche immédiat. Le conjoint d'un
-      résident permanent est traité différemment et doit en général avoir
-      conservé un statut légal pour demander l'ajustement aux États-Unis. Nous
-      examinons l'historique complet des entrées avant le dépôt.
+      Oui, c'est possible si votre conjoint est marié à un citoyen américain et
+      a été inspecté et admis à son arrivée, par exemple avec un visa de
+      visiteur ou d'étudiant. Un dépassement de séjour ou un travail non
+      autorisé n'empêche pas l'ajustement de statut d'un proche immédiat, mais
+      l'approbation est discrétionnaire et l'un comme l'autre peuvent peser
+      contre elle. Le conjoint d'un résident permanent est traité différemment
+      et doit en général avoir conservé un statut légal pour demander
+      l'ajustement aux États-Unis. Nous examinons l'historique complet des
+      entrées avant le dépôt.
   - question: Quelle est la différence entre un visa CR-1 et un visa IR-1 ?
     answer: >-
       Ce sont deux visas d'immigrant pour conjoint délivrés par un consulat
@@ -138,13 +140,15 @@ faq:
       ceux-ci.
   - question: Mon conjoint peut-il travailler et voyager pendant l'examen de l'I-485 ?
     answer: >-
-      Oui. Nous déposons le formulaire I-765 pour une autorisation de travail
-      et le formulaire I-131 pour l'advance parole avec l'I-485. Votre conjoint
-      peut travailler dès la délivrance du permis de travail et voyager à
-      l'étranger dès l'approbation de l'advance parole. Quitter les États-Unis
-      sans advance parole pendant l'examen de l'I-485 vaut abandon de la
-      demande ; aucun voyage ne doit donc être réservé avant la réception du
-      document.
+      Votre conjoint peut travailler dès la délivrance du permis de travail ;
+      voyager dépend de son historique. Nous déposons le formulaire I-765 pour
+      l'autorisation de travail et le formulaire I-131 pour l'advance parole
+      avec l'I-485. Partir sans advance parole approuvé vaut en général abandon
+      de la demande ; aucun voyage ne doit donc être réservé avant la réception
+      du document. Des exceptions existent pour les titulaires d'un statut H-1B,
+      L, K-3 ou V. Si votre conjoint a plus de 180 jours de présence
+      irrégulière, partir entraîne une interdiction de retour de trois ou de dix
+      ans, même avec un advance parole ; consultez un avocat avant tout voyage.
   - question: Que se passe-t-il si nous divorçons avant de déposer le formulaire I-751 ?
     answer: >-
       Un résident conditionnel dont le mariage a pris fin peut tout de même

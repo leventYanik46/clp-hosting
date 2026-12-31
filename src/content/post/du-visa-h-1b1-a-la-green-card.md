@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/employer-handshake.jpg
 publishDate: 2026-09-14T08:13:45.800-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Du H-1B1 à la green card : voies, calendrier et intention"
   description: >-
@@ -33,7 +34,7 @@ En pratique, un dépôt PERM, une pétition I-140 ou une demande d'ajustement de
 
 La voie la plus courante est une green card parrainée par l'employeur dans la catégorie EB-2 ou EB-3. L'employeur obtient une détermination du salaire en vigueur (prevailing wage determination), mène une campagne de recrutement pour tester le marché du travail américain, dépose la certification de travail (labor certification) sur formulaire ETA-9089, puis dépose une pétition I-140 auprès de l'USCIS.
 
-Le Chili et Singapour relèvent de la catégorie mondiale (worldwide) du Visa Bulletin : votre attente dépend donc de la demande de tous les pays autres que les plus sursollicités, et non des longs arriérés qui touchent l'Inde et la Chine. Votre date de priorité (priority date) est la date de dépôt de la PERM, et vous pouvez demander l'ajustement de statut dès que cette date devient courante (current) dans le tableau.
+La file du Visa Bulletin suit votre pays de naissance, et non votre passeport. Si vous êtes né au Chili ou à Singapour, vous relevez de la catégorie mondiale (worldwide) : votre attente dépend donc de la demande de tous les pays autres que les plus sursollicités, et non des longs arriérés qui touchent l'Inde et la Chine. Votre date de priorité (priority date) est la date de dépôt de la PERM, et vous pouvez demander l'ajustement de statut dès que cette date devient courante (current) dans le tableau.
 
 ## Voie 2 : les auto-pétitions, sans employeur
 
@@ -47,13 +48,13 @@ Le mariage avec un citoyen américain, ou une pétition déposée par un parent 
 
 Pour de nombreux clients, la réponse la plus simple consiste à passer au statut H-1B avant que la procédure d'immigration ne soit bien avancée. Le statut H-1B est à double intention (dual intent), les renouvellements H-1B ne sont pas refusés pour intention d'immigrer, les travailleurs H-1B peuvent prolonger au-delà de six ans sur la base d'une PERM ou d'une I-140 en instance ou approuvée, et le conjoint H-4 d'un travailleur H-1B peut demander une autorisation de travail dès l'approbation de l'I-140. Aucun de ces avantages n'est ouvert aux familles H-1B1.
 
-La difficulté est le plafond H-1B. Sauf si l'employeur est exempté du plafond (cap-exempt), il doit vous inscrire à la loterie de mars, et un travailleur sélectionné ne peut pas commencer un emploi H-1B avant le 1er octobre. Dans l'intervalle, maintenez votre H-1B1 renouvelé pour ne jamais perdre votre statut. Notre page consacrée au [visa H-1B pour professions spécialisées](/fr/practice-area/key-services/h-1b-visa) explique comment ce changement est déposé.
+La difficulté est le plafond H-1B. Sauf si l'employeur est exempté du plafond (cap-exempt), il doit vous inscrire à la loterie de mars, désormais pondérée selon le niveau de salaire, et un travailleur sélectionné ne peut pas commencer un emploi H-1B avant le 1er octobre. Dans l'intervalle, maintenez votre H-1B1 renouvelé pour ne jamais perdre votre statut. Notre page consacrée au [visa H-1B pour professions spécialisées](/fr/practice-area/key-services/h-1b-visa) explique comment ce changement est déposé.
 
 ## Rester en H-1B1 jusqu'à l'ajustement de statut
 
-Vous pouvez aussi rester en statut H-1B1 tout au long de la procédure et déposer le formulaire I-485 depuis les États-Unis dès que votre date de priorité devient courante. Pendant l'instruction de l'I-485, vous êtes en période de séjour autorisé et pouvez demander un document d'autorisation de travail (employment authorization document) et une autorisation de voyage anticipée (advance parole).
+Vous pouvez aussi rester en statut H-1B1 tout au long de la procédure et déposer le formulaire I-485 depuis les États-Unis dès que votre date de priorité devient courante. Pendant l'instruction de l'I-485, vous êtes en période de séjour autorisé et pouvez demander un document d'autorisation de travail (employment authorization document) et une autorisation de voyage anticipée (advance parole). L'approbation est toutefois discrétionnaire : une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) qualifie l'ajustement de mesure extraordinaire et attend de la plupart des personnes en statut temporaire qu'elles obtiennent leur visa d'immigrant à l'étranger, avec une exception pour les catégories à double intention. Le H-1B1 n'en fait pas partie : comparez donc d'abord avec la procédure consulaire (un recours contre cette note est en cours en décembre 2026).
 
-Deux mises en garde. D'abord, une fois l'intention d'immigrer inscrite au dossier, privilégiez autant que possible les prolongations H-1B1 sur place auprès de l'USCIS plutôt que les renouvellements consulaires, car une prolongation sur place évite un entretien au titre de la section 214(b). Ensuite, ne voyagez pas avec votre visa H-1B1 pendant l'instruction d'un I-485 sans avoir pris conseil. Les règles de voyage qui protègent les travailleurs H-1B ayant une demande d'ajustement en cours ne se transposent pas exactement au H-1B1.
+Deux mises en garde. D'abord, une fois l'intention d'immigrer inscrite au dossier, privilégiez autant que possible les prolongations H-1B1 sur place auprès de l'USCIS plutôt que les renouvellements consulaires, car une prolongation sur place évite un entretien au titre de la section 214(b). Ensuite, ne voyagez pas avec votre visa H-1B1 pendant l'instruction d'un I-485 sans avoir pris conseil. Les règles de voyage qui protègent les travailleurs H-1B ayant une demande d'ajustement en cours ne se transposent pas exactement au H-1B1. Si vous êtes déjà resté plus de 180 jours sans statut régulier, prenez ce conseil même avec un advance parole approuvé, qui [ne vous protège pas des interdictions de trois et dix ans](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## Une séquence qui convient à la plupart des clients
 

@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-11T09:02:23.116-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Détention prolongée en immigration et procédure régulière"
   description: >-
@@ -44,6 +45,8 @@ Dans certains circuits, les tribunaux se demandent aussi si les antécédents p�
 ## À qui s'applique l'analyse
 
 Les moyens tirés d'une détention prolongée peuvent être soulevés sous tous les régimes de détention. Pour les personnes soumises à la détention obligatoire de l'article 236(c), le moyen consiste à soutenir que la prémisse d'une détention brève retenue dans l'arrêt *Demore* ne s'est pas vérifiée dans leur cas. Pour les étrangers à leur arrivée et les autres personnes relevant de l'article 235(b), il consiste à soutenir que l'examen de la parole par l'ICE ne remplace pas un décideur neutre une fois que la détention a assez duré. Pour les personnes détenues en vertu de l'article 236(a) qui ont eu une audience de caution il y a longtemps, il peut consister à soutenir qu'une audience où la charge de la preuve leur incombait ne suffit plus après une détention prolongée, et qu'une nouvelle audience où cette charge pèse sur le gouvernement est nécessaire. Pour les personnes visées par une décision définitive, l'arrêt *Zadvydas* fournit un cadre distinct, que nous expliquons dans notre article sur [la durée de détention par l'ICE après une mesure d'expulsion définitive](/fr/detention-ice-apres-decision-expulsion-definitive).
+
+Les personnes entrées sans inspection et arrêtées alors qu'elles vivaient déjà aux États-Unis n'ont souvent pas à attendre cet argument. Dans la plupart des États, dont New York, la Virginie et le Maryland, les cours d'appel fédérales leur reconnaissent une audience de caution dès le départ. Les exceptions sont le Texas, la Louisiane et le Mississippi (cinquième circuit) et l'Arkansas, l'Iowa, le Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du Sud (huitième circuit) ; en 2026, la cour d'appel du cinquième circuit, en formation plénière, a aussi rejeté le moyen tiré de la procédure régulière pour ce groupe. [La Cour suprême examinera cette question à l'audience du 22 février 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Appelez un avocat sans attendre le seuil des six mois.
 
 ## À quoi ressemble le recours
 

@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-18T13:05:44.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "K-1 Fiancé Visa Process: I-129F, NVC, Interview, Entry"
   description: >-
@@ -58,9 +59,9 @@ The marriage can be a courthouse ceremony. What matters is a civil marriage cert
 
 ## What comes after the wedding
 
-The K-1 is only half of the case. After the marriage, the new spouse files Form I-485 with USCIS to adjust status, along with Form I-864, Form I-765 and Form I-131. No separate I-130 is needed, because the approved I-129F and the marriage to the petitioner are the basis. That stage, including the interview and conditional residence, is covered in [how K-1 adjustment of status works](/k-1-adjustment-of-status-after-marriage).
+The K-1 is only half of the case. After the marriage, the new spouse files Form I-485 with USCIS to adjust status, along with the medical exam on Form I-693, Form I-864, Form I-765 and Form I-131. No separate I-130 is needed, because the approved I-129F and the marriage to the petitioner are the basis. That stage, including the interview and conditional residence, is covered in [how K-1 adjustment of status works](/k-1-adjustment-of-status-after-marriage).
 
-Two warnings for the gap between entry and adjustment. Do not leave the United States after the 90 days until advance parole is approved; the K-1 is a single-entry visa, and a departing spouse may not be able to return. And file the I-485 as soon as the marriage certificate is issued: K-1 status ends when the 90 days do, and while a marriage to the petitioner after that point still supports adjustment, the delay must be explained.
+Two warnings for the gap between entry and adjustment. Do not leave the United States until advance parole is approved; the K-1 is a single-entry visa, and a departing spouse may not be able to return. Advance parole does not protect a spouse who has built up more than 180 days of unlawful presence: since August 14, 2026, leaving [can trigger a three- or ten-year bar even with it](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). And file the I-485 as soon as the marriage certificate is issued: K-1 status ends when the 90 days do, and the filing must show a wedding within those 90 days. A couple who marries later should see a lawyer before filing anything.
 
 If you are starting an I-129F or your fiancé has an interview scheduled, a consultation with Capitol Law Partners can review the file for the gaps consular officers look for. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

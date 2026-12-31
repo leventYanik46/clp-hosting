@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-22T10:35:12.810-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como Protocolar Habeas Corpus para um Detido pelo ICE"
   description: >-
@@ -44,6 +45,8 @@ Se faltarem registros, nossa atuação em [pedidos de FOIA em imigração](/pt/p
 ## Etapa 3: decida se a audiência de fiança deve vir primeiro
 
 O tribunal de habeas vai perguntar se a pessoa tentou a via administrativa. Se o detido tem direito a uma audiência de fiança com base na INA 236(a) e ainda não a pediu, pedi-la costuma ser o primeiro passo: é mais rápido, e uma concessão torna a Justiça Federal desnecessária. Se o juiz de imigração já se declarou incompetente, ou se os precedentes do Conselho tornam o pedido inútil, a petição pode explicar por que o esgotamento deve ser dispensado. Tomamos essa decisão na primeira consulta, e a nossa equipe de [detenção migratória e fiança](/pt/practice-area/key-services/immigration-detention-and-bond) cuida da audiência quando ela está disponível. Para saber o que fazer quando o juiz já disse não, veja [o que fazer quando o juiz de imigração nega a audiência de fiança](/pt/audiencia-de-fianca-negada-habeas-corpus).
+
+Para quem entrou sem inspeção e não está detido com base na INA 236(c), o decisivo é o local da detenção. Os tribunais federais de apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito) dizem que não há audiência de fiança. Os de todos os outros estados, inclusive Nova York, Virgínia e Maryland, a exigem para quem foi preso quando já vivia no país. [A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Procure um advogado imediatamente, antes que o ICE transfira a pessoa para outro estado.
 
 ## Etapa 4: redija e protocole a petição de habeas
 

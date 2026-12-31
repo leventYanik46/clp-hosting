@@ -11,6 +11,7 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-04T12:29:19.459-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Délais de recours en immigration : règles des 30 et 90 jours"
   description: >-
@@ -24,7 +25,7 @@ La plupart des délais de recours en immigration sont de 30 jours, ils courent �
 
 ## Appels contre une décision du juge de l'immigration : 30 jours pour saisir le BIA
 
-Si un juge de l'immigration ordonne votre expulsion ou rejette votre demande de protection, l'acte d'appel (Notice of Appeal), formulaire EOIR-26, doit parvenir à la Commission des recours en matière d'immigration (Board of Immigration Appeals, BIA) dans les 30 jours calendaires suivant la décision. Parvenir signifie être entre les mains du BIA, et non porter le cachet de la poste. La réglementation ne donne au BIA aucun pouvoir de proroger ce délai. Si la décision a été rendue oralement à l'audience, le délai court à partir de ce jour-là. Un appel déposé à temps présente un avantage important au-delà du réexamen : il suspend automatiquement l'expulsion pendant que le BIA statue, ce que les autres recours ne font pas. Voir notre article pour savoir [si un appel en immigration suspend l'expulsion](/fr/appel-immigration-suspend-il-expulsion).
+Si un juge de l'immigration ordonne votre expulsion ou rejette votre demande de protection, l'acte d'appel (Notice of Appeal), formulaire EOIR-26, doit parvenir à la Commission des recours en matière d'immigration (Board of Immigration Appeals, BIA) dans les 30 jours calendaires suivant la décision. Parvenir signifie être entre les mains du BIA, et non porter le cachet de la poste. La réglementation ne donne au BIA aucun pouvoir de proroger ce délai. Une [règle de novembre 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) le ramènerait à 10 jours dans la plupart des cas, sauf pour certaines décisions d'asile. Un tribunal fédéral a suspendu ce changement le 16 décembre 2026, mais il pourrait encore entrer en vigueur ; faites donc appel le plus tôt possible. Si la décision a été rendue oralement à l'audience, le délai court à partir de ce jour-là. Un appel déposé à temps contre une mesure d'expulsion présente un avantage important au-delà du réexamen : il suspend automatiquement l'expulsion pendant que le BIA statue, ce que la plupart des autres recours ne font pas. Voir notre article pour savoir [si un appel en immigration suspend l'expulsion](/fr/appel-immigration-suspend-il-expulsion).
 
 Les appels contre les décisions de détention et de caution obéissent à la même règle des 30 jours, mais suivent une procédure distincte de celle de l'expulsion elle-même.
 
@@ -41,12 +42,12 @@ Le délai de 90 jours connaît de véritables exceptions :
 - Une requête en réouverture fondée sur l'évolution de la situation dans le pays, dans un dossier d'asile, peut être déposée à tout moment si les preuves n'étaient pas disponibles lors de l'audience initiale.
 - Une requête en annulation d'une mesure d'expulsion rendue par défaut (in absentia) peut être déposée dans les 180 jours si des circonstances exceptionnelles vous ont empêché d'assister à l'audience, et à tout moment si vous n'avez jamais reçu de convocation régulière ou si vous étiez détenu par les autorités.
 - Une requête conjointe, déposée avec l'accord du gouvernement, n'est soumise à aucun délai.
-- L'assistance inefficace d'un précédent avocat peut justifier, dans de nombreux circuits, une suspension du délai en équité (equitable tolling), à condition de respecter les exigences procédurales pour l'invoquer.
-- Le BIA et le juge de l'immigration conservent un pouvoir limité de rouvrir une affaire d'office (sua sponte), mais ils l'utilisent avec parcimonie.
+- L'assistance inefficace d'un précédent avocat a justifié, dans de nombreux circuits, une suspension du délai en équité (equitable tolling), à condition de respecter les exigences procédurales pour l'invoquer. En novembre 2026, le BIA a jugé que ni lui ni les juges n'ont le pouvoir de prolonger des délais pour des raisons d'équité ; cette voie est donc beaucoup moins sûre qu'auparavant.
+- Le BIA et le juge de l'immigration disposaient jusqu'ici d'un pouvoir limité de rouvrir une affaire d'office (sua sponte), utilisé avec parcimonie. Une décision de l'Attorney General de décembre 2026 met ce pouvoir en doute.
 
 ## Requêtes en révision : 30 jours pour saisir la cour d'appel
 
-Si le BIA rejette votre appel, l'étape suivante est une requête en révision (petition for review) devant la cour d'appel fédérale du circuit où le juge de l'immigration a clos l'affaire. La requête doit être déposée dans les 30 jours suivant la décision du BIA. Les tribunaux considèrent ce délai comme strict et ne le prorogent pas. Le dépôt d'une requête en réouverture devant le BIA ne suspend pas les 30 jours applicables à la décision initiale ; chaque décision du BIA fait courir son propre délai de requête en révision, et la personne qui souhaite contester les deux doit déposer deux requêtes.
+Si le BIA rejette votre appel, l'étape suivante est une requête en révision (petition for review) devant la cour d'appel fédérale du circuit où le juge de l'immigration a clos l'affaire. La requête doit être déposée dans les 30 jours suivant la décision du BIA. Les tribunaux appliquent ce délai strictement. Ne comptez pas sur une prorogation. Le dépôt d'une requête en réouverture devant le BIA ne suspend pas les 30 jours applicables à la décision initiale ; chaque décision du BIA fait courir son propre délai de requête en révision, et la personne qui souhaite contester les deux doit déposer deux requêtes.
 
 ## Actions fédérales et recours FOIA
 
@@ -60,7 +61,7 @@ Si une administration retient des documents ou affirme n'en détenir aucun, vous
 
 ## Comment préserver un délai de recours en immigration
 
-Photographiez la décision et son enveloppe le jour de leur arrivée. Comptez les jours sur un calendrier, en traitant la date de la décision comme le jour zéro. Pour le BIA, envoyez le dépôt de façon qu'il arrive avec plusieurs jours d'avance et conservez la preuve de livraison. Si le délai expire dans moins d'une semaine, appelez un avocat le jour même ; un dépôt bref qui préserve le recours peut être complété ultérieurement par un mémoire, alors qu'un mémoire parfait déposé le 31e jour ne peut pas être examiné du tout.
+Photographiez la décision et son enveloppe le jour de leur arrivée. Comptez les jours sur un calendrier, en traitant la date de la décision comme le jour zéro. Pour le BIA, envoyez le dépôt de façon qu'il arrive avec plusieurs jours d'avance et conservez la preuve de livraison. Si le délai expire dans moins d'une semaine, appelez un avocat le jour même ; un dépôt bref qui indique chaque erreur peut être complété ultérieurement par un mémoire, alors qu'un mémoire parfait déposé le 31e jour ne peut pas être examiné du tout.
 
 Si une décision vient d'arriver et que vous ne savez pas quel délai s'applique, une consultation avec Capitol Law Partners peut fixer la date et l'instance compétente avant l'expiration du délai. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

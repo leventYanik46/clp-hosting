@@ -1,7 +1,7 @@
 ---
 title: "Göçmenlik İtirazı Sürerken Sınır Dışı Edilme Durur mu?"
 excerpt: >-
-  Göçmenlik İtiraz Kurulu'na süresinde yapılan itiraz, sınır dışı etmeyi otomatik olarak durdurur. Temyiz başvurusu, yeniden açma talebi veya federal dava ise durdurmaz.
+  Sınır dışı etme kararına karşı Göçmenlik İtiraz Kurulu'na süresinde yapılan itiraz, sınır dışı etmeyi otomatik olarak durdurur. Temyiz başvurusu veya federal dava ise durdurmaz.
 category: Immigration Law
 lang: tr
 translationGroup: does-immigration-appeal-stop-deportation
@@ -11,26 +11,28 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-15T16:43:42.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Göçmenlik İtirazı Sınır Dışı Edilmeyi Durdurur mu?"
   description: >-
-    Göçmenlik itirazı sınır dışı edilmeyi durdurur mu? Süresinde BIA itirazı durdurur; temyiz başvurusu, yeniden açma veya dava durdurmaz. Durdurma nasıl istenir?
+    Sınır dışı etme kararına süresinde yapılan BIA itirazı sınır dışı edilmeyi durdurur; temyiz başvurusu, dava ve çoğu talep durdurmaz. Durdurma nasıl istenir?
 seo:
   title: "Göçmenlik İtirazı Sınır Dışı Edilmeyi Durdurur mu?"
   description: >-
-    Göçmenlik itirazı sınır dışı edilmeyi durdurur mu? Süresinde BIA itirazı durdurur; temyiz başvurusu, yeniden açma veya dava durdurmaz. Durdurma nasıl istenir?
+    Sınır dışı etme kararına süresinde yapılan BIA itirazı sınır dışı edilmeyi durdurur; temyiz başvurusu, dava ve çoğu talep durdurmaz. Durdurma nasıl istenir?
 ---
-Göçmenlik İtiraz Kurulu'na (Board of Immigration Appeals, BIA) süresinde yapılan bir itiraz, sınır dışı edilmeyi otomatik olarak durdurur; bunun dışında neredeyse hiçbir başvuru bu etkiyi doğurmaz. İnsanlar, bekleyen her başvurunun kendilerini koruduğunu varsayarak yıllarca süren emeklerini, bazen de ülkede kalma imkânlarını kaybediyor. Peki göçmenlik itirazı sınır dışı edilmeyi durdurur mu? Yalnızca bir tür itiraz bunu kendiliğinden yapar. Diğerlerinde birinin sınır dışı kararının icrasının durdurulmasını (stay of removal) talep etmesi ve ICE harekete geçmeden önce bu talebin kabul edilmesi gerekir. CLP'nin [itirazlar, gecikmeler ve federal mahkeme ekibindeki](/tr/practice-area/key-services/immigration-appeals-delays-and-federal-court) avukatlar, sınır dışı etme kararı verilmiş her dosyada durdurma meselesini ilk soru olarak ele alır; çünkü müvekkil çoktan sınır dışı edilmişse kazanılacak bir hukuki argümanın pek değeri kalmaz.
+Sınır dışı etme kararına karşı Göçmenlik İtiraz Kurulu'na (Board of Immigration Appeals, BIA) süresinde yapılan bir itiraz, sınır dışı edilmeyi otomatik olarak durdurur; bunun dışında neredeyse hiçbir başvuru bu etkiyi doğurmaz. İnsanlar, bekleyen her başvurunun kendilerini koruduğunu varsayarak yıllarca süren emeklerini, bazen de ülkede kalma imkânlarını kaybediyor. Peki göçmenlik itirazı sınır dışı edilmeyi durdurur mu? Yalnızca bir tür itiraz bunu kendiliğinden yapar. Diğerlerinde birinin sınır dışı kararının icrasının durdurulmasını (stay of removal) talep etmesi ve ICE harekete geçmeden önce bu talebin kabul edilmesi gerekir. CLP'nin [itirazlar, gecikmeler ve federal mahkeme ekibindeki](/tr/practice-area/key-services/immigration-appeals-delays-and-federal-court) avukatlar, sınır dışı etme kararı verilmiş her dosyada durdurma meselesini ilk soru olarak ele alır; çünkü müvekkil çoktan sınır dışı edilmişse kazanılacak bir hukuki argümanın pek değeri kalmaz.
 
 ## Göçmenlik itirazı sınır dışı edilmeyi ne zaman otomatik olarak durdurur
 
-Göçmenlik hâkiminin kararından itibaren 30 gün içinde Kurul'a itiraz bildirimi (Notice of Appeal) sunmak, mevzuat uyarınca otomatik bir durdurma doğurur. İtiraz derdest olduğu sürece ICE sınır dışı etme kararını uygulayamaz. Bu koruma Kurul karar verene kadar sürer. Koruma yalnızca süresinde yapılan itiraza bağlanır; 31. günde yapılan itiraz reddedilir ve karar kesinleşerek uygulanabilir hale gelir. Aynı otomatik koruma, bir kişinin duruşmayı kaçırması üzerine verilen gıyabi (in absentia) kararın kaldırılması için süresinde sunulan talep için de geçerlidir. Bu talebin sunulması, göçmenlik hâkimi talep hakkında karar verene kadar sınır dışı etmeyi durdurur.
+Göçmenlik hâkiminin sınır dışı etme kararından itibaren 30 gün içinde Kurul'a itiraz bildirimi (Notice of Appeal) sunmak, [mevzuat uyarınca](https://www.law.cornell.edu/cfr/text/8/1003.6) otomatik bir durdurma doğurur. İtiraz derdest olduğu sürece ICE sınır dışı etme kararını uygulayamaz. Bu koruma Kurul karar verene kadar sürer. Koruma yalnızca süresinde yapılan itiraza bağlanır; 31. günde yapılan itiraz normalde reddedilir ve karar kesinleşerek uygulanabilir hale gelir. Kasım 2026 tarihli bir kural çoğu dosyada 30 günü 10 güne indirmeyi öngörüyor; federal bir mahkeme kuralı 16 Aralık 2026'da askıya aldı, ancak kural yine de yürürlüğe girebilir; bu nedenle itirazınızı mümkün olduğunca erken yapın. Aynı otomatik koruma, bir kişinin duruşmayı kaçırması üzerine verilen gıyabi (in absentia) kararın kaldırılması için süresinde sunulan talep için de geçerlidir. Bu talebin sunulması, sınır dışı etmeyi yalnızca göçmenlik hâkimi talep hakkında karar verene kadar durdurur. Hâkim talebi reddederse Kurul'a yapılan itiraz bu korumayı devam ettirmez.
 
 ## Sınır dışı etmeyi kendiliğinden durdurmayan başvurular
 
 Sınır dışı etmeyi durdurmayan başvuruların listesi, çoğu kişinin tahmin ettiğinden uzundur.
 
 - Federal istinaf mahkemesine (court of appeals) sunulan temyiz başvurusu (petition for review). Kongre otomatik durdurmayı 1996'da kaldırdı. Mahkemeye ayrıca bir durdurma talebi sunmanız gerekir ve mahkeme ya da hükümetle yapılan bir düzenleme aksini öngörmedikçe hükümet, bu talep derdestken sizi sınır dışı edebilir. Uygulama daireden daireye değiştiği için davanızın bulunduğu yerde hangi kuralın geçerli olduğunu sorun.
+- Gıyabi kararın kaldırılması talebi dahil, reddedilen bir yeniden açma veya yeniden değerlendirme talebine karşı Kurul'a yapılan itiraz. Kurul takdir yetkisiyle sınır dışı etmeyi durdurabilir, ancak bunu sizin istemeniz gerekir.
 - Gıyabi kararın kaldırılması talebi dışındaki yeniden açma (motion to reopen) veya yeniden değerlendirme talepleri. Talebinizle birlikte Kurul'dan veya göçmenlik hâkiminden durdurma isteyebilirsiniz, ancak bu takdire bağlıdır ve zaman alır.
 - Federal bölge mahkemesinde açılan mandamus veya APA davası. Bu davalar gecikmeye ya da bir başvurunun reddine yöneliktir; sınır dışı etme kararına hiçbir etkileri yoktur ve bölge mahkemesinin genellikle kararın kendisi üzerinde yetkisi bulunmaz.
 - Habeas corpus dilekçesi. Bu dilekçe sınır dışı etmeye değil gözaltına itiraz eder; serbest bırakılmaya karar veren bir hâkim, ICE'ın kesinleşmiş bir kararı daha sonra uygulamasını engellemiş olmaz.

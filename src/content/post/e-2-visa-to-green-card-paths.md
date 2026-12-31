@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-10-04T14:47:05.665-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-2 Visa to Green Card: Routes for Treaty Investors"
   description: >-
@@ -50,7 +51,7 @@ Some E-2 investors qualify on their own record for the EB-1A extraordinary abili
 
 ## Timing and travel while the green card case is pending
 
-Two practical points catch E-2 investors off guard. First, if you file Form I-485 to adjust status in the United States, traveling abroad without advance parole is generally treated as abandoning the application. H-1B and L-1 holders have a special exception that lets them travel on their visas while an I-485 is pending; E-2 holders are not covered by it. Get the advance parole document before you travel.
+Two practical points catch E-2 investors off guard. First, if you file Form I-485 to adjust status in the United States, traveling abroad without advance parole is generally treated as abandoning the application. H-1B and L-1 holders have a special exception that lets them travel on their visas while an I-485 is pending; E-2 holders are not covered by it. Get the advance parole document before you travel. If you have ever stayed more than 180 days without lawful status, speak with a lawyer first, because advance parole [does not protect you from the three- and ten-year bars](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Approval of the I-485 is also discretionary, and a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) expects most people in temporary status to get their immigrant visa abroad (a lawsuit against the memo is pending as of December 2026), so weigh finishing the case at a consulate.
 
 Second, keep the E-2 business qualifying the whole time. Your E-2 status is your fallback if the immigrant case is delayed or denied, and the business must keep meeting the E-2 requirements at every renewal. For a broader comparison of the two investor tracks, our [E-2 and EB-5 comparison](/e-2-vs-eb-5-comparison) is a useful starting point.
 

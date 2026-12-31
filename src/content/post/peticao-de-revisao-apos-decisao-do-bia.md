@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-28T08:46:20.568-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petição de Revisão na Imigração: Recurso à Justiça Federal"
   description: >-
@@ -24,7 +25,7 @@ A petição de revisão (petition for review) é a única forma de levar um trib
 
 ## Onde e quando apresentar a petição de revisão
 
-Pela INA 242, a petição de revisão é apresentada no tribunal federal de apelação do circuito em que o juiz de imigração concluiu o processo, e não onde você mora hoje ou onde está detido. Os casos julgados pelos tribunais de imigração de Arlington ou de Sterling, na Virgínia, vão para o Quarto Circuito, e os casos de Nova York vão para o Segundo Circuito. O prazo de 30 dias é rígido e não se prorroga porque você apresentou uma moção de reabertura ou de reconsideração ao Conselho. Se você apresentar uma dessas moções, vai precisar de uma petição de revisão separada contra a decisão do Conselho sobre ela, com o seu próprio prazo de 30 dias.
+Pela INA 242, a petição de revisão é apresentada no tribunal federal de apelação do circuito em que o juiz de imigração concluiu o processo, e não onde você mora hoje ou onde está detido. Os casos julgados pelos tribunais de imigração de Annandale ou de Sterling, na Virgínia, vão para o Quarto Circuito, e os casos de Nova York vão para o Segundo Circuito. O [prazo de 30 dias](https://www.law.cornell.edu/uscode/text/8/1252) é rígido, você não deve contar com uma prorrogação, e ele não muda porque você apresentou uma moção de reabertura ou de reconsideração ao Conselho. Se você apresentar uma dessas moções, vai precisar de uma petição de revisão separada contra a decisão do Conselho sobre ela, com o seu próprio prazo de 30 dias. Atenção a uma armadilha: se você já tinha uma ordem de remoção e o seu caso tratava apenas da suspensão da remoção por risco de perseguição (withholding of removal) ou da Convenção contra a Tortura, os 30 dias contam a partir da ordem de remoção, e não da decisão do Conselho (*Riley v. Bondi*, 2025).
 
 Os tribunais federais distritais não têm papel nenhum nessa etapa. O Congresso concentrou toda a revisão das ordens de remoção nos tribunais de apelação, então uma petição de habeas ou uma ação com base na Administrative Procedure Act (APA) não pode ser usada para atacar a própria ordem de remoção, embora a nossa atuação em [habeas corpus contra a detenção migratória](/pt/practice-area/key-services/habeas-corpus) ainda possa contestar a sua detenção no tribunal distrital enquanto a petição de revisão tramita.
 
@@ -40,7 +41,7 @@ Alguns circuitos têm acordos permanentes pelos quais o governo se compromete a 
 
 O tribunal revê os autos administrativos, ou seja, a transcrição, as provas e as decisões do tribunal de imigração e do Conselho. Ele não ouve depoimentos nem aceita provas novas. Revê apenas as questões que você levantou perante o Conselho, porque a lei exige o esgotamento das vias administrativas. A Suprema Corte decidiu em *Santos-Zacaria v. Garland* que essa exigência de esgotamento não é jurisdicional e não obriga você a pedir reconsideração ao Conselho, mas as questões nunca apresentadas ao Conselho continuam, em geral, perdidas.
 
-Os critérios de revisão são deferentes quanto aos fatos e independentes quanto ao direito. As conclusões de fato, inclusive sobre credibilidade, são mantidas se estiverem apoiadas em provas substanciais (substantial evidence), o que significa que o tribunal só reforma a decisão se qualquer julgador razoável fosse obrigado a chegar à conclusão oposta. As questões de direito são revistas de forma integral (de novo), com alguma deferência à interpretação razoável que o Conselho dá, em decisões publicadas, a termos ambíguos da lei.
+Os critérios de revisão são deferentes quanto aos fatos e independentes quanto ao direito. As conclusões de fato, inclusive sobre credibilidade, são mantidas se estiverem apoiadas em provas substanciais (substantial evidence), o que significa que o tribunal só reforma a decisão se qualquer julgador razoável fosse obrigado a chegar à conclusão oposta. As questões de direito são revistas de forma integral (de novo). Desde a decisão da Suprema Corte de 2024 em *Loper Bright Enterprises v. Raimondo*, o tribunal já não acata a leitura que o Conselho faz de uma lei só porque a lei é ambígua.
 
 ## Limites à competência do tribunal
 

@@ -51,7 +51,7 @@ post:
 
     <h2>A guide to the stages</h2>
     <h3>Keeping status while in the United States</h3>
-    <p>Your authorized stay is set by the admit-until date on Form I-94, not by your visa. File any extension or change of status before that date; a timely filing keeps you in a period of authorized stay while USCIS decides. Workers in H-1B, L-1, O-1, E and TN status may keep working for the same employer for up to 240 days after the I-94 expires while a timely extension is pending, and may remain up to 60 days after a job ends. F-1 students have a 60-day grace period after their program or OPT; J-1 and M-1 students have 30 days.</p>
+    <p>Your authorized stay is set by the admit-until date on Form I-94, not by your visa. File any extension or change of status before that date; a timely filing keeps you in a period of authorized stay while USCIS decides. Workers in H-1B, L-1, O-1, E and TN status may keep working for the same employer for up to 240 days after the I-94 expires while a timely extension is pending, and may generally remain for up to 60 days after a job ends, or until the I-94 date if that comes first. F-1 students have a 60-day grace period after their program or OPT; J-1 and M-1 students have 30 days.</p>
     <h3>Protecting a green card while abroad</h3>
     <p>A green card is not a valid entry document after an absence of a year or more, and an absence over 180 days lets CBP question whether you abandoned your residence. For a trip of a year or longer, obtain a re-entry permit before leaving; you must file and complete biometrics in the United States. A permit guards against abandonment but not continuous residence for naturalization; residents sent abroad by the U.S. government or qualifying American employers can file Form N-470 before departure to preserve it.</p>
     <h3>Becoming a citizen</h3>
@@ -61,8 +61,8 @@ post:
 
     <h2>Common mistakes</h2>
     <ul>
-      <li><strong>Staying after a denial.</strong> If an extension or change is denied after the I-94 has expired, unlawful presence begins at the denial; more than 180 days triggers a three-year bar on departure and one year a ten-year bar.</li>
-      <li><strong>Traveling without advance parole.</strong> Leaving with a pending I-485 and no advance parole abandons the application unless you hold valid H or L status.</li>
+      <li><strong>Staying after a denial.</strong> If an extension or change is denied after the I-94 has expired, unlawful presence generally begins the day after the denial; more than 180 days triggers a three-year bar on departure and one year a ten-year bar.</li>
+      <li><strong>Traveling without advance parole.</strong> Leaving with a pending I-485 and no approved advance parole usually abandons the application; H-1B, L, K-3 and V holders who return on a valid visa have exceptions. Advance parole does not cure an overstay: since August 14, 2026, leaving after more than 180 days of unlawful presence triggers the three-year or ten-year bar <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">even with an approved document</a>.</li>
       <li><strong>Long absences before naturalization.</strong> A trip of more than six months is presumed to break continuous residence; a year or more breaks it and restarts the clock.</li>
       <li><strong>Studying on a B-2.</strong> A visitor may not enroll in a course of study until a change to F-1 is approved.</li>
     </ul>
@@ -110,11 +110,13 @@ faq:
   - question: Can I travel while my green card application is pending?
     answer: >-
       Only with an approved advance parole document or, in limited cases, valid
-      H or L status. Leaving while Form I-485 is pending without advance parole
-      abandons the application, and leaving while the I-131 itself is pending
-      abandons that request. Even with advance parole, anyone with prior
-      unlawful presence, a removal order or a criminal record should have the
-      trip reviewed before booking.
+      H, L, K-3 or V status. Leaving while Form I-485 is pending without an
+      approved document usually abandons the application; a pending I-131 is not
+      enough. Advance parole does not protect you from the unlawful presence
+      bars: since August 14, 2026, leaving after more than 180 days of unlawful
+      presence triggers a three-year or ten-year bar, even with the document.
+      Anyone with such a period, a removal order or a criminal record should
+      have the trip reviewed before booking.
   - question: What is the J-1 two-year home residency requirement?
     answer: >-
       Under INA 212(e), certain exchange visitors must return to their home
@@ -133,8 +135,10 @@ faq:
       needed.
   - question: What happens if my extension is denied after my I-94 expired?
     answer: >-
-      You are out of status on the date of the denial and unlawful presence
-      starts to accrue from that day. More than 180 days of unlawful presence
+      You are out of status, and unlawful presence generally starts to accrue
+      the day after the denial. If USCIS denied the request as frivolous, as
+      filed late or because you worked without authorization, the days count
+      from the I-94 date instead. More than 180 days of unlawful presence
       triggers a three-year bar when you depart, and one year or more triggers a
       ten-year bar. USCIS may also issue a Notice to Appear. Options include a
       motion to reopen or reconsider, prompt departure and a consular

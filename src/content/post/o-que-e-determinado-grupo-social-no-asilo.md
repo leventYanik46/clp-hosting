@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-11T11:56:37.848-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asilo por determinado grupo social: o teste de três partes"
   description: >-
@@ -34,7 +35,7 @@ A característica precisa ser algo que você não pode mudar ou não deveria ter
 
 ### Particularidade
 
-O grupo precisa de limites claros: quem lê a definição deve conseguir dizer quem está dentro e quem está fora. Grupos definidos por termos amplos ou subjetivos falham. Em Matter of S-E-G-, o Conselho rejeitou um grupo de jovens que resistem ao recrutamento por gangues em parte por esse motivo, porque juventude, resistência e recrutamento não têm contornos fixos. Pessoas ricas e pessoas que voltaram do exterior foram rejeitadas pela mesma razão. Um grupo definido por nacionalidade, mais gênero, mais um vínculo ou uma condição específica costuma passar.
+O grupo precisa de limites claros: quem lê a definição deve conseguir dizer quem está dentro e quem está fora. Grupos definidos por termos amplos ou subjetivos falham. Em Matter of S-E-G-, o Conselho rejeitou um grupo de jovens que resistem ao recrutamento por gangues em parte por esse motivo, porque juventude, resistência e recrutamento não têm contornos fixos. Pessoas ricas e pessoas que voltaram do exterior foram rejeitadas pela mesma razão. Em julho de 2025, o Conselho acrescentou que um grupo definido [apenas pelo sexo, ou pelo sexo e pela nacionalidade](https://www.justice.gov/eoir/media/1408366/dl?inline), é amplo demais.
 
 ### Distinção social
 
@@ -42,7 +43,7 @@ A sociedade em questão precisa perceber o grupo como um grupo distinto. Isso n�
 
 ## A armadilha da circularidade
 
-O erro de redação mais comum é definir o grupo pelo dano. Pessoas visadas pelo cartel, ou mulheres ameaçadas pelos ex-companheiros, não funciona como definição, porque o grupo não existiria sem a perseguição, e a lei exige que o grupo exista independentemente dela. A saída é descrever a característica que fez de você um alvo, e não o fato de ter sido visado: a família à qual você pertence, a relação em que você estava e da qual não conseguia sair, a função que você exercia. A conduta do perseguidor pode então servir como prova de que a sociedade vê o grupo como distinto, o que é um uso diferente dos mesmos fatos.
+O erro de redação mais comum é definir o grupo pelo dano. Pessoas visadas pelo cartel, ou mulheres ameaçadas pelos ex-companheiros, não funciona como definição, porque o grupo não existiria sem a perseguição, e a lei exige que o grupo exista independentemente dela. A saída é descrever a característica que fez de você um alvo, e não o fato de ter sido visado: a família à qual você pertence, a função que você exercia, a experiência passada que você compartilha com outras pessoas. A conduta do perseguidor pode então servir como prova de que a sociedade vê o grupo como distinto, o que é um uso diferente dos mesmos fatos.
 
 ## Nexo: um motivo central
 
@@ -50,9 +51,9 @@ Definir um grupo válido é metade do trabalho. Você também precisa demonstrar
 
 ## Grupos já reconhecidos e grupos ainda em disputa
 
-Alguns grupos se apoiam em precedentes consolidados. A orientação sexual é reconhecida desde Matter of Toboso-Alfonso, de 1990. Mulheres de determinada tribo que se opõem à mutilação genital feminina foram reconhecidas em Matter of Kasinga, de 1996. A família como grupo social foi aceita em muitos circuitos, embora a questão do nexo nos casos familiares seja intensamente discutida.
+Alguns grupos se apoiam em precedentes consolidados. A orientação sexual é reconhecida desde Matter of Toboso-Alfonso, de 1990. Mulheres de determinada tribo que se opõem à mutilação genital feminina foram reconhecidas em Matter of Kasinga, de 1996. A família como grupo social foi aceita em muitos circuitos, mas em setembro de 2025 o Procurador-Geral (Attorney General) [restabeleceu uma regra mais rígida](https://www.justice.gov/eoir/media/1412686/dl?inline): a própria família precisa ser definida com particularidade e ser socialmente distinta. A questão do nexo nos casos familiares também é intensamente discutida.
 
-Outros grupos tiveram uma década turbulenta. Pedidos de sobreviventes de violência doméstica que não conseguiam sair da relação, e pedidos de pessoas que resistiram às gangues ou as deixaram, viram precedentes serem proferidos, anulados e restabelecidos mais de uma vez. No momento em que este texto foi escrito, esses pedidos são decididos caso a caso com base nas provas, com variação real entre os circuitos. Isso não é motivo para abandoná-los; é motivo para construir as provas sobre distinção social e nexo com mais cuidado do que um pedido em terreno consolidado exigiria.
+Outros grupos tiveram uma década turbulenta. Pedidos de sobreviventes de violência doméstica que não conseguiam sair da relação, e pedidos de pessoas que resistiram às gangues ou as deixaram, viram precedentes serem proferidos, anulados e restabelecidos mais de uma vez, e as regras atuais são rígidas. Em setembro de 2025, o Procurador-Geral [restabeleceu Matter of A-B-](https://www.justice.gov/eoir/media/1412696/dl?inline) e derrubou a decisão que havia reconhecido mulheres que não conseguiam sair de uma relação violenta; em maio de 2026, o Conselho [rejeitou por circularidade um grupo definido dessa forma](https://www.justice.gov/eoir/media/1439986/dl?inline). Se o perseguidor for um particular, você também precisa demonstrar que o governo não quer ou não consegue proteger você. No momento em que este texto foi escrito, esses pedidos ainda são decididos caso a caso com base nas provas, com variação real entre os circuitos. Isso não é motivo para abandoná-los; é motivo para construir as provas sobre distinção social e nexo com mais cuidado do que um pedido em terreno consolidado exigiria.
 
 ## Como definir o seu grupo antes da audiência
 

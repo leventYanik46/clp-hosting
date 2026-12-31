@@ -1,7 +1,7 @@
 ---
 title: "İltica Sahibi Green Card Başvurusunu Ne Zaman Yapabilir?"
 excerpt: >-
-  İltica sahibi, karardan sonra bir yıl fiziksel olarak bulunduktan sonra Form I-485 dosyalayabilir. Süreyi hangi tarih başlatır, seyahat nasıl sayılır, aile ne zaman başvurur.
+  İltica sahibinin green card'ı için bir yıl fiziksel bulunma gerekir ve USCIS bunu karar verirken ölçer. Süreyi hangi tarih başlatır, seyahat nasıl sayılır, aile ne zaman başvurur.
 category: Immigration Law
 lang: tr
 translationGroup: when-can-asylee-apply-for-green-card
@@ -12,38 +12,39 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-09-25T17:58:45.423-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Sahibi Green Card: Bir Yıl Kuralı ve Başvuru Zamanı"
   description: >-
-    İltica sahibi green card başvurusunu karardan sonra bir yıl ABD'de bulunduktan sonra yapabilir. Süre nasıl sayılır, aile ne zaman başvurur, gecikmenin bedeli.
+    İltica sahibinin green card alması için bir yıl fiziksel bulunma gerekir; USCIS bunu karar verirken ölçer. Form I-485 ne zaman sunulur, aile ne zaman başvurur?
 seo:
   title: "İltica Sahibi Green Card: Bir Yıl Kuralı ve Başvuru Zamanı"
   description: >-
-    İltica sahibi green card başvurusunu karardan sonra bir yıl ABD'de bulunduktan sonra yapabilir. Süre nasıl sayılır, aile ne zaman başvurur, gecikmenin bedeli.
+    İltica sahibinin green card alması için bir yıl fiziksel bulunma gerekir; USCIS bunu karar verirken ölçer. Form I-485 ne zaman sunulur, aile ne zaman başvurur?
 ---
-İltica sahibi (asylee), iltica kararından sonra ABD'de bir yıl fiziksel olarak bulunduktan sonra green card başvurusu yapabilir. Bu cümle, insanların sıkça yanlış anladığı üç soruyu gizler: yılı hangi tarih başlatır, yurt dışında geçirilen süre sayılır mı ve eş ya da çocuk ne zaman başvurur. Dördüncü bir soruyu da gizler; çünkü kanun iltica sahiplerinin statü düzeltmesi (adjustment of status) için bir son tarih öngörmez ve pek çok kişi son tarih olmamasını acele etmeye gerek olmadığı şeklinde yorumlar. [İltica yoluyla green card](/tr/practice-area/key-services/green-card-through-asylum) uygulamamız asıl ve türev iltica sahipleri için Form I-485 başvurularını yürütür; bu yazı da dört soruyu karşınıza çıktıkları sırayla cevaplıyor.
+İltica sahibinin (asylee) green card alabilmesi için iltica kararından sonra ABD'de bir yıl fiziksel olarak bulunmuş olması gerekir; USCIS bu yılı başvuru tarihinde değil, dosyaya karar verirken ölçer. Bu kural, insanların sıkça yanlış anladığı üç soruyu gizler: yılı hangi tarih başlatır, yurt dışında geçirilen süre sayılır mı ve eş ya da çocuk ne zaman başvurur. Dördüncü bir soruyu da gizler; çünkü kanun iltica sahiplerinin statü düzeltmesi (adjustment of status) için bir son tarih öngörmez ve pek çok kişi son tarih olmamasını acele etmeye gerek olmadığı şeklinde yorumlar. [İltica yoluyla green card](/tr/practice-area/key-services/green-card-through-asylum) uygulamamız asıl ve türev iltica sahipleri için Form I-485 başvurularını yürütür; bu yazı da dört soruyu karşınıza çıktıkları sırayla cevaplıyor.
 
 ## İltica sahibi green card için bir yıl kuralı
 
-INA 209(b), iltica kararından sonra en az bir yıl ABD'de fiziksel olarak bulunmuş bir iltica sahibinin statüsünü USCIS'in düzeltmesine imkan tanır. Yıl, karar tarihinde başlar. Olumlu bir başvuruda bu tarih, onay önerisinin (recommended approval) tarihi değil, USCIS onay mektubundaki tarihtir. Göçmenlik mahkemesinde kazanılan bir davada ise hakimin kararının tarihidir; hükümet bu karara itiraz ettiyse, saymaya başlamadan önce hangi tarihin esas alınacağını avukatınıza sorun, çünkü iltica kararının kesinleşmiş olması gerekir.
+INA 209(b), iltica kararından sonra en az bir yıl ABD'de fiziksel olarak bulunmuş bir iltica sahibinin statüsünü USCIS'in düzeltmesine imkan tanır. Yıl, karar tarihinde başlar. Olumlu bir başvuruda bu, USCIS onay mektubundaki tarihtir. Göçmenlik mahkemesinde kazanılan bir davada ise hakimin kararının tarihidir; hükümet bu karara itiraz ettiyse, saymaya başlamadan önce hangi tarihin esas alınacağını avukatınıza sorun, çünkü iltica kararının kesinleşmiş olması gerekir.
 
-Fiziksel bulunma, ülke içinde geçirilen günler demektir. Yurt dışına yapılan bir seyahat sayacı sıfırlamaz, ancak dışarıda geçirdiğiniz günler süreye eklenmez; dolayısıyla ilk yıl içinde ABD dışında altı hafta geçiren bir iltica sahibi, yıldönümünden altı hafta sonra uygun hale gelir. Her çıkışın ve dönüşün tarihli bir listesini tutun; USCIS bunu I-485'te soracaktır ve kendi kaydınız, pasaport damgalarından yapılacak bir yeniden oluşturmadan daha güvenilirdir.
+Fiziksel bulunma, ülke içinde geçirilen günler demektir. Yurt dışına yapılan bir seyahat sayacı sıfırlamaz, ancak dışarıda geçirdiğiniz günler süreye eklenmez; dolayısıyla ilk yıl içinde ABD dışında altı hafta geçiren bir iltica sahibi, bir yıllık süreyi yıldönümünden altı hafta sonra tamamlar. Her çıkışın ve dönüşün tarihli bir listesini tutun; USCIS bunu I-485'te soracaktır ve kendi kaydınız, pasaport damgalarından yapılacak bir yeniden oluşturmadan daha güvenilirdir.
 
-Başvurunuzu yılın tamamlandığı gün veya sonrasında yapın. Erken dosyalanan bir I-485 iade edilir veya reddedilir ve başvuru ücreti geri ödenmez.
+Başvurunuzu yıl dolmadan da yapabilirsiniz, çünkü [USCIS bir yılı başvuruyu aldığında değil, karar verirken kontrol eder](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees). Erken başvurunun ise bir bedeli vardır: USCIS sizden ek delil isteyebilir ve iltica kararının üzerinden bir yıl geçmesini beklerseniz dosyanın daha hızlı işlenebileceğini belirtir. Zamanlamaya karar vermeden önce bir avukatla görüşün.
 
 ## USCIS'in kontrol ettiği diğer şartlar
 
-Bir yıl kuralı giriş kapısıdır, ancak INA 209(b) ve 8 CFR 209.2 uyarınca dört şart daha uygulanır. İlticanızın sona erdirilmemiş olması gerekir. Mülteci tanımını karşılamaya devam etmeniz veya bu tanımı karşılayan birinin eşi ya da çocuğu olmanız gerekir; statü düzeltmesinden önce kendi ülkenize yapılacak bir seyahatin tehlikeli olmasının nedeni budur. Başka bir ülkeye kalıcı olarak yerleşmemiş olmanız gerekir. Ve kabul edilebilir olmanız veya Form I-602 ile bir muafiyete hak kazanmanız gerekir; iltica sahipleri kamu yükü (public charge), iş gücü sertifikası (labor certification) ve giriş belgesi gerekçelerinden muaftır ve diğer gerekçelerin çoğu için muafiyet verilebilir. Bunu [iltica sahipleri için kabul edilemezlik muafiyetleri](/tr/iltica-sahibi-kabul-edilemezlik-muafiyeti-i-602) hakkındaki yazımızda açıklıyoruz.
+Bir yıl kuralı giriş kapısıdır, ancak INA 209(b) ve 8 CFR 209.2 uyarınca dört şart daha uygulanır ve hepsini karşılasanız bile onay takdire bağlıdır. İlticanızın sona erdirilmemiş olması gerekir. Mülteci tanımını karşılamaya devam etmeniz veya bu tanımı karşılayan birinin eşi ya da çocuğu olmanız gerekir; statü düzeltmesinden önce kendi ülkenize yapılacak bir seyahatin tehlikeli olmasının nedeni budur. Başka bir ülkeye kalıcı olarak yerleşmemiş olmanız gerekir. Ve kabul edilebilir olmanız veya Form I-602 ile bir muafiyete hak kazanmanız gerekir; iltica sahipleri kamu yükü (public charge), iş gücü sertifikası (labor certification) ve giriş belgesi gerekçelerinden muaftır ve diğer gerekçelerin çoğu için muafiyet verilebilir. Bunu [iltica sahipleri için kabul edilemezlik muafiyetleri](/tr/iltica-sahibi-kabul-edilemezlik-muafiyeti-i-602) hakkındaki yazımızda açıklıyoruz.
 
 ## Türev lehtarlar ne zaman başvurur
 
-Her türev iltica sahibi, kendi bir yılını tamamladıktan sonra ayrı bir Form I-485 dosyalar. Süre, türev lehtarın statüyü nasıl aldığına göre farklı sayılır.
+Her türev iltica sahibi ayrı bir Form I-485 dosyalar ve USCIS karar verdiğinde kendi bir yılını doldurmuş olması gerekir. Süre, türev lehtarın statüyü nasıl aldığına göre farklı sayılır.
 
 - I-589'unuza dahil edilen ve karar sırasında ABD'de bulunan eş veya çocuk, sizinle aynı tarihten itibaren sayar.
 - Onaylanmış bir Form I-730 ile yurt dışından gelen akraba, ABD'ye iltica sahibi olarak kabul edildiği tarihten itibaren sayar.
 - Zaten ABD'de bulunan ve I-730'u onaylanan akraba, onay tarihinden itibaren sayar.
 
-Bu nedenle aileler aşamalı olarak uygun hale gelir ve herkesin birlikte başvurması şartı yoktur. Karardan sonra 21 yaşına giren türev lehtar çocuk, türev iltica sahibi statüsünü kaybetmez ve yine de statü düzeltmesi yapabilir. Karardan sonraki evlilik veya boşanma daha zor bir soru doğurur, çünkü yönetmelik türev lehtarın statü düzeltmesi sırasında bir mültecinin eşi veya çocuğu olmaya devam edip etmediğini sorar; USCIS bu tür pek çok durumda türev statünün devam ettiğini kabul etmiştir, ancak cevap zamanlamaya bağlıdır; bu yüzden tavsiyeyi bir ret kararından sonra değil, başvurudan önce alın. Sizinle ilişkisi sona eren veya kendi ailesi için dilekçe vermek isteyen türev lehtar, nunc pro tunc, yani geriye dönük olarak asıl başvurucu sıfatıyla iltica talep edebilir ve bu temelde statü düzeltmesi yapabilir.
+Bu nedenle aileler aşamalı olarak uygun hale gelir ve herkesin birlikte başvurması şartı yoktur. Siz I-589'u sunduktan sonra 21 yaşını dolduran türev lehtar çocuk genellikle Çocuk Statüsünü Koruma Yasası (CSPA) ile korunur ve yine de statü düzeltmesi yapabilir. Evlilik ve boşanma farklıdır: evlenen çocuk veya sizden boşanan eş iltica sahibi statüsünü korur, ancak [artık türev lehtar olarak statü düzeltmesi yapamaz](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). Aile üyeleriniz statü düzeltmesi yapmadan önce siz ABD vatandaşı olursanız da aynı sonuç doğar. Bu yüzden tavsiyeyi bir ret kararından sonra değil, başvurudan önce alın. Bu durumdaki kişi veya kendi ailesi için dilekçe vermek isteyen türev lehtar, nunc pro tunc, yani geriye dönük olarak asıl başvurucu sıfatıyla iltica talep edebilir ve bu temelde statü düzeltmesi yapabilir.
 
 ## Beklemek neden bir hatadır
 

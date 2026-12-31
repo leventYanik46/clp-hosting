@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-11T11:56:37.848-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Belirli Bir Sosyal Grup ve İltica: Üç Aşamalı Test"
   description: >-
@@ -34,7 +35,7 @@ Başlangıç noktası, Kurul'un 1985 tarihli Matter of Acosta kararıdır. Bu ka
 
 ### Belirginlik
 
-Grubun net sınırları olmalıdır: tanıma bakan biri, kimin grubun içinde kimin dışında olduğunu söyleyebilmelidir. Geniş veya öznel terimlerle tanımlanan gruplar başarısız olur. Kurul, Matter of S-E-G- kararında çete üyeliğine katılmayı reddeden genç erkeklerden oluşan bir grubu kısmen bu gerekçeyle reddetmiştir, çünkü gençlik, direnme ve üyeliğe katılım kavramlarının hiçbirinin sabit sınırları yoktur. Varlıklı kişiler ve yurt dışından dönen kişiler de aynı nedenle başarısız olmuştur. Uyruk, cinsiyet ve belirli bir ilişki veya statünün birleşimiyle tanımlanan bir grup ise genellikle bu aşamayı geçer.
+Grubun net sınırları olmalıdır: tanıma bakan biri, kimin grubun içinde kimin dışında olduğunu söyleyebilmelidir. Geniş veya öznel terimlerle tanımlanan gruplar başarısız olur. Kurul, Matter of S-E-G- kararında çete üyeliğine katılmayı reddeden genç erkeklerden oluşan bir grubu kısmen bu gerekçeyle reddetmiştir, çünkü gençlik, direnme ve üyeliğe katılım kavramlarının hiçbirinin sabit sınırları yoktur. Varlıklı kişiler ve yurt dışından dönen kişiler de aynı nedenle başarısız olmuştur. Kurul Temmuz 2025'te, [yalnızca cinsiyetle ya da cinsiyet ve uyrukla](https://www.justice.gov/eoir/media/1408366/dl?inline) tanımlanan bir grubun da fazla geniş olduğuna karar verdi.
 
 ### Toplumsal ayırt edilebilirlik
 
@@ -42,7 +43,7 @@ Grubun net sınırları olmalıdır: tanıma bakan biri, kimin grubun içinde ki
 
 ## Döngüsellik tuzağı
 
-En yaygın tanımlama hatası, grubu zararın kendisiyle tanımlamaktır. "Kartelin hedef aldığı kişiler" veya "eski partnerleri tarafından tehdit edilen kadınlar" tanım olarak başarısız olur, çünkü zulüm olmasaydı grup var olmazdı; oysa hukuk, grubun zulümden bağımsız olarak var olmasını şart koşar. Çıkış yolu, hedef alınmayı değil, sizi hedef haline getiren özelliği anlatmaktır: ait olduğunuz aile, içinde bulunduğunuz ve terk edemediğiniz ilişki, üstlendiğiniz rol. Zulmedenin davranışı bu durumda toplumun grubu ayrı bir grup olarak gördüğünün kanıtı olarak kullanılabilir; bu, aynı olguların farklı bir kullanımıdır.
+En yaygın tanımlama hatası, grubu zararın kendisiyle tanımlamaktır. "Kartelin hedef aldığı kişiler" veya "eski partnerleri tarafından tehdit edilen kadınlar" tanım olarak başarısız olur, çünkü zulüm olmasaydı grup var olmazdı; oysa hukuk, grubun zulümden bağımsız olarak var olmasını şart koşar. Çıkış yolu, hedef alınmayı değil, sizi hedef haline getiren özelliği anlatmaktır: ait olduğunuz aile, üstlendiğiniz rol, başkalarıyla paylaştığınız geçmiş deneyim. Zulmedenin davranışı bu durumda toplumun grubu ayrı bir grup olarak gördüğünün kanıtı olarak kullanılabilir; bu, aynı olguların farklı bir kullanımıdır.
 
 ## Bağlantı: temel nedenlerden biri
 
@@ -50,9 +51,9 @@ Geçerli bir grup tanımlamak işin yarısıdır. Ayrıca bu gruba üyeliğinizi
 
 ## Tanınan gruplar ve hâlâ tartışmalı olan gruplar
 
-Bazı gruplar yerleşik içtihada dayanır. Cinsel yönelim, 1990 tarihli Matter of Toboso-Alfonso kararından bu yana tanınmaktadır. Kadın sünnetine karşı çıkan belirli bir kabileden kadınlar, 1996 tarihli Matter of Kasinga kararıyla tanınmıştır. Sosyal grup olarak aile pek çok dairede kabul görmüştür, ancak aile davalarında bağlantı sorusu sert biçimde tartışılır.
+Bazı gruplar yerleşik içtihada dayanır. Cinsel yönelim, 1990 tarihli Matter of Toboso-Alfonso kararından bu yana tanınmaktadır. Kadın sünnetine karşı çıkan belirli bir kabileden kadınlar, 1996 tarihli Matter of Kasinga kararıyla tanınmıştır. Sosyal grup olarak aile pek çok dairede kabul görmüştür, ancak ABD Adalet Bakanı (Attorney General) Eylül 2025'te [daha katı bir kuralı yeniden yürürlüğe koydu](https://www.justice.gov/eoir/media/1412686/dl?inline): ailenin kendisi de belirgin biçimde tanımlanmalı ve toplumda ayırt edilebilir olmalıdır. Aile davalarında bağlantı sorusu da sert biçimde tartışılır.
 
-Diğer gruplar ise çalkantılı bir on yıl geçirmiştir. İlişkiden çıkamayan aile içi şiddet mağdurlarının talepleri ile çetelere direnen veya çetelerden ayrılan kişilerin talepleri hakkında birden fazla kez içtihat oluşturulmuş, kaldırılmış ve yeniden yürürlüğe konulmuştur. Bu yazının yazıldığı tarih itibarıyla bu talepler, daireler arasında gerçek farklılıklarla birlikte, kanıtlarına göre dosya bazında karara bağlanmaktadır. Bu, onlardan vazgeçmek için bir neden değildir; toplumsal ayırt edilebilirlik ve bağlantı konusundaki kaydı, yerleşik bir zemine dayanan bir talebin gerektireceğinden daha özenle oluşturmak için bir nedendir.
+Diğer gruplar ise çalkantılı bir on yıl geçirmiştir. İlişkiden çıkamayan aile içi şiddet mağdurlarının talepleri ile çetelere direnen veya çetelerden ayrılan kişilerin talepleri hakkında birden fazla kez içtihat oluşturulmuş, kaldırılmış ve yeniden yürürlüğe konulmuştur; bugünkü kurallar ise katıdır. ABD Adalet Bakanı Eylül 2025'te [Matter of A-B- kararını yeniden yürürlüğe koydu](https://www.justice.gov/eoir/media/1412696/dl?inline) ve şiddet içeren bir ilişkiden çıkamayan kadınları tanıyan kararı geçersiz kıldı; Kurul da Mayıs 2026'da [bu şekilde tanımlanan bir grubu](https://www.justice.gov/eoir/media/1439986/dl?inline) döngüsel bularak reddetti. Zulmeden özel bir kişiyse, devletin sizi korumak istemediğini veya koruyamadığını da göstermeniz gerekir. Bu yazının yazıldığı tarih itibarıyla bu talepler hâlâ, daireler arasında gerçek farklılıklarla birlikte, kanıtlarına göre dosya bazında karara bağlanmaktadır. Bu, onlardan vazgeçmek için bir neden değildir; toplumsal ayırt edilebilirlik ve bağlantı konusundaki kaydı, yerleşik bir zemine dayanan bir talebin gerektireceğinden daha özenle oluşturmak için bir nedendir.
 
 ## Duruşmadan önce grubunuzu nasıl tanımlamalısınız
 

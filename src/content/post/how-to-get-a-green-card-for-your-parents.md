@@ -12,6 +12,7 @@ image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
 imageHeight: 3333
 publishDate: 2025-12-23T00:17:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/how-to-get-a-green-card-for-your-parents
   description: >-
@@ -49,9 +50,9 @@ If the parents are living in Turkey, the process begins in the United States. Th
 
 ## If the Parents Are Already in the United States
 
-If the parents are already in the U.S., the entire process may be completed from within the country. Entering on a tourist visa, holding another legal status, or even being out of status does not automatically prevent eligibility. The most critical requirement is that the parents entered the U.S. lawfully.
+If the parents are already in the U.S., the entire process may be completed from within the country. Entering on a tourist visa, holding another legal status, or even being out of status does not automatically prevent eligibility. The most critical requirement is that the parents entered the U.S. lawfully. Approval is still discretionary: a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) tells officers to weigh, among other things, a failure to leave on time (a lawsuit against the memo is pending as of December 2026).
 
-In these cases, the immigrant petition and the Adjustment of Status application may be filed simultaneously, allowing the parents to transition to permanent resident status without leaving the United States.
+In these cases, the immigrant petition and the Adjustment of Status application may be filed simultaneously, so the parents can wait for the decision without leaving the United States.
 
 ## Is Applying for a Green Card Always the Right Choice for Parents on a Tourist Visa?
 
@@ -65,7 +66,7 @@ It is also important to remember that once parents receive a Green Card, they be
 
 ## Travel Restrictions During U.S.-Based Applications
 
-One critical issue in U.S.-based applications is travel restriction. After filing, parents generally cannot leave the United States until they receive Advance Parole (travel authorization). Currently, this travel document may take 8–12 months, and in some cases even longer.
+One critical issue in U.S.-based applications is travel restriction. After filing, parents generally cannot leave the United States until they receive Advance Parole (travel authorization). The USCIS processing times page shows the current wait. Advance Parole protects the application, but not a parent who has stayed more than 180 days without lawful status: since August 14, 2026, leaving [can trigger a three- or ten-year bar even with Advance Parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Speak with a lawyer before anyone books a ticket.
 
 If this is not clearly discussed beforehand, parents may feel unexpectedly “stuck” in the United States, which can cause stress and frustration.
 

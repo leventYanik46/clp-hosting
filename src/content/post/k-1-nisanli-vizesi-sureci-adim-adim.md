@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-18T13:05:44.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "K-1 Nişanlı Vizesi Süreci: I-129F, NVC, Mülakat, Giriş"
   description: >-
@@ -58,9 +59,9 @@ Evlilik bir adliye nikâhı da olabilir. Önemli olan resmi bir evlilik belgesid
 
 ## Düğünden sonra neler olur
 
-K-1, dosyanın yalnızca yarısıdır. Evlilikten sonra yeni eş, statü düzeltmesi (adjustment of status) için Form I-485'i Form I-864, Form I-765 ve Form I-131 ile birlikte USCIS'e sunar. Ayrı bir I-130'a gerek yoktur; çünkü onaylanmış I-129F ve dilekçe sahibiyle yapılan evlilik başvurunun dayanağıdır. Mülakat ve şartlı oturum dahil bu aşama [K-1 statü düzeltmesi nasıl işler](/tr/k-1-sonrasi-evlilik-ve-statu-duzenlemesi) yazımızda ele alınmaktadır.
+K-1, dosyanın yalnızca yarısıdır. Evlilikten sonra yeni eş, statü düzeltmesi (adjustment of status) için Form I-485'i, tıbbi muayene formu olan Form I-693, Form I-864, Form I-765 ve Form I-131 ile birlikte USCIS'e sunar. Ayrı bir I-130'a gerek yoktur; çünkü onaylanmış I-129F ve dilekçe sahibiyle yapılan evlilik başvurunun dayanağıdır. Mülakat ve şartlı oturum dahil bu aşama [K-1 statü düzeltmesi nasıl işler](/tr/k-1-sonrasi-evlilik-ve-statu-duzenlemesi) yazımızda ele alınmaktadır.
 
-Giriş ile statü düzeltmesi arasındaki dönem için iki uyarı. 90 gün dolduktan sonra advance parole (seyahat izni) onaylanana kadar Amerika Birleşik Devletleri'nden ayrılmayın; K-1 tek girişlik bir vizedir ve ülkeden çıkan eş geri dönemeyebilir. Ve I-485'i evlilik belgesi düzenlenir düzenlenmez sunun: K-1 statüsü 90 günle birlikte sona erer; bu tarihten sonra dilekçe sahibiyle yapılan bir evlilik statü düzeltmesine yine dayanak olsa da gecikmenin açıklanması gerekir.
+Giriş ile statü düzeltmesi arasındaki dönem için iki uyarı. Advance parole (seyahat izni) onaylanana kadar Amerika Birleşik Devletleri'nden ayrılmayın; K-1 tek girişlik bir vizedir ve ülkeden çıkan eş geri dönemeyebilir. Advance parole, 180 günden fazla yasa dışı bulunma (unlawful presence) biriktirmiş bir eşi korumaz: 14 Ağustos 2026'dan bu yana ülkeden ayrılmak [bu izin olsa bile üç veya on yıllık giriş yasağını başlatabilir](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Ve I-485'i evlilik belgesi düzenlenir düzenlenmez sunun: K-1 statüsü 90 günle birlikte sona erer ve başvuru, düğünün bu 90 gün içinde yapıldığını göstermelidir. Daha sonra evlenen bir çift, herhangi bir başvuru yapmadan önce bir avukata danışmalıdır.
 
 Bir I-129F hazırlığına başlıyorsanız veya nişanlınızın mülakat randevusu belirlendiyse, Capitol Law Partners ile yapacağınız bir görüşmede dosyayı konsolosluk memurlarının aradığı eksiklikler açısından inceleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

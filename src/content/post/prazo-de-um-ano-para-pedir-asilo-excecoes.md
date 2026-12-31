@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-13T17:45:10.437-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Prazo de um ano do asilo: exceções e como comprová-las"
   description: >-
@@ -24,7 +25,7 @@ O prazo de um ano do asilo derruba mais pedidos do que qualquer questão sobre p
 
 ## Como o prazo de um ano do asilo é contado
 
-O ano corre a partir da sua última chegada, e não da primeira. Se você entrou em 2019, saiu e voltou em 2023, é a entrada de 2023 que inicia a contagem. A data é o dia em que você chegou fisicamente, tenha ou não passado pela inspeção. Em um pedido afirmativo, o pedido é considerado apresentado quando o USCIS o recebe, e não quando você o envia pelo correio, então um pacote que chega no dia 366 está fora do prazo. No tribunal de imigração, ele é considerado apresentado quando o tribunal o aceita.
+O ano corre a partir da sua última chegada, e não da primeira. Se você entrou em 2019, saiu e voltou em 2023, é a entrada de 2023 que inicia a contagem. A data é o dia em que você chegou fisicamente, tenha ou não passado pela inspeção. Em um pedido afirmativo, o pedido é considerado apresentado quando o USCIS o recebe, e não quando você o envia pelo correio, então um pacote que chega depois de completado o ano está fora do prazo, a menos que você tenha documentos claros que [provem que o enviou a tempo](https://www.law.cornell.edu/cfr/text/8/208.4). No tribunal de imigração, ele é considerado apresentado quando o tribunal o aceita.
 
 Cabe a você provar a data de chegada com provas claras e convincentes. Um carimbo no passaporte ou um registro I-94 resolve isso com facilidade. Se você entrou sem inspeção, a prova é mais difícil: passagens de ônibus, comprovantes de remessa de dinheiro, registros telefônicos, uma foto com data, uma declaração juramentada da pessoa que recebeu você. Monte esse conjunto de provas cedo; um juiz que não consegue fixar a data de chegada não chega a analisar as exceções.
 
@@ -54,13 +55,13 @@ Atribuir a culpa a um representante anterior exige mais do que simplesmente afir
 
 ## O que conta como prazo razoável
 
-Nem a lei nem o regulamento fixam um número de dias. O Conselho de Apelações de Imigração (BIA) se recusou a adotar um período de tolerância automático e já considerou irrazoáveis atrasos de vários meses quando o requerente não ofereceu nenhuma explicação para eles. A regra prática é que cada semana entre o evento que dispara a exceção e o protocolo precisa ser justificada. Se uma mudança nas condições do país aconteceu em março, um pedido em abril é fácil de defender, e um pedido em novembro precisa de uma explicação. Quando um cliente nos procura depois de passado o ano, muitas vezes protocolamos imediatamente um I-589 enxuto, mas completo, e complementamos as provas depois, porque uma data de protocolo defensável vale mais do que um pacote impecável que não se pode defender.
+Nem a lei nem o regulamento fixam um número de dias. O Conselho de Apelações de Imigração (BIA) se recusou a adotar um período de tolerância automático e já considerou irrazoáveis atrasos de vários meses quando o requerente não ofereceu nenhuma explicação para eles. A regra prática é que cada semana entre o evento que dispara a exceção e o protocolo precisa ser justificada. Se uma mudança nas condições do país aconteceu em março, um pedido em abril é fácil de defender, e um pedido em novembro precisa de uma explicação. Quando um cliente nos procura depois de passado o ano, protocolamos assim que o I-589 e a prova da exceção estão prontos, e enviamos os dois juntos. Desde 28 de julho de 2026, [uma norma atualmente contestada na Justiça](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permite que o USCIS encaminhe um caso fora do prazo ao tribunal de imigração sem entrevista, então o que você apresentar pode ser tudo o que o oficial lê.
 
 ## Quando nenhuma exceção se aplica
 
 Um pedido tardio sem exceção encerra o pedido de asilo, não o caso. A suspensão de remoção (withholding of removal) e a proteção pela Convenção contra a Tortura não têm prazo de apresentação. Elas exigem uma demonstração de risco de dano mais alta, são decididas apenas por um juiz de imigração e não levam ao green card, mas impedem a remoção para o país onde você corre risco de perseguição. Nossa comparação entre [asilo, suspensão de remoção e proteção da CAT](/pt/diferenca-entre-asilo-suspensao-de-remocao-e-cat) explica as vantagens e desvantagens de cada um. Dependendo do seu histórico, um visto U, uma autopetição VAWA ou o cancelamento de remoção também podem entrar em jogo, e nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) os apresenta junto com os pedidos de proteção.
 
-Mais um ponto de estratégia. A questão do prazo é decidida junto com o mérito, e não antes dele. Um oficial ou juiz que considera seu relato crível e seu temor real tem mais margem para aceitar um argumento de prazo razoável do que um que duvida do pedido. Prepare o I-589 e as provas de apoio com o mesmo cuidado que teria em um caso dentro do prazo, e trate o argumento sobre o prazo como uma parte do processo, e não como o processo inteiro.
+Mais um ponto de estratégia. O juiz em geral decide a questão do prazo junto com o mérito, mas o USCIS agora pode encaminhar um caso apenas por causa do prazo. Um oficial ou juiz que considera seu relato crível e seu temor real tem mais margem para aceitar um argumento de prazo razoável do que um que duvida do pedido. Prepare o I-589 e as provas de apoio com o mesmo cuidado que teria em um caso dentro do prazo, e trate o argumento sobre o prazo como uma parte do processo, e não como o processo inteiro.
 
 Se você chegou há mais de um ano e só agora tem condições de fazer o pedido, uma consulta com a Capitol Law Partners pode verificar qual exceção se encaixa nos seus fatos e o que deve ser protocolado primeiro. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

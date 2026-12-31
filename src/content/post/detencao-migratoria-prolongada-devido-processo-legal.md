@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-11T09:02:23.116-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Detenção Migratória Prolongada e o Devido Processo Legal"
   description: >-
@@ -44,6 +45,8 @@ Os tribunais de alguns circuitos também perguntam se os antecedentes criminais 
 ## A quem a análise se aplica
 
 As alegações de detenção prolongada surgem em todos os dispositivos de detenção. Para os detidos obrigatórios com base na 236(c), a alegação é a de que a premissa de detenção breve de *Demore* falhou no caso deles. Para os estrangeiros que chegam ao país e outros detidos com base na 235(b), a alegação é a de que a revisão do parole pelo ICE não substitui um julgador neutro quando a detenção já durou o suficiente. Para os detidos com base na 236(a) que tiveram uma audiência de fiança há muito tempo, a alegação pode ser a de que uma audiência em que o ônus era deles não basta depois de uma detenção prolongada, e que é necessária uma nova audiência com o ônus sobre o governo. Para as pessoas com ordem final, *Zadvydas* fornece um marco separado, que explicamos em [quanto tempo o ICE pode deter você após uma ordem final de remoção](/pt/detencao-do-ice-apos-ordem-final-de-remocao).
+
+Quem entrou sem inspeção e foi preso quando já vivia no país muitas vezes não precisa esperar por esse argumento. Na maioria dos estados, inclusive Nova York, Virgínia e Maryland, os tribunais federais de apelação garantem uma audiência de fiança desde o início. As exceções são Texas, Luisiana e Mississippi (Quinto Circuito) e Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito), e em 2026 o plenário do Quinto Circuito também rejeitou a alegação de devido processo legal desse grupo. [A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Procure um advogado imediatamente, em vez de esperar a marca dos seis meses.
 
 ## Como é o remédio
 

@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/parents-with-toddler.jpg
 publishDate: 2026-10-08T14:35:15.888-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card enfant de citoyen américain : étapes IR-2"
   description: >-
@@ -44,7 +45,7 @@ La date de dépôt compte plus que la plupart des parents ne l'imaginent. En ver
 
 L'endroit où se trouve votre enfant, et la manière dont il y est arrivé, déterminent la seconde moitié du dossier.
 
-Si votre enfant se trouve aux États-Unis après une admission régulière (visa de visiteur, visa étudiant, même expiré depuis), vous pouvez généralement déposer l'I-485 en même temps que l'I-130. Pour l'ajustement, il n'est pas tenu rigueur aux proches immédiats d'un dépassement de séjour ni d'un travail non autorisé ; le statut expiré n'empêche donc pas l'obtention de la green card. Le dépôt simultané comprend l'examen médical sur formulaire I-693, les données biométriques et la déclaration de prise en charge (affidavit of support).
+Si votre enfant se trouve aux États-Unis après une admission régulière (visa de visiteur, visa étudiant, même expiré depuis), vous pouvez généralement déposer l'I-485 en même temps que l'I-130. Les obstacles à l'ajustement liés au dépassement de séjour et au travail non autorisé ne s'appliquent pas aux proches immédiats ; le statut expiré n'empêche donc pas le dépôt de la demande. L'approbation reste [discrétionnaire](https://www.uscis.gov/policy-manual/volume-7-part-a-chapter-10), et l'USCIS peut retenir l'un et l'autre contre le demandeur. Le dépôt simultané comprend l'examen médical sur formulaire I-693, les données biométriques et la déclaration de prise en charge (affidavit of support).
 
 Si votre enfant est entré sans inspection, l'ajustement est en général impossible et le dossier se termine dans un consulat américain. Un enfant âgé de 18 ans ou plus qui cumule plus de 180 jours de présence irrégulière peut avoir besoin d'une dérogation provisoire sur formulaire I-601A avant de partir, car le départ déclenche une interdiction de retour.
 
@@ -52,7 +53,7 @@ Si votre enfant est à l'étranger, l'USCIS approuve l'I-130 et le transmet au N
 
 ## La déclaration de prise en charge et le raccourci vers la citoyenneté
 
-La plupart des parents signent le formulaire I-864 en justifiant d'un revenu du foyer au moins égal à 125 % des Federal Poverty Guidelines pour la taille de leur foyer, avec un garant conjoint si nécessaire. Une exception s'applique souvent aux jeunes enfants. En vertu de l'article 320 de l'INA, un enfant de moins de 18 ans admis comme résident permanent et vivant sous la garde légale et physique d'un parent citoyen américain devient automatiquement citoyen. Comme cet enfant ne restera pas résident permanent, le parent dépose le formulaire I-864W, une demande d'exemption, au lieu de la déclaration complète.
+La plupart des parents signent le formulaire I-864 en justifiant d'un revenu du foyer au moins égal à 125 % des Federal Poverty Guidelines pour la taille de leur foyer, avec un garant conjoint si nécessaire. Une exception s'applique souvent aux jeunes enfants. En vertu de l'article 320 de l'INA, un enfant de moins de 18 ans admis comme résident permanent et vivant sous la garde légale et physique d'un parent citoyen américain devient automatiquement citoyen. Comme cet enfant ne restera pas résident permanent, la famille demande une exemption au lieu de déposer la déclaration complète. Si l'enfant fait sa demande aux États-Unis, cette exemption se demande désormais dans la partie 3 du formulaire I-485, et non plus sur le formulaire I-864W ([instructions de l'I-485](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf)).
 
 Vérifiez deux autres voies avant de commencer. Un enfant né à l'étranger d'un parent citoyen américain peut déjà être citoyen dès sa naissance, selon la durée de présence physique antérieure du parent aux États-Unis. Un enfant de moins de 18 ans vivant à l'étranger peut être admissible à la naturalisation sur formulaire N-600K par l'intermédiaire d'un parent ou d'un grand-parent citoyen. Notre page [citoyenneté et naturalisation](/fr/practice-area/key-services/citizenship-and-naturalization) présente ces options ; lorsque l'une d'elles s'applique, la green card devient inutile.
 
@@ -60,7 +61,7 @@ Vérifiez deux autres voies avant de commencer. Un enfant né à l'étranger d'u
 
 Les délais de traitement varient selon la charge de travail de l'USCIS et le bureau concerné ; consultez donc les délais de traitement actuels de l'USCIS. Voici les retards que vous pouvez maîtriser :
 
-- Un père qui dépose une pétition pour un enfant né hors mariage sans preuve de légitimation ni de relation. L'USCIS émettra une demande de preuves complémentaires (Request for Evidence, RFE), parfois accompagnée d'une demande de test ADN.
+- Un père qui dépose une pétition pour un enfant né hors mariage sans preuve de légitimation ni de relation. L'USCIS peut émettre une demande de preuves complémentaires (Request for Evidence, RFE), parfois accompagnée d'une demande de test ADN, ou refuser la pétition sans en émettre.
 - Une pétition pour un bel-enfant alors que le mariage a eu lieu après ses 18 ans. Dans ce cas, aucun lien de bel-enfant n'existe au sens du droit de l'immigration.
 - Un I-864 qui n'atteint pas le seuil de revenu, sans garant conjoint prévu.
 - Un examen médical manqué ou un carnet de vaccination expiré lors de l'entretien.

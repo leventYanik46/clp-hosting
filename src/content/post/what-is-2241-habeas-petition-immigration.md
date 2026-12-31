@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-09-11T10:42:34.129-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "2241 Habeas Petition for ICE Detention Explained"
   description: >-
@@ -38,13 +39,13 @@ What habeas does not do is review your removal order. Federal law channels revie
 
 A habeas petition is filed against the person who holds you, and under *Rumsfeld v. Padilla* that is generally the immediate custodian, the warden or facility director, in the federal district where you are physically detained. Petitions also customarily name the ICE field office director, the Secretary of Homeland Security and the Attorney General. Filing in the wrong district or against the wrong custodian does not usually end the case for good, but it costs weeks while the government moves to dismiss or transfer, and weeks are what a detained person does not have.
 
-Venue matters for a second reason. Federal district courts have reached different conclusions on several detention questions, including whether people who entered without inspection can receive bond from an immigration judge and whether the government must carry the burden at a prolonged-detention hearing. The law that applies to your petition is the law of the district and circuit where you are held.
+Venue matters for a second reason: the law that applies to your petition is the law of the district and circuit where you are held. If you entered without inspection, that decides whether an immigration judge can set bond at all. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) say no. The appeals courts for all other states, including New York, Virginia and Maryland, say yes for people arrested while living here. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html), so call a lawyer at once, before a transfer to another state. Courts also differ on whether the government must carry the burden at a prolonged-detention hearing.
 
 ## How a 2241 habeas petition proceeds
 
 The petition is filed with a memorandum of law and the detention records: the Notice to Appear, Form I-286 custody determination, any bond order and the immigration judge's ruling. If transfer or removal is imminent, a motion for a temporary restraining order is filed the same day asking the court to bar both while it decides. Courts commonly order the government to respond, in a filing called the return, within a short period. You file a reply, sometimes called a traverse. Most petitions are decided on the papers; a minority involve a hearing. There is no jury.
 
-The remedies are practical. A court can order immediate release, release on conditions, a bond hearing before an immigration judge within a set number of days, and in many districts a hearing at which the government, not you, bears the burden of proving danger or flight risk. It can also enjoin transfer out of the district and set a deadline for an ICE custody decision. Our guide to [filing a habeas petition for someone in ICE custody](/how-to-file-habeas-petition-ice-custody) covers what families should gather before the petition is drafted.
+The remedies are practical. A court can order immediate release, release on conditions, a bond hearing before an immigration judge within a set number of days, and in some districts a hearing at which the government, not you, bears the burden of proving danger or flight risk. It can also enjoin transfer out of the district and set a deadline for an ICE custody decision. Our guide to [filing a habeas petition for someone in ICE custody](/how-to-file-habeas-petition-ice-custody) covers what families should gather before the petition is drafted.
 
 ## Habeas versus a bond hearing versus mandamus
 

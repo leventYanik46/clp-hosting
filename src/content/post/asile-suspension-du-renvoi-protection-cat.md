@@ -12,6 +12,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-10-04T10:09:21.820-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asile, suspension du renvoi ou protection CAT"
   description: >-
@@ -35,11 +36,11 @@ La protection CAT, prévue par la réglementation aux articles 8 CFR 1208.16 à 
 
 Un agent de l'asile de l'USCIS (asylum officer) peut accorder l'asile dans une procédure affirmative, et un juge de l'immigration peut l'accorder dans le cadre d'une procédure d'expulsion. Il en va autrement de la suspension du renvoi et de la protection CAT. Seul un juge de l'immigration peut les accorder, car toutes deux sont des formes de protection contre une ordonnance d'expulsion.
 
-Cela a une conséquence pratique pour les personnes qui déposent leur demande auprès de l'USCIS. Si l'agent n'accorde pas l'asile et que vous n'avez pas de statut légal, le dossier est transmis au tribunal de l'immigration, et le juge examine les trois formes de protection sur la base du même formulaire I-589. Une personne exclue du bénéfice de l'asile qui dépose malgré tout une [demande d'asile affirmative](/fr/practice-area/key-services/affirmative-asylum-applications) utilise en pratique ce dépôt auprès de l'USCIS comme porte d'entrée vers une demande de suspension du renvoi ou de protection CAT devant un juge. Cette stratégie peut être la bonne, mais elle doit relever d'une décision, et non du hasard.
+Cela a une conséquence pratique pour les personnes qui déposent leur demande auprès de l'USCIS. Si l'agent n'accorde pas l'asile et que vous n'avez pas de statut légal, le dossier est transmis au tribunal de l'immigration, et le juge examine les trois formes de protection sur la base du même formulaire I-589. Depuis le 28 juillet 2026, [une règle actuellement contestée en justice](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permet à l'USCIS de renvoyer certains dossiers, comme les demandes tardives, sans entretien. Une personne exclue du bénéfice de l'asile qui dépose malgré tout une [demande d'asile affirmative](/fr/practice-area/key-services/affirmative-asylum-applications) utilise en pratique ce dépôt auprès de l'USCIS comme porte d'entrée vers une demande de suspension du renvoi ou de protection CAT devant un juge. Cette stratégie peut être la bonne, mais elle doit relever d'une décision, et non du hasard.
 
 ## Ce que vous détenez au bout du compte
 
-L'octroi de l'asile vous confère le statut de bénéficiaire de l'asile (asylee) : vous pouvez travailler, demander un numéro de sécurité sociale (Social Security number), déposer dans les deux ans une pétition sur formulaire I-730 pour votre conjoint et vos enfants non mariés de moins de 21 ans, voyager avec un titre de voyage de réfugié et demander une green card après un an de présence physique. L'asile est par ailleurs discrétionnaire : un juge ou un agent peut le refuser à une personne qui répond à la définition, même si c'est rare en l'absence de facteurs défavorables graves.
+L'octroi de l'asile vous confère le statut de bénéficiaire de l'asile (asylee) : vous pouvez travailler, demander un numéro de sécurité sociale (Social Security number), déposer dans les deux ans une pétition sur formulaire I-730 pour votre conjoint et vos enfants non mariés de moins de 21 ans, voyager avec un titre de voyage de réfugié et remplir les conditions de la green card après un an de présence physique. L'asile est par ailleurs discrétionnaire : un juge ou un agent peut le refuser à une personne qui répond à la définition. En octobre 2026, la Commission des recours en immigration (BIA) a jugé que les ressortissants des pays de l'Union européenne sont [présumés inéligibles à l'asile](https://www.justice.gov/eoir/media/1465531/dl) et que les juges doivent en général refuser l'asile aux ressortissants de démocraties hautement développées.
 
 La suspension du renvoi est obligatoire si vous remplissez le critère, mais elle s'accompagne d'une ordonnance d'expulsion. Le juge ordonne votre expulsion, puis suspend le renvoi vers le pays précis où vous risquez la persécution. Le gouvernement peut toujours vous renvoyer vers un pays tiers qui accepte de vous accueillir. Vous recevez une autorisation de travail qui doit être renouvelée, vous ne pouvez pas déposer de pétition pour les membres de votre famille, vous ne pouvez pas obtenir de titre de voyage de réfugié, et quitter les États-Unis vaut exécution de l'ordonnance d'expulsion. La suspension du renvoi ne se transforme jamais d'elle-même en green card.
 
@@ -49,13 +50,13 @@ La protection CAT prend deux formes. La suspension du renvoi au titre de la CAT 
 
 C'est sur les motifs d'exclusion (bars) que les trois protections divergent le plus nettement, et c'est ce qui explique qu'une demande de suspension du renvoi ou de protection CAT puisse aboutir lorsque l'asile est fermé.
 
-- Le délai d'un an pour déposer ne s'applique qu'à l'asile. Si vous avez déposé tardivement et qu'aucune exception ne s'applique, la suspension du renvoi et la protection CAT restent pleinement accessibles. Notre article sur le [dépassement du délai d'un an pour demander l'asile](/fr/exceptions-delai-un-an-demande-asile) présente les exceptions.
+- Le délai d'un an pour déposer ne s'applique qu'à l'asile. Si vous avez déposé tardivement et qu'aucune exception ne s'applique, la suspension du renvoi et la protection CAT restent accessibles. Notre article sur le [dépassement du délai d'un an pour demander l'asile](/fr/exceptions-delai-un-an-demande-asile) présente les exceptions.
 - La réinstallation durable dans un pays tiers (firm resettlement) fait obstacle à l'asile, mais pas à la suspension du renvoi ni à la protection CAT.
 - Une condamnation pour un crime particulièrement grave fait obstacle à la fois à l'asile et à la suspension du renvoi, mais le seuil diffère. Toute infraction qualifiée d'aggravated felony par la loi sur l'immigration constitue un crime particulièrement grave en matière d'asile ; en matière de suspension du renvoi, une aggravated felony n'est automatiquement un crime particulièrement grave que si la peine totale prononcée atteint au moins cinq ans, et les infractions moins graves sont examinées au cas par cas.
 - L'exclusion des persécuteurs, l'exclusion pour crime grave de droit commun et les exclusions liées à la sécurité et au terrorisme s'appliquent aussi bien à l'asile qu'à la suspension du renvoi.
-- Le sursis au renvoi au titre de la CAT ne comporte aucun motif d'exclusion, car l'interdiction posée par la Convention de renvoyer une personne vers la torture est absolue.
+- Aucun de ces motifs d'exclusion ne s'applique au sursis au renvoi au titre de la CAT, car l'interdiction posée par la Convention de renvoyer une personne vers la torture est absolue.
 
-Un refus antérieur de l'asile, un accord de pays tiers sûr et le pouvoir discrétionnaire ne concernent eux aussi que l'asile.
+Un refus antérieur de l'asile et le pouvoir discrétionnaire ne concernent eux aussi que l'asile. Un accord de pays tiers sûr est différent : s'il vous est applicable, il [peut faire obstacle aux trois demandes](https://www.justice.gov/eoir/media/1416811/dl?inline) aux États-Unis, à moins que vous ne démontriez qu'il est plus probable qu'improbable que vous seriez persécuté ou torturé dans ce pays tiers.
 
 ## Comment nous articulons les trois demandes en pratique
 

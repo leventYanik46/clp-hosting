@@ -52,7 +52,7 @@ post:
 
     <h2>Guide des étapes</h2>
     <h3>Conserver son statut aux États-Unis</h3>
-    <p>La durée de votre séjour autorisé est fixée par la date « admit until » inscrite sur le formulaire I-94, et non par votre visa. Déposez toute demande de prolongation ou de changement de statut avant cette date ; un dépôt dans les délais vous maintient dans une période de séjour autorisé pendant que l'USCIS statue. Les travailleurs en statut H-1B, L-1, O-1, E et TN peuvent continuer à travailler pour le même employeur jusqu'à 240 jours après l'expiration de l'I-94 tant qu'une prolongation déposée à temps est en cours, et peuvent rester jusqu'à 60 jours après la fin d'un emploi. Les étudiants F-1 disposent d'un délai de grâce de 60 jours après leur programme ou leur OPT ; les étudiants J-1 et M-1 de 30 jours.</p>
+    <p>La durée de votre séjour autorisé est fixée par la date « admit until » inscrite sur le formulaire I-94, et non par votre visa. Déposez toute demande de prolongation ou de changement de statut avant cette date ; un dépôt dans les délais vous maintient dans une période de séjour autorisé pendant que l'USCIS statue. Les travailleurs en statut H-1B, L-1, O-1, E et TN peuvent continuer à travailler pour le même employeur jusqu'à 240 jours après l'expiration de l'I-94 tant qu'une prolongation déposée à temps est en cours, et peuvent en général rester jusqu'à 60 jours après la fin d'un emploi, ou jusqu'à la date de l'I-94 si elle est plus proche. Les étudiants F-1 disposent d'un délai de grâce de 60 jours après leur programme ou leur OPT ; les étudiants J-1 et M-1 de 30 jours.</p>
     <h3>Protéger sa carte verte à l'étranger</h3>
     <p>La carte verte n'est plus un document d'entrée valable après une absence d'un an ou plus, et une absence de plus de 180 jours permet au Service des douanes et de la protection des frontières (CBP) de se demander si vous avez abandonné votre résidence. Pour un séjour d'un an ou plus à l'étranger, obtenez un permis de retour avant de partir ; vous devez déposer la demande et effectuer la prise de données biométriques aux États-Unis. Le permis protège contre l'abandon de la résidence, mais pas la résidence continue exigée pour la naturalisation ; les résidents envoyés à l'étranger par le gouvernement américain ou par certains employeurs américains admissibles peuvent déposer le formulaire N-470 avant leur départ pour la préserver.</p>
     <h3>Devenir citoyen</h3>
@@ -62,8 +62,8 @@ post:
 
     <h2>Erreurs fréquentes</h2>
     <ul>
-      <li><strong>Rester après un refus.</strong> Si une prolongation ou un changement est refusé après l'expiration de l'I-94, la présence irrégulière (unlawful presence) commence à courir à la date du refus ; plus de 180 jours entraînent une interdiction de trois ans au départ, et un an une interdiction de dix ans.</li>
-      <li><strong>Voyager sans advance parole.</strong> Quitter le pays avec une demande I-485 en cours et sans advance parole vaut abandon de la demande, sauf si vous détenez un statut H ou L valide.</li>
+      <li><strong>Rester après un refus.</strong> Si une prolongation ou un changement est refusé après l'expiration de l'I-94, la présence irrégulière (unlawful presence) commence en général à courir le lendemain du refus ; plus de 180 jours entraînent une interdiction de trois ans au départ, et un an une interdiction de dix ans.</li>
+      <li><strong>Voyager sans advance parole.</strong> Quitter le pays avec une demande I-485 en cours et sans advance parole approuvé vaut en général abandon de la demande ; des exceptions existent pour les titulaires d'un statut H-1B, L, K-3 ou V qui reviennent avec un visa valide. L'advance parole n'efface pas un dépassement de séjour : depuis le 14 août 2026, partir après plus de 180 jours de présence irrégulière entraîne l'interdiction de trois ou de dix ans <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">même avec un document approuvé</a>.</li>
       <li><strong>Longues absences avant la naturalisation.</strong> Un séjour de plus de six mois à l'étranger est présumé interrompre la résidence continue ; un an ou plus l'interrompt et fait repartir le délai à zéro.</li>
       <li><strong>Étudier avec un visa B-2.</strong> Un visiteur ne peut pas s'inscrire à un programme d'études tant que le changement vers le F-1 n'est pas approuvé.</li>
     </ul>
@@ -107,12 +107,14 @@ faq:
   - question: Puis-je voyager pendant l'examen de ma demande de carte verte ?
     answer: >-
       Uniquement avec un document d'advance parole approuvé ou, dans des cas
-      limités, un statut H ou L valide. Quitter le pays pendant l'examen du
-      formulaire I-485 sans advance parole vaut abandon de la demande, et
-      partir pendant l'examen de l'I-131 lui-même vaut abandon de cette
-      demande. Même avec un advance parole, toute personne ayant une présence
-      irrégulière antérieure, une mesure d'expulsion ou un casier judiciaire
-      devrait faire examiner son voyage avant de réserver.
+      limités, un statut H, L, K-3 ou V valide. Quitter le pays pendant l'examen
+      du formulaire I-485 sans document approuvé vaut en général abandon de la
+      demande ; un I-131 en cours d'examen ne suffit pas. L'advance parole ne
+      vous protège pas des interdictions pour présence irrégulière : depuis le
+      14 août 2026, partir après plus de 180 jours de présence irrégulière
+      entraîne une interdiction de trois ou de dix ans, même avec le document.
+      Toute personne ayant une telle période, une mesure d'expulsion ou un
+      casier judiciaire devrait faire examiner son voyage avant de réserver.
   - question: Qu'est-ce que l'obligation de résidence de deux ans du visa J-1 ?
     answer: >-
       En vertu de l'article 212(e) de l'INA, certains visiteurs d'échange
@@ -135,14 +137,16 @@ faq:
       nécessaire.
   - question: Que se passe-t-il si ma prolongation est refusée après l'expiration de mon I-94 ?
     answer: >-
-      Vous perdez votre statut à la date du refus et la présence irrégulière
-      commence à s'accumuler à partir de ce jour. Plus de 180 jours de présence
-      irrégulière entraînent une interdiction de trois ans lors de votre
-      départ, et un an ou plus une interdiction de dix ans. L'USCIS peut aussi
-      délivrer une convocation devant le juge de l'immigration (Notice to
-      Appear). Les options comprennent une requête en réouverture ou en
-      réexamen, un départ rapide suivi d'une demande consulaire, ou d'autres
-      formes de recours.
+      Vous n'avez plus de statut, et la présence irrégulière commence en général
+      à s'accumuler le lendemain du refus. Si l'USCIS a refusé la demande parce
+      qu'elle était abusive, déposée hors délai ou parce que vous avez travaillé
+      sans autorisation, les jours sont comptés depuis la date de l'I-94. Plus
+      de 180 jours de présence irrégulière entraînent une interdiction de trois
+      ans lors de votre départ, et un an ou plus une interdiction de dix ans.
+      L'USCIS peut aussi délivrer une convocation devant le juge de
+      l'immigration (Notice to Appear). Les options comprennent une requête en
+      réouverture ou en réexamen, un départ rapide suivi d'une demande
+      consulaire, ou d'autres formes de recours.
   - question: Mon enfant est-il déjà citoyen américain ?
     answer: >-
       C'est possible. Un enfant né à l'étranger d'un parent citoyen américain

@@ -11,6 +11,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-16T11:00:10.504-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Missed Immigration Court Hearing: In Absentia Orders"
   description: >-
@@ -40,13 +41,13 @@ If you received notice but could not attend, you have 180 days from the order to
 
 ### At any time: no notice
 
-If you never received written notice of the hearing, there is no deadline. The same is true if you were in federal or state custody and the failure to appear was not your fault. Lack of notice is a factual question that turns on where the notice was mailed and whether you had told the court your current address. Notice mailed to the most recent address you gave the court is treated as proper notice even if you never saw it, although the presumption that regular mail was delivered can be rebutted with evidence, and that is why the address rule below matters so much.
+If you never received written notice of the hearing, there is no deadline. The same is true if you were in federal or state custody and the failure to appear was not your fault. Lack of notice is a factual question that turns on where the notice was mailed and which address you had given. Notice mailed to the most recent address you gave the government, [even before the case began](https://www.justice.gov/eoir/media/1460146/dl?inline), is treated as proper notice even if you never saw it, although the presumption that regular mail was delivered can be rebutted with evidence, and that is why the address rule below matters so much.
 
 One important limit: the Supreme Court held in 2024 that a hearing notice stating the time and place is sufficient for in absentia purposes even if the original Notice to Appear left those details blank. A defective NTA alone will not void the order if a later notice reached you.
 
 ## Filing the motion stays removal automatically
 
-This is the single most important fact for anyone with an in absentia order. Under INA 240(b)(5)(C), filing a motion to rescind an in absentia order automatically stays your removal until the immigration judge rules on it. Most other motions to reopen do not carry an automatic stay. If ICE has detained you or scheduled your removal, getting that motion on file is the first priority, and the supporting evidence can be supplemented afterward if the deadline requires it.
+This is the single most important fact for anyone with an in absentia order. Under INA 240(b)(5)(C), filing a motion to rescind an in absentia order automatically stays your removal until the immigration judge rules on it. Most other motions to reopen do not carry an automatic stay. If ICE has detained you or scheduled your removal, getting that motion on file is the first priority. Attach the evidence you already have: you generally get only one such motion, and the stay ends when the judge decides it.
 
 The motion goes to the immigration court that entered the order, with a copy served on the DHS trial attorney. It should include a sworn declaration explaining what happened, documentary proof (medical records, death certificates, proof of your address at the time, the envelope or return receipt if you have it), and the applications for relief you would pursue if the case is reopened, so the judge can see that reopening would not be pointless.
 
@@ -60,7 +61,7 @@ If you are unsure whether a hearing was ever scheduled or missed, the EOIR autom
 
 If the judge grants the motion, the order is rescinded and your case is put back on the calendar, usually at a new master calendar hearing. You then proceed as if the missed hearing had not happened, including any relief application you were eligible for. The ten-year bar on relief falls away once the order is rescinded.
 
-If the judge denies the motion, you can appeal to the Board of Immigration Appeals within 30 days. That appeal does not stop your removal by itself. The automatic stay ends when the judge rules, so ask the Board for a discretionary stay at the same time ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). The rule is different only for old deportation cases that began before April 1, 1997. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) practice handles these appeals, and our guide to [motion to reopen deadlines and exceptions](/motion-to-reopen-deadline-exceptions) explains how an in absentia motion fits alongside the 90-day rule that governs other reopenings. If you were detained after the order, a bond request through our [detention and bond](/practice-area/key-services/immigration-detention-and-bond) practice can run at the same time.
+If the judge denies the motion, you can appeal to the Board of Immigration Appeals within 30 days (a rule that would cut this to 10 days in most cases has been on hold by court order since December 16, 2026). That appeal does not stop your removal by itself. The automatic stay ends when the judge rules, so ask the Board for a discretionary stay at the same time ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). The rule is different only for old deportation cases that began before April 1, 1997. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) practice handles these appeals, and our guide to [motion to reopen deadlines and exceptions](/motion-to-reopen-deadline-exceptions) explains how an in absentia motion fits alongside the 90-day rule that governs other reopenings. If you were detained after the order, a judge can generally consider bond only once the order is rescinded; our [detention and bond](/practice-area/key-services/immigration-detention-and-bond) practice can review your options in the meantime.
 
 For context on how hearings normally unfold and what the master calendar is for, see our guide to [removal proceedings](/removal-proceedings).
 

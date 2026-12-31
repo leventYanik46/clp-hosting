@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-11T09:02:23.116-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Detención migratoria prolongada y debido proceso"
   description: >-
@@ -44,6 +45,8 @@ Las cortes de algunos circuitos también se preguntan si los antecedentes penale
 ## A quiénes se aplica el análisis
 
 Los reclamos por detención prolongada surgen bajo todas las leyes de detención. Para los detenidos obligatorios conforme a la 236(c), el reclamo es que la premisa de una detención breve de *Demore* no se cumplió en su caso. Para los extranjeros que llegan y otras personas conforme a la 235(b), el reclamo es que la revisión del parole por parte de ICE no sustituye a un órgano decisor neutral una vez que la detención se ha prolongado lo suficiente. Para los detenidos conforme a la 236(a) que tuvieron una audiencia de fianza hace mucho tiempo, el reclamo puede ser que una audiencia en la que ellos tuvieron la carga no basta tras una detención extendida, y que se requiere una nueva audiencia con la carga sobre el gobierno. Para las personas con órdenes finales, *Zadvydas* ofrece un marco distinto que explicamos en [cuánto tiempo puede detenerlo ICE después de una orden final de deportación](/es/detencion-de-ice-tras-orden-final-de-deportacion).
+
+Quienes entraron sin inspección y fueron arrestados cuando ya vivían en el país a menudo no tienen que esperar a este argumento. En la mayoría de los estados, incluidos Nueva York, Virginia y Maryland, las cortes federales de apelaciones les reconocen una audiencia de fianza desde el principio. Las excepciones son Texas, Luisiana y Misisipi (Quinto Circuito) y Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito), y en 2026 el pleno del Quinto Circuito también rechazó el reclamo de debido proceso de este grupo. [La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Llame a un abogado de inmediato en lugar de esperar a que se cumplan seis meses.
 
 ## Cómo es el remedio
 

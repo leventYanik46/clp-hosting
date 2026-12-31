@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-10-04T14:47:05.665-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-2 Vizesinden Green Card'a Geçiş: Yatırımcı Yolları"
   description: >-
@@ -50,7 +51,7 @@ Bazı E-2 yatırımcıları kendi geçmişleriyle EB-1A olağanüstü yetenek ka
 
 ## Green card dosyası beklemedeyken zamanlama ve seyahat
 
-İki pratik nokta E-2 yatırımcılarını hazırlıksız yakalar. Birincisi, Amerika Birleşik Devletleri'nde statü düzeltmesi (adjustment of status) için Form I-485 dosyalarsanız, advance parole (seyahat izni) olmadan yurt dışına seyahat etmek genellikle başvurudan vazgeçme olarak değerlendirilir. H-1B ve L-1 sahiplerine, I-485 beklemedeyken vizeleriyle seyahat etmelerine izin veren özel bir istisna tanınmıştır; E-2 sahipleri bu istisnanın kapsamında değildir. Seyahat etmeden önce advance parole belgesini alın.
+İki pratik nokta E-2 yatırımcılarını hazırlıksız yakalar. Birincisi, Amerika Birleşik Devletleri'nde statü düzeltmesi (adjustment of status) için Form I-485 dosyalarsanız, advance parole (seyahat izni) olmadan yurt dışına seyahat etmek genellikle başvurudan vazgeçme olarak değerlendirilir. H-1B ve L-1 sahiplerine, I-485 beklemedeyken vizeleriyle seyahat etmelerine izin veren özel bir istisna tanınmıştır; E-2 sahipleri bu istisnanın kapsamında değildir. Seyahat etmeden önce advance parole belgesini alın. Geçmişte 180 günden uzun süre yasal statünüz olmadan kaldıysanız önce bir avukatla görüşün, çünkü bu belge [sizi üç ve on yıllık giriş yasaklarından korumaz](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). I-485'in onayı da takdire bağlıdır; [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) geçici statüdeki kişilerin çoğundan göçmen vizesini yurt dışında almasını bekler (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor). Bu nedenle süreci bir konsoloslukta tamamlamayı da değerlendirin.
 
 İkincisi, E-2 işletmesinin şartları tüm süre boyunca karşılamaya devam etmesini sağlayın. Göçmen dosyası gecikir veya reddedilirse E-2 statünüz sizin yedek planınızdır ve işletmenin her uzatmada E-2 şartlarını karşılamaya devam etmesi gerekir. İki yatırımcı yolunu daha geniş bir çerçevede karşılaştırmak için [yatırımcı vizesi ve green card planlaması](/tr/practice-area/key-services/investor-and-treaty-visas) sayfamız iyi bir başlangıç noktasıdır.
 

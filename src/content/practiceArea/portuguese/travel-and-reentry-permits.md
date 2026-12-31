@@ -50,9 +50,10 @@ post:
     <h2>O Formulário I-131 e os três documentos de viagem</h2>
     <p>O Formulário I-131 abrange três documentos, cada um vinculado a um status diferente; o USCIS revisou o formulário em 2025, por isso confirmamos a edição vigente antes do protocolo.</p>
     <h3>Advance parole</h3>
-    <p>O advance parole permite que uma pessoa sem visto válido retorne após uma viagem. É usado principalmente por requerentes com Formulário I-485 pendente e, sujeito a litígios em andamento, por beneficiários do DACA. Beneficiários de TPS pedem autorização de viagem no mesmo formulário, hoje emitida como Formulário I-512T. Sair do país com um I-485 pendente e sem advance parole significa abandonar o pedido, a menos que você tenha status H ou L válido, e sair com o próprio I-131 pendente significa abandonar esse pedido. Pela decisão do Conselho de Apelações de Imigração (BIA) em <em>Matter of Arrabally and Yerrabelly</em>, a saída com advance parole concedido a um requerente de ajuste de status não aciona os impedimentos de três e de dez anos por presença ilegal da INA 212(a)(9)(B). Quem tem presença ilegal anterior, ordem de remoção ou antecedentes criminais não deve viajar sem uma análise jurídica. Em uma emergência real, como doença grave ou falecimento de um parente no exterior, o USCIS pode emitir o advance parole em um escritório local; fora disso, protocolamos um pedido de urgência documentado.</p>
+    <p>O advance parole permite que uma pessoa sem visto válido retorne após uma viagem. É usado principalmente por requerentes com Formulário I-485 pendente e, sujeito a litígios em andamento, por beneficiários do DACA. Beneficiários de TPS pedem autorização de viagem no mesmo formulário, hoje emitida como Formulário I-512T. Sair do país com um I-485 pendente, sem um documento de advance parole aprovado, em geral significa abandonar o pedido; não basta que o I-131 esteja em andamento. Há exceções para titulares de status H-1B, L, K-3 e V e seus familiares que voltam com um visto válido dessa categoria.</p>
+    <p>O advance parole mantém o I-485 vivo, mas não protege você dos impedimentos de três e de dez anos por presença ilegal da INA 212(a)(9)(B). Desde 14 de agosto de 2026, sair depois de mais de 180 dias de presença ilegal aciona o impedimento de três anos e, depois de um ano ou mais, o de dez anos, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">mesmo com o documento aprovado</a>, conforme <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026). A mesma regra vale para a autorização de viagem do TPS. É possível que você consiga entrar de novo e, ainda assim, precise de um perdão (waiver) antes de o green card ser aprovado. Se você já ficou mais de 180 dias sem status legal depois de completar 18 anos, ou se tem ordem de remoção ou antecedentes criminais, fale com um advogado antes de sair, mesmo que a viagem seja urgente. Em uma emergência real, como doença grave ou falecimento de um parente no exterior, o USCIS pode emitir o advance parole em um escritório local; fora disso, protocolamos um pedido de urgência documentado.</p>
     <h3>Documento de viagem de refugiado</h3>
-    <p>Asilados, refugiados e residentes permanentes que obtiveram o status por meio de asilo viajam com um documento de viagem de refugiado, em geral válido por um ano e pedido antes da partida, e não com o passaporte do país de onde fugiram. Voltar ao país de perseguição, ou usar o passaporte desse país, pode ser tratado como prova de que o seu temor não era fundado e pode servir de base para o encerramento do asilo. Clientes da nossa prática de <a href="/pt/practice-area/key-services/green-card-through-asylum">green card por asilo</a> devem continuar usando esse documento até se naturalizarem.</p>
+    <p>Asilados, refugiados e residentes permanentes que obtiveram o status por meio de asilo viajam com um documento de viagem de refugiado, em geral válido por um ano e pedido antes da partida, e não com o passaporte do país de onde fugiram. Voltar ao país de perseguição, ou usar o passaporte desse país, pode ser tratado como prova de que o seu temor não era fundado e pode servir de base para o encerramento do asilo. Se você ainda não tem o green card e passou mais de 180 dias aqui sem status legal antes de pedir asilo, procure orientação primeiro: o USCIS considera a viagem com esse documento uma saída do país para fins dos mesmos impedimentos. Clientes da nossa prática de <a href="/pt/practice-area/key-services/green-card-through-asylum">green card por asilo</a> devem continuar usando esse documento até se naturalizarem.</p>
     <h3>Re-entry permit</h3>
     <p>O residente permanente que ficará no exterior por um ano ou mais deve obter um re-entry permit (autorização de reentrada) antes de partir. É preciso protocolar o pedido estando fisicamente nos Estados Unidos e fazer a biometria antes da partida; o documento em si pode ser entregue no exterior. Em geral é válido por dois anos, não pode ser prorrogado e fica limitado a um ano para residentes que passaram mais de quatro dos últimos cinco anos fora do país. O permit impede que a Agência de Alfândega e Proteção de Fronteiras (CBP) trate a duração da ausência, por si só, como abandono, mas não preserva a residência contínua para a naturalização nem protege quem claramente se mudou para o exterior.</p>
 
@@ -94,21 +95,25 @@ faq:
   - question: Posso viajar enquanto meu pedido de ajuste de status I-485 está pendente?
     answer: >-
       Somente com um documento de advance parole aprovado ou, em casos
-      limitados, com visto H ou L válido. Sair sem ele significa abandonar o
-      I-485, e talvez você não consiga voltar. Muitos requerentes recebem um
-      cartão combinado de trabalho e viagem. Mesmo com advance parole, viajar
-      pode ser arriscado para quem tem presença ilegal anterior, ordem de
-      remoção ou antecedentes criminais, por isso analisamos o seu histórico
-      antes de você comprar a passagem.
+      limitados, com visto H, L, K-3 ou V válido. Sair sem ele em geral
+      significa abandonar o I-485, e talvez você não consiga voltar. O advance
+      parole não protege você dos impedimentos por presença ilegal: desde 14 de
+      agosto de 2026, sair depois de mais de 180 dias de presença ilegal aciona
+      o impedimento de três ou de dez anos, mesmo com o documento. Uma ordem de
+      remoção ou antecedentes criminais também são um risco, por isso analisamos
+      o seu histórico antes de você comprar a passagem.
   - question: O advance parole me protege dos impedimentos de três e de dez anos?
     answer: >-
-      Para requerentes de ajuste de status, em geral sim. Em Matter of Arrabally
-      and Yerrabelly, o Conselho de Apelações de Imigração decidiu que sair com
-      advance parole concedido a um requerente de ajuste não é uma saída que
-      aciona os impedimentos por presença ilegal da INA 212(a)(9)(B). A decisão
-      não elimina outros motivos de inadmissibilidade, e sua aplicação a outras
-      autorizações de viagem depende dos fatos. Analisamos o seu histórico antes
-      da viagem.
+      Não, desde 14 de agosto de 2026 não protege mais. O Conselho de Apelações
+      de Imigração revogou Matter of Arrabally and Yerrabelly, a decisão que
+      protegia os requerentes de ajuste. Agora, sair depois de mais de 180 dias
+      de presença ilegal em uma mesma estadia aciona o impedimento de três anos
+      e, depois de um ano ou mais, o de dez anos, mesmo com o documento
+      aprovado. É possível que você consiga entrar de novo e, ainda assim,
+      precise de um perdão (waiver) antes de o green card ser aprovado. Viagens
+      iniciadas antes dessa data são avaliadas pela regra antiga. Se você não
+      tem um período assim, esses impedimentos não se aplicam a você. Contamos
+      os dias e analisamos o seu histórico antes da viagem.
   - question: Quanto tempo um residente permanente pode ficar fora dos Estados Unidos?
     answer: >-
       O green card vale como documento de entrada para ausências de menos de um

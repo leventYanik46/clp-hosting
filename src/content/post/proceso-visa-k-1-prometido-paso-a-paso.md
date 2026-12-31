@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-18T13:05:44.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Proceso de la visa K-1: I-129F, NVC, entrevista y entrada"
   description: >-
@@ -58,9 +59,9 @@ El matrimonio puede ser una ceremonia civil en el juzgado. Lo que importa es un 
 
 ## Qué sigue después de la boda
 
-La K-1 es solo la mitad del caso. Después del matrimonio, el nuevo cónyuge presenta el Formulario I-485 ante USCIS para hacer el ajuste de estatus (adjustment of status), junto con el Formulario I-864, el Formulario I-765 y el Formulario I-131. No se necesita un I-130 por separado, porque la base es el I-129F aprobado y el matrimonio con el peticionario. Esa etapa, que incluye la entrevista y la residencia condicional, se explica en [cómo funciona el ajuste de estatus con una K-1](/es/ajuste-de-estatus-k-1-tras-la-boda).
+La K-1 es solo la mitad del caso. Después del matrimonio, el nuevo cónyuge presenta el Formulario I-485 ante USCIS para hacer el ajuste de estatus (adjustment of status), junto con el examen médico en el Formulario I-693, el Formulario I-864, el Formulario I-765 y el Formulario I-131. No se necesita un I-130 por separado, porque la base es el I-129F aprobado y el matrimonio con el peticionario. Esa etapa, que incluye la entrevista y la residencia condicional, se explica en [cómo funciona el ajuste de estatus con una K-1](/es/ajuste-de-estatus-k-1-tras-la-boda).
 
-Dos advertencias para el período entre la entrada y el ajuste. No salga de Estados Unidos después de los 90 días hasta que se apruebe el permiso de viaje adelantado (advance parole); la K-1 es una visa de una sola entrada, y un cónyuge que sale podría no poder regresar. Y presente el I-485 en cuanto se emita el acta de matrimonio: el estatus K-1 termina cuando terminan los 90 días y, aunque un matrimonio con el peticionario después de ese momento todavía permite el ajuste, la demora debe explicarse.
+Dos advertencias para el período entre la entrada y el ajuste. No salga de Estados Unidos hasta que se apruebe el permiso de viaje adelantado (advance parole); la K-1 es una visa de una sola entrada, y un cónyuge que sale podría no poder regresar. Ese permiso no protege a un cónyuge que acumuló más de 180 días de presencia ilegal: desde el 14 de agosto de 2026, salir [puede activar una prohibición de tres o diez años incluso con el permiso](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Y presente el I-485 en cuanto se emita el acta de matrimonio: el estatus K-1 termina cuando terminan los 90 días, y la solicitud debe mostrar que la boda se celebró dentro de esos 90 días. Una pareja que se casa más tarde debe consultar a un abogado antes de presentar cualquier solicitud.
 
 Si está por iniciar un I-129F o su prometido ya tiene una entrevista programada, una consulta con Capitol Law Partners puede revisar el expediente en busca de los vacíos que buscan los oficiales consulares. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

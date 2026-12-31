@@ -12,6 +12,7 @@ tags:
   - Travel
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-08T08:30:08.669-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Voyager après l'asile : règles du titre de voyage de réfugié"
   description: >-
@@ -27,7 +28,7 @@ Oui, un bénéficiaire de l'asile peut voyager à l'étranger avant d'obtenir sa
 
 Le titre de voyage de réfugié remplace le passeport pour le bénéficiaire de l'asile. Vous le demandez sur formulaire I-131 pendant que vous êtes aux États-Unis, vous vous rendez au rendez-vous de données biométriques et vous recevez un livret que la plupart des pays acceptent pour l'entrée, selon les mêmes règles de visa que celles qu'ils appliquent à votre nationalité, ou selon des règles plus strictes ; vérifiez auprès du consulat du pays de destination avant de réserver. Le document est valable un an à compter de sa délivrance et ne peut pas être prolongé ; un long voyage exige donc un document délivré peu avant la date de départ. Faites la demande bien avant le voyage ; les délais de traitement varient, et la page des délais de traitement de l'USCIS est la seule estimation fiable. Chaque ayant droit, y compris les enfants, a besoin de son propre document.
 
-Si vous partez sans ce document, l'USCIS peut délivrer un titre de voyage de réfugié à un bénéficiaire de l'asile qui se trouve déjà à l'étranger, mais seulement dans l'année suivant le départ, à sa discrétion, et après une explication des raisons pour lesquelles vous n'en avez pas fait la demande au préalable. N'en faites pas votre plan. Emportez votre lettre d'approbation de l'asile et votre relevé I-94 avec le titre de voyage, car un agent au point d'entrée peut vous demander les deux.
+Si vous partez sans ce document, l'USCIS peut délivrer un titre de voyage de réfugié à un bénéficiaire de l'asile qui se trouve déjà à l'étranger, mais seulement dans l'année suivant le départ, à sa discrétion, et après une explication des raisons pour lesquelles vous n'en avez pas fait la demande au préalable. N'en faites pas votre plan. Si vous avez passé plus de 180 jours aux États-Unis sans statut légal après vos 18 ans et avant de demander l'asile, tout départ, [même avec un titre de voyage de réfugié](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility), peut aussi déclencher l'interdiction de retour de trois ou de dix ans liée à la présence irrégulière. Un bénéficiaire de l'asile peut demander à l'USCIS une [dérogation à cette interdiction](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3) sur formulaire I-602, mais prenez conseil avant le voyage. Emportez votre lettre d'approbation de l'asile et votre relevé I-94 avec le titre de voyage, car un agent au point d'entrée peut vous demander les deux.
 
 ## Pourquoi utiliser le passeport de votre pays pose problème
 
@@ -41,7 +42,7 @@ Il existe de rares cas où un retour peut se défendre : un parent mourant, un s
 
 ## L'effet des voyages sur le délai d'un an
 
-L'admissibilité à la green card exige un an de présence physique après l'octroi. Les jours passés hors des États-Unis ne comptent pas. Un voyage de trois semaines au cours de la première année repousse votre date d'admissibilité de trois semaines au-delà de la date anniversaire de l'octroi ; un séjour de six mois à l'étranger la repousse de six mois et soulève la question de savoir si vous vous êtes réinstallé ailleurs. Tenez un registre de chaque voyage, avec les dates et les destinations, car l'I-485 le demande et l'USCIS le compare avec les relevés d'entrée de l'administration. Notre article sur [le moment où un bénéficiaire de l'asile peut demander la green card](/fr/quand-demander-green-card-apres-asile) explique ce décompte ; la [liste des documents I-485 pour les bénéficiaires de l'asile](/fr/liste-documents-i-485-beneficiaires-asile) montre comment présenter l'historique de voyages.
+L'approbation de la green card exige un an de présence physique après l'octroi, [mesuré au moment où l'USCIS statue](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). Les jours passés hors des États-Unis ne comptent pas. Un voyage de trois semaines au cours de la première année repousse de trois semaines, au-delà de la date anniversaire de l'octroi, le jour où votre année est accomplie ; un séjour de six mois à l'étranger le repousse de six mois et soulève la question de savoir si vous vous êtes réinstallé ailleurs. Tenez un registre de chaque voyage, avec les dates et les destinations, car l'I-485 le demande et l'USCIS le compare avec les relevés d'entrée de l'administration. Notre article sur [le moment où un bénéficiaire de l'asile peut demander la green card](/fr/quand-demander-green-card-apres-asile) explique ce décompte ; la [liste des documents I-485 pour les bénéficiaires de l'asile](/fr/liste-documents-i-485-beneficiaires-asile) montre comment présenter l'historique de voyages.
 
 ## Voyager pendant l'examen de l'I-485
 

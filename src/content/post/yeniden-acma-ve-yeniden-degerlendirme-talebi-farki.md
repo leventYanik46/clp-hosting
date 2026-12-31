@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-09-29T12:35:28.721-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Yeniden Açma ve Yeniden Değerlendirme Talebi Farkları"
   description: >-
@@ -28,15 +29,15 @@ Yeniden değerlendirme talebi, davanıza karar veren makamdan, yani göçmenlik 
 
 İyi bir yeniden değerlendirme talebi somut bir şeyi ortaya koyar: hâkim yanlış mağduriyet standardını uygulamıştır, kesintisiz bulunma yıllarını yanlış saymıştır, dosyada bulunan bir delili gözden kaçırmıştır veya bozulmuş bir emsal karara dayanmıştır. [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) sayfamız, bu taleplerin itirazlarla nasıl bir arada işlediğini açıklar.
 
-30 günlük süre itiraz süresiyle aynı olduğundan stratejik bir tercih yapmanız gerekir. Kurul'a yapılan itiraz, dosyanın farklı bir karar merciince yeniden incelenmesini sağlar ve sınır dışı etmeyi otomatik olarak durdurur. Yeniden değerlendirme talebi ise aynı hâkimden hata yaptığını kabul etmesini ister ve sınır dışı etmeyi durdurmaz. Hâkimin karar verdiği dosyaların çoğunda itiraz daha güçlü bir araçtır; yeniden değerlendirme ise başka bir idari itiraz yolunun bulunmadığı Kurul kararları için saklanır.
+30 günlük süre itiraz süresiyle aynı olduğundan stratejik bir tercih yapmanız gerekir. ([Kasım 2026 tarihli bir kural](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) çoğu dosyada itiraz süresini 10 güne indirmeyi öngörüyor; federal bir mahkeme kuralı 16 Aralık 2026'da askıya aldı.) Sınır dışı etme kararına karşı Kurul'a yapılan itiraz, dosyanın farklı bir karar merciince yeniden incelenmesini sağlar ve sınır dışı etmeyi otomatik olarak durdurur. Yeniden değerlendirme talebi ise aynı hâkimden hata yaptığını kabul etmesini ister ve sınır dışı etmeyi durdurmaz. Hâkimin karar verdiği dosyaların çoğunda itiraz daha güçlü bir araçtır; yeniden değerlendirme ise başka bir idari itiraz yolunun bulunmadığı Kurul kararları için saklanır.
 
 ## Yeniden açma talebi: 90 gün, yeni olgular ve yeni deliller
 
-Yeniden açma talebi, daha önce sunulamayan olgular nedeniyle kapanmış bir davanın yeniden açılmasını ister. Genel süre, kesinleşmiş idari karardan itibaren 90 gündür ve genel kural yine tek taleptir. Talep yeni olguları belirtmeli, bunları kanıtlayan delilleri eklemeli ve takip etmek istediğiniz koruma başvurusunu destekleyici belgeleriyle birlikte içermelidir. Deliller esaslı olmalı ve önceki duruşma sırasında mevcut olmamalı ve keşfedilememiş olmalıdır. Mevcut olan ve makul bir çabayla toplanabilecek deliller, şimdi ne kadar ikna edici olursa olsun bu şartı karşılamaz.
+Yeniden açma talebi, daha önce sunulamayan olgular nedeniyle kapanmış bir davanın yeniden açılmasını ister. Genel süre, kesinleşmiş idari karardan itibaren 90 gündür ve genel kural yine tek taleptir; mahkemeye ve Kurul'a sunulan talepler birlikte sayılır. Talep yeni olguları belirtmeli, bunları kanıtlayan delilleri eklemeli ve takip etmek istediğiniz koruma başvurusunu destekleyici belgeleriyle birlikte içermelidir. Deliller esaslı olmalı ve önceki duruşma sırasında mevcut olmamalı ve keşfedilememiş olmalıdır. Mevcut olan ve makul bir çabayla toplanabilecek deliller, şimdi ne kadar ikna edici olursa olsun bu şartı karşılamaz.
 
-Yeniden açma talebinin yaygın dayanakları şunlardır: duruşmadan sonra onaylanan bir I-130, bir ABD vatandaşıyla evlilik, nitelikli bir akraba için yeni bir tıbbi teşhis, ülkenizdeki değişen koşullar veya sınır dışı etmenin dayanağı olan bir ceza mahkûmiyetinin bozulması. 90 günlük sürenin gıyabi kararlar, değişen ülke koşulları, DHS ile ortak talepler ve avukatın etkisiz temsili için önemli istisnaları vardır; bunları [yeniden açma talebi için ne kadar süreniz olduğunu](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) anlattığımız yazıda ayrıntılı olarak ele alıyoruz.
+Yeniden açma talebinin yaygın dayanakları şunlardır: duruşmadan sonra onaylanan bir I-130, bir ABD vatandaşıyla evlilik, nitelikli bir akraba için yeni bir tıbbi teşhis, ülkenizdeki değişen koşullar veya sınır dışı etmenin dayanağı olan bir ceza mahkûmiyetinin bozulması. 90 günlük sürenin gıyabi kararlar, değişen ülke koşulları ve DHS ile ortak talepler için önemli istisnaları vardır. Önceki avukatın hataları nedeniyle ek süre elde etmek ise Kurul'un Kasım 2026 tarihli bir kararından bu yana çok daha belirsizdir. Bunların hepsini [yeniden açma talebi için ne kadar süreniz olduğunu](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) anlattığımız yazıda ayrıntılı olarak ele alıyoruz.
 
-Yeniden açma talebi tek başına sınır dışı etmeyi durdurmaz; tek istisna, gıyabi kararın kaldırılması talebidir. Diğer tüm yeniden açma taleplerinde, ICE kararı uygulayabilecek durumdaysa talep ile birlikte ayrı bir durdurma talebi sunulmalıdır.
+Yeniden açma talebi tek başına sınır dışı etmeyi durdurmaz; başlıca istisna gıyabi kararın kaldırılması talebidir; bu talep, hâkim karar verene kadar sınır dışı etmeyi durdurur. Diğer tüm yeniden açma taleplerinde, ICE kararı uygulayabilecek durumdaysa talep ile birlikte ayrı bir durdurma talebi sunulmalıdır.
 
 ## Yeniden açma ve yeniden değerlendirme talebi: durumunuza hangisi uyar
 

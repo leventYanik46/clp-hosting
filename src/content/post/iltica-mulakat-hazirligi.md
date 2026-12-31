@@ -9,20 +9,23 @@ tags:
   - Immigration
 image: /images/iltica-mulakat-hazirligi.jpg
 publishDate: 2026-10-16T09:01:19.353-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/iltica-mulakat-hazirligi
   description: >-
-    USCIS iltica mülakatına bu rehberle hazırlanın: yaygın sorular, güvenilirlik faktörleri ve kanıt ipuçları.
+    USCIS iltica mülakatına bu rehberle hazırlanın: yaygın sorular, güvenilirlik faktörleri, tercüman kuralı ve kanıt süresi.
   title: "İltica Mülakatı Hazırlığı: Sorular ve Yanıtlar"
 seo:
   description: >-
-    USCIS iltica mülakatına bu rehberle hazırlanın: yaygın sorular, güvenilirlik faktörleri ve kanıt ipuçları.
+    USCIS iltica mülakatına bu rehberle hazırlanın: yaygın sorular, güvenilirlik faktörleri, tercüman kuralı ve kanıt süresi.
   canonicalOverride: https://capitollawpartners.com/tr/iltica-mulakat-hazirligi
   title: "İltica Mülakatı Hazırlığı: Sorular ve Yanıtlar"
 ---
 ## İltica Mülakatında Neler Olur
 
-Olumlu iltica mülakatı davanızdaki merkezi olaydır. USCIS iltica memurunun talebinizi değerlendirdiği, güvenilirliğinizi ölçtüğü ve iltica verilip verilmeyeceği konusunda tavsiyede bulunduğu yerdir. Hazırlık sonucu doğrudan etkiler.
+Olumlu iltica mülakatı davanızdaki merkezi olaydır. USCIS iltica memurunun talebinizi değerlendirdiği, güvenilirliğinizi ölçtüğü ve bir amirin denetimine tabi olarak iltica verilip verilmeyeceğine karar verdiği yerdir. Hazırlık sonucu doğrudan etkiler.
+
+Her dosyada mülakat yapılmaz. 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e, örneğin geç yapılmış başvurularda, dosyayı mülakat yapmadan göçmenlik mahkemesine sevk etme imkânı veriyor. Bu yüzden kanıtlarınızı formla birlikte sunun.
 
 Mülakat genellikle USCIS iltica ofisinde gerçekleşir. Mahkeme duruşması değildir; hâkim yoktur. Ortam resmi bir toplantıya daha yakındır.
 
@@ -30,7 +33,7 @@ Mülakat genellikle USCIS iltica ofisinde gerçekleşir. Mahkeme duruşması de�
 
 **I-589'unuzu baştan sona gözden geçirin.** Memurun başvurunuz elindedir ve yazdıklarınıza dayalı sorular soracaktır. Herhangi bir hata varsa mülakattan önce güncelleyin. Başvuru yaptığınızdan bu yana koşullar değiştiyse, ek beyan hazırlayın.
 
-**Ek kanıt paketi hazırlayın.** Başvurunuzla kanıt göndermiş olsanız bile, güncellenmiş ülke koşulları raporları, yeni destekleyici belgeler ve daha önce gönderdiğiniz her şeyin düzenli kopyalarını getirin.
+**Ek kanıt paketi hazırlayın.** Başvurunuzla kanıt göndermiş olsanız bile, güncellenmiş ülke koşulları raporlarını ve yeni destekleyici belgeleri toplayın. Bunlar [mülakattan en az 14 takvim günü önce](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum) iltica ofisine ulaşmış olmalıdır; daha geç gelen kanıtlar dosyaya alınmayabilir veya mülakatı geciktirebilir. Mülakata belgelerinizin asıllarını ve gönderdiğiniz her şeyin düzenli kopyalarını getirin.
 
 **Hikâyenizi anlatma pratiği yapın.** Anlatımınız tutarlı, ayrıntılı ve kronolojik sırada düzenlenmiş olmalıdır. Avukatınız veya güvendiğiniz biriyle pratik yapın. Temel olaylara odaklanın: ne oldu, ne zaman, nerede, kim dahildi, korunan bir gerekçeye nasıl bağlanır ve neden dönemezsiniz.
 
@@ -58,13 +61,13 @@ Yaygın güvenilirlik sorunları: I-589 ile mülakat tanıklığı arasında ön
 
 ## Tercüman
 
-İngilizce konusunda akıcı değilseniz, nitelikli bir tercüman getirmelisiniz. Önceden talep ederseniz USCIS sağlayabilir, ancak birçok başvuru sahibi kendi tercümanını getirmeyi tercih eder. Tercüman her iki dilde akıcı, tarafsız ve resmi ortamlarda tercümanlık konusunda deneyimli olmalıdır.
+İngilizceniz akıcı değilse kendi tercümanınızı getirmek zorundasınız. USCIS, 13 Eylül 2023'ten beri [yalnızca işaret dili tercümanı sağlıyor](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Tercümanınız en az 18 yaşında olmalı ve her iki dili de akıcı konuşmalıdır; avukatınız, dosyanızdaki bir tanık veya ülkenizin hükümetini temsil eden biri olamaz. Tercümansız gelirseniz USCIS mülakatı iptal eder, gecikmeyi sizden kaynaklanmış sayar ve sizi mülakata gelmemiş kabul edebilir. Tarafsız ve resmi ortamlarda tercümanlık konusunda deneyimli birini seçin.
 
 Mülakat sırasında tercümanın sözlerinizi doğru aktarmadığını hissederseniz, hemen belirtin. Tercüme hataları tanıklığınızda görünür tutarsızlıklar yaratabilir.
 
 ## Mülakatın Ardından
 
-Memur bir tavsiyede bulunur, bunu denetleyici iltica memuru inceler. Genellikle mülakatta karar almazsınız. Karar birkaç hafta ila ay arasında teslim alınabilir veya postalanır.
+Memurun kararını bir denetleyici iltica memuru inceler. Genellikle mülakatta karar almazsınız: çoğu dosyada kararı teslim almak için iltica ofisine yeniden gidersiniz, diğerlerinde karar postayla gelir. Mülakata gelemeyecekseniz USCIS yalnızca kanıtladığınız istisnai hallerde yeni bir tarih verir.
 
 Yaklaşan iltica mülakatınız varsa ve avukatla hazırlanmak istiyorsanız, [Capitol Law Partners ile görüşme planlayın](/tr/schedule).
 

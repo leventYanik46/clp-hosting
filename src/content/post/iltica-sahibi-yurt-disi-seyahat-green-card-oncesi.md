@@ -12,6 +12,7 @@ tags:
   - Travel
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-08T08:30:08.669-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Sahibi Yurt Dışı Seyahati: Mülteci Seyahat Belgesi"
   description: >-
@@ -27,7 +28,7 @@ Evet, iltica sahibi green card almadan önce yurt dışına seyahat edebilir; an
 
 Mülteci seyahat belgesi, iltica sahibinin pasaport yerine kullandığı belgedir. ABD'deyken Form I-131 ile başvurur, biyometrik randevuya katılır ve çoğu ülkenin, uyruğunuza uyguladığı vize kurallarıyla veya daha sıkı kurallarla girişte kabul ettiği bir kitapçık alırsınız; bilet almadan önce gideceğiniz ülkenin konsolosluğuyla teyit edin. Belge, düzenlendiği tarihten itibaren bir yıl geçerlidir ve uzatılamaz; bu nedenle uzun bir seyahat için belgenin ayrılış tarihine yakın düzenlenmesi gerekir. Seyahatten çok önce başvurun; işlem süreleri değişkendir ve tek güvenilir tahmin USCIS işlem süreleri sayfasıdır. Çocuklar dahil her türev iltica sahibinin kendi belgesine ihtiyacı vardır.
 
-Belge olmadan ülkeden ayrılırsanız, USCIS halihazırda yurt dışında bulunan bir iltica sahibine mülteci seyahat belgesi düzenleyebilir; ancak yalnızca ayrılıştan itibaren bir yıl içinde, yalnızca kendi takdirine bağlı olarak ve yalnızca neden önceden başvurmadığınıza dair bir açıklamadan sonra. Buna güvenerek plan yapmayın. İltica onay mektubunuzu ve I-94 kaydınızı seyahat belgesiyle birlikte taşıyın, çünkü giriş noktasındaki görevli her ikisini de isteyebilir.
+Belge olmadan ülkeden ayrılırsanız, USCIS halihazırda yurt dışında bulunan bir iltica sahibine mülteci seyahat belgesi düzenleyebilir; ancak yalnızca ayrılıştan itibaren bir yıl içinde, yalnızca kendi takdirine bağlı olarak ve yalnızca neden önceden başvurmadığınıza dair bir açıklamadan sonra. Buna güvenerek plan yapmayın. 18 yaşınızı doldurduktan sonra ve iltica başvurunuzdan önce ABD'de yasal statünüz olmadan 180 günden fazla kaldıysanız, ülkeden her ayrılışınız, [mülteci seyahat belgesiyle bile olsa](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility), üç veya on yıllık yasa dışı bulunma engelini de tetikleyebilir. İltica sahibi, Form I-602 ile USCIS'ten [bu engel için muafiyet isteyebilir](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3), ancak seyahatten önce hukuki tavsiye alın. İltica onay mektubunuzu ve I-94 kaydınızı seyahat belgesiyle birlikte taşıyın, çünkü giriş noktasındaki görevli her ikisini de isteyebilir.
 
 ## Kendi ülkenizin pasaportunu kullanmak neden sorundur
 
@@ -41,7 +42,7 @@ Geri dönüşün savunulabilir olduğu nadir durumlar vardır: ölmek üzere ola
 
 ## Seyahatin bir yıllık süreye etkisi
 
-Green card'a uygunluk, karardan sonra bir yıl fiziksel olarak bulunmayı gerektirir. ABD dışında geçirilen günler sayılmaz. İlk yıl içindeki üç haftalık bir seyahat, uygunluk tarihinizi karar yıldönümünün üç hafta sonrasına kaydırır; yurt dışında altı aylık bir kalış ise tarihi altı ay kaydırır ve başka bir yere yerleşip yerleşmediğinize dair sorulara davetiye çıkarır. Her seyahatin tarihleri ve varış yerleriyle bir kaydını tutun, çünkü I-485 bunu sorar ve USCIS bunu hükümetin kendi giriş kayıtlarıyla karşılaştırır. [İltica sahibinin green card'a ne zaman başvurabileceği](/tr/iltica-sahibi-green-card-basvurusu-ne-zaman) hakkındaki yazımız sürenin nasıl sayıldığını açıklar; [iltica sahibi I-485 belge listemiz](/tr/iltica-sonrasi-i-485-gerekli-belgeler) ise seyahat geçmişinin nasıl sunulduğunu gösterir.
+Green card'ın onaylanması, karardan sonra bir yıl fiziksel olarak bulunmayı gerektirir ve bu süre [USCIS dosyaya karar verirken ölçülür](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). ABD dışında geçirilen günler sayılmaz. İlk yıl içindeki üç haftalık bir seyahat, bu yılı tamamladığınız günü karar yıldönümünün üç hafta sonrasına kaydırır; yurt dışında altı aylık bir kalış ise tarihi altı ay kaydırır ve başka bir yere yerleşip yerleşmediğinize dair sorulara davetiye çıkarır. Her seyahatin tarihleri ve varış yerleriyle bir kaydını tutun, çünkü I-485 bunu sorar ve USCIS bunu hükümetin kendi giriş kayıtlarıyla karşılaştırır. [İltica sahibinin green card'a ne zaman başvurabileceği](/tr/iltica-sahibi-green-card-basvurusu-ne-zaman) hakkındaki yazımız sürenin nasıl sayıldığını açıklar; [iltica sahibi I-485 belge listemiz](/tr/iltica-sonrasi-i-485-gerekli-belgeler) ise seyahat geçmişinin nasıl sunulduğunu gösterir.
 
 ## I-485 beklerken seyahat
 

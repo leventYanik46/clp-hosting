@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-on-pole.jpg
 publishDate: 2026-09-25T14:10:26.221-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Documento de Viagem de Refugiado: Regras para Asilados"
   description: >-
@@ -40,7 +41,7 @@ Voltar é a viagem mais prejudicial que um asilado pode fazer, e a orientação 
 
 ## Viajar com um green card por meio do asilo pendente
 
-Asilados e refugiados com um Formulário I-485 pendente ocupam uma posição privilegiada: os regulamentos os dispensam da regra de que a saída do país abandona o pedido de ajuste de status, desde que tenham um documento de viagem de refugiado válido para voltar. Você não precisa de advance parole além do documento, embora alguns requerentes obtenham os dois. O risco prático é o que já foi descrito: a viagem não pode envolver o país de origem nem o passaporte dele, e deve ser curta o bastante para que o aviso de biometria ou de entrevista não chegue enquanto você está fora. Para uma visão formulário por formulário de quais pedidos pendentes permitem viajar, veja o nosso artigo sobre [como viajar com um pedido de imigração pendente](/pt/viajar-com-pedido-de-imigracao-pendente).
+Asilados e refugiados com um Formulário I-485 pendente ocupam uma posição privilegiada: os regulamentos os dispensam da regra de que a saída do país abandona o pedido de ajuste de status, desde que tenham um documento de viagem de refugiado válido para voltar. Você não precisa de advance parole além do documento, embora alguns requerentes obtenham os dois. Nenhum dos dois afasta os impedimentos por presença ilegal (unlawful presence): se você passou mais de 180 dias nos Estados Unidos sem status legal antes de pedir asilo, sair do país [pode disparar o impedimento de três ou de dez anos mesmo com o documento em mãos](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5). O asilado pode pedir ao USCIS o perdão desse impedimento com o Formulário I-602, mas consulte um advogado antes da viagem. O outro risco é o que já foi descrito: a viagem não pode envolver o país de origem nem o passaporte dele, e deve ser curta o bastante para que o aviso de biometria ou de entrevista não chegue enquanto você está fora. Para uma visão formulário por formulário de quais pedidos pendentes permitem viajar, veja o nosso artigo sobre [como viajar com um pedido de imigração pendente](/pt/viajar-com-pedido-de-imigracao-pendente).
 
 ## Uma lista prática
 

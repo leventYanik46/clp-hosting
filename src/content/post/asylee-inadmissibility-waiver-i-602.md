@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-04T12:56:00.780-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylee Inadmissibility Waiver: Form I-602 Under INA 209(c)"
   description: >-
@@ -49,7 +50,7 @@ The terrorism-related ground deserves a separate note because it is drafted broa
 
 The waiver is discretionary, and the applicant must show that granting it serves one of three purposes: humanitarian reasons, family unity, or the public interest. For an asylee the humanitarian prong carries real weight, because denial means remaining in a status that can be terminated, with no path to permanence, rather than returning to the country of persecution. Family unity rests on U.S. citizen or permanent resident relatives, especially children. The public interest prong covers employment, community service, and the absence of any danger.
 
-Against those, the adjudicator weighs the seriousness and recency of the ground, the number of incidents, rehabilitation, and candor. For crimes that are violent or dangerous, the standard rises sharply: under Matter of Jean, a decision of the Attorney General, a 209(c) waiver for such a crime requires extraordinary circumstances, such as a national security or foreign policy consideration or an exceptional and extremely unusual hardship, and is rarely granted. The evidence that persuades is concrete: certified dispositions, proof that every sentence and condition was completed, treatment records, employer and community letters, tax returns, and a personal statement that acknowledges the conduct rather than minimizing it. File the I-602 with the I-485 when the ground is known, pay the current fee or request a waiver of it, and expect USCIS to invite a waiver by request for evidence when it finds a ground you did not address.
+Against those, the adjudicator weighs the seriousness and recency of the ground, the number of incidents, rehabilitation, and candor. For crimes that are violent or dangerous, the standard rises sharply: under Matter of Jean, a decision of the Attorney General, a 209(c) waiver for such a crime requires extraordinary circumstances, such as a national security or foreign policy consideration or an exceptional and extremely unusual hardship, and is rarely granted. The evidence that persuades is concrete: certified dispositions, proof that every sentence and condition was completed, treatment records, employer and community letters, tax returns, and a personal statement that acknowledges the conduct rather than minimizing it. File the I-602 with the I-485 when the ground is known; the form has [no filing fee](https://www.uscis.gov/g-1055). Do not count on a request for evidence if you leave a ground out: since August 5, 2026, USCIS [may deny without asking first](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) when required evidence is missing.
 
 ## Look before you file
 

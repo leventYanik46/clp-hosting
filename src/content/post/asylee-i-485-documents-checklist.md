@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-09-08T08:36:18.226-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-485 After Asylum: Document Checklist for Asylees"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     Form I-485 after asylum: proof of the grant, Form I-693, identity records, travel history, court records and fee waiver proof, with fixes for missing items.
 ---
-Filing Form I-485 after asylum is simpler than most green card applications. There is no petition, no sponsor, no affidavit of support, and no priority date to wait for. The evidence still has to be complete, because a missing proof of the grant or a missing medical examination produces a rejection or a request for evidence that adds months. Our [asylee adjustment of status](/practice-area/key-services/green-card-through-asylum) practice assembles the package in the order below, and this checklist notes the items asylees most often get wrong. Confirm first that you have completed the one-year presence period, which our post on [when an asylee can apply for a green card](/when-can-asylee-apply-for-green-card) explains, because the best file in the world is rejected if it is filed early.
+Filing Form I-485 after asylum is simpler than most green card applications. There is no petition, no sponsor, no affidavit of support, and no priority date to wait for. The evidence still has to be complete, because a missing proof of the grant or a missing medical examination can lead to a rejection, a denial, or a request for evidence that adds months. Our [asylee adjustment of status](/practice-area/key-services/green-card-through-asylum) practice assembles the package in the order below, and this checklist notes the items asylees most often get wrong. Confirm first when your one year of physical presence will be complete, because USCIS measures it when it decides the case; our post on [when an asylee can apply for a green card](/when-can-asylee-apply-for-green-card) explains the counting and what filing early costs.
 
 ## Proof of the asylum grant, the core of an asylee I-485
 
@@ -40,7 +41,7 @@ If the approval letter is lost, do not file without it. Request a copy of your f
 
 ## Evidence of physical presence and the travel record
 
-USCIS wants to see that you have been in the United States for at least one year since the grant. Leases, pay stubs, W-2s, tax returns, school enrollment records, and medical records with dates cover it. Then list every trip outside the country since the grant, with departure and return dates and the destination, and include copies of the refugee travel document pages and entry stamps. Days abroad do not count toward the year, so this list is what USCIS uses to check your eligibility date, and it must match your passport and the government's own entry records. A trip to the home country belongs nowhere on this list, because it invites a review of the asylum grant itself.
+USCIS wants to see that you have been in the United States for at least one year since the grant. Leases, pay stubs, W-2s, tax returns, school enrollment records, and medical records with dates cover it. Then list every trip outside the country since the grant, with departure and return dates and the destination, and include copies of the refugee travel document pages and entry stamps. Days abroad do not count toward the year, so this list is what USCIS uses to check your eligibility date, and it must match your passport and the government's own entry records. If you went back to your home country, do not leave the trip off the list, because an omission can be treated as misrepresentation. Speak with a lawyer before you file: such a trip invites a review of the asylum grant itself.
 
 ## Form I-693, the medical examination
 
@@ -58,7 +59,7 @@ Include a certified court disposition for every arrest, citation, or charge anyw
 - Form G-28 if an attorney represents you.
 - A cover letter and an index of exhibits, so the adjudicator can find each item.
 
-Keep a complete copy of everything you file. The form itself has its own traps, from name formatting to the questions on prior citizenships and memberships; our [step-by-step guide to completing Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) covers those. Once filed, USCIS issues a receipt, schedules biometrics, and may call you to an interview at the field office. If anything on this list is missing, do not file a partial application and hope for a request for evidence; a short delay to complete the file is cheaper than the months an RFE costs. If you are unsure whether your situation fits the asylee category at all, the [asylum and humanitarian protection overview](/practice-area/key-services/asylum-and-humanitarian-protection) describes the routes that lead here.
+Keep a complete copy of everything you file. The form itself has its own traps, from name formatting to the questions on prior citizenships and memberships; our [step-by-step guide to completing Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) covers those. Once filed, USCIS issues a receipt, schedules biometrics, and may call you to an interview at the field office. If anything on this list is missing, do not file a partial application and hope for a request for evidence: since August 5, 2026, USCIS [may deny without asking first](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) when required evidence is missing. A short delay to complete the file costs less. If you are unsure whether your situation fits the asylee category at all, the [asylum and humanitarian protection overview](/practice-area/key-services/asylum-and-humanitarian-protection) describes the routes that lead here.
 
 If you are assembling an asylee I-485, a consultation with Capitol Law Partners can review the package before it goes out. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

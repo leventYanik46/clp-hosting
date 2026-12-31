@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-10-03T14:48:32.812-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylum Interview Preparation: What the Officer Will Ask"
   description: >-
@@ -24,15 +25,15 @@ The asylum interview is the one occasion when a USCIS officer hears your claim f
 
 ## Before the asylum interview
 
-USCIS schedules interviews from the newest filings backward, as of this writing, so a recent applicant may be called within months while older cases wait. The notice tells you the date and the asylum office. Applicants in Washington, DC, and Northern Virginia are interviewed by the Arlington office; New York applicants are assigned by address.
+USCIS generally schedules interviews from the newest filings backward, so a recent applicant may be called while older cases wait. An interview is no longer certain, though: since July 28, 2026, [a rule now challenged in court](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) lets USCIS send some cases to immigration court without one, for example when the application was filed late, so your evidence should go in with the form. The notice tells you the date and the asylum office. Applicants in the Washington, DC, area, including Northern Virginia, are interviewed by the Arlington office; New York applicants are assigned by address.
 
-Reschedule only for a real reason. A reschedule requested by the applicant stops the 180-day asylum clock that controls work authorization, and a second request is scrutinized. If you must reschedule, do it in writing before the date.
+Since August 21, 2026, USCIS reschedules an asylum interview only for [exceptional circumstances that you prove](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/preparing-for-your-affirmative-asylum-interview), such as a serious illness. Call the USCIS Contact Center before the date or, if you missed the interview, no later than 10 calendar days afterward, and have your proof ready. A missed interview can end in a dismissal or a referral to immigration court, and any delay you cause stops the 180-day asylum clock that controls work authorization.
 
-Use the weeks before the interview to update the file. New evidence should be submitted ahead of time in the manner the notice specifies rather than handed across the table. Review the I-589 line by line and prepare a written list of corrections: a new address, a new job, a child born since filing, a date you now realize was wrong. Officers expect corrections and respect them; they do not respect an applicant who confirms an answer the file contradicts.
+Use the weeks before the interview to update the file. All evidence must reach the asylum office at least 14 calendar days before the interview; anything later may be left out, or may move the interview and delay your work permit. Review the I-589 line by line and prepare a written list of corrections: a new address, a new job, a child born since filing, a date you now realize was wrong. Officers expect corrections and respect them; they do not respect an applicant who confirms an answer the file contradicts.
 
 ## Who comes with you
 
-You must bring your own interpreter if you are not fluent in English. As of this writing the regulation requires an interpreter who is at least 18, fluent in English and your language, and not your attorney, not a witness in your case, and not a representative of your home government. USCIS may put its own contract interpreter on the phone to monitor the interpretation, and it will stop the interview if the monitor reports problems. Choose a trained interpreter, not a relative who will soften what you say.
+You must bring your own interpreter if you are not fluent in English; since September 13, 2023, [USCIS provides only sign language interpreters](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Your interpreter must be at least 18 and fluent in English and your language, and may not be your attorney, a witness in your case, a representative of your home government, or someone with a pending asylum case who has not been interviewed yet. If you come without one, USCIS cancels the interview, counts the delay against you, and may treat you as if you had not appeared. A USCIS contract interpreter may listen by phone and step in to correct errors. Choose a trained interpreter, not a relative who will soften what you say.
 
 Your attorney may attend, sit beside you, and make a statement at the end, but may not answer questions for you. A spouse or child included on your application must attend, because they are applicants too and may be interviewed separately. Witnesses may attend if arranged in advance.
 
@@ -52,14 +53,14 @@ Preparation means a full mock interview with your attorney, in the order above, 
 
 - The interview notice and a government photo ID, plus your passport and every travel document, even expired ones.
 - Originals of every document you submitted with the I-589, with the certified translations, so the officer can compare them to the copies.
-- Any new evidence, in duplicate, if it could not be sent ahead.
+- Copies of the evidence you sent to the asylum office before the 14-day deadline.
 - Your interpreter and their identification.
 - The passports, birth certificates, and marriage certificate for any spouse or child on the application.
 - Your written list of corrections to the I-589.
 
 ## After the interview
 
-Decisions are usually mailed rather than delivered on the spot. The three possible outcomes, a grant, a referral to immigration court, or a notice of intent to deny for applicants still in lawful status, are explained in our post on [what happens after the asylum interview](/what-happens-after-asylum-interview). If the case is referred, the I-589 continues before an immigration judge, and the testimony you gave at the interview becomes part of the record the judge compares against, which is one more reason to get it right the first time. Our [removal defense team](/practice-area/key-services/removal-defense) handles referred cases, and the broader options are described on our [asylum and humanitarian protection](/practice-area/key-services/asylum-and-humanitarian-protection) page.
+You will not get the decision on the spot. In most cases you return to the asylum office to collect it; in others, for example when you are in valid immigration status, it comes by mail. The three possible outcomes, a grant, a referral to immigration court, or a notice of intent to deny for applicants still in lawful status, are explained in our post on [what happens after the asylum interview](/what-happens-after-asylum-interview). If the case is referred, the I-589 continues before an immigration judge, and the testimony you gave at the interview becomes part of the record the judge compares against, which is one more reason to get it right the first time. Our [removal defense team](/practice-area/key-services/removal-defense) handles referred cases, and the broader options are described on our [asylum and humanitarian protection](/practice-area/key-services/asylum-and-humanitarian-protection) page.
 
 If your interview notice has arrived, a consultation with Capitol Law Partners can turn the weeks before it into a mock interview and a corrected file. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

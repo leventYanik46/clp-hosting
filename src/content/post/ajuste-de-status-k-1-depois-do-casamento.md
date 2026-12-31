@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-11T11:19:39.896-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ajuste de status K-1: o I-485 depois do visto de noivo(a)"
   description: >-
@@ -21,14 +22,14 @@ seo:
   description: >-
     Ajuste de status K-1 após o casamento: o I-485 com o I-864, autorização de trabalho e advance parole, a entrevista e as regras exclusivas dos cônjuges K-1.
 ---
-O visto K-1 traz seu noivo ou sua noiva para os Estados Unidos. Ele não dá o green card. O ajuste de status K-1 (K-1 adjustment of status) é a segunda metade do caso: depois do casamento, o novo cônjuge protocola o Formulário I-485 no USCIS e se torna residente permanente sem sair do país. O protocolo se parece com um ajuste comum de cônjuge, com duas diferenças importantes. Não há Formulário I-130, porque o I-129F aprovado e o casamento com o peticionário são a base do pedido, e o cônjuge K-1 só pode fazer o ajuste por meio dessa pessoa.
+O visto K-1 traz seu noivo ou sua noiva para os Estados Unidos. Ele não dá o green card. O ajuste de status K-1 (K-1 adjustment of status) é a segunda metade do caso: depois do casamento, o novo cônjuge protocola o Formulário I-485 no USCIS e, depois da aprovação, se torna residente permanente sem sair do país. O protocolo se parece com um ajuste comum de cônjuge, com duas diferenças importantes. Não há Formulário I-130, porque o I-129F aprovado e o casamento com o peticionário são a base do pedido, e o cônjuge K-1 só pode fazer o ajuste por meio dessa pessoa.
 
 ## Ajuste de status K-1: o que entra no pacote
 
 Protocole assim que tiver em mãos a certidão de casamento civil. O pacote inclui:
 
 - Formulário I-485, com cópia do visto K-1, o registro de admissão I-94, o aviso de aprovação do I-129F, a certidão de casamento, a certidão de nascimento do cônjuge e duas fotos.
-- Formulário I-864, a declaração de apoio financeiro (affidavit of support), assinada pelo cônjuge cidadão, com a declaração de imposto de renda mais recente e comprovante de renda atual. O I-134 usado no consulado não serve para esta etapa; o I-864 é um contrato exigível, com um teste de renda fixado em 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines), e um copatrocinador (joint sponsor) é permitido se a renda do cidadão for insuficiente.
+- Formulário I-864, a declaração de apoio financeiro (affidavit of support), assinada pelo cônjuge cidadão, com a declaração de imposto de renda mais recente e comprovante de renda atual. O I-134 usado no consulado não serve para esta etapa; o I-864 é um contrato exigível, com um teste de renda fixado em 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines), e um copatrocinador (joint sponsor) é permitido se a renda do cidadão for insuficiente. Desde 18 de setembro de 2026, cumprir esse teste não resolve sozinho a [questão do encargo público (public charge)](https://www.uscis.gov/policy-manual/volume-8-part-g-chapter-6).
 - Formulário I-765 para a autorização de trabalho e Formulário I-131 para a permissão de viagem (advance parole).
 - Formulário I-693, o exame médico. O requerente K-1 que fez o exame médico consular completo pode conseguir aproveitá-lo por um período limitado e apresentar apenas o registro de vacinação; as instruções atuais do I-693 e a data do exame feito no exterior decidem a questão, e nós verificamos isso em vez de presumir.
 - Provas do casamento: a certidão é obrigatória, mas um pequeno conjunto de documentos da vida em comum ajuda, e o dossiê para o futuro I-751 começa agora.
@@ -37,9 +38,9 @@ Nossa equipe de [visto K-1 de noivo(a)](/pt/practice-area/key-services/k-1-fianc
 
 ## Trabalho e viagens com o I-485 pendente
 
-Depois do protocolo do I-485, o cônjuge fica em um período de permanência autorizada, mesmo que a admissão K-1 de 90 dias tenha terminado. A autorização de trabalho e o advance parole, normalmente emitidos juntos em um único cartão, chegam enquanto o caso está pendente; consulte os prazos de processamento atuais do USCIS para o Formulário I-765.
+Depois do protocolo do I-485, o cônjuge fica em um período de permanência autorizada, mesmo que a admissão K-1 de 90 dias tenha terminado. A autorização de trabalho e o advance parole chegam enquanto o caso está pendente; consulte os prazos de processamento atuais do USCIS para o Formulário I-765.
 
-Até a aprovação do advance parole, o cônjuge não pode sair dos Estados Unidos. O visto K-1 era de entrada única e já foi usado, e a saída sem advance parole equivale a abandonar o I-485. Uma emergência familiar no exterior nesse intervalo é o problema mais doloroso dos casos K-1, e a única prevenção é protocolar o I-131 junto com o I-485 desde o primeiro dia.
+Até a aprovação do advance parole, o cônjuge não pode sair dos Estados Unidos. O visto K-1 era de entrada única e já foi usado, e a saída sem advance parole em geral equivale a abandonar o I-485. Uma emergência familiar no exterior nesse intervalo é o problema mais doloroso dos casos K-1, e a única prevenção é protocolar o I-131 junto com o I-485 desde o primeiro dia. Se o I-485 foi protocolado muito depois do fim dos 90 dias, peça a um advogado que confira as datas antes de qualquer viagem: desde 14 de agosto de 2026, sair depois de mais de 180 dias de permanência ilegal (unlawful presence) [pode disparar um impedimento de três ou dez anos mesmo com advance parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## Biometria, entrevista e decisão
 
@@ -49,9 +50,9 @@ Se o casamento tiver menos de dois anos no dia em que o I-485 for aprovado, o qu
 
 ## Regras específicas dos cônjuges K-1
 
-O K-1 é um visto de finalidade única, e a lei leva essa restrição para o ajuste. Quem entrou com K-1 não pode ajustar o status com base em nada além do casamento com o cidadão que protocolou o I-129F. Se o noivado terminar e o noivo ou a noiva depois se casar com outra pessoa, ou receber uma oferta de emprego que permitiria um green card por trabalho, o ajuste dentro dos Estados Unidos fica fechado; a pessoa precisa sair do país e concluir o processo em um consulado. O K-1 também não pode ser convertido em nenhum outro status de não imigrante.
+O K-1 é um visto de finalidade única, e a lei leva essa restrição para o ajuste. Quem entrou com K-1 não pode ajustar o status com base em nada além do casamento com o cidadão que protocolou o I-129F. Se o noivado terminar e o noivo ou a noiva depois se casar com outra pessoa, ou receber uma oferta de emprego que permitiria um green card por trabalho, o ajuste dentro dos Estados Unidos fica fechado; a pessoa precisa sair do país e concluir o processo em um consulado, e sair depois de mais de 180 dias de permanência ilegal acrescenta um impedimento de retorno. O K-1 também não pode ser convertido em nenhum outro status de não imigrante.
 
-O prazo de 90 dias para o casamento afeta o status, e não a elegibilidade. O casal que se casa entre si depois de passados os 90 dias ainda pode fazer o ajuste, porque o pedido se baseia no casamento com o peticionário, mas o cônjuge ficou fora de status nesse meio-tempo, e a demora deve ser explicada no protocolo. O que acontece quando o casamento não chega a acontecer é tratado em [o que acontece se vocês não se casarem em 90 dias](/pt/prazo-de-90-dias-do-visto-k-1).
+O prazo de 90 dias para o casamento também importa para o green card. As [instruções do Formulário I-485](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf) exigem do cônjuge K-1 uma certidão de casamento que mostre que o casamento ocorreu dentro dos 90 dias. O casal que se casa entre si mais tarde deve consultar um advogado antes de protocolar o pedido: o caminho descrito aqui, sem o Formulário I-130, pode já não estar aberto para ele. Além disso, o cônjuge ficou fora de status nesse meio-tempo, e a demora deve ser explicada no protocolo: a aprovação é discricionária, e um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) orienta os oficiais a pesar o tempo passado fora de status (em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente). O que acontece quando o casamento não chega a acontecer é tratado em [o que acontece se vocês não se casarem em 90 dias](/pt/prazo-de-90-dias-do-visto-k-1).
 
 Os filhos K-2 fazem o ajuste junto com o genitor K-1. Cada filho protocola um I-485 separado e precisa continuar solteiro. Pelos precedentes do Conselho de Apelações de Imigração (BIA), o filho K-2 que tinha menos de 21 anos quando foi admitido não perde a elegibilidade ao completar 21 anos com o caso pendente, mas o filho perto dessa idade deve ter o pedido protocolado primeiro e acompanhado de perto, para que a questão nunca precise ser discutida.
 

@@ -12,6 +12,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-10-04T10:09:21.820-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylum vs Withholding of Removal vs CAT Protection"
   description: >-
@@ -35,11 +36,11 @@ CAT protection, found in the regulations at 8 CFR 1208.16 through 1208.18, requi
 
 An asylum officer at USCIS can grant asylum in an affirmative case, and an immigration judge can grant it in removal proceedings. Withholding of removal and CAT protection are different. Only an immigration judge can grant them, because both are forms of relief from a removal order.
 
-That has a practical consequence for people who file with USCIS. If the officer does not grant asylum and you have no lawful status, the case is referred to immigration court, and the judge considers all three forms of protection on the same I-589. A person who is barred from asylum but files an [affirmative asylum application](/practice-area/key-services/affirmative-asylum-applications) anyway is, in effect, using the USCIS filing as the on-ramp to a withholding or CAT claim before a judge. That can be the correct strategy, but it should be a decision, not an accident.
+That has a practical consequence for people who file with USCIS. If the officer does not grant asylum and you have no lawful status, the case is referred to immigration court, and the judge considers all three forms of protection on the same I-589. Since July 28, 2026, [a rule now challenged in court](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) lets USCIS refer some cases, such as late filings, without an interview. A person who is barred from asylum but files an [affirmative asylum application](/practice-area/key-services/affirmative-asylum-applications) anyway is, in effect, using the USCIS filing as the on-ramp to a withholding or CAT claim before a judge. That can be the correct strategy, but it should be a decision, not an accident.
 
 ## What you hold at the end
 
-A grant of asylum gives you asylee status: you can work, apply for a Social Security number, petition for a spouse and unmarried children under 21 on Form I-730 within two years, travel on a refugee travel document, and apply for a green card after one year of physical presence. Asylum is also discretionary: a judge or officer can deny it to someone who meets the definition, though that is uncommon absent serious negative factors.
+A grant of asylum gives you asylee status: you can work, apply for a Social Security number, petition for a spouse and unmarried children under 21 on Form I-730 within two years, travel on a refugee travel document, and qualify for a green card after one year of physical presence. Asylum is also discretionary: a judge or officer can deny it to someone who meets the definition. In October 2026 the Board of Immigration Appeals held that citizens of European Union countries are [presumptively ineligible](https://www.justice.gov/eoir/media/1465531/dl) and that judges should generally deny asylum to nationals of highly developed democracies.
 
 Withholding of removal is mandatory if you meet the standard, but it comes with an order of removal. The judge orders you removed and then withholds removal to the specific country where you face persecution. The government may still remove you to a third country that agrees to accept you. You receive work authorization that must be renewed, you cannot petition for family members, you cannot obtain a refugee travel document, and leaving the United States executes the removal order. Withholding never ripens into a green card on its own.
 
@@ -49,13 +50,13 @@ CAT comes in two forms. Withholding of removal under CAT works like statutory wi
 
 The bars are where the three diverge most sharply, and they are why a withholding or CAT claim can succeed after asylum is foreclosed.
 
-- The one-year filing deadline applies to asylum only. If you filed late and no exception fits, withholding and CAT remain fully available. Our post on [missing the one-year asylum deadline](/one-year-asylum-deadline-exceptions) explains the exceptions.
+- The one-year filing deadline applies to asylum only. If you filed late and no exception fits, withholding and CAT remain available. Our post on [missing the one-year asylum deadline](/one-year-asylum-deadline-exceptions) explains the exceptions.
 - Firm resettlement in a third country bars asylum, not withholding or CAT.
 - A conviction for a particularly serious crime bars both asylum and withholding, but the threshold differs. Any aggravated felony is a particularly serious crime for asylum purposes; for withholding, an aggravated felony is automatically a particularly serious crime only if the aggregate sentence was at least five years, and lesser offenses are examined case by case.
 - The persecutor bar, the serious nonpolitical crime bar, and the security and terrorism bars apply to asylum and withholding alike.
-- Deferral of removal under CAT has no bars at all, because the Convention's prohibition on returning a person to torture is absolute.
+- None of these bars applies to deferral of removal under CAT, because the Convention's prohibition on returning a person to torture is absolute.
 
-A prior asylum denial, a safe-third-country agreement, and discretion also apply only to asylum.
+A prior asylum denial and discretion also apply only to asylum. A safe third country agreement is different: if one covers you, it [can block all three claims](https://www.justice.gov/eoir/media/1416811/dl?inline) in the United States unless you show that you would more likely than not be persecuted or tortured in that third country.
 
 ## How we sequence the three in practice
 

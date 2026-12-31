@@ -49,9 +49,10 @@ post:
     <h2>Form I-131 and the three travel documents</h2>
     <p>Form I-131 covers three documents, each tied to a different status; USCIS revised the form in 2025, so we confirm the current edition before filing.</p>
     <h3>Advance parole</h3>
-    <p>Advance parole lets a person without a valid visa return after travel. It is used mainly by applicants with a pending Form I-485 and, subject to ongoing litigation, by DACA recipients. TPS beneficiaries request travel authorization on the same form, now issued as Form I-512T. Leaving while an I-485 is pending without advance parole abandons the application unless you hold valid H or L status, and departing while the I-131 itself is pending abandons that request. Under the BIA's decision in <em>Matter of Arrabally and Yerrabelly</em>, a departure under advance parole granted to an adjustment applicant does not trigger the three-year and ten-year unlawful presence bars of INA 212(a)(9)(B). Anyone with past unlawful presence, a removal order or a criminal record should not travel without a legal review. In a true emergency, such as a relative's grave illness or death abroad, USCIS can issue advance parole at a field office; otherwise we file a documented expedite request.</p>
+    <p>Advance parole lets a person without a valid visa return after travel. It is used mainly by applicants with a pending Form I-485 and, subject to ongoing litigation, by DACA recipients. TPS beneficiaries request travel authorization on the same form, now issued as Form I-512T. Leaving while an I-485 is pending, without an approved advance parole document, usually abandons the application; a pending I-131 is not enough. H-1B, L, K-3 and V holders and their families who return on a valid visa of that kind have exceptions.</p>
+    <p>Advance parole keeps the I-485 alive, but it does not protect you from the three-year and ten-year unlawful presence bars of INA 212(a)(9)(B). Since August 14, 2026, leaving after more than 180 days of unlawful presence triggers the three-year bar, and after one year or more the ten-year bar, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">even with an approved document</a>, under <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026). The same rule covers TPS travel authorization. You may be let back in and still need a waiver before the green card can be approved. If you have ever stayed without lawful status for more than 180 days after turning 18, or have a removal order or a criminal record, speak with a lawyer before you leave, even when the trip is urgent. In a true emergency, such as a relative's grave illness or death abroad, USCIS can issue advance parole at a field office; otherwise we file a documented expedite request.</p>
     <h3>Refugee travel document</h3>
-    <p>Asylees, refugees and permanent residents who obtained status through asylum travel on a refugee travel document, generally valid for one year and requested before departure, rather than a passport from the country they fled. Returning to the country of persecution, or using that country's passport, can be treated as evidence that your fear was not well-founded and can support termination of asylum. Clients from our <a href="/practice-area/key-services/green-card-through-asylum">green card through asylum</a> practice should keep using it until they naturalize.</p>
+    <p>Asylees, refugees and permanent residents who obtained status through asylum travel on a refugee travel document, generally valid for one year and requested before departure, rather than a passport from the country they fled. Returning to the country of persecution, or using that country's passport, can be treated as evidence that your fear was not well-founded and can support termination of asylum. If you do not yet have a green card and spent more than 180 days here without lawful status before you applied for asylum, get advice first: USCIS counts leaving on this document as a departure under the same bars. Clients from our <a href="/practice-area/key-services/green-card-through-asylum">green card through asylum</a> practice should keep using it until they naturalize.</p>
     <h3>Re-entry permit</h3>
     <p>A permanent resident who will be abroad for a year or more should obtain a re-entry permit before leaving. You must file while physically present in the United States and complete biometrics before you depart; the permit itself can be delivered abroad. It is generally valid for two years, cannot be extended, and is limited to one year for residents who have spent more than four of the last five years abroad. A permit stops CBP from treating the length of your absence alone as abandonment, but it does not preserve continuous residence for naturalization or protect someone who has clearly moved abroad.</p>
 
@@ -93,20 +94,24 @@ post:
 faq:
   - question: Can I travel while my I-485 adjustment of status application is pending?
     answer: >-
-      Only with an approved advance parole document or, in limited cases, a valid
-      H or L visa. Leaving without it abandons the I-485 and you may not be able
-      to return. Many applicants receive a combined work and travel card. Even
-      with advance parole, travel can be unsafe for people with prior unlawful
-      presence, a removal order or a criminal record, so we review your history
-      before you book.
+      Only with an approved advance parole document or, in limited cases, a
+      valid H, L, K-3 or V visa. Leaving without one usually abandons the I-485,
+      and you may not be able to return. Advance parole does not protect you
+      from the unlawful presence bars: since August 14, 2026, leaving after more
+      than 180 days of unlawful presence triggers the three-year or ten-year
+      bar, even with the document. A removal order or a criminal record is also
+      a risk, so we review your history before you book.
   - question: Does advance parole protect me from the three-year and ten-year bars?
     answer: >-
-      For adjustment applicants, generally yes. In Matter of Arrabally and
-      Yerrabelly, the Board of Immigration Appeals held that leaving under advance
-      parole granted to an adjustment applicant is not a departure that triggers
-      the unlawful presence bars of INA 212(a)(9)(B). The decision does not erase
-      other inadmissibility grounds, and its application to other travel
-      authorizations is fact-specific. We analyze your record before you travel.
+      No, not since August 14, 2026. The Board of Immigration Appeals overruled
+      Matter of Arrabally and Yerrabelly, the decision that had protected
+      adjustment applicants. Leaving after more than 180 days of unlawful
+      presence in a single stay now triggers the three-year bar, and after one
+      year or more the ten-year bar, even with an approved document. You may be
+      let back in and still need a waiver before your green card can be
+      approved. Trips that began before that date are judged under the old rule.
+      If you have no such period, these bars do not affect you. We count the
+      days and review your record before you travel.
   - question: How long can a permanent resident stay outside the United States?
     answer: >-
       A green card is valid as an entry document for absences of less than one

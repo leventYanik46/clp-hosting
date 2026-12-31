@@ -12,6 +12,7 @@ tags:
   - EB-1
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-18T16:10:18.907-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "O-1 Visa to Green Card: Routes, Timing and Pitfalls"
   description: >-
@@ -31,7 +32,7 @@ Most temporary visas require nonimmigrant intent, and a pending green card case 
 
 ### EB-1A: the natural successor
 
-The O-1A criteria and the EB-1A criteria overlap substantially: awards, memberships, press, judging, original contributions, scholarly articles, critical roles and high remuneration appear in both lists. The difference is the standard. The O-1A asks for distinction, while the EB-1A asks for sustained acclaim and a position among the small percentage at the very top of the field. Many O-1 holders cannot meet the EB-1A bar on the day the O-1 is approved and can meet it two or three years later, after their work has been cited, covered and adopted. See our [EB-1A extraordinary ability green card](/practice-area/key-services/eb-1a-green-card) page for the criteria.
+The O-1A criteria and the EB-1A criteria overlap substantially: awards, memberships, press, judging, original contributions, scholarly articles, critical roles and high remuneration appear in both lists. The standards are worded alike too: both the O-1A and the EB-1A look for the small percentage at the very top of the field, while distinction is the test for O-1B artists, who face a higher bar in the EB-1A. Still, an O-1A approval does not decide the EB-1A: USCIS reviews that petition on its own and asks whether the whole record shows sustained acclaim. Many O-1 holders cannot meet the EB-1A bar on the day the O-1 is approved and can meet it two or three years later, after their work has been cited, covered and adopted. See our [EB-1A extraordinary ability green card](/practice-area/key-services/eb-1a-green-card) page for the criteria.
 
 ### EB-2 National Interest Waiver
 
@@ -43,9 +44,11 @@ If your O-1 employer wants to sponsor you, it can file an EB-1B for a researcher
 
 ## Timing the I-140 and the I-485
 
-Your I-140 filing date becomes your priority date. The Visa Bulletin tells you whether a visa number is available for your category and country of birth. If it is, and you are in the United States in lawful O-1 status, you may file Form I-485 with the I-140 or after approval, along with Form I-765 for an employment authorization document and Form I-131 for advance parole.
+Your I-140 filing date becomes your priority date; if the case needs a PERM labor certification, the date the PERM was filed counts instead. The Visa Bulletin tells you whether a visa number is available for your category and country of birth. If it is, and you are in the United States in lawful O-1 status, you may file Form I-485 with the I-140 or after approval, along with the medical exam on Form I-693, Form I-765 for an employment authorization document and Form I-131 for advance parole.
 
-Two cautions. First, once the I-485 is filed, many O-1 holders prefer to keep working on the O-1 rather than the EAD, because the O-1 survives if the I-485 is denied. Second, travel: if you leave the United States on advance parole without a valid O-1 visa stamp, you return as a parolee and not in O-1 status. Plan international trips around a valid O-1 visa in your passport, or around a deliberate decision to switch to adjustment-based parole.
+Two cautions. First, once the I-485 is filed, many O-1 holders prefer to keep working on the O-1 rather than the EAD, because the O-1 survives if the I-485 is denied. Second, travel. The O-1 is not among the statuses (H-1B, L, K-3, V) whose holders may, under conditions, leave without advance parole while an I-485 is pending, so a trip without it usually abandons the application even if your O-1 visa is valid. Travel only with approved advance parole, and expect to return as a parolee and not in O-1 status. If you have ever stayed more than 180 days without lawful status, speak with a lawyer before you leave: advance parole [does not protect you from the three- and ten-year bars](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+Approval of the I-485 is also discretionary. A [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) calls adjustment extraordinary relief and expects most people in temporary status to get their immigrant visa abroad, with an exception for dual intent categories. It does not say whether the O-1 counts as one, so compare consular processing before you file. A lawsuit against the memo is pending as of December 2026.
 
 If your country of birth is backlogged in your category, the I-485 waits, and you keep extending the O-1 in the meantime. There is no statutory limit on the number of O-1 extensions, which is one reason the O-1 is a more comfortable waiting room than the H-1B with its six-year cap.
 

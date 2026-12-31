@@ -42,8 +42,8 @@ post:
 
     <h2>Nos services dans ce domaine</h2>
     <ul>
-      <li><strong><a href="/fr/practice-area/key-services/affirmative-asylum-applications">Demandes d'asile affirmatives</a>.</strong> Pour les personnes présentes aux États-Unis, qui ne sont pas en procédure d'expulsion et qui craignent d'être persécutées en raison de leur race, de leur religion, de leur nationalité, de leurs opinions politiques ou de leur appartenance à un groupe social particulier. Nous préparons le formulaire I-589 et les preuves, assistons à l'entretien avec les Services de citoyenneté et d'immigration des États-Unis (USCIS) et restons à vos côtés si le dossier est renvoyé devant le tribunal.</li>
-      <li><strong><a href="/fr/practice-area/key-services/green-card-through-asylum">Green card (carte verte) par l'asile</a>.</strong> Un an après l'octroi de l'asile, vous et les membres de votre famille bénéficiaires dérivés pouvez demander la résidence permanente au moyen du formulaire I-485. Nous préparons la demande, réglons tôt les questions d'inadmissibilité et relançons l'USCIS lorsque le dossier stagne.</li>
+      <li><strong><a href="/fr/practice-area/key-services/affirmative-asylum-applications">Demandes d'asile affirmatives</a>.</strong> Pour les personnes présentes aux États-Unis, qui ne sont pas en procédure d'expulsion et qui craignent d'être persécutées en raison de leur race, de leur religion, de leur nationalité, de leurs opinions politiques ou de leur appartenance à un groupe social particulier. Nous préparons le formulaire I-589 et les preuves, assistons à l'entretien avec les Services de citoyenneté et d'immigration des États-Unis (USCIS), s'il est fixé, et restons à vos côtés si le dossier est renvoyé devant le tribunal.</li>
+      <li><strong><a href="/fr/practice-area/key-services/green-card-through-asylum">Green card (carte verte) par l'asile</a>.</strong> Une fois l'asile accordé, vous et les membres de votre famille bénéficiaires dérivés pouvez demander la résidence permanente au moyen du formulaire I-485. Chacun doit avoir un an de présence physique aux États-Unis, que l'USCIS mesure au moment où il statue. Nous préparons la demande, réglons tôt les questions d'inadmissibilité et relançons l'USCIS lorsque le dossier stagne.</li>
       <li><strong><a href="/fr/practice-area/key-services/special-immigrant-juvenile-status">Statut de jeune immigrant spécial (SIJS)</a>.</strong> Pour les enfants et les jeunes adultes de moins de 21 ans qui ne peuvent pas retrouver un parent en toute sécurité en raison de maltraitance, de négligence ou d'abandon. Nous nous occupons des constatations du tribunal de l'État, de la pétition I-360, de la protection du jeune pendant l'attente d'un numéro de visa, puis de la green card.</li>
       <li><strong><a href="/fr/practice-area/key-services/u-visa-vawa-humanitarian-protection">Visa U, visa T et VAWA</a>.</strong> Pour les victimes de crimes, de traite et de violences conjugales ou familiales qui ont besoin d'un statut indépendant de la personne qui leur a fait du mal. Nous préparons les pétitions de visa U et la certification des forces de l'ordre, les demandes de visa T, les auto-pétitions VAWA pour les conjoints et enfants maltraités de citoyens et résidents américains et pour les parents maltraités de citoyens américains, ainsi que l'annulation d'expulsion VAWA devant le tribunal.</li>
       <li><strong><a href="/fr/practice-area/key-services/immigration-detention-and-bond">Détention et caution en immigration</a>.</strong> Lorsque l'ICE (Service de l'immigration et des douanes) arrête une personne, nous la localisons, demandons une audience de caution, plaidons sa libération devant le juge de l'immigration, faisons appel des refus de caution devant la Commission des recours en immigration (BIA) et faisons avancer le dossier de fond.</li>
@@ -53,17 +53,17 @@ post:
 
     <h2>Quelle voie correspond à votre situation</h2>
     <ul>
-      <li><strong>Vous craignez de retourner dans votre pays.</strong> L'asile est la voie principale, avec un accès à la green card et un statut pour votre conjoint et vos enfants. Si l'asile est exclu, le plus souvent en raison du délai d'un an, la suspension du renvoi et la protection au titre de la Convention contre la torture restent possibles ; toutes deux exigent de démontrer un risque de préjudice plus élevé et ne sont accordées que par un juge de l'immigration.</li>
+      <li><strong>Vous craignez de retourner dans votre pays.</strong> L'asile est la voie principale, avec un accès à la green card et un statut pour votre conjoint et vos enfants. Il est aussi discrétionnaire, et <a href="https://www.justice.gov/eoir/media/1465531/dl">une décision d'octobre 2026 de la Commission des recours en immigration</a> présume que les ressortissants des pays de l'Union européenne n'y ont pas droit et demande aux juges de rejeter en général les demandes de ressortissants d'autres démocraties très développées, comme le Canada et le Royaume-Uni. Si l'asile est exclu, le plus souvent en raison du délai d'un an, la suspension du renvoi et la protection au titre de la Convention contre la torture peuvent rester possibles ; toutes deux exigent de démontrer un risque de préjudice plus élevé et ne sont accordées que par un juge de l'immigration.</li>
       <li><strong>Vous avez été victime d'un crime, ou maltraité par un conjoint ou un parent citoyen américain ou résident permanent.</strong> Le visa U concerne les victimes de crimes visés par la loi qui ont coopéré avec les forces de l'ordre, le visa T concerne les survivants de la traite, et l'auto-pétition VAWA permet au membre de la famille maltraité de déposer seul, à l'insu de l'agresseur.</li>
       <li><strong>Un enfant de moins de 21 ans a été maltraité, négligé ou abandonné par un parent.</strong> Le statut SIJS est conçu pour ce cas, et comme le tribunal de l'État doit statuer tant qu'il est encore compétent à l'égard du jeune, la démarche doit commencer tôt.</li>
-      <li><strong>Vous avez déjà obtenu l'asile.</strong> Après un an, l'étape suivante est la green card par l'asile, y compris pour le conjoint et les enfants bénéficiant de l'asile dérivé.</li>
+      <li><strong>Vous avez déjà obtenu l'asile.</strong> L'étape suivante est la green card par l'asile, qui exige un an de présence physique après l'octroi, y compris pour le conjoint et les enfants bénéficiant de l'asile dérivé.</li>
       <li><strong>Vous ou un membre de votre famille êtes détenu.</strong> Commencez par une demande d'audience de caution. Si le juge refuse la caution, n'a pas compétence pour l'examiner ou si la détention se prolonge, une requête en habeas corpus devant un tribunal fédéral suit.</li>
       <li><strong>Vous avez reçu un avis de comparution ou une date d'audience.</strong> La défense contre l'expulsion est le cadre dans lequel les recours ci-dessus sont présentés ; les pétitions de visa U et VAWA sont tout de même déposées auprès de l'USCIS pendant que la procédure judiciaire se poursuit.</li>
     </ul>
     <p>Ces voies se recoupent souvent et l'ordre dans lequel elles sont engagées compte ; c'est pourquoi nous examinons toutes les options avant de déposer quoi que ce soit.</p>
 
     <h2>Le délai d'un an pour demander l'asile</h2>
-    <p>Le formulaire I-589 doit en règle générale être déposé dans l'année qui suit votre dernière arrivée aux États-Unis. Des exceptions existent en cas de changement de circonstances, comme une nouvelle menace, et en cas de circonstances extraordinaires, comme une maladie grave ou une période de séjour légal, mais chacune doit être prouvée et la demande doit être déposée dans un délai raisonnable par la suite. Si vous approchez de ce délai d'un an ou l'avez dépassé, contactez-nous immédiatement.</p>
+    <p>Le formulaire I-589 doit en règle générale être déposé dans l'année qui suit votre dernière arrivée aux États-Unis. Des exceptions existent en cas de changement de circonstances, comme une nouvelle menace, et en cas de circonstances extraordinaires, comme une maladie grave ou une période de séjour légal, mais chacune doit être prouvée et la demande doit être déposée dans un délai raisonnable par la suite. Joignez ces preuves au formulaire : depuis le 28 juillet 2026, <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm">une règle actuellement contestée en justice</a> permet à l'USCIS de renvoyer un dossier tardif devant le tribunal de l'immigration sans entretien. Le formulaire I-589 entraîne aussi des <a href="https://www.uscis.gov/g-1055">frais gouvernementaux</a> sans exonération possible. Si vous approchez de ce délai d'un an ou l'avez dépassé, contactez-nous immédiatement.</p>
 
     <h2>Comment nous analysons votre dossier lors de la première consultation</h2>
     <p>Le premier rendez-vous est un examen structuré de vos dates d'entrée et de votre statut, de tout avis ou date d'audience, d'une éventuelle détention, des préjudices subis ou redoutés, de vos liens familiaux, de toute arrestation ou condamnation et de toute demande antérieure. Nous en déduisons les délais déterminants, les voies réellement ouvertes et les preuves nécessaires à chacune. Apportez tout ce que vous avez : passeports et justificatifs d'entrée, courriers de l'USCIS, de l'ICE ou du tribunal de l'immigration, rapports de police, dossiers médicaux et de suivi psychologique, ordonnances de protection, documents judiciaires concernant un enfant et preuves des liens familiaux. L'absence de certains documents n'est pas une raison de rester à l'écart ; de nombreuses demandes reposent sur votre propre récit, que nous vous aidons à préparer.</p>
@@ -85,13 +85,13 @@ faq:
   - question: Quelle est la différence entre l'asile, la suspension du renvoi et la protection au titre de la Convention contre la torture ?
     answer: >-
       L'asile exige une crainte fondée de persécution pour un motif protégé et
-      donne accès à la green card, à un statut dérivé pour votre conjoint et vos
-      enfants, et à des titres de voyage. La suspension du renvoi et la
-      protection au titre de la Convention contre la torture exigent de démontrer
-      que le préjudice est plus probable qu'improbable, ne sont accordées que par
-      un juge de l'immigration et empêchent le renvoi vers le pays où vous
-      risquez un préjudice, sans ouvrir de voie vers la résidence permanente ni
-      de statut pour les membres de la famille.
+      peut donner accès à la green card, à un statut dérivé pour votre conjoint
+      et vos enfants, et à des titres de voyage. La suspension du renvoi et la
+      protection au titre de la Convention contre la torture exigent de
+      démontrer que le préjudice est plus probable qu'improbable, ne sont
+      accordées que par un juge de l'immigration et empêchent le renvoi vers le
+      pays où vous risquez un préjudice, sans ouvrir de voie vers la résidence
+      permanente ni de statut pour les membres de la famille.
   - question: Je suis aux États-Unis depuis plus d'un an. Puis-je encore demander l'asile ?
     answer: >-
       C'est possible. Le délai d'un an comporte des exceptions en cas de
@@ -99,10 +99,12 @@ faq:
       gouvernement dans votre pays, et en cas de circonstances extraordinaires,
       comme une maladie grave ou une période de séjour légal, à condition de
       déposer dans un délai raisonnable après la survenance de la circonstance.
-      Si aucune exception ne s'applique, la suspension du renvoi et la protection
-      au titre de la Convention contre la torture restent possibles dans le cadre
-      d'une procédure d'expulsion. Nous examinons la question du délai dès la
-      première consultation.
+      Joignez la preuve de l'exception au formulaire, car l'USCIS peut désormais
+      renvoyer un dossier tardif devant le tribunal de l'immigration sans
+      entretien. Si aucune exception ne s'applique, la suspension du renvoi et
+      la protection au titre de la Convention contre la torture peuvent rester
+      possibles dans le cadre d'une procédure d'expulsion. Nous examinons la
+      question du délai dès la première consultation.
   - question: Je suis déjà en procédure d'expulsion. Puis-je encore demander l'asile, un visa U ou la protection VAWA ?
     answer: >-
       Oui. L'asile, la suspension du renvoi et la protection au titre de la
@@ -135,13 +137,14 @@ faq:
       compétent à l'égard du jeune.
   - question: Combien de temps après avoir obtenu l'asile puis-je demander la green card, et ma famille fait-elle aussi la demande ?
     answer: >-
-      Vous pouvez déposer le formulaire I-485 après un an de présence physique
-      aux États-Unis en tant que réfugié bénéficiaire de l'asile. Le conjoint et
-      les enfants non mariés ayant obtenu l'asile dérivé déposent leur propre
-      demande dès qu'ils remplissent la même condition d'un an. Il n'y a pas de
-      date limite pour déposer, mais attendre comporte des risques ; nous
-      recommandons donc de déposer dès que vous êtes admissible. En cas de motif
-      d'inadmissibilité, une dérogation peut être possible.
+      Il vous faut un an de présence physique aux États-Unis après l'octroi de
+      l'asile. L'USCIS mesure cette année au moment où il statue ; vous pouvez
+      donc déposer le formulaire I-485 plus tôt, même si l'USCIS indique qu'un
+      dossier peut avancer plus vite si vous attendez d'avoir accompli l'année.
+      Le conjoint et les enfants non mariés ayant obtenu l'asile dérivé déposent
+      leur propre demande et doivent accomplir leur propre année. Il n'y a pas
+      de date limite pour déposer, mais attendre comporte des risques. En cas de
+      motif d'inadmissibilité, une dérogation peut être possible.
   - question: L'ICE a placé un membre de ma famille en détention. Que devons-nous faire en premier ?
     answer: >-
       Localisez la personne grâce à l'outil de recherche en ligne des détenus de

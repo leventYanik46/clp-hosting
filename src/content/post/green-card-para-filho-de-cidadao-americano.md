@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/parents-with-toddler.jpg
 publishDate: 2026-10-08T14:35:15.888-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green Card para Filho de Cidadão Americano: Etapas do IR-2"
   description: >-
@@ -44,7 +45,7 @@ A data do protocolo importa mais do que a maioria dos pais imagina. Pela Lei de 
 
 Onde seu filho está, e como ele chegou lá, define a segunda metade do caso.
 
-Se seu filho está nos Estados Unidos após uma admissão legal (com visto de turista, visto de estudante, mesmo que já vencido), normalmente você pode protocolar o I-485 junto com o I-130. Para fins de ajuste, os parentes imediatos têm relevados a permanência além do prazo (overstay) e o trabalho sem autorização, então o status vencido não impede o green card. O protocolo conjunto inclui o exame médico no Formulário I-693, a coleta de biometria e a declaração de apoio financeiro (affidavit of support).
+Se seu filho está nos Estados Unidos após uma admissão legal (com visto de turista, visto de estudante, mesmo que já vencido), normalmente você pode protocolar o I-485 junto com o I-130. Os impedimentos ao ajuste por permanência além do prazo (overstay) e por trabalho sem autorização não se aplicam aos parentes imediatos, então o status vencido não impede o protocolo. A aprovação continua sendo [discricionária](https://www.uscis.gov/policy-manual/volume-7-part-a-chapter-10), e o USCIS pode pesar as duas coisas contra o requerente. O protocolo conjunto inclui o exame médico no Formulário I-693, a coleta de biometria e a declaração de apoio financeiro (affidavit of support).
 
 Se seu filho entrou sem inspeção, o ajuste em geral não está disponível e o caso termina em um consulado americano. O filho com 18 anos ou mais e mais de 180 dias de permanência ilegal pode precisar de um perdão provisório no Formulário I-601A antes de sair, porque a saída aciona uma barreira de reentrada.
 
@@ -52,7 +53,7 @@ Se seu filho está no exterior, o USCIS aprova o I-130 e o transfere ao Centro N
 
 ## A declaração de apoio financeiro e o atalho da cidadania
 
-A maioria dos pais assina o Formulário I-864 demonstrando renda familiar igual ou superior a 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para o tamanho do núcleo familiar, com um copatrocinador se necessário. Há uma exceção que muitas vezes se aplica a crianças pequenas. Pela seção 320 da INA, o filho menor de 18 anos admitido como residente permanente que mora sob a guarda legal e física de um genitor cidadão americano se torna cidadão automaticamente. Como esse filho não vai continuar residente permanente, o genitor apresenta o Formulário I-864W, um pedido de isenção, em vez da declaração completa.
+A maioria dos pais assina o Formulário I-864 demonstrando renda familiar igual ou superior a 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para o tamanho do núcleo familiar, com um copatrocinador se necessário. Há uma exceção que muitas vezes se aplica a crianças pequenas. Pela seção 320 da INA, o filho menor de 18 anos admitido como residente permanente que mora sob a guarda legal e física de um genitor cidadão americano se torna cidadão automaticamente. Como esse filho não vai continuar residente permanente, a família pede uma isenção em vez de apresentar a declaração completa. Se o filho faz o pedido dentro dos Estados Unidos, essa isenção agora é solicitada na Parte 3 do Formulário I-485, e não mais no Formulário I-864W ([instruções do I-485](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf)).
 
 Verifique dois outros caminhos antes de começar. O filho nascido no exterior de genitor cidadão americano pode já ser cidadão desde o nascimento, dependendo da presença física anterior do genitor nos Estados Unidos. O filho menor de 18 anos que mora no exterior pode se qualificar para a naturalização pelo Formulário N-600K por meio de um pai, mãe, avô ou avó cidadão americano. Nossa página de [cidadania e naturalização](/pt/practice-area/key-services/citizenship-and-naturalization) trata dessas opções; quando uma delas se aplica, o green card é desnecessário.
 
@@ -60,7 +61,7 @@ Verifique dois outros caminhos antes de começar. O filho nascido no exterior de
 
 Os prazos de processamento variam conforme a carga de trabalho do USCIS e o escritório responsável, então consulte os prazos de processamento atuais no site do USCIS. Os atrasos que você pode controlar são estes:
 
-- O pai que faz a petição para um filho nascido fora do casamento sem provas de legitimação ou do vínculo. O USCIS vai emitir um pedido de provas adicionais (Request for Evidence, RFE) e, às vezes, pedir um exame de DNA.
+- O pai que faz a petição para um filho nascido fora do casamento sem provas de legitimação ou do vínculo. O USCIS pode emitir um pedido de provas adicionais (Request for Evidence, RFE), às vezes com um exame de DNA, ou negar a petição sem emiti-lo.
 - A petição para enteado em que o casamento ocorreu quando o filho já tinha 18 anos. Nesse caso, não existe vínculo de enteado para a lei de imigração.
 - Um I-864 que não atinge o limite de renda, sem um copatrocinador já definido.
 - Um exame médico não realizado ou uma carteira de vacinação desatualizada na entrevista.

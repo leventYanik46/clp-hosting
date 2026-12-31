@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-10-17T15:53:50.904-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Kefalet Duruşması Reddedildi: Habeas Corpus Seçenekleri"
   description: >-
@@ -24,7 +25,7 @@ Bir göçmenlik hâkimi kefalet duruşması talebinizi reddettiğinde ilk soru b
 
 ## Kefalet duruşması esastan reddedildiğinde: Kurul'a itiraz
 
-INA 236(a) kapsamındaki bir kefalet duruşmasında, *Matter of Guerra* kararı uyarınca topluma tehlike oluşturmadığınızı ve kaçma riski taşımadığınızı gösterme yükü sizdedir. Hâkim sabıka geçmişini, göçmenlik geçmişini, aile ve toplum bağlarını, istihdamı, koruma talebinizin gücünü ve duruşmalara katılım kaydınızı tartar. Hâkim kefaleti reddederse veya yüksek bir miktar belirlerse, 30 gün içinde Form EOIR-26 ile Kurul'a itiraz edebilirsiniz. Kefalet itirazı sınır dışı etme davasından ayrıdır ve esasa ilişkin duruşmaların devam etmesini engellemez.
+INA 236(a) kapsamındaki bir kefalet duruşmasında, *Matter of Guerra* kararı uyarınca topluma tehlike oluşturmadığınızı ve kaçma riski taşımadığınızı gösterme yükü sizdedir. Hâkim sabıka geçmişini, göçmenlik geçmişini, aile ve toplum bağlarını, istihdamı, koruma talebinizin gücünü ve duruşmalara katılım kaydınızı tartar. Hâkim kefaleti reddederse veya yüksek bir miktar belirlerse, Form EOIR-26 ile Kurul'a itiraz edebilirsiniz; formun şu an için karardan itibaren 30 gün içinde Kurul'a ulaşması gerekir. Bu süreyi 10 güne indirecek [Kasım 2026 tarihli kural](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) mahkeme kararıyla şimdilik durdurulmuştur; bu nedenle itirazı mümkün olduğunca erken yapın. Kefalet itirazı sınır dışı etme davasından ayrıdır ve esasa ilişkin duruşmaların devam etmesini engellemez.
 
 Kefalet itirazlarının iki özelliği önemlidir. Birincisi, lehinize işleyen otomatik bir durdurma yoktur; Kurul karar verirken gözaltında kalırsınız ve DHS de belirli durumlarda kefalet kararına itiraz edip serbest bırakılmanızın otomatik olarak durdurulmasını sağlayabilir. İkincisi, INA 236(e) federal mahkemelerin hâkimin takdire dayalı kefalet kararını denetlemesini yasaklar; bu nedenle hâkimin hakkaniyet unsurlarını yanlış tarttığını savunmak için habeas genellikle kullanılamaz. Habeas yine de duruşmanın yürütülmesindeki anayasal hatalara, örneğin bazı mahkemelerin şart koştuğu ödeme gücünün veya gözaltıya alternatiflerin değerlendirilmesinin reddedilmesine ulaşabilir. Kefalet duruşmalarını ve kefalet itirazlarını [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz yürütür.
 
@@ -42,18 +43,20 @@ Bir giriş noktasında kendiliğinden başvuran kişiler ve kabul başvurusu sah
 
 ### Denetimsiz giriş yapan kişiler
 
-On yıllar boyunca, denetimsiz giriş yapan ve daha sonra ülke içinde gözaltına alınan kişiler 236(a) kapsamında kefalet talep edebiliyordu. Bu yazının yazıldığı tarih itibarıyla devletin, Kurul tarafından *Matter of Yajure Hurtado* kararında benimsenen görüşü, bu kişilerin 235(b)(2)(A) kapsamında kabul başvurusu sahibi olduğu ve göçmenlik hâkiminden kefalet alamayacağı yönündedir; hâkimler de bu gerekçeyle duruşma taleplerini reddetmektedir. Birçok federal bölge mahkemesi bu yorumu reddederek kefalet duruşması yapılmasına karar vermiş, diğerleri ise Kurul'un görüşüne uymuştur. Hukuk bölgeden bölgeye farklılık gösterir ve hızla değişmektedir; [federal habeas davaları](/tr/practice-area/key-services/habeas-corpus) ekibimiz başvurmadan önce müvekkilin tutulduğu bölgedeki güncel kararları kontrol eder.
+On yıllar boyunca, denetimsiz giriş yapan ve daha sonra ülke içinde gözaltına alınan kişiler 236(a) kapsamında kefalet talep edebiliyordu. Devletin Temmuz 2025'ten bu yana savunduğu ve Kurul'un *Matter of Yajure Hurtado* kararında benimsediği görüş ise bu kişilerin 235(b)(2)(A) kapsamında kabul başvurusu sahibi olduğu ve göçmenlik hâkiminden kefalet alamayacağı yönündedir; hâkimler bu gerekçeyle duruşma taleplerini reddetmiştir.
+
+Bu görüşün geçerli olup olmadığı, nerede tutulduğunuza bağlıdır. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri bu görüşü kabul etmektedir. New York'a bakan İkinci Daire ile Virginia ve Maryland'e bakan Dördüncü Daire dahil, diğer bütün eyaletlere bakan istinaf mahkemeleri ise reddetmekte ve ABD'de yaşarken gözaltına alınan kişiler için kefalet duruşması yapılmasını şart koşmaktadır. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). ICE kişiyi başka bir eyalete nakletmeden önce hemen bir avukatı arayın. [Federal habeas davaları](/tr/practice-area/key-services/habeas-corpus) ekibimiz başvurmadan önce müvekkilin tutulduğu yerdeki güncel kararları kontrol eder.
 
 ## Neden habeas, neden yalnızca itiraz değil
 
-Ret yargı yetkisine dayanıyorsa Kurul'a itiraz etmek çoğu zaman sonuçsuzdur; çünkü sonucu Kurul'un kendi içtihadı belirler ve itiraz süresince gözaltında kalırsınız. Çoğu dairede idari yolun tüketilmesi 2241 habeas başvurusu için kanuni bir şart değildir ve Kurul hukuki soruyu zaten aleyhinize karara bağlamışsa mahkemeler bu şartı düzenli olarak aramaz. Habeas başvurusu, bir federal hâkimden ICE'ın doğru kanun hükmünü uygulayıp uygulamadığına ve Anayasa'nın sizi hiçbir duruşma yapılmadan gözaltında tutmaya izin verip vermediğine karar vermesini ister. Mahkeme size hak verirse, genellikle belirli bir gün sayısı içinde göçmenlik hâkimi önünde kefalet duruşması yapılmasına, çoğu zaman da gözaltının devamını gerekçelendirme yükünün devlete yüklenmesine karar verir; bazen de doğrudan serbest bırakılmanıza hükmeder.
+Ret yargı yetkisine dayanıyorsa, sonucu Kurul'un kendi içtihadının belirlediği yerlerde Kurul'a itiraz etmek çoğu zaman sonuçsuzdur; hangi eyalette olursanız olun, itiraz süresince gözaltında kalırsınız. Çoğu dairede idari yolun tüketilmesi 2241 habeas başvurusu için kanuni bir şart değildir ve Kurul hukuki soruyu zaten aleyhinize karara bağlamışsa mahkemeler bu şartı düzenli olarak aramaz. Habeas başvurusu, bir federal hâkimden ICE'ın doğru kanun hükmünü uygulayıp uygulamadığına ve Anayasa'nın sizi hiçbir duruşma yapılmadan gözaltında tutmaya izin verip vermediğine karar vermesini ister. Mahkeme size hak verirse, genellikle belirli bir gün sayısı içinde göçmenlik hâkimi önünde kefalet duruşması yapılmasına karar verir; bazı mahkemeler gözaltının devamını gerekçelendirme yükünü devlete yükler, bazen de doğrudan serbest bırakılmanıza hükmedilir.
 
 [2241 habeas başvurularına](/tr/gocmenlik-gozaltisinda-2241-habeas-basvurusu) ilişkin genel bakışımız, başvurunun işleyişini, yetkili yeri ve gözetim sorumlusu kuralını açıklar.
 
 ## Ret kararından sonraki ilk hafta yapılması gerekenler
 
 - Hâkimin kefalet kararını veya yargı yetkisini reddetmesinin yazılı gerekçesini ve ICE'ın Form I-286 gözaltı kararını edinin.
-- Plan habeas olsa bile, bu seçeneğin açık kalması için Kurul'a itiraz amacıyla kefalet kararından itibaren 30 günü takvime işleyin.
+- Plan habeas olsa bile Kurul'a itirazı hemen hazırlayın ki bu seçenek açık kalsın: itirazın şu an için kefalet kararından itibaren 30 gün içinde Kurul'a ulaşması gerekir ve bu süre yine de kısalabilir.
 - Her gözaltına alınma ve mahkûmiyet için onaylı karar örneklerini toplayın; 236(c)'nin uygulanıp uygulanmayacağını bunlar belirler.
 - Bağlarınıza ilişkin kanıtları ve bir serbest bırakılma planını hazırlayın: adres, aile, işveren yazısı, sağlık ihtiyaçları, toplumdan referans mektupları.
 - Gözaltı tesisini ve A numarasını öğrenin ve nakilleri takip edin; çünkü başvuru kişinin tutulduğu yerde yapılmalıdır.

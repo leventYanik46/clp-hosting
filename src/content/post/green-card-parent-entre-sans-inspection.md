@@ -12,6 +12,7 @@ tags:
   - Waivers
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-17T13:58:11.809-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card pour un parent entré sans inspection"
   description: >-
@@ -25,13 +26,13 @@ Parfois, mais pas de la manière dont la plupart des familles l'imaginent. Un pa
 
 ## Pourquoi un parent entré sans inspection ne peut pas obtenir l'ajustement
 
-L'ajustement de statut exige que le demandeur ait été inspecté et admis, ou autorisé à entrer sous le régime de la parole. Les proches immédiats sont dispensés des obstacles liés au dépassement de séjour et au travail non autorisé, ce qui explique qu'un parent venu avec un visa de visiteur et resté sur place puisse obtenir l'ajustement, comme expliqué dans [l'ajustement de statut pour les parents](/fr/ajustement-de-statut-pour-les-parents). Ils ne sont pas dispensés de la condition d'admission. Un parent qui n'a jamais été inspecté n'a pas d'admission, et l'I-485 est refusé pour ce seul motif.
+L'ajustement de statut exige que le demandeur ait été inspecté et admis, ou autorisé à entrer sous le régime de la parole. Les proches immédiats sont dispensés des obstacles liés au dépassement de séjour et au travail non autorisé, ce qui explique qu'un parent venu avec un visa de visiteur et resté sur place puisse demander l'ajustement, comme expliqué dans [l'ajustement de statut pour les parents](/fr/ajustement-de-statut-pour-les-parents). Ils ne sont pas dispensés de la condition d'admission. Un parent qui n'a jamais été inspecté n'a pas d'admission, et l'I-485 est refusé pour ce seul motif.
 
 Reste la procédure consulaire. Le formulaire I-130 est déposé et approuvé normalement, puisque la pétition n'examine que le lien familial. Le problème survient à l'étape suivante. Une personne qui quitte les États-Unis après plus de 180 jours de présence irrégulière est interdite de retour pendant trois ans ; après un an ou plus, pendant dix ans. Presque tous les parents dans cette situation se heurtent à l'interdiction de dix ans dès qu'ils partent pour l'entretien. En matière de [green card pour les parents](/fr/practice-area/key-services/green-card-for-parents), nous ne déposons pas l'I-130 dans ces dossiers tant que la famille n'a pas compris ce qui se passe après l'approbation.
 
 ## Le problème de l'I-601A pour les parents
 
-Le formulaire I-601A demande à l'USCIS de lever l'interdiction liée à la présence irrégulière avant le départ du demandeur, afin que la famille connaisse l'issue à l'avance. Le fonctionnement général est présenté dans [le fonctionnement de la dérogation provisoire I-601A](/fr/derogation-provisoire-i-601a-fonctionnement). La dérogation exige des difficultés extrêmes pour un conjoint ou un parent du demandeur qui est citoyen américain ou résident permanent légal. Un fils ou une fille citoyen américain, aussi graves que soient les difficultés qu'il ou elle subirait, ne compte pas.
+Le formulaire I-601A demande à l'USCIS de lever l'interdiction liée à la présence irrégulière avant le départ du demandeur, afin que la famille dispose d'une réponse provisoire à l'avance. Le fonctionnement général est présenté dans [le fonctionnement de la dérogation provisoire I-601A](/fr/derogation-provisoire-i-601a-fonctionnement). La dérogation exige des difficultés extrêmes pour un conjoint ou un parent du demandeur qui est citoyen américain ou résident permanent légal. Un fils ou une fille citoyen américain, aussi graves que soient les difficultés qu'il ou elle subirait, ne compte pas.
 
 En pratique, la dérogation n'est donc possible que si votre parent a un conjoint ou un parent titulaire de la citoyenneté américaine ou d'une green card. Le cas le plus fréquent : votre autre parent est citoyen ou résident permanent, et les difficultés subies par ce conjoint justifient la dérogation. Lorsque votre parent est veuf, divorcé ou marié à une personne sans statut, et que vos grands-parents n'ont pas de statut, il n'existe aucun proche qualifiant et aucune dérogation I-601A possible. La pétition peut tout de même être approuvée, mais l'entretien consulaire signifierait une décennie à l'étranger.
 

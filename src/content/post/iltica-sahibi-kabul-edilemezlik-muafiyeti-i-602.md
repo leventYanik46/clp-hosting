@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-04T12:56:00.780-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Sahibi Kabul Edilemezlik Muafiyeti: Form I-602"
   description: >-
@@ -49,7 +50,7 @@ Terörle ilgili gerekçe ayrıca not edilmeyi hak eder, çünkü fidye ödemiş,
 
 Muafiyet takdire bağlıdır ve başvurucunun, muafiyetin üç amaçtan birine hizmet ettiğini göstermesi gerekir: insani nedenler, aile birliği veya kamu yararı. İltica sahibi için insani unsur gerçek bir ağırlık taşır, çünkü ret, menşe ülkeye geri dönmek değil, sona erdirilebilecek ve kalıcılığa giden yolu olmayan bir statüde kalmak anlamına gelir. Aile birliği, ABD vatandaşı veya daimi oturum sahibi akrabalara, özellikle çocuklara dayanır. Kamu yararı unsuru istihdamı, topluma hizmeti ve herhangi bir tehlike oluşturmamayı kapsar.
 
-Karar verici bunların karşısına gerekçenin ciddiyetini ve ne kadar yakın tarihli olduğunu, olay sayısını, rehabilitasyonu ve dürüstlüğü koyar. Şiddet içeren veya tehlikeli suçlar için standart keskin biçimde yükselir: ABD Adalet Bakanı'nın (Attorney General) bir kararı olan Matter of Jean uyarınca böyle bir suç için 209(c) muafiyeti, ulusal güvenlik veya dış politika değerlendirmesi ya da istisnai ve son derece olağandışı bir mağduriyet gibi olağanüstü koşullar gerektirir ve nadiren verilir. İkna eden kanıtlar somuttur: onaylı mahkeme sonuç belgeleri, her cezanın ve şartın tamamlandığının kanıtı, tedavi kayıtları, işveren ve toplum mektupları, vergi beyannameleri ve davranışı küçümsemek yerine kabul eden kişisel bir beyan. Gerekçe biliniyorsa I-602'yi I-485 ile birlikte dosyalayın, güncel ücreti ödeyin veya ücretten muafiyet talep edin ve USCIS'in ele almadığınız bir gerekçe bulduğunda bir ek delil talebiyle muafiyet başvurusu yapmanızı isteyeceğini göz önünde bulundurun.
+Karar verici bunların karşısına gerekçenin ciddiyetini ve ne kadar yakın tarihli olduğunu, olay sayısını, rehabilitasyonu ve dürüstlüğü koyar. Şiddet içeren veya tehlikeli suçlar için standart keskin biçimde yükselir: ABD Adalet Bakanı'nın (Attorney General) bir kararı olan Matter of Jean uyarınca böyle bir suç için 209(c) muafiyeti, ulusal güvenlik veya dış politika değerlendirmesi ya da istisnai ve son derece olağandışı bir mağduriyet gibi olağanüstü koşullar gerektirir ve nadiren verilir. İkna eden kanıtlar somuttur: onaylı mahkeme sonuç belgeleri, her cezanın ve şartın tamamlandığının kanıtı, tedavi kayıtları, işveren ve toplum mektupları, vergi beyannameleri ve davranışı küçümsemek yerine kabul eden kişisel bir beyan. Gerekçe biliniyorsa I-602'yi I-485 ile birlikte dosyalayın; bu formun [başvuru ücreti yoktur](https://www.uscis.gov/g-1055). Bir gerekçeyi dışarıda bırakırsanız ek delil talebi (RFE) geleceğine güvenmeyin: 5 Ağustos 2026'dan beri USCIS, zorunlu bir delil eksikse [önce delil istemeden başvuruyu reddedebiliyor](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6).
 
 ## Başvurmadan önce inceleyin
 

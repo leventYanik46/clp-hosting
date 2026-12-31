@@ -12,6 +12,7 @@ tags:
   - U Visa
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-10T10:37:03.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İnsani Göçmenlik Seçenekleri: İltica, U Vizesi, VAWA, SIJS"
   description: >-
@@ -35,7 +36,7 @@ Zarar gördükleri bir ortamdan kaçtıktan sonra bize gelen kişiler genellikle
 
 Zarar nerede meydana geldi? Kendi ülkenizdeki zulüm iltica yolunu işaret eder. ABD'de işlenen bir suç U vizesini, istismarcı vatandaş veya daimi oturum sahibi bir aile üyesiyse VAWA'yı işaret eder. ABD'ye yönelik veya ABD içindeki insan ticareti T vizesini işaret eder.
 
-Zararı kim verdi? İltica, zulmedenin devlet ya da devletin kontrol edemediği veya kontrol etmek istemediği bir grup olmasını gerektirir. U vizesi ve VAWA, bir devletin işin içinde olup olmadığıyla ilgilenmez; suçla ve VAWA bakımından istismarcının göçmenlik statüsüyle ilgilenir.
+Zararı kim verdi? İltica, zulmedenin devlet ya da devletin kontrol edemediği veya kontrol etmek istemediği biri olmasını gerektirir. U vizesi ve VAWA, bir devletin işin içinde olup olmadığıyla ilgilenmez; suçla ve VAWA bakımından istismarcının göçmenlik statüsüyle ilgilenir.
 
 Bir onay belgesi alabilir misiniz? U vizesi dilekçesine, mağdur olduğunuzu ve yardımcı olduğunuzu doğrulayan bir kolluk kuvveti birimi tarafından imzalanmış Form I-918 Supplement B eklenmelidir. İstekli bir birim yoksa, suç ne kadar ciddi olursa olsun U vizesi de yoktur. VAWA ne onay belgesi ne de polis raporu gerektirir. İltica da ikisini gerektirmez, ancak her ikisi de yardımcı olur.
 
@@ -45,17 +46,17 @@ Kaç yaşındasınız? SIJS yalnızca bir eyalet mahkemesinin genç kişi üzeri
 
 ## Sonunda elinize ne geçer
 
-İltica kararı hemen yürürlüğe girer: çalışma izni, mülteci seyahat belgesi, iki yıl içinde eş ve çocuklar için Form I-730 dilekçeleri ve bir yıl sonra green card. Talep güçlü olduğunda bu yollar arasında kalıcılığa en hızlı ulaştıran yoldur; ayrıntıları [iltica başvurusu sürecini adım adım anlatan rehberimizde](/tr/abd-iltica-basvurusu) okuyabilirsiniz.
+İltica kararı hemen yürürlüğe girer: çalışma izni, mülteci seyahat belgesi, iki yıl içinde eş ve çocuklar için Form I-730 dilekçeleri ve [bir yıllık fiziksel bulunma](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees) tamamlanıp USCIS başvuruyu onayladığında green card. Talep güçlü olduğunda bu yollar arasında kalıcılığa en hızlı ulaştıran yol olabilir; ayrıntıları [iltica başvurusu sürecini adım adım anlatan rehberimizde](/tr/abd-iltica-basvurusu) okuyabilirsiniz.
 
 U vizesi yılda 10.000 asıl başvurucu onayı ile sınırlıdır ve talep bu sınırı aşmaktadır; bu nedenle onaylanan dilekçe sahipleri bir bekleme listesinde bekler. Bu yazının yazıldığı tarih itibarıyla USCIS, başvurularını iyi niyetli ve gerçek (bona fide) bulduğu dilekçe sahiplerine bekleme süresince ertelenmiş işlem (deferred action) ve çalışma izni verebilmektedir. U statüsü dört yıl sürer ve bu statüde üç yıl kesintisiz bulunduktan sonra green card gelir. T vizesinin süresi de benzerdir; green card üç yıl sonra veya soruşturma kapanırsa daha erken gelir. Her ikisi de türev lehtarları (derivative) kapsar; 21 yaşından küçük başvurucular için buna ebeveynler ve reşit olmayan bekar kardeşler de dahildir.
 
-Onaylanan bir VAWA dilekçesi ertelenmiş işlem ve çalışma izni sağlar; green card ise aile temelli kurallara göre gelir: istismarcı ABD vatandaşıysa hemen kullanılabilir, istismarcı daimi oturum sahibiyse F2A kategorisinde bir bekleme süresinden sonra. Onaylanan bir SIJS dilekçesi genç kişiyi, vize birikimi bulunan istihdama dayalı dördüncü tercih kategorisine yerleştirir; bu nedenle green card yıllar alabilir. Bunun bedeli, SIJS statüsü alan kişinin ebeveynlerinden hiçbiri için hiçbir zaman dilekçe verememesidir.
+Onaylanan bir VAWA dilekçesi çalışma izni ve dosyaya göre ertelenmiş işlem sağlar; green card başvurusu ise aile temelli kurallara göre yapılır: istismarcı ABD vatandaşıysa hemen, istismarcı daimi oturum sahibiyse F2A kategorisinde bir bekleme süresinden sonra. Onaylanan bir SIJS dilekçesi genç kişiyi, vize birikimi bulunan istihdama dayalı dördüncü tercih kategorisine yerleştirir; bu nedenle green card yıllar alabilir. Bunun bedeli, SIJS statüsü alan kişinin ebeveynlerinden hiçbiri için hiçbir zaman dilekçe verememesidir.
 
 ## Birden fazla başvuru yapmak
 
 Bu yolların hiçbiri diğerlerini dışlamaz ve en güçlü davalar çoğu zaman iki yolu aynı anda yürütür. Yurt dışında istismarcı bir partnerden kaçan ve ardından ABD'de saldırıya uğrayan bir kadın, hem iltica hem de U vizesi dilekçesi dosyalayabilir. İltica talebi olan bir genç, zulmün ispatına bağlı olmayan SIJS için de uygun olabilir. Geri dönmekten korkan bir VAWA dilekçe sahibi de iltica başvurusu yapabilir.
 
-Sıra üç nedenle önemlidir. U vizesi, göçmenlik mevzuatındaki en geniş kabul edilemezlik muafiyetiyle (inadmissibility waiver) birlikte gelir; Form I-192 ile talep edilen bu muafiyet, iltica temelli bir green card'ı batıracak sorunları giderebilir. Bekleyen bir U vizesi veya VAWA dilekçesi, USCIS karar verirken sınır dışı etme yargılamasının kapatılması veya ertelenmesi talebini destekleyebilir. Ayrıca her başvuru, diğerlerinin uyumlu olması gereken yazılı bir kayıt oluşturur; bu nedenle beyanların birlikte hazırlanması gerekir. [U vizesi, T vizesi ve VAWA ekibimiz](/tr/practice-area/key-services/u-visa-vawa-humanitarian-protection) ile [Özel Göçmen Çocuk Statüsü ekibimiz](/tr/practice-area/key-services/special-immigrant-juvenile-status) tam da bu nedenle iltica avukatlarıyla birlikte çalışır. İltica dahil bu başvuruların tamamı kanun veya yönetmelik gereği gizlidir ve devlet bunları istismarcıya, insan tacirine veya kendi ülkenize açıklayamaz.
+Sıra üç nedenle önemlidir. U vizesi, göçmenlik mevzuatındaki en geniş kabul edilemezlik muafiyetiyle (inadmissibility waiver) birlikte gelir; Form I-192 ile talep edilen bu muafiyet, iltica temelli bir green card'ı batıracak sorunları giderebilir. Bekleyen bir U vizesi veya VAWA dilekçesi, USCIS karar verirken sınır dışı etme yargılamasının ertelenmesi talebini destekleyebilir. Ayrıca her başvuru, diğerlerinin uyumlu olması gereken yazılı bir kayıt oluşturur; bu nedenle beyanların birlikte hazırlanması gerekir. [U vizesi, T vizesi ve VAWA ekibimiz](/tr/practice-area/key-services/u-visa-vawa-humanitarian-protection) ile [Özel Göçmen Çocuk Statüsü ekibimiz](/tr/practice-area/key-services/special-immigrant-juvenile-status) tam da bu nedenle iltica avukatlarıyla birlikte çalışır. İltica dahil bu başvuruların tamamı kanun veya yönetmelik gereği gizlidir ve devlet bunları istismarcıya, insan tacirine veya kendi ülkenize açıklayamaz.
 
 İltica, U vizesi, VAWA veya SIJS yollarından hangisinin size uygun olduğundan emin değilseniz, Capitol Law Partners ile yapacağınız bir görüşmede herhangi bir başvuru yapılmadan önce tüm seçenekleri birlikte haritalandırabiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

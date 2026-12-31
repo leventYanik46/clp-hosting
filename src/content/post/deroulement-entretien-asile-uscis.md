@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-10-03T14:48:32.812-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Préparer l'entretien d'asile : les questions de l'agent"
   description: >-
@@ -24,15 +25,15 @@ L'entretien d'asile est la seule occasion où un agent de l'USCIS entend votre d
 
 ## Avant l'entretien d'asile
 
-À la date de rédaction, l'USCIS convoque les demandeurs en partant des dépôts les plus récents vers les plus anciens ; un demandeur récent peut donc être convoqué en quelques mois, tandis que des dossiers plus anciens attendent. La convocation indique la date et le bureau de l'asile. Les demandeurs de Washington, DC et du nord de la Virginie sont entendus au bureau d'Arlington ; ceux de New York sont affectés selon leur adresse.
+L'USCIS convoque en général les demandeurs en partant des dépôts les plus récents vers les plus anciens ; un demandeur récent peut donc être convoqué tandis que des dossiers plus anciens attendent. L'entretien n'est toutefois plus certain : depuis le 28 juillet 2026, [une règle actuellement contestée en justice](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permet à l'USCIS de renvoyer certains dossiers devant le tribunal de l'immigration sans entretien, par exemple lorsque la demande a été déposée hors délai ; vos preuves doivent donc accompagner le formulaire. La convocation indique la date et le bureau de l'asile. Les demandeurs de la région de Washington, DC, y compris le nord de la Virginie, sont entendus au bureau d'Arlington ; ceux de New York sont affectés selon leur adresse.
 
-Ne demandez un report que pour un motif sérieux. Un report demandé par le demandeur arrête le décompte de 180 jours (asylum clock) qui conditionne l'autorisation de travail, et une deuxième demande de report est examinée de près. Si vous devez reporter, faites-le par écrit avant la date.
+Depuis le 21 août 2026, l'USCIS ne reporte un entretien d'asile qu'en cas de [circonstances exceptionnelles que vous prouvez](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/preparing-for-your-affirmative-asylum-interview), comme une maladie grave. Appelez le centre de contact de l'USCIS avant la date ou, si vous avez manqué l'entretien, au plus tard 10 jours calendaires après, et ayez vos justificatifs prêts. Un entretien manqué peut entraîner le classement de la demande ou le renvoi devant le tribunal de l'immigration, et tout retard dont vous êtes à l'origine arrête le décompte de 180 jours (asylum clock) qui conditionne l'autorisation de travail.
 
-Profitez des semaines qui précèdent l'entretien pour mettre le dossier à jour. Les nouvelles preuves doivent être transmises à l'avance selon les modalités indiquées dans la convocation, et non remises en main propre pendant l'entretien. Relisez l'I-589 ligne par ligne et préparez une liste écrite de corrections : une nouvelle adresse, un nouvel emploi, un enfant né depuis le dépôt, une date dont vous savez maintenant qu'elle était erronée. Les agents s'attendent à des corrections et les respectent ; ils ne respectent pas un demandeur qui confirme une réponse contredite par le dossier.
+Profitez des semaines qui précèdent l'entretien pour mettre le dossier à jour. Toutes les preuves doivent parvenir au bureau de l'asile au moins 14 jours calendaires avant l'entretien ; ce qui arrive plus tard peut être écarté du dossier, ou faire reporter l'entretien et retarder votre autorisation de travail. Relisez l'I-589 ligne par ligne et préparez une liste écrite de corrections : une nouvelle adresse, un nouvel emploi, un enfant né depuis le dépôt, une date dont vous savez maintenant qu'elle était erronée. Les agents s'attendent à des corrections et les respectent ; ils ne respectent pas un demandeur qui confirme une réponse contredite par le dossier.
 
 ## Qui vous accompagne
 
-Vous devez venir avec votre propre interprète si vous ne parlez pas couramment l'anglais. À la date de rédaction, la réglementation exige un interprète âgé d'au moins 18 ans, maîtrisant l'anglais et votre langue, qui ne soit ni votre avocat, ni un témoin dans votre dossier, ni un représentant du gouvernement de votre pays. L'USCIS peut faire intervenir par téléphone son propre interprète contractuel pour contrôler l'interprétation, et il interrompra l'entretien si ce contrôleur signale des problèmes. Choisissez un interprète formé, et non un proche qui adoucira vos propos.
+Vous devez venir avec votre propre interprète si vous ne parlez pas couramment l'anglais ; depuis le 13 septembre 2023, [l'USCIS ne fournit que des interprètes en langue des signes](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Votre interprète doit avoir au moins 18 ans et maîtriser l'anglais et votre langue ; il ne peut être ni votre avocat, ni un témoin dans votre dossier, ni un représentant du gouvernement de votre pays, ni une personne dont la demande d'asile est en cours et qui n'a pas encore été entendue. Si vous venez sans interprète, l'USCIS annule l'entretien, vous impute le retard et peut considérer que vous ne vous êtes pas présenté. Un interprète contractuel de l'USCIS peut écouter par téléphone et intervenir pour corriger des erreurs. Choisissez un interprète formé, et non un proche qui adoucira vos propos.
 
 Votre avocat peut assister à l'entretien, s'asseoir à côté de vous et faire une déclaration à la fin, mais il ne peut pas répondre aux questions à votre place. Un conjoint ou un enfant inclus dans votre demande doit être présent, car il est lui aussi demandeur et peut être entendu séparément. Des témoins peuvent assister à l'entretien si leur présence a été organisée à l'avance.
 
@@ -52,14 +53,14 @@ Se préparer signifie passer un entretien blanc complet avec votre avocat, dans 
 
 - La convocation et une pièce d'identité officielle avec photo, ainsi que votre passeport et tous vos documents de voyage, même expirés.
 - Les originaux de tous les documents déposés avec l'I-589, avec leurs traductions certifiées, afin que l'agent puisse les comparer aux copies.
-- Toute nouvelle preuve, en double exemplaire, si elle n'a pas pu être envoyée à l'avance.
+- Des copies des preuves que vous avez envoyées au bureau de l'asile avant l'échéance de 14 jours.
 - Votre interprète et sa pièce d'identité.
 - Les passeports, les actes de naissance et l'acte de mariage de tout conjoint ou enfant inclus dans la demande.
 - Votre liste écrite de corrections à l'I-589.
 
 ## Après l'entretien
 
-Les décisions sont généralement envoyées par courrier plutôt que remises sur place. Les trois issues possibles, à savoir l'octroi, le renvoi devant le tribunal de l'immigration ou, pour les demandeurs encore en situation régulière, un avis d'intention de refus (notice of intent to deny), sont expliquées dans notre article sur [ce qui se passe après l'entretien d'asile](/fr/que-se-passe-t-il-apres-entretien-asile). Si le dossier est renvoyé, l'I-589 est examiné par un juge de l'immigration, et le témoignage que vous avez livré lors de l'entretien fait partie du dossier auquel le juge comparera vos déclarations, ce qui est une raison de plus de bien faire les choses dès la première fois. Notre équipe de [défense contre l'expulsion](/fr/practice-area/key-services/removal-defense) prend en charge les dossiers renvoyés, et l'ensemble des options est présenté sur notre page [asile et protection humanitaire](/fr/practice-area/key-services/asylum-and-humanitarian-protection).
+La décision n'est pas remise sur place. Dans la plupart des cas, vous revenez la chercher au bureau de l'asile ; dans d'autres, par exemple si vous détenez un statut d'immigration valide, elle arrive par courrier. Les trois issues possibles, à savoir l'octroi, le renvoi devant le tribunal de l'immigration ou, pour les demandeurs encore en situation régulière, un avis d'intention de refus (notice of intent to deny), sont expliquées dans notre article sur [ce qui se passe après l'entretien d'asile](/fr/que-se-passe-t-il-apres-entretien-asile). Si le dossier est renvoyé, l'I-589 est examiné par un juge de l'immigration, et le témoignage que vous avez livré lors de l'entretien fait partie du dossier auquel le juge comparera vos déclarations, ce qui est une raison de plus de bien faire les choses dès la première fois. Notre équipe de [défense contre l'expulsion](/fr/practice-area/key-services/removal-defense) prend en charge les dossiers renvoyés, et l'ensemble des options est présenté sur notre page [asile et protection humanitaire](/fr/practice-area/key-services/asylum-and-humanitarian-protection).
 
 Si vous avez reçu votre convocation, une consultation avec Capitol Law Partners permet de transformer les semaines qui précèdent l'entretien en un entretien blanc et un dossier corrigé. [Planifiez une consultation](https://capitollawpartners.com/fr/schedule).
 

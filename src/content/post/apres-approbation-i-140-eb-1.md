@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/globe-in-sunlight.jpg
 publishDate: 2026-09-28T10:58:31.367-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Après l'approbation de l'I-140 EB-1 : les étapes suivantes"
   description: >-
@@ -35,9 +36,9 @@ Si votre date n'est pas courante, vous attendez, et pour certaines nationalités
 
 ## Aux États-Unis : le formulaire I-485
 
-Si vous êtes aux États-Unis en situation régulière et qu'un numéro de visa est disponible, vous déposez le formulaire I-485 pour ajuster votre statut. Beaucoup de demandeurs EB-1 déposent l'I-485 en même temps que l'I-140 ; si vous ne l'avez pas fait, vous le déposez maintenant. Vous pouvez y joindre le formulaire I-765 pour obtenir une autorisation de travail (EAD) et le formulaire I-131 pour une autorisation de voyage anticipée (advance parole), qui vous permettent ensemble de travailler et de voyager pendant l'instruction de la demande. Vous vous présenterez à un rendez-vous biométrique, passerez l'examen médical consigné sur le formulaire I-693 auprès d'un médecin agréé (civil surgeon) et, dans certains cas, serez convoqué à un entretien.
+Si vous êtes aux États-Unis en situation régulière et qu'un numéro de visa est disponible, vous déposez le formulaire I-485 pour ajuster votre statut. Beaucoup de demandeurs EB-1 déposent l'I-485 en même temps que l'I-140 ; si vous ne l'avez pas fait, vous le déposez maintenant. L'examen médical consigné sur le formulaire I-693 par un médecin agréé (civil surgeon) se dépose en même temps. Vous pouvez y joindre le formulaire I-765 pour obtenir une autorisation de travail (EAD) et le formulaire I-131 pour une autorisation de voyage anticipée (advance parole), qui, une fois approuvés, vous permettent ensemble de travailler et de voyager pendant l'instruction de la demande. Si vous êtes déjà resté plus de 180 jours sans statut régulier, consultez un avocat avant tout voyage : l'advance parole [ne vous protège pas des interdictions de trois et dix ans](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Vous vous présenterez à un rendez-vous biométrique et, dans certains cas, serez convoqué à un entretien. L'approbation reste discrétionnaire même avec une I-140 approuvée ; une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) qualifie l'ajustement de mesure extraordinaire (un recours contre cette note est en cours en décembre 2026).
 
-Deux mises en garde. Si vous détenez un statut H-1B ou L-1, continuer à travailler sous ce statut plutôt qu'avec l'EAD vous ménage une solution de repli si l'I-485 est refusé, et un visa H ou L valide vous permet de voyager sans dépendre de l'advance parole. Si vous détenez un statut O-1, la même logique s'applique, mais un départ avec advance parole vous fait revenir en tant que bénéficiaire d'une parole et non sous statut O-1 : planifiez donc vos déplacements avec soin. Notre page consacrée au [visa H-1B](/fr/practice-area/key-services/h-1b-visa) présente les règles de double intention (dual intent) qui facilitent les choses pour les titulaires d'un H-1B.
+Deux mises en garde. Si vous détenez un statut H-1B ou L-1, continuer à travailler sous ce statut plutôt qu'avec l'EAD vous ménage une solution de repli si l'I-485 est refusé, et un visa H ou L valide vous permet de voyager sans dépendre de l'advance parole. Si vous détenez un statut O-1, la même logique vaut pour le travail, mais pas pour les voyages : un visa O-1 ne remplace pas l'advance parole, de sorte qu'un départ sans ce document vaut en général abandon de l'I-485, et qu'avec lui vous revenez sous le régime de la parole, et non sous statut O-1. Notre page consacrée au [visa H-1B](/fr/practice-area/key-services/h-1b-visa) présente les règles de double intention (dual intent) qui facilitent les choses pour les titulaires d'un H-1B.
 
 ## À l'étranger : la procédure consulaire
 
@@ -49,7 +50,7 @@ La réponse dépend de qui a déposé. Une EB-1A approuvée vous appartient ; vo
 
 ## Les membres de la famille
 
-Votre conjoint et vos enfants célibataires de moins de 21 ans sont bénéficiaires dérivés. Ils déposent leur propre I-485 en même temps que le vôtre ou ensuite, ou suivent la procédure consulaire avec vous. Un enfant qui atteint 21 ans pendant l'attente peut être protégé par le Child Status Protection Act (CSPA), qui retranche de l'âge de l'enfant la durée d'instruction de l'I-140 une fois qu'un numéro de visa est disponible ; le calcul est précis, alors soulevez la question tôt si un enfant approche de ses 21 ans.
+Votre conjoint et vos enfants célibataires de moins de 21 ans sont bénéficiaires dérivés. Ils déposent leur propre I-485 en même temps que le vôtre ou ensuite, ou suivent la procédure consulaire avec vous. Un enfant qui atteint 21 ans pendant l'attente peut être protégé par le Child Status Protection Act (CSPA), qui retranche de l'âge de l'enfant la durée d'instruction de l'I-140 une fois qu'un numéro de visa est disponible selon le tableau des dates d'action finale ; le calcul est précis, alors soulevez la question tôt si un enfant approche de ses 21 ans.
 
 Si votre I-140 EB-1 a été approuvée et que vous souhaitez un plan pour l'étape de l'I-485 ou de la procédure consulaire, Capitol Law Partners peut établir le calendrier ainsi que les règles de voyage et de travail applicables à votre statut. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

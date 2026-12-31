@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/parents-with-toddler.jpg
 publishDate: 2026-10-08T14:35:15.888-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green Card for a Child of a U.S. Citizen: IR-2 Steps"
   description: >-
@@ -44,7 +45,7 @@ The filing date matters more than most parents realize. Under the Child Status P
 
 Where your child is, and how they got there, decides the second half of the case.
 
-If your child is in the United States after a lawful admission (a visitor visa, a student visa, even one that has since expired), you can usually file the I-485 together with the I-130. Immediate relatives are forgiven an overstay and unauthorized work for adjustment purposes, so the expired status does not bar the green card. The concurrent filing includes the medical exam on Form I-693, biometrics, and the affidavit of support. Our walkthrough of [Form I-485, step by step](/what-is-form-i-485-how-to-complete-step-by-step) covers the packet.
+If your child is in the United States after a lawful admission (a visitor visa, a student visa, even one that has since expired), you can usually file the I-485 together with the I-130. The bars to adjustment for an overstay and unauthorized work do not apply to immediate relatives, so the expired status does not block the filing. Approval is still [discretionary](https://www.uscis.gov/policy-manual/volume-7-part-a-chapter-10), and USCIS may count both against the applicant. The concurrent filing includes the medical exam on Form I-693, biometrics, and the affidavit of support. Our walkthrough of [Form I-485, step by step](/what-is-form-i-485-how-to-complete-step-by-step) covers the packet.
 
 If your child entered without inspection, adjustment is generally unavailable and the case ends at a U.S. consulate. A child who is 18 or older with more than 180 days of unlawful presence may need a provisional waiver on Form I-601A before leaving, because departure triggers a reentry bar.
 
@@ -52,7 +53,7 @@ If your child is abroad, USCIS approves the I-130 and transfers it to the Nation
 
 ## The affidavit of support and the citizenship shortcut
 
-Most parents sign Form I-864 showing household income at or above 125 percent of the Federal Poverty Guidelines for their household size, with a joint sponsor if needed. There is an exception that often applies to young children. Under section 320 of the INA, a child under 18 who is admitted as a permanent resident and lives in the legal and physical custody of a U.S. citizen parent becomes a citizen automatically. Because that child will not remain a permanent resident, the parent files Form I-864W, a request for exemption, instead of the full affidavit.
+Most parents sign Form I-864 showing household income at or above 125 percent of the Federal Poverty Guidelines for their household size, with a joint sponsor if needed. There is an exception that often applies to young children. Under section 320 of the INA, a child under 18 who is admitted as a permanent resident and lives in the legal and physical custody of a U.S. citizen parent becomes a citizen automatically. Because that child will not remain a permanent resident, the family requests an exemption instead of filing the full affidavit. For a child applying in the United States, that request is now made in Part 3 of Form I-485, no longer on Form I-864W ([I-485 instructions](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf)).
 
 Check two other routes before you start. A child born abroad to a U.S. citizen parent may already be a citizen at birth, depending on the parent's prior physical presence in the United States. A child under 18 living abroad may qualify for naturalization on Form N-600K through a citizen parent or grandparent. Our [citizenship and naturalization](/practice-area/key-services/citizenship-and-naturalization) page covers those options; when one of them applies, the green card is unnecessary.
 
@@ -60,7 +61,7 @@ Check two other routes before you start. A child born abroad to a U.S. citizen p
 
 Processing times move with USCIS workloads and the office involved, so check the current USCIS processing times. The delays you can control are these:
 
-- A father petitioning for a child born out of wedlock without legitimation or relationship evidence. USCIS will issue a Request for Evidence, and sometimes a DNA test request.
+- A father petitioning for a child born out of wedlock without legitimation or relationship evidence. USCIS may issue a Request for Evidence, sometimes with a DNA test request, or deny the petition without one.
 - A stepchild petition where the marriage took place when the child was already 18. There is no step relationship under immigration law in that case.
 - An I-864 that does not meet the income threshold, with no joint sponsor lined up.
 - A missed medical exam or an expired vaccination record at the interview.

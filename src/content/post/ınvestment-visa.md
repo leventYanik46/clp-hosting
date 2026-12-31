@@ -16,6 +16,7 @@ image: /images/pexels-ekaterinabelinskaya-4922356.jpg
 imageWidth: 1060
 imageHeight: 1000
 publishDate: 2025-07-03T19:22:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/investment-visa
   description: >-

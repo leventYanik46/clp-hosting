@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-19T08:24:03.868-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "ICE Detention Bond Hearing: What the Judge Decides"
   description: >-
@@ -49,11 +50,15 @@ Bond hearings are short, often under thirty minutes. Government counsel presents
 
 ## After the decision
 
-If bond is set, a U.S. citizen or permanent resident obligor pays it through ICE, and release follows, usually within a day; the mechanics are covered in our post on [paying an immigration bond](/how-to-pay-immigration-bond). If bond is denied or set too high, either side may appeal to the Board within 30 days, and the detained person may file a new request if circumstances change, for example when a family petition is approved or a conviction is vacated. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) team handles bond appeals alongside the habeas option discussed in our post on [what to do when bond is denied](/immigration-bond-denied-next-steps). The government may also appeal a grant of bond, and in some circumstances may invoke an automatic stay that keeps the person detained during the appeal.
+If bond is set, an eligible obligor, such as a U.S. citizen or permanent resident, pays it through ICE, and release follows, usually within a day; the mechanics are covered in our post on [paying an immigration bond](/how-to-pay-immigration-bond). If bond is denied or set too high, either side may appeal to the Board, which must currently receive the appeal within 30 days of the decision. A [November 2026 rule](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) that would cut this to 10 days is on hold by court order, so file as early as you can. The detained person may also file a new request if circumstances change, for example when a family petition is approved or a conviction is vacated. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) team handles bond appeals alongside the habeas option discussed in our post on [what to do when bond is denied](/immigration-bond-denied-next-steps). The government may also appeal a grant of bond, and in some circumstances may invoke an automatic stay that keeps the person detained during the appeal.
 
 ## When a bond hearing is not available
 
-The judge cannot set bond for everyone. People held under INA 236(c) because of listed criminal grounds are detained without bond and must instead contest whether the section applies in a Matter of Joseph hearing. People treated as applicants for admission under INA 235(b) are told the judge has no jurisdiction over custody, a category the government has interpreted broadly as of this writing. People with final removal orders are held under a different section with no bond hearing before the judge. In each of those situations the release question moves to ICE or to a federal court, which is why we assess the custody authority before requesting the hearing. The first days after arrest, before the hearing is set, are covered in our post on [getting someone out of ICE detention](/get-someone-out-of-ice-detention).
+The judge cannot set bond for everyone. People held under INA 236(c) because of listed criminal grounds are detained without bond and must instead contest whether the section applies in a Matter of Joseph hearing. People treated as applicants for admission under INA 235(b) are told the judge has no jurisdiction over custody, and the government puts everyone who entered without inspection in that category, however long they have lived here.
+
+Whether that holds depends on where the person is detained. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) accept it. The appeals courts for all other states, including New York, Virginia and Maryland, reject it and require a bond hearing for people arrested while living here. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Call a lawyer at once, before ICE moves the person to another state.
+
+People with final removal orders are held under a different section with no bond hearing before the judge. In each of those situations the release question moves to ICE or to a federal court, which is why we assess the custody authority before requesting the hearing. The first days after arrest, before the hearing is set, are covered in our post on [getting someone out of ICE detention](/get-someone-out-of-ice-detention).
 
 If a family member has a bond hearing scheduled, the packet needs to be in the judge's hands before it starts. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

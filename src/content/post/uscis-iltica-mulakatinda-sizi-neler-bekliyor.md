@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-10-03T14:48:32.812-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "USCIS İltica Mülakatı: Memur Ne Sorar, Neler Getirmelisiniz"
   description: >-
@@ -24,15 +25,15 @@ seo:
 
 ## İltica mülakatından önce
 
-Bu yazının yazıldığı tarih itibarıyla USCIS mülakatları en yeni başvurulardan geriye doğru planlamaktadır; bu nedenle yeni başvuru yapan biri birkaç ay içinde çağrılabilirken eski dosyalar beklemektedir. Bildirim size tarihi ve iltica ofisini bildirir. Washington, DC ve Kuzey Virginia'daki başvurucuların mülakatı Arlington ofisinde yapılır; New York'taki başvurucular ise adreslerine göre bir ofise atanır.
+USCIS mülakatları genellikle en yeni başvurulardan geriye doğru planlar; bu nedenle eski dosyalar beklerken yeni başvuru yapan biri çağrılabilir. Ancak mülakat artık kesin değildir: 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e bazı dosyaları, örneğin geç yapılmış başvuruları, mülakat yapmadan göçmenlik mahkemesine sevk etme imkanı veriyor. Bu yüzden kanıtlarınızı formla birlikte sunmalısınız. Bildirim size tarihi ve iltica ofisini bildirir. Kuzey Virginia dahil Washington, DC bölgesindeki başvurucuların mülakatı Arlington ofisinde yapılır; New York'taki başvurucular ise adreslerine göre bir ofise atanır.
 
-Mülakat tarihini yalnızca gerçek bir nedenle değiştirin. Başvurucunun talep ettiği bir erteleme, çalışma iznini belirleyen 180 günlük iltica sayacını (asylum clock) durdurur ve ikinci bir talep sıkı biçimde incelenir. Ertelemeniz gerekiyorsa, bunu tarihten önce yazılı olarak yapın.
+21 Ağustos 2026'dan beri USCIS iltica mülakatını yalnızca, ciddi bir hastalık gibi [kanıtladığınız istisnai hallerde](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/preparing-for-your-affirmative-asylum-interview) erteler. Mülakat tarihinden önce, mülakatı kaçırdıysanız da en geç 10 takvim günü içinde USCIS İletişim Merkezi'ni arayın ve kanıtınızı hazır bulundurun. Kaçırılan bir mülakat, başvurunun işlemden kaldırılmasına veya göçmenlik mahkemesine sevke yol açabilir; sizden kaynaklanan her gecikme de çalışma iznini belirleyen 180 günlük iltica sayacını (asylum clock) durdurur.
 
-Mülakattan önceki haftaları dosyayı güncellemek için kullanın. Yeni kanıtlar masanın üzerinden uzatılmak yerine, bildirimde belirtilen şekilde önceden sunulmalıdır. I-589'u satır satır gözden geçirin ve yazılı bir düzeltme listesi hazırlayın: yeni bir adres, yeni bir iş, başvurudan sonra doğan bir çocuk, şimdi yanlış olduğunu fark ettiğiniz bir tarih. Memurlar düzeltme bekler ve buna saygı duyar; dosyanın çelişki gösterdiği bir cevabı onaylayan başvurucuya ise saygı duymazlar.
+Mülakattan önceki haftaları dosyayı güncellemek için kullanın. Tüm kanıtlar mülakattan en az 14 takvim günü önce iltica ofisine ulaşmış olmalıdır; daha geç gelenler dosyaya alınmayabilir ya da mülakatın ertelenmesine ve çalışma izninizin gecikmesine yol açabilir. I-589'u satır satır gözden geçirin ve yazılı bir düzeltme listesi hazırlayın: yeni bir adres, yeni bir iş, başvurudan sonra doğan bir çocuk, şimdi yanlış olduğunu fark ettiğiniz bir tarih. Memurlar düzeltme bekler ve buna saygı duyar; dosyanın çelişki gösterdiği bir cevabı onaylayan başvurucuya ise saygı duymazlar.
 
 ## Yanınızda kimler gelir
 
-İngilizceyi akıcı konuşmuyorsanız kendi tercümanınızı getirmeniz gerekir. Bu yazının yazıldığı tarih itibarıyla yönetmelik, tercümanın en az 18 yaşında olmasını, İngilizceyi ve sizin dilinizi akıcı konuşmasını, avukatınız, davanızdaki bir tanık veya kendi ülkenizin hükümetinin temsilcisi olmamasını şart koşmaktadır. USCIS, tercümeyi denetlemek için kendi sözleşmeli tercümanını telefonla hatta tutabilir ve denetleyici sorun bildirirse mülakatı durdurur. Söylediklerinizi yumuşatacak bir akraba yerine eğitimli bir tercüman seçin.
+İngilizceyi akıcı konuşmuyorsanız kendi tercümanınızı getirmeniz gerekir; USCIS 13 Eylül 2023'ten beri [yalnızca işaret dili tercümanı sağlıyor](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Tercümanınız en az 18 yaşında olmalı, İngilizceyi ve sizin dilinizi akıcı konuşmalıdır; avukatınız, davanızdaki bir tanık, kendi ülkenizin hükümetinin temsilcisi veya kendi iltica dosyası için henüz mülakata alınmamış bir başvurucu olamaz. Tercümansız gelirseniz USCIS mülakatı iptal eder, gecikmeyi sizden kaynaklanmış sayar ve sizi mülakata gelmemiş kabul edebilir. USCIS'in sözleşmeli tercümanı görüşmeyi telefondan dinleyebilir ve hataları düzeltmek için araya girebilir. Söylediklerinizi yumuşatacak bir akraba yerine eğitimli bir tercüman seçin.
 
 Avukatınız mülakata katılabilir, yanınızda oturabilir ve sonunda bir açıklama yapabilir, ancak sorulara sizin yerinize cevap veremez. Başvurunuza dahil edilen eş veya çocuk da katılmalıdır, çünkü onlar da başvurucudur ve ayrı ayrı mülakata alınabilirler. Tanıklar, önceden ayarlanmışsa katılabilir.
 
@@ -52,14 +53,14 @@ Hazırlık, avukatınızla yukarıdaki sırayı izleyen ve tercüman kullanacaks
 
 - Mülakat bildirimi ve resmi fotoğraflı bir kimlik belgesi, ayrıca pasaportunuz ve süresi dolmuş olanlar dahil tüm seyahat belgeleriniz.
 - Memurun kopyalarla karşılaştırabilmesi için I-589 ile birlikte sunduğunuz her belgenin aslı ve onaylı tercümeleri.
-- Önceden gönderilemediyse yeni kanıtlar, iki nüsha halinde.
+- 14 günlük süre dolmadan iltica ofisine gönderdiğiniz kanıtların kopyaları.
 - Tercümanınız ve onun kimlik belgesi.
 - Başvuruda yer alan eş veya çocukların pasaportları, doğum belgeleri ve evlilik cüzdanı.
 - I-589'a ilişkin yazılı düzeltme listeniz.
 
 ## Mülakattan sonra
 
-Kararlar genellikle mülakat sırasında bildirilmez, postayla gönderilir. Üç olası sonuç, yani iltica kararı, göçmenlik mahkemesine sevk veya hâlâ yasal statüde bulunan başvurucular için ret niyeti bildirimi (notice of intent to deny), [iltica mülakatından sonra ne olacağı](/tr/iltica-mulakatindan-sonra-ne-olur) hakkındaki yazımızda açıklanmaktadır. Dosya sevk edilirse I-589 bir göçmenlik hakimi önünde devam eder ve mülakatta verdiğiniz ifade, hakimin karşılaştırma yapacağı kaydın bir parçası haline gelir; bu da ilk seferde doğru yapmanız için bir neden daha demektir. Sevk edilen dosyaları [sınır dışı etme savunması ekibimiz](/tr/practice-area/key-services/removal-defense) üstlenir; daha geniş seçenekler ise [iltica ve insani koruma](/tr/practice-area/key-services/asylum-and-humanitarian-protection) sayfamızda anlatılmaktadır.
+Karar mülakat sırasında bildirilmez. Çoğu dosyada kararı teslim almak için iltica ofisine yeniden gidersiniz; bazılarında, örneğin geçerli bir göçmenlik statünüz varsa, karar postayla gelir. Üç olası sonuç, yani iltica kararı, göçmenlik mahkemesine sevk veya hâlâ yasal statüde bulunan başvurucular için ret niyeti bildirimi (notice of intent to deny), [iltica mülakatından sonra ne olacağı](/tr/iltica-mulakatindan-sonra-ne-olur) hakkındaki yazımızda açıklanmaktadır. Dosya sevk edilirse I-589 bir göçmenlik hakimi önünde devam eder ve mülakatta verdiğiniz ifade, hakimin karşılaştırma yapacağı kaydın bir parçası haline gelir; bu da ilk seferde doğru yapmanız için bir neden daha demektir. Sevk edilen dosyaları [sınır dışı etme savunması ekibimiz](/tr/practice-area/key-services/removal-defense) üstlenir; daha geniş seçenekler ise [iltica ve insani koruma](/tr/practice-area/key-services/asylum-and-humanitarian-protection) sayfamızda anlatılmaktadır.
 
 Mülakat bildiriminiz geldiyse, Capitol Law Partners ile yapacağınız bir görüşmede mülakattan önceki haftaları bir prova mülakata ve düzeltilmiş bir dosyaya dönüştürebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

@@ -58,7 +58,7 @@ post:
     </ul>
 
     <h2>Plazos</h2>
-    <p>Aquí los plazos son cortos y casi nunca perdonan. La mayoría de las apelaciones, incluidas las apelaciones ante la Junta, ante la Oficina de Apelaciones Administrativas y las peticiones de revisión, deben presentarse dentro de los 30 días siguientes a la decisión, y la Junta cuenta la fecha de recepción, no la de envío. Las mociones para reconsiderar, por lo general, vencen a los 30 días y las mociones para reabrir a los 90 días de la orden final, con excepciones para órdenes in absentia, cambios en las condiciones del país, mociones conjuntas y asistencia ineficaz del abogado anterior. El mandamus, el habeas y la FOIA no tienen un plazo comparable, pero la demora debilita cada uno de ellos. Después de una decisión adversa, cuente los días desde su fecha y llámenos de inmediato.</p>
+    <p>Aquí los plazos son cortos y casi nunca perdonan. La mayoría de las apelaciones, incluidas las apelaciones ante la Junta, ante la Oficina de Apelaciones Administrativas y las peticiones de revisión, deben presentarse dentro de los 30 días siguientes a la decisión, y la Junta cuenta la fecha de recepción, no la de envío. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Una norma de noviembre de 2026</a> reduciría a 10 días el plazo de la mayoría de las apelaciones ante la Junta; un tribunal federal suspendió ese cambio el 16 de diciembre de 2026, pero todavía podría entrar en vigor, así que no espere al día 30. Las mociones para reconsiderar, por lo general, vencen a los 30 días y las mociones para reabrir a los 90 días de la orden final, con excepciones para órdenes in absentia, cambios en las condiciones del país y mociones conjuntas. Obtener más tiempo por los errores de un abogado anterior es mucho menos seguro desde una decisión de la Junta de noviembre de 2026. El mandamus, el habeas y la FOIA no tienen un plazo comparable, pero la demora debilita cada uno de ellos. Después de una decisión adversa, cuente los días desde su fecha y llámenos de inmediato.</p>
 
     <h2>Los tribunales donde comparecen nuestros clientes</h2>
     <p>Los casos federales se presentan donde corresponde la competencia territorial: por lo general, donde usted vive, donde actuó la agencia o, en el caso del habeas, donde está detenida la persona. Nuestros clientes comparecen con mayor frecuencia ante los Tribunales de Distrito de los Estados Unidos para el Distrito Este de Virginia, el Distrito de Maryland, los Distritos Sur y Este de Nueva York y el Distrito de Columbia, y en peticiones de revisión ante los Circuitos Cuarto, Segundo y del D.C.</p>
@@ -67,7 +67,7 @@ post:
     <p>Traiga todos los avisos de recibo, la decisión o negación con su sobre, cualquier Aviso de Comparecencia (Notice to Appear), aviso de audiencia u orden de fianza, y su número A. En casos de demora, agregue sus consultas a la agencia y cualquier número de caso del Ombudsman o de una consulta al Congreso. En casos de detención, la familia debe reunir los documentos de identidad del detenido, el nombre del centro de detención y pruebas de sus vínculos con la comunidad. En apelaciones, el expediente completo del abogado anterior nos permite evaluar los asuntos antes de que venza el plazo. Cuando faltan documentos, una solicitud FOIA llena los vacíos.</p>
 
     <h2>Expectativas realistas</h2>
-    <p>Cada herramienta tiene límites, y se los explicamos antes de que usted decida. El mandamus produce una decisión, que puede ser una negación si el caso de fondo tiene un problema real, por lo que primero revisamos el fondo. El habeas se ocupa de la custodia, no del caso de deportación en sí. Una apelación oportuna ante la Junta suspende automáticamente la deportación, pero una petición de revisión, una moción para reabrir fuera del contexto in absentia, una acción de mandamus y una petición de habeas no lo hacen, por lo que presentamos una solicitud de suspensión aparte cuando existe riesgo de deportación. La revisión de apelación y la revisión bajo la APA se limitan al expediente existente y a los asuntos ya planteados, y los tribunales, por lo general, no pueden revisar decisiones que la ley deja a la discreción de la agencia. Cuando la posición del gobierno no estaba sustancialmente justificada, pueden recuperarse los honorarios bajo la Ley de Igualdad de Acceso a la Justicia (EAJA).</p>
+    <p>Cada herramienta tiene límites, y se los explicamos antes de que usted decida. El mandamus produce una decisión, que puede ser una negación si el caso de fondo tiene un problema real, por lo que primero revisamos el fondo. El habeas se ocupa de la custodia, no del caso de deportación en sí. Una apelación oportuna ante la Junta contra una orden de deportación suspende automáticamente la deportación, pero una apelación contra la negación de una moción para reabrir, una petición de revisión, una moción para reabrir fuera del contexto in absentia, una acción de mandamus y una petición de habeas no lo hacen, por lo que presentamos una solicitud de suspensión aparte cuando existe riesgo de deportación. La revisión de apelación y la revisión bajo la APA se limitan al expediente existente y a los asuntos ya planteados, y los tribunales, por lo general, no pueden revisar decisiones que la ley deja a la discreción de la agencia. Cuando la posición del gobierno no estaba sustancialmente justificada, pueden recuperarse los honorarios bajo la Ley de Igualdad de Acceso a la Justicia (EAJA).</p>
 
     <h2>Por qué Capitol Law Partners</h2>
     <p><a href="/es/our-team/cagatay">Cagatay Ersoy</a>, fundador y socio director de Capitol Law Partners, es egresado de Columbia Law School y combina la práctica migratoria con el litigio federal, de modo que el abogado que conoce su caso de fondo redacta la demanda, la petición de habeas o el escrito de apelación. Nuestros abogados y personal trabajan en inglés, turco, español, portugués y francés. Atendemos a clientes desde nuestras oficinas en <a href="/es/locations/washington-dc">Washington, DC</a>, <a href="/es/locations/herndon-va">Herndon, Virginia</a> y <a href="/es/locations/new-york">Nueva York</a>, como parte de nuestra práctica más amplia de <a href="/es/practice-area/immigration-law">derecho de inmigración</a>.</p>
@@ -106,17 +106,21 @@ faq:
   - question: ¿Cuáles son los plazos después de que un juez de inmigración falla en mi contra?
     answer: >-
       El Aviso de Apelación debe llegar a la Junta de Apelaciones de Inmigración
-      dentro de los 30 días calendario siguientes a la decisión, sin prórroga.
-      Una moción para reconsiderar vence a los 30 días y una moción para reabrir
+      dentro de los 30 días calendario siguientes a la decisión, y no debe
+      contar con una prórroga. Una norma nueva reduciría ese plazo a 10 días en
+      la mayoría de los casos; un tribunal federal la suspendió el 16 de
+      diciembre de 2026. Una moción para reconsiderar vence a los 30 días y una moción para reabrir
       a los 90 días de la orden final, con excepciones limitadas. Si la Junta
       desestima la apelación, la petición de revisión debe presentarse ante el
       tribunal federal de apelaciones dentro de los 30 días siguientes a la
       decisión de la Junta.
   - question: ¿Pueden deportarme mientras mi apelación o demanda está pendiente?
     answer: >-
-      Una apelación oportuna ante la Junta de Apelaciones de Inmigración
-      suspende automáticamente la deportación, al igual que una moción para
-      anular una orden in absentia. Una petición de revisión, una moción para
+      Una apelación oportuna ante la Junta de Apelaciones de Inmigración contra
+      una orden de deportación suspende automáticamente la deportación, al igual
+      que una moción para anular una orden in absentia hasta que el juez la
+      resuelva. Una apelación contra la negación de una moción para reabrir, una
+      petición de revisión, una moción para
       reabrir en otras situaciones, una acción de mandamus y una petición de
       habeas no detienen la deportación por sí solas, por lo que presentamos una
       moción de suspensión aparte ante el tribunal o la agencia siempre que la

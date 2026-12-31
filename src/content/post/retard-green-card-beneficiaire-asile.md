@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/immigration-newspaper.jpg
 publishDate: 2026-09-09T15:32:04.937-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Retard de la green card par l'asile : causes et solutions"
   description: >-
@@ -27,15 +28,17 @@ Si votre green card par l'asile tarde au point que la page des délais de traite
 
 - Les vérifications d'antécédents et de sécurité. Les résultats des empreintes digitales, les vérifications de nom par le FBI et les vérifications interagences concernent chaque demandeur, et elles prennent plus de temps pour les noms courants, les anciens pseudonymes, les voyages dans certains pays ou tout élément nécessitant un traitement manuel. C'est la cause la plus fréquente et celle sur laquelle vous avez le moins de prise.
 - Un réexamen du dossier d'asile. L'USCIS compare l'I-485 avec l'I-589, la déclaration et le compte rendu de l'entretien. Une date qui ne concorde pas, un voyage à l'étranger non déclaré, un nouveau passeport ou un changement de la situation dans le pays peuvent entraîner la transmission du dossier au bureau de l'asile pour un examen en vue d'un retrait de l'asile, procédure lente et sérieuse.
-- Un formulaire I-693 manquant ou défectueux. Un examen non joint à la demande, une erreur du médecin agréé (civil surgeon) ou un formulaire périmé entraîne une demande de preuves complémentaires et, tant qu'elle reste sans réponse, rien n'avance.
+- Un formulaire I-693 manquant ou défectueux. Un examen non joint à la demande peut conduire l'USCIS à la rejeter ou à la refuser. Une erreur du médecin agréé (civil surgeon) peut entraîner une demande de preuves complémentaires et, tant qu'elle reste sans réponse, rien n'avance.
 - La charge de travail du bureau local. Les demandes d'ajustement des bénéficiaires de l'asile sont souvent instruites par le bureau local, et la file d'attente des entretiens comme la disponibilité des agents varient d'un bureau à l'autre. Les dossiers se bloquent aussi lorsqu'ils sont en transit entre le National Benefits Center et le bureau local.
 - Une question non résolue dans votre dossier. Une inculpation pénale en cours, une question sans réponse sur un lien d'ayant droit ou un motif d'inadmissibilité qui exige une dérogation sur formulaire I-602 bloqueront le dossier jusqu'à leur résolution.
+
+Les ressortissants des pays figurant sur les listes présidentielles de restrictions de voyage ont connu une sixième cause : à partir de décembre 2025, l'USCIS a suspendu l'examen de leurs demandes d'asile et d'autres avantages. Un tribunal fédéral [a bloqué cette suspension](https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies) le 24 août 2026 et a ordonné à l'USCIS de statuer sur ces dossiers selon le cours normal. L'USCIS a indiqué qu'il respecterait la décision, mais un nouvel examen en justice restait possible ; demandez donc à un avocat où en est la question.
 
 ## Lire les signaux
 
 La page de suivi du dossier et votre courrier indiquent quelle cause est probable. Une demande de preuves complémentaires (request for evidence) signale un problème de fond, et la solution est une réponse complète, dans le délai, qui traite chaque point. Une convocation à un entretien signifie que le dossier avance et qu'il est lu attentivement ; préparez-vous comme pour l'entretien d'asile initial, l'I-589 en main, car l'agent vous interrogera à son sujet. Une convocation au bureau de l'asile, ou un avis d'intention de retrait de l'asile, signifie que l'octroi est en cours de réexamen, et cet avis exige un avocat le jour même de sa réception. Un statut inchangé depuis de nombreux mois, sans aucun courrier, signifie généralement que les vérifications de sécurité sont en cours ou que le dossier n'est pas encore parvenu au bon agent. Une convocation aux données biométriques jamais reçue, ou reçue pour une date déjà passée, signifie que le dossier est peut-être déjà considéré comme abandonné, et une demande de nouveau rendez-vous doit être envoyée immédiatement.
 
-Trois réflexes évitent qu'un dossier lent ne devienne un dossier perdu. Tenez votre adresse à jour auprès de l'USCIS au moyen du formulaire AR-11, ainsi qu'auprès de votre avocat. Ne voyagez pas sans titre de voyage de réfugié valide, et ne vous rendez en aucun cas dans votre pays d'origine. Enfin, faites renouveler votre autorisation de travail fondée sur l'asile, car un I-485 en cours ne vous permet pas à lui seul de continuer à travailler, sauf si vous avez déposé le formulaire I-765 avec lui.
+Trois réflexes évitent qu'un dossier lent ne devienne un dossier perdu. Tenez votre adresse [à jour auprès de l'USCIS](https://www.uscis.gov/addresschange), ainsi qu'auprès de votre avocat. Ne voyagez pas sans titre de voyage de réfugié valide, et ne vous rendez en aucun cas dans votre pays d'origine. Enfin, gardez en ordre la preuve de votre droit de travailler : [les bénéficiaires de l'asile peuvent travailler en vertu de leur statut](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/benefits-and-responsibilities-of-asylees), avec ou sans carte de travail, mais une carte en cours de validité est la preuve la plus simple à présenter à un employeur.
 
 ## Les outils de relance, dans l'ordre
 

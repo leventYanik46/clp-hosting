@@ -12,6 +12,7 @@ tags:
   - EB-1
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-18T16:10:18.907-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Do visto O-1 ao green card: caminhos, prazos e armadilhas"
   description: >-
@@ -31,7 +32,7 @@ A maioria dos vistos temporários exige intenção de não imigrante, e um proce
 
 ### EB-1A: o sucessor natural
 
-Os critérios do O-1A e os do EB-1A se sobrepõem bastante: prêmios, associações, imprensa, atuação como avaliador, contribuições originais, artigos acadêmicos, funções essenciais e remuneração elevada aparecem nas duas listas. A diferença está no padrão. O O-1A pede distinção, enquanto o EB-1A pede reconhecimento contínuo e uma posição entre o pequeno percentual no topo absoluto da área. Muitos titulares de O-1 não conseguem atingir o padrão do EB-1A no dia em que o O-1 é aprovado e conseguem dois ou três anos depois, quando o trabalho já foi citado, noticiado e adotado. Veja os critérios na nossa página do [green card EB-1A por habilidade extraordinária](/pt/practice-area/key-services/eb-1a-green-card).
+Os critérios do O-1A e os do EB-1A se sobrepõem bastante: prêmios, associações, imprensa, atuação como avaliador, contribuições originais, artigos acadêmicos, funções essenciais e remuneração elevada aparecem nas duas listas. O padrão também é formulado de modo parecido: tanto o O-1A quanto o EB-1A buscam o pequeno percentual no topo absoluto da área, enquanto a distinção é o critério dos artistas com O-1B, que enfrentam uma exigência maior no EB-1A. Mesmo assim, a aprovação do O-1A não decide o EB-1A: o USCIS analisa essa petição separadamente e pergunta se o histórico completo demonstra reconhecimento contínuo. Muitos titulares de O-1 não conseguem atingir o padrão do EB-1A no dia em que o O-1 é aprovado e conseguem dois ou três anos depois, quando o trabalho já foi citado, noticiado e adotado. Veja os critérios na nossa página do [green card EB-1A por habilidade extraordinária](/pt/practice-area/key-services/eb-1a-green-card).
 
 ### EB-2 com dispensa por interesse nacional
 
@@ -43,9 +44,11 @@ Se o empregador do seu O-1 quiser patrocinar você, ele pode protocolar um EB-1B
 
 ## Como planejar o I-140 e o I-485
 
-A data de protocolo do seu I-140 se torna a sua data de prioridade. O Boletim de Vistos (Visa Bulletin) indica se há número de visto disponível para a sua categoria e o seu país de nascimento. Se houver, e você estiver nos Estados Unidos em status O-1 legal, pode protocolar o Formulário I-485, o pedido de ajuste de status (adjustment of status), junto com o I-140 ou depois da aprovação, acompanhado do Formulário I-765 para o documento de autorização de trabalho (EAD) e do Formulário I-131 para a permissão de viagem (advance parole).
+A data de protocolo do seu I-140 se torna a sua data de prioridade; se o caso exige a certificação trabalhista PERM, vale a data em que o PERM foi protocolado. O Boletim de Vistos (Visa Bulletin) indica se há número de visto disponível para a sua categoria e o seu país de nascimento. Se houver, e você estiver nos Estados Unidos em status O-1 legal, pode protocolar o Formulário I-485, o pedido de ajuste de status (adjustment of status), junto com o I-140 ou depois da aprovação, acompanhado do exame médico no Formulário I-693, do Formulário I-765 para o documento de autorização de trabalho (EAD) e do Formulário I-131 para a permissão de viagem (advance parole).
 
-Dois cuidados. Primeiro, depois que o I-485 é protocolado, muitos titulares de O-1 preferem continuar trabalhando com base no O-1, e não no EAD, porque o O-1 continua valendo se o I-485 for negado. Segundo, as viagens: se você sair dos Estados Unidos com advance parole e sem um carimbo de visto O-1 válido, volta como pessoa em parole, e não em status O-1. Planeje as viagens internacionais em torno de um visto O-1 válido no passaporte, ou de uma decisão consciente de passar para o parole vinculado ao ajuste de status.
+Dois cuidados. Primeiro, depois que o I-485 é protocolado, muitos titulares de O-1 preferem continuar trabalhando com base no O-1, e não no EAD, porque o O-1 continua valendo se o I-485 for negado. Segundo, as viagens. O O-1 não está entre os status (H-1B, L, K-3, V) cujos titulares podem, sob certas condições, sair sem advance parole enquanto o I-485 está pendente; por isso, uma viagem sem ele em geral significa abandonar o pedido, mesmo com um visto O-1 válido no passaporte. Viaje somente com o advance parole aprovado e conte com voltar em parole, e não em status O-1. Se você já ficou mais de 180 dias sem status legal, consulte um advogado antes de sair: o advance parole [não protege você dos impedimentos de três e de dez anos](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+A aprovação do I-485 também é discricionária. Um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) trata o ajuste de status como um benefício extraordinário e espera que a maioria das pessoas em status temporário obtenha o visto de imigrante no exterior, com exceção para as categorias de dupla intenção. Ele não diz se o O-1 entra nessa exceção, então compare o processamento consular antes de protocolar. Em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente.
 
 Se o seu país de nascimento tem fila na sua categoria, o I-485 espera, e você continua prorrogando o O-1 nesse meio-tempo. Não há limite legal para o número de prorrogações do O-1, e esse é um dos motivos pelos quais o O-1 é uma sala de espera mais confortável que o H-1B, com o seu teto de seis anos.
 

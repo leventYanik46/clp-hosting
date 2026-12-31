@@ -12,6 +12,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-10-04T10:09:21.820-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asilo vs suspensão de remoção vs proteção da CAT"
   description: >-
@@ -35,11 +36,11 @@ A proteção da CAT, prevista nos regulamentos do 8 CFR 1208.16 a 1208.18, exige
 
 Um oficial de asilo do USCIS pode conceder asilo em um caso afirmativo, e um juiz de imigração pode concedê-lo no processo de remoção. A suspensão de remoção e a proteção da CAT funcionam de outro modo. Só um juiz de imigração pode concedê-las, porque ambas são formas de proteção contra uma ordem de remoção.
 
-Isso tem uma consequência prática para quem faz o pedido no USCIS. Se o oficial não conceder o asilo e você não tiver status legal, o caso é encaminhado ao tribunal de imigração, e o juiz analisa as três formas de proteção no mesmo I-589. Quem está impedido de pedir asilo, mas mesmo assim apresenta um [pedido de asilo afirmativo](/pt/practice-area/key-services/affirmative-asylum-applications), está, na prática, usando o protocolo no USCIS como porta de entrada para um pedido de suspensão de remoção ou de proteção da CAT perante um juiz. Essa pode ser a estratégia correta, mas deve ser uma decisão, e não um acidente.
+Isso tem uma consequência prática para quem faz o pedido no USCIS. Se o oficial não conceder o asilo e você não tiver status legal, o caso é encaminhado ao tribunal de imigração, e o juiz analisa as três formas de proteção no mesmo I-589. Desde 28 de julho de 2026, [uma norma atualmente contestada na Justiça](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permite que o USCIS encaminhe alguns casos, como os pedidos fora do prazo, sem entrevista. Quem está impedido de pedir asilo, mas mesmo assim apresenta um [pedido de asilo afirmativo](/pt/practice-area/key-services/affirmative-asylum-applications), está, na prática, usando o protocolo no USCIS como porta de entrada para um pedido de suspensão de remoção ou de proteção da CAT perante um juiz. Essa pode ser a estratégia correta, mas deve ser uma decisão, e não um acidente.
 
 ## O que você tem nas mãos no final
 
-A concessão do asilo dá a você o status de asilado: você pode trabalhar, pedir um número de Seguro Social (Social Security Number), fazer a petição para o cônjuge e os filhos solteiros menores de 21 anos pelo Formulário I-730 em até dois anos, viajar com um documento de viagem de refugiado e pedir o green card depois de um ano de presença física. O asilo também é discricionário: um juiz ou oficial pode negá-lo a alguém que se enquadra na definição, embora isso seja incomum quando não há fatores negativos graves.
+A concessão do asilo dá a você o status de asilado: você pode trabalhar, pedir um número de Seguro Social (Social Security Number), fazer a petição para o cônjuge e os filhos solteiros menores de 21 anos pelo Formulário I-730 em até dois anos, viajar com um documento de viagem de refugiado e se qualificar para o green card depois de um ano de presença física. O asilo também é discricionário: um juiz ou oficial pode negá-lo a alguém que se enquadra na definição. Em outubro de 2026, o Conselho de Apelações de Imigração (BIA) decidiu que os cidadãos de países da União Europeia são [presumidamente inelegíveis](https://www.justice.gov/eoir/media/1465531/dl) e que os juízes, em regra, devem negar o asilo a nacionais de democracias altamente desenvolvidas.
 
 A suspensão de remoção é obrigatória se você cumprir o padrão, mas vem acompanhada de uma ordem de remoção. O juiz ordena sua remoção e, em seguida, suspende a remoção para o país específico onde você corre risco de perseguição. O governo ainda pode removê-lo para um terceiro país que aceite recebê-lo. Você recebe uma autorização de trabalho que precisa ser renovada, não pode fazer petição para familiares, não pode obter documento de viagem de refugiado, e sair dos Estados Unidos executa a ordem de remoção. A suspensão de remoção nunca se converte, por si só, em green card.
 
@@ -49,13 +50,13 @@ A CAT tem duas formas. A suspensão de remoção pela CAT funciona como a suspen
 
 É nos impedimentos que as três proteções mais se distanciam, e são eles que explicam por que um pedido de suspensão de remoção ou de proteção da CAT pode ter sucesso depois que o asilo foi descartado.
 
-- O prazo de um ano para apresentar o pedido vale só para o asilo. Se você apresentou o pedido fora do prazo e nenhuma exceção se aplica, a suspensão de remoção e a CAT continuam plenamente disponíveis. Nosso artigo sobre [o que fazer quando o prazo de um ano do asilo foi perdido](/pt/prazo-de-um-ano-para-pedir-asilo-excecoes) explica as exceções.
+- O prazo de um ano para apresentar o pedido vale só para o asilo. Se você apresentou o pedido fora do prazo e nenhuma exceção se aplica, a suspensão de remoção e a CAT continuam disponíveis. Nosso artigo sobre [o que fazer quando o prazo de um ano do asilo foi perdido](/pt/prazo-de-um-ano-para-pedir-asilo-excecoes) explica as exceções.
 - O reassentamento definitivo (firm resettlement) em um terceiro país impede o asilo, mas não a suspensão de remoção nem a CAT.
 - Uma condenação por crime particularmente grave impede tanto o asilo quanto a suspensão de remoção, mas o limite é diferente. Qualquer crime agravado (aggravated felony) é crime particularmente grave para fins de asilo; para a suspensão de remoção, o crime agravado só é automaticamente crime particularmente grave se a pena total tiver sido de pelo menos cinco anos, e infrações menores são analisadas caso a caso.
 - O impedimento aplicável a quem perseguiu outras pessoas (persecutor bar), o impedimento por crime grave não político e os impedimentos de segurança e terrorismo valem igualmente para o asilo e para a suspensão de remoção.
-- O adiamento da remoção pela CAT não tem nenhum impedimento, porque a proibição da Convenção de devolver uma pessoa à tortura é absoluta.
+- Nenhum desses impedimentos se aplica ao adiamento da remoção pela CAT, porque a proibição da Convenção de devolver uma pessoa à tortura é absoluta.
 
-Uma negativa anterior de asilo, um acordo de terceiro país seguro e a discricionariedade também se aplicam somente ao asilo.
+Uma negativa anterior de asilo e a discricionariedade também se aplicam somente ao asilo. O acordo de terceiro país seguro é diferente: se algum se aplicar a você, ele [pode bloquear os três pedidos](https://www.justice.gov/eoir/media/1416811/dl?inline) nos Estados Unidos, a menos que você demonstre que é mais provável do que improvável que sofreria perseguição ou tortura nesse terceiro país.
 
 ## Como organizamos os três pedidos na prática
 

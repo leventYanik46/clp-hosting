@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-on-pole.jpg
 publishDate: 2026-09-25T14:10:26.221-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Refugee Travel Document Rules for Asylees and Refugees"
   description: >-
@@ -40,7 +41,7 @@ Going back is the most damaging trip an asylee can take, and the advice is not t
 
 ## Travel with a pending green card through asylum
 
-Asylees and refugees with a pending Form I-485 occupy a privileged position: the regulations exempt them from the rule that a departure abandons an adjustment application, as long as they have a valid refugee travel document to return on. You do not need advance parole in addition to the document, though some applicants obtain both. The practical risk is the one already described: the trip must not involve the home country or its passport, and it should be short enough that the biometrics or interview notice does not arrive while you are away. For a form-by-form overview of which pending applications allow travel, see our post on [traveling while an immigration application is pending](/travel-while-immigration-application-pending).
+Asylees and refugees with a pending Form I-485 occupy a privileged position: the regulations exempt them from the rule that a departure abandons an adjustment application, as long as they have a valid refugee travel document to return on. You do not need advance parole in addition to the document, though some applicants obtain both. Neither document lifts the unlawful presence bars: if you spent more than 180 days in the United States without lawful status before you applied for asylum, leaving [can trigger the three- or ten-year bar even with the document in hand](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5). An asylee can ask USCIS to waive that bar on Form I-602, but get advice before the trip. The other risk is the one already described: the trip must not involve the home country or its passport, and it should be short enough that the biometrics or interview notice does not arrive while you are away. For a form-by-form overview of which pending applications allow travel, see our post on [traveling while an immigration application is pending](/travel-while-immigration-application-pending).
 
 ## A practical checklist
 

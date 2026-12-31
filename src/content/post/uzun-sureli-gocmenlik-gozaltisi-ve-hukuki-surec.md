@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-11T09:02:23.116-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Uzun Süreli Göçmenlik Gözaltısı ve Hukuki Süreç Hakkı"
   description: >-
@@ -44,6 +45,8 @@ Bazı dairelerdeki mahkemeler ayrıca gözaltındaki kişinin sabıka geçmişin
 ## Analiz kimlere uygulanır
 
 Uzun süreli gözaltı iddiaları her gözaltı hükmü kapsamında ortaya çıkar. 236(c) kapsamında zorunlu gözaltında tutulanlar için iddia, *Demore* kararındaki kısa gözaltı varsayımının onların dosyasında geçerliliğini yitirdiğidir. 235(b) kapsamındaki sınıra gelen yabancılar (arriving aliens) ve diğerleri için iddia, gözaltı yeterince uzun sürdüğünde ICE'ın şartlı salıverme (parole) incelemesinin tarafsız bir karar merciinin yerini tutamayacağıdır. Uzun zaman önce kefalet duruşması yapılmış 236(a) kapsamındaki kişiler için iddia, ispat yükünü kendilerinin taşıdığı bir duruşmanın uzun süreli gözaltıdan sonra yeterli olmadığı ve ispat yükünün devlette olduğu yeni bir duruşmanın gerektiği olabilir. Kesinleşmiş kararı olan kişiler için ise *Zadvydas*, [kesinleşmiş sınır dışı kararından sonra ICE'ın sizi ne kadar tutabileceğini](/tr/kesin-sinir-disi-kararindan-sonra-ice-gozaltisi) anlattığımız yazıda açıkladığımız ayrı bir çerçeve sunar.
+
+Ülkeye denetimsiz giriş yapmış ve ABD'de yaşarken gözaltına alınmış kişilerin çoğu zaman bu argümanı beklemesi gerekmez. New York, Virginia ve Maryland dahil çoğu eyalette federal istinaf mahkemeleri bu kişilere en baştan kefalet duruşması hakkı tanımaktadır. İstisnalar Teksas, Louisiana ve Mississippi (Beşinci Daire) ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'dır (Sekizinci Daire); Beşinci Daire 2026'da tam kurul hâlinde (en banc) bu grubun hukuki süreç iddiasını da reddetmiştir. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Altı ay sınırını beklemek yerine hemen bir avukatı arayın.
 
 ## Çare nasıl görünür
 

@@ -51,7 +51,7 @@ post:
 
     <h2>Guía de las etapas</h2>
     <h3>Mantener el estatus mientras está en Estados Unidos</h3>
-    <p>Su estadía autorizada la fija la fecha "admitido hasta" del Formulario I-94, no su visa. Presente cualquier extensión o cambio de estatus antes de esa fecha; una solicitud presentada a tiempo lo mantiene en un período de estadía autorizada mientras USCIS decide. Los trabajadores con estatus H-1B, L-1, O-1, E y TN pueden seguir trabajando para el mismo empleador hasta 240 días después del vencimiento del I-94 mientras haya una extensión oportuna pendiente, y pueden permanecer hasta 60 días después de terminar un empleo. Los estudiantes F-1 tienen un período de gracia de 60 días tras su programa u OPT; los estudiantes J-1 y M-1 tienen 30 días.</p>
+    <p>Su estadía autorizada la fija la fecha "admitido hasta" del Formulario I-94, no su visa. Presente cualquier extensión o cambio de estatus antes de esa fecha; una solicitud presentada a tiempo lo mantiene en un período de estadía autorizada mientras USCIS decide. Los trabajadores con estatus H-1B, L-1, O-1, E y TN pueden seguir trabajando para el mismo empleador hasta 240 días después del vencimiento del I-94 mientras haya una extensión oportuna pendiente, y por lo general pueden permanecer hasta 60 días después de terminar un empleo, o hasta la fecha del I-94 si esta llega antes. Los estudiantes F-1 tienen un período de gracia de 60 días tras su programa u OPT; los estudiantes J-1 y M-1 tienen 30 días.</p>
     <h3>Proteger la green card mientras está en el extranjero</h3>
     <p>La green card deja de ser un documento de entrada válido después de una ausencia de un año o más, y una ausencia de más de 180 días permite que la Oficina de Aduanas y Protección Fronteriza (CBP) cuestione si usted abandonó su residencia. Para un viaje de un año o más, obtenga un permiso de reingreso antes de salir; debe presentarlo y completar los datos biométricos en Estados Unidos. El permiso protege contra el abandono, pero no la residencia continua para la naturalización; los residentes enviados al extranjero por el gobierno de EE. UU. o por empleadores estadounidenses que califiquen pueden presentar el Formulario N-470 antes de partir para preservarla.</p>
     <h3>Hacerse ciudadano</h3>
@@ -61,8 +61,8 @@ post:
 
     <h2>Errores comunes</h2>
     <ul>
-      <li><strong>Quedarse después de una negación.</strong> Si una extensión o un cambio se niega después de vencido el I-94, la presencia ilegal comienza en la fecha de la negación; más de 180 días activan un castigo de tres años al salir, y un año, uno de diez años.</li>
-      <li><strong>Viajar sin advance parole.</strong> Salir con un I-485 pendiente y sin advance parole equivale a abandonar la solicitud, salvo que usted tenga un estatus H o L válido.</li>
+      <li><strong>Quedarse después de una negación.</strong> Si una extensión o un cambio se niega después de vencido el I-94, la presencia ilegal por lo general comienza el día después de la negación; más de 180 días activan un castigo de tres años al salir, y un año, uno de diez años.</li>
+      <li><strong>Viajar sin advance parole.</strong> Salir con un I-485 pendiente y sin un advance parole aprobado por lo general equivale a abandonar la solicitud; hay excepciones para los titulares de H-1B, L, K-3 y V que regresan con una visa válida. El advance parole no borra una estadía excedida: desde el 14 de agosto de 2026, salir después de más de 180 días de presencia ilegal activa el castigo de tres o de diez años <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">incluso con el documento aprobado</a>.</li>
       <li><strong>Ausencias largas antes de la naturalización.</strong> Se presume que un viaje de más de seis meses interrumpe la residencia continua; uno de un año o más la interrumpe y reinicia el conteo.</li>
       <li><strong>Estudiar con una visa B-2.</strong> Un visitante no puede inscribirse en un programa de estudios hasta que se apruebe el cambio a F-1.</li>
     </ul>
@@ -109,10 +109,13 @@ faq:
   - question: ¿Puedo viajar mientras mi solicitud de green card está pendiente?
     answer: >-
       Solo con un documento de advance parole aprobado o, en casos limitados,
-      con un estatus H o L válido. Salir mientras el Formulario I-485 está
-      pendiente sin advance parole abandona la solicitud, y salir mientras el
-      propio I-131 está pendiente abandona esa petición. Aun con advance parole,
-      cualquier persona con presencia ilegal previa, una orden de deportación o
+      con un estatus H, L, K-3 o V válido. Salir mientras el Formulario I-485
+      está pendiente sin un documento aprobado por lo general equivale a
+      abandonar la solicitud; no basta con tener el I-131 en trámite. El advance
+      parole no lo protege de los castigos por presencia ilegal: desde el 14 de
+      agosto de 2026, salir después de más de 180 días de presencia ilegal
+      activa un castigo de tres o de diez años, incluso con el documento.
+      Cualquier persona con un período así, una orden de deportación o
       antecedentes penales debe hacer revisar el viaje antes de reservarlo.
   - question: ¿Qué es el requisito de residencia de dos años en el país de origen de la J-1?
     answer: >-
@@ -134,8 +137,10 @@ faq:
       aplazar la fecha de inicio si es necesario.
   - question: ¿Qué pasa si mi extensión se niega después de vencido mi I-94?
     answer: >-
-      Queda fuera de estatus en la fecha de la negación y la presencia ilegal
-      comienza a acumularse desde ese día. Más de 180 días de presencia ilegal
+      Queda fuera de estatus, y la presencia ilegal por lo general comienza a
+      acumularse el día después de la negación. Si USCIS negó la solicitud por
+      frívola, por tardía o porque usted trabajó sin autorización, los días se
+      cuentan desde la fecha del I-94. Más de 180 días de presencia ilegal
       activan un castigo de tres años al salir, y un año o más activa uno de
       diez años. USCIS también puede emitir un Aviso de Comparecencia (Notice to
       Appear). Las opciones incluyen una moción para reabrir o reconsiderar, una

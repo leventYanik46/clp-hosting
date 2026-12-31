@@ -55,18 +55,18 @@ post:
     <p>Green card sahibinin eşi F2A tercih kategorisine girer. I-130'un sunulduğu tarih öncelik tarihi (priority date) olur ve eş, I-485'i ancak bu tarih Vize Bülteni'ne (Visa Bulletin) göre güncel hale geldiğinde sunabilir veya konsolosluk işlemlerini tamamlayabilir. Amerika Birleşik Devletleri içinden statü düzeltme yapan eşin genellikle yasal statüsünü de korumuş olması gerekir.</p>
 
     <h2>Statü düzeltme mi, konsolosluk işlemleri mi?</h2>
-    <p><strong>Statü düzeltme (adjustment of status).</strong> Denetimden geçerek kabul edilmiş bir ABD vatandaşının eşi, izin verilen kalış süresi dolmuş olsa bile Form I-485'i Amerika Birleşik Devletleri içinden sunabilir. Vize süresini aşmak veya izinsiz çalışmak, yakın akraba için statü düzeltmeye engel değildir. I-485'i, çalışma izni için Form I-765 ve önceden seyahat izni (advance parole) için Form I-131 ile birlikte, I-130 ile eş zamanlı olarak sunarız.</p>
-    <p><strong>Konsolosluk işlemleri.</strong> Eş yurt dışındaysa veya statü düzeltme yapamıyorsa, ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS) I-130'u onaylar ve Ulusal Vize Merkezi'ne (NVC) gönderir; NVC, DS-260'ı, nüfus belgelerini ve mali destek taahhüdünü toplar ve ABD büyükelçiliği veya konsolosluğunda mülakat planlar. Eş, CR-1 veya IR-1 göçmen vizesiyle giriş yapar.</p>
+    <p><strong>Statü düzeltme (adjustment of status).</strong> Bir ABD vatandaşının denetimden geçerek ülkeye kabul edilmiş eşi, izin verilen kalış süresi dolmuş olsa bile Form I-485'i Amerika Birleşik Devletleri içinden sunabilir. Vize süresini aşmak veya izinsiz çalışmak, yakın akraba için statü düzeltmeye engel değildir; ancak ikisi de aleyhe değerlendirilebilir, çünkü onay takdire bağlıdır: <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">ABD Vatandaşlık ve Göçmenlik Hizmetleri'nin (USCIS) Mayıs 2026 tarihli genelgesi</a> statü düzeltmeyi olağanüstü bir imkân olarak niteler (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor). I-485'i, çalışma izni için Form I-765 ve önceden seyahat izni (advance parole) için Form I-131 ile birlikte, I-130 ile eş zamanlı olarak sunarız.</p>
+    <p><strong>Konsolosluk işlemleri.</strong> Eş yurt dışındaysa veya statü düzeltme yapamıyorsa, USCIS I-130'u onaylar ve Ulusal Vize Merkezi'ne (NVC) gönderir; NVC, DS-260'ı, nüfus belgelerini ve mali destek taahhüdünü toplar ve ABD büyükelçiliği veya konsolosluğunda mülakat planlar. Eş, CR-1 veya IR-1 göçmen vizesiyle giriş yapar. <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">10998 sayılı Başkanlık Bildirisi (Proclamation)</a>, listelediği ülkelerin vatandaşları için göçmen vizelerinin çoğunu askıya alır ve ABD vatandaşlarının eşleri için genel bir istisna tanımaz; ayrıca Ağustos 2026'dan bu yana birçok göçmen vizesi mülakatı gecikmektedir.</p>
     <p><strong>Denetimsiz giriş.</strong> Sınırı denetimden geçmeden geçen bir eş, vatandaşla evli olsa bile, 245(i) maddesi kapsamında daha eski bir dilekçe onu korumadıkça genellikle statü düzeltme yapamaz. Bunun yerine I-130 onayını alır, eş henüz Amerika Birleşik Devletleri'ndeyken yasa dışı bulunma için Form I-601A ön feragat (provisional waiver) başvurusunu sunar ve feragat onaylandıktan sonra dosyayı bir konsoloslukta tamamlarız.</p>
 
     <h2>Form I-864 mali destek taahhüdü</h2>
-    <p>Dilekçe sahibi eş Form I-864'ü imzalamalı ve göçmen adayını da içeren bir hane için hane gelirinin Federal Yoksulluk Sınırı (Federal Poverty Guidelines) eşiğinin üzerinde olduğunu göstermelidir. Gelir yetersiz kaldığında varlıklar, Form I-864A ile bir hane üyesinin geliri veya ayrı bir I-864 sunan ortak bir sponsor (joint sponsor) açığı kapatabilir. Taahhüt icra edilebilir bir sözleşmedir; bu nedenle kimse imzalamadan önce yükümlülükleri açıklarız.</p>
+    <p>Dilekçe sahibi eş Form I-864'ü imzalamalı ve göçmen adayını da içeren bir hane için hane gelirinin Federal Yoksulluk Sınırı (Federal Poverty Guidelines) eşiğinin üzerinde olduğunu göstermelidir. Gelir yetersiz kaldığında varlıklar, Form I-864A ile bir hane üyesinin geliri veya ayrı bir I-864 sunan ortak bir sponsor (joint sponsor) açığı kapatabilir. Taahhüt icra edilebilir bir sözleşmedir; bu nedenle kimse imzalamadan önce yükümlülükleri açıklarız. Gelir şartını karşılamak, kamu yükü (public charge) sorusunu tek başına çözmez; 18 Eylül 2026'dan bu yana sunulan Form I-485 başvurularına <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">yeni bir düzenleme</a> uygulanır.</p>
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
       <li><strong>Uygunluk incelemesi.</strong> Dilekçe sahibinin statüsünü, evliliği, eşin giriş geçmişini ve olası kabul edilemezlik sorunlarını teyit ederiz.</li>
-      <li><strong>Başvuru.</strong> Amerika Birleşik Devletleri'ndeki vatandaş eşleri I-130, I-130A, I-485, I-765 ve I-131'i birlikte sunar. F2A eşleri önce I-130'u sunar ve öncelik tarihinin güncel hale gelmesini bekler. Konsolosluk dosyaları yalnızca I-130 ile başlar.</li>
-      <li><strong>Biyometri ve sağlık muayenesi.</strong> USCIS parmak izi randevusu verir ve yetkili bir hekim (civil surgeon) Form I-693'ü doldurur.</li>
+      <li><strong>Başvuru.</strong> Amerika Birleşik Devletleri'ndeki vatandaş eşleri I-130, I-130A, I-485, I-765 ve I-131'i birlikte sunar. Yetkili bir hekimin (civil surgeon) doldurduğu Form I-693 sağlık muayenesi de I-485 ile birlikte verilmelidir; aksi halde USCIS başvuruyu işleme almadan iade edebilir. F2A eşleri önce I-130'u sunar ve öncelik tarihinin güncel hale gelmesini bekler. Konsolosluk dosyaları yalnızca I-130 ile başlar.</li>
+      <li><strong>Biyometri.</strong> USCIS başvurudan sonra parmak izi randevusu verir.</li>
       <li><strong>Mülakat ve karar.</strong> Her iki eşi hazırlar ve USCIS mülakatlarına sizinle birlikte katılırız.</li>
       <li><strong>Onaydan sonra.</strong> Şartlı oturum sahipleri için I-751 başvuru dönemini takvime alırız.</li>
     </ol>
@@ -91,8 +91,8 @@ post:
     <h2>Kaçınmanıza yardımcı olduğumuz yaygın sorunlar</h2>
     <ul>
       <li><strong>Turist girişinden kısa süre sonra evlenmek.</strong> B-2 vizesiyle veya Vize Muafiyeti Programı kapsamında giriş yapıp ilk haftalar içinde evlenen veya başvuru yapan kişinin, giriş sırasındaki niyetini yanlış beyan ettiğinden şüphelenilebilir. Dışişleri Bakanlığı konsolosluk dosyalarında 90 gün kuralını uygular.</li>
-      <li><strong>Önceki bir sahtecilik tespiti.</strong> INA 204(c) uyarınca, lehdarın göçmenlik hukukunu dolanmak için herhangi bir zamanda evlilik yaptığı veya buna teşebbüs ettiği yönündeki bir tespit, o kişi için sonraki tüm aile dilekçelerinin onaylanmasını kalıcı olarak engeller.</li>
-      <li>I-485 beklemedeyken <strong>önceden seyahat izni olmadan seyahat</strong>; bu durumda başvurudan vazgeçilmiş sayılır.</li>
+      <li><strong>Önceki bir sahtecilik tespiti.</strong> INA 204(c) uyarınca, lehdarın göçmenlik hukukunu dolanmak için herhangi bir zamanda evlilik yaptığı veya buna teşebbüs ettiği yönündeki bir tespit, o kişi için, işe dayalı olanlar dahil, sonraki tüm göçmen dilekçelerinin onaylanmasını kalıcı olarak engeller.</li>
+      <li><strong>I-485 beklemedeyken seyahat.</strong> Onaylanmış önceden seyahat izni olmadan ülkeden ayrılmak genellikle başvurudan vazgeçilmesi anlamına gelir; H-1B, L, K-3 ve V sahipleri ile aileleri için istisnalar vardır. Ayrıca 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ayrılmak, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">önceden seyahat izniyle bile</a> üç veya on yıllık giriş yasağını tetikler.</li>
       <li><strong>Sınır dışı etme süreci sırasında evlilik.</strong> Hazır Bulunma Bildirimi'nden (Notice to Appear) sonra evlenen bir çift, evliliğin gerçek olduğunu göçmenlik hakimi önünde açık ve ikna edici delillerle ispatlamalıdır. Bu dosyaları <a href="/tr/practice-area/key-services/removal-defense">sınır dışı etme savunması</a> ekibimiz yürütür.</li>
       <li><strong>Yurt dışından yanlış yolu seçmek.</strong> Henüz evli değilseniz <a href="/tr/practice-area/key-services/k-1-fiance-visa">K-1 nişanlı vizesini</a>, yurt dışında evlenip CR-1 veya IR-1 göçmen vizesine başvurmakla karşılaştırın.</li>
     </ul>
@@ -113,12 +113,13 @@ faq:
   - question: Eşim vize süresini aştıktan sonra green card alabilir mi?
     answer: >-
       Evet; eşiniz bir ABD vatandaşıyla evliyse ve örneğin turist veya öğrenci
-      vizesiyle gelişte denetimden geçerek kabul edildiyse. Vize süresini aşmak
-      veya izinsiz çalışmak, yakın akraba için statü düzeltmeye engel değildir.
-      Daimi oturum sahibinin eşi ise farklı değerlendirilir ve Amerika Birleşik
-      Devletleri içinden statü düzeltme yapabilmek için genellikle yasal
-      statüsünü korumuş olması gerekir. Başvurudan önce tüm giriş kaydını
-      inceleriz.
+      vizesiyle gelişte denetimden geçerek kabul edildiyse bu mümkündür. Vize
+      süresini aşmak veya izinsiz çalışmak, yakın akraba için statü düzeltmeye
+      engel değildir; ancak onay takdire bağlıdır ve ikisi de aleyhe
+      değerlendirilebilir. Daimi oturum sahibinin eşi ise farklı değerlendirilir
+      ve Amerika Birleşik Devletleri içinden statü düzeltme yapabilmek için
+      genellikle yasal statüsünü korumuş olması gerekir. Başvurudan önce tüm
+      giriş kaydını inceleriz.
   - question: CR-1 ile IR-1 vizesi arasındaki fark nedir?
     answer: >-
       Her ikisi de ABD konsolosluğunda verilen eş göçmen vizeleridir. CR-1,
@@ -136,12 +137,15 @@ faq:
       sürelerini yayımlar; dosyanızı bu sürelere göre takip ederiz.
   - question: I-485 beklemedeyken eşim çalışabilir ve seyahat edebilir mi?
     answer: >-
-      Evet. I-485 ile birlikte çalışma izni belgesi için Form I-765'i ve
-      önceden seyahat izni için Form I-131'i sunarız. Eşiniz çalışma izni
-      verildikten sonra çalışabilir ve önceden seyahat izni onaylandıktan sonra
-      yurt dışına seyahat edebilir. I-485 beklemedeyken önceden seyahat izni
-      olmadan Amerika Birleşik Devletleri'nden ayrılmak başvurudan vazgeçilmesi
-      anlamına gelir; bu nedenle belge gelmeden hiçbir seyahat planlanmamalıdır.
+      Eşiniz çalışma izni verildikten sonra çalışabilir; seyahat ise eşinizin
+      geçmişine bağlıdır. Çalışma izni için Form I-765'i ve önceden seyahat izni
+      için Form I-131'i I-485 ile birlikte sunarız. Onaylanmış önceden seyahat
+      izni olmadan ayrılmak genellikle başvurudan vazgeçilmesi anlamına gelir;
+      bu nedenle belge gelmeden hiçbir seyahat planlanmamalıdır. H-1B, L, K-3 ve
+      V sahipleri için istisnalar vardır. Eşiniz 180 günden fazla yasa dışı
+      bulunduysa, ayrılmak önceden seyahat izniyle bile üç veya on yıllık
+      giriş yasağını tetikler; bu nedenle her seyahatten önce bir avukatla
+      görüşün.
   - question: Form I-751'i sunmadan önce boşanırsak ne olur?
     answer: >-
       Evliliği sona ermiş bir şartlı oturum sahibi Form I-751'i yine tek başına

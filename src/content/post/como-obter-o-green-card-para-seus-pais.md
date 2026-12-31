@@ -12,16 +12,17 @@ image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
 imageHeight: 3333
 publishDate: 2025-12-23T00:17:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/pt/como-obter-o-green-card-para-seus-pais
   description: >-
-    Saiba como um cidadão americano pode solicitar Green Card para os pais e
-    quais requisitos precisam ser cumpridos.
-  title: "Green Card para pais: requisitos principais"
+    Saiba como um cidadão americano pode solicitar Green Card para os pais,
+    quais requisitos precisam ser cumpridos e como funciona o processo.
+  title: "Como pedir Green Card para seus pais"
 seo:
   description: >-
-    Saiba como um cidadão americano pode solicitar Green Card para os pais e
-    quais requisitos precisam ser cumpridos.
+    Saiba como um cidadão americano pode solicitar Green Card para os pais,
+    quais requisitos precisam ser cumpridos e como funciona o processo.
   canonicalOverride: https://capitollawpartners.com/pt/como-obter-o-green-card-para-seus-pais
   title: "Como pedir Green Card para seus pais"
 ---
@@ -43,7 +44,7 @@ Se os pais vivem no exterior, o processo começa com a petição junto ao **USCI
 
 ## Quando os pais já estão nos EUA
 
-Em alguns casos, se os pais entraram **legalmente** nos Estados Unidos, a petição e o ajuste de status podem ser apresentados dentro do país.
+Em alguns casos, se os pais entraram **legalmente** nos Estados Unidos, a petição e o ajuste de status podem ser apresentados dentro do país. A aprovação, porém, é discricionária: um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) orienta os oficiais a pesar, entre outros pontos, o fato de a pessoa não ter saído no prazo (em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente).
 
 ## Nem sempre é a melhor estratégia
 
@@ -51,7 +52,7 @@ Alguns pais não pretendem morar permanentemente nos EUA e preferem apenas visit
 
 ## Restrições durante o processo
 
-Quando o caso é conduzido dentro dos EUA, normalmente há limitações de viagem até a emissão da autorização apropriada. Esse detalhe precisa ser explicado desde o início.
+Quando o caso é conduzido dentro dos EUA, normalmente há limitações de viagem até a emissão do advance parole (permissão de viagem). Essa autorização protege o pedido, mas não quem já ficou mais de 180 dias sem status legal: desde 14 de agosto de 2026, sair do país [pode disparar um impedimento de três ou dez anos mesmo com ela](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Fale com um advogado antes de comprar qualquer passagem.
 
 Na **[Capitol Law Partners](/pt)** avaliamos pedidos para pais de forma estratégica, considerando o aspecto jurídico e o impacto prático de longo prazo para a família.
 

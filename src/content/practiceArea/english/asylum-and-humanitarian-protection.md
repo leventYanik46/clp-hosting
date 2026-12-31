@@ -41,8 +41,8 @@ post:
 
     <h2>Our services in this area</h2>
     <ul>
-      <li><strong><a href="/practice-area/key-services/affirmative-asylum-applications">Affirmative asylum applications</a>.</strong> For people in the United States, not in removal proceedings, who fear persecution on account of race, religion, nationality, political opinion or membership in a particular social group. We prepare Form I-589 and the evidence, attend the USCIS interview, and stay on if the case is referred to court.</li>
-      <li><strong><a href="/practice-area/key-services/green-card-through-asylum">Green card through asylum</a>.</strong> One year after a grant of asylum, you and your derivative family members can apply for permanent residence on Form I-485. We prepare the application, resolve inadmissibility issues early, and press USCIS when the case stalls.</li>
+      <li><strong><a href="/practice-area/key-services/affirmative-asylum-applications">Affirmative asylum applications</a>.</strong> For people in the United States, not in removal proceedings, who fear persecution on account of race, religion, nationality, political opinion or membership in a particular social group. We prepare Form I-589 and the evidence, attend the USCIS interview if one is scheduled, and stay on if the case is referred to court.</li>
+      <li><strong><a href="/practice-area/key-services/green-card-through-asylum">Green card through asylum</a>.</strong> After a grant of asylum, you and your derivative family members can apply for permanent residence on Form I-485. Each of you needs one year of physical presence in the United States, measured when USCIS decides the case. We prepare the application, resolve inadmissibility issues early, and press USCIS when the case stalls.</li>
       <li><strong><a href="/practice-area/key-services/special-immigrant-juvenile-status">Special Immigrant Juvenile Status</a>.</strong> For children and young adults under 21 who cannot safely reunite with a parent because of abuse, neglect or abandonment. We handle the state court findings, the Form I-360 petition, protection while the young person waits for a visa number, and the green card.</li>
       <li><strong><a href="/practice-area/key-services/u-visa-vawa-humanitarian-protection">U visa, T visa and VAWA</a>.</strong> For survivors of crime, trafficking and domestic abuse who need status that does not depend on the person who harmed them. We prepare U visa petitions and the law enforcement certification, T visa applications, VAWA self-petitions for abused spouses and children of U.S. citizens and residents and abused parents of U.S. citizens, and VAWA cancellation of removal in court.</li>
       <li><strong><a href="/practice-area/key-services/immigration-detention-and-bond">Immigration detention and bond</a>.</strong> When ICE arrests someone, we locate the person, request a bond hearing, argue for release before the immigration judge, appeal bond denials to the Board of Immigration Appeals, and keep the underlying case moving.</li>
@@ -52,17 +52,17 @@ post:
 
     <h2>Which route fits your situation</h2>
     <ul>
-      <li><strong>You fear returning to your country.</strong> Asylum is the primary route, with a path to a green card and status for your spouse and children. If asylum is barred, most often by the one-year deadline, withholding of removal and Convention Against Torture protection remain available; both require a higher showing of likely harm and are decided only by an immigration judge.</li>
+      <li><strong>You fear returning to your country.</strong> Asylum is the primary route, with a path to a green card and status for your spouse and children. It is also discretionary, and <a href="https://www.justice.gov/eoir/media/1465531/dl">an October 2026 Board of Immigration Appeals decision</a> treats citizens of European Union countries as presumptively ineligible and tells judges to generally deny claims from other highly developed democracies, such as Canada and the United Kingdom. If asylum is barred, most often by the one-year deadline, withholding of removal and Convention Against Torture protection may remain available; both require a higher showing of likely harm and are decided only by an immigration judge.</li>
       <li><strong>You were the victim of a crime, or were abused by a U.S. citizen or permanent resident spouse or parent.</strong> The U visa covers victims of qualifying crimes who have been helpful to law enforcement, the T visa covers trafficking survivors, and the VAWA self-petition lets the abused family member apply alone, without the abuser's knowledge.</li>
       <li><strong>A child under 21 has been abused, neglected or abandoned by a parent.</strong> Special Immigrant Juvenile Status is built for this, and because the state court must act while it still has jurisdiction over the young person, the case should begin early.</li>
-      <li><strong>You already have asylum.</strong> After one year, the next step is the green card through asylum, including for a spouse and children with derivative asylum.</li>
+      <li><strong>You already have asylum.</strong> The next step is the green card through asylum, which requires one year of physical presence after the grant, including for a spouse and children with derivative asylum.</li>
       <li><strong>You or a family member are detained.</strong> Start with a bond hearing request. If the judge denies bond, lacks authority to hear it, or detention drags on, a habeas corpus petition in federal court follows.</li>
       <li><strong>You have a Notice to Appear or a hearing date.</strong> Removal defense is the framework within which the relief above is presented; U visa and VAWA petitions still go to USCIS while the court case continues.</li>
     </ul>
     <p>These routes often overlap, and the order in which they are pursued matters, so we map every option before filing anything.</p>
 
     <h2>The one-year asylum deadline</h2>
-    <p>Form I-589 must generally be filed within one year of your last arrival in the United States. Exceptions exist for changed circumstances, such as a new threat, and for extraordinary circumstances, such as serious illness or a period of lawful status, but each must be proven and the application filed within a reasonable time afterward. If you are near or past the one-year mark, contact us immediately.</p>
+    <p>Form I-589 must generally be filed within one year of your last arrival in the United States. Exceptions exist for changed circumstances, such as a new threat, and for extraordinary circumstances, such as serious illness or a period of lawful status, but each must be proven and the application filed within a reasonable time afterward. Send that proof with the form: since July 28, 2026, <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm">a rule now challenged in court</a> lets USCIS refer a late case to immigration court without an interview. Form I-589 also carries <a href="https://www.uscis.gov/g-1055">government fees</a> that cannot be waived. If you are near or past the one-year mark, contact us immediately.</p>
 
     <h2>How we triage your case at the first consultation</h2>
     <p>The first meeting is a structured review of your entry dates and status, any notice or hearing date, whether anyone is detained, the harm you suffered or fear, your family ties, any arrests or convictions, and any prior application. From that we identify the controlling deadlines, the routes realistically open and the evidence each needs. Bring whatever you have: passports and entry records, letters from USCIS, ICE or the immigration court, police reports, medical and counseling records, protective orders, court papers concerning a child, and proof of family relationships. Missing documents are no reason to stay away; many claims rest on your own account, which we help you prepare.</p>
@@ -86,21 +86,23 @@ faq:
   - question: What is the difference between asylum, withholding of removal and protection under the Convention Against Torture?
     answer: >-
       Asylum requires a well-founded fear of persecution on a protected ground
-      and leads to a green card, derivative status for your spouse and children,
-      and travel documents. Withholding of removal and Convention Against Torture
-      protection require you to show that harm is more likely than not, are
-      decided only by an immigration judge, and prevent removal to the country
-      of harm without offering a path to permanent residence or status for
-      family members.
+      and can lead to a green card, derivative status for your spouse and
+      children, and travel documents. Withholding of removal and Convention
+      Against Torture protection require you to show that harm is more likely
+      than not, are decided only by an immigration judge, and prevent removal to
+      the country of harm without offering a path to permanent residence or
+      status for family members.
   - question: I have been in the United States for more than a year. Can I still apply for asylum?
     answer: >-
       Possibly. The one-year deadline has exceptions for changed circumstances,
       such as a new threat or a change in your country's government, and for
       extraordinary circumstances, such as serious illness or a period of lawful
       status, provided you file within a reasonable time after the circumstance
-      arises. If no exception applies, withholding of removal and Convention
-      Against Torture protection remain available in removal proceedings. We
-      assess the deadline question at the first consultation.
+      arises. Send the proof of the exception with the form, because USCIS may
+      now refer a late case to immigration court without an interview. If no
+      exception applies, withholding of removal and Convention Against Torture
+      protection may remain available in removal proceedings. We assess the
+      deadline question at the first consultation.
   - question: I am already in removal proceedings. Can I still apply for asylum, a U visa or VAWA?
     answer: >-
       Yes. Asylum, withholding of removal and Convention Against Torture
@@ -128,11 +130,12 @@ faq:
       findings while it still has jurisdiction over the young person.
   - question: How soon after winning asylum can I apply for a green card, and does my family apply too?
     answer: >-
-      You may file Form I-485 after one year of physical presence in the United
-      States as an asylee. A spouse and unmarried children who received
-      derivative asylum file their own applications once they meet the same
-      one-year requirement. There is no deadline to apply, but delay carries
-      risks, so we recommend filing as soon as you are eligible. If an
+      You need one year of physical presence in the United States after the
+      grant. USCIS measures it when it decides the case, so you may file Form
+      I-485 earlier, although USCIS says a case may move faster if you wait
+      until the year is complete. A spouse and unmarried children who received
+      derivative asylum file their own applications and need a year of their
+      own. There is no deadline to apply, but delay carries risks. If an
       inadmissibility issue exists, a waiver may be available.
   - question: ICE has detained my family member. What should we do first?
     answer: >-

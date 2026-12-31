@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-28T08:46:20.568-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petición de revisión en inmigración: apelar en corte federal"
   description: >-
@@ -24,7 +25,7 @@ La petición de revisión (petition for review) es la única forma de lograr que
 
 ## Dónde y cuándo presentar una petición de revisión
 
-Según la INA 242, la petición de revisión se presenta ante la corte de apelaciones de Estados Unidos del circuito en el que el juez de inmigración concluyó el proceso, no donde usted vive ahora ni donde está detenido. Los casos vistos por las cortes de Arlington o Sterling, Virginia, van al Cuarto Circuito, y los casos de New York van al Segundo Circuito. El plazo de 30 días es estricto y no se prorroga por haber presentado una moción para reabrir o reconsiderar ante la Junta. Si presenta una de esas mociones, necesita una petición de revisión separada contra la resolución de la Junta sobre ella, con su propio plazo de 30 días.
+Según la INA 242, la petición de revisión se presenta ante la corte de apelaciones de Estados Unidos del circuito en el que el juez de inmigración concluyó el proceso, no donde usted vive ahora ni donde está detenido. Los casos vistos por las cortes de Annandale o Sterling, Virginia, van al Cuarto Circuito, y los casos de New York van al Segundo Circuito. El [plazo de 30 días](https://www.law.cornell.edu/uscode/text/8/1252) es estricto, no debe contar con una prórroga y no cambia por haber presentado una moción para reabrir o reconsiderar ante la Junta. Si presenta una de esas mociones, necesita una petición de revisión separada contra la resolución de la Junta sobre ella, con su propio plazo de 30 días. Cuidado con una trampa: si usted ya tenía una orden de deportación y su caso trataba solo de la retención de la deportación (withholding of removal) o de la Convención contra la Tortura, los 30 días corren desde la orden de deportación y no desde la decisión de la Junta (*Riley v. Bondi*, 2025).
 
 Las cortes federales de distrito no intervienen. El Congreso concentró toda la revisión de las órdenes de deportación en las cortes de apelaciones, por lo que no puede usarse una petición de habeas corpus ni una demanda bajo la Ley de Procedimiento Administrativo (APA) para atacar la orden de deportación en sí, aunque nuestra [práctica de habeas corpus](/es/practice-area/key-services/habeas-corpus) todavía puede impugnar su detención ante la corte de distrito mientras avanza la petición de revisión.
 
@@ -40,7 +41,7 @@ Algunos circuitos tienen acuerdos permanentes en virtud de los cuales el gobiern
 
 La corte revisa el expediente administrativo, es decir, la transcripción, las pruebas y las decisiones de la corte de inmigración y de la Junta. No recibe testimonios ni acepta pruebas nuevas. Solo revisa las cuestiones que usted planteó ante la Junta, porque la ley exige el agotamiento de los recursos administrativos. La Corte Suprema resolvió en *Santos-Zacaria v. Garland* que este requisito de agotamiento no es jurisdiccional y no exige pedir la reconsideración a la Junta, pero las cuestiones que nunca se presentaron a la Junta, por lo general, siguen perdiéndose.
 
-Los estándares de revisión son deferentes en cuanto a los hechos e independientes en cuanto al derecho. Las determinaciones de hecho, incluida la credibilidad, se confirman si están respaldadas por pruebas sustanciales (substantial evidence), lo que significa que la corte solo revocará si cualquier juzgador razonable se viera obligado a llegar a la conclusión contraria. Las cuestiones de derecho se revisan de novo, con cierta deferencia a la interpretación razonable que la Junta haga de términos legales ambiguos en sus decisiones publicadas.
+Los estándares de revisión son deferentes en cuanto a los hechos e independientes en cuanto al derecho. Las determinaciones de hecho, incluida la credibilidad, se confirman si están respaldadas por pruebas sustanciales (substantial evidence), lo que significa que la corte solo revocará si cualquier juzgador razonable se viera obligado a llegar a la conclusión contraria. Las cuestiones de derecho se revisan de novo. Desde la decisión de la Corte Suprema de 2024 en *Loper Bright Enterprises v. Raimondo*, la corte ya no da deferencia a la interpretación que la Junta haga de una ley solo porque la ley sea ambigua.
 
 ## Límites a la jurisdicción de la corte
 

@@ -11,6 +11,7 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-04T12:29:19.459-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Göçmenlik İtiraz Süreleri: 30 ve 90 Gün Kuralları"
   description: >-
@@ -24,7 +25,7 @@ Göçmenlik itiraz sürelerinin çoğu 30 gündür; bu süreler kararı okuduğu
 
 ## Göçmenlik hâkiminin kararına itiraz: Kurul'a 30 gün
 
-Bir göçmenlik hâkimi sınır dışı edilmenize karar verirse veya talep ettiğiniz korumayı reddederse, Form EOIR-26 ile verilen itiraz bildirimi (Notice of Appeal) karar tarihinden itibaren 30 takvim günü içinde Göçmenlik İtiraz Kurulu'na (Board of Immigration Appeals, BIA) ulaşmış olmalıdır. Ulaşmış olmak, posta damgasının tarihi değil, belgenin Kurul'un eline geçmesi demektir. Mevzuat Kurul'a bu süreyi uzatma yetkisi vermez. Karar duruşmada sözlü olarak açıklandıysa süre o gün başlar. Süresinde yapılan bir itirazın incelemenin ötesinde büyük bir faydası vardır: Kurul karar verene kadar sınır dışı etmeyi otomatik olarak durdurur; diğer başvurular bu etkiyi doğurmaz. Bu konuda [göçmenlik itirazının sınır dışı edilmeyi durdurup durdurmadığını](/tr/gocmenlik-itirazi-sinir-disi-edilmeyi-durdurur-mu) anlatan yazımıza bakın.
+Bir göçmenlik hâkimi sınır dışı edilmenize karar verirse veya talep ettiğiniz korumayı reddederse, Form EOIR-26 ile verilen itiraz bildirimi (Notice of Appeal) karar tarihinden itibaren 30 takvim günü içinde Göçmenlik İtiraz Kurulu'na (Board of Immigration Appeals, BIA) ulaşmış olmalıdır. Ulaşmış olmak, posta damgasının tarihi değil, belgenin Kurul'un eline geçmesi demektir. Mevzuat Kurul'a bu süreyi uzatma yetkisi vermez. [Kasım 2026 tarihli bir kural](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm), belirli iltica kararları dışında, çoğu dosyada süreyi 10 güne indirmeyi öngörüyor. Federal bir mahkeme bu değişikliği 16 Aralık 2026'da askıya aldı, ancak değişiklik yine de yürürlüğe girebilir; bu nedenle itirazınızı mümkün olduğunca erken yapın. Karar duruşmada sözlü olarak açıklandıysa süre o gün başlar. Sınır dışı etme kararına süresinde yapılan bir itirazın incelemenin ötesinde büyük bir faydası vardır: Kurul karar verene kadar sınır dışı etmeyi otomatik olarak durdurur; diğer başvuruların çoğu bu etkiyi doğurmaz. Bu konuda [göçmenlik itirazının sınır dışı edilmeyi durdurup durdurmadığını](/tr/gocmenlik-itirazi-sinir-disi-edilmeyi-durdurur-mu) anlatan yazımıza bakın.
 
 Gözaltı ve kefalet kararlarına yapılan itirazlar da aynı 30 günlük kurala tabidir, ancak sınır dışı etme davasının kendisinden ayrı bir yolda ilerler.
 
@@ -41,12 +42,12 @@ Talepler iki ayrı süreye tabidir. Hâkimin veya Kurul'un mevcut kayıt üzerin
 - Bir iltica davasında ülke koşullarındaki değişikliğe dayanan yeniden açma talebi, deliller ilk duruşmada mevcut değilse her zaman sunulabilir.
 - Gıyabi (in absentia) verilen bir sınır dışı etme kararının kaldırılması talebi, duruşmaya katılmanızı istisnai koşullar engellediyse 180 gün içinde, usulüne uygun tebligat hiç almadıysanız veya hükümetin gözetimindeyseniz her zaman sunulabilir.
 - Hükümetin onayıyla sunulan ortak talep (joint motion) herhangi bir süreye bağlı değildir.
-- Önceki avukatın etkisiz hukuki yardımı (ineffective assistance of counsel), bunu ileri sürmenin usul şartlarını yerine getirmeniz koşuluyla, birçok dairede (circuit) hakkaniyete dayalı olarak sürenin durmasına (equitable tolling) dayanak olabilir.
-- Kurul ve göçmenlik hâkimi, dosyayı re'sen yeniden açma konusunda sınırlı bir yetkiye sahiptir, ancak bu yetkiyi nadiren kullanırlar.
+- Önceki avukatın etkisiz hukuki yardımı (ineffective assistance of counsel), bunu ileri sürmenin usul şartları yerine getirildiğinde, birçok dairede (circuit) hakkaniyete dayalı olarak sürenin durmasına (equitable tolling) dayanak olmuştur. Kurul Kasım 2026'da kendisinin ve hâkimlerin hakkaniyet gerekçesiyle süre uzatma yetkisi bulunmadığına karar verdi; bu nedenle bu yol eskisinden çok daha belirsizdir.
+- Kurul ve göçmenlik hâkimi, dosyayı re'sen yeniden açma konusunda nadiren kullandıkları sınırlı bir yetkiye sahip olagelmiştir. ABD Adalet Bakanı'nın (Attorney General) Aralık 2026 tarihli bir kararı bu yetkiyi tartışmalı hale getirmiştir.
 
 ## Temyiz başvuruları: istinaf mahkemesine 30 gün
 
-Kurul itirazınızı reddederse sonraki adım, göçmenlik hâkiminin davayı sonuçlandırdığı yerin bağlı olduğu daire için federal istinaf mahkemesine (court of appeals) sunulan temyiz başvurusudur (petition for review). Başvuru, Kurul kararından itibaren 30 gün içinde sunulmalıdır. Mahkemeler bu süreyi kesin kabul eder ve uzatmaz. Kurul'a yeniden açma talebi sunmak, ilk karar için işleyen 30 günü durdurmaz; Kurul'un her kararının kendi temyiz başvurusu süresi vardır ve ikisini birden isteyen kişinin ikisini de ayrı ayrı sunması gerekir.
+Kurul itirazınızı reddederse sonraki adım, göçmenlik hâkiminin davayı sonuçlandırdığı yerin bağlı olduğu daire için federal istinaf mahkemesine (court of appeals) sunulan temyiz başvurusudur (petition for review). Başvuru, Kurul kararından itibaren 30 gün içinde sunulmalıdır. Mahkemeler bu süreyi katı biçimde uygular. Uzatılacağına güvenmeyin. Kurul'a yeniden açma talebi sunmak, ilk karar için işleyen 30 günü durdurmaz; Kurul'un her kararının kendi temyiz başvurusu süresi vardır ve ikisini birden isteyen kişinin ikisini de ayrı ayrı sunması gerekir.
 
 ## Federal davalar ve FOIA itirazları
 
@@ -60,7 +61,7 @@ Bir kurum kayıtları vermezse veya elinde kayıt olmadığını söylerse, yan�
 
 ## Göçmenlik itiraz süresi nasıl korunur
 
-Kararı ve zarfını geldiği gün fotoğraflayın. Karar tarihini sıfırıncı gün sayarak günleri bir takvim üzerinde işaretleyin. Kurul'a yapılacak başvurularda belgeyi süre dolmadan günler önce ulaşacak şekilde gönderin ve teslim belgesini saklayın. Süre bir haftadan kısa bir süre içinde doluyorsa aynı gün bir avukatı arayın; itirazı koruyan kısa bir başvuru daha sonra ayrıntılı bir dilekçeyle desteklenebilir, oysa 31. günde sunulan kusursuz bir dilekçe hiç incelenmez.
+Kararı ve zarfını geldiği gün fotoğraflayın. Karar tarihini sıfırıncı gün sayarak günleri bir takvim üzerinde işaretleyin. Kurul'a yapılacak başvurularda belgeyi süre dolmadan günler önce ulaşacak şekilde gönderin ve teslim belgesini saklayın. Süre bir haftadan kısa bir süre içinde doluyorsa aynı gün bir avukatı arayın; her hatayı tek tek belirten kısa bir başvuru daha sonra ayrıntılı bir dilekçeyle desteklenebilir, oysa 31. günde sunulan kusursuz bir dilekçe hiç incelenmez.
 
 Size yeni bir karar ulaştıysa ve hangi sürenin geçerli olduğundan emin değilseniz, Capitol Law Partners ile yapacağınız bir görüşme süre dolmadan tarihi ve merciyi netleştirebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

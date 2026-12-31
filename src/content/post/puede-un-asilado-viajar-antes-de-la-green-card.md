@@ -12,6 +12,7 @@ tags:
   - Travel
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-08T08:30:08.669-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Viajes del asilado: el documento de viaje de refugiado"
   description: >-
@@ -27,7 +28,7 @@ Sí, un asilado puede viajar al extranjero antes de obtener la green card, pero 
 
 El documento de viaje de refugiado es el sustituto del pasaporte para el asilado. Se solicita con el Formulario I-131 mientras usted está en Estados Unidos, asiste a la cita de datos biométricos y recibe una libreta que la mayoría de los países aceptan para el ingreso con las mismas reglas de visa que aplican a su nacionalidad, o con reglas más estrictas; consulte con el consulado del país de destino antes de reservar. El documento es válido por un año desde su emisión y no puede prorrogarse, por lo que un viaje largo requiere un documento emitido cerca de la fecha de salida. Solicítelo con mucha anticipación al viaje; los tiempos de trámite varían, y la página de tiempos de procesamiento de USCIS es la única estimación fiable. Cada asilado derivado, incluidos los niños, necesita su propio documento.
 
-Si sale sin él, USCIS puede emitir un documento de viaje de refugiado a un asilado que ya está en el extranjero, pero solo dentro del año siguiente a la salida, solo a su discreción y solo después de una explicación de por qué no lo solicitó antes. No cuente con ello. Lleve su carta de aprobación del asilo y su registro I-94 junto con el documento de viaje, porque un inspector en el puerto de entrada puede pedirle ambos.
+Si sale sin él, USCIS puede emitir un documento de viaje de refugiado a un asilado que ya está en el extranjero, pero solo dentro del año siguiente a la salida, solo a su discreción y solo después de una explicación de por qué no lo solicitó antes. No cuente con ello. Si usted pasó más de 180 días en Estados Unidos sin estatus legal después de cumplir 18 años y antes de pedir asilo, cualquier salida del país, [incluso con un documento de viaje de refugiado](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility), también puede activar el impedimento de tres o de diez años por presencia ilegal. Un asilado puede pedir a USCIS que [perdone ese impedimento](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3) con el Formulario I-602, pero pida asesoría antes del viaje. Lleve su carta de aprobación del asilo y su registro I-94 junto con el documento de viaje, porque un inspector en el puerto de entrada puede pedirle ambos.
 
 ## Por qué usar el pasaporte de su país es un problema
 
@@ -41,7 +42,7 @@ Hay casos excepcionales en los que un regreso puede defenderse: un padre o una m
 
 ## Cómo afectan los viajes al plazo de un año
 
-La elegibilidad para la green card exige un año de presencia física después de la concesión. Los días fuera de Estados Unidos no cuentan. Un viaje de tres semanas durante el primer año mueve su fecha de elegibilidad tres semanas después del aniversario de la concesión; una estadía de seis meses en el extranjero la mueve seis meses y genera preguntas sobre si usted se ha reasentado en otro lugar. Lleve un registro de cada viaje con fechas y destinos, porque el I-485 lo pide y USCIS lo compara con los propios registros de entrada del gobierno. Nuestro artículo sobre [cuándo puede un asilado solicitar la green card](/es/cuando-puede-un-asilado-pedir-la-green-card) explica cómo se cuenta; la [lista de documentos del I-485 para asilados](/es/lista-de-documentos-i-485-para-asilados) muestra cómo se presenta el historial de viajes.
+La aprobación de la green card exige un año de presencia física después de la concesión, [medido cuando USCIS decide el caso](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). Los días fuera de Estados Unidos no cuentan. Un viaje de tres semanas durante el primer año mueve el día en que usted completa ese año a tres semanas después del aniversario de la concesión; una estadía de seis meses en el extranjero lo mueve seis meses y genera preguntas sobre si usted se ha reasentado en otro lugar. Lleve un registro de cada viaje con fechas y destinos, porque el I-485 lo pide y USCIS lo compara con los propios registros de entrada del gobierno. Nuestro artículo sobre [cuándo puede un asilado solicitar la green card](/es/cuando-puede-un-asilado-pedir-la-green-card) explica cómo se cuenta; la [lista de documentos del I-485 para asilados](/es/lista-de-documentos-i-485-para-asilados) muestra cómo se presenta el historial de viajes.
 
 ## Viajar mientras el I-485 está pendiente
 

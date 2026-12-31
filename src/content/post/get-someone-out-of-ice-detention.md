@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-10-16T13:00:55.381-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Get Someone Out of ICE Detention: The First 48 Hours"
   description: >-
@@ -36,7 +37,11 @@ Tell your family member, by phone through the facility, to say clearly that they
 
 ## Step four: which route out of ICE detention applies
 
-Not everyone in ICE custody is eligible for the same kind of release. Most people arrested inside the United States are held under INA 236(a) and can ask an immigration judge to set bond at a separate hearing, described in our post on [what happens at an ICE detention bond hearing](/ice-detention-bond-hearing-explained). People charged with certain criminal grounds are held under INA 236(c) without bond, and the fight becomes whether that section actually applies. People arrested at the border or treated as applicants for admission are held under INA 235(b), where release depends on ICE parole rather than a judge; as of this writing the government has extended that position to many people who entered without inspection years ago, and federal courts are divided on it. People with a prior removal order face reinstatement and may be removed quickly unless they express a fear of return. Each route has a different decision-maker, so the first legal task is to work out which one the person is in and what ICE's own documents say about it.
+Not everyone in ICE custody is eligible for the same kind of release. People who were admitted, for example on a visa, and later arrested inside the United States are held under INA 236(a) and can ask an immigration judge to set bond at a separate hearing, described in our post on [what happens at an ICE detention bond hearing](/ice-detention-bond-hearing-explained). People charged with certain criminal grounds are held under INA 236(c) without bond, and the fight becomes whether that section actually applies. People arrested at the border are held under INA 235(b), where release depends on ICE parole rather than a judge.
+
+The government applies 235(b) to everyone who entered without inspection, even years ago. Whether a judge can still set bond for them depends on where they are held. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) say no. The appeals courts for all other states, including New York, Virginia and Maryland, say yes for people arrested while living here. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Call a lawyer at once, because ICE can move the person to a state where no bond hearing is available.
+
+People with a prior removal order face reinstatement and may be removed quickly unless they express a fear of return. Each route has a different decision-maker, so the first legal task is to work out which one the person is in and what ICE's own documents say about it.
 
 ## Step five: build the release packet
 

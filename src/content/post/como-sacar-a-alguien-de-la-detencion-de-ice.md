@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-10-16T13:00:55.381-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sacar a alguien de la detención de ICE: primeras 48 horas"
   description: >-
@@ -36,7 +37,11 @@ Dígale a su familiar, por teléfono a través del centro, que diga claramente q
 
 ## Paso cuatro: qué vía para salir de la detención de ICE se aplica
 
-No todas las personas bajo custodia de ICE son elegibles para el mismo tipo de liberación. La mayoría de las personas arrestadas dentro de Estados Unidos están detenidas según la INA 236(a) y pueden pedir a un juez de inmigración que fije una fianza en una audiencia aparte, que describimos en nuestro artículo sobre [qué ocurre en una audiencia de fianza de ICE](/es/audiencia-de-fianza-ice-como-funciona). Las personas acusadas de ciertas causales penales están detenidas sin fianza según la INA 236(c), y la disputa pasa a ser si esa sección realmente se aplica. Las personas arrestadas en la frontera o tratadas como solicitantes de admisión están detenidas según la INA 235(b), donde la liberación depende de un parole de ICE y no de un juez; al momento de escribir este artículo, el gobierno ha extendido esa postura a muchas personas que entraron sin inspección hace años, y los tribunales federales están divididos al respecto. Las personas con una orden de deportación anterior enfrentan su restablecimiento (reinstatement) y pueden ser deportadas rápidamente, a menos que expresen temor de regresar. Cada vía tiene un responsable distinto de la decisión, así que la primera tarea legal es determinar en cuál está la persona y qué dicen al respecto los propios documentos de ICE.
+No todas las personas bajo custodia de ICE son elegibles para el mismo tipo de liberación. Las personas que fueron admitidas, por ejemplo con una visa, y arrestadas después dentro de Estados Unidos están detenidas según la INA 236(a) y pueden pedir a un juez de inmigración que fije una fianza en una audiencia aparte, que describimos en nuestro artículo sobre [qué ocurre en una audiencia de fianza de ICE](/es/audiencia-de-fianza-ice-como-funciona). Las personas acusadas de ciertas causales penales están detenidas sin fianza según la INA 236(c), y la disputa pasa a ser si esa sección realmente se aplica. Las personas arrestadas en la frontera están detenidas según la INA 235(b), donde la liberación depende de un parole de ICE y no de un juez.
+
+El gobierno aplica la 235(b) a toda persona que entró sin inspección, aunque haya sido hace años. Que un juez todavía pueda fijarle una fianza depende de dónde esté detenida. Los tribunales federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) dicen que no. Los de todos los demás estados, incluidos Nueva York, Virginia y Maryland, dicen que sí para las personas arrestadas cuando ya vivían en el país. [La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Llame a un abogado de inmediato, porque ICE puede trasladar a la persona a un estado donde no hay audiencia de fianza.
+
+Las personas con una orden de deportación anterior enfrentan su restablecimiento (reinstatement) y pueden ser deportadas rápidamente, a menos que expresen temor de regresar. Cada vía tiene un responsable distinto de la decisión, así que la primera tarea legal es determinar en cuál está la persona y qué dicen al respecto los propios documentos de ICE.
 
 ## Paso cinco: arme el paquete para pedir la liberación
 

@@ -59,7 +59,7 @@ post:
     </ul>
 
     <h2>Délais</h2>
-    <p>Les délais sont courts et, pour la plupart, impitoyables. La plupart des recours, y compris les appels devant le BIA, les recours devant l'Administrative Appeals Office et les requêtes en révision, doivent être déposés dans les 30 jours suivant la décision, et le BIA tient compte de la date de réception, et non de la date d'envoi. Les requêtes en réexamen doivent généralement être déposées dans les 30 jours et les requêtes en réouverture dans les 90 jours suivant la décision définitive, avec des exceptions pour les décisions rendues par défaut (in absentia), l'évolution de la situation dans le pays, les requêtes conjointes et l'assistance inefficace d'un précédent avocat. Le mandamus, l'habeas corpus et la FOIA ne sont soumis à aucun délai comparable, mais tout retard les affaiblit. Après une décision défavorable, comptez les jours à partir de sa date et appelez-nous immédiatement.</p>
+    <p>Les délais sont courts et, pour la plupart, impitoyables. La plupart des recours, y compris les appels devant le BIA, les recours devant l'Administrative Appeals Office et les requêtes en révision, doivent être déposés dans les 30 jours suivant la décision, et le BIA tient compte de la date de réception, et non de la date d'envoi. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Une règle de novembre 2026</a> ramènerait à 10 jours le délai de la plupart des appels devant le BIA ; un tribunal fédéral a suspendu ce changement le 16 décembre 2026, mais il pourrait encore entrer en vigueur : n'attendez donc pas le 30e jour. Les requêtes en réexamen doivent généralement être déposées dans les 30 jours et les requêtes en réouverture dans les 90 jours suivant la décision définitive, avec des exceptions pour les décisions rendues par défaut (in absentia), l'évolution de la situation dans le pays et les requêtes conjointes. Obtenir un délai supplémentaire en raison des erreurs d'un précédent avocat est beaucoup moins sûr depuis une décision du BIA de novembre 2026. Le mandamus, l'habeas corpus et la FOIA ne sont soumis à aucun délai comparable, mais tout retard les affaiblit. Après une décision défavorable, comptez les jours à partir de sa date et appelez-nous immédiatement.</p>
 
     <h2>Les juridictions devant lesquelles nos clients comparaissent</h2>
     <p>Les affaires fédérales sont introduites devant la juridiction territorialement compétente : généralement le lieu où vous vivez, le lieu où l'administration a agi ou, pour l'habeas corpus, le lieu de détention. Nos clients comparaissent le plus souvent devant les tribunaux fédéraux de district de l'Eastern District of Virginia, du District of Maryland, des Southern et Eastern Districts of New York et du District of Columbia, et, pour les requêtes en révision, devant les cours d'appel des quatrième et deuxième circuits et du circuit de D.C.</p>
@@ -68,7 +68,7 @@ post:
     <p>Apportez tous les accusés de réception (receipt notices), la décision ou le refus avec son enveloppe, toute Notice to Appear, convocation à l'audience ou décision de caution, ainsi que votre numéro A (A-number). Pour les dossiers de retard, ajoutez vos demandes de renseignements à l'administration et tout numéro de dossier de l'Ombudsman ou d'un élu du Congrès. Pour les dossiers de détention, la famille doit réunir les pièces d'identité de la personne détenue, le nom du centre de détention et la preuve de ses attaches locales. Pour les appels, le dossier complet de l'avocat précédent nous permet d'évaluer les questions avant l'expiration du délai. Lorsque des documents manquent, une demande FOIA comble les lacunes.</p>
 
     <h2>Des attentes réalistes</h2>
-    <p>Chaque outil a ses limites, et nous vous les expliquons avant que vous vous engagiez. Le mandamus produit une décision, qui peut être un refus si le dossier sous-jacent présente un vrai problème ; nous examinons donc d'abord le fond. L'habeas corpus porte sur la détention, et non sur la procédure d'expulsion elle-même. Un appel déposé à temps devant le BIA suspend automatiquement l'expulsion, mais ce n'est pas le cas d'une requête en révision, d'une requête en réouverture hors du cas d'une décision par défaut, d'une action en mandamus ni d'une requête en habeas corpus ; une demande de sursis distincte est donc déposée dès qu'il existe un risque d'expulsion. Le contrôle en appel et le contrôle fondé sur l'APA se limitent au dossier existant et aux questions déjà soulevées, et les tribunaux ne peuvent généralement pas contrôler les décisions que la loi laisse au pouvoir discrétionnaire de l'administration. Lorsque la position du gouvernement n'était pas substantiellement justifiée, les honoraires peuvent être remboursés en vertu de l'Equal Access to Justice Act (EAJA).</p>
+    <p>Chaque outil a ses limites, et nous vous les expliquons avant que vous vous engagiez. Le mandamus produit une décision, qui peut être un refus si le dossier sous-jacent présente un vrai problème ; nous examinons donc d'abord le fond. L'habeas corpus porte sur la détention, et non sur la procédure d'expulsion elle-même. Un appel déposé à temps devant le BIA contre une mesure d'expulsion suspend automatiquement l'expulsion, mais ce n'est pas le cas d'un appel contre le rejet d'une requête en réouverture, d'une requête en révision, d'une requête en réouverture hors du cas d'une décision par défaut, d'une action en mandamus ni d'une requête en habeas corpus ; une demande de sursis distincte est donc déposée dès qu'il existe un risque d'expulsion. Le contrôle en appel et le contrôle fondé sur l'APA se limitent au dossier existant et aux questions déjà soulevées, et les tribunaux ne peuvent généralement pas contrôler les décisions que la loi laisse au pouvoir discrétionnaire de l'administration. Lorsque la position du gouvernement n'était pas substantiellement justifiée, les honoraires peuvent être remboursés en vertu de l'Equal Access to Justice Act (EAJA).</p>
 
     <h2>Pourquoi Capitol Law Partners</h2>
     <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School et allie la pratique de l'immigration au contentieux fédéral : l'avocat qui connaît votre dossier sous-jacent rédige donc lui-même l'assignation, la requête en habeas corpus ou le mémoire d'appel. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français. Nous accueillons nos clients dans nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, dans le cadre de notre <a href="/fr/practice-area/immigration-law">pratique plus large en droit de l'immigration</a>.</p>
@@ -109,17 +109,20 @@ faq:
   - question: Quels sont les délais après une décision défavorable d'un juge de l'immigration ?
     answer: >-
       L'acte d'appel (Notice of Appeal) doit parvenir au BIA dans les 30 jours
-      calendaires suivant la décision, sans prorogation possible. La requête
-      en réexamen doit être déposée dans les 30 jours et la requête en
+      calendaires suivant la décision, et vous ne devez pas compter sur une
+      prorogation. Une nouvelle règle ramènerait ce délai à 10 jours dans la
+      plupart des cas ; un tribunal fédéral l'a suspendue le 16 décembre 2026.
+      La requête en réexamen doit être déposée dans les 30 jours et la requête en
       réouverture dans les 90 jours suivant la décision définitive, sous
       réserve d'exceptions limitées. Si le BIA rejette l'appel, une requête en
       révision doit être déposée devant la cour d'appel fédérale dans les 30
       jours suivant sa décision.
   - question: Puis-je être expulsé pendant l'examen de mon appel ou de mon action en justice ?
     answer: >-
-      Un appel déposé à temps devant le BIA suspend automatiquement
-      l'expulsion, tout comme une requête en annulation d'une décision rendue
-      par défaut. Une requête en révision, une requête en réouverture dans
+      Un appel déposé à temps devant le BIA contre une mesure d'expulsion
+      suspend automatiquement l'expulsion, tout comme une requête en annulation
+      d'une décision rendue par défaut le fait jusqu'à ce que le juge statue. Un appel
+      contre le rejet d'une requête en réouverture, une requête en révision, une requête en réouverture dans
       d'autres situations, une action en mandamus et une requête en habeas
       corpus n'arrêtent pas l'expulsion à elles seules ; nous déposons donc
       une requête en sursis distincte auprès du tribunal ou de

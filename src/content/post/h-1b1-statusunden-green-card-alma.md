@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/employer-handshake.jpg
 publishDate: 2026-09-14T08:13:45.800-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-1B1'den Green Card'a Geçiş: Yollar, Zamanlama ve Niyet"
   description: >-
@@ -33,7 +34,7 @@ Uygulamada bu, bir PERM başvurusunun, bir I-140 dilekçesinin veya bir I-485 st
 
 En yaygın yol, EB-2 veya EB-3 kategorisinde işveren sponsorluğuyla alınan green card'dır. İşveren bir geçerli ücret tespiti (prevailing wage determination) alır, ABD işgücü piyasasını test etmek için bir işe alım kampanyası yürütür, Form ETA-9089 ile çalışma sertifikası (labor certification) başvurusunu yapar ve ardından USCIS'e I-140 dilekçesi sunar.
 
-Vize Bülteninde (Visa Bulletin) Şili ve Singapur, dünya geneli (worldwide) kategorisinden sayılır; dolayısıyla bekleme süreniz Hindistan ve Çin'i etkileyen uzun birikmelere değil, en yoğun talep gören ülkeler dışındaki tüm ülkelerden gelen talebe bağlıdır. Öncelik tarihiniz (priority date) PERM'in sunulduğu tarihtir ve bu tarih güncel hale geldiğinde statü düzeltmesi başvurusu yapabilirsiniz.
+Vize Bültenindeki (Visa Bulletin) sıra, pasaportunuza değil doğduğunuz ülkeye göre belirlenir. Şili veya Singapur'da doğduysanız dünya geneli (worldwide) kategorisinde yer alırsınız; dolayısıyla bekleme süreniz Hindistan ve Çin'i etkileyen uzun birikmelere değil, en yoğun talep gören ülkeler dışındaki tüm ülkelerden gelen talebe bağlıdır. Öncelik tarihiniz (priority date) PERM'in sunulduğu tarihtir ve bu tarih güncel hale geldiğinde statü düzeltmesi başvurusu yapabilirsiniz.
 
 ## 2. Yol: İşveren olmadan kendi adına başvuru
 
@@ -47,13 +48,13 @@ Bir ABD vatandaşıyla evlilik ya da ABD vatandaşı bir ebeveynin veya yetişki
 
 Birçok müvekkil için en temiz çözüm, göçmenlik süreci fazla ilerlemeden H-1B statüsüne geçmektir. H-1B statüsü çifte niyete (dual intent) izin verir, H-1B yenilemeleri göçmen niyeti gerekçesiyle reddedilmez, H-1B çalışanları bekleyen veya onaylanmış bir PERM ya da I-140'a dayanarak altı yılın ötesine uzatma yapabilir ve H-1B çalışanının H-4 statüsündeki eşi, I-140 onaylandıktan sonra çalışma iznine başvurabilir. Bunların hiçbiri H-1B1 aileleri için mevcut değildir.
 
-İşin püf noktası H-1B kotasıdır. İşveren kotadan muaf (cap-exempt) değilse sizi mart ayındaki kuraya kaydettirmelidir ve seçilen bir çalışan H-1B istihdamına 1 Ekim'den önce başlayamaz. Bu arada statünüzü hiç kaybetmemek için H-1B1'i yenilemeye devam edin. [Uzmanlık gerektiren meslekler için H-1B vizesi](/tr/practice-area/key-services/h-1b-visa) sayfamız geçiş başvurusunun nasıl yapıldığını açıklıyor.
+İşin püf noktası H-1B kotasıdır. İşveren kotadan muaf (cap-exempt) değilse sizi mart ayındaki, artık ücret seviyesine göre ağırlıklandırılan kuraya kaydettirmelidir ve seçilen bir çalışan H-1B istihdamına 1 Ekim'den önce başlayamaz. Bu arada statünüzü hiç kaybetmemek için H-1B1'i yenilemeye devam edin. [Uzmanlık gerektiren meslekler için H-1B vizesi](/tr/practice-area/key-services/h-1b-visa) sayfamız geçiş başvurusunun nasıl yapıldığını açıklıyor.
 
 ## Statü düzeltmesine kadar H-1B1'de kalmak
 
-Süreç boyunca H-1B1 statüsünde kalabilir ve öncelik tarihiniz güncel hale geldiğinde ABD içinde Form I-485 sunabilirsiniz. I-485 beklemedeyken izinli kalış (authorized stay) dönemindesiniz ve çalışma izni belgesi (employment authorization document) ile advance parole (seyahat izni) için başvurabilirsiniz.
+Süreç boyunca H-1B1 statüsünde kalabilir ve öncelik tarihiniz güncel hale geldiğinde ABD içinde Form I-485 sunabilirsiniz. I-485 beklemedeyken izinli kalış (authorized stay) dönemindesiniz ve çalışma izni belgesi (employment authorization document) ile advance parole (seyahat izni) için başvurabilirsiniz. Ancak onay takdire bağlıdır: [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) statü düzeltmesini olağanüstü bir imkân olarak niteler ve geçici statüdeki kişilerin çoğundan göçmen vizesini yurt dışında almasını bekler; çifte niyetli kategorileri istisna sayar. H-1B1 bunlardan biri değildir, bu nedenle önce konsolosluk işlemlerini de değerlendirin (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor).
 
-İki uyarı var. Birincisi, göçmen niyeti dosyaya girdikten sonra mümkün olan durumlarda konsolosluk yenilemeleri yerine USCIS üzerinden ülke içi H-1B1 uzatmalarına dayanın; çünkü ülke içi uzatma, 214(b) mülakatından kaçınmanızı sağlar. İkincisi, I-485 beklemedeyken hukuki görüş almadan H-1B1 vizenizle seyahat etmeyin. Bekleyen statü düzeltmesi başvurusu olan H-1B çalışanlarını koruyan seyahat kuralları H-1B1'e birebir uymaz.
+İki uyarı var. Birincisi, göçmen niyeti dosyaya girdikten sonra mümkün olan durumlarda konsolosluk yenilemeleri yerine USCIS üzerinden ülke içi H-1B1 uzatmalarına dayanın; çünkü ülke içi uzatma, 214(b) mülakatından kaçınmanızı sağlar. İkincisi, I-485 beklemedeyken hukuki görüş almadan H-1B1 vizenizle seyahat etmeyin. Bekleyen statü düzeltmesi başvurusu olan H-1B çalışanlarını koruyan seyahat kuralları H-1B1'e birebir uymaz. Geçmişte 180 günden uzun süre yasal statünüz olmadan kaldıysanız bu görüşü advance parole onaylanmış olsa bile alın: bu belge [sizi üç ve on yıllık giriş yasaklarından korumaz](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## Çoğu müvekkil için işe yarayan bir sıralama
 

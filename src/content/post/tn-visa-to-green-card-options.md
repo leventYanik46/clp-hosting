@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-10-08T15:23:22.686-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "TN Visa to Green Card: Intent, Timing and Travel Risks"
   description: >-
@@ -37,7 +38,7 @@ The PERM stage is usually the longest. During that time, renew your TN before th
 
 ## Route two: switch to H-1B first
 
-Many TN holders move to H-1B status before the green card case reaches the sensitive stages. Because the H-1B is dual intent, travel and extensions are no longer tied to temporary intent, and H-1B workers can extend beyond the usual six years while the green card case is pending. The obstacle is the annual H-1B lottery, unless the employer is cap-exempt. Our comparison of [TN and H-1B for Canadian and Mexican professionals](/tn-visa-vs-h-1b-comparison) explains when the switch is worth it.
+Many TN holders move to H-1B status before the green card case reaches the sensitive stages. Because the H-1B is dual intent, travel and extensions are no longer tied to temporary intent, and H-1B workers can extend beyond the usual six years while the green card case is pending. The obstacle is the annual H-1B lottery, weighted by wage level since February 2026, unless the employer is cap-exempt. Our comparison of [TN and H-1B for Canadian and Mexican professionals](/tn-visa-vs-h-1b-comparison) explains when the switch is worth it.
 
 ## Route three: self-petitions and other categories
 
@@ -47,13 +48,15 @@ Family-based routes, such as marriage to a U.S. citizen, follow different rules.
 
 ## Filing the I-485 and protecting your status
 
-When your priority date is current, file the I-485 with Form I-765 for a work permit and Form I-131 for advance parole. Once the I-485 is on file, most TN holders stop relying on TN status for travel, because a pending adjustment application is clear evidence of immigrant intent. You can travel on advance parole and work on the adjustment-based work permit instead. If you travel on your TN while an I-485 is pending, you risk being refused admission, and leaving without advance parole can cause USCIS to treat the I-485 as abandoned.
+When your priority date is current, file the I-485 with the medical exam on Form I-693, Form I-765 for a work permit and Form I-131 for advance parole. Once the I-485 is on file, most TN holders stop relying on TN status for travel, because a pending adjustment application is clear evidence of immigrant intent. You can travel on advance parole and work on the adjustment-based work permit instead. If you travel on your TN while an I-485 is pending, you risk being refused admission, and leaving without advance parole usually leads USCIS to treat the I-485 as abandoned. Advance parole protects the application, not the person: if you have ever stayed more than 180 days without lawful status, speak with a lawyer first, because [leaving can trigger a three- or ten-year bar even with advance parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+Filing does not settle the case either. Approval is discretionary, and a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) calls adjustment extraordinary relief and expects most people in temporary status to get their immigrant visa abroad. It makes an exception for dual intent categories, and the TN is not one of them, so compare consular processing before you file. A lawsuit against the memo is pending as of December 2026.
 
 If you will complete the green card through consular processing abroad, plan your last entries on TN with care. The officer at a renewal may see the immigrant visa case.
 
 ## A practical TN to green card sequence
 
-A common plan looks like this: renew your TN for the full three years before the PERM is filed; let the employer file the PERM and I-140 while you limit travel; register for the H-1B lottery if the wait for your priority date looks long; and file the I-485 as soon as the date is current. The right order depends on your country of birth, your employer and your travel needs, so it is worth mapping before the first filing.
+A common plan looks like this: renew your TN for the full three years before the PERM is filed; let the employer file the PERM and I-140 while you limit travel; register for the H-1B lottery if the wait for your priority date looks long; and file the I-485, or start consular processing, as soon as the date is current. The right order depends on your country of birth, your employer and your travel needs, so it is worth mapping before the first filing.
 
 If you are on a TN and want to start a green card case without risking your status, Capitol Law Partners can map the route and the timing for your situation. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

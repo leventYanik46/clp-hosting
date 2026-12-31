@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-09-11T10:42:34.129-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petição de Habeas 2241 na Detenção do ICE: Como Funciona"
   description: >-
@@ -38,13 +39,13 @@ O que o habeas não faz é rever a sua ordem de remoção. A lei federal concent
 
 A petição de habeas é dirigida contra quem mantém você preso e, conforme *Rumsfeld v. Padilla*, essa pessoa em geral é a autoridade de custódia imediata, o diretor do presídio ou da unidade, no distrito federal onde você está fisicamente detido. As petições também costumam indicar o diretor do escritório local do ICE, o Secretário de Segurança Interna e o Procurador-Geral (Attorney General). Protocolar no distrito errado ou contra a autoridade de custódia errada em geral não encerra o caso de vez, mas custa semanas enquanto o governo pede a extinção ou a transferência do processo, e semanas são justamente o que uma pessoa detida não tem.
 
-O foro importa por um segundo motivo. Os tribunais federais distritais chegaram a conclusões diferentes sobre várias questões de detenção, inclusive se pessoas que entraram sem inspeção podem receber fiança de um juiz de imigração e se o governo deve carregar o ônus da prova em uma audiência por detenção prolongada. O direito que se aplica à sua petição é o do distrito e do circuito onde você está detido.
+O foro importa por um segundo motivo: o direito que se aplica à sua petição é o do distrito e do circuito onde você está detido. Se você entrou sem inspeção, disso depende se um juiz de imigração pode fixar fiança. Os tribunais federais de apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito) dizem que não. Os de todos os outros estados, inclusive Nova York, Virgínia e Maryland, dizem que sim para quem foi preso quando já vivia no país. [A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html), então procure um advogado imediatamente, antes de uma transferência para outro estado. Os tribunais também divergem sobre se o governo deve carregar o ônus da prova em uma audiência por detenção prolongada.
 
 ## Como tramita a petição de habeas 2241
 
 A petição é protocolada com um memorial jurídico e os registros da detenção: a Notificação para Comparecimento (Notice to Appear), a decisão de custódia no Formulário I-286, qualquer decisão sobre fiança e a decisão do juiz de imigração. Se a transferência ou a remoção for iminente, um pedido de medida liminar (temporary restraining order) é protocolado no mesmo dia, pedindo que o tribunal proíba ambas enquanto decide. Os tribunais costumam ordenar que o governo responda em um prazo curto, em uma manifestação chamada return. Você apresenta uma réplica, às vezes chamada traverse. A maioria das petições é decidida com base nos documentos; uma minoria envolve audiência. Não há júri.
 
-Os remédios são práticos. O tribunal pode ordenar a soltura imediata, a soltura com condições, uma audiência de fiança perante um juiz de imigração em um número fixo de dias e, em muitos distritos, uma audiência em que o governo, e não você, tem o ônus de provar perigo ou risco de fuga. Pode também proibir a transferência para fora do distrito e fixar um prazo para que o ICE decida sobre a custódia. Nosso guia sobre [como protocolar uma petição de habeas para alguém detido pelo ICE](/pt/como-protocolar-habeas-corpus-detido-pelo-ice) mostra o que a família deve reunir antes da redação da petição.
+Os remédios são práticos. O tribunal pode ordenar a soltura imediata, a soltura com condições, uma audiência de fiança perante um juiz de imigração em um número fixo de dias e, em alguns distritos, uma audiência em que o governo, e não você, tem o ônus de provar perigo ou risco de fuga. Pode também proibir a transferência para fora do distrito e fixar um prazo para que o ICE decida sobre a custódia. Nosso guia sobre [como protocolar uma petição de habeas para alguém detido pelo ICE](/pt/como-protocolar-habeas-corpus-detido-pelo-ice) mostra o que a família deve reunir antes da redação da petição.
 
 ## Habeas, audiência de fiança e mandamus
 

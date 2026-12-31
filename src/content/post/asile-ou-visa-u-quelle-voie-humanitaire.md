@@ -12,6 +12,7 @@ tags:
   - U Visa
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-10T10:37:03.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asile, visa U, VAWA, SIJS : les voies humanitaires"
   description: >-
@@ -35,7 +36,7 @@ Les personnes qui viennent nous voir après avoir échappé à un danger posent 
 
 Où le préjudice a-t-il eu lieu ? Une persécution dans votre pays d'origine oriente vers l'asile. Un crime commis aux États-Unis oriente vers le visa U ou, si l'agresseur est un membre de la famille citoyen ou résident, vers la VAWA. Une traite à destination ou à l'intérieur des États-Unis oriente vers le visa T.
 
-Qui en est l'auteur ? L'asile exige que le persécuteur soit l'État ou un groupe que l'État ne peut pas ou ne veut pas contrôler. Le visa U et la VAWA ne s'intéressent pas à l'implication éventuelle d'un État ; ils s'intéressent au crime et, pour la VAWA, au statut migratoire de l'agresseur.
+Qui en est l'auteur ? L'asile exige que le persécuteur soit l'État ou quelqu'un que l'État ne peut pas ou ne veut pas contrôler. Le visa U et la VAWA ne s'intéressent pas à l'implication éventuelle d'un État ; ils s'intéressent au crime et, pour la VAWA, au statut migratoire de l'agresseur.
 
 Pouvez-vous obtenir une certification ? Une pétition de visa U doit comprendre le Supplément B du formulaire I-918, signé par un service des forces de l'ordre qui confirme que vous avez été victime et que vous avez apporté votre aide. Sans service disposé à signer, il n'y a pas de visa U, aussi grave que soit le crime. La VAWA n'exige ni certification ni rapport de police. L'asile n'exige ni l'un ni l'autre, même si les deux sont utiles.
 
@@ -45,17 +46,17 @@ Quel âge avez-vous ? Le SIJS n'est ouvert que tant qu'un tribunal de l'État re
 
 ## Ce que vous obtenez au bout du compte
 
-L'octroi de l'asile produit ses effets immédiatement : autorisation de travail, titre de voyage de réfugié, pétitions sur formulaire I-730 pour le conjoint et les enfants dans un délai de deux ans, et green card au bout d'un an. Lorsque la demande est solide, c'est la plus rapide de ces voies vers la résidence permanente.
+L'octroi de l'asile produit ses effets immédiatement : autorisation de travail, titre de voyage de réfugié, pétitions sur formulaire I-730 pour le conjoint et les enfants dans un délai de deux ans, et green card une fois que vous avez accompli [un an de présence physique](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees) et que l'USCIS approuve la demande. Lorsque le dossier est solide, ce peut être la plus rapide de ces voies vers la résidence permanente.
 
 Le visa U est plafonné à 10 000 octrois principaux par an, et la demande dépasse ce plafond ; les pétitionnaires dont le dossier est approuvé attendent donc sur une liste. À la date de rédaction, l'USCIS peut accorder un sursis administratif (deferred action) et une autorisation de travail pendant l'attente aux pétitionnaires dont il juge le dossier de bonne foi (bona fide). Le statut U dure quatre ans, et la green card suit après trois ans de présence continue sous ce statut. Le visa T a une durée comparable, avec une green card après trois ans, ou plus tôt si l'enquête est close. Tous deux permettent d'inclure des ayants droit, y compris, pour les demandeurs de moins de 21 ans, les parents et les frères et sœurs mineurs non mariés.
 
-Une auto-pétition VAWA approuvée ouvre droit à un sursis administratif et à une autorisation de travail, et la green card suit selon les règles de l'immigration familiale : disponible immédiatement si l'agresseur est citoyen américain, après une attente dans la catégorie F2A s'il est résident permanent. Une pétition SIJS approuvée place le jeune dans la quatrième catégorie de préférence fondée sur l'emploi, où les visas accusent un arriéré ; la green card peut donc prendre des années, et la contrepartie est que le bénéficiaire du SIJS ne pourra jamais déposer de pétition pour l'un ou l'autre de ses parents.
+Une auto-pétition VAWA approuvée donne accès à une autorisation de travail et, au cas par cas, à un sursis administratif, et la demande de green card suit les règles de l'immigration familiale : disponible immédiatement si l'agresseur est citoyen américain, après une attente dans la catégorie F2A s'il est résident permanent. Une pétition SIJS approuvée place le jeune dans la quatrième catégorie de préférence fondée sur l'emploi, où les visas accusent un arriéré ; la green card peut donc prendre des années, et la contrepartie est que le bénéficiaire du SIJS ne pourra jamais déposer de pétition pour l'un ou l'autre de ses parents.
 
 ## Déposer plusieurs demandes
 
 Aucune de ces voies n'exclut les autres, et les dossiers les plus solides en mènent souvent deux de front. Une femme qui a fui un compagnon violent à l'étranger, puis a été agressée aux États-Unis, peut demander l'asile et déposer une pétition de visa U. Un adolescent qui a une demande d'asile peut aussi être admissible au SIJS, qui ne dépend pas de la preuve d'une persécution. Une personne qui dépose une auto-pétition VAWA et craint un retour peut aussi demander l'asile.
 
-L'ordre compte pour trois raisons. Le visa U s'accompagne de la dérogation d'inadmissibilité la plus large du droit de l'immigration, sur formulaire I-192, qui peut lever des obstacles qui feraient échouer une green card fondée sur l'asile. Une pétition de visa U ou VAWA en cours peut appuyer une demande de clôture ou de report de la procédure d'expulsion pendant que l'USCIS statue. Enfin, chaque dépôt crée un dossier écrit auquel les autres doivent correspondre ; les déclarations doivent donc être rédigées ensemble. Notre équipe [visa U, visa T et VAWA](/fr/practice-area/key-services/u-visa-vawa-humanitarian-protection) et notre équipe chargée du [statut de jeune immigrant spécial (SIJS)](/fr/practice-area/key-services/special-immigrant-juvenile-status) travaillent aux côtés des avocats en asile précisément pour cette raison. Toutes ces demandes, y compris l'asile, sont confidentielles en vertu de la loi ou de la réglementation, et le gouvernement ne peut pas les divulguer à l'agresseur, au trafiquant ou à votre pays d'origine.
+L'ordre compte pour trois raisons. Le visa U s'accompagne de la dérogation d'inadmissibilité la plus large du droit de l'immigration, sur formulaire I-192, qui peut lever des obstacles qui feraient échouer une green card fondée sur l'asile. Une pétition de visa U ou VAWA en cours peut appuyer une demande de report de la procédure d'expulsion pendant que l'USCIS statue. Enfin, chaque dépôt crée un dossier écrit auquel les autres doivent correspondre ; les déclarations doivent donc être rédigées ensemble. Notre équipe [visa U, visa T et VAWA](/fr/practice-area/key-services/u-visa-vawa-humanitarian-protection) et notre équipe chargée du [statut de jeune immigrant spécial (SIJS)](/fr/practice-area/key-services/special-immigrant-juvenile-status) travaillent aux côtés des avocats en asile précisément pour cette raison. Toutes ces demandes, y compris l'asile, sont confidentielles en vertu de la loi ou de la réglementation, et le gouvernement ne peut pas les divulguer à l'agresseur, au trafiquant ou à votre pays d'origine.
 
 Si vous ne savez pas si l'asile, le visa U, la VAWA ou le SIJS est la bonne voie, une consultation avec Capitol Law Partners permet de passer en revue toutes les options avant tout dépôt. [Planifiez une consultation](https://capitollawpartners.com/fr/schedule).
 

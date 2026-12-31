@@ -11,6 +11,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-16T11:00:10.504-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Göçmenlik Mahkemesi Duruşmasını Kaçırmak: Gıyabi Karar"
   description: >-
@@ -40,13 +41,13 @@ Bildirimi aldıysanız ancak duruşmaya katılamadıysanız, olağanüstü koşu
 
 ### Her zaman: bildirim yapılmaması
 
-Duruşmaya ilişkin yazılı bildirimi hiç almadıysanız süre sınırı yoktur. Federal veya eyalet gözaltısındaysanız ve duruşmaya gelmemeniz sizin kusurunuz değilse de durum aynıdır. Bildirim yapılmaması, bildirimin nereye postalandığına ve mahkemeye güncel adresinizi bildirip bildirmediğinize bağlı bir maddi vakıa sorusudur. Mahkemeye verdiğiniz en son adrese postalanan bildirim, siz hiç görmemiş olsanız bile usulüne uygun bildirim sayılır; normal postanın teslim edildiğine ilişkin karine delillerle çürütülebilse de aşağıdaki adres kuralının bu kadar önemli olmasının nedeni budur.
+Duruşmaya ilişkin yazılı bildirimi hiç almadıysanız süre sınırı yoktur. Federal veya eyalet gözaltısındaysanız ve duruşmaya gelmemeniz sizin kusurunuz değilse de durum aynıdır. Bildirim yapılmaması, bildirimin nereye postalandığına ve hangi adresi vermiş olduğunuza bağlı bir maddi vakıa sorusudur. [Dava başlamadan önce verilmiş olsa bile](https://www.justice.gov/eoir/media/1460146/dl?inline), devlete verdiğiniz en son adrese postalanan bildirim, siz hiç görmemiş olsanız bile usulüne uygun bildirim sayılır; normal postanın teslim edildiğine ilişkin karine delillerle çürütülebilse de aşağıdaki adres kuralının bu kadar önemli olmasının nedeni budur.
 
 Önemli bir sınır: Yüksek Mahkeme 2024'te, ilk Mahkemeye Çıkma Bildirimi bu bilgileri boş bırakmış olsa bile, saati ve yeri belirten bir duruşma bildiriminin gıyabi karar açısından yeterli olduğuna hükmetti. Sonradan gönderilen bir bildirim size ulaştıysa, kusurlu bir NTA tek başına kararı geçersiz kılmaz.
 
 ## Talebin sunulması sınır dışı etmeyi otomatik olarak durdurur
 
-Gıyabi kararı olan herkes için en önemli gerçek budur. INA 240(b)(5)(C) uyarınca, gıyabi kararın kaldırılması talebinin sunulması, göçmenlik hâkimi talep hakkında karar verene kadar sınır dışı edilmenizi otomatik olarak durdurur. Diğer yeniden açma taleplerinin çoğu otomatik durdurma etkisi taşımaz. ICE sizi gözaltına aldıysa veya sınır dışı edilmenizi planladıysa, bu talebi sunmak ilk önceliktir; süre gerektiriyorsa destekleyici deliller sonradan tamamlanabilir.
+Gıyabi kararı olan herkes için en önemli gerçek budur. INA 240(b)(5)(C) uyarınca, gıyabi kararın kaldırılması talebinin sunulması, göçmenlik hâkimi talep hakkında karar verene kadar sınır dışı edilmenizi otomatik olarak durdurur. Diğer yeniden açma taleplerinin çoğu otomatik durdurma etkisi taşımaz. ICE sizi gözaltına aldıysa veya sınır dışı edilmenizi planladıysa, bu talebi sunmak ilk önceliktir. Elinizdeki delilleri talebe ekleyin: genellikle yalnızca bir kez böyle bir talepte bulunabilirsiniz ve durdurma, hâkim karar verdiğinde sona erer.
 
 Talep, kararı veren göçmenlik mahkemesine sunulur ve bir örneği DHS avukatına tebliğ edilir. Talep; ne olduğunu açıklayan yeminli bir beyanı, belgesel delilleri (sağlık kayıtları, ölüm belgeleri, o tarihteki adresinizin kanıtı, varsa zarf veya alındı belgesi) ve dosya yeniden açılırsa takip edeceğiniz koruma başvurularını içermelidir; böylece hâkim yeniden açmanın anlamsız olmayacağını görebilir.
 
@@ -60,7 +61,7 @@ Bir duruşmanın planlanıp planlanmadığından veya kaçırılıp kaçırılma
 
 Hâkim talebi kabul ederse karar kaldırılır ve dosyanız genellikle yeni bir ön duruşmayla (master calendar hearing) yeniden takvime alınır. Ardından, uygun olduğunuz koruma başvuruları dahil, kaçırılan duruşma hiç yaşanmamış gibi devam edersiniz. Karar kaldırıldığında korumaya ilişkin on yıllık engel de ortadan kalkar.
 
-Hâkim talebi reddederse 30 gün içinde Göçmenlik İtiraz Kurulu'na (BIA) itiraz edebilirsiniz. Ancak bu itiraz sınır dışı edilmenizi kendiliğinden durdurmaz. Otomatik durdurma, hâkim karar verdiğinde sona erer; bu nedenle itirazla birlikte Kurul'dan takdire bağlı bir durdurma (discretionary stay) talep edin ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). Kural yalnızca 1 Nisan 1997'den önce başlayan eski sınır dışı etme (deportation) davalarında farklıdır. Bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür; [yeniden açma talebi süreleri ve istisnaları](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) rehberimiz ise gıyabi karar talebinin, diğer yeniden açma taleplerine uygulanan 90 günlük kuralla nasıl bir arada işlediğini açıklar. Karardan sonra gözaltına alındıysanız, [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz aracılığıyla aynı anda kefalet talebinde de bulunulabilir.
+Hâkim talebi reddederse 30 gün içinde Göçmenlik İtiraz Kurulu'na (BIA) itiraz edebilirsiniz (çoğu dosyada bu süreyi 10 güne indirecek bir kural 16 Aralık 2026'dan beri mahkeme kararıyla askıdadır). Ancak bu itiraz sınır dışı edilmenizi kendiliğinden durdurmaz. Otomatik durdurma, hâkim karar verdiğinde sona erer; bu nedenle itirazla birlikte Kurul'dan takdire bağlı bir durdurma (discretionary stay) talep edin ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). Kural yalnızca 1 Nisan 1997'den önce başlayan eski sınır dışı etme (deportation) davalarında farklıdır. Bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür; [yeniden açma talebi süreleri ve istisnaları](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) rehberimiz ise gıyabi karar talebinin, diğer yeniden açma taleplerine uygulanan 90 günlük kuralla nasıl bir arada işlediğini açıklar. Karardan sonra gözaltına alındıysanız, hâkim kefalet talebinizi genellikle ancak gıyabi karar kaldırıldıktan sonra değerlendirebilir; bu süreçteki seçeneklerinizi [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz inceleyebilir.
 
 Duruşmaların normalde nasıl ilerlediği ve ön duruşmanın amacı hakkında bilgi için [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) sayfamıza göz atabilirsiniz.
 

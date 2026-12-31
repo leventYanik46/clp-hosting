@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-09-11T10:42:34.129-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "ICE Gözaltısı İçin 2241 Habeas Başvurusu Nedir"
   description: >-
@@ -38,13 +39,13 @@ Habeas'ın yapmadığı şey, sınır dışı etme kararınızı incelemektir. F
 
 Habeas başvurusu sizi tutan kişiye karşı yapılır ve *Rumsfeld v. Padilla* kararına göre bu kişi genellikle, fiziksel olarak tutulduğunuz federal bölgedeki doğrudan gözetim sorumlusu, yani cezaevi müdürü veya tesis yöneticisidir. Başvurularda teamül olarak ICE saha ofisi müdürü, İç Güvenlik Bakanı ve ABD Adalet Bakanı (Attorney General) da taraf olarak gösterilir. Yanlış bölgede veya yanlış gözetim sorumlusuna karşı başvurmak genellikle davayı tamamen sona erdirmez, ancak devlet davanın reddi veya nakli için talepte bulunurken haftalar kaybettirir; gözaltındaki bir kişinin ise kaybedecek haftası yoktur.
 
-Yetkili yer ikinci bir nedenle de önemlidir. Federal bölge mahkemeleri, denetimsiz giriş yapan kişilerin göçmenlik hâkiminden kefalet alıp alamayacağı ve uzun süreli gözaltı duruşmasında ispat yükünün devlete ait olup olmadığı dahil, gözaltıyla ilgili birçok soruda farklı sonuçlara varmıştır. Başvurunuza uygulanacak hukuk, tutulduğunuz bölgenin ve dairenin hukukudur.
+Yetkili yer ikinci bir nedenle de önemlidir: başvurunuza uygulanacak hukuk, tutulduğunuz bölgenin ve dairenin hukukudur. Ülkeye denetimsiz giriş yaptıysanız, bir göçmenlik hâkiminin kefalet belirleyip belirleyemeyeceğini de bu belirler. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri buna hayır demektedir. New York, Virginia ve Maryland dahil diğer bütün eyaletlere bakan istinaf mahkemeleri ise ABD'de yaşarken gözaltına alınan kişiler için evet demektedir. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html); bu nedenle başka bir eyalete nakil gerçekleşmeden önce hemen bir avukatı arayın. Mahkemeler, uzun süreli gözaltı duruşmasında ispat yükünün devlete ait olup olmadığı konusunda da farklı sonuçlara varmaktadır.
 
 ## 2241 habeas başvurusu nasıl ilerler
 
 Başvuru, bir hukuki mütalaa ve gözaltı kayıtlarıyla birlikte sunulur: Mahkemeye Çıkma Bildirimi (Notice to Appear), Form I-286 gözaltı kararı, varsa kefalet kararı ve göçmenlik hâkiminin kararı. Nakil veya sınır dışı etme yakınsa, mahkemeden karar verene kadar her ikisini de yasaklamasını isteyen bir geçici tedbir kararı (temporary restraining order) talebi aynı gün sunulur. Mahkemeler genellikle devlete, savunma (return) olarak adlandırılan bir yazıyla kısa bir süre içinde cevap vermesini emreder. Siz de bazen traverse olarak adlandırılan bir cevaba cevap dilekçesi sunarsınız. Başvuruların çoğu dosya üzerinden karara bağlanır; azınlıkta kalan bir kısmında duruşma yapılır. Jüri yoktur.
 
-Çareler pratiktir. Mahkeme derhal serbest bırakmaya, şartlı serbest bırakmaya, belirli bir gün sayısı içinde göçmenlik hâkimi önünde kefalet duruşması yapılmasına ve birçok bölgede tehlike veya kaçma riskine ilişkin ispat yükünün sizde değil devlette olduğu bir duruşmaya karar verebilir. Ayrıca bölge dışına nakli yasaklayabilir ve ICE'ın gözaltı kararı için bir süre belirleyebilir. [ICE gözaltısındaki biri için habeas başvurusu](/tr/ice-gozaltisindaki-yakin-icin-habeas-basvurusu) rehberimiz, başvuru hazırlanmadan önce ailelerin neleri toplaması gerektiğini anlatır.
+Çareler pratiktir. Mahkeme derhal serbest bırakmaya, şartlı serbest bırakmaya, belirli bir gün sayısı içinde göçmenlik hâkimi önünde kefalet duruşması yapılmasına ve bazı bölgelerde tehlike veya kaçma riskine ilişkin ispat yükünün sizde değil devlette olduğu bir duruşmaya karar verebilir. Ayrıca bölge dışına nakli yasaklayabilir ve ICE'ın gözaltı kararı için bir süre belirleyebilir. [ICE gözaltısındaki biri için habeas başvurusu](/tr/ice-gozaltisindaki-yakin-icin-habeas-basvurusu) rehberimiz, başvuru hazırlanmadan önce ailelerin neleri toplaması gerektiğini anlatır.
 
 ## Habeas, kefalet duruşması ve mandamus arasındaki farklar
 

@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-sunset-glow.jpg
 publishDate: 2026-10-15T08:13:36.582-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Déclaration d'asile : structure, détails et preuves"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Une déclaration d'asile doit être précise, chronologique, cohérente avec l'I-589 et étayée. La structurer et combler les lacunes que repèrent les agents.
 ---
-Le formulaire I-589 vous laisse quelques lignes pour expliquer pourquoi vous craignez un retour. C'est dans la déclaration d'asile que vous racontez réellement votre histoire : une déclaration signée et datée, généralement de cinq à quinze pages, que l'agent de l'asile ou le juge de l'immigration lit avant de vous rencontrer et à laquelle votre témoignage est ensuite comparé. Une bonne déclaration fait de l'entretien une simple confirmation. Une mauvaise déclaration crée les incohérences qui font échouer les dossiers. Notre équipe chargée des [demandes d'asile sur formulaire I-589](/fr/practice-area/key-services/affirmative-asylum-applications) consacre plus d'heures à la déclaration qu'à tout autre document du dossier, et cet article explique comment elle se construit : ce qu'elle doit accomplir, comment la structurer, quel niveau de détail y faire figurer et comment traiter les éléments que vous ne pouvez pas prouver.
+Le formulaire I-589 vous laisse quelques lignes pour expliquer pourquoi vous craignez un retour. C'est dans la déclaration d'asile que vous racontez réellement votre histoire : une déclaration signée et datée, généralement de cinq à quinze pages, que l'agent de l'asile ou le juge de l'immigration lit avant de vous rencontrer et à laquelle votre témoignage est ensuite comparé. Une bonne déclaration fait de l'entretien une simple confirmation. Une mauvaise déclaration crée les incohérences qui font échouer les dossiers. Elle peut aussi être tout ce que l'agent lira : depuis le 28 juillet 2026, [une règle actuellement contestée en justice](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permet à l'USCIS de renvoyer certains dossiers devant le tribunal de l'immigration sans entretien, par exemple lorsque la demande a été déposée hors délai. Notre équipe chargée des [demandes d'asile sur formulaire I-589](/fr/practice-area/key-services/affirmative-asylum-applications) consacre plus d'heures à la déclaration qu'à tout autre document du dossier, et cet article explique comment elle se construit : ce qu'elle doit accomplir, comment la structurer, quel niveau de détail y faire figurer et comment traiter les éléments que vous ne pouvez pas prouver.
 
 ## Ce que doit accomplir une déclaration d'asile
 
@@ -57,7 +58,7 @@ Le REAL ID Act permet au décideur d'exiger des preuves corroborantes pour tout 
 
 ## Les erreurs qui font perdre des dossiers
 
-La déclaration n'est ni signée ni datée, ou l'attestation de traduction manque. Elle a été rédigée par un notario ou un simple préparateur de documents et réutilisée d'un client à l'autre. Elle exagère, si bien que le demandeur s'en éloigne lorsqu'il est interrogé. Elle omet un événement qui ressurgit ensuite pendant l'entretien. Elle n'a jamais été mise à jour après le dépôt, si bien que de nouvelles menaces, un nouvel enfant ou un changement d'adresse n'apparaissent nulle part dans le dossier. Chacune de ces erreurs peut être évitée par une relecture supplémentaire avant le dépôt et une autre avant [l'entretien lui-même](/fr/deroulement-entretien-asile-uscis).
+La déclaration n'est ni signée ni datée, ou l'attestation de traduction manque. Elle a été rédigée par un notario ou un simple préparateur de documents et réutilisée d'un client à l'autre. Elle exagère, si bien que le demandeur s'en éloigne lorsqu'il est interrogé. Elle omet un événement qui ressurgit ensuite pendant l'entretien. Elle n'a jamais été mise à jour après le dépôt, si bien que de nouvelles menaces, un nouvel enfant ou un changement d'adresse n'apparaissent nulle part dans le dossier. Chacune de ces erreurs peut être évitée par une relecture supplémentaire avant le dépôt et une autre avant [l'entretien lui-même](/fr/deroulement-entretien-asile-uscis), assez tôt pour que toute mise à jour parvienne au bureau de l'asile au moins 14 jours calendaires à l'avance.
 
 Si vous remplissez le formulaire I-589 pour la première fois, gardez à l'esprit que la déclaration doit concorder avec chacune de ses rubriques ; notre page [asile et protection humanitaire](/fr/practice-area/key-services/asylum-and-humanitarian-protection) présente les voies qui restent ouvertes si la demande d'asile elle-même est exclue.
 

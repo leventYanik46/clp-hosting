@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-09-08T08:36:18.226-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Sonrası I-485: İltica Sahipleri İçin Belge Listesi"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     İltica sonrası I-485: iltica kararının kanıtı, Form I-693, kimlik belgeleri, seyahat geçmişi, mahkeme kayıtları, ücret muafiyeti ve eksik belge çözümleri.
 ---
-İltica sonrası I-485 başvurusu, çoğu green card başvurusundan daha basittir. Dilekçe, sponsor, mali destek taahhüdü (affidavit of support) veya beklenmesi gereken bir öncelik tarihi (priority date) yoktur. Yine de kanıtların eksiksiz olması gerekir, çünkü iltica kararının kanıtının veya sağlık muayenesinin eksik olması, başvurunun iadesine ya da süreci aylarca uzatan bir ek delil talebine yol açar. [İltica sahipleri için statü düzeltmesi](/tr/practice-area/key-services/green-card-through-asylum) uygulamamız paketi aşağıdaki sırayla hazırlar; bu kontrol listesi, iltica sahiplerinin en sık hata yaptığı kalemleri de belirtir. Önce bir yıllık bulunma süresini tamamladığınızı teyit edin; bunu [iltica sahibinin green card'a ne zaman başvurabileceği](/tr/iltica-sahibi-green-card-basvurusu-ne-zaman) hakkındaki yazımızda açıklıyoruz. Erken dosyalanırsa dünyanın en iyi dosyası bile iade edilir.
+İltica sonrası I-485 başvurusu, çoğu green card başvurusundan daha basittir. Dilekçe, sponsor, mali destek taahhüdü (affidavit of support) veya beklenmesi gereken bir öncelik tarihi (priority date) yoktur. Yine de kanıtların eksiksiz olması gerekir, çünkü iltica kararının kanıtının veya sağlık muayenesinin eksik olması, başvurunun iadesine, reddine ya da süreci aylarca uzatan bir ek delil talebine yol açabilir. [İltica sahipleri için statü düzeltmesi](/tr/practice-area/key-services/green-card-through-asylum) uygulamamız paketi aşağıdaki sırayla hazırlar; bu kontrol listesi, iltica sahiplerinin en sık hata yaptığı kalemleri de belirtir. Önce bir yıllık fiziksel bulunma sürenizin ne zaman dolacağını belirleyin, çünkü USCIS bu süreyi dosyaya karar verirken ölçer; sürenin nasıl sayıldığını ve erken başvurmanın bedelini [iltica sahibinin green card'a ne zaman başvurabileceği](/tr/iltica-sahibi-green-card-basvurusu-ne-zaman) hakkındaki yazımızda açıklıyoruz.
 
 ## İltica kararının kanıtı: iltica sonrası I-485 başvurusunun özü
 
@@ -40,7 +41,7 @@ Onay mektubu kaybolduysa, onsuz başvuru yapmayın. Dosyanızın bir kopyasını
 
 ## Fiziksel bulunmanın kanıtı ve seyahat kaydı
 
-USCIS, karardan bu yana en az bir yıl ABD'de bulunduğunuzu görmek ister. Kira sözleşmeleri, maaş bordroları, W-2 formları, vergi beyannameleri, okul kayıt belgeleri ve tarihli tıbbi kayıtlar bunu karşılar. Ardından karardan bu yana ülke dışına yaptığınız her seyahati çıkış ve dönüş tarihleri ile varış yeriyle birlikte listeleyin ve mülteci seyahat belgesinin sayfalarının ve giriş damgalarının kopyalarını ekleyin. Yurt dışında geçirilen günler bir yıla dahil edilmez; bu nedenle USCIS uygunluk tarihinizi bu listeyle kontrol eder ve listenin pasaportunuzla ve hükümetin kendi giriş kayıtlarıyla örtüşmesi gerekir. Kendi ülkenize yapılan bir seyahatin bu listede yeri yoktur, çünkü iltica kararının kendisinin yeniden incelenmesine davetiye çıkarır.
+USCIS, karardan bu yana en az bir yıl ABD'de bulunduğunuzu görmek ister. Kira sözleşmeleri, maaş bordroları, W-2 formları, vergi beyannameleri, okul kayıt belgeleri ve tarihli tıbbi kayıtlar bunu karşılar. Ardından karardan bu yana ülke dışına yaptığınız her seyahati çıkış ve dönüş tarihleri ile varış yeriyle birlikte listeleyin ve mülteci seyahat belgesinin sayfalarının ve giriş damgalarının kopyalarını ekleyin. Yurt dışında geçirilen günler bir yıla dahil edilmez; bu nedenle USCIS uygunluk tarihinizi bu listeyle kontrol eder ve listenin pasaportunuzla ve hükümetin kendi giriş kayıtlarıyla örtüşmesi gerekir. Kendi ülkenize gittiyseniz bu seyahati listeden çıkarmayın, çünkü eksik bildirim gerçeğe aykırı beyan sayılabilir. Başvurudan önce bir avukatla görüşün: böyle bir seyahat, iltica kararının kendisinin yeniden incelenmesine davetiye çıkarır.
 
 ## Form I-693: sağlık muayenesi
 
@@ -58,7 +59,7 @@ Dünyanın herhangi bir yerindeki her gözaltı, ceza tutanağı veya suçlama i
 - Sizi bir avukat temsil ediyorsa Form G-28.
 - Karar vericinin her belgeyi bulabilmesi için bir kapak yazısı ve ek dizini.
 
-Dosyaladığınız her şeyin eksiksiz bir kopyasını saklayın. Formun kendisinin de, isimlerin yazılışından önceki vatandaşlıklar ve üyeliklerle ilgili sorulara kadar kendine özgü tuzakları vardır; [Form I-485'in nasıl doldurulacağını anlatan rehberimiz](/tr/i-485-formu-nedir-nasil-doldurulur) bunları ele alır. Başvuru yapıldıktan sonra USCIS bir alındı belgesi düzenler, biyometrik randevu verir ve sizi saha ofisinde mülakata çağırabilir. Bu listedeki herhangi bir kalem eksikse, eksik bir başvuru dosyalayıp ek delil talebi gelmesini ummayın; dosyayı tamamlamak için kısa bir gecikme, bir ek delil talebinin (RFE) mal olacağı aylardan daha ucuzdur. Durumunuzun iltica sahibi kategorisine uyup uymadığından emin değilseniz, [iltica ve insani koruma seçeneklerine genel bakış](/tr/practice-area/key-services/asylum-and-humanitarian-protection) sayfamız bu noktaya götüren yolları açıklar.
+Dosyaladığınız her şeyin eksiksiz bir kopyasını saklayın. Formun kendisinin de, isimlerin yazılışından önceki vatandaşlıklar ve üyeliklerle ilgili sorulara kadar kendine özgü tuzakları vardır; [Form I-485'in nasıl doldurulacağını anlatan rehberimiz](/tr/i-485-formu-nedir-nasil-doldurulur) bunları ele alır. Başvuru yapıldıktan sonra USCIS bir alındı belgesi düzenler, biyometrik randevu verir ve sizi saha ofisinde mülakata çağırabilir. Bu listedeki herhangi bir kalem eksikse, eksik bir başvuru dosyalayıp ek delil talebi (RFE) gelmesini ummayın: 5 Ağustos 2026'dan beri USCIS, zorunlu bir delil eksikse [önce delil istemeden başvuruyu reddedebiliyor](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6). Dosyayı tamamlamak için kısa bir gecikme daha az maliyetlidir. Durumunuzun iltica sahibi kategorisine uyup uymadığından emin değilseniz, [iltica ve insani koruma seçeneklerine genel bakış](/tr/practice-area/key-services/asylum-and-humanitarian-protection) sayfamız bu noktaya götüren yolları açıklar.
 
 İltica sahibi olarak bir I-485 paketi hazırlıyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede paketi gönderilmeden önce gözden geçirebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

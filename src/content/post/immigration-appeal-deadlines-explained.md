@@ -11,6 +11,7 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-04T12:29:19.459-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Immigration Appeal Deadlines: 30 and 90 Day Rules"
   description: >-
@@ -24,7 +25,7 @@ Most immigration appeal deadlines are 30 days, they run from the date on the dec
 
 ## Appeals from an immigration judge: 30 days to the Board
 
-If an immigration judge orders you removed or denies relief, the Notice of Appeal on Form EOIR-26 must be received by the Board of Immigration Appeals within 30 calendar days of the decision. Received means in the Board's hands, not postmarked. The regulations give the Board no authority to extend the period. If the decision was given orally at the hearing, the clock starts that day. A timely appeal has one large benefit beyond review: it automatically stays removal while the Board decides, which other filings do not. See [whether an immigration appeal stops deportation](/does-immigration-appeal-stop-deportation).
+If an immigration judge orders you removed or denies relief, the Notice of Appeal on Form EOIR-26 must be received by the Board of Immigration Appeals within 30 calendar days of the decision. Received means in the Board's hands, not postmarked. The regulations give the Board no authority to extend the period. A [November 2026 rule](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) would cut it to 10 days in most cases, except for certain asylum decisions. A federal court put that change on hold on December 16, 2026, but it could still come, so file as early as you can. If the decision was given orally at the hearing, the clock starts that day. A timely appeal of a removal order has one large benefit beyond review: it automatically stays removal while the Board decides, which most other filings do not. See [whether an immigration appeal stops deportation](/does-immigration-appeal-stop-deportation).
 
 Appeals of custody and bond decisions follow the same 30-day rule but run on a separate track from the removal case itself.
 
@@ -41,12 +42,12 @@ The 90-day limit has real exceptions:
 - A motion to reopen based on changed country conditions in an asylum case may be filed at any time if the evidence was unavailable at the original hearing.
 - A motion to rescind an in absentia removal order may be filed within 180 days if exceptional circumstances kept you from the hearing, and at any time if you never received proper notice or were in government custody.
 - A joint motion, filed with the government's agreement, is not time-limited.
-- Ineffective assistance by prior counsel can support equitable tolling in many circuits, provided you meet the procedural requirements for raising it.
-- The Board and the immigration judge retain limited authority to reopen on their own motion, though they use it sparingly.
+- Ineffective assistance by prior counsel has supported equitable tolling in many circuits, if the procedural requirements for raising it are met. In November 2026 the Board held that it and the judges have no power to extend deadlines for reasons of fairness, so this is much less certain than before.
+- The Board and the immigration judge have had limited authority to reopen on their own motion, which they use sparingly. A December 2026 decision of the Attorney General puts it in doubt.
 
 ## Petitions for review: 30 days to the court of appeals
 
-If the Board dismisses your appeal, the next step is a petition for review in the federal court of appeals for the circuit where the immigration judge completed the case. The petition must be filed within 30 days of the Board's decision. Courts treat this deadline as strict and do not extend it. Filing a motion to reopen with the Board does not pause the 30 days for the original decision; each Board order carries its own petition-for-review clock, and a person who wants both must file both.
+If the Board dismisses your appeal, the next step is a petition for review in the federal court of appeals for the circuit where the immigration judge completed the case. The petition must be filed within 30 days of the Board's decision. Courts enforce this deadline strictly. Do not count on extending it. Filing a motion to reopen with the Board does not pause the 30 days for the original decision; each Board order carries its own petition-for-review clock, and a person who wants both must file both.
 
 ## Federal lawsuits and FOIA appeals
 
@@ -60,7 +61,7 @@ If an agency withholds records or says it has none, you may file an administrati
 
 ## How to protect an immigration appeal deadline
 
-Photograph the decision and its envelope the day it arrives. Count the days on a calendar, treating the decision date as day zero. For the Board, send the filing so that it arrives with days to spare and keep proof of delivery. If the deadline is within a week, call a lawyer the same day; a short filing that preserves the appeal can be supplemented with a brief later, while a perfect brief filed on day 31 cannot be heard at all.
+Photograph the decision and its envelope the day it arrives. Count the days on a calendar, treating the decision date as day zero. For the Board, send the filing so that it arrives with days to spare and keep proof of delivery. If the deadline is within a week, call a lawyer the same day; a short filing that names each error can be supplemented with a brief later, while a perfect brief filed on day 31 cannot be heard at all.
 
 If a decision has just arrived and you are not sure which deadline applies, a consultation with Capitol Law Partners can fix the date and the forum before the clock runs. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

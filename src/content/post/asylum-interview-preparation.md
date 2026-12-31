@@ -9,20 +9,23 @@ tags:
   - Immigration
 image: /images/asylum-interview-preparation.jpg
 publishDate: 2026-10-17T09:00:33.062-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/asylum-interview-preparation
   description: >-
-    Prepare for your USCIS asylum interview with this guide to common questions, credibility factors, and evidence tips.
+    Prepare for your USCIS asylum interview with this guide to common questions, credibility factors, the interpreter rule, and evidence deadlines.
   title: "Asylum Interview Prep: Questions and How to Answer"
 seo:
   description: >-
-    Prepare for your USCIS asylum interview with this guide to common questions, credibility factors, and evidence tips.
+    Prepare for your USCIS asylum interview with this guide to common questions, credibility factors, the interpreter rule, and evidence deadlines.
   canonicalOverride: https://capitollawpartners.com/asylum-interview-preparation
   title: "Asylum Interview Prep: Questions and How to Answer"
 ---
 ## What Happens at the Asylum Interview
 
-The affirmative asylum interview is the central event in your case. It is where a USCIS asylum officer evaluates your claim, assesses your credibility, and makes a recommendation on whether to grant asylum. Preparation directly affects the outcome.
+The affirmative asylum interview is the central event in your case. It is where a USCIS asylum officer evaluates your claim, assesses your credibility, and decides, subject to a supervisor's review, whether to grant asylum. Preparation directly affects the outcome.
+
+Not every case gets an interview. Since July 28, 2026, [a rule now challenged in court](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) lets USCIS refer some cases to immigration court without one, for example when the application was filed late, so your evidence should go in with the form.
 
 The interview typically takes place at a USCIS asylum office. It is not a courtroom proceeding; there is no judge. The setting is closer to a formal meeting. The officer, you, your attorney (if you have one), and an interpreter (if needed) are usually in the room.
 
@@ -30,7 +33,7 @@ The interview typically takes place at a USCIS asylum office. It is not a courtr
 
 **Review your I-589 thoroughly.** The officer has your application and will ask questions based on what you wrote. If there are any errors, update them before the interview. If circumstances have changed since you filed, prepare a supplemental declaration.
 
-**Prepare a supplemental evidence packet.** Even if you submitted evidence with your application, bring updated country condition reports, any new corroborating documents, and organized copies of everything you previously submitted. Having original documents available is important.
+**Prepare a supplemental evidence packet.** Even if you submitted evidence with your application, gather updated country condition reports and any new corroborating documents. They must reach the asylum office [at least 14 calendar days before the interview](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum); later evidence may be left out or may delay the interview. Bring your original documents and organized copies of everything you submitted.
 
 **Practice telling your story.** Your account needs to be consistent, detailed, and organized chronologically. Practice with your attorney or a trusted person. Focus on the key events: what happened, when, where, who was involved, how it connects to a protected ground, and why you cannot return.
 
@@ -60,13 +63,13 @@ If you made an error on your I-589 or left something out, address it proactively
 
 ## The Interpreter
 
-If you are not fluent in English, you should bring a qualified interpreter. USCIS will provide one if you request in advance, but many applicants prefer to bring their own. The interpreter should be fluent in both languages, neutral (not a close family member involved in the case), and familiar with interpreting in formal settings.
+If you are not fluent in English, you must bring your own interpreter. Since September 13, 2023, [USCIS provides only sign language interpreters](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Your interpreter must be at least 18 and fluent in both languages, and may not be your attorney, a witness in your case, or a representative of your home government. If you come without one, USCIS cancels the interview, counts the delay against you, and may treat you as if you had not appeared. Choose someone neutral (not a close family member involved in the case) who is familiar with interpreting in formal settings.
 
 If during the interview you feel the interpreter is not accurately conveying your words, speak up immediately. Interpretation errors can create apparent inconsistencies in your testimony.
 
 ## After the Interview
 
-The officer makes a recommendation, which is reviewed by a supervisory asylum officer. You typically do not receive a decision at the interview. For affirmative cases, the decision is usually available for pickup or mailed within a few weeks to months, though timelines vary.
+A supervisory asylum officer reviews the officer's decision. You typically do not receive it at the interview: in most cases you return to the asylum office to collect it, and in others it comes by mail. If you have to miss the interview, USCIS reschedules only for exceptional circumstances that you prove.
 
 If you have an upcoming asylum interview and want to prepare with an attorney, [schedule a consultation with Capitol Law Partners](https://capitollawpartners.com/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - FOIA
 image: ~/assets/images/practice-areas/flag-on-federal-building.jpg
 publishDate: 2026-09-29T14:11:39.760-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "CBP FOIA Request: Your Entry, Exit and Inspection Records"
   description: >-
@@ -45,13 +46,13 @@ Visa records and the officer's reasons for a refusal at a consulate are State De
 
 ## Why these records change cases
 
-Unlawful presence begins when an authorized stay ends, and the authorized stay is defined by the I-94, not the visa. A person who believes they left on time may discover an overstay of months, with a three-year bar attached. A person who recalls being turned around at an airport may discover a formal expedited removal order, which carries a five-year bar on reentry and makes any later entry without inspection a permanent bar problem. A statement signed at the border under pressure may contain an admission of intent to work or a false claim to citizenship that will surface in an adjustment or naturalization interview.
+Unlawful presence begins when an authorized stay ends, and the authorized stay is defined by the I-94, not the visa. A person who believes they left on time may discover an overstay of more than 180 days, with a three-year bar attached. A person who recalls being turned around at an airport may discover a formal expedited removal order, which carries a five-year bar on reentry and makes any later entry without inspection a permanent bar problem. A statement signed at the border under pressure may contain an admission of intent to work or a false claim to citizenship that will surface in an adjustment or naturalization interview.
 
-On the other side, the records help. They prove an inspected admission for purposes of adjusting status, document physical presence and continuous residence, and establish the exact departure dates that a waiver or a bar calculation turns on. Our [citizenship and naturalization](/practice-area/key-services/citizenship-and-naturalization) page explains why travel history is one of the most examined parts of an N-400, and [what is in your A-file](/what-is-in-your-a-file) explains why the USCIS file alone does not capture border encounters completely.
+On the other side, the records help. They prove an inspected admission for purposes of adjusting status, document physical presence and continuous residence, and establish the exact departure dates that a waiver or a bar calculation turns on. Trips on advance parole belong in that calculation now: one that began on or after August 14, 2026 [counts as a departure for the three- and ten-year bars](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5), while an earlier one does not. Our [citizenship and naturalization](/practice-area/key-services/citizenship-and-naturalization) page explains why travel history is one of the most examined parts of an N-400, and [what is in your A-file](/what-is-in-your-a-file) explains why the USCIS file alone does not capture border encounters completely.
 
 ## How to file the CBP FOIA request
 
-CBP accepts requests through its online FOIA portal, where you create an account and upload documents, and by mail. Include your full name and other names used, date of birth, country of citizenship, all passport numbers you have traveled on, your A-number if any, and the approximate dates and ports of entry you are asking about. Because the records are about you, include a signed verification of identity under penalty of perjury or a notarized statement, and a signed authorization if a lawyer is to receive the records. Describe what you want: travel history for a date range, records of a specific encounter, or all records pertaining to you. Specific descriptions produce faster and more complete results. The statutory response time is 20 working days, extendable by 10, though CBP requests involving inspection records often take longer.
+CBP [takes requests only online](https://www.cbp.gov/site-policy-notices/foia), through the SecureRelease portal, where you create an account and upload documents, or through FOIA.gov. Since January 22, 2026 it no longer accepts them on paper, by fax or by email. Include your full name and other names used, date of birth, country of citizenship, all passport numbers you have traveled on, your A-number if any, and the approximate dates and ports of entry you are asking about. Because the records are about you, include a signed verification of identity under penalty of perjury or a notarized statement, and a signed authorization if a lawyer is to receive the records. Describe what you want: travel history for a date range, records of a specific encounter, or all records pertaining to you. Specific descriptions produce faster and more complete results. The statutory response time is 20 working days, extendable by 10, though CBP requests involving inspection records often take longer.
 
 ## Reading the response
 

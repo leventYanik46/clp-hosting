@@ -12,6 +12,7 @@ tags:
   - Travel
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-08T08:30:08.669-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylee Travel Abroad: Refugee Travel Document Rules"
   description: >-
@@ -27,7 +28,7 @@ Yes, an asylee can travel abroad before getting a green card, but only with a re
 
 A refugee travel document is the asylee's passport substitute. You apply for it on Form I-131 while you are in the United States, attend biometrics, and receive a booklet that most countries accept for entry under the same visa rules they apply to your nationality or stricter ones; check with the destination's consulate before you book. The document is valid for one year from issuance and cannot be extended, so a long trip needs a document issued close to the departure date. Apply well before travel; processing varies, and the USCIS processing-times page is the only reliable estimate. Each derivative asylee, including children, needs their own document.
 
-If you leave without one, USCIS can issue a refugee travel document to an asylee who is already abroad, but only within a year of departure, only at its discretion, and only after an explanation of why you did not apply first. Do not plan on it. Carry your asylum approval letter and I-94 record with the travel document, because an inspector at the port of entry may ask for both.
+If you leave without one, USCIS can issue a refugee travel document to an asylee who is already abroad, but only within a year of departure, only at its discretion, and only after an explanation of why you did not apply first. Do not plan on it. If you spent more than 180 days in the United States without lawful status after turning 18 and before you applied for asylum, any departure, [even with a refugee travel document](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility), can also trigger the three-year or ten-year unlawful presence bar. An asylee can ask USCIS to [waive that bar](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3) on Form I-602, but get advice before the trip. Carry your asylum approval letter and I-94 record with the travel document, because an inspector at the port of entry may ask for both.
 
 ## Why using your home passport is a problem
 
@@ -41,7 +42,7 @@ There are rare cases where a return is defensible: a parent dying, with a short 
 
 ## How travel affects the one-year clock
 
-Eligibility for the green card requires one year of physical presence after the grant. Days outside the United States do not count. A three-week trip in the first year moves your eligibility date three weeks past the anniversary of the grant; a six-month stay abroad moves it six months and invites questions about whether you have resettled elsewhere. Keep a log of every trip with dates and destinations, because the I-485 asks for it and USCIS compares it with the government's entry records. Our post on [when an asylee can apply for a green card](/when-can-asylee-apply-for-green-card) explains the counting; the [asylee I-485 document list](/asylee-i-485-documents-checklist) shows how the travel history is presented.
+Approval of the green card requires one year of physical presence after the grant, [measured when USCIS decides the case](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). Days outside the United States do not count. A three-week trip in the first year moves the day you complete that year to three weeks past the anniversary of the grant; a six-month stay abroad moves it six months and invites questions about whether you have resettled elsewhere. Keep a log of every trip with dates and destinations, because the I-485 asks for it and USCIS compares it with the government's entry records. Our post on [when an asylee can apply for a green card](/when-can-asylee-apply-for-green-card) explains the counting; the [asylee I-485 document list](/asylee-i-485-documents-checklist) shows how the travel history is presented.
 
 ## Travel while the I-485 is pending
 

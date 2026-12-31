@@ -1,7 +1,7 @@
 ---
 title: "When Can an Asylee Apply for a Green Card?"
 excerpt: >-
-  An asylee can file Form I-485 after one year of physical presence following the grant. Which date starts the clock, how travel counts, and when family files.
+  The asylee green card needs one year of physical presence, measured when USCIS decides. Which date starts the clock, how travel counts, and when family files.
 category: Immigration Law
 lang: en
 translationGroup: when-can-asylee-apply-for-green-card
@@ -12,38 +12,39 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-09-25T17:58:45.423-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylee Green Card: The One-Year Rule and Who Files When"
   description: >-
-    An asylee can apply for a green card after one year of physical presence following the grant. How to count the year, when family files, and why delay costs.
+    The asylee green card needs one year of physical presence, measured when USCIS decides. When to file Form I-485, how travel counts, and when family files.
 seo:
   title: "Asylee Green Card: The One-Year Rule and Who Files When"
   description: >-
-    An asylee can apply for a green card after one year of physical presence following the grant. How to count the year, when family files, and why delay costs.
+    The asylee green card needs one year of physical presence, measured when USCIS decides. When to file Form I-485, how travel counts, and when family files.
 ---
-An asylee can apply for a green card after one year of physical presence in the United States following the grant of asylum. That sentence hides three questions people get wrong: which date starts the year, whether time spent abroad counts, and when a spouse or child files. It also hides a fourth, because the law sets no deadline for asylee adjustment, and many people read no deadline as no hurry. Our [green card through asylum](/practice-area/key-services/green-card-through-asylum) practice handles Form I-485 for principal and derivative asylees, and this post answers all four questions in the order they come up.
+An asylee needs one year of physical presence in the United States after the grant of asylum to get a green card, and USCIS measures that year when it decides the case, not when you file. That rule hides three questions people get wrong: which date starts the year, whether time spent abroad counts, and when a spouse or child files. It also hides a fourth, because the law sets no deadline for asylee adjustment, and many people read no deadline as no hurry. Our [green card through asylum](/practice-area/key-services/green-card-through-asylum) practice handles Form I-485 for principal and derivative asylees, and this post answers all four questions in the order they come up.
 
 ## The asylee green card one-year rule
 
-The statute, INA 209(b), lets USCIS adjust the status of an asylee who has been physically present in the United States for at least one year after being granted asylum. The year starts on the date of the grant. For an affirmative case that is the date on the USCIS approval letter, not the date of a recommended approval. For a case won in immigration court it is the date of the judge's order; if the government appealed that order, ask counsel which date controls before you count, because the grant must be final.
+The statute, INA 209(b), lets USCIS adjust the status of an asylee who has been physically present in the United States for at least one year after being granted asylum. The year starts on the date of the grant. For an affirmative case that is the date on the USCIS approval letter. For a case won in immigration court it is the date of the judge's order; if the government appealed that order, ask counsel which date controls before you count, because the grant must be final.
 
-Physical presence means days inside the country. A trip abroad does not reset the clock, but the days you were away do not count toward it, so an asylee who spent six weeks outside the United States during the first year becomes eligible six weeks later than the anniversary. Keep a list of every departure and return with dates; USCIS will ask for it on the I-485, and your own record is more reliable than a reconstruction from passport stamps.
+Physical presence means days inside the country. A trip abroad does not reset the clock, but the days you were away do not count toward it, so an asylee who spent six weeks outside the United States during the first year completes the year six weeks later than the anniversary. Keep a list of every departure and return with dates; USCIS will ask for it on the I-485, and your own record is more reliable than a reconstruction from passport stamps.
 
-File on or after the day the year is complete. An I-485 filed early is rejected or denied, and the filing fee is not refunded.
+You may file before the year is complete, because [USCIS checks the year when it decides the application](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees), not when it receives it. Filing early has a price: USCIS may ask you for more evidence, and it says a case may be processed more quickly if you wait until one year after the grant. Talk the timing through with a lawyer before you choose.
 
 ## The other requirements USCIS checks
 
-The one-year rule is the gate, but four more conditions apply under INA 209(b) and 8 CFR 209.2. Your asylum must not have been terminated. You must continue to meet the definition of a refugee, or be the spouse or child of someone who does, which is why a return trip to your home country before adjustment is dangerous. You must not have firmly resettled in another country. And you must be admissible, or qualify for a waiver on Form I-602; asylees are exempt from the public charge, labor certification, and entry document grounds, and most other grounds can be waived, which our post on [inadmissibility waivers for asylees](/asylee-inadmissibility-waiver-i-602) explains.
+The one-year rule is the gate, but four more conditions apply under INA 209(b) and 8 CFR 209.2, and approval is discretionary even when you meet them all. Your asylum must not have been terminated. You must continue to meet the definition of a refugee, or be the spouse or child of someone who does, which is why a return trip to your home country before adjustment is dangerous. You must not have firmly resettled in another country. And you must be admissible, or qualify for a waiver on Form I-602; asylees are exempt from the public charge, labor certification, and entry document grounds, and most other grounds can be waived, which our post on [inadmissibility waivers for asylees](/asylee-inadmissibility-waiver-i-602) explains.
 
 ## When derivatives file
 
-Each derivative asylee files a separate Form I-485 after completing their own year. The counting differs by how the derivative received status.
+Each derivative asylee files a separate Form I-485 and needs a year of their own by the time USCIS decides. The counting differs by how the derivative received status.
 
 - A spouse or child included on your I-589 and present at the grant counts from the same date you do.
 - A relative who came from abroad on an approved Form I-730 counts from the date they were admitted to the United States as an asylee.
 - A relative already in the United States whose I-730 was approved counts from the approval date.
 
-Families therefore become eligible in stages, and there is no requirement that everyone file together. A derivative child who turns 21 after the grant does not lose derivative asylee status and can still adjust. Marriage or divorce after the grant raises a harder question, because the regulation asks whether the derivative continues to be the spouse or child of a refugee at the time of adjustment; USCIS has treated derivative status as continuing in many such cases, but the answer turns on timing, so get advice before filing rather than after a denial. A derivative whose relationship to you has ended, or who wants to petition for their own family, can request asylum as a principal, nunc pro tunc, and adjust on that basis.
+Families therefore become eligible in stages, and there is no requirement that everyone file together. A derivative child who turns 21 after you filed the I-589 is generally protected by the Child Status Protection Act and can still adjust. Marriage and divorce are different: a child who marries, or a spouse who divorces you, keeps asylee status but [can no longer adjust as a derivative](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). The same is true if you become a U.S. citizen before your family members adjust. So get advice before filing rather than after a denial. That person, or a derivative who wants to petition for their own family, can request asylum as a principal, nunc pro tunc, and adjust on that basis.
 
 ## Why waiting is a mistake
 

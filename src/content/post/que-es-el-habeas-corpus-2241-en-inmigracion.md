@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-09-11T10:42:34.129-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Petición de habeas corpus 2241 por detención de ICE"
   description: >-
@@ -38,13 +39,13 @@ Lo que el habeas no hace es revisar su orden de deportación. La ley federal can
 
 La petición de habeas se presenta contra quien lo tiene bajo custodia, y según *Rumsfeld v. Padilla* esa persona es, por lo general, el custodio inmediato, es decir, el alcaide o director del centro, en el distrito federal donde usted se encuentra físicamente detenido. Por costumbre, las peticiones también nombran al director de la oficina local de ICE, al Secretario de Seguridad Nacional y al Fiscal General. Presentar la petición en el distrito equivocado o contra el custodio equivocado no suele terminar el caso definitivamente, pero cuesta semanas mientras el gobierno pide la desestimación o el traslado, y las semanas son justamente lo que una persona detenida no tiene.
 
-La competencia territorial importa por una segunda razón. Las cortes federales de distrito han llegado a conclusiones distintas sobre varias cuestiones de detención, incluido si las personas que entraron sin inspección pueden obtener una fianza de un juez de inmigración y si el gobierno debe asumir la carga de la prueba en una audiencia por detención prolongada. El derecho que se aplica a su petición es el del distrito y el circuito donde usted está detenido.
+La competencia territorial importa por una segunda razón: el derecho que se aplica a su petición es el del distrito y el circuito donde usted está detenido. Si usted entró sin inspección, de eso depende que un juez de inmigración pueda fijarle fianza. Las cortes federales de apelaciones de Texas, Luisiana y Misisipi (Quinto Circuito) y de Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte y Dakota del Sur (Octavo Circuito) dicen que no. Las de todos los demás estados, incluidos Nueva York, Virginia y Maryland, dicen que sí para las personas arrestadas cuando ya vivían en el país. [La Corte Suprema escuchará los argumentos sobre esta cuestión el 22 de febrero de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html), así que llame a un abogado de inmediato, antes de un traslado a otro estado. Las cortes también difieren sobre si el gobierno debe asumir la carga de la prueba en una audiencia por detención prolongada.
 
 ## Cómo avanza una petición de habeas corpus 2241
 
 La petición se presenta con un memorando de derecho y los registros de la detención: la Notificación de Comparecencia (Notice to Appear), la determinación de custodia en el Formulario I-286, cualquier orden de fianza y la resolución del juez de inmigración. Si el traslado o la deportación son inminentes, el mismo día se presenta una moción de orden de restricción temporal (temporary restraining order) que pide a la corte prohibir ambos mientras decide. Las cortes suelen ordenar al gobierno que responda, en un escrito llamado return, dentro de un plazo corto. Usted presenta una réplica, a veces llamada traverse. La mayoría de las peticiones se deciden con base en los escritos; una minoría incluye una audiencia. No hay jurado.
 
-Los remedios son prácticos. Una corte puede ordenar la liberación inmediata, la liberación con condiciones, una audiencia de fianza ante un juez de inmigración dentro de un número determinado de días y, en muchos distritos, una audiencia en la que el gobierno, y no usted, tiene la carga de probar el peligro o el riesgo de fuga. También puede prohibir el traslado fuera del distrito y fijar un plazo para que ICE tome una decisión sobre la custodia. Nuestra guía sobre [cómo presentar una petición de habeas para alguien bajo custodia de ICE](/es/como-presentar-habeas-corpus-por-detencion-de-ice) explica lo que las familias deben reunir antes de que se redacte la petición.
+Los remedios son prácticos. Una corte puede ordenar la liberación inmediata, la liberación con condiciones, una audiencia de fianza ante un juez de inmigración dentro de un número determinado de días y, en algunos distritos, una audiencia en la que el gobierno, y no usted, tiene la carga de probar el peligro o el riesgo de fuga. También puede prohibir el traslado fuera del distrito y fijar un plazo para que ICE tome una decisión sobre la custodia. Nuestra guía sobre [cómo presentar una petición de habeas para alguien bajo custodia de ICE](/es/como-presentar-habeas-corpus-por-detencion-de-ice) explica lo que las familias deben reunir antes de que se redacte la petición.
 
 ## Habeas, audiencia de fianza o mandamus
 

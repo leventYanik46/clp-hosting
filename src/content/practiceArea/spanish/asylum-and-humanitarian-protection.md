@@ -41,8 +41,8 @@ post:
 
     <h2>Nuestros servicios en esta área</h2>
     <ul>
-      <li><strong><a href="/es/practice-area/key-services/affirmative-asylum-applications">Solicitudes de asilo afirmativo</a>.</strong> Para personas que están en Estados Unidos, sin un proceso de deportación abierto, y que temen persecución por motivos de raza, religión, nacionalidad, opinión política o pertenencia a un grupo social determinado. Preparamos el Formulario I-589 y la evidencia, le acompañamos a la entrevista ante el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) y seguimos a su lado si el caso se remite a la corte.</li>
-      <li><strong><a href="/es/practice-area/key-services/green-card-through-asylum">Green card a través del asilo</a>.</strong> Un año después de que se le otorgue el asilo, usted y sus familiares derivados pueden solicitar la residencia permanente con el Formulario I-485. Preparamos la solicitud, resolvemos a tiempo cualquier causal de inadmisibilidad e insistimos ante USCIS cuando el caso se estanca.</li>
+      <li><strong><a href="/es/practice-area/key-services/affirmative-asylum-applications">Solicitudes de asilo afirmativo</a>.</strong> Para personas que están en Estados Unidos, sin un proceso de deportación abierto, y que temen persecución por motivos de raza, religión, nacionalidad, opinión política o pertenencia a un grupo social determinado. Preparamos el Formulario I-589 y la evidencia, le acompañamos a la entrevista ante el Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS), si se programa, y seguimos a su lado si el caso se remite a la corte.</li>
+      <li><strong><a href="/es/practice-area/key-services/green-card-through-asylum">Green card a través del asilo</a>.</strong> Una vez que se le otorgue el asilo, usted y sus familiares derivados pueden solicitar la residencia permanente con el Formulario I-485. Cada uno necesita un año de presencia física en Estados Unidos, que USCIS mide cuando decide el caso. Preparamos la solicitud, resolvemos a tiempo cualquier causal de inadmisibilidad e insistimos ante USCIS cuando el caso se estanca.</li>
       <li><strong><a href="/es/practice-area/key-services/special-immigrant-juvenile-status">Estatus Especial de Inmigrante Juvenil (SIJS)</a>.</strong> Para niños y jóvenes menores de 21 años que no pueden reunirse con seguridad con uno de sus padres por abuso, negligencia o abandono. Nos encargamos de las determinaciones de la corte estatal, la petición I-360, la protección mientras el joven espera un número de visa y la green card.</li>
       <li><strong><a href="/es/practice-area/key-services/u-visa-vawa-humanitarian-protection">Visa U, visa T y VAWA</a>.</strong> Para sobrevivientes de delitos, trata de personas y violencia doméstica que necesitan un estatus que no dependa de quien les hizo daño. Preparamos peticiones de visa U y la certificación de las autoridades policiales, solicitudes de visa T, autopeticiones VAWA para cónyuges e hijos maltratados por ciudadanos o residentes de EE. UU. y para padres maltratados por un hijo ciudadano, y la cancelación de deportación bajo VAWA ante la corte.</li>
       <li><strong><a href="/es/practice-area/key-services/immigration-detention-and-bond">Detención migratoria y fianza</a>.</strong> Cuando el Servicio de Inmigración y Control de Aduanas (ICE) arresta a alguien, localizamos a la persona, pedimos una audiencia de fianza, argumentamos su liberación ante el juez de inmigración, apelamos las negativas de fianza ante la Junta de Apelaciones de Inmigración (BIA) y mantenemos en marcha el caso principal.</li>
@@ -52,17 +52,17 @@ post:
 
     <h2>Qué vía corresponde a su situación</h2>
     <ul>
-      <li><strong>Teme regresar a su país.</strong> El asilo es la vía principal, con un camino hacia la green card y estatus para su cónyuge e hijos. Si el asilo está excluido, casi siempre por el plazo de un año, siguen disponibles la retención de la deportación y la protección bajo la Convención contra la Tortura; ambas exigen demostrar un riesgo mayor de daño y solo las decide un juez de inmigración.</li>
+      <li><strong>Teme regresar a su país.</strong> El asilo es la vía principal, con un camino hacia la green card y estatus para su cónyuge e hijos. También es discrecional, y <a href="https://www.justice.gov/eoir/media/1465531/dl">una decisión de octubre de 2026 de la Junta de Apelaciones de Inmigración</a> presume no elegibles a los ciudadanos de los países de la Unión Europea e indica a los jueces que, por lo general, nieguen las solicitudes de personas de otras democracias altamente desarrolladas, como Canadá y el Reino Unido. Si el asilo está excluido, casi siempre por el plazo de un año, pueden seguir disponibles la retención de la deportación y la protección bajo la Convención contra la Tortura; ambas exigen demostrar un riesgo mayor de daño y solo las decide un juez de inmigración.</li>
       <li><strong>Fue víctima de un delito, o sufrió maltrato de un cónyuge o padre ciudadano o residente permanente.</strong> La visa U protege a las víctimas de delitos calificados que han colaborado con las autoridades, la visa T protege a los sobrevivientes de trata, y la autopetición VAWA permite que el familiar maltratado presente su solicitud por sí solo, sin que el agresor lo sepa.</li>
       <li><strong>Un menor de 21 años ha sido maltratado, descuidado o abandonado por uno de sus padres.</strong> El Estatus Especial de Inmigrante Juvenil existe para esto y, como la corte estatal debe actuar mientras todavía tiene jurisdicción sobre el joven, el caso debe empezar pronto.</li>
-      <li><strong>Ya tiene asilo.</strong> Después de un año, el siguiente paso es la green card a través del asilo, también para el cónyuge y los hijos con asilo derivado.</li>
+      <li><strong>Ya tiene asilo.</strong> El siguiente paso es la green card a través del asilo, que exige un año de presencia física después de la concesión, también para el cónyuge y los hijos con asilo derivado.</li>
       <li><strong>Usted o un familiar está detenido.</strong> Empiece por solicitar una audiencia de fianza. Si el juez niega la fianza, no tiene autoridad para concederla o la detención se prolonga, el siguiente paso es una petición de hábeas corpus en la corte federal.</li>
       <li><strong>Tiene una Notificación de Comparecencia o una fecha de audiencia.</strong> La defensa contra la deportación es el marco en el que se presentan los alivios anteriores; las peticiones de visa U y VAWA se siguen presentando ante USCIS mientras continúa el caso en la corte.</li>
     </ul>
     <p>Estas vías a menudo se superponen y el orden en que se tramitan importa, por eso analizamos todas las opciones antes de presentar cualquier documento.</p>
 
     <h2>El plazo de un año para pedir asilo</h2>
-    <p>Por regla general, el Formulario I-589 debe presentarse dentro del año siguiente a su última llegada a Estados Unidos. Hay excepciones por cambios de circunstancias, como una nueva amenaza, y por circunstancias extraordinarias, como una enfermedad grave o un período con estatus legal, pero cada una debe probarse y la solicitud debe presentarse dentro de un plazo razonable después. Si está cerca de cumplir el año o ya lo superó, comuníquese con nosotros de inmediato.</p>
+    <p>Por regla general, el Formulario I-589 debe presentarse dentro del año siguiente a su última llegada a Estados Unidos. Hay excepciones por cambios de circunstancias, como una nueva amenaza, y por circunstancias extraordinarias, como una enfermedad grave o un período con estatus legal, pero cada una debe probarse y la solicitud debe presentarse dentro de un plazo razonable después. Envíe esas pruebas junto con el formulario: desde el 28 de julio de 2026, <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm">una norma actualmente impugnada en los tribunales</a> permite a USCIS remitir a la corte de inmigración, sin entrevista, un caso presentado fuera de plazo. El Formulario I-589 también tiene <a href="https://www.uscis.gov/g-1055">tarifas del gobierno</a> de las que no hay exención. Si está cerca de cumplir el año o ya lo superó, comuníquese con nosotros de inmediato.</p>
 
     <h2>Cómo evaluamos su caso en la primera consulta</h2>
     <p>La primera reunión es una revisión ordenada de sus fechas de entrada y su estatus, cualquier notificación o fecha de audiencia, si hay alguien detenido, el daño que sufrió o que teme, sus lazos familiares, cualquier arresto o condena y cualquier solicitud anterior. Con eso identificamos los plazos que mandan, las vías realmente abiertas y la evidencia que necesita cada una. Traiga lo que tenga: pasaportes y registros de entrada, cartas de USCIS, de ICE o de la corte de inmigración, informes policiales, expedientes médicos y de terapia, órdenes de protección, documentos judiciales sobre un menor y pruebas de parentesco. Que le falten documentos no es motivo para no venir; muchos casos se basan en su propio relato, y le ayudamos a prepararlo.</p>
@@ -79,9 +79,9 @@ faq:
   - question: ¿Cuál es la diferencia entre el asilo, la retención de la deportación y la protección bajo la Convención contra la Tortura?
     answer: >-
       El asilo exige un temor fundado de persecución por un motivo protegido y
-      da acceso a la green card, a un estatus derivado para su cónyuge e hijos y
-      a documentos de viaje. La retención de la deportación (withholding of
-      removal) y la protección bajo la Convención contra la Tortura exigen
+      puede dar acceso a la green card, a un estatus derivado para su cónyuge e
+      hijos y a documentos de viaje. La retención de la deportación (withholding
+      of removal) y la protección bajo la Convención contra la Tortura exigen
       demostrar que es más probable que improbable que sufra daño, solo las
       decide un juez de inmigración e impiden la deportación al país donde corre
       peligro, pero no ofrecen un camino a la residencia permanente ni estatus
@@ -92,10 +92,13 @@ faq:
       circunstancias, como una nueva amenaza o un cambio de gobierno en su país,
       y por circunstancias extraordinarias, como una enfermedad grave o un
       período con estatus legal, siempre que presente la solicitud dentro de un
-      plazo razonable después de que surja la circunstancia. Si no aplica
-      ninguna excepción, la retención de la deportación y la protección bajo la
-      Convención contra la Tortura siguen disponibles en el proceso de
-      deportación. Analizamos la cuestión del plazo en la primera consulta.
+      plazo razonable después de que surja la circunstancia. Envíe la prueba de
+      la excepción junto con el formulario, porque USCIS ahora puede remitir a
+      la corte de inmigración, sin entrevista, un caso presentado fuera de
+      plazo. Si no aplica ninguna excepción, la retención de la deportación y la
+      protección bajo la Convención contra la Tortura pueden seguir disponibles
+      en el proceso de deportación. Analizamos la cuestión del plazo en la
+      primera consulta.
   - question: Ya estoy en un proceso de deportación. ¿Todavía puedo pedir asilo, una visa U o VAWA?
     answer: >-
       Sí. El asilo, la retención de la deportación y la protección bajo la
@@ -125,13 +128,14 @@ faq:
       determinaciones mientras todavía tiene jurisdicción sobre el joven.
   - question: ¿Cuánto tiempo después de obtener el asilo puedo pedir la green card, y mi familia también la solicita?
     answer: >-
-      Puede presentar el Formulario I-485 después de un año de presencia física
-      en Estados Unidos como asilado. El cónyuge y los hijos solteros que
-      recibieron asilo derivado presentan sus propias solicitudes cuando
-      cumplen el mismo requisito de un año. No hay fecha límite para solicitarla,
-      pero esperar tiene riesgos, por lo que recomendamos presentarla en cuanto
-      sea elegible. Si existe una causal de inadmisibilidad, puede haber un
-      perdón (waiver) disponible.
+      Necesita un año de presencia física en Estados Unidos después de la
+      concesión del asilo. USCIS lo mide cuando decide el caso, así que puede
+      presentar el Formulario I-485 antes, aunque USCIS indica que el caso puede
+      avanzar más rápido si espera a que se cumpla el año. El cónyuge y los
+      hijos solteros que recibieron asilo derivado presentan sus propias
+      solicitudes y necesitan su propio año. No hay fecha límite para
+      solicitarla, pero esperar tiene riesgos. Si existe una causal de
+      inadmisibilidad, puede haber un perdón (waiver) disponible.
   - question: ICE detuvo a mi familiar. ¿Qué debemos hacer primero?
     answer: >-
       Localice a la persona con el localizador de detenidos en línea de ICE,

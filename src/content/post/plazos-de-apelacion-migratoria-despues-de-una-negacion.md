@@ -11,6 +11,7 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-04T12:29:19.459-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Plazos de apelación migratoria: reglas de 30 y 90 días"
   description: >-
@@ -24,7 +25,7 @@ La mayoría de los plazos de apelación migratoria son de 30 días, se cuentan d
 
 ## Apelaciones contra un juez de inmigración: 30 días ante la Junta
 
-Si un juez de inmigración ordena su deportación o le niega un alivio, el Aviso de Apelación en el Formulario EOIR-26 debe ser recibido por la Junta de Apelaciones de Inmigración (Board of Immigration Appeals, BIA) dentro de los 30 días calendario siguientes a la decisión. Recibido significa en manos de la Junta, no con matasellos. Los reglamentos no le dan a la Junta facultad para prorrogar ese período. Si la decisión se dictó oralmente en la audiencia, el plazo empieza ese mismo día. Una apelación oportuna tiene una gran ventaja además de la revisión: suspende automáticamente la deportación mientras la Junta decide, algo que otros escritos no hacen. Consulte [si una apelación migratoria detiene la deportación](/es/la-apelacion-migratoria-detiene-la-deportacion).
+Si un juez de inmigración ordena su deportación o le niega un alivio, el Aviso de Apelación en el Formulario EOIR-26 debe ser recibido por la Junta de Apelaciones de Inmigración (Board of Immigration Appeals, BIA) dentro de los 30 días calendario siguientes a la decisión. Recibido significa en manos de la Junta, no con matasellos. Los reglamentos no le dan a la Junta facultad para prorrogar ese período. Una [norma de noviembre de 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) lo reduciría a 10 días en la mayoría de los casos, salvo ciertas decisiones de asilo. Un tribunal federal suspendió ese cambio el 16 de diciembre de 2026, pero todavía podría entrar en vigor, así que presente su apelación lo antes posible. Si la decisión se dictó oralmente en la audiencia, el plazo empieza ese mismo día. Una apelación oportuna contra una orden de deportación tiene una gran ventaja además de la revisión: suspende automáticamente la deportación mientras la Junta decide, algo que la mayoría de los demás escritos no hacen. Consulte [si una apelación migratoria detiene la deportación](/es/la-apelacion-migratoria-detiene-la-deportacion).
 
 Las apelaciones contra decisiones de custodia y fianza siguen la misma regla de 30 días, pero avanzan por una vía separada del caso de deportación en sí.
 
@@ -41,12 +42,12 @@ El límite de 90 días tiene excepciones reales:
 - Una moción para reabrir basada en un cambio de las condiciones del país en un caso de asilo puede presentarse en cualquier momento si las pruebas no estaban disponibles en la audiencia original.
 - Una moción para anular una orden de deportación in absentia puede presentarse dentro de 180 días si circunstancias excepcionales le impidieron asistir a la audiencia, y en cualquier momento si nunca recibió la notificación adecuada o estaba bajo custodia del gobierno.
 - Una moción conjunta, presentada con el acuerdo del gobierno, no tiene límite de plazo.
-- La asistencia ineficaz del abogado anterior puede justificar la suspensión equitativa del plazo (equitable tolling) en muchos circuitos, siempre que usted cumpla los requisitos procesales para plantearla.
-- La Junta y el juez de inmigración conservan una facultad limitada para reabrir por iniciativa propia, aunque la usan con moderación.
+- La asistencia ineficaz del abogado anterior ha justificado la suspensión equitativa del plazo (equitable tolling) en muchos circuitos, si se cumplen los requisitos procesales para plantearla. En noviembre de 2026 la Junta resolvió que ni ella ni los jueces tienen facultad para extender plazos por razones de equidad, por lo que esta vía es mucho menos segura que antes.
+- La Junta y el juez de inmigración han tenido una facultad limitada para reabrir por iniciativa propia, que usan con moderación. Una decisión del Fiscal General de diciembre de 2026 la pone en duda.
 
 ## Peticiones de revisión: 30 días ante el tribunal de apelaciones
 
-Si la Junta desestima su apelación, el siguiente paso es una petición de revisión ante el tribunal federal de apelaciones del circuito donde el juez de inmigración concluyó el caso. La petición debe presentarse dentro de los 30 días siguientes a la decisión de la Junta. Los tribunales consideran este plazo estricto y no lo prorrogan. Presentar una moción para reabrir ante la Junta no suspende los 30 días correspondientes a la decisión original; cada orden de la Junta tiene su propio plazo para la petición de revisión, y quien quiera impugnar ambas debe presentar ambas.
+Si la Junta desestima su apelación, el siguiente paso es una petición de revisión ante el tribunal federal de apelaciones del circuito donde el juez de inmigración concluyó el caso. La petición debe presentarse dentro de los 30 días siguientes a la decisión de la Junta. Los tribunales aplican este plazo de forma estricta. No cuente con una prórroga. Presentar una moción para reabrir ante la Junta no suspende los 30 días correspondientes a la decisión original; cada orden de la Junta tiene su propio plazo para la petición de revisión, y quien quiera impugnar ambas debe presentar ambas.
 
 ## Demandas federales y apelaciones FOIA
 
@@ -60,7 +61,7 @@ Si una agencia retiene registros o dice que no tiene ninguno, usted puede presen
 
 ## Cómo proteger un plazo de apelación migratoria
 
-Fotografíe la decisión y su sobre el mismo día en que llegan. Cuente los días en un calendario y trate la fecha de la decisión como el día cero. En el caso de la Junta, envíe el escrito de modo que llegue con días de margen y guarde el comprobante de entrega. Si el plazo vence en menos de una semana, llame a un abogado ese mismo día; un escrito breve que preserve la apelación puede complementarse después con un escrito de fondo, mientras que un escrito perfecto presentado el día 31 no puede ser considerado en absoluto.
+Fotografíe la decisión y su sobre el mismo día en que llegan. Cuente los días en un calendario y trate la fecha de la decisión como el día cero. En el caso de la Junta, envíe el escrito de modo que llegue con días de margen y guarde el comprobante de entrega. Si el plazo vence en menos de una semana, llame a un abogado ese mismo día; un escrito breve que señale cada error puede complementarse después con un escrito de fondo, mientras que un escrito perfecto presentado el día 31 no puede ser considerado en absoluto.
 
 Si acaba de recibir una decisión y no está seguro de qué plazo aplica, una consulta con Capitol Law Partners puede fijar la fecha y el foro antes de que venza el plazo. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

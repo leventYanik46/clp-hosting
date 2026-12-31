@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-11T11:56:37.848-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Particular Social Group Asylum Claims: The Three-Part Test"
   description: >-
@@ -34,7 +35,7 @@ The trait must be one you cannot change or should not have to. Gender, ethnicity
 
 ### Particularity
 
-The group needs clear boundaries: a person looking at the definition should be able to tell who is in and who is out. Groups defined by broad or subjective terms fail. The Board rejected a group of young men who resist gang recruitment in Matter of S-E-G- partly on this basis, because youth, resistance, and recruitment all lack fixed edges. Wealthy people and people who returned from abroad have failed for the same reason. A group defined by nationality plus gender plus a specific relationship or status tends to pass.
+The group needs clear boundaries: a person looking at the definition should be able to tell who is in and who is out. Groups defined by broad or subjective terms fail. The Board rejected a group of young men who resist gang recruitment in Matter of S-E-G- partly on this basis, because youth, resistance, and recruitment all lack fixed edges. Wealthy people and people who returned from abroad have failed for the same reason. In July 2025 the Board added that a group defined [only by sex, or by sex and nationality](https://www.justice.gov/eoir/media/1408366/dl?inline), is too broad.
 
 ### Social distinction
 
@@ -42,7 +43,7 @@ The society in question must perceive the group as a distinct group. This does n
 
 ## The circularity trap
 
-The most common drafting mistake is to define the group by the harm. People targeted by the cartel, or women threatened by their former partners, fails as a definition because the group would not exist without the persecution, and the law requires the group to exist independently of it. The way through is to describe the characteristic that made you a target, not the targeting: the family you belong to, the relationship you were in and could not leave, the role you held. The persecutor's conduct can then serve as evidence that the society sees the group as distinct, which is a different use of the same facts.
+The most common drafting mistake is to define the group by the harm. People targeted by the cartel, or women threatened by their former partners, fails as a definition because the group would not exist without the persecution, and the law requires the group to exist independently of it. The way through is to describe the characteristic that made you a target, not the targeting: the family you belong to, the role you held, the past experience you share with others. The persecutor's conduct can then serve as evidence that the society sees the group as distinct, which is a different use of the same facts.
 
 ## Nexus: one central reason
 
@@ -50,9 +51,9 @@ Defining a valid group is half the job. You must also show that your membership 
 
 ## Groups that have been recognized, and groups still in dispute
 
-Some groups rest on settled precedent. Sexual orientation has been recognized since Matter of Toboso-Alfonso in 1990. Women of a particular tribe who oppose female genital mutilation were recognized in Matter of Kasinga in 1996. Family as a social group has been accepted in many circuits, though the nexus question in family cases is argued hard.
+Some groups rest on settled precedent. Sexual orientation has been recognized since Matter of Toboso-Alfonso in 1990. Women of a particular tribe who oppose female genital mutilation were recognized in Matter of Kasinga in 1996. Family as a social group has been accepted in many circuits, but in September 2025 the Attorney General [restored a stricter rule](https://www.justice.gov/eoir/media/1412686/dl?inline): the family itself must be defined with particularity and be socially distinct. The nexus question in family cases is argued hard as well.
 
-Other groups have had a turbulent decade. Claims by survivors of domestic violence who could not leave the relationship, and claims by people who resisted or left gangs, have seen precedent issued, vacated, and reinstated more than once. As of this writing, those claims are decided case by case on their evidence, with real variation among the circuits. That is not a reason to abandon them; it is a reason to build the record on social distinction and nexus more carefully than a claim on settled ground would require.
+Other groups have had a turbulent decade. Claims by survivors of domestic violence who could not leave the relationship, and claims by people who resisted or left gangs, have seen precedent issued, vacated, and reinstated more than once, and the current rules are strict. In September 2025 the Attorney General [restored Matter of A-B-](https://www.justice.gov/eoir/media/1412696/dl?inline) and overruled the decision that had recognized women unable to leave a violent relationship; in May 2026 the Board [rejected a group defined that way](https://www.justice.gov/eoir/media/1439986/dl?inline) as circular. You must also show that the government is unable or unwilling to protect you from a private persecutor. As of this writing, those claims are still decided case by case on their evidence, with real variation among the circuits. That is not a reason to abandon them; it is a reason to build the record on social distinction and nexus more carefully than a claim on settled ground would require.
 
 ## How to frame your group before the hearing
 

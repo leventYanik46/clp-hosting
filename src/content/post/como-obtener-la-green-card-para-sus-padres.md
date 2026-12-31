@@ -14,13 +14,14 @@ image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
 imageHeight: 3333
 publishDate: 2025-12-23T00:17:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/es/como-obtener-la-green-card-para-sus-padres
   description: >-
     Cómo solicitar la Green Card para sus padres en Estados Unidos, requisitos
     básicos y diferencias entre proceso consular y ajuste de estatus.
-  title: "Green Card para padres en EE. UU."
+  title: "Cómo pedir la Green Card para sus padres"
 seo:
   description: >-
     Cómo solicitar la Green Card para sus padres en Estados Unidos, requisitos
@@ -43,7 +44,7 @@ Cuando los padres viven en el extranjero, el proceso suele comenzar con la prese
 
 ## **Si los padres ya están dentro de Estados Unidos**
 
-Cuando los padres ingresaron legalmente al país, en muchos casos es posible presentar de manera concurrente la petición familiar y la solicitud de **ajuste de estatus**. Eso les permite completar el proceso sin salir de Estados Unidos.
+Cuando los padres ingresaron legalmente al país, en muchos casos es posible presentar de manera concurrente la petición familiar y la solicitud de **ajuste de estatus**. Eso les permite seguir el proceso sin salir de Estados Unidos. La aprobación, sin embargo, es discrecional: un [memorando de USCIS de mayo de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) pide a los oficiales que sopesen, entre otras cosas, el hecho de no haber salido a tiempo (en diciembre de 2026 sigue pendiente una demanda contra el memorando).
 
 Sin embargo, estar físicamente en el país no siempre significa que esa sea la mejor estrategia. Es necesario revisar con cuidado el historial migratorio, el modo de ingreso y el propósito real de su estancia.
 
@@ -55,7 +56,7 @@ Los residentes permanentes deben pasar tiempo real en Estados Unidos y también 
 
 ## **Aspectos prácticos que suelen pasarse por alto**
 
-* posibles **restricciones de viaje** mientras el caso está pendiente en Estados Unidos;
+* posibles **restricciones de viaje** mientras el caso está pendiente en Estados Unidos: el permiso de viaje adelantado (advance parole) protege la solicitud, pero no a quien estuvo más de 180 días sin estatus legal, porque desde el 14 de agosto de 2026 salir [puede activar una prohibición de tres o diez años incluso con ese permiso](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility), así que consulte a un abogado antes de comprar un pasaje;
 * impacto de la residencia sobre **impuestos y bienes**;
 * necesidad de analizar si hermanos u otros familiares están o no incluidos en el caso;
 * expectativas reales sobre tiempos de procesamiento.

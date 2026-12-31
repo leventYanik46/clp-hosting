@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-10-16T13:00:55.381-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como tirar alguém da detenção do ICE: as primeiras 48 horas"
   description: >-
@@ -36,7 +37,11 @@ Diga ao seu familiar, por telefone pelo centro de detenção, que declare com cl
 
 ## Quarta etapa: qual caminho para sair da detenção do ICE se aplica
 
-Nem todos sob custódia do ICE podem ser soltos da mesma forma. A maioria das pessoas presas dentro dos Estados Unidos fica detida com base na INA 236(a) e pode pedir a um juiz de imigração que fixe uma fiança em uma audiência separada, descrita no nosso texto sobre [o que acontece na audiência de fiança do ICE](/pt/audiencia-de-fianca-do-ice-como-funciona). Pessoas acusadas com base em certas causas criminais ficam detidas sem fiança com base na INA 236(c), e a disputa passa a ser se essa seção realmente se aplica. Pessoas presas na fronteira ou tratadas como requerentes de admissão ficam detidas com base na INA 235(b), em que a soltura depende de parole concedido pelo ICE, e não de um juiz; no momento em que este texto foi escrito, o governo estendeu essa posição a muitas pessoas que entraram sem inspeção há anos, e os tribunais federais estão divididos sobre o tema. Pessoas com uma ordem de remoção anterior enfrentam o restabelecimento da ordem (reinstatement) e podem ser removidas rapidamente, a menos que manifestem medo de voltar. Cada caminho tem uma autoridade decisória diferente, então a primeira tarefa jurídica é descobrir em qual deles a pessoa está e o que os próprios documentos do ICE dizem sobre isso.
+Nem todos sob custódia do ICE podem ser soltos da mesma forma. Quem foi admitido, por exemplo com visto, e depois preso dentro dos Estados Unidos fica detido com base na INA 236(a) e pode pedir a um juiz de imigração que fixe uma fiança em uma audiência separada, descrita no nosso texto sobre [o que acontece na audiência de fiança do ICE](/pt/audiencia-de-fianca-do-ice-como-funciona). Pessoas acusadas com base em certas causas criminais ficam detidas sem fiança com base na INA 236(c), e a disputa passa a ser se essa seção realmente se aplica. Pessoas presas na fronteira ficam detidas com base na INA 235(b), em que a soltura depende de parole concedido pelo ICE, e não de um juiz.
+
+O governo aplica a 235(b) a toda pessoa que entrou sem inspeção, mesmo que tenha sido há anos. Se um juiz ainda pode fixar fiança para ela depende de onde está detida. Os tribunais federais de apelação do Texas, da Luisiana e do Mississippi (Quinto Circuito) e de Arkansas, Iowa, Minnesota, Missouri, Nebraska, Dakota do Norte e Dakota do Sul (Oitavo Circuito) dizem que não. Os de todos os outros estados, inclusive Nova York, Virgínia e Maryland, dizem que sim para quem foi preso quando já vivia no país. [A Suprema Corte ouvirá os argumentos sobre essa questão em 22 de fevereiro de 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Procure um advogado imediatamente, porque o ICE pode transferir a pessoa para um estado onde não há audiência de fiança.
+
+Pessoas com uma ordem de remoção anterior enfrentam o restabelecimento da ordem (reinstatement) e podem ser removidas rapidamente, a menos que manifestem medo de voltar. Cada caminho tem uma autoridade decisória diferente, então a primeira tarefa jurídica é descobrir em qual deles a pessoa está e o que os próprios documentos do ICE dizem sobre isso.
 
 ## Quinta etapa: montar o dossiê de soltura
 

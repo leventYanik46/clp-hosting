@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/globe-in-sunlight.jpg
 publishDate: 2026-09-28T10:58:31.367-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1 I-140 Onayından Sonra: Green Card'a Giden Adımlar"
   description: >-
@@ -35,9 +36,9 @@ Tarihiniz güncel değilse beklersiniz ve bazı uyruklar için EB-1 dosyalarınd
 
 ## Amerika Birleşik Devletleri içinde: Form I-485
 
-Amerika Birleşik Devletleri'nde yasal statüdeyseniz ve vize numarası mevcutsa, statünüzü düzeltmek için Form I-485'i dosyalarsınız. Birçok EB-1 başvuru sahibi I-485'i I-140 ile eş zamanlı olarak dosyalar; siz bunu yapmadıysanız şimdi dosyalarsınız. Bununla birlikte çalışma izni belgesi (EAD) için Form I-765 ve advance parole (seyahat izni) için Form I-131 dosyalayabilirsiniz; bunlar birlikte, başvuru beklerken çalışmanıza ve seyahat etmenize imkân tanır. Bir biyometri randevusuna katılır, Form I-693 kapsamındaki sağlık muayenesini yetkili bir hekimle (civil surgeon) tamamlar ve bazı durumlarda bir mülakata girersiniz. Formun kendisi için [I-485 formunun nasıl doldurulacağını](/tr/i-485-formu-nedir-nasil-doldurulur) anlatan yazımıza bakabilirsiniz.
+Amerika Birleşik Devletleri'nde yasal statüdeyseniz ve vize numarası mevcutsa, statünüzü düzeltmek için Form I-485'i dosyalarsınız. Birçok EB-1 başvuru sahibi I-485'i I-140 ile eş zamanlı olarak dosyalar; siz bunu yapmadıysanız şimdi dosyalarsınız. Yetkili bir hekimin (civil surgeon) tamamladığı tıbbi muayene formu Form I-693 de aynı anda sunulur. Çalışma izni belgesi (EAD) için Form I-765 ve advance parole (seyahat izni) için Form I-131 de dosyalayabilirsiniz; bunlar onaylandığında birlikte, başvuru beklerken çalışmanıza ve seyahat etmenize imkân tanır. Geçmişte 180 günden uzun süre yasal statünüz olmadan kaldıysanız her seyahatten önce bir avukatla görüşün: advance parole [sizi üç ve on yıllık giriş yasaklarından korumaz](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Bir biyometri randevusuna katılır ve bazı durumlarda bir mülakata girersiniz. I-140 onaylanmış olsa bile I-485'in onayı takdire bağlıdır; [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) statü düzeltmesini olağanüstü bir imkân olarak niteler (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor). Formun kendisi için [I-485 formunun nasıl doldurulacağını](/tr/i-485-formu-nedir-nasil-doldurulur) anlatan yazımıza bakabilirsiniz.
 
-İki uyarı var. H-1B veya L-1 statüsündeyseniz, EAD yerine bu statü kapsamında çalışmaya devam etmek I-485 reddedilirse bir yedek seçenek bırakır; geçerli bir H veya L vizesi de advance parole'a dayanmadan seyahat etmenizi sağlar. O-1 statüsündeyseniz aynı mantık geçerlidir, ancak advance parole ile çıkmak sizi O-1 statüsünde değil parole kapsamında geri getirir; bu nedenle seyahatlerinizi dikkatle planlayın. H-1B sahipleri için bunu kolaylaştıran çifte niyet (dual intent) kuralları için [H-1B vizesi](/tr/practice-area/key-services/h-1b-visa) sayfamıza bakabilirsiniz.
+İki uyarı var. H-1B veya L-1 statüsündeyseniz, EAD yerine bu statü kapsamında çalışmaya devam etmek I-485 reddedilirse bir yedek seçenek bırakır; geçerli bir H veya L vizesi de advance parole'a dayanmadan seyahat etmenizi sağlar. O-1 statüsündeyseniz aynı mantık çalışma için geçerlidir, seyahat için değil: O-1 vizesi advance parole'un yerini tutmaz. Advance parole olmadan ülkeden çıkmak genellikle I-485'ten vazgeçmek anlamına gelir; bu izinle dönmek ise sizi O-1 statüsünde değil, parole kapsamında geri getirir. H-1B sahipleri için bunu kolaylaştıran çifte niyet (dual intent) kuralları için [H-1B vizesi](/tr/practice-area/key-services/h-1b-visa) sayfamıza bakabilirsiniz.
 
 ## Amerika Birleşik Devletleri dışında: konsolosluk işlemleri
 
@@ -49,7 +50,7 @@ Cevap, dilekçeyi kimin dosyaladığına bağlıdır. Onaylanmış bir EB-1A siz
 
 ## Aile üyeleri
 
-Eşiniz ve 21 yaşından küçük bekâr çocuklarınız türev lehtarlardır (derivative beneficiaries). Kendi I-485 başvurularını sizinkiyle birlikte veya sonrasında dosyalar ya da konsolosluk işlemlerini sizinle birlikte tamamlarlar. Beklerken 21 yaşına giren bir çocuk, vize numarası mevcut olduğunda I-140'ın beklemede kaldığı süreyi çocuğun yaşından düşen Çocuk Statüsünü Koruma Kanunu (Child Status Protection Act) kapsamında korunabilir. Hesaplama kendine özgüdür; bu nedenle 21 yaşına yaklaşan bir çocuğunuz varsa konuyu erkenden gündeme getirin.
+Eşiniz ve 21 yaşından küçük bekâr çocuklarınız türev lehtarlardır (derivative beneficiaries). Kendi I-485 başvurularını sizinkiyle birlikte veya sonrasında dosyalar ya da konsolosluk işlemlerini sizinle birlikte tamamlarlar. Beklerken 21 yaşına giren bir çocuk, Nihai İşlem Tarihleri tablosuna göre vize numarası mevcut olduğunda I-140'ın beklemede kaldığı süreyi çocuğun yaşından düşen Çocuk Statüsünü Koruma Kanunu (Child Status Protection Act) kapsamında korunabilir. Hesaplama kendine özgüdür; bu nedenle 21 yaşına yaklaşan bir çocuğunuz varsa konuyu erkenden gündeme getirin.
 
 EB-1 I-140'ınız onaylandıysa ve I-485 veya konsolosluk aşaması için bir plan istiyorsanız, Capitol Law Partners statünüze göre zamanlamayı, seyahat ve çalışma kurallarını planlayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

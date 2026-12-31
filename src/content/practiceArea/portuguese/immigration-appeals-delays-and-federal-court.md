@@ -59,7 +59,7 @@ post:
     </ul>
 
     <h2>Prazos</h2>
-    <p>Os prazos aqui são curtos e, em geral, implacáveis. A maioria dos recursos, incluindo recursos ao Conselho, ao Administrative Appeals Office e petições de revisão, precisa ser apresentada em até 30 dias da decisão, e o Conselho conta a data de recebimento, não a de envio. Moções de reconsideração geralmente vencem em 30 dias e moções de reabertura em 90 dias da ordem final, com exceções para ordens in absentia, mudança nas condições do país, moções conjuntas e assistência ineficaz de advogado anterior. Mandamus, habeas e FOIA não têm prazo comparável, mas a demora enfraquece cada um deles. Após uma decisão desfavorável, conte os dias a partir da data da decisão e ligue para nós imediatamente.</p>
+    <p>Os prazos aqui são curtos e, em geral, implacáveis. A maioria dos recursos, incluindo recursos ao Conselho, ao Administrative Appeals Office e petições de revisão, precisa ser apresentada em até 30 dias da decisão, e o Conselho conta a data de recebimento, não a de envio. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Uma norma de novembro de 2026</a> reduziria para 10 dias o prazo da maioria dos recursos ao Conselho; um tribunal federal suspendeu essa mudança em 16 de dezembro de 2026, mas ela ainda pode entrar em vigor, por isso não espere o 30º dia. Moções de reconsideração geralmente vencem em 30 dias e moções de reabertura em 90 dias da ordem final, com exceções para ordens in absentia, mudança nas condições do país e moções conjuntas. Obter mais prazo por causa de erros de um advogado anterior ficou muito menos seguro desde uma decisão do Conselho de novembro de 2026. Mandamus, habeas e FOIA não têm prazo comparável, mas a demora enfraquece cada um deles. Após uma decisão desfavorável, conte os dias a partir da data da decisão e ligue para nós imediatamente.</p>
 
     <h2>Os tribunais onde nossos clientes atuam</h2>
     <p>Ações federais são ajuizadas onde há competência territorial: em geral onde você mora, onde o órgão agiu ou, no habeas, onde a pessoa está detida. Nossos clientes atuam com mais frequência nos tribunais federais distritais do Distrito Leste da Virgínia, do Distrito de Maryland, dos Distritos Sul e Leste de Nova York e do Distrito de Columbia, e em petições de revisão no Quarto Circuito, no Segundo Circuito e no Circuito do D.C.</p>
@@ -68,7 +68,7 @@ post:
     <p>Traga todos os avisos de recebimento, a decisão ou negativa com o envelope, qualquer Notificação para Comparecimento (Notice to Appear), aviso de audiência ou ordem de fiança, e o seu A-number. Em casos de atraso, inclua suas consultas ao órgão e eventuais números de caso no Ombudsman ou em gabinetes do Congresso. Em casos de detenção, a família deve reunir os documentos de identidade do detido, o nome da unidade de detenção e provas de vínculos com a comunidade. Em recursos, o dossiê completo do advogado anterior nos permite avaliar as questões antes que o prazo corra. Quando faltam documentos, um pedido FOIA preenche as lacunas.</p>
 
     <h2>Expectativas realistas</h2>
-    <p>Cada instrumento tem limites, e nós os explicamos antes que você se comprometa. O mandamus produz uma decisão, que pode ser uma negativa se o caso subjacente tiver um problema real, por isso analisamos o mérito antes. O habeas trata da custódia, não do processo de remoção em si. Um recurso tempestivo ao Conselho suspende a remoção automaticamente, mas uma petição de revisão, uma moção de reabertura fora do contexto de ordens in absentia, uma ação de mandamus e uma petição de habeas não suspendem, por isso apresentamos um pedido de suspensão separado sempre que houver risco de remoção. A revisão em apelação e pela APA se limita aos autos existentes e às questões já levantadas, e os tribunais geralmente não podem rever decisões que a lei deixa à discricionariedade do órgão. Quando a posição do governo não era substancialmente justificada, os honorários podem ser recuperados com base na Equal Access to Justice Act.</p>
+    <p>Cada instrumento tem limites, e nós os explicamos antes que você se comprometa. O mandamus produz uma decisão, que pode ser uma negativa se o caso subjacente tiver um problema real, por isso analisamos o mérito antes. O habeas trata da custódia, não do processo de remoção em si. Um recurso tempestivo ao Conselho contra uma ordem de remoção suspende a remoção automaticamente, mas um recurso contra a negativa de uma moção de reabertura, uma petição de revisão, uma moção de reabertura fora do contexto de ordens in absentia, uma ação de mandamus e uma petição de habeas não suspendem, por isso apresentamos um pedido de suspensão separado sempre que houver risco de remoção. A revisão em apelação e pela APA se limita aos autos existentes e às questões já levantadas, e os tribunais geralmente não podem rever decisões que a lei deixa à discricionariedade do órgão. Quando a posição do governo não era substancialmente justificada, os honorários podem ser recuperados com base na Equal Access to Justice Act.</p>
 
     <h2>Por que a Capitol Law Partners</h2>
     <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e combina a prática imigratória com o litígio federal, de modo que o advogado que conhece o seu caso de origem é quem redige a petição inicial, a petição de habeas ou as razões de recurso. Nossos advogados e equipe trabalham em inglês, turco, espanhol, português e francês. Atendemos clientes em nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>, como parte da nossa <a href="/pt/practice-area/immigration-law">prática de direito de imigração</a>.</p>
@@ -105,16 +105,19 @@ faq:
   - question: Quais são os prazos depois que um juiz de imigração decide contra mim?
     answer: >-
       O Notice of Appeal precisa chegar ao Conselho de Apelações de Imigração
-      em até 30 dias corridos da decisão, sem prorrogação. A moção de
-      reconsideração vence em 30 dias e a moção de reabertura em 90 dias da
+      em até 30 dias corridos da decisão, e você não deve contar com uma
+      prorrogação. Uma norma nova reduziria esse prazo para 10 dias na maioria
+      dos casos; um tribunal federal a suspendeu em 16 de dezembro de 2026. A
+      moção de reconsideração vence em 30 dias e a moção de reabertura em 90 dias da
       ordem final, com exceções limitadas. Se o Conselho negar o recurso, a
       petição de revisão precisa ser apresentada no tribunal federal de
       apelação em até 30 dias da decisão do Conselho.
   - question: Posso ser deportado enquanto meu recurso ou ação está pendente?
     answer: >-
-      Um recurso tempestivo ao Conselho de Apelações de Imigração suspende a
-      remoção automaticamente, assim como uma moção para anular uma ordem in
-      absentia. Uma petição de revisão, uma moção de reabertura em outras
+      Um recurso tempestivo ao Conselho de Apelações de Imigração contra uma
+      ordem de remoção suspende a remoção automaticamente, assim como uma moção
+      para anular uma ordem in absentia até que o juiz a decida. Um recurso
+      contra a negativa de uma moção de reabertura, uma petição de revisão, uma moção de reabertura em outras
       situações, uma ação de mandamus e uma petição de habeas não impedem a
       remoção por si sós, por isso apresentamos um pedido de suspensão separado
       ao tribunal ou ao órgão sempre que a remoção for um risco real.

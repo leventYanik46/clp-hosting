@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-on-pole.jpg
 publishDate: 2026-09-25T14:10:26.221-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mülteci Seyahat Belgesi: İltica Sahipleri İçin Kurallar"
   description: >-
@@ -40,7 +41,7 @@ Geri dönmek, bir iltica sahibinin yapabileceği en zararlı seyahattir ve tavsi
 
 ## İltica yoluyla green card başvurusu sürerken seyahat
 
-Bekleyen bir Form I-485'i olan iltica sahipleri ve mülteciler ayrıcalıklı bir konumdadır: yönetmelikler, dönüşte kullanacakları geçerli bir mülteci seyahat belgeleri olduğu sürece onları, ayrılışın statü düzeltmesi (adjustment of status) başvurusunu terk edilmiş saydırdığı kuralından muaf tutar. Belgeye ek olarak advance parole almanız gerekmez, ancak bazı başvuru sahipleri her ikisini de alır. Uygulamadaki risk, yukarıda anlatılanla aynıdır: seyahat kendi ülkenizi veya o ülkenin pasaportunu içermemeli ve siz yokken biyometri veya mülakat bildirimi gelmeyecek kadar kısa olmalıdır. Hangi bekleyen başvuruların seyahate izin verdiğine dair form bazında bir genel bakış için [göçmenlik başvurusu sürerken seyahat](/tr/gocmenlik-basvurusu-surerken-yurt-disina-seyahat) hakkındaki yazımıza bakın.
+Bekleyen bir Form I-485'i olan iltica sahipleri ve mülteciler ayrıcalıklı bir konumdadır: yönetmelikler, dönüşte kullanacakları geçerli bir mülteci seyahat belgeleri olduğu sürece onları, ayrılışın statü düzeltmesi (adjustment of status) başvurusunu terk edilmiş saydırdığı kuralından muaf tutar. Belgeye ek olarak advance parole almanız gerekmez, ancak bazı başvuru sahipleri her ikisini de alır. Bu belgelerin hiçbiri yasa dışı bulunma (unlawful presence) yasaklarını kaldırmaz: iltica başvurusundan önce ABD'de 180 günden uzun süre yasal statünüz olmadan kaldıysanız ülkeden ayrılmak, [belge elinizde olsa bile üç veya on yıllık giriş yasağını başlatabilir](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5). İltica sahibi, Form I-602 ile USCIS'ten bu yasaktan muafiyet isteyebilir; ancak seyahatten önce hukuki görüş alın. Diğer risk yukarıda anlatılandır: seyahat kendi ülkenizi veya o ülkenin pasaportunu içermemeli ve siz yokken biyometri veya mülakat bildirimi gelmeyecek kadar kısa olmalıdır. Hangi bekleyen başvuruların seyahate izin verdiğine dair form bazında bir genel bakış için [göçmenlik başvurusu sürerken seyahat](/tr/gocmenlik-basvurusu-surerken-yurt-disina-seyahat) hakkındaki yazımıza bakın.
 
 ## Pratik bir kontrol listesi
 

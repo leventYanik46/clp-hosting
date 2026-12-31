@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-02T16:17:44.613-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ajustement de statut par mariage : formulaires et étapes"
   description: >-
@@ -25,7 +26,7 @@ L'ajustement de statut par mariage (marriage-based adjustment of status) est la 
 
 ## Qui peut recourir à l'ajustement de statut par mariage
 
-Deux conditions doivent être réunies. Le conjoint étranger doit avoir été inspecté et admis aux États-Unis, ou y être entré sous le régime de la parole, et un visa doit être disponible. Pour le conjoint d'un citoyen américain, un visa est toujours disponible, car les proches immédiats (immediate relatives) ne sont soumis à aucun plafond annuel. Un dépassement de séjour ou une période de travail non autorisé n'empêche pas un proche immédiat d'obtenir l'ajustement. En revanche, une personne qui a franchi la frontière sans inspection ne peut généralement pas obtenir l'ajustement, quelle que soit la personne qu'elle a épousée, et doit suivre la voie consulaire décrite sur notre page [green card par mariage](/fr/practice-area/key-services/marriage-based-green-card).
+Deux conditions doivent être réunies. Le conjoint étranger doit avoir été inspecté et admis aux États-Unis, ou y être entré sous le régime de la parole, et un visa doit être disponible. Pour le conjoint d'un citoyen américain, un visa est toujours disponible, car les proches immédiats (immediate relatives) ne sont soumis à aucun plafond annuel. Un dépassement de séjour ou une période de travail non autorisé n'empêche pas un proche immédiat de déposer sa demande. Ces éléments peuvent toutefois peser contre l'approbation, qui est discrétionnaire : une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) demande aux agents de tenir compte de l'un comme de l'autre (un recours contre cette note est en cours en décembre 2026). En revanche, une personne qui a franchi la frontière sans inspection ne peut généralement pas obtenir l'ajustement, quelle que soit la personne qu'elle a épousée, et doit suivre la voie consulaire décrite sur notre page [green card par mariage](/fr/practice-area/key-services/marriage-based-green-card).
 
 Le conjoint d'un résident permanent relève de la catégorie préférentielle F2A. Ce conjoint ne peut déposer le formulaire I-485 que lorsque le Visa Bulletin indique que sa date de priorité est atteinte, et il doit généralement avoir conservé un statut légal pendant toute la période.
 
@@ -35,9 +36,9 @@ Pour le conjoint d'un citoyen, tout est déposé en même temps. Le dossier comp
 
 - Le formulaire I-130, la pétition pour un proche, avec le formulaire I-130A, qui contient les informations biographiques complémentaires du bénéficiaire.
 - Le formulaire I-485, la demande d'enregistrement de la résidence permanente, avec le passeport, le relevé I-94, l'acte de naissance et deux photos du conjoint étranger.
-- Le formulaire I-864, la déclaration de prise en charge (affidavit of support), avec la déclaration d'impôts la plus récente du pétitionnaire et la preuve de ses revenus actuels. Un garant conjoint (joint sponsor) dépose un I-864 distinct si les revenus du pétitionnaire sont inférieurs au seuil applicable à la taille du foyer.
+- Le formulaire I-864, la déclaration de prise en charge (affidavit of support), avec la déclaration d'impôts la plus récente du pétitionnaire et la preuve de ses revenus actuels. Un garant conjoint (joint sponsor) dépose un I-864 distinct si les revenus du pétitionnaire sont inférieurs au seuil applicable à la taille du foyer. Pour les demandes déposées depuis le 18 septembre 2026, atteindre ce seuil ne suffit pas à régler la [question de la charge publique (public charge)](https://www.uscis.gov/policy-manual/volume-8-part-g-chapter-6).
 - Le formulaire I-765 pour un permis de travail et le formulaire I-131 pour l'autorisation de voyage anticipée (advance parole). Il n'y a aucune raison de s'en passer.
-- Le formulaire I-693, l'examen médical réalisé par un médecin agréé (civil surgeon), dans son enveloppe scellée. À la date de rédaction, l'USCIS attend que l'examen médical soit déposé avec l'I-485 plutôt qu'ultérieurement ; vérifiez les instructions actuelles de l'I-485 avant le dépôt.
+- Le formulaire I-693, l'examen médical réalisé par un médecin agréé (civil surgeon), dans son enveloppe scellée si vous déposez par courrier. Il se dépose avec l'I-485, et non après : depuis le 2 décembre 2024, l'USCIS peut rejeter un dossier qui arrive sans lui.
 - Les preuves que le mariage est sincère. Notre article sur les [preuves d'un mariage sincère](/fr/preuves-mariage-sincere-uscis) détaille ce qu'il faut inclure.
 
 Payez les frais de dépôt de l'USCIS en vigueur, indiqués sur les pages des formulaires ; ils changent, et un dossier accompagné de frais erronés est rejeté plutôt que mis en attente.
@@ -46,7 +47,7 @@ Payez les frais de dépôt de l'USCIS en vigueur, indiqués sur les pages des fo
 
 L'USCIS envoie par courrier un avis de réception pour chaque formulaire. L'avis de réception de l'I-485 est le document qui montre que le conjoint se trouve dans une période de séjour autorisé pendant l'examen du dossier. Vient ensuite un rendez-vous biométrique dans un centre de soutien aux demandes (application support center), où l'USCIS relève les empreintes digitales et prend une photo pour la vérification des antécédents.
 
-Le permis de travail et l'advance parole, généralement délivrés sous la forme d'une seule carte combinée, arrivent pendant l'examen du dossier. Avant l'approbation de l'advance parole, le conjoint étranger ne doit pas quitter les États-Unis ; un départ vaut abandon de l'I-485. Certains conjoints titulaires d'un statut H-1B ou L-1 valide peuvent voyager avec ce visa, mais tous les autres attendent la carte. Les délais de traitement varient selon le bureau local ; consultez la page des délais de traitement de l'USCIS pour l'I-485 dans votre bureau.
+Le permis de travail et l'advance parole arrivent pendant l'examen du dossier. Avant l'approbation de l'advance parole, le conjoint étranger ne doit pas quitter les États-Unis ; un départ vaut en général abandon de l'I-485. Certains conjoints titulaires d'un statut H-1B, H-4, L-1, L-2, K-3 ou V valide peuvent voyager avec ce visa, mais tous les autres attendent le document. Même approuvé, l'advance parole ne rend pas le voyage sûr pour tous : il protège l'I-485 en cours, pas le conjoint resté plus de 180 jours sans statut régulier. Depuis le 14 août 2026, partir après un tel séjour [peut déclencher une interdiction de trois ou dix ans même avec un advance parole approuvé](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility) ; faites donc vérifier les dates par un avocat avant tout voyage. Les délais de traitement varient selon le bureau local ; consultez la page des délais de traitement de l'USCIS pour l'I-485 dans votre bureau.
 
 ## Troisième étape : l'entretien
 
@@ -58,7 +59,7 @@ Si l'agent doute du mariage, les époux peuvent être séparés et interrogés s
 
 Si le mariage a moins de deux ans le jour où l'I-485 est approuvé, le conjoint devient résident conditionnel avec une carte de deux ans et doit déposer le formulaire I-751 dans les 90 jours précédant son expiration. Si le mariage a deux ans ou plus au moment de l'approbation, la carte est valable dix ans, sans conditions. Dans les deux cas, le conjoint d'un citoyen américain peut demander la naturalisation après trois ans de résidence, à condition que le couple soit toujours marié et vive ensemble.
 
-Trois éléments retardent ou font dérailler l'ajustement de statut par mariage plus que tout le reste : un I-864 qui ne satisfait pas au critère de revenus, un examen médical manquant ou expiré, et un voyage sans advance parole. Tous trois peuvent être évités au stade du dépôt. Si vous hésitez entre un ajustement sur place et l'achèvement du dossier dans un consulat, [ajustement de statut ou procédure consulaire](/fr/conjoint-ajustement-de-statut-ou-procedure-consulaire) compare les deux voies, et notre équipe en [immigration familiale](/fr/practice-area/key-services/family-based-immigration) traite l'une comme l'autre.
+Trois éléments retardent ou font dérailler l'ajustement de statut par mariage plus que tout le reste : un I-864 qui ne satisfait pas au critère de revenus, un examen médical manquant ou expiré, et un voyage, sans advance parole ou après un long dépassement de séjour. Tous trois peuvent être évités avec de la préparation. Si vous hésitez entre un ajustement sur place et l'achèvement du dossier dans un consulat, [ajustement de statut ou procédure consulaire](/fr/conjoint-ajustement-de-statut-ou-procedure-consulaire) compare les deux voies, et notre équipe en [immigration familiale](/fr/practice-area/key-services/family-based-immigration) traite l'une comme l'autre.
 
 Si vous préparez un dossier d'ajustement de statut pour votre conjoint, une consultation avec Capitol Law Partners permet de confirmer la voie à suivre et de vérifier le dossier avant son dépôt. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

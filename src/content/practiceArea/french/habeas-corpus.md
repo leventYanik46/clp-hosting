@@ -52,7 +52,7 @@ post:
     <h2>Qui est concerné : les textes sur la détention</h2>
     <p>Quatre dispositions régissent la détention en matière d'immigration, et l'argumentation dépend de celle que l'ICE invoque.</p>
     <ul>
-      <li><strong>L'article 236(a) de l'INA</strong> couvre la plupart des personnes arrêtées à l'intérieur des États-Unis. Un juge de l'immigration peut fixer une caution, la personne détenue devant démontrer, selon la décision <em>Matter of Guerra</em>, qu'elle ne présente ni danger ni risque de fuite.</li>
+      <li><strong>L'article 236(a) de l'INA</strong> couvre les personnes admises puis arrêtées à l'intérieur des États-Unis et, dans la plupart des circuits fédéraux, les personnes entrées sans inspection et arrêtées alors qu'elles vivaient déjà dans le pays. Un juge de l'immigration peut fixer une caution, la personne détenue devant démontrer, selon la décision <em>Matter of Guerra</em>, qu'elle ne présente ni danger ni risque de fuite.</li>
       <li><strong>L'article 236(c) de l'INA</strong> impose la détention sans caution pour les personnes expulsables pour certains motifs pénaux ou de sécurité. Le seul contrôle administratif est une audience <em>Matter of Joseph</em> portant sur l'appartenance de la personne à cette catégorie.</li>
       <li><strong>L'article 235(b) de l'INA</strong> couvre les étrangers à leur arrivée et les autres demandeurs d'admission, qui sont détenus pendant leur procédure et ne peuvent être libérés que par un parole de l'ICE, et non par une caution fixée par un juge de l'immigration.</li>
       <li><strong>L'article 241(a) de l'INA</strong> régit la détention après une décision définitive, obligatoire pendant la période d'expulsion de 90 jours et autorisée au-delà pour certaines catégories.</li>
@@ -63,9 +63,10 @@ post:
     <p>Dans l'arrêt <em>Zadvydas v. Davis</em> (2001), la Cour suprême a interprété l'article 241(a)(6) comme n'autorisant la détention après une décision d'expulsion que pendant le temps raisonnablement nécessaire pour exécuter l'expulsion, une durée de six mois étant présumée raisonnable. Au-delà, la personne détenue qui démontre de bonnes raisons de croire qu'il n'existe pas de probabilité significative d'expulsion dans un avenir raisonnablement prévisible doit être libérée, sauf si le gouvernement réfute cette démonstration.</p>
     <p>Dans l'arrêt <em>Jennings v. Rodriguez</em> (2018), la Cour a jugé que les articles 235(b), 236(a) et 236(c) n'exigent pas en eux-mêmes des audiences de caution périodiques en cas de détention prolongée, laissant ouverte la question de savoir si la Constitution les exige. Les contestations de détention prolongée prennent désormais la forme de recours individuels fondés sur le droit à une procédure régulière, et les tribunaux ordonnent souvent une audience au cours de laquelle le gouvernement doit justifier le maintien en détention. L'arrêt <em>Johnson v. Arteaga-Martinez</em> (2022) a abouti au même résultat pour l'article 241(a)(6), laissant là encore ouverte la question constitutionnelle.</p>
 
-    <h2>Le débat de 2025 sur la caution des personnes entrées sans inspection</h2>
+    <h2>Le débat sur la caution des personnes entrées sans inspection</h2>
     <p>Pendant des décennies, les personnes entrées sans inspection puis arrêtées à l'intérieur des États-Unis pouvaient demander une caution à un juge de l'immigration en vertu de l'article 236(a). En 2025, le gouvernement a changé de position, soutenant que toute personne entrée sans inspection est un demandeur d'admission détenu en vertu de l'article 235(b)(2)(A) et ne peut pas obtenir de caution d'un juge de l'immigration. La Commission des recours en matière d'immigration (BIA) a adopté cette interprétation dans la décision <em>Matter of Yajure Hurtado</em> en septembre 2025, et les juges de l'immigration ont commencé à refuser les audiences de caution.</p>
-    <p>Les tribunaux fédéraux de district sont profondément divisés. Beaucoup ont rejeté l'interprétation du gouvernement et ordonné des audiences de caution ; d'autres se sont rangés à l'avis du BIA. Une vague de requêtes en habeas corpus a suivi, et le droit évolue de semaine en semaine. Nous suivons les décisions de chaque district où nos clients sont détenus, vérifions l'état du droit à chaque consultation et, lorsque la jurisprudence du BIA ferme toute possibilité devant le juge de l'immigration, saisissons directement le tribunal fédéral.</p>
+    <p>Votre droit à une audience de caution dépend désormais de l'État où vous êtes détenu. Les cours d'appel fédérales compétentes pour le Texas, la Louisiane et le Mississippi (cinquième circuit) et pour l'Arkansas, l'Iowa, le Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du Sud (huitième circuit) suivent l'interprétation du gouvernement. Celles de tous les autres États, dont New York (deuxième circuit) ainsi que la Virginie et le Maryland (quatrième circuit), la rejettent et exigent une audience de caution pour les personnes arrêtées alors qu'elles vivaient déjà aux États-Unis. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">La Cour suprême examinera cette question à l'audience du 22 février 2027</a>, et sa décision peut changer la règle dans tout le pays.</p>
+    <p>Appelez un avocat sans attendre, avant que l'ICE ne transfère la personne dans un autre État. Nous vérifions l'état du droit à chaque consultation et, lorsqu'un juge refuse l'audience, saisissons directement le tribunal fédéral.</p>
 
     <h2>Où déposer la requête : compétence territoriale et gardien immédiat</h2>
     <p>Selon l'arrêt <em>Rumsfeld v. Padilla</em> (2004), une requête en habeas corpus est généralement déposée dans le district où la personne est physiquement détenue et désigne le gardien immédiat, généralement le directeur du centre de détention, ainsi que le directeur du bureau local de l'ICE et le secrétaire à la Sécurité intérieure. Nos clients sont le plus souvent détenus dans le ressort de l'Eastern District of Virginia, du District of Maryland et des Southern et Western Districts of New York. Comme l'ICE déplace fréquemment les personnes détenues, nous agissons rapidement et demandons au tribunal d'interdire tout transfert.</p>
@@ -73,7 +74,7 @@ post:
     <h2>Ce qu'un tribunal fédéral peut ordonner</h2>
     <ul>
       <li><strong>La libération</strong>, immédiate ou sous conditions, lorsque la détention n'a aucun fondement légal ou que l'expulsion n'est pas raisonnablement prévisible.</li>
-      <li><strong>Une audience de caution</strong> devant un juge de l'immigration dans un délai fixé, souvent avec la charge de la preuve du danger ou du risque de fuite imposée au gouvernement.</li>
+      <li><strong>Une audience de caution</strong> devant un juge de l'immigration dans un délai fixé, certains tribunaux imposant au gouvernement la charge de la preuve du danger ou du risque de fuite.</li>
       <li><strong>Une ordonnance interdisant le transfert</strong> hors du district, ou l'expulsion, pendant que le tribunal statue.</li>
       <li><strong>Des conditions</strong>, comme une libération sur engagement personnel ou un délai imposé à l'ICE pour statuer sur un parole.</li>
     </ul>
@@ -114,9 +115,9 @@ faq:
       demande à un juge de vérifier si votre détention est légale. Elle ne
       tranche pas votre dossier d'immigration. Elle peut aboutir à une
       libération, à une ordonnance imposant à un juge de l'immigration de
-      tenir une audience de caution, souvent avec la charge de la preuve
-      imposée au gouvernement, ou à une ordonnance interdisant à l'ICE de vous
-      transférer pendant que le tribunal statue.
+      tenir une audience de caution, dans certains tribunaux avec la charge de
+      la preuve imposée au gouvernement, ou à une ordonnance interdisant à
+      l'ICE de vous transférer pendant que le tribunal statue.
   - question: Qui peut déposer une requête en habeas corpus ?
     answer: >-
       Toute personne détenue par l'ICE dont la détention peut être illégale :
@@ -149,14 +150,22 @@ faq:
       compétent.
   - question: Je suis entré sans inspection et le juge a refusé d'examiner ma demande de caution. Puis-je déposer une requête en habeas corpus ?
     answer: >-
-      Oui, et en 2025 c'est le motif de requête en habeas corpus le plus
-      fréquent. Le gouvernement et le BIA soutiennent désormais que les
-      personnes entrées sans inspection sont détenues en vertu de l'article
-      235(b) de l'INA et ne peuvent pas obtenir de caution d'un juge de
-      l'immigration. De nombreux tribunaux fédéraux ont rejeté cette
-      interprétation et ordonné des audiences de caution, tandis que d'autres
-      ont donné raison au gouvernement. L'issue dépend de votre district, et
-      nous examinons les décisions les plus récentes avant le dépôt.
+      Oui. Le gouvernement et le BIA soutiennent que les personnes entrées
+      sans inspection sont détenues en vertu de l'article 235(b) de l'INA et
+      ne peuvent pas obtenir de caution d'un juge de l'immigration. Les cours
+      d'appel fédérales compétentes pour le Texas, la Louisiane et le
+      Mississippi (cinquième circuit) et pour l'Arkansas, l'Iowa, le
+      Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du
+      Sud (huitième circuit) sont du même avis, ce qui rend une telle requête
+      beaucoup plus difficile dans ces États. Celles de tous les autres États,
+      dont New York, la Virginie et le Maryland, exigent une audience de
+      caution pour les personnes arrêtées alors qu'elles vivaient déjà aux
+      États-Unis (sauf celles placées en détention obligatoire en raison de
+      certaines arrestations ou condamnations pénales), et un juge fédéral
+      peut l'ordonner. La Cour suprême examinera cette question à l'audience
+      du 22 février 2027. N'attendez pas cette décision : appelez un avocat
+      immédiatement, car la requête se dépose là où la personne est détenue et
+      un transfert peut changer la réponse.
   - question: Quelle est la différence entre l'habeas corpus et le mandamus ?
     answer: >-
       Le mandamus demande à un tribunal d'ordonner à une administration
@@ -171,10 +180,11 @@ faq:
     answer: >-
       Lorsqu'une décision d'expulsion devient définitive, l'ICE dispose d'une
       période d'expulsion de 90 jours pendant laquelle la détention est
-      obligatoire. Dans l'arrêt Zadvydas v. Davis, la Cour suprême a jugé
-      qu'une détention au-delà de cette période est présumée raisonnable
-      pendant six mois. Après six mois, si vous démontrez de bonnes raisons de
-      croire que l'expulsion n'est pas probable dans un avenir raisonnablement
+      obligatoire. Dans l'arrêt Zadvydas v. Davis, la Cour suprême a jugé que
+      six mois de détention sont présumés raisonnables. Ils se comptent à
+      partir du début de la période d'expulsion ; les 90 jours sont donc
+      inclus. Après six mois, si vous démontrez de bonnes raisons de croire
+      que l'expulsion n'est pas probable dans un avenir raisonnablement
       prévisible, par exemple parce que votre pays refuse de délivrer des
       documents de voyage, le gouvernement doit réfuter cette démonstration ou
       vous libérer.

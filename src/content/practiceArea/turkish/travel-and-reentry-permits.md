@@ -48,9 +48,10 @@ post:
     <h2>I-131 formu ve üç seyahat belgesi</h2>
     <p>I-131 formu, her biri farklı bir statüye bağlı üç belgeyi kapsar; USCIS formu 2025'te revize ettiğinden başvurudan önce güncel sürümü teyit ederiz.</p>
     <h3>Advance parole (ön seyahat izni)</h3>
-    <p>Advance parole, geçerli vizesi olmayan bir kişinin seyahatten sonra ülkeye dönmesini sağlar. Başlıca bekleyen bir I-485 başvurusu olanlar ve devam eden davalara bağlı olarak DACA sahipleri tarafından kullanılır. Geçici Koruma Statüsü (TPS) sahipleri de seyahat iznini aynı formla talep eder; bu izin artık I-512T formu olarak düzenlenmektedir. Bekleyen bir I-485 varken advance parole olmadan ülkeden ayrılmak, geçerli H veya L statünüz yoksa başvurudan vazgeçilmiş sayılmasına; I-131 başvurusu beklerken ayrılmak ise o talepten vazgeçilmesine yol açar. Göçmenlik İtiraz Kurulu'nun (BIA) <em>Matter of Arrabally and Yerrabelly</em> kararına göre, statü uyarlaması başvurusu yapan kişiye verilen advance parole ile ülkeden çıkış, INA 212(a)(9)(B) kapsamındaki üç ve on yıllık yasa dışı bulunma yasaklarını tetiklemez. Geçmişinde yasa dışı bulunma, sınır dışı etme kararı veya adli sicil kaydı olan hiç kimse hukuki inceleme yapılmadan seyahat etmemelidir. Yurt dışındaki bir yakının ağır hastalığı veya ölümü gibi gerçek bir acil durumda USCIS yerel ofiste advance parole düzenleyebilir; aksi halde belgelendirilmiş bir hızlandırma talebi (expedite request) sunarız.</p>
+    <p>Advance parole, geçerli vizesi olmayan bir kişinin seyahatten sonra ülkeye dönmesini sağlar. Başlıca bekleyen bir I-485 başvurusu olanlar ve devam eden davalara bağlı olarak DACA sahipleri tarafından kullanılır. Geçici Koruma Statüsü (TPS) sahipleri de seyahat iznini aynı formla talep eder; bu izin artık I-512T formu olarak düzenlenmektedir. Bekleyen bir I-485 varken onaylanmış bir advance parole belgesi olmadan ülkeden ayrılmak, genellikle başvurudan vazgeçilmiş sayılmasına yol açar; I-131 başvurusunun beklemede olması yeterli değildir. H-1B, L, K-3 ve V statüsünde olup aynı türden geçerli bir vizeyle dönenler ve aile üyeleri için istisnalar vardır.</p>
+    <p>Advance parole I-485 başvurusunu ayakta tutar; ancak sizi INA 212(a)(9)(B) kapsamındaki üç ve on yıllık yasa dışı bulunma yasaklarından korumaz. 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ülkeden ayrılmak üç yıllık, bir yıl veya daha uzun yasa dışı bulunmanın ardından ayrılmak ise on yıllık yasağı <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">onaylanmış bir belgeyle bile</a> tetikler; bkz. <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026). Aynı kural TPS seyahat izni için de geçerlidir. Ülkeye yeniden alınsanız bile, green card'ın onaylanabilmesi için feragat (waiver) almanız gerekebilir. 18 yaşını doldurduktan sonra herhangi bir dönemde 180 günden uzun süre yasal statünüz olmadan kaldıysanız ya da hakkınızda sınır dışı etme kararı veya adli sicil kaydı varsa, seyahat acil olsa bile ülkeden ayrılmadan önce bir avukatla görüşün. Yurt dışındaki bir yakının ağır hastalığı veya ölümü gibi gerçek bir acil durumda USCIS yerel ofiste advance parole düzenleyebilir; aksi halde belgelendirilmiş bir hızlandırma talebi (expedite request) sunarız.</p>
     <h3>Mülteci seyahat belgesi</h3>
-    <p>Sığınma hakkı sahipleri, mülteciler ve statüsünü iltica yoluyla elde etmiş daimi mukimler, kaçtıkları ülkenin pasaportu yerine genellikle bir yıl geçerli olan ve ayrılmadan önce talep edilen mülteci seyahat belgesiyle seyahat eder. Zulüm gördüğünüz ülkeye dönmek veya o ülkenin pasaportunu kullanmak, korkunuzun haklı olmadığına dair delil sayılabilir ve iltica statüsünün sona erdirilmesine dayanak oluşturabilir. <a href="/tr/practice-area/key-services/green-card-through-asylum">İltica yoluyla green card</a> almış müvekkillerimiz vatandaşlığa geçene kadar bu belgeyi kullanmaya devam etmelidir.</p>
+    <p>Sığınma hakkı sahipleri, mülteciler ve statüsünü iltica yoluyla elde etmiş daimi mukimler, kaçtıkları ülkenin pasaportu yerine genellikle bir yıl geçerli olan ve ayrılmadan önce talep edilen mülteci seyahat belgesiyle seyahat eder. Zulüm gördüğünüz ülkeye dönmek veya o ülkenin pasaportunu kullanmak, korkunuzun haklı olmadığına dair delil sayılabilir ve iltica statüsünün sona erdirilmesine dayanak oluşturabilir. Henüz green card'ınız yoksa ve iltica başvurusu yapmadan önce burada 180 günden uzun süre yasal statünüz olmadan kaldıysanız, önce hukuki görüş alın: USCIS bu belgeyle ayrılmayı da aynı yasaklar kapsamında ülkeden çıkış sayar. <a href="/tr/practice-area/key-services/green-card-through-asylum">İltica yoluyla green card</a> almış müvekkillerimiz vatandaşlığa geçene kadar bu belgeyi kullanmaya devam etmelidir.</p>
     <h3>Yeniden giriş izni (re-entry permit)</h3>
     <p>Bir yıl veya daha uzun süre yurt dışında kalacak bir daimi mukim, ayrılmadan önce yeniden giriş izni almalıdır. Başvuruyu Amerika Birleşik Devletleri'nde fiziksel olarak bulunurken yapmanız ve ayrılmadan önce biyometrik işlemleri tamamlamanız gerekir; izin belgesi ise yurt dışına gönderilebilir. Genellikle iki yıl geçerlidir, uzatılamaz ve son beş yılın dördünden fazlasını yurt dışında geçirmiş mukimler için bir yılla sınırlıdır. İzin, ABD Gümrük ve Sınır Koruma'nın (CBP) yalnızca yokluk süresine bakarak ikametten vazgeçildiği sonucuna varmasını engeller; ancak vatandaşlığa geçiş için gereken kesintisiz ikameti korumaz ve açıkça yurt dışına taşınmış birini korumaz.</p>
 
@@ -93,21 +94,25 @@ faq:
   - question: I-485 statü uyarlaması başvurum beklerken seyahat edebilir miyim?
     answer: >-
       Yalnızca onaylanmış bir advance parole belgesiyle veya sınırlı durumlarda
-      geçerli bir H ya da L vizesiyle. Bu belge olmadan ayrılmak I-485
-      başvurunuzdan vazgeçilmiş sayılmasına yol açar ve geri dönemeyebilirsiniz.
-      Pek çok başvuru sahibi çalışma ve seyahat iznini birleştiren tek bir kart
-      alır. Advance parole olsa bile, geçmişinde yasa dışı bulunma, sınır dışı
-      etme kararı veya adli sicil kaydı olanlar için seyahat güvenli
-      olmayabilir; bu nedenle bilet almadan önce geçmişinizi inceleriz.
+      geçerli bir H, L, K-3 ya da V vizesiyle. Bu belge olmadan ayrılmak
+      genellikle I-485 başvurunuzdan vazgeçilmiş sayılmasına yol açar ve geri
+      dönemeyebilirsiniz. Advance parole sizi yasa dışı bulunma yasaklarından
+      korumaz: 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı
+      bulunmanın ardından ayrılmak, belgeyle bile üç veya on yıllık yasağı
+      tetikler. Sınır dışı etme kararı ve adli sicil kaydı da risk oluşturur; bu
+      nedenle bilet almadan önce geçmişinizi inceleriz.
   - question: Advance parole beni üç ve on yıllık giriş yasaklarından korur mu?
     answer: >-
-      Statü uyarlaması başvuru sahipleri için genellikle evet. Göçmenlik İtiraz
-      Kurulu (BIA), Matter of Arrabally and Yerrabelly kararında, statü
-      uyarlaması başvuru sahibine verilen advance parole ile ayrılmanın INA
-      212(a)(9)(B) kapsamındaki yasa dışı bulunma yasaklarını tetikleyen bir
-      çıkış olmadığına hükmetmiştir. Karar diğer kabul edilemezlik sebeplerini
-      ortadan kaldırmaz ve diğer seyahat izinlerine uygulanıp uygulanmayacağı
-      somut olaya bağlıdır. Seyahatten önce kayıtlarınızı analiz ederiz.
+      Hayır, 14 Ağustos 2026'dan bu yana korumaz. Göçmenlik İtiraz Kurulu (BIA),
+      statü uyarlaması başvurusu yapanları koruyan Matter of Arrabally and
+      Yerrabelly kararını geçersiz kılmıştır. Artık tek bir kalışta 180 günden
+      fazla yasa dışı bulunmanın ardından ayrılmak üç yıllık, bir yıl veya daha
+      uzun yasa dışı bulunmanın ardından ayrılmak ise on yıllık yasağı,
+      onaylanmış bir belgeyle bile tetikler. Ülkeye yeniden alınsanız bile green
+      card'ın onaylanabilmesi için feragat (waiver) almanız gerekebilir. Bu
+      tarihten önce başlayan seyahatler eski kurala göre değerlendirilir. Böyle
+      bir döneminiz yoksa bu yasaklar sizi etkilemez. Seyahatten önce
+      günlerinizi hesaplar ve kayıtlarınızı inceleriz.
   - question: Bir daimi mukim Amerika Birleşik Devletleri dışında ne kadar kalabilir?
     answer: >-
       Green card, bir yıldan kısa yokluklar için geçerli bir giriş belgesidir;

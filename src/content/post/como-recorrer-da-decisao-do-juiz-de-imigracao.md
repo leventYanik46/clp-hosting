@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-09T11:34:05.951-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como Recorrer da Decisão do Juiz de Imigração: EOIR-26"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Como recorrer da decisão do juiz de imigração: o prazo de 30 dias do EOIR-26, a suspensão automática, as razões, os critérios de revisão e os erros comuns.
 ---
-Para recorrer da decisão do juiz de imigração, o seu Notice of Appeal no Formulário EOIR-26 precisa ser recebido pelo Conselho de Apelações de Imigração (BIA) em até 30 dias corridos da decisão. Não basta a data do carimbo postal. Precisa ter sido recebido. O Conselho não prorroga esse prazo por motivo algum, e um recurso que chega no 31º dia é rejeitado sem exame do mérito. Se você recebeu uma ordem de remoção, o protocolo tempestivo também traz um benefício imediato: suspende automaticamente a sua remoção enquanto o recurso estiver pendente.
+Para recorrer da decisão do juiz de imigração, o seu Notice of Appeal no Formulário EOIR-26 precisa ser recebido pelo Conselho de Apelações de Imigração (BIA) em até 30 dias corridos da decisão. Não basta a data do carimbo postal. Precisa ter sido recebido. Não conte com uma prorrogação: o Conselho afirma que não tem poder para aceitar um recurso tardio por razões de equidade, e um recurso que chega no 31º dia normalmente é rejeitado sem exame do mérito. Uma [norma de novembro de 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) reduziria os 30 dias para 10 na maioria dos casos, com exceção de certas decisões de asilo. Um tribunal federal suspendeu essa mudança em 16 de dezembro de 2026, mas ela ainda pode entrar em vigor, por isso recorra o quanto antes. Se você recebeu uma ordem de remoção, o protocolo tempestivo também traz um benefício imediato: suspende automaticamente a sua remoção enquanto o recurso estiver pendente. O recurso contra a negativa de uma moção de reabertura não tem esse efeito.
 
 ## Etapa 1: garanta o prazo e os autos
 
@@ -30,22 +31,22 @@ Não saia dos Estados Unidos. Pelos regulamentos, a saída depois do protocolo d
 
 ## Etapa 2: protocole o Formulário EOIR-26 para recorrer da decisão do juiz de imigração
 
-O Formulário EOIR-26 é curto, mas um campo dele decide muitos recursos. Você precisa expor os motivos do recurso de forma específica o bastante para que o Conselho entenda o que o juiz errou. Dizer apenas que o juiz errou ao negar o pedido é um convite à rejeição sumária. Em vez disso, identifique a decisão (por exemplo, a conclusão desfavorável sobre a credibilidade, a análise da dificuldade, a análise do grupo social específico) e diga, em uma ou duas frases, por que ela está errada, citando o critério aplicável. Você também deve marcar o campo que indica se vai apresentar razões escritas (brief) e, depois, apresentá-las de fato; indicar que haverá razões e não apresentá-las é um motivo autônomo de rejeição sumária.
+O Formulário EOIR-26 é curto, mas um campo dele decide muitos recursos. Você precisa expor os motivos do recurso de forma específica o bastante para que o Conselho entenda o que o juiz errou. Dizer apenas que o juiz errou ao negar o pedido é um convite à rejeição sumária. Em vez disso, identifique a decisão (por exemplo, a conclusão desfavorável sobre a credibilidade, a análise da dificuldade, a análise do grupo social específico) e diga, em uma ou duas frases, por que ela está errada, citando o critério aplicável. Faça isso para cada questão que você quer que o Conselho decida. Você também deve marcar o campo que indica se vai apresentar razões escritas (brief) e, depois, apresentá-las de fato; indicar que haverá razões e não apresentá-las é um motivo autônomo de rejeição sumária.
 
-O formulário é protocolado no Conselho, em Falls Church, Virgínia, com o comprovante de entrega ao Escritório do Principal Consultor Jurídico (OPLA) do DHS que atuou no seu caso. O Conselho cobra uma taxa de protocolo na maioria dos recursos, paga pelo sistema de pagamentos do EOIR, e você pode pedir isenção da taxa pelo Formulário EOIR-26A; confira a tabela de taxas vigente do EOIR antes de protocolar. O seu representante registra a representação perante o Conselho pelo Formulário EOIR-27. O sistema de protocolo eletrônico ECAS do Conselho está disponível para partes representadas e elimina por completo os atrasos do correio.
+O formulário é protocolado no Conselho, em Falls Church, Virgínia, com o comprovante de entrega ao Escritório do Principal Consultor Jurídico (OPLA) do DHS que atuou no seu caso. O Conselho cobra uma taxa de protocolo na maioria dos recursos, paga pelo sistema de pagamentos do EOIR, e você pode pedir isenção da taxa pelo Formulário EOIR-26A; confira a tabela de taxas vigente do EOIR antes de protocolar. O seu representante registra a representação perante o Conselho pelo Formulário EOIR-27. Os advogados são obrigados a protocolar pelo sistema eletrônico do EOIR, o ECAS, o que evita os atrasos do correio; se você não tem advogado, pode protocolar em meio eletrônico ou em papel.
 
 Preparamos o EOIR-26 e a exposição dos motivos como um único trabalho, porque os motivos indicados no formulário delimitam o que as razões poderão sustentar depois.
 
 ## Etapa 3: a transcrição e o calendário das razões
 
-Depois que o recurso é registrado, o Conselho determina a transcrição das suas audiências. Esta é a etapa demorada, e não há nada a protocolar enquanto você espera. Quando a transcrição fica pronta, o Conselho a envia pelo correio com um calendário para as razões. A parte que recorre normalmente tem 21 dias para apresentar as razões, e a outra parte tem 21 dias para responder. Uma única prorrogação de 21 dias pode ser pedida, e o Conselho costuma concedê-la, mas raramente concede uma segunda. Perder o prazo das razões é tratado como não apresentá-las.
+Depois que o recurso é registrado, o Conselho determina a transcrição das suas audiências. Esta é a etapa demorada, e não há nada a protocolar enquanto você espera. Quando a transcrição fica pronta, o Conselho a disponibiliza com um calendário para as razões. As duas partes apresentam então as suas razões [ao mesmo tempo, em até 20 dias](https://www.law.cornell.edu/cfr/text/8/1003.3). O Conselho só aceita réplica se a pedir, e só concede mais prazo em circunstâncias excepcionais, como uma doença grave; a carga de trabalho do advogado não é uma delas. Perder o prazo das razões é tratado como não apresentá-las.
 
 É nas razões que o recurso é ganho. Elas aplicam os autos aos critérios de revisão:
 
 - As conclusões de fato, inclusive sobre credibilidade, são revistas apenas em caso de erro evidente (clear error). O Conselho não reavalia depoimentos, então razões que sustentam que o juiz deveria ter acreditado em você vão fracassar, a menos que demonstrem que a conclusão do juiz não tem apoio nos autos, se baseia em uma leitura equivocada do depoimento ou ignorou provas que o corroboravam.
 - As questões de direito, de discricionariedade e de juízo são revistas de forma integral (de novo). Um critério jurídico mal aplicado, uma análise de dificuldade que deixou de lado um fator obrigatório, um grupo social específico formulado de modo incorreto ou uma violação do devido processo legal na audiência dão ao Conselho margem para decidir a seu favor sem questionar a visão do juiz sobre os fatos.
 
-O Conselho decide com base nos autos formados perante o juiz. Ele não aceita provas novas em recurso. Se algo importante aconteceu depois da audiência (um novo diagnóstico médico, um I-130 aprovado, uma mudança nas condições do país), o instrumento é uma moção de devolução (motion to remand) apresentada ao Conselho, que pede que ele devolva o caso ao juiz para examinar as provas novas. Nossa comparação entre [moções de reabertura e moções de reconsideração](/pt/diferenca-entre-mocao-de-reabertura-e-reconsideracao) explica como essas moções se diferenciam do próprio recurso.
+O Conselho decide com base nos autos formados perante o juiz. Ele não aceita provas novas em recurso. Se algo importante aconteceu depois da audiência (um novo diagnóstico médico, um I-130 aprovado, uma mudança nas condições do país), isso precisa ser levado ao Conselho em uma moção separada: uma moção de devolução (motion to remand), que pede que ele devolva o caso ao juiz para examinar as provas novas, ou, se o Conselho não a examinar, uma moção de reabertura. Nossa comparação entre [moções de reabertura e moções de reconsideração](/pt/diferenca-entre-mocao-de-reabertura-e-reconsideracao) explica como essas moções se diferenciam do próprio recurso.
 
 ## Etapa 4: a decisão e o que vem depois
 
@@ -55,7 +56,7 @@ Se o Conselho negar provimento ao seu recurso, a ordem de remoção se torna def
 
 ## Erros comuns que fazem perder o recurso antes do mérito
 
-Três erros respondem pela maioria das rejeições sumárias e das derrotas processuais: uma exposição genérica dos motivos no EOIR-26, um prazo de razões perdido depois de o campo ter sido marcado e um recurso enviado pelo correio perto demais do 30º dia, sem rastreamento. Um quarto erro, menos óbvio, é simplesmente não recorrer porque um advogado anterior disse que não havia nada a fazer. Erros de direito evidentes na própria decisão podem ser levantados em recurso mesmo que o advogado anterior não tenha feito objeção na audiência, e a assistência ineficaz pode, por si só, fundamentar uma moção posterior se o prazo do recurso for perdido.
+Três erros respondem pela maioria das rejeições sumárias e das derrotas processuais: uma exposição genérica dos motivos no EOIR-26, um prazo de razões perdido depois de o campo ter sido marcado e um recurso enviado pelo correio perto demais do 30º dia, sem rastreamento. Um quarto erro, menos óbvio, é simplesmente não recorrer porque um advogado anterior disse que não havia nada a fazer. Erros de direito evidentes na própria decisão podem ser levantados em recurso mesmo que o advogado anterior não tenha feito objeção na audiência, e a assistência ineficaz pode, às vezes, fundamentar uma moção posterior se o prazo do recurso for perdido, embora decisões do Conselho de 2026 tenham estreitado esse caminho.
 
 Para mais contexto sobre as audiências que formam os autos do recurso, veja nossa página de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense).
 

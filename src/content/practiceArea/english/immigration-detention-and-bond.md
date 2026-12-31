@@ -50,7 +50,7 @@ post:
     <ul>
       <li><strong>At home or in public.</strong> An administrative warrant, Form I-200 or I-205, does not authorize entry into a home without consent; a judicial warrant does.</li>
       <li><strong>At check-ins.</strong> People reporting under an order of supervision or Alternatives to Detention are increasingly detained at the appointment.</li>
-      <li><strong>At courthouses.</strong> In 2025 ICE has arrested people at immigration court, often right after DHS moves to dismiss the case for expedited removal.</li>
+      <li><strong>At courthouses.</strong> Since 2025 ICE has arrested people at immigration court, often right after DHS moves to dismiss the case for expedited removal.</li>
       <li><strong>After a local arrest.</strong> Under 8 CFR 287.7, ICE lodges a detainer, Form I-247A, asking the jail to hold the person up to 48 hours past release.</li>
       <li><strong>At the border or an airport.</strong> People arriving without valid documents may be detained by Customs and Border Protection and transferred to ICE.</li>
     </ul>
@@ -59,17 +59,18 @@ post:
     <p>Under 8 CFR 287.3, ICE is to decide within 48 hours of a warrantless arrest whether to issue a Notice to Appear and whether to continue custody. The ICE Online Detainee Locator shows the facility if you have the A-number, printed on any immigration document, or the person's exact name, date of birth and country of birth. The Notice to Appear, Form I-862, lists the charges, and the Form I-286 custody determination states whether ICE will detain without bond, release on bond or release on recognizance and contains the box to request review by an immigration judge. We make sure that box is checked and nothing else is signed.</p>
 
     <h2>Bond hearings before the immigration judge</h2>
-    <p>Under INA 236(a), most people arrested inside the United States may ask an immigration judge to redetermine custody in a separate hearing, often held within days of the request. Under <em>Matter of Guerra</em>, 24 I&amp;N Dec. 37 (BIA 2006), the respondent must show that he or she is not a danger to persons or property and not a flight risk. The judge weighs a fixed address and length of residence, family ties, employment, court appearance record, criminal history and rehabilitation, immigration violations and manner of entry, and eligibility for relief.</p>
-    <p>A second hearing requires materially changed circumstances, so the first must be prepared carefully. Either side may appeal to the Board within 30 days, and a Board appeal takes months, so we usually pursue a <a href="/practice-area/key-services/bia-appeals-and-motions">bond appeal</a> alongside a habeas petition.</p>
+    <p>Under INA 236(a), people who were admitted to the United States, for example on a visa, and were later arrested here may ask an immigration judge to redetermine custody in a separate hearing, often held within days of the request. For people who entered without inspection, that right depends on the state where they are detained, as explained below. Under <em>Matter of Guerra</em>, 24 I&amp;N Dec. 37 (BIA 2006), the respondent must show that he or she is not a danger to persons or property and not a flight risk. The judge weighs a fixed address and length of residence, family ties, employment, court appearance record, criminal history and rehabilitation, immigration violations and manner of entry, and eligibility for relief.</p>
+    <p>A second hearing requires materially changed circumstances, so the first must be prepared carefully. Either side may appeal, and the Board must currently receive the appeal within 30 days of the decision. A <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">November 2026 rule</a> that would cut this to 10 days is on hold by court order, so we file as early as we can. A Board appeal takes months, so we usually pursue a <a href="/practice-area/key-services/bia-appeals-and-motions">bond appeal</a> alongside a habeas petition.</p>
 
     <h2>Mandatory detention and the Joseph hearing</h2>
     <p>INA 236(c) requires detention without bond for people removable on specified criminal and security grounds, including controlled substance offenses, aggravated felonies, firearms offenses and certain crimes involving moral turpitude. The Laken Riley Act, signed in January 2025, extended mandatory detention to people who entered without inspection or by fraud and have been arrested for, charged with or convicted of theft, burglary, larceny, shoplifting, assault on a law enforcement officer, or an offense causing death or serious bodily injury. A person held under 236(c) may request a <em>Matter of Joseph</em> hearing to show that DHS is substantially unlikely to prevail on the triggering charge, and we analyze every conviction under the categorical approach first.</p>
 
-    <h2>The 2025 dispute over bond for people who entered without inspection</h2>
-    <p>In 2025 the government took the position that anyone who entered without inspection is an applicant for admission detained under INA 235(b) rather than 236(a) and cannot receive immigration judge bond, however long they have lived here. The Board of Immigration Appeals adopted that position in a 2025 precedent decision. Federal district courts have split, with many ordering bond hearings and some agreeing with the government. We confirm the current rules at each consultation, request the bond hearing to preserve the record, and file a <a href="/practice-area/key-services/habeas-corpus">habeas corpus</a> petition when the judge refuses to hear bond.</p>
+    <h2>The dispute over bond for people who entered without inspection</h2>
+    <p>Since July 2025 the government has taken the position that anyone who entered without inspection is an applicant for admission detained under INA 235(b) rather than 236(a) and cannot receive immigration judge bond, however long they have lived here. The Board of Immigration Appeals adopted that position. Whether it holds depends on the state where the person is detained. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) accept it. The appeals courts for all other states, including New York (Second Circuit) and Virginia and Maryland (Fourth Circuit), reject it and require a bond hearing for people arrested while living here. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">The Supreme Court hears the question on February 22, 2027</a>, and its ruling can change the rule everywhere.</p>
+    <p>Call a lawyer at once, before ICE moves the person to another state. We confirm the current rule at each consultation, request the bond hearing, and file a <a href="/practice-area/key-services/habeas-corpus">habeas corpus</a> petition when the judge refuses to hold it.</p>
 
     <h2>Paying the bond</h2>
-    <p>The obligor who posts the bond must be a U.S. citizen or lawful permanent resident with valid identification. Bonds are paid online through ICE's CeBONDS system or in person at an ICE bond acceptance office, and we confirm accepted payment methods before the obligor travels. The obligor agrees to ensure the person attends every hearing and complies with any final order, and is refunded when the case ends if those conditions were met.</p>
+    <p>The obligor who posts the bond must be a U.S. citizen, a lawful permanent resident, a law firm or a nonprofit organization, and must give ICE a document that proves it. <a href="https://www.ice.gov/detain/detention-management/bonds">ICE requires payment by bank transfer</a> (Fedwire or ACH), normally online through its CeBONDS system. It accepts payment in person at an ICE office only case by case, and that also requires access to a bank. An immigration bond company can also post the bond, for a fee that is not refunded. The obligor agrees to ensure the person attends every hearing and complies with any final order, and is refunded when the case ends if those conditions were met.</p>
 
     <h2>ICE enforcement tools</h2>
     <ul>
@@ -88,7 +89,7 @@ post:
     </ul>
 
     <h2>Detention and your pending case</h2>
-    <p>Detained <a href="/practice-area/key-services/affirmative-asylum-applications">asylum</a> cases move to an accelerated docket, with hearings in weeks rather than years. A pending or approved Form I-130 from a U.S. citizen or permanent resident relative is strong bond evidence because it shows a path to a green card. Young people with pending <a href="/practice-area/key-services/special-immigrant-juvenile-status">Special Immigrant Juvenile Status</a> petitions face new exposure after USCIS changed its SIJS deferred action policy in 2025, though an approved I-360 remains a significant equity in bond and <a href="/practice-area/key-services/removal-defense">removal proceedings</a>. Where USCIS delay stands between a detained client and relief, our <a href="/practice-area/key-services/immigration-mandamus">mandamus</a> practice can force a decision.</p>
+    <p>Detained <a href="/practice-area/key-services/affirmative-asylum-applications">asylum</a> cases move to an accelerated docket, with hearings in weeks rather than years. A pending or approved Form I-130 from a U.S. citizen or permanent resident relative is strong bond evidence because it shows a path to a green card, but it does not by itself protect anyone from removal. For <a href="/practice-area/key-services/special-immigrant-juvenile-status">Special Immigrant Juvenile Status</a> petitions filed on or after May 10, 2026, USCIS <a href="https://www.uscis.gov/working-in-US/eb4/SIJ">no longer considers deferred action automatically</a>, which leaves these young people more exposed, though an approved I-360 remains a significant equity in bond and <a href="/practice-area/key-services/removal-defense">removal proceedings</a>. Where USCIS delay stands between a detained client and relief, our <a href="/practice-area/key-services/immigration-mandamus">mandamus</a> practice can ask a federal court to order a decision.</p>
 
     <h2>Common problems</h2>
     <ul>
@@ -128,30 +129,40 @@ faq:
       assemble the bond packet rather than rushing in unprepared.
   - question: Who can pay an immigration bond?
     answer: >-
-      The obligor must be a U.S. citizen or lawful permanent resident, at least
-      18 years old, with valid government identification. Payment is made online
-      through ICE's CeBONDS system or in person at an ICE bond acceptance
-      office. The obligor is responsible for the person's appearance at hearings
-      and compliance with any final order, and receives the bond back when the
-      case ends if those conditions are met.
+      The obligor must be a U.S. citizen, a lawful permanent resident, a law
+      firm or a nonprofit organization, and must give ICE a document that
+      proves it. ICE requires payment by bank transfer (Fedwire or ACH),
+      normally online through its CeBONDS system. It accepts payment in person
+      at an ICE office only case by case, and that also requires access to a
+      bank. An immigration bond company can also post the bond, for a fee that
+      is not refunded. The obligor is responsible for the person's appearance
+      at hearings and compliance with any final order, and receives the bond
+      back when the case ends if those conditions are met.
   - question: What is mandatory detention?
     answer: >-
       Under INA 236(c), people who are removable on specified criminal or
       security grounds must be detained without bond for the length of their
       removal proceedings. The Laken Riley Act of 2025 added theft-related and
-      other offenses for people who entered without inspection or by fraud. A
-      Matter of Joseph hearing lets you argue that the charge does not actually
-      apply to you, and prolonged mandatory detention can be challenged by
-      habeas petition in federal court.
+      other offenses for people who entered without inspection or by fraud;
+      for them an arrest or a charge is enough, without a conviction. A Matter
+      of Joseph hearing lets you argue that the charge does not actually apply
+      to you, and prolonged mandatory detention can be challenged by habeas
+      petition in federal court.
   - question: I entered without a visa years ago. Can I still get bond?
     answer: >-
-      In 2025 the government and the Board of Immigration Appeals took the
-      position that people who entered without inspection are detained under
-      INA 235(b) and cannot receive bond from an immigration judge, regardless
-      of how long they have lived here. Many federal courts have rejected that
-      view and ordered bond hearings; others have accepted it. We request the
-      hearing to preserve the record and file a habeas petition if the judge
-      declines, after confirming the current law in your district.
+      In most states you can ask a judge for it, unless certain criminal
+      arrests or convictions put you in mandatory detention under INA 236(c).
+      The government and the Board of Immigration Appeals say that people who
+      entered without inspection are detained under INA 235(b) and cannot
+      receive bond from an immigration judge, however long they have lived
+      here. The federal appeals courts for Texas, Louisiana and Mississippi
+      (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska,
+      North Dakota and South Dakota (Eighth Circuit) agree. The appeals courts
+      for all other states, including New York, Virginia and Maryland, require
+      a bond hearing for people arrested while living here. What counts is
+      where you are detained, not where you live. The Supreme Court hears the
+      question on February 22, 2027, and the rule may change after that. Call
+      a lawyer at once, before a transfer to another state.
   - question: What should my family do if ICE comes to the house?
     answer: >-
       Stay calm, do not open the door unless officers show a warrant signed by
@@ -166,8 +177,9 @@ faq:
       detention centers in other states, sometimes within days of arrest and
       without notice to the family. A transfer changes the immigration court
       hearing the case and the federal district court for any habeas petition.
-      Filing quickly matters, and a habeas petition can ask the court to bar
-      transfer while it decides the case.
+      For people who entered without inspection, it can also decide whether a
+      bond hearing is available at all. Filing quickly matters, and a habeas
+      petition can ask the court to bar transfer while it decides the case.
   - question: What happens to my asylum or green card case while I am detained?
     answer: >-
       It continues, faster. Detained asylum cases are heard on an accelerated

@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-13T17:45:10.437-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Bir Yıllık İltica Süresi: İstisnalar ve Nasıl İspatlanır"
   description: >-
@@ -24,7 +25,7 @@ Bir yıllık iltica süresi, zulümle ilgili herhangi bir sorudan daha fazla tal
 
 ## Bir yıllık iltica süresi nasıl hesaplanır
 
-Süre ilk girişinizden değil, son girişinizden itibaren işler. 2019'da girip ayrıldıysanız ve 2023'te geri döndüyseniz, süre 2023'teki girişle başlar. Esas alınan tarih, denetimden geçip geçmediğinize bakılmaksızın fiziksel olarak ülkeye vardığınız gündür. Olumlu (affirmative) bir başvuruda başvuru, postaladığınız tarihte değil USCIS'in teslim aldığı tarihte yapılmış sayılır; dolayısıyla 366. günde ulaşan bir paket geç kalmıştır. Göçmenlik mahkemesinde ise başvuru, mahkemenin kabul ettiği tarihte dosyalanmış sayılır.
+Süre ilk girişinizden değil, son girişinizden itibaren işler. 2019'da girip ayrıldıysanız ve 2023'te geri döndüyseniz, süre 2023'teki girişle başlar. Esas alınan tarih, denetimden geçip geçmediğinize bakılmaksızın fiziksel olarak ülkeye vardığınız gündür. Olumlu (affirmative) bir başvuruda başvuru, postaladığınız tarihte değil USCIS'in teslim aldığı tarihte yapılmış sayılır; dolayısıyla yıl dolduktan sonra ulaşan bir paket, [zamanında postaya verdiğinizi](https://www.law.cornell.edu/cfr/text/8/208.4) açık belgelerle kanıtlamadığınız sürece geç kalmıştır. Göçmenlik mahkemesinde ise başvuru, mahkemenin kabul ettiği tarihte dosyalanmış sayılır.
 
 Giriş tarihini açık ve ikna edici delille ispat yükü size aittir. Pasaporttaki bir giriş damgası veya I-94 kaydı bunu kolayca sağlar. Denetimden geçmeden (without inspection) girdiyseniz ispat daha zordur: otobüs biletleri, para transferi makbuzları, telefon kayıtları, tarihli bir fotoğraf, sizi karşılayan kişinin yeminli beyanı. Bu dosyayı erkenden oluşturun; giriş tarihini netleştiremeyen bir hakim istisnaları değerlendirmeye hiç geçmeyecektir.
 
@@ -54,13 +55,13 @@ Uygulamamızda en sık karşılaştığımız olağanüstü koşul, geldiği gü
 
 ## Makul süre neyi ifade eder
 
-Ne kanun ne de yönetmelik belirli bir gün sayısı öngörür. Göçmenlik İtiraz Kurulu (Board of Immigration Appeals) otomatik bir ek süre benimsemeyi reddetmiş ve başvurucunun hiçbir açıklama sunmadığı durumlarda birkaç aylık gecikmeleri makul bulmamıştır. Pratik kural şudur: tetikleyici olay ile başvuru arasındaki her haftanın hesabı verilmelidir. Ülke koşullarındaki bir değişiklik Mart ayında yaşandıysa, Nisan'da yapılan bir başvuruyu savunmak kolaydır; Kasım'da yapılan bir başvuru ise bir açıklama gerektirir. Bir müvekkil bize bir yıllık süre geçtikten sonra geldiğinde, çoğu zaman sade ama eksiksiz bir I-589'u hemen dosyalar ve kanıtları sonradan tamamlarız; çünkü savunabileceğiniz bir başvuru tarihi, savunamayacağınız kusursuz bir dosyadan daha değerlidir.
+Ne kanun ne de yönetmelik belirli bir gün sayısı öngörür. Göçmenlik İtiraz Kurulu (Board of Immigration Appeals) otomatik bir ek süre benimsemeyi reddetmiş ve başvurucunun hiçbir açıklama sunmadığı durumlarda birkaç aylık gecikmeleri makul bulmamıştır. Pratik kural şudur: tetikleyici olay ile başvuru arasındaki her haftanın hesabı verilmelidir. Ülke koşullarındaki bir değişiklik Mart ayında yaşandıysa, Nisan'da yapılan bir başvuruyu savunmak kolaydır; Kasım'da yapılan bir başvuru ise bir açıklama gerektirir. Bir müvekkil bize bir yıllık süre geçtikten sonra geldiğinde, I-589 ve istisnanın kanıtları hazır olur olmaz başvuruyu yapar, ikisini birlikte göndeririz. 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e geç yapılmış bir başvuruyu mülakat yapmadan göçmenlik mahkemesine sevk etme imkanı veriyor; bu nedenle sunduğunuz belgeler memurun okuyacağı tek şey olabilir.
 
 ## Hiçbir istisna uymadığında
 
 İstisnası olmayan geç bir başvuru davayı değil, iltica talebini sona erdirir. Sınır dışı etmenin durdurulması (withholding of removal) ve İşkenceye Karşı Sözleşme kapsamındaki korumanın başvuru süresi yoktur. Bunlar daha yüksek bir zarar gösterimi gerektirir, yalnızca göçmenlik hakimi tarafından karara bağlanır ve green card'a götürmez; ancak zulümle karşılaşacağınız ülkeye sınır dışı edilmenizi durdurur. [İltica, sınır dışı etmenin durdurulması ve CAT korumasını](/tr/iltica-sinir-disi-etmenin-durdurulmasi-ve-cat) karşılaştırdığımız yazımız bu tercihlerin artılarını ve eksilerini açıklar. Geçmişinize bağlı olarak U vizesi, VAWA kapsamında kendi adına başvuru (self-petition) veya sınır dışı etmenin iptali (cancellation of removal) de gündeme gelebilir; [sınır dışı etme savunması ekibimiz](/tr/practice-area/key-services/removal-defense) bunları koruma talepleriyle birlikte sunar.
 
-Stratejiyle ilgili bir nokta daha var. Süre sorusu esastan önce değil, esasla birlikte karara bağlanır. Anlatımınızı inandırıcı ve korkunuzu gerçek bulan bir memur veya hakim, talepten şüphe eden birine göre makul süre argümanını kabul etmeye daha açıktır. [I-589'u ve destekleyici kanıtları](/tr/abd-iltica-basvurusu) zamanında yapılmış bir başvuruda olacağı kadar özenle hazırlayın ve süre argümanını dosyanın tamamı olarak değil, bir parçası olarak ele alın.
+Stratejiyle ilgili bir nokta daha var. Hakim süre sorusunu genellikle esasla birlikte karara bağlar, ancak USCIS artık bir dosyayı yalnızca süre nedeniyle sevk edebilir. Anlatımınızı inandırıcı ve korkunuzu gerçek bulan bir memur veya hakim, talepten şüphe eden birine göre makul süre argümanını kabul etmeye daha açıktır. [I-589'u ve destekleyici kanıtları](/tr/abd-iltica-basvurusu) zamanında yapılmış bir başvuruda olacağı kadar özenle hazırlayın ve süre argümanını dosyanın tamamı olarak değil, bir parçası olarak ele alın.
 
 ABD'ye bir yıldan uzun süre önce geldiyseniz ve ancak şimdi başvurabiliyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede hangi istisnanın durumunuza uyduğunu ve ilk olarak neyin dosyalanması gerektiğini birlikte değerlendirebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

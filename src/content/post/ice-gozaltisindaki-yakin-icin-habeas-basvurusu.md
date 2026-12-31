@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-22T10:35:12.810-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "ICE Gözaltısındaki Kişi İçin Habeas Başvurusu"
   description: >-
@@ -44,6 +45,8 @@ Kayıtlar eksikse [göçmenlik kayıtları ve FOIA](/tr/practice-area/key-servic
 ## 3. Adım: Önce kefalet duruşmasının gerekip gerekmediğine karar verin
 
 Habeas mahkemesi, kişinin idari yolu deneyip denemediğini soracaktır. Gözaltındaki kişi INA 236(a) kapsamında kefalet duruşmasına uygunsa ve bunu talep etmediyse, genellikle ilk adım bunu talep etmektir: daha hızlıdır ve kefalet verilirse federal mahkemeye gerek kalmaz. Göçmenlik hâkimi yargı yetkisini zaten reddettiyse veya Kurul içtihadı talebi sonuçsuz kılıyorsa, başvuru idari yolun tüketilmesi şartının neden aranmaması gerektiğini açıklayabilir. Bu kararı ilk görüşmede veririz ve duruşma mümkün olduğunda [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz duruşmayı yürütür. Hâkim zaten hayır dediyse ne yapılacağı için [göçmenlik hâkimi kefalet duruşmasını reddettiğinde ne yapılacağını](/tr/kefalet-durusmasi-reddedildi-habeas-corpus) anlatan yazımıza bakın.
+
+Ülkeye denetimsiz giriş yapmış ve INA 236(c) kapsamında tutulmayan kişiler için belirleyici olan, tutuldukları yerdir. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri kefalet duruşması hakkı olmadığını söylüyor. New York, Virginia ve Maryland dahil diğer bütün eyaletlere bakan istinaf mahkemeleri ise ABD'de yaşarken gözaltına alınan kişiler için bu duruşmayı şart koşuyor. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). ICE kişiyi başka bir eyalete nakletmeden önce hemen bir avukatı arayın.
 
 ## 4. Adım: Habeas başvurusunu hazırlayın ve sunun
 

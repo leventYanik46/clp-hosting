@@ -49,7 +49,7 @@ post:
 
     <h2>Apelaciones ante la Junta de Apelaciones de Inmigración</h2>
     <h3>Plazo, suspensión automática y escritos</h3>
-    <p>El Aviso de Apelación debe ser recibido por la Junta, no solo enviado, dentro de los 30 días calendario siguientes a la decisión del juez de inmigración, y no hay prórroga. Una apelación oportuna suspende automáticamente la ejecución de la orden de deportación hasta que la Junta resuelva. Una vez preparada la transcripción, la Junta fija un calendario de escritos, por lo general de 21 días por parte, con una sola prórroga disponible. La Junta decide con base en el expediente formado ante el juez y no admite pruebas nuevas; las pruebas nuevas se presentan en una moción de devolución (motion to remand).</p>
+    <p>El Aviso de Apelación debe ser recibido por la Junta, no solo enviado, dentro de los 30 días calendario siguientes a la decisión del juez de inmigración, y no debe contar con una prórroga. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Una norma de noviembre de 2026</a> reduciría ese plazo a 10 días en la mayoría de los casos, salvo ciertas decisiones de asilo. Un tribunal federal suspendió ese cambio el 16 de diciembre de 2026, pero todavía podría entrar en vigor, así que presente su apelación lo antes posible. Una apelación oportuna contra una orden de deportación suspende automáticamente su ejecución hasta que la Junta resuelva; una apelación contra la negación de una moción para reabrir no la suspende. Una vez preparada la transcripción, la Junta fija un calendario de escritos: <a href="https://www.law.cornell.edu/cfr/text/8/1003.3">ambas partes presentan los suyos al mismo tiempo, dentro de 20 días</a>, las réplicas solo se aceptan si la Junta las pide y solo se concede más tiempo en circunstancias excepcionales. La Junta decide con base en el expediente formado ante el juez y no admite pruebas nuevas en la apelación; las pruebas nuevas requieren su propia moción, para devolver el caso al juez (motion to remand) o, si la Junta no la considera, para reabrirlo.</p>
     <h3>Criterios de revisión y precedentes</h3>
     <p>La Junta revisa las conclusiones de hecho, incluida la credibilidad, solo por error claro, y revisa de novo las cuestiones de derecho, discreción y juicio. Una apelación que argumenta que el juez debió creerle rara vez prospera; una apelación basada en un criterio legal mal aplicado, un argumento ignorado o una conclusión que el expediente no respalda tiene una posibilidad real. Las decisiones precedentes, emitidas por paneles de tres miembros, obligan a los jueces de inmigración y al Departamento de Seguridad Nacional (DHS) en todo el país, mientras que las decisiones no precedentes, mucho más comunes, solo obligan a las partes.</p>
 
@@ -57,11 +57,11 @@ post:
     <h3>Mociones para reabrir</h3>
     <p>Una moción para reabrir pide al juez de inmigración, o a la Junta si fue ella quien emitió la última decisión, que reabra un caso cerrado con base en hechos nuevos respaldados por pruebas que antes no estaban disponibles. La regla general es una sola moción dentro de los 90 días siguientes a la orden final. Las excepciones:</p>
     <ul>
-      <li><strong>Órdenes in absentia.</strong> Una orden dictada porque usted no compareció puede anularse con una moción presentada dentro de 180 días por circunstancias excepcionales, o en cualquier momento si no recibió la notificación adecuada. Presentar esta moción suspende automáticamente la deportación.</li>
+      <li><strong>Órdenes in absentia.</strong> Una orden dictada porque usted no compareció puede anularse con una moción presentada dentro de 180 días por circunstancias excepcionales, o en cualquier momento si no recibió la notificación adecuada o estaba bajo custodia. Presentar esta moción suspende automáticamente la deportación, pero solo hasta que el juez la resuelva. Si el juez la niega, la apelación ante la Junta no detiene por sí sola la deportación y hay que pedir una suspensión.</li>
       <li><strong>Cambio en las condiciones del país.</strong> Una moción para solicitar o volver a solicitar asilo, retención de la deportación (withholding of removal) o protección bajo la Convención contra la Tortura puede presentarse en cualquier momento si se basa en un cambio de las condiciones en el país de deportación, demostrado con pruebas relevantes que no pudieron presentarse antes. Nuestro equipo de <a href="/es/practice-area/key-services/affirmative-asylum-applications">asilo</a> prepara estas solicitudes.</li>
       <li><strong>Mociones conjuntas.</strong> Una moción presentada en conjunto con el abogado del DHS está exenta de los límites de plazo y de número.</li>
-      <li><strong>Facultad sua sponte.</strong> El juez y la Junta conservan una facultad limitada y discrecional para reabrir por iniciativa propia en situaciones excepcionales, y los tribunales federales tienen un poder muy limitado para revisar la negativa a usarla.</li>
-      <li><strong>Asistencia ineficaz del abogado anterior.</strong> Muchos tribunales de apelaciones permiten suspender equitativamente el plazo de 90 días cuando los errores del abogado anterior causaron la pérdida del caso, si se cumplen los requisitos de <em>Matter of Lozada</em> y el cliente actuó con diligencia.</li>
+      <li><strong>Facultad sua sponte.</strong> El juez y la Junta han tenido una facultad limitada y discrecional para reabrir por iniciativa propia en situaciones excepcionales. <a href="https://www.justice.gov/eoir/media/1477186/dl?inline">Una decisión del Fiscal General de diciembre de 2026</a> pone en duda esa facultad, y los tribunales federales tienen un poder muy limitado para revisar la negativa a usarla.</li>
+      <li><strong>Asistencia ineficaz del abogado anterior.</strong> Muchos tribunales de apelaciones han permitido suspender equitativamente el plazo de 90 días cuando los errores del abogado anterior causaron la pérdida del caso, si se cumplen los requisitos de <em>Matter of Lozada</em> y el cliente actuó con diligencia. En noviembre de 2026 <a href="https://www.justice.gov/eoir/media/1473971/dl?inline">la Junta resolvió</a> que ni ella ni los jueces tienen facultad para extender plazos por razones de equidad, por lo que esta vía es ahora mucho menos segura.</li>
     </ul>
     <p>Fuera del contexto in absentia, una moción para reabrir no suspende por sí sola la deportación, por lo que presentamos una solicitud de suspensión aparte siempre que exista riesgo de deportación.</p>
     <h3>Mociones para reconsiderar</h3>
@@ -71,10 +71,10 @@ post:
     <p>La mayoría de las negaciones de peticiones y exenciones de USCIS pueden apelarse ante la Oficina de Apelaciones Administrativas con el Formulario I-290B, por lo general dentro de 30 días de la decisión, o 33 días si se envió por correo. El mismo formulario se usa para una moción para reabrir o reconsiderar ante la oficina que negó el caso, y el aviso de negación indica las opciones disponibles y el plazo exacto. Las peticiones familiares con el Formulario I-130 se apelan ante la Junta y no ante la AAO, y una solicitud de ajuste de estatus negada, por lo general, no puede apelarse, aunque puede renovarse ante un juez de inmigración. Cuando una negación es legalmente errónea, una demanda bajo la Ley de Procedimiento Administrativo (APA) a través de nuestra práctica de <a href="/es/practice-area/key-services/immigration-litigation">litigio migratorio</a> puede ser la mejor vía.</p>
 
     <h2>Peticiones de revisión ante tribunales federales</h2>
-    <p>Si la Junta desestima su apelación, puede presentar una petición de revisión ante el tribunal de apelaciones del circuito en el que el juez de inmigración concluyó el proceso, dentro de los 30 días siguientes a la decisión de la Junta. El plazo es estricto. Para nuestras oficinas, eso significa el Cuarto Circuito para Virginia y Maryland, el Segundo Circuito para Nueva York y el Circuito del Distrito de Columbia para el Distrito. La presentación no suspende la deportación, por lo que al mismo tiempo presentamos ante el tribunal una moción de suspensión, que aborda la probabilidad de éxito, el daño irreparable, el balance de perjuicios y el interés público. El tribunal revisa el expediente administrativo y solo los asuntos planteados ante la Junta. Cuando un cliente está detenido, nuestras prácticas de <a href="/es/practice-area/key-services/habeas-corpus">habeas corpus</a> y de <a href="/es/practice-area/key-services/immigration-detention-and-bond">detención y fianza</a> trabajan en paralelo con la apelación.</p>
+    <p>Si la Junta desestima su apelación, puede presentar una petición de revisión ante el tribunal de apelaciones del circuito en el que el juez de inmigración concluyó el proceso, dentro de los 30 días siguientes a la decisión de la Junta. No cuente con una prórroga de este plazo. Los casos vistos en Virginia y Maryland van al Cuarto Circuito, y los vistos en Nueva York, al Segundo Circuito. Lo que decide es dónde actuó el juez, no dónde vive usted: en el Distrito de Columbia no hay corte de inmigración, y los casos de quienes viven allí suelen verse en Virginia. La presentación no suspende la deportación, por lo que al mismo tiempo presentamos ante el tribunal una moción de suspensión, que aborda la probabilidad de éxito, el daño irreparable, el balance de perjuicios y el interés público. El tribunal revisa el expediente administrativo y solo los asuntos planteados ante la Junta. Cuando un cliente está detenido, nuestras prácticas de <a href="/es/practice-area/key-services/habeas-corpus">habeas corpus</a> y de <a href="/es/practice-area/key-services/immigration-detention-and-bond">detención y fianza</a> trabajan en paralelo con la apelación.</p>
 
     <h2>Mociones de desestimación del DHS y cierre administrativo</h2>
-    <p>En 2025, los abogados del DHS pidieron desestimar gran cantidad de casos pendientes en la corte para aplicar la deportación expedita o la detención, y la política de la Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR) se volvió contraria al cierre administrativo, aunque un reglamento de 2024 confirmó la facultad de los jueces para otorgarlo. Debe oponerse a una desestimación que lo deje sin un foro para pedir alivio, y la decisión del juez puede apelarse ante la Junta. Confirmamos las reglas y la práctica vigentes en la consulta.</p>
+    <p>Desde 2025, los abogados del DHS han pedido desestimar casos pendientes en la corte para aplicar la deportación expedita o la detención. Pedir al juez que, en cambio, cierre o termine el caso se ha vuelto mucho más difícil: un tribunal federal anuló el 22 de junio de 2026 el reglamento de 2024 sobre cierre administrativo y terminación, y los jueces ya no tienen una facultad general para ninguna de las dos cosas. Debe oponerse a una desestimación que lo deje sin un foro para pedir alivio, y la decisión del juez puede apelarse ante la Junta. Confirmamos las reglas y la práctica vigentes en la consulta.</p>
 
     <h2>Qué hacer inmediatamente después de una decisión desfavorable</h2>
     <ol>
@@ -88,7 +88,7 @@ post:
     <p>Las apelaciones se ganan o se pierden con el expediente formado ante el juez de inmigración. Nos aseguramos de que las pruebas se presenten a tiempo, de que las objeciones consten en el expediente, de que se hagan ofrecimientos de prueba cuando se excluye evidencia, y de que las pruebas sobre las condiciones del país y los peritajes estén completos antes de la audiencia individual. Nuestro equipo de <a href="/es/practice-area/key-services/removal-defense">defensa contra la deportación</a> construye el expediente pensando en la apelación desde la primera audiencia.</p>
 
     <h2>Por qué Capitol Law Partners</h2>
-    <p><a href="/es/our-team/cagatay">Cagatay Ersoy</a>, fundador y socio director de Capitol Law Partners, es egresado de Columbia Law School y su práctica abarca la inmigración familiar y laboral además del derecho empresarial. Nuestros abogados y personal trabajan en inglés, turco, español, portugués y francés. Desde nuestras oficinas en <a href="/es/locations/washington-dc">Washington, DC</a>, <a href="/es/locations/herndon-va">Herndon, Virginia</a> y <a href="/es/locations/new-york">Nueva York</a>, manejamos apelaciones y mociones ante la Junta en todo el país y peticiones de revisión ante los Circuitos Cuarto, Segundo y del D.C. Cuando el problema es la demora de la agencia y no una negación, nuestra práctica de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus</a> puede obligarla a decidir.</p>
+    <p><a href="/es/our-team/cagatay">Cagatay Ersoy</a>, fundador y socio director de Capitol Law Partners, es egresado de Columbia Law School y su práctica abarca la inmigración familiar y laboral además del derecho empresarial. Nuestros abogados y personal trabajan en inglés, turco, español, portugués y francés. Desde nuestras oficinas en <a href="/es/locations/washington-dc">Washington, DC</a>, <a href="/es/locations/herndon-va">Herndon, Virginia</a> y <a href="/es/locations/new-york">Nueva York</a>, manejamos apelaciones y mociones ante la Junta en todo el país y peticiones de revisión ante los Circuitos Cuarto, Segundo y del D.C. Cuando el problema es la demora de la agencia y no una negación, nuestra práctica de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus</a> puede demandar para pedir una decisión.</p>
 
     <h2>Más información sobre apelaciones y mociones</h2>
     <ul>
@@ -103,15 +103,19 @@ faq:
       Su Aviso de Apelación en el Formulario EOIR-26 debe ser recibido por la
       Junta de Apelaciones de Inmigración dentro de los 30 días calendario
       siguientes a la decisión del juez, ya sea que se haya dictado oralmente en
-      la audiencia o enviado por correo. La Junta no prorroga este plazo. Una
-      apelación oportuna suspende automáticamente la deportación mientras el
-      caso está pendiente. Como el formulario exige una exposición específica de
-      los asuntos, contacte a un abogado en cuanto se emita la decisión.
+      la audiencia o enviado por correo. No cuente con una
+      prórroga. Una norma de noviembre de 2026 reduciría el plazo a 10 días en la
+      mayoría de los casos; un tribunal federal suspendió ese cambio el 16 de
+      diciembre de 2026. Una apelación oportuna contra una orden de deportación
+      suspende automáticamente la deportación mientras el caso está pendiente.
+      Como el formulario exige una exposición específica de los asuntos, contacte
+      a un abogado el mismo día en que se emita la decisión.
   - question: ¿Pueden deportarme mientras mi apelación ante la BIA está pendiente?
     answer: >-
-      No legalmente. Una apelación oportuna ante la Junta suspende
-      automáticamente la ejecución de la orden de deportación hasta que la Junta
-      resuelva. La protección termina si la apelación se desestima o si usted
+      No legalmente, si apeló a tiempo la propia orden de deportación: esa
+      apelación suspende automáticamente su ejecución hasta que la Junta
+      resuelva. Una apelación contra la negación de una moción para reabrir no
+      conlleva suspensión automática, y hay que pedirla a la Junta. La protección termina si la apelación se desestima o si usted
       sale de Estados Unidos, lo cual se considera un retiro de la apelación.
       Una petición de revisión ante el tribunal federal de apelaciones no
       conlleva una suspensión automática, por lo que debe presentarse una moción
@@ -124,23 +128,28 @@ faq:
       para reconsiderar argumenta que la propia decisión contiene errores de
       derecho o de hecho y debe presentarse dentro de 30 días. Normalmente se
       permite una sola moción de cada tipo, y ninguna suspende automáticamente
-      la deportación, salvo una moción para anular una orden in absentia.
+      la deportación, salvo una moción para anular una orden in absentia, cuya
+      suspensión termina cuando el juez la resuelve.
   - question: Me ordenaron la deportación en una audiencia de la que no sabía. ¿Se puede anular la orden?
     answer: >-
-      A menudo, sí. Una orden in absentia puede anularse con una moción para
+      Puede anularse en ciertas situaciones. Una orden in absentia puede anularse con una moción para
       reabrir presentada dentro de 180 días si circunstancias excepcionales,
       como una enfermedad grave, le impidieron comparecer, o en cualquier
-      momento si no recibió la notificación adecuada de la audiencia. Presentar
-      la moción suspende automáticamente la deportación. Antes de preparar la
-      moción, revisamos cómo se hizo la notificación y si su dirección constaba
-      correctamente en el expediente.
+      momento si no recibió la notificación adecuada de la audiencia o estaba
+      bajo custodia. La
+      notificación enviada a la última dirección que usted dio al gobierno, por
+      lo general, se considera adecuada. Presentar la moción suspende
+      automáticamente la deportación hasta que el juez la resuelva. Antes de
+      preparar la moción, revisamos cómo se hizo la notificación y qué dirección
+      constaba en el expediente.
   - question: ¿Se pueden presentar pruebas nuevas en la apelación ante la BIA?
     answer: >-
       No. La Junta decide con base en el expediente formado ante el juez de
       inmigración y no acepta pruebas nuevas en la apelación. Si surgen pruebas
       nuevas importantes mientras la apelación está pendiente, presentamos una
       moción de devolución pidiendo a la Junta que regrese el caso al juez para
-      que las considere. Después de la decisión de la Junta, las pruebas nuevas
+      que las considere o, si la Junta no la admite, una moción para reabrir.
+      Después de la decisión de la Junta, las pruebas nuevas
       se presentan mediante una moción para reabrir dentro del plazo aplicable.
   - question: ¿Dónde apelo una negación de USCIS?
     answer: >-
@@ -156,19 +165,23 @@ faq:
       La petición se presenta ante el tribunal de apelaciones del circuito donde
       el juez de inmigración concluyó su proceso, dentro de los 30 días
       siguientes a la decisión de la Junta. Los casos vistos en Virginia y
-      Maryland van al Cuarto Circuito, los de Nueva York al Segundo Circuito y
-      los del Distrito de Columbia al Circuito del D.C. Como la presentación no
+      Maryland van al Cuarto Circuito y los vistos en Nueva York, al Segundo
+      Circuito. Decide el lugar de las audiencias, no su domicilio: los casos de
+      quienes viven en el Distrito de Columbia suelen verse en Virginia. Como la presentación no
       suspende la deportación, presentamos una moción de suspensión junto con
       la petición.
   - question: ¿Se puede reabrir una orden de deportación si mi abogado anterior cometió errores graves?
     answer: >-
-      En muchos casos, sí. Muchos tribunales de apelaciones permiten suspender
+      A veces. Muchos tribunales de apelaciones han permitido suspender
       equitativamente el plazo de 90 días para una moción para reabrir cuando la
       asistencia ineficaz del abogado anterior causó la pérdida del caso,
       siempre que usted haya actuado con diligencia y la moción cumpla los
       requisitos de Matter of Lozada, incluida una declaración jurada, la
       notificación al abogado anterior y una explicación sobre cualquier queja
-      ante el colegio de abogados. Evaluamos la representación anterior y las
+      ante el colegio de abogados. En noviembre de 2026 la Junta resolvió que ni
+      ella ni los jueces tienen facultad para extender plazos por razones de
+      equidad, por lo que una moción tardía por este motivo es mucho menos segura
+      que antes. Evaluamos la representación anterior y las
       reglas del circuito antes de presentarla.
 seo:
   title: "Abogado de apelaciones ante la BIA | Mociones para reabrir"

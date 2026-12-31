@@ -11,6 +11,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-10-18T14:17:41.660-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sınır Dışı Etmenin İptali Şartları"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Sınır dışı etmenin iptali için kimler uygundur: on yıllık bulunma kuralı, iyi ahlak, mağduriyet ölçütü ve daimi oturum sahipleri için ayrı test.
 ---
-Sınır dışı etmenin iptali (cancellation of removal), yalnızca bir göçmenlik hâkiminin verebileceği bir koruma türüdür ve yalnızca hâlihazırda sınır dışı etme yargılamasında (removal proceedings) bulunan kişilere açıktır. Bu koruma için USCIS'e başvuramazsınız; DHS bir Mahkemeye Çıkma Bildirimi (Notice to Appear, NTA) dosyalamadan önce de başvuramazsınız. Şartları karşılıyorsanız hâkim sınır dışı etme kararını iptal eder ve daimi oturum sahibi olmayanlar için statünüzü yasal daimi oturum sahibi statüsüne düzeltir. Şartlardan herhangi birini karşılayamazsanız hâkimin bu korumayı verme yetkisi yoktur. Bu nedenle iptalin planlandığı her dosyada ilk iş, ön duruşmada (master calendar hearing) beyanda bulunmadan önce her şartı gerçek kayıtlarınızla karşılaştırarak test etmektir.
+Sınır dışı etmenin iptali (cancellation of removal), yalnızca bir göçmenlik hâkiminin verebileceği bir koruma türüdür ve yalnızca hâlihazırda sınır dışı etme yargılamasında (removal proceedings) bulunan kişilere açıktır. Bu koruma için USCIS'e başvuramazsınız; DHS bir Mahkemeye Çıkma Bildirimi (Notice to Appear, NTA) dosyalamadan önce de başvuramazsınız. Şartları karşılıyorsanız ve hâkim takdir yetkisini lehinize kullanırsa sınır dışı edilmeniz iptal edilir; henüz daimi oturum sahibi değilseniz bu statüyü kazanırsınız. Şartlardan herhangi birini karşılayamazsanız hâkimin bu korumayı verme yetkisi yoktur. Bu nedenle iptalin planlandığı her dosyada ilk iş, ön duruşmada (master calendar hearing) beyanda bulunmadan önce her şartı gerçek kayıtlarınızla karşılaştırarak test etmektir.
 
 ## Sınır dışı etmenin iptalinin iki türü
 
 Göçmenlik ve Vatandaşlık Kanunu (INA), sınır dışı etmenin iptalinin birbirinden ayrı iki türünü düzenler ve bu ikisinin isim dışında pek az ortak noktası vardır.
 
-Birincisi INA 240A(a) kapsamındadır ve genellikle bir ceza mahkûmiyeti nedeniyle sınır dışı edilebilir hale gelmiş yasal daimi oturum sahiplerine yöneliktir. İkincisi INA 240A(b) kapsamındadır ve hiçbir zaman green card sahibi olmamış, ABD'de uzun süredir statüsüz yaşayan kişilere yöneliktir. Başvuru formları da farklıdır: daimi oturum sahipleri için Form EOIR-42A, diğer herkes için Form EOIR-42B. Her ikisi de göçmenlik mahkemesine sunulur; başvuru ücreti USCIS'e ödenir ve biyometrik bilgiler duruşmadan önce alınır.
+Birincisi INA 240A(a) kapsamındadır ve genellikle bir ceza mahkûmiyeti nedeniyle sınır dışı edilebilir hale gelmiş yasal daimi oturum sahiplerine yöneliktir. İkincisi INA 240A(b) kapsamındadır ve hiçbir zaman green card sahibi olmamış, ABD'de uzun süredir statüsüz yaşayan kişilere yöneliktir. Başvuru formları da farklıdır: daimi oturum sahipleri için Form EOIR-42A, diğer herkes için Form EOIR-42B. Her ikisi de göçmenlik mahkemesine sunulur; başvuru ücreti EOIR'ın kendi ödeme sistemi üzerinden ödenir ve biyometrik bilgiler duruşmadan önce alınır.
 
 [Sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) alanındaki çalışmalarımızda, on yılı aşkın süredir burada bulundukları için on yıllık türe uygun olduklarını varsayan pek çok kişiyle karşılaşıyoruz. Süre şartı işin kolay kısmıdır. Davaların çoğu mağduriyet şartında belirlenir.
 
@@ -37,13 +38,13 @@ Birincisi INA 240A(a) kapsamındadır ve genellikle bir ceza mahkûmiyeti nedeni
 - Başvurudan hemen önceki on yıl boyunca ABD'de kesintisiz olarak fiziksel bulunmuş olmak.
 - Bu on yıl boyunca iyi ahlak (good moral character) sahibi olmak.
 - INA 212(a)(2), 237(a)(2) veya 237(a)(3)'te sayılan bir suçtan mahkûmiyetinizin bulunmaması; bu hükümler birlikte ahlaki çöküntü içeren suçların (crimes involving moral turpitude), uyuşturucu suçlarının, ateşli silah suçlarının ve belgede sahteciliğin çoğunu kapsar.
-- ABD vatandaşı veya yasal daimi oturum sahibi olan eşinizin, ebeveyninizin veya çocuğunuzun olağanüstü ve son derece sıra dışı bir mağduriyete (exceptional and extremely unusual hardship) uğrayacak olması.
+- ABD vatandaşı veya yasal daimi oturum sahibi olan eşinizin, ebeveyninizin veya 21 yaşından küçük, evli olmayan çocuğunuzun olağanüstü ve son derece sıra dışı bir mağduriyete (exceptional and extremely unusual hardship) uğrayacak olması.
 
 Kendi mağduriyetiniz dikkate alınmaz. Nitelikli akrabanın karar anında mevcut olması gerekir; hâkim karar vermeden önce 21 yaşını dolduran bir çocuk nitelikli çocuk olmaktan çıkar. Her unsurun ispat yükü sizdedir ve hâkim uygunluğun yanı sıra takdir yetkisini de değerlendirir.
 
 ### On yıl nasıl hesaplanır
 
-Kesintisiz fiziksel bulunma, duruşma tarihinizden değil, sürenin durduğu tarihten geriye doğru hesaplanır. Süreyi iki olay durdurur: duruşmanın saatini ve yerini belirten bir Mahkemeye Çıkma Bildiriminin size tebliğ edilmesi veya sayılan suçlardan birinin işlenmesi. Yüksek Mahkeme'nin *Pereira v. Sessions* ve *Niz-Chavez v. Garland* kararlarına göre, duruşmanın saatini ve yerini içermeyen bir NTA süreyi durdurmaz ve sonradan gönderilen bir duruşma bildirimi bu eksikliği gidermez. NTA'ları bu kararlardan önce düzenlenmiş pek çok kişinin, sandığından daha fazla geçerli süresi vardır.
+Kesintisiz fiziksel bulunma, duruşma tarihinizden değil, sürenin durduğu tarihten geriye doğru hesaplanır. Süreyi iki olay durdurur: duruşmanın saatini ve yerini belirten bir Mahkemeye Çıkma Bildiriminin size tebliğ edilmesi veya sayılan suçlardan birinin işlenmesi. Yüksek Mahkeme'nin *Pereira v. Sessions* ve *Niz-Chavez v. Garland* kararlarına göre, duruşmanın saatini veya yerini içermeyen bir NTA süreyi durdurmaz ve sonradan gönderilen bir duruşma bildirimi bu eksikliği gidermez. NTA'ları bu kararlardan önce düzenlenmiş pek çok kişinin, sandığından daha fazla geçerli süresi vardır.
 
 Yurt dışında geçirilen süreler de önemlidir. On yıllık dönem içinde 90 günü aşan tek bir yurt dışı seyahati veya toplamı 180 günü aşan seyahatler kesintisiz bulunmayı bozar. Kısa seyahatler bozmaz, ancak bunları belgelemeniz gerekir.
 
@@ -63,9 +64,9 @@ Bazı kişiler, ne kadar süredir burada olurlarsa olsunlar sınır dışı etme
 
 ## Yıllık kota ve kabul kararından sonra olanlar
 
-Kongre, daimi oturum sahibi olmayanlara her mali yılda verilebilecek iptal kararı sayısını sınırlar. Kota dolduğunda, korumayı vermeye hazır olan hâkimler kararlarını saklı tutar ve dosya sonraki bir yılda numara açılmasını bekler. Bu bekleme uygunluğunuzu zedelemez, ancak duruşmanın kendisinden sonra bir süre daha çalışma izniyle yargılamada kalabileceğiniz anlamına gelir.
+Kongre, daimi oturum sahibi olmayanlara her mali yılda verilebilecek iptal kararı sayısını sınırlar. Kota dolduğunda, korumayı vermeye hazır olan hâkimler kararlarını saklı tutar ve dosya sonraki bir yılda numara açılmasını bekler. Beklemenin kendisi aleyhinize sayılmaz, ancak hâkim karar vermeden önce ailenizde veya sicilinizde meydana gelen değişiklikler aleyhinize sonuç doğurabilir; bekleme ayrıca duruşmanın kendisinden sonra bir süre daha çalışma izniyle yargılamada kalabileceğiniz anlamına gelir.
 
-Koruma verildiğinde mahkeme bir karar düzenler ve o tarihten itibaren yasal daimi oturum sahibi olursunuz. İptal talebi reddedilirse 30 gün içinde Kurul'a itiraz edebilirsiniz; bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür. Özellikle mağduriyet tespiti artık hukuki ve maddi bir karma soru olarak federal mahkemede incelenebilmektedir; dolayısıyla bir ret kararı mutlaka yolun sonu değildir.
+Koruma verildiğinde mahkeme bir karar düzenler ve o tarihten itibaren yasal daimi oturum sahibi olursunuz. İptal talebi reddedilirse 30 gün içinde Kurul'a itiraz edebilirsiniz; bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür. [Kasım 2026 tarihli bir kural](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) çoğu dosyada 30 günü 10 güne indirmeyi öngörüyor; federal bir mahkeme kuralı 16 Aralık 2026'da askıya aldı, ancak kural yine de yürürlüğe girebilir; bu nedenle itirazınızı mümkün olduğunca erken yapın. Özellikle mağduriyet tespiti artık hukuki ve maddi bir karma soru olarak federal mahkemede incelenebilmektedir; dolayısıyla bir ret kararı mutlaka yolun sonu değildir.
 
 Duruşmaların kendisinin nasıl ilerlediğine daha geniş bir bakış için [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) sayfamıza da göz atabilirsiniz.
 

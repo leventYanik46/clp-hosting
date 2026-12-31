@@ -12,6 +12,7 @@ tags:
   - Waivers
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-17T13:58:11.809-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card para pais que entraram sem inspeção"
   description: >-
@@ -25,13 +26,13 @@ seo:
 
 ## Por que o genitor que entrou sem inspeção não pode fazer o ajuste
 
-O ajuste de status exige que o requerente tenha sido inspecionado e admitido ou tenha recebido parole. Parentes imediatos estão dispensados dos impedimentos por permanência além do prazo (overstay) e por trabalho não autorizado, e é por isso que o genitor que veio com visto de visitante e ficou pode fazer o ajuste, como explicado em [ajuste de status para pais](/pt/ajuste-de-status-para-pais-nos-eua). Eles não estão dispensados do requisito de admissão. O genitor que nunca foi inspecionado não tem admissão, e o I-485 é negado só por esse motivo.
+O ajuste de status exige que o requerente tenha sido inspecionado e admitido ou tenha recebido parole. Parentes imediatos estão dispensados dos impedimentos por permanência além do prazo (overstay) e por trabalho não autorizado, e é por isso que o genitor que veio com visto de visitante e ficou pode pedir o ajuste, como explicado em [ajuste de status para pais](/pt/ajuste-de-status-para-pais-nos-eua). Eles não estão dispensados do requisito de admissão. O genitor que nunca foi inspecionado não tem admissão, e o I-485 é negado só por esse motivo.
 
 Resta o processo consular. O Formulário I-130 é protocolado e aprovado normalmente, já que a petição avalia apenas o parentesco. O problema surge na etapa seguinte. Quem sai dos Estados Unidos depois de mais de 180 dias de permanência ilegal fica impedido de voltar por três anos; depois de um ano ou mais, por dez. Quase todo genitor nessa situação enfrenta o impedimento de dez anos no momento em que sai do país para a entrevista. Nossa equipe de [green card para pais](/pt/practice-area/key-services/green-card-for-parents) não protocola o I-130 nesses casos até que a família entenda o que acontece depois da aprovação.
 
 ## O problema do I-601A para pais
 
-O Formulário I-601A pede ao USCIS que perdoe o impedimento por permanência ilegal antes da saída do requerente, para que a família saiba o resultado com antecedência. O funcionamento geral está em [como funciona o perdão provisório I-601A](/pt/perdao-provisorio-i-601a-como-funciona). O perdão exige dificuldade extrema para o cônjuge ou o genitor do requerente que seja cidadão americano ou residente permanente legal. Um filho ou uma filha com cidadania americana, por mais grave que seja a dificuldade para ele ou ela, não se qualifica.
+O Formulário I-601A pede ao USCIS que perdoe o impedimento por permanência ilegal antes da saída do requerente, para que a família tenha uma resposta provisória com antecedência. O funcionamento geral está em [como funciona o perdão provisório I-601A](/pt/perdao-provisorio-i-601a-como-funciona). O perdão exige dificuldade extrema para o cônjuge ou o genitor do requerente que seja cidadão americano ou residente permanente legal. Um filho ou uma filha com cidadania americana, por mais grave que seja a dificuldade para ele ou ela, não se qualifica.
 
 Na prática, isso significa que o perdão só está disponível quando seu genitor tem cônjuge ou genitor com cidadania americana ou green card. A versão mais comum: seu outro genitor é cidadão ou residente permanente, e a dificuldade para esse cônjuge fundamenta o perdão. Quando seu genitor é viúvo, divorciado ou casado com alguém sem status, e seus avós não têm status, não há parente qualificado nem I-601A. A petição ainda pode ser aprovada, mas a entrevista consular significaria uma década no exterior.
 

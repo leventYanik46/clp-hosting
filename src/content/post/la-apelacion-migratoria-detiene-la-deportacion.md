@@ -1,7 +1,7 @@
 ---
 title: "¿Una apelación migratoria detiene la deportación mientras está pendiente?"
 excerpt: >-
-  Una apelación oportuna ante la Junta de Apelaciones de Inmigración detiene la deportación automáticamente. Una petición de revisión, una moción para reabrir o una demanda federal no.
+  Una apelación oportuna contra una orden de deportación ante la Junta de Apelaciones de Inmigración detiene la deportación automáticamente. Una petición de revisión o una demanda federal no.
 category: Immigration Law
 lang: es
 translationGroup: does-immigration-appeal-stop-deportation
@@ -11,26 +11,28 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-15T16:43:42.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "¿Una apelación migratoria detiene la deportación?"
   description: >-
-    ¿La apelación migratoria detiene la deportación? Una apelación oportuna ante la BIA sí; una petición de revisión, moción o demanda no. Cómo pedir la suspensión.
+    Apelar a tiempo ante la BIA una orden de deportación la detiene; una petición de revisión, una demanda y casi todas las mociones no. Cómo pedir la suspensión.
 seo:
   title: "¿Una apelación migratoria detiene la deportación?"
   description: >-
-    ¿La apelación migratoria detiene la deportación? Una apelación oportuna ante la BIA sí; una petición de revisión, moción o demanda no. Cómo pedir la suspensión.
+    Apelar a tiempo ante la BIA una orden de deportación la detiene; una petición de revisión, una demanda y casi todas las mociones no. Cómo pedir la suspensión.
 ---
-Una apelación oportuna ante la Junta de Apelaciones de Inmigración detiene la deportación automáticamente; casi nada más lo hace. Hay personas que pierden años de trabajo, y a veces el país, por suponer que cualquier escrito pendiente las protege. Entonces, ¿una apelación migratoria detiene la deportación? Solo un tipo de apelación lo hace por sí solo. En los demás casos, alguien tiene que pedir una suspensión de la deportación (stay of removal) y conseguir que se conceda antes de que ICE actúe. Los abogados del [grupo de apelaciones, demoras y corte federal](/es/practice-area/key-services/immigration-appeals-delays-and-federal-court) de CLP tratan la suspensión como la primera cuestión en todo caso posterior a una orden, porque un argumento jurídico ganador vale poco si el cliente ya fue deportado.
+Una apelación oportuna ante la Junta de Apelaciones de Inmigración contra una orden de deportación detiene la deportación automáticamente; casi nada más lo hace. Hay personas que pierden años de trabajo, y a veces el país, por suponer que cualquier escrito pendiente las protege. Entonces, ¿una apelación migratoria detiene la deportación? Solo un tipo de apelación lo hace por sí solo. En los demás casos, alguien tiene que pedir una suspensión de la deportación (stay of removal) y conseguir que se conceda antes de que ICE actúe. Los abogados del [grupo de apelaciones, demoras y corte federal](/es/practice-area/key-services/immigration-appeals-delays-and-federal-court) de CLP tratan la suspensión como la primera cuestión en todo caso posterior a una orden, porque un argumento jurídico ganador vale poco si el cliente ya fue deportado.
 
 ## Cuándo una apelación migratoria detiene la deportación automáticamente
 
-Presentar un Aviso de Apelación ante la Junta dentro de los 30 días siguientes a la decisión del juez de inmigración activa una suspensión automática según los reglamentos. ICE no puede ejecutar la orden de deportación mientras la apelación esté pendiente. La protección dura hasta que la Junta decide. Solo se aplica a una apelación oportuna; una apelación presentada el día 31 se desestima, y la orden queda firme y ejecutable. La misma protección automática se aplica a una moción oportuna para anular una orden in absentia, la orden que se dicta cuando una persona no asistió a una audiencia. Presentar esa moción suspende la deportación hasta que el juez de inmigración la resuelva.
+Presentar un Aviso de Apelación ante la Junta dentro de los 30 días siguientes a la decisión del juez de inmigración que ordena la deportación activa una suspensión automática según [los reglamentos](https://www.law.cornell.edu/cfr/text/8/1003.6). ICE no puede ejecutar la orden de deportación mientras la apelación esté pendiente. La protección dura hasta que la Junta decide. Solo se aplica a una apelación oportuna; una apelación presentada el día 31 normalmente se desestima, y la orden queda firme y ejecutable. Una norma de noviembre de 2026 reduciría los 30 días a 10 en la mayoría de los casos; un tribunal federal la suspendió el 16 de diciembre de 2026, pero todavía podría entrar en vigor, así que presente su apelación lo antes posible. La misma protección automática se aplica a una moción oportuna para anular una orden in absentia, la orden que se dicta cuando una persona no asistió a una audiencia. Presentar esa moción suspende la deportación solo hasta que el juez de inmigración la resuelva. Si el juez la niega, la apelación ante la Junta no prolonga la suspensión.
 
 ## Escritos que no detienen la deportación por sí solos
 
 La lista de escritos que no suspenden la deportación es más larga de lo que la mayoría de las personas espera.
 
 - Una petición de revisión ante el tribunal federal de apelaciones. El Congreso eliminó la suspensión automática en 1996. Usted debe presentar ante el tribunal una moción de suspensión aparte, y el gobierno puede deportarlo mientras esa moción está pendiente, salvo que el tribunal o un acuerdo con el gobierno disponga otra cosa. La práctica varía según el circuito, así que pregunte qué se aplica donde está su caso.
+- Una apelación ante la Junta contra la negación de una moción para reabrir o reconsiderar, incluida una moción para anular una orden in absentia. La Junta puede suspender la deportación de forma discrecional, pero solo si usted lo pide.
 - Una moción para reabrir o reconsiderar, distinta de la moción para anular una orden in absentia. Puede pedir a la Junta o al juez de inmigración una suspensión junto con la moción, pero es discrecional y lleva tiempo.
 - Una demanda de mandamus o bajo la APA ante el tribunal de distrito. Estas demandas se ocupan de la demora o de la negación de un beneficio; no afectan la orden de deportación, y el tribunal de distrito por lo general carece de facultades sobre la orden en sí.
 - Una petición de habeas corpus. Impugna la detención, no la deportación, y un juez que ordena la liberación no ha impedido que ICE ejecute más adelante una orden final.

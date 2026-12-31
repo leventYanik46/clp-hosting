@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-11T11:56:37.848-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Groupe social particulier et asile : les trois critères"
   description: >-
@@ -34,7 +35,7 @@ Le trait doit être un trait que vous ne pouvez pas changer ou que vous ne devri
 
 ### La précision de la définition
 
-Le groupe doit avoir des contours nets : une personne qui lit la définition doit pouvoir dire qui en fait partie et qui n'en fait pas partie. Les groupes définis en termes larges ou subjectifs échouent. Dans Matter of S-E-G-, le BIA a rejeté un groupe de jeunes hommes résistant au recrutement par les gangs en partie pour cette raison, car la jeunesse, la résistance et le recrutement n'ont pas de limites fixes. Les personnes fortunées et les personnes revenues de l'étranger ont échoué pour la même raison. Un groupe défini par la nationalité, le genre et une relation ou un statut précis a tendance à franchir cette étape.
+Le groupe doit avoir des contours nets : une personne qui lit la définition doit pouvoir dire qui en fait partie et qui n'en fait pas partie. Les groupes définis en termes larges ou subjectifs échouent. Dans Matter of S-E-G-, le BIA a rejeté un groupe de jeunes hommes résistant au recrutement par les gangs en partie pour cette raison, car la jeunesse, la résistance et le recrutement n'ont pas de limites fixes. Les personnes fortunées et les personnes revenues de l'étranger ont échoué pour la même raison. En juillet 2025, le BIA a ajouté qu'un groupe défini [uniquement par le sexe, ou par le sexe et la nationalité](https://www.justice.gov/eoir/media/1408366/dl?inline), est trop large.
 
 ### La distinction sociale
 
@@ -42,7 +43,7 @@ La société concernée doit percevoir le groupe comme un groupe distinct. Cela 
 
 ## Le piège de la circularité
 
-L'erreur de rédaction la plus fréquente consiste à définir le groupe par le préjudice. « Les personnes ciblées par le cartel » ou « les femmes menacées par leur ancien compagnon » ne constituent pas des définitions valables, car le groupe n'existerait pas sans la persécution, alors que la loi exige qu'il existe indépendamment d'elle. La solution consiste à décrire la caractéristique qui a fait de vous une cible, et non le fait d'avoir été ciblé : la famille à laquelle vous appartenez, la relation dans laquelle vous étiez et que vous ne pouviez pas quitter, le rôle que vous occupiez. Le comportement du persécuteur peut alors servir à prouver que la société perçoit le groupe comme distinct, ce qui constitue un usage différent des mêmes faits.
+L'erreur de rédaction la plus fréquente consiste à définir le groupe par le préjudice. « Les personnes ciblées par le cartel » ou « les femmes menacées par leur ancien compagnon » ne constituent pas des définitions valables, car le groupe n'existerait pas sans la persécution, alors que la loi exige qu'il existe indépendamment d'elle. La solution consiste à décrire la caractéristique qui a fait de vous une cible, et non le fait d'avoir été ciblé : la famille à laquelle vous appartenez, le rôle que vous occupiez, l'expérience passée que vous partagez avec d'autres. Le comportement du persécuteur peut alors servir à prouver que la société perçoit le groupe comme distinct, ce qui constitue un usage différent des mêmes faits.
 
 ## Le lien de causalité : un motif central
 
@@ -50,9 +51,9 @@ Définir un groupe valable ne représente que la moitié du travail. Vous devez 
 
 ## Les groupes reconnus et ceux qui restent contestés
 
-Certains groupes reposent sur une jurisprudence établie. L'orientation sexuelle est reconnue depuis Matter of Toboso-Alfonso en 1990. Les femmes d'une tribu donnée qui s'opposent aux mutilations génitales féminines ont été reconnues dans Matter of Kasinga en 1996. La famille en tant que groupe social a été admise dans de nombreux circuits, même si la question du lien de causalité dans les dossiers familiaux fait l'objet de vifs débats.
+Certains groupes reposent sur une jurisprudence établie. L'orientation sexuelle est reconnue depuis Matter of Toboso-Alfonso en 1990. Les femmes d'une tribu donnée qui s'opposent aux mutilations génitales féminines ont été reconnues dans Matter of Kasinga en 1996. La famille en tant que groupe social a été admise dans de nombreux circuits, mais en septembre 2025 le ministre de la Justice (Attorney General) [a rétabli une règle plus stricte](https://www.justice.gov/eoir/media/1412686/dl?inline) : la famille elle-même doit être définie avec précision et être socialement distincte. La question du lien de causalité dans les dossiers familiaux fait aussi l'objet de vifs débats.
 
-D'autres groupes ont connu une décennie agitée. Les demandes de survivantes de violences conjugales qui ne pouvaient pas quitter la relation, et celles de personnes qui ont résisté aux gangs ou les ont quittés, ont vu des précédents rendus, annulés puis rétablis à plus d'une reprise. À la date de rédaction, ces demandes sont tranchées au cas par cas en fonction des preuves, avec de réelles différences d'un circuit à l'autre. Ce n'est pas une raison pour y renoncer ; c'est une raison pour construire le dossier sur la distinction sociale et le lien de causalité avec plus de soin que ne l'exigerait une demande fondée sur une jurisprudence établie.
+D'autres groupes ont connu une décennie agitée. Les demandes de survivantes de violences conjugales qui ne pouvaient pas quitter la relation, et celles de personnes qui ont résisté aux gangs ou les ont quittés, ont vu des précédents rendus, annulés puis rétablis à plus d'une reprise, et les règles actuelles sont strictes. En septembre 2025, le ministre de la Justice [a rétabli Matter of A-B-](https://www.justice.gov/eoir/media/1412696/dl?inline) et écarté la décision qui avait reconnu les femmes ne pouvant pas quitter une relation violente ; en mai 2026, le BIA [a rejeté comme circulaire un groupe défini de cette manière](https://www.justice.gov/eoir/media/1439986/dl?inline). Si le persécuteur est un particulier, vous devez aussi démontrer que l'État ne veut pas ou ne peut pas vous protéger. À la date de rédaction, ces demandes sont encore tranchées au cas par cas en fonction des preuves, avec de réelles différences d'un circuit à l'autre. Ce n'est pas une raison pour y renoncer ; c'est une raison pour construire le dossier sur la distinction sociale et le lien de causalité avec plus de soin que ne l'exigerait une demande fondée sur une jurisprudence établie.
 
 ## Comment définir votre groupe avant l'audience
 

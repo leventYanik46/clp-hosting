@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-13T17:45:10.437-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "One-Year Asylum Deadline: Exceptions and How to Prove Them"
   description: >-
@@ -24,7 +25,7 @@ The one-year asylum deadline defeats more claims than any question about persecu
 
 ## How the one-year asylum deadline is counted
 
-The year runs from your last arrival, not your first. If you entered in 2019, left, and returned in 2023, the 2023 entry starts the clock. The date is the day you physically arrived, whether or not you were inspected. For an affirmative filing, the application is filed when USCIS receives it, not when you mail it, so a package that arrives on day 366 is late. In immigration court, it is filed when the court accepts it.
+The year runs from your last arrival, not your first. If you entered in 2019, left, and returned in 2023, the 2023 entry starts the clock. The date is the day you physically arrived, whether or not you were inspected. For an affirmative filing, the application is filed when USCIS receives it, not when you mail it, so a package that arrives after the year has ended is late unless you have clear documents [proving that you mailed it in time](https://www.law.cornell.edu/cfr/text/8/208.4). In immigration court, it is filed when the court accepts it.
 
 You carry the burden of proving the arrival date by clear and convincing evidence. A passport stamp or an I-94 record does that easily. If you entered without inspection, the proof is harder: bus tickets, money transfer receipts, phone records, a dated photo, a sworn statement from the person who received you. Build that file early; a judge who cannot pin down the arrival date will not reach the exceptions.
 
@@ -54,13 +55,13 @@ Blaming a prior representative requires more than saying so. You must submit an 
 
 ## What counts as a reasonable period
 
-Neither the statute nor the regulation sets a number of days. The Board of Immigration Appeals has refused to adopt an automatic grace period, and it has held delays of several months unreasonable when the applicant offered no explanation for them. The practical rule is that every week between the triggering event and the filing must be accounted for. If a change in country conditions happened in March, a filing in April is easy to defend and a filing in November needs a story. When a client comes to us past the year, we often file a lean but complete I-589 immediately and supplement the evidence afterward, because a filing date you can defend is worth more than a polished package you cannot.
+Neither the statute nor the regulation sets a number of days. The Board of Immigration Appeals has refused to adopt an automatic grace period, and it has held delays of several months unreasonable when the applicant offered no explanation for them. The practical rule is that every week between the triggering event and the filing must be accounted for. If a change in country conditions happened in March, a filing in April is easy to defend and a filing in November needs a story. When a client comes to us past the year, we file as soon as the I-589 and the proof of the exception are ready, and we send them together. Since July 28, 2026, [a rule now challenged in court](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) lets USCIS refer a late case to immigration court without an interview, so what you file may be all the officer reads.
 
 ## When no exception fits
 
 A late filing with no exception ends the asylum claim, not the case. Withholding of removal and protection under the Convention Against Torture have no filing deadline. They require a higher showing of harm and are decided only by an immigration judge, and they do not lead to a green card, but they stop a removal to the country where you face persecution. Our comparison of [asylum, withholding of removal, and CAT protection](/asylum-vs-withholding-of-removal-cat) explains the trade-offs. Depending on your history, a U visa, a VAWA self-petition, or cancellation of removal may also be in play, and our [removal defense team](/practice-area/key-services/removal-defense) presents them together with the protection claims.
 
-One more point on strategy. The deadline question is decided alongside the merits, not before them. An officer or judge who finds your account credible and your fear real has more room to accept a reasonable-period argument than one who doubts the claim. Prepare the [I-589 and the supporting evidence](/removal-asylum-u-s-asylum-process-legal-advice) as carefully as you would for a timely case, and treat the deadline argument as one part of the file rather than the whole of it.
+One more point on strategy. A judge usually decides the deadline question alongside the merits, but USCIS may now refer a case on the deadline alone. An officer or judge who finds your account credible and your fear real has more room to accept a reasonable-period argument than one who doubts the claim. Prepare the [I-589 and the supporting evidence](/removal-asylum-u-s-asylum-process-legal-advice) as carefully as you would for a timely case, and treat the deadline argument as one part of the file rather than the whole of it.
 
 If you arrived more than a year ago and are only now able to file, a consultation with Capitol Law Partners can test which exception fits your facts and what to file first. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

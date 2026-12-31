@@ -50,9 +50,10 @@ post:
     <h2>El Formulario I-131 y los tres documentos de viaje</h2>
     <p>El Formulario I-131 abarca tres documentos, cada uno ligado a un estatus distinto; USCIS revisó el formulario en 2025, así que confirmamos la edición vigente antes de presentarlo.</p>
     <h3>Advance parole (permiso de viaje anticipado)</h3>
-    <p>El advance parole permite que una persona sin visa válida regrese después de viajar. Lo usan sobre todo los solicitantes con un Formulario I-485 pendiente y, sujeto a litigios en curso, los beneficiarios de DACA. Los beneficiarios del TPS piden autorización de viaje con el mismo formulario, que ahora se emite como Formulario I-512T. Salir mientras un I-485 está pendiente sin advance parole abandona la solicitud, salvo que tenga un estatus H o L válido, y salir mientras el propio I-131 está pendiente abandona esa petición. Según la decisión de la Junta de Apelaciones de Inmigración (BIA) en <em>Matter of Arrabally and Yerrabelly</em>, una salida con advance parole otorgado a un solicitante de ajuste no activa los castigos de tres y diez años por presencia ilegal de la sección 212(a)(9)(B) de la INA. Nadie con presencia ilegal anterior, una orden de deportación o antecedentes penales debería viajar sin una revisión legal. En una verdadera emergencia, como la enfermedad grave o la muerte de un familiar en el extranjero, USCIS puede emitir el advance parole en una oficina local; de lo contrario, presentamos una solicitud de trámite acelerado debidamente documentada.</p>
+    <p>El advance parole permite que una persona sin visa válida regrese después de viajar. Lo usan sobre todo los solicitantes con un Formulario I-485 pendiente y, sujeto a litigios en curso, los beneficiarios de DACA. Los beneficiarios del TPS piden autorización de viaje con el mismo formulario, que ahora se emite como Formulario I-512T. Salir mientras un I-485 está pendiente, sin un documento de advance parole aprobado, por lo general equivale a abandonar la solicitud; no basta con tener el I-131 en trámite. Hay excepciones para los titulares de estatus H-1B, L, K-3 y V y sus familiares que regresan con una visa válida de esa categoría.</p>
+    <p>El advance parole mantiene vivo el I-485, pero no lo protege a usted de los castigos de tres y diez años por presencia ilegal de la sección 212(a)(9)(B) de la INA. Desde el 14 de agosto de 2026, salir después de más de 180 días de presencia ilegal activa el castigo de tres años, y después de un año o más, el de diez años, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">incluso con el documento aprobado</a>, según <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026). La misma regla se aplica a la autorización de viaje del TPS. Es posible que le permitan volver a entrar y que aun así necesite un perdón antes de que se apruebe la green card. Si alguna vez permaneció más de 180 días sin estatus legal después de cumplir 18 años, o tiene una orden de deportación o antecedentes penales, hable con un abogado antes de salir, aunque el viaje sea urgente. En una verdadera emergencia, como la enfermedad grave o la muerte de un familiar en el extranjero, USCIS puede emitir el advance parole en una oficina local; de lo contrario, presentamos una solicitud de trámite acelerado debidamente documentada.</p>
     <h3>Documento de viaje de refugiado</h3>
-    <p>Las personas asiladas, los refugiados y los residentes permanentes que obtuvieron su estatus a través del asilo viajan con un documento de viaje de refugiado, por lo general válido por un año y solicitado antes de salir, en lugar de con el pasaporte del país del que huyeron. Regresar al país de persecución, o usar el pasaporte de ese país, puede considerarse prueba de que su temor no era fundado y puede justificar la terminación del asilo. Los clientes de nuestra práctica de <a href="/es/practice-area/key-services/green-card-through-asylum">green card por asilo</a> deben seguir usándolo hasta naturalizarse.</p>
+    <p>Las personas asiladas, los refugiados y los residentes permanentes que obtuvieron su estatus a través del asilo viajan con un documento de viaje de refugiado, por lo general válido por un año y solicitado antes de salir, en lugar de con el pasaporte del país del que huyeron. Regresar al país de persecución, o usar el pasaporte de ese país, puede considerarse prueba de que su temor no era fundado y puede justificar la terminación del asilo. Si aún no tiene la green card y pasó aquí más de 180 días sin estatus legal antes de solicitar el asilo, consulte primero a un abogado: USCIS considera que viajar con este documento es una salida a efectos de los mismos castigos. Los clientes de nuestra práctica de <a href="/es/practice-area/key-services/green-card-through-asylum">green card por asilo</a> deben seguir usándolo hasta naturalizarse.</p>
     <h3>Permiso de reingreso</h3>
     <p>Un residente permanente que estará en el extranjero un año o más debe obtener un permiso de reingreso antes de salir. Debe presentar la solicitud mientras está físicamente en Estados Unidos y completar la biometría antes de partir; el permiso en sí puede entregarse en el extranjero. Por lo general es válido por dos años, no puede extenderse y se limita a un año para los residentes que han pasado más de cuatro de los últimos cinco años fuera del país. El permiso impide que la Oficina de Aduanas y Protección Fronteriza (CBP) considere abandono solo por la duración de su ausencia, pero no preserva la residencia continua para la naturalización ni protege a quien claramente se mudó al extranjero.</p>
 
@@ -93,22 +94,26 @@ post:
 faq:
   - question: ¿Puedo viajar mientras mi solicitud de ajuste de estatus I-485 está pendiente?
     answer: >-
-      Solo con un documento de advance parole aprobado o, en casos limitados, con
-      una visa H o L válida. Salir sin él abandona el I-485 y es posible que no
-      pueda regresar. Muchos solicitantes reciben una tarjeta combinada de
-      trabajo y viaje. Aun con advance parole, viajar puede ser riesgoso para
-      personas con presencia ilegal previa, una orden de deportación o
-      antecedentes penales, por lo que revisamos su historial antes de que
-      reserve.
+      Solo con un documento de advance parole aprobado o, en casos limitados,
+      con una visa H, L, K-3 o V válida. Salir sin él por lo general equivale a
+      abandonar el I-485, y es posible que no pueda regresar. El advance parole
+      no lo protege de los castigos por presencia ilegal: desde el 14 de agosto
+      de 2026, salir después de más de 180 días de presencia ilegal activa el
+      castigo de tres o de diez años, incluso con el documento. Una orden de
+      deportación o antecedentes penales también son un riesgo, por lo que
+      revisamos su historial antes de que reserve.
   - question: ¿El advance parole me protege de los castigos de tres y diez años?
     answer: >-
-      Para los solicitantes de ajuste, por lo general sí. En Matter of Arrabally
-      and Yerrabelly, la Junta de Apelaciones de Inmigración resolvió que salir
-      con un advance parole otorgado a un solicitante de ajuste no es una salida
-      que active los castigos por presencia ilegal de la sección 212(a)(9)(B) de
-      la INA. La decisión no elimina otras causales de inadmisibilidad, y su
-      aplicación a otras autorizaciones de viaje depende de los hechos.
-      Analizamos su historial antes de que viaje.
+      No, desde el 14 de agosto de 2026 ya no. La Junta de Apelaciones de
+      Inmigración dejó sin efecto Matter of Arrabally and Yerrabelly, la
+      decisión que protegía a los solicitantes de ajuste. Ahora, salir después
+      de más de 180 días de presencia ilegal en una misma estadía activa el
+      castigo de tres años, y después de un año o más, el de diez años, aunque
+      tenga el documento aprobado. Es posible que le permitan volver a entrar y
+      que aun así necesite un perdón antes de que se apruebe su green card. Los
+      viajes que comenzaron antes de esa fecha se juzgan según la regla
+      anterior. Si usted no tiene un período así, estos castigos no le afectan.
+      Contamos los días y analizamos su historial antes de que viaje.
   - question: ¿Cuánto tiempo puede un residente permanente estar fuera de Estados Unidos?
     answer: >-
       La green card es válida como documento de entrada para ausencias de menos

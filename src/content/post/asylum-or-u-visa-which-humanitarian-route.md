@@ -12,6 +12,7 @@ tags:
   - U Visa
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-10T10:37:03.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Humanitarian Immigration Options: Asylum, U Visa, VAWA, SIJS"
   description: >-
@@ -35,7 +36,7 @@ People who come to us after escaping harm usually ask one question first: asylum
 
 Where did the harm happen? Persecution in your home country points to asylum. A crime committed in the United States points to the U visa or, if the abuser is a citizen or resident family member, to VAWA. Trafficking into or within the United States points to the T visa.
 
-Who caused it? Asylum requires that the persecutor be the government or a group the government cannot or will not control. The U visa and VAWA do not care whether a government was involved; they care about the crime and, for VAWA, the abuser's immigration status.
+Who caused it? Asylum requires that the persecutor be the government or someone the government cannot or will not control. The U visa and VAWA do not care whether a government was involved; they care about the crime and, for VAWA, the abuser's immigration status.
 
 Can you get a certification? A U visa petition must include Form I-918 Supplement B, signed by a law enforcement agency confirming that you were a victim and have been helpful. Without a willing agency there is no U visa, however serious the crime. VAWA needs no certification and no police report. Asylum needs neither, though both help.
 
@@ -45,17 +46,17 @@ How old are you? SIJS is available only while a state court still has authority 
 
 ## What you get at the end
 
-A grant of asylum takes effect immediately: work authorization, a refugee travel document, Form I-730 petitions for a spouse and children within two years, and a green card after one year. It is the fastest of these routes to permanence when the claim is strong, which you can read about in our [affirmative asylum process guide](/affirmative-asylum).
+A grant of asylum takes effect immediately: work authorization, a refugee travel document, Form I-730 petitions for a spouse and children within two years, and a green card once you have [one year of physical presence](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees) and USCIS approves the application. It can be the fastest of these routes to permanence when the claim is strong, which you can read about in our [affirmative asylum process guide](/affirmative-asylum).
 
 The U visa is capped at 10,000 principal grants a year, and demand exceeds that cap, so approved petitioners wait on a list. As of this writing USCIS can grant deferred action and work authorization to petitioners whose filings it finds bona fide while they wait. U status lasts four years, and a green card follows after three years of continuous presence in that status. The T visa is similar in length, with a green card after three years or sooner if the investigation closes. Both allow derivatives, including, for applicants under 21, parents and unmarried minor siblings.
 
-An approved VAWA self-petition brings deferred action and work authorization, and the green card follows under the family-based rules: immediately available if the abuser is a U.S. citizen, after a wait in the F2A category if the abuser is a permanent resident. An approved SIJS petition places the young person in the fourth employment-based preference, which has a visa backlog, so the green card can take years; the trade-off is that a SIJS recipient can never petition for either parent.
+An approved VAWA self-petition brings work authorization and, case by case, deferred action, and the green card application follows under the family-based rules: immediately available if the abuser is a U.S. citizen, after a wait in the F2A category if the abuser is a permanent resident. An approved SIJS petition places the young person in the fourth employment-based preference, which has a visa backlog, so the green card can take years; the trade-off is that a SIJS recipient can never petition for either parent.
 
 ## Filing more than one
 
 None of these routes excludes the others, and the strongest cases often run two at once. A woman who fled an abusive partner abroad and was then assaulted in the United States may file asylum and a U visa petition. A teenager with an asylum claim may also qualify for SIJS, which does not depend on proving persecution. A VAWA self-petitioner who fears return can file asylum too.
 
-Order matters for three reasons. The U visa comes with the broadest inadmissibility waiver in the immigration code, on Form I-192, which can cure problems that would sink an asylum-based green card. A pending U visa or VAWA petition can support a request to close or continue removal proceedings while USCIS decides. And each filing creates a written record that the others must match, so the declarations have to be drafted together. Our [U visa, T visa, and VAWA team](/practice-area/key-services/u-visa-vawa-humanitarian-protection) and our [Special Immigrant Juvenile Status team](/practice-area/key-services/special-immigrant-juvenile-status) work alongside the asylum attorneys for exactly this reason. All of these filings, including asylum, are confidential by statute or regulation, and the government may not disclose them to the abuser, the trafficker, or your home country.
+Order matters for three reasons. The U visa comes with the broadest inadmissibility waiver in the immigration code, on Form I-192, which can cure problems that would sink an asylum-based green card. A pending U visa or VAWA petition can support a request to continue removal proceedings while USCIS decides. And each filing creates a written record that the others must match, so the declarations have to be drafted together. Our [U visa, T visa, and VAWA team](/practice-area/key-services/u-visa-vawa-humanitarian-protection) and our [Special Immigrant Juvenile Status team](/practice-area/key-services/special-immigrant-juvenile-status) work alongside the asylum attorneys for exactly this reason. All of these filings, including asylum, are confidential by statute or regulation, and the government may not disclose them to the abuser, the trafficker, or your home country.
 
 If you are unsure whether asylum, a U visa, VAWA, or SIJS is the right route, a consultation with Capitol Law Partners can map every option before anything is filed. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

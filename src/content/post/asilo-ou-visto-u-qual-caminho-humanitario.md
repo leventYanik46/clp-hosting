@@ -12,6 +12,7 @@ tags:
   - U Visa
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-10T10:37:03.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Imigração humanitária: asilo, visto U, VAWA e SIJS"
   description: >-
@@ -35,7 +36,7 @@ Quem nos procura depois de escapar de uma situação de dano costuma fazer prime
 
 Onde o dano aconteceu? Perseguição no país de origem aponta para o asilo. Um crime cometido nos Estados Unidos aponta para o visto U ou, se o agressor for um familiar cidadão ou residente, para o VAWA. Tráfico de pessoas para os Estados Unidos ou dentro do país aponta para o visto T.
 
-Quem causou o dano? O asilo exige que o perseguidor seja o governo ou um grupo que o governo não consegue ou não quer controlar. Para o visto U e para o VAWA, não importa se algum governo esteve envolvido; o que importa é o crime e, no caso do VAWA, o status migratório do agressor.
+Quem causou o dano? O asilo exige que o perseguidor seja o governo ou alguém que o governo não consegue ou não quer controlar. Para o visto U e para o VAWA, não importa se algum governo esteve envolvido; o que importa é o crime e, no caso do VAWA, o status migratório do agressor.
 
 Você consegue uma certificação? A petição de visto U deve incluir o Suplemento B do Formulário I-918, assinado por um órgão policial ou de investigação que confirme que você foi vítima e colaborou. Sem um órgão disposto a assinar não há visto U, por mais grave que tenha sido o crime. O VAWA não exige certificação nem boletim de ocorrência. O asilo não exige nenhum dos dois, embora ambos ajudem.
 
@@ -45,17 +46,17 @@ Qual é a sua idade? O SIJS só está disponível enquanto um tribunal estadual 
 
 ## O que você obtém no final
 
-A concessão do asilo produz efeitos imediatos: autorização de trabalho, documento de viagem de refugiado, petições I-730 para o cônjuge e os filhos em até dois anos e green card depois de um ano. É a mais rápida dessas vias para a residência permanente quando o pedido é forte.
+A concessão do asilo produz efeitos imediatos: autorização de trabalho, documento de viagem de refugiado, petições I-730 para o cônjuge e os filhos em até dois anos e o green card quando você tiver completado [um ano de presença física](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees) e o USCIS aprovar o pedido. Pode ser a mais rápida dessas vias para a residência permanente quando o caso é forte.
 
 O visto U tem um limite de 10.000 concessões principais por ano, e a demanda é maior do que esse limite, então os peticionários aprovados aguardam em uma lista de espera. No momento em que este texto foi escrito, o USCIS pode conceder ação diferida (deferred action) e autorização de trabalho, durante a espera, aos peticionários cujos pedidos considera de boa-fé (bona fide). O status U dura quatro anos, e o green card vem depois de três anos de presença contínua nesse status. O visto T tem duração semelhante, com green card depois de três anos, ou antes, se a investigação for encerrada. Ambos permitem derivados, incluindo, para requerentes menores de 21 anos, os pais e os irmãos menores solteiros.
 
-A autopetição VAWA aprovada garante ação diferida e autorização de trabalho, e o green card segue as regras da imigração por vínculo familiar: disponível de imediato se o agressor for cidadão americano, e depois de uma espera na categoria F2A se o agressor for residente permanente. A petição de SIJS aprovada coloca o jovem na quarta categoria de preferência baseada em emprego, que tem fila de vistos, então o green card pode levar anos; a contrapartida é que quem recebe o SIJS nunca poderá fazer petição para nenhum dos pais.
+A autopetição VAWA aprovada dá acesso à autorização de trabalho e, caso a caso, à ação diferida, e o pedido de green card segue as regras da imigração por vínculo familiar: disponível de imediato se o agressor for cidadão americano, e depois de uma espera na categoria F2A se o agressor for residente permanente. A petição de SIJS aprovada coloca o jovem na quarta categoria de preferência baseada em emprego, que tem fila de vistos, então o green card pode levar anos; a contrapartida é que quem recebe o SIJS nunca poderá fazer petição para nenhum dos pais.
 
 ## Apresentar mais de um pedido
 
 Nenhuma dessas vias exclui as outras, e os casos mais fortes muitas vezes seguem duas ao mesmo tempo. Uma mulher que fugiu de um companheiro violento no exterior e depois foi agredida nos Estados Unidos pode pedir asilo e apresentar uma petição de visto U. Um adolescente com um pedido de asilo também pode se qualificar para o SIJS, que não depende de provar perseguição. Um autopeticionário VAWA que teme voltar ao seu país também pode pedir asilo.
 
-A ordem importa por três razões. O visto U conta com o perdão de inadmissibilidade mais amplo da legislação migratória, no Formulário I-192, capaz de resolver problemas que inviabilizariam um green card baseado em asilo. Uma petição de visto U ou VAWA pendente pode fundamentar um pedido de arquivamento ou de adiamento do processo de remoção enquanto o USCIS decide. E cada pedido cria um registro escrito com o qual os outros precisam estar de acordo, por isso as declarações têm de ser redigidas em conjunto. Nossa equipe de [visto U, visto T e VAWA](/pt/practice-area/key-services/u-visa-vawa-humanitarian-protection) e nossa equipe de [Status de Imigrante Juvenil Especial (SIJS)](/pt/practice-area/key-services/special-immigrant-juvenile-status) trabalham ao lado dos advogados de asilo exatamente por esse motivo. Todos esses pedidos, inclusive o de asilo, são confidenciais por lei ou regulamento, e o governo não pode revelá-los ao agressor, ao traficante ou ao seu país de origem.
+A ordem importa por três razões. O visto U conta com o perdão de inadmissibilidade mais amplo da legislação migratória, no Formulário I-192, capaz de resolver problemas que inviabilizariam um green card baseado em asilo. Uma petição de visto U ou VAWA pendente pode fundamentar um pedido de adiamento do processo de remoção enquanto o USCIS decide. E cada pedido cria um registro escrito com o qual os outros precisam estar de acordo, por isso as declarações têm de ser redigidas em conjunto. Nossa equipe de [visto U, visto T e VAWA](/pt/practice-area/key-services/u-visa-vawa-humanitarian-protection) e nossa equipe de [Status de Imigrante Juvenil Especial (SIJS)](/pt/practice-area/key-services/special-immigrant-juvenile-status) trabalham ao lado dos advogados de asilo exatamente por esse motivo. Todos esses pedidos, inclusive o de asilo, são confidenciais por lei ou regulamento, e o governo não pode revelá-los ao agressor, ao traficante ou ao seu país de origem.
 
 Se você não tem certeza se asilo, visto U, VAWA ou SIJS é o caminho certo, uma consulta com a Capitol Law Partners pode mapear todas as opções antes de qualquer protocolo. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

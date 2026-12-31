@@ -11,6 +11,7 @@ tags:
   - Immigration Appeals
 image: ~/assets/images/practice-areas/due-process-sign.jpg
 publishDate: 2026-09-29T12:35:28.721-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Moção de Reabertura ou Reconsideração: As Diferenças"
   description: >-
@@ -28,15 +29,15 @@ A moção de reconsideração pede ao órgão que decidiu o seu caso, o juiz de 
 
 Uma boa moção de reconsideração aponta algo concreto: o juiz aplicou o critério de dificuldade errado, contou mal os anos de presença contínua, ignorou uma prova que estava nos autos ou se apoiou em um precedente que já tinha sido superado. Nossa página sobre [recursos ao BIA e moções de reabertura e de reconsideração](/pt/practice-area/key-services/bia-appeals-and-motions) descreve como essas moções se relacionam com os recursos.
 
-Como o prazo de 30 dias é o mesmo do recurso, há uma escolha estratégica. O recurso ao Conselho garante um novo exame por outro julgador e suspende automaticamente a remoção. A moção de reconsideração pede ao mesmo juiz que admita o erro e não suspende a remoção. Na maioria dos casos em que quem decidiu foi o juiz, o recurso é o instrumento mais forte, e a reconsideração fica reservada às decisões do Conselho, contra as quais não existe outro recurso administrativo.
+Como o prazo de 30 dias é o mesmo do recurso, há uma escolha estratégica. (Uma [norma de novembro de 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm) reduziria o prazo do recurso para 10 dias na maioria dos casos; um tribunal federal a suspendeu em 16 de dezembro de 2026.) O recurso ao Conselho contra uma ordem de remoção garante um novo exame por outro julgador e suspende automaticamente a remoção. A moção de reconsideração pede ao mesmo juiz que admita o erro e não suspende a remoção. Na maioria dos casos em que quem decidiu foi o juiz, o recurso é o instrumento mais forte, e a reconsideração fica reservada às decisões do Conselho, contra as quais não existe outro recurso administrativo.
 
 ## Moção de reabertura: 90 dias, fatos novos e provas novas
 
-A moção de reabertura pede que um caso encerrado seja reaberto por causa de fatos que não poderiam ter sido apresentados antes. O prazo geral é de 90 dias a partir da ordem administrativa final, e, também aqui, a regra geral é uma única moção. A moção precisa expor os fatos novos, anexar as provas que os demonstram e incluir o pedido de alívio que você pretende apresentar, com os documentos de apoio. As provas precisam ser relevantes e precisam ter sido indisponíveis e impossíveis de descobrir na época da audiência anterior. Provas que já existiam e poderiam ter sido reunidas com um esforço razoável não servem, por mais convincentes que sejam agora.
+A moção de reabertura pede que um caso encerrado seja reaberto por causa de fatos que não poderiam ter sido apresentados antes. O prazo geral é de 90 dias a partir da ordem administrativa final, e, também aqui, a regra geral é uma única moção, somadas as apresentadas ao tribunal e ao Conselho. A moção precisa expor os fatos novos, anexar as provas que os demonstram e incluir o pedido de alívio que você pretende apresentar, com os documentos de apoio. As provas precisam ser relevantes e precisam ter sido indisponíveis e impossíveis de descobrir na época da audiência anterior. Provas que já existiam e poderiam ter sido reunidas com um esforço razoável não servem, por mais convincentes que sejam agora.
 
-Fundamentos comuns para uma moção de reabertura incluem um I-130 aprovado depois da audiência, o casamento com um cidadão americano, um novo diagnóstico médico de um parente qualificado, a mudança das condições no seu país de origem ou a anulação (vacatur) da condenação criminal que fundamentou a remoção. O prazo de 90 dias tem exceções importantes para ordens in absentia, mudança nas condições do país, moções conjuntas com o DHS e assistência ineficaz do advogado, que explicamos em detalhe em [quanto tempo você tem para apresentar uma moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes).
+Fundamentos comuns para uma moção de reabertura incluem um I-130 aprovado depois da audiência, o casamento com um cidadão americano, um novo diagnóstico médico de um parente qualificado, a mudança das condições no seu país de origem ou a anulação (vacatur) da condenação criminal que fundamentou a remoção. O prazo de 90 dias tem exceções importantes para ordens in absentia, mudança nas condições do país e moções conjuntas com o DHS. Obter mais prazo por causa de erros de um advogado anterior ficou muito menos seguro desde uma decisão do Conselho de novembro de 2026. Explicamos cada caso em detalhe em [quanto tempo você tem para apresentar uma moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes).
 
-A moção de reabertura não suspende a remoção por si só, com uma exceção: a moção para anular uma ordem in absentia suspende. Para todas as outras moções de reabertura, um pedido de suspensão separado deve ser apresentado junto com a moção se o ICE puder executar a ordem.
+A moção de reabertura não suspende a remoção por si só, com uma exceção principal: a moção para anular uma ordem in absentia suspende, até que o juiz a decida. Para todas as outras moções de reabertura, um pedido de suspensão separado deve ser apresentado junto com a moção se o ICE puder executar a ordem.
 
 ## Moção de reabertura ou de reconsideração: qual se encaixa na sua situação
 

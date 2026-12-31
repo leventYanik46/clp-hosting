@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-on-pole.jpg
 publishDate: 2026-09-25T14:10:26.221-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Documento de viaje de refugiado: reglas para asilados"
   description: >-
@@ -40,7 +41,7 @@ Volver es el viaje más perjudicial que puede hacer una persona asilada, y el co
 
 ## Viajar con una green card por asilo en trámite
 
-Las personas asiladas y refugiadas con un Formulario I-485 pendiente están en una posición privilegiada: los reglamentos las eximen de la regla según la cual una salida abandona una solicitud de ajuste, siempre que tengan un documento de viaje de refugiado vigente con el que regresar. No necesita advance parole además del documento, aunque algunos solicitantes obtienen ambos. El riesgo práctico es el que ya describimos: el viaje no debe incluir el país de origen ni su pasaporte, y debe ser lo bastante corto como para que el aviso de biometría o de entrevista no llegue mientras usted está fuera. Para un repaso, formulario por formulario, de qué solicitudes pendientes permiten viajar, consulte nuestro artículo sobre [cómo viajar con una solicitud de inmigración pendiente](/es/viajar-con-solicitud-de-inmigracion-pendiente).
+Las personas asiladas y refugiadas con un Formulario I-485 pendiente están en una posición privilegiada: los reglamentos las eximen de la regla según la cual una salida abandona una solicitud de ajuste, siempre que tengan un documento de viaje de refugiado vigente con el que regresar. No necesita advance parole además del documento, aunque algunos solicitantes obtienen ambos. Ninguno de los dos elimina las prohibiciones por presencia ilegal (unlawful presence): si pasó más de 180 días en Estados Unidos sin estatus legal antes de solicitar asilo, salir [puede activar la prohibición de tres o diez años aunque tenga el documento](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5). Una persona asilada puede pedir a USCIS el perdón de esa prohibición con el Formulario I-602, pero consulte a un abogado antes del viaje. El otro riesgo es el que ya describimos: el viaje no debe incluir el país de origen ni su pasaporte, y debe ser lo bastante corto como para que el aviso de biometría o de entrevista no llegue mientras usted está fuera. Para un repaso, formulario por formulario, de qué solicitudes pendientes permiten viajar, consulte nuestro artículo sobre [cómo viajar con una solicitud de inmigración pendiente](/es/viajar-con-solicitud-de-inmigracion-pendiente).
 
 ## Una lista práctica
 

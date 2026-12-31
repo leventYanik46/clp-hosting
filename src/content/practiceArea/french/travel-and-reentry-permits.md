@@ -51,9 +51,10 @@ post:
     <h2>Le formulaire I-131 et les trois documents de voyage</h2>
     <p>Le formulaire I-131 couvre trois documents, chacun lié à un statut différent ; l'USCIS a révisé le formulaire en 2025, et nous vérifions donc l'édition en vigueur avant tout dépôt.</p>
     <h3>Advance parole (autorisation anticipée de voyage)</h3>
-    <p>L'advance parole permet à une personne sans visa valide de revenir aux États-Unis après un voyage. Elle est utilisée principalement par les personnes ayant une demande I-485 en cours et, sous réserve des contentieux en cours, par les bénéficiaires du DACA. Les bénéficiaires du statut de protection temporaire (TPS) demandent leur autorisation de voyage sur le même formulaire, désormais délivrée sous la forme du formulaire I-512T. Quitter le pays pendant l'examen d'une demande I-485 sans advance parole vaut abandon de la demande, sauf si vous détenez un statut H ou L valide, et partir pendant l'examen de l'I-131 lui-même vaut abandon de cette demande. Selon la décision de la Commission des recours en matière d'immigration (BIA) dans l'affaire <em>Matter of Arrabally and Yerrabelly</em>, un départ sous advance parole accordé à un demandeur d'ajustement de statut ne déclenche pas les interdictions de trois et dix ans pour présence irrégulière prévues à l'article 212(a)(9)(B) de l'INA. Toute personne ayant une présence irrégulière antérieure, une mesure d'expulsion ou un casier judiciaire ne devrait pas voyager sans examen juridique préalable. En cas de véritable urgence, comme la maladie grave ou le décès d'un proche à l'étranger, l'USCIS peut délivrer l'advance parole dans un bureau local ; à défaut, nous déposons une demande de traitement urgent documentée.</p>
+    <p>L'advance parole permet à une personne sans visa valide de revenir aux États-Unis après un voyage. Elle est utilisée principalement par les personnes ayant une demande I-485 en cours et, sous réserve des contentieux en cours, par les bénéficiaires du DACA. Les bénéficiaires du statut de protection temporaire (TPS) demandent leur autorisation de voyage sur le même formulaire, désormais délivrée sous la forme du formulaire I-512T. Quitter le pays pendant l'examen d'une demande I-485, sans document d'advance parole approuvé, vaut en général abandon de la demande ; un I-131 en cours d'examen ne suffit pas. Des exceptions existent pour les titulaires d'un statut H-1B, L, K-3 ou V et leur famille qui reviennent avec un visa valide de cette catégorie.</p>
+    <p>L'advance parole maintient l'I-485 en vie, mais ne vous protège pas des interdictions de trois et dix ans pour présence irrégulière prévues à l'article 212(a)(9)(B) de l'INA. Depuis le 14 août 2026, partir après plus de 180 jours de présence irrégulière déclenche l'interdiction de trois ans, et après un an ou plus celle de dix ans, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">même avec un document approuvé</a>, selon <em>Matter of Delcarmen-Lara</em>, 29 I&amp;N Dec. 830 (BIA 2026). La même règle vaut pour l'autorisation de voyage du TPS. Vous pouvez être autorisé à rentrer et avoir tout de même besoin d'une dérogation (waiver) avant l'approbation de la carte verte. Si vous êtes déjà resté plus de 180 jours sans statut légal après vos 18 ans, ou si vous avez une mesure d'expulsion ou un casier judiciaire, consultez un avocat avant de partir, même si le voyage est urgent. En cas de véritable urgence, comme la maladie grave ou le décès d'un proche à l'étranger, l'USCIS peut délivrer l'advance parole dans un bureau local ; à défaut, nous déposons une demande de traitement urgent documentée.</p>
     <h3>Titre de voyage pour réfugié</h3>
-    <p>Les bénéficiaires de l'asile, les réfugiés et les résidents permanents qui ont obtenu leur statut par l'asile voyagent avec un titre de voyage pour réfugié, généralement valable un an et demandé avant le départ, plutôt qu'avec un passeport du pays qu'ils ont fui. Retourner dans le pays de persécution, ou utiliser le passeport de ce pays, peut être considéré comme la preuve que votre crainte n'était pas fondée et peut justifier la fin de l'asile. Les clients de notre pratique de <a href="/fr/practice-area/key-services/green-card-through-asylum">carte verte obtenue par l'asile</a> doivent continuer à l'utiliser jusqu'à leur naturalisation.</p>
+    <p>Les bénéficiaires de l'asile, les réfugiés et les résidents permanents qui ont obtenu leur statut par l'asile voyagent avec un titre de voyage pour réfugié, généralement valable un an et demandé avant le départ, plutôt qu'avec un passeport du pays qu'ils ont fui. Retourner dans le pays de persécution, ou utiliser le passeport de ce pays, peut être considéré comme la preuve que votre crainte n'était pas fondée et peut justifier la fin de l'asile. Si vous n'avez pas encore de carte verte et avez passé ici plus de 180 jours sans statut légal avant de demander l'asile, demandez conseil d'abord : pour l'USCIS, voyager avec ce titre est un départ au sens de ces mêmes interdictions. Les clients de notre pratique de <a href="/fr/practice-area/key-services/green-card-through-asylum">carte verte obtenue par l'asile</a> doivent continuer à l'utiliser jusqu'à leur naturalisation.</p>
     <h3>Permis de retour (re-entry permit)</h3>
     <p>Un résident permanent qui séjournera à l'étranger pendant un an ou plus devrait obtenir un permis de retour avant de partir. Vous devez déposer la demande en étant physiquement présent aux États-Unis et effectuer la biométrie avant votre départ ; le permis lui-même peut vous être remis à l'étranger. Il est généralement valable deux ans, ne peut pas être prolongé et est limité à un an pour les résidents qui ont passé plus de quatre des cinq dernières années à l'étranger. Le permis empêche le Service des douanes et de la protection des frontières (CBP) de considérer la seule durée de votre absence comme un abandon, mais il ne préserve pas la résidence continue exigée pour la naturalisation et ne protège pas une personne qui s'est manifestement installée à l'étranger.</p>
 
@@ -94,23 +95,27 @@ faq:
   - question: Puis-je voyager pendant l'examen de ma demande d'ajustement de statut I-485 ?
     answer: >-
       Uniquement avec un document d'advance parole approuvé ou, dans des cas
-      limités, un visa H ou L valide. Partir sans ce document vaut abandon de
-      l'I-485, et vous risquez de ne pas pouvoir revenir. De nombreux
-      demandeurs reçoivent une carte combinée de travail et de voyage. Même
-      avec un advance parole, voyager peut être risqué pour les personnes
-      ayant une présence irrégulière antérieure, une mesure d'expulsion ou un
-      casier judiciaire ; nous examinons donc votre historique avant que vous
-      réserviez.
+      limités, un visa H, L, K-3 ou V valide. Partir sans ce document vaut en
+      général abandon de l'I-485, et vous risquez de ne pas pouvoir revenir.
+      L'advance parole ne vous protège pas des interdictions pour présence
+      irrégulière : depuis le 14 août 2026, partir après plus de 180 jours de
+      présence irrégulière déclenche l'interdiction de trois ou de dix ans, même
+      avec le document. Une mesure d'expulsion ou un casier judiciaire
+      présentent aussi un risque ; nous examinons donc votre historique avant
+      que vous réserviez.
   - question: L'advance parole me protège-t-il des interdictions de trois et dix ans ?
     answer: >-
-      Pour les demandeurs d'ajustement de statut, en général oui. Dans
-      l'affaire Matter of Arrabally and Yerrabelly, la Commission des recours
-      en matière d'immigration (BIA) a jugé qu'un départ sous advance parole
-      accordé à un demandeur d'ajustement n'est pas un départ qui déclenche
-      les interdictions pour présence irrégulière de l'article 212(a)(9)(B) de
-      l'INA. Cette décision n'efface pas les autres motifs d'interdiction de
-      territoire, et son application aux autres autorisations de voyage
-      dépend des faits. Nous analysons votre dossier avant votre voyage.
+      Non, plus depuis le 14 août 2026. La Commission des recours en matière
+      d'immigration (BIA) est revenue sur Matter of Arrabally and Yerrabelly, la
+      décision qui protégeait les demandeurs d'ajustement. Désormais, partir
+      après plus de 180 jours de présence irrégulière au cours d'un même séjour
+      déclenche l'interdiction de trois ans, et après un an ou plus celle de dix
+      ans, même avec un document approuvé. Vous pouvez être autorisé à rentrer
+      et avoir tout de même besoin d'une dérogation (waiver) avant l'approbation
+      de votre carte verte. Les voyages commencés avant cette date restent
+      soumis à l'ancienne règle. Si vous n'avez pas une telle période, ces
+      interdictions ne vous concernent pas. Nous comptons les jours et analysons
+      votre dossier avant votre voyage.
   - question: Combien de temps un résident permanent peut-il rester hors des États-Unis ?
     answer: >-
       La carte verte est valable comme document d'entrée pour les absences de

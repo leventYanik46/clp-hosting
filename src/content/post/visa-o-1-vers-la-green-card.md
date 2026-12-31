@@ -12,6 +12,7 @@ tags:
   - EB-1
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-18T16:10:18.907-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Du visa O-1 à la green card : voies, calendrier et pièges"
   description: >-
@@ -31,7 +32,7 @@ La plupart des visas temporaires exigent une intention non immigrante, et un dos
 
 ### EB-1A : le prolongement naturel
 
-Les critères de l'O-1A et ceux de l'EB-1A se recoupent largement : prix, adhésions, articles de presse, activité d'évaluation, contributions originales, articles scientifiques, rôles déterminants et rémunération élevée figurent dans les deux listes. La différence tient au niveau d'exigence. L'O-1A demande de la distinction, tandis que l'EB-1A exige une reconnaissance durable et une place parmi le petit pourcentage situé au sommet du domaine. Beaucoup de titulaires d'un O-1 ne peuvent pas atteindre le seuil EB-1A le jour où leur O-1 est approuvé, mais y parviennent deux ou trois ans plus tard, une fois que leurs travaux ont été cités, relayés et adoptés. Les critères figurent sur notre page consacrée à la [green card EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card).
+Les critères de l'O-1A et ceux de l'EB-1A se recoupent largement : prix, adhésions, articles de presse, activité d'évaluation, contributions originales, articles scientifiques, rôles déterminants et rémunération élevée figurent dans les deux listes. Le niveau d'exigence est lui aussi formulé de manière proche : l'O-1A comme l'EB-1A visent le petit pourcentage situé au sommet du domaine, alors que la distinction est le critère des artistes en O-1B, pour qui la barre est plus haute en EB-1A. L'approbation de l'O-1A ne décide pourtant pas du sort de l'EB-1A : l'USCIS examine cette pétition séparément et se demande si l'ensemble du dossier établit une reconnaissance durable. Beaucoup de titulaires d'un O-1 ne peuvent pas atteindre le seuil EB-1A le jour où leur O-1 est approuvé, mais y parviennent deux ou trois ans plus tard, une fois que leurs travaux ont été cités, relayés et adoptés. Les critères figurent sur notre page consacrée à la [green card EB-1A pour capacité extraordinaire](/fr/practice-area/key-services/eb-1a-green-card).
 
 ### La dérogation dans l'intérêt national EB-2
 
@@ -43,9 +44,11 @@ Si votre employeur O-1 souhaite vous parrainer, il peut déposer une EB-1B pour 
 
 ## Articuler l'I-140 et l'I-485
 
-La date de dépôt de votre I-140 devient votre date de priorité. Le Visa Bulletin vous indique si un numéro de visa est disponible pour votre catégorie et votre pays de naissance. Si c'est le cas et que vous vous trouvez aux États-Unis en statut O-1 régulier, vous pouvez déposer le formulaire I-485 avec l'I-140 ou après son approbation, accompagné du formulaire I-765 pour obtenir une autorisation de travail (EAD) et du formulaire I-131 pour une autorisation de voyage anticipée (advance parole).
+La date de dépôt de votre I-140 devient votre date de priorité ; si le dossier exige une certification de travail PERM, c'est la date de dépôt du PERM qui compte. Le Visa Bulletin vous indique si un numéro de visa est disponible pour votre catégorie et votre pays de naissance. Si c'est le cas et que vous vous trouvez aux États-Unis en statut O-1 régulier, vous pouvez déposer le formulaire I-485 avec l'I-140 ou après son approbation, accompagné de l'examen médical sur le formulaire I-693, du formulaire I-765 pour obtenir une autorisation de travail (EAD) et du formulaire I-131 pour une autorisation de voyage anticipée (advance parole).
 
-Deux mises en garde. D'abord, une fois l'I-485 déposé, beaucoup de titulaires d'un O-1 préfèrent continuer à travailler sous O-1 plutôt qu'avec l'EAD, car l'O-1 subsiste si l'I-485 est refusé. Ensuite, les voyages : si vous quittez les États-Unis avec un advance parole sans visa O-1 valide dans votre passeport, vous revenez en tant que bénéficiaire d'une parole, et non sous statut O-1. Organisez vos déplacements internationaux autour d'un visa O-1 valide dans votre passeport, ou d'une décision délibérée de basculer vers la parole liée à l'ajustement de statut (adjustment of status).
+Deux mises en garde. D'abord, une fois l'I-485 déposé, beaucoup de titulaires d'un O-1 préfèrent continuer à travailler sous O-1 plutôt qu'avec l'EAD, car l'O-1 subsiste si l'I-485 est refusé. Ensuite, les voyages. L'O-1 ne figure pas parmi les statuts (H-1B, L, K-3, V) dont les titulaires peuvent, sous conditions, partir sans advance parole pendant qu'un I-485 est en instance : un voyage sans ce document vaut donc en général abandon de la demande, même avec un visa O-1 valide dans votre passeport. Ne voyagez qu'avec un advance parole approuvé et attendez-vous à revenir sous le régime de la parole, et non sous statut O-1. Si vous êtes déjà resté plus de 180 jours sans statut régulier, consultez un avocat avant de partir : l'advance parole [ne vous protège pas des interdictions de trois et dix ans](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+L'approbation de l'I-485, c'est-à-dire de l'ajustement de statut (adjustment of status), est aussi discrétionnaire. Une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) qualifie l'ajustement de mesure extraordinaire et attend de la plupart des personnes en statut temporaire qu'elles obtiennent leur visa d'immigrant à l'étranger, avec une exception pour les catégories à double intention. Elle ne dit pas si l'O-1 en fait partie : comparez donc avec la procédure consulaire avant de déposer. Un recours contre cette note est en cours en décembre 2026.
 
 Si votre pays de naissance accuse un arriéré dans votre catégorie, l'I-485 attend, et vous continuez entre-temps à prolonger l'O-1. La loi ne limite pas le nombre de prolongations O-1, ce qui fait de l'O-1 une salle d'attente plus confortable que le H-1B et son plafond de six ans.
 

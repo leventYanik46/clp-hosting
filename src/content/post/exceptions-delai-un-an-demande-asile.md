@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-13T17:45:10.437-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Délai d'un an pour l'asile : exceptions et preuves"
   description: >-
@@ -24,7 +25,7 @@ Le délai d'un an pour demander l'asile fait échouer plus de demandes que n'imp
 
 ## Comment se calcule le délai d'un an pour l'asile
 
-L'année court à compter de votre dernière arrivée, et non de la première. Si vous êtes entré en 2019, êtes reparti, puis êtes revenu en 2023, c'est l'entrée de 2023 qui déclenche le délai. La date retenue est le jour de votre arrivée physique, que vous ayez ou non été contrôlé à la frontière. Pour un dépôt affirmatif, la demande est réputée déposée lorsque l'USCIS la reçoit, et non lorsque vous l'envoyez ; un dossier qui arrive le 366e jour est donc tardif. Devant le tribunal de l'immigration, elle est réputée déposée lorsque le tribunal l'accepte.
+L'année court à compter de votre dernière arrivée, et non de la première. Si vous êtes entré en 2019, êtes reparti, puis êtes revenu en 2023, c'est l'entrée de 2023 qui déclenche le délai. La date retenue est le jour de votre arrivée physique, que vous ayez ou non été contrôlé à la frontière. Pour un dépôt affirmatif, la demande est réputée déposée lorsque l'USCIS la reçoit, et non lorsque vous l'envoyez ; un dossier qui arrive une fois l'année écoulée est donc tardif, sauf si des documents clairs [prouvent que vous l'avez posté à temps](https://www.law.cornell.edu/cfr/text/8/208.4). Devant le tribunal de l'immigration, elle est réputée déposée lorsque le tribunal l'accepte.
 
 C'est à vous de prouver la date d'arrivée par des preuves claires et convaincantes. Un tampon sur le passeport ou un relevé I-94 suffit aisément. Si vous êtes entré sans inspection, la preuve est plus difficile : billets de bus, reçus de transferts d'argent, relevés téléphoniques, photo datée, déclaration sous serment de la personne qui vous a accueilli. Constituez ce dossier tôt ; un juge qui ne parvient pas à établir la date d'arrivée n'examinera pas les exceptions.
 
@@ -54,13 +55,13 @@ Mettre en cause un ancien représentant exige plus qu'une simple affirmation. Vo
 
 ## Ce qui constitue un délai raisonnable
 
-Ni la loi ni la réglementation ne fixent un nombre de jours. La Commission des recours en immigration (BIA) a refusé d'adopter un délai de grâce automatique et a jugé déraisonnables des retards de plusieurs mois lorsque le demandeur ne les expliquait pas. En pratique, chaque semaine écoulée entre l'événement déclencheur et le dépôt doit être justifiée. Si la situation du pays a changé en mars, un dépôt en avril se défend facilement, alors qu'un dépôt en novembre exige une explication. Lorsqu'un client nous consulte après l'expiration de l'année, nous déposons souvent sans attendre un I-589 succinct mais complet, puis nous complétons les preuves ensuite, car une date de dépôt défendable vaut davantage qu'un dossier soigné que vous ne pourriez pas défendre.
+Ni la loi ni la réglementation ne fixent un nombre de jours. La Commission des recours en immigration (BIA) a refusé d'adopter un délai de grâce automatique et a jugé déraisonnables des retards de plusieurs mois lorsque le demandeur ne les expliquait pas. En pratique, chaque semaine écoulée entre l'événement déclencheur et le dépôt doit être justifiée. Si la situation du pays a changé en mars, un dépôt en avril se défend facilement, alors qu'un dépôt en novembre exige une explication. Lorsqu'un client nous consulte après l'expiration de l'année, nous déposons dès que l'I-589 et la preuve de l'exception sont prêts, et nous les envoyons ensemble. Depuis le 28 juillet 2026, [une règle actuellement contestée en justice](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) permet à l'USCIS de renvoyer un dossier tardif devant le tribunal de l'immigration sans entretien ; ce que vous déposez peut donc être tout ce que l'agent lira.
 
 ## Lorsque aucune exception ne s'applique
 
 Un dépôt tardif sans exception met fin à la demande d'asile, mais pas au dossier. La suspension du renvoi (withholding of removal) et la protection au titre de la Convention contre la torture ne sont soumises à aucun délai de dépôt. Elles exigent de démontrer un risque de préjudice plus élevé, ne sont accordées que par un juge de l'immigration et ne mènent pas à une green card, mais elles empêchent le renvoi vers le pays où vous risquez la persécution. Notre comparaison entre [l'asile, la suspension du renvoi et la protection CAT](/fr/asile-suspension-du-renvoi-protection-cat) explique ce que l'on gagne et ce que l'on perd avec chacune. Selon votre parcours, un visa U, une auto-pétition VAWA ou l'annulation d'expulsion peuvent aussi entrer en ligne de compte, et notre [équipe de défense contre l'expulsion](/fr/practice-area/key-services/removal-defense) les présente en même temps que les demandes de protection.
 
-Un dernier point de stratégie. La question du délai est tranchée en même temps que le fond, et non avant. Un agent ou un juge qui trouve votre récit crédible et votre crainte réelle a davantage de latitude pour accepter un argument fondé sur le délai raisonnable qu'un décideur qui doute de la demande. Préparez le formulaire I-589 et les preuves à l'appui avec autant de soin que pour un dossier déposé dans les délais, et considérez l'argument relatif au délai comme un élément du dossier plutôt que comme le dossier tout entier.
+Un dernier point de stratégie. Le juge tranche en général la question du délai en même temps que le fond, mais l'USCIS peut désormais renvoyer un dossier pour le seul motif du délai. Un agent ou un juge qui trouve votre récit crédible et votre crainte réelle a davantage de latitude pour accepter un argument fondé sur le délai raisonnable qu'un décideur qui doute de la demande. Préparez le formulaire I-589 et les preuves à l'appui avec autant de soin que pour un dossier déposé dans les délais, et considérez l'argument relatif au délai comme un élément du dossier plutôt que comme le dossier tout entier.
 
 Si vous êtes arrivé il y a plus d'un an et que vous n'êtes en mesure de déposer qu'aujourd'hui, une consultation avec Capitol Law Partners permet de vérifier quelle exception correspond à votre situation et ce qu'il faut déposer en premier. [Planifiez une consultation](https://capitollawpartners.com/fr/schedule).
 

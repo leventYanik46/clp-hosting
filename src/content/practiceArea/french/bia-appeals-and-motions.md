@@ -49,7 +49,7 @@ post:
 
     <h2>Appels devant le BIA</h2>
     <h3>Délai, sursis automatique et mémoires</h3>
-    <p>L'acte d'appel doit être reçu par le BIA, et non simplement envoyé, dans les 30 jours calendaires suivant la décision du juge de l'immigration, et aucune prorogation n'est possible. Un appel déposé à temps suspend automatiquement l'exécution de la mesure d'expulsion jusqu'à la décision du BIA. Une fois la transcription établie, le BIA fixe un calendrier de dépôt des mémoires, en général 21 jours par partie, avec une seule prorogation possible. Le BIA statue sur le dossier constitué devant le juge et n'accepte pas de nouvelles preuves ; les nouvelles preuves doivent être présentées dans une requête en renvoi (motion to remand).</p>
+    <p>L'acte d'appel doit être reçu par le BIA, et non simplement envoyé, dans les 30 jours calendaires suivant la décision du juge de l'immigration, et vous ne devez pas compter sur une prorogation. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Une règle de novembre 2026</a> ramènerait ce délai à 10 jours dans la plupart des cas, sauf pour certaines décisions d'asile. Un tribunal fédéral a suspendu ce changement le 16 décembre 2026, mais il pourrait encore entrer en vigueur ; faites donc appel le plus tôt possible. Un appel déposé à temps contre une mesure d'expulsion en suspend automatiquement l'exécution jusqu'à la décision du BIA ; un appel contre le rejet d'une requête en réouverture ne la suspend pas. Une fois la transcription établie, le BIA fixe un calendrier de dépôt des mémoires : <a href="https://www.law.cornell.edu/cfr/text/8/1003.3">les deux parties déposent les leurs en même temps, dans un délai de 20 jours</a>, les répliques ne sont admises que si le BIA les demande, et un délai supplémentaire n'est accordé que dans des circonstances exceptionnelles. Le BIA statue sur le dossier constitué devant le juge et n'accepte pas de nouvelles preuves en appel ; de nouvelles preuves exigent leur propre requête, pour renvoyer l'affaire au juge (motion to remand) ou, si le BIA ne l'examine pas, pour la rouvrir.</p>
     <h3>Étendue du contrôle et jurisprudence</h3>
     <p>Le BIA ne contrôle les constatations de fait, y compris la crédibilité, qu'en cas d'erreur manifeste (clear error), et réexamine entièrement (de novo) les questions de droit, d'appréciation discrétionnaire et de jugement. Un appel qui soutient que le juge aurait dû vous croire aboutit rarement ; un appel fondé sur un critère juridique mal appliqué, un argument ignoré ou une constatation que le dossier n'étaye pas a de réelles chances de succès. Les décisions de principe (precedent decisions), rendues par des formations de trois membres, s'imposent aux juges de l'immigration et au ministère de la Sécurité intérieure (DHS) dans tout le pays, tandis que les décisions ordinaires, bien plus fréquentes, ne lient que les parties.</p>
 
@@ -57,11 +57,11 @@ post:
     <h3>Requêtes en réouverture</h3>
     <p>Une requête en réouverture (motion to reopen) demande au juge de l'immigration, ou au BIA s'il a rendu la dernière décision, de rouvrir une affaire close sur la base de faits nouveaux étayés par des preuves qui n'étaient pas disponibles auparavant. La règle générale est une seule requête dans les 90 jours suivant la décision définitive. Les exceptions :</p>
     <ul>
-      <li><strong>Décisions rendues par défaut (in absentia).</strong> Une décision rendue parce que vous ne vous êtes pas présenté peut être annulée sur requête déposée dans les 180 jours en cas de circonstances exceptionnelles, ou à tout moment si vous n'avez pas été régulièrement convoqué. Le dépôt de cette requête suspend automatiquement l'expulsion.</li>
+      <li><strong>Décisions rendues par défaut (in absentia).</strong> Une décision rendue parce que vous ne vous êtes pas présenté peut être annulée sur requête déposée dans les 180 jours en cas de circonstances exceptionnelles, ou à tout moment si vous n'avez pas été régulièrement convoqué ou si vous étiez détenu. Le dépôt de cette requête suspend automatiquement l'expulsion, mais seulement jusqu'à ce que le juge statue. Si le juge la rejette, l'appel devant le BIA n'arrête pas à lui seul l'expulsion, et il faut demander un sursis.</li>
       <li><strong>Évolution de la situation dans le pays.</strong> Une requête visant à demander, ou à demander de nouveau, l'asile, la suspension de l'expulsion (withholding of removal) ou la protection au titre de la Convention contre la torture peut être déposée à tout moment si elle repose sur une évolution de la situation dans le pays de renvoi, établie par des preuves déterminantes qui n'auraient pas pu être présentées plus tôt. Notre équipe <a href="/fr/practice-area/key-services/affirmative-asylum-applications">asile</a> prépare ces requêtes.</li>
       <li><strong>Requêtes conjointes.</strong> Une requête déposée conjointement avec l'avocat du DHS échappe aux limites de délai et de nombre.</li>
-      <li><strong>Pouvoir d'office (sua sponte).</strong> Le juge et le BIA conservent un pouvoir limité et discrétionnaire de rouvrir une affaire d'office dans des situations exceptionnelles, et les tribunaux fédéraux n'ont qu'un pouvoir très limité pour contrôler un refus d'exercer ce pouvoir.</li>
-      <li><strong>Assistance inefficace d'un précédent avocat.</strong> De nombreuses cours d'appel admettent que le délai de 90 jours soit suspendu en équité (equitable tolling) lorsque les erreurs du précédent avocat ont causé l'échec, si les exigences de la décision <em>Matter of Lozada</em> sont remplies et que le client a agi avec diligence.</li>
+      <li><strong>Pouvoir d'office (sua sponte).</strong> Le juge et le BIA disposaient jusqu'ici d'un pouvoir limité et discrétionnaire de rouvrir une affaire d'office dans des situations exceptionnelles. <a href="https://www.justice.gov/eoir/media/1477186/dl?inline">Une décision de l'Attorney General de décembre 2026</a> met ce pouvoir en doute, et les tribunaux fédéraux n'ont qu'un pouvoir très limité pour contrôler un refus d'exercer ce pouvoir.</li>
+      <li><strong>Assistance inefficace d'un précédent avocat.</strong> De nombreuses cours d'appel ont admis que le délai de 90 jours soit suspendu en équité (equitable tolling) lorsque les erreurs du précédent avocat ont causé l'échec, si les exigences de la décision <em>Matter of Lozada</em> sont remplies et que le client a agi avec diligence. En novembre 2026, <a href="https://www.justice.gov/eoir/media/1473971/dl?inline">le BIA a jugé</a> que ni lui ni les juges n'ont le pouvoir de prolonger des délais pour des raisons d'équité ; cette voie est donc désormais beaucoup moins sûre.</li>
     </ul>
     <p>En dehors du cas des décisions par défaut, une requête en réouverture ne suspend pas à elle seule l'expulsion ; nous déposons donc une demande de sursis distincte dès qu'il existe un risque d'expulsion.</p>
     <h3>Requêtes en réexamen</h3>
@@ -71,10 +71,10 @@ post:
     <p>La plupart des refus de pétitions et de dérogations par l'USCIS peuvent faire l'objet d'un recours devant l'Administrative Appeals Office sur formulaire I-290B, en général dans les 30 jours suivant la décision, ou 33 jours si elle a été envoyée par courrier. Le même formulaire sert à déposer une requête en réouverture ou en réexamen auprès du bureau qui a refusé le dossier, et la décision de refus indique les options disponibles et le délai exact. Les pétitions familiales sur formulaire I-130 relèvent d'un appel devant le BIA plutôt que devant l'AAO, et le refus d'une demande d'ajustement de statut ne peut généralement pas faire l'objet d'un recours, même si la demande peut être renouvelée devant un juge de l'immigration. Lorsqu'un refus est juridiquement erroné, une action fondée sur l'Administrative Procedure Act, menée par notre pratique en <a href="/fr/practice-area/key-services/immigration-litigation">contentieux de l'immigration</a>, peut être la meilleure voie.</p>
 
     <h2>Requêtes en révision devant les tribunaux fédéraux</h2>
-    <p>Si le BIA rejette votre appel, vous pouvez déposer une requête en révision devant la cour d'appel du circuit dans lequel le juge de l'immigration a clos la procédure, dans les 30 jours suivant la décision du BIA. Ce délai est strict. Pour nos bureaux, il s'agit de la cour d'appel du quatrième circuit pour la Virginie et le Maryland, du deuxième circuit pour New York et du circuit du District of Columbia pour le District. Le dépôt ne suspend pas l'expulsion ; nous déposons donc en même temps une demande de sursis devant la cour, en traitant les chances de succès, le préjudice irréparable, la balance des inconvénients et l'intérêt public. La cour examine le dossier administratif et uniquement les questions soulevées devant le BIA. Lorsqu'un client est détenu, nos pratiques en <a href="/fr/practice-area/key-services/habeas-corpus">habeas corpus</a> et en <a href="/fr/practice-area/key-services/immigration-detention-and-bond">détention et caution</a> interviennent parallèlement à l'appel.</p>
+    <p>Si le BIA rejette votre appel, vous pouvez déposer une requête en révision devant la cour d'appel du circuit dans lequel le juge de l'immigration a clos la procédure, dans les 30 jours suivant la décision du BIA. Ne comptez pas sur une prorogation de ce délai. Les affaires jugées en Virginie et dans le Maryland relèvent du quatrième circuit, et celles jugées à New York du deuxième circuit. C'est le lieu où le juge a siégé qui compte, et non celui où vous vivez : il n'y a pas de tribunal de l'immigration dans le District of Columbia, et les affaires de ses habitants sont généralement jugées en Virginie. Le dépôt ne suspend pas l'expulsion ; nous déposons donc en même temps une demande de sursis devant la cour, en traitant les chances de succès, le préjudice irréparable, la balance des inconvénients et l'intérêt public. La cour examine le dossier administratif et uniquement les questions soulevées devant le BIA. Lorsqu'un client est détenu, nos pratiques en <a href="/fr/practice-area/key-services/habeas-corpus">habeas corpus</a> et en <a href="/fr/practice-area/key-services/immigration-detention-and-bond">détention et caution</a> interviennent parallèlement à l'appel.</p>
 
     <h2>Requêtes en rejet du DHS et classement administratif</h2>
-    <p>En 2025, les avocats du DHS ont demandé le rejet d'un grand nombre d'affaires pendantes afin de recourir à l'expulsion accélérée ou à la détention, et la politique du Bureau exécutif de révision des dossiers d'immigration (EOIR) s'est retournée contre le classement administratif (administrative closure), alors même qu'un règlement de 2024 avait confirmé le pouvoir des juges de l'accorder. Un rejet qui vous laisse sans instance pour faire valoir vos droits doit être contesté, et la décision du juge peut faire l'objet d'un appel devant le BIA. Nous vérifions les règles et la pratique en vigueur lors de la consultation.</p>
+    <p>Depuis 2025, les avocats du DHS demandent le rejet d'affaires pendantes afin de recourir à l'expulsion accélérée ou à la détention. Demander au juge de classer l'affaire ou d'y mettre fin à la place est devenu beaucoup plus difficile : un tribunal fédéral a annulé le 22 juin 2026 le règlement de 2024 sur le classement administratif (administrative closure) et la clôture des procédures, et les juges n'ont plus de pouvoir général pour l'un ni pour l'autre. Un rejet qui vous laisse sans instance pour faire valoir vos droits doit être contesté, et la décision du juge peut faire l'objet d'un appel devant le BIA. Nous vérifions les règles et la pratique en vigueur lors de la consultation.</p>
 
     <h2>Que faire immédiatement après une décision défavorable</h2>
     <ol>
@@ -88,7 +88,7 @@ post:
     <p>Les appels se gagnent ou se perdent sur le dossier constitué devant le juge de l'immigration. Nous veillons à ce que les pièces soient déposées à temps, que les objections soient consignées au dossier, que des offres de preuve soient formulées lorsque des éléments sont écartés, et que les preuves sur la situation du pays et les expertises soient complètes avant l'audience au fond. Notre équipe de <a href="/fr/practice-area/key-services/removal-defense">défense contre l'expulsion</a> construit le dossier en pensant à l'appel dès la première audience.</p>
 
     <h2>Pourquoi Capitol Law Partners</h2>
-    <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School ; sa pratique couvre l'immigration familiale et professionnelle ainsi que le droit des affaires. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français. Depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, nous traitons les appels et requêtes devant le BIA dans tout le pays, ainsi que les requêtes en révision devant les cours d'appel des quatrième et deuxième circuits et du circuit de D.C. Lorsque le problème est un retard de l'administration plutôt qu'un refus, notre pratique en <a href="/fr/practice-area/key-services/immigration-mandamus">mandamus</a> peut imposer une décision.</p>
+    <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School ; sa pratique couvre l'immigration familiale et professionnelle ainsi que le droit des affaires. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français. Depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, nous traitons les appels et requêtes devant le BIA dans tout le pays, ainsi que les requêtes en révision devant les cours d'appel des quatrième et deuxième circuits et du circuit de D.C. Lorsque le problème est un retard de l'administration plutôt qu'un refus, notre pratique en <a href="/fr/practice-area/key-services/immigration-mandamus">mandamus</a> peut saisir la justice pour demander une décision.</p>
 
     <h2>En savoir plus sur les appels et les requêtes</h2>
     <ul>
@@ -102,16 +102,20 @@ faq:
     answer: >-
       Votre acte d'appel sur formulaire EOIR-26 doit être reçu par le BIA dans
       les 30 jours calendaires suivant la décision du juge, qu'elle ait été
-      rendue oralement à l'audience ou envoyée par courrier. Le BIA ne proroge
-      pas ce délai. Un appel déposé à temps suspend automatiquement
-      l'expulsion pendant l'examen de l'affaire. Comme le formulaire exige un
-      exposé précis des moyens, contactez un avocat dès que la décision est
-      rendue.
+      rendue oralement à l'audience ou envoyée par courrier. Ne comptez
+      pas sur une prorogation. Une règle de novembre 2026 ramènerait ce délai à
+      10 jours dans la plupart des cas ; un tribunal fédéral a suspendu ce
+      changement le 16 décembre 2026. Un appel déposé à temps contre une mesure
+      d'expulsion suspend automatiquement l'expulsion pendant l'examen de
+      l'affaire. Comme le formulaire exige un exposé précis des moyens,
+      contactez un avocat le jour même où la décision est rendue.
   - question: Puis-je être expulsé pendant l'examen de mon appel devant le BIA ?
     answer: >-
-      Pas légalement. Un appel déposé à temps devant le BIA suspend
-      automatiquement l'exécution de la mesure d'expulsion jusqu'à sa
-      décision. Cette protection prend fin si l'appel est rejeté ou si vous
+      Pas légalement, si vous avez fait appel à temps de la mesure d'expulsion
+      elle-même : cet appel en suspend automatiquement l'exécution jusqu'à la
+      décision du BIA. Un appel contre le rejet d'une requête en réouverture
+      n'emporte pas de sursis automatique, et il faut en demander un au BIA.
+      Cette protection prend fin si l'appel est rejeté ou si vous
       quittez les États-Unis, ce qui vaut désistement de l'appel. Une requête
       en révision devant la cour d'appel fédérale n'emporte pas de sursis
       automatique ; une demande de sursis distincte doit donc être déposée
@@ -125,23 +129,27 @@ faq:
       contient des erreurs de droit ou de fait et doit être déposée dans les
       30 jours. Chacune est normalement limitée à une seule requête, et aucune
       ne suspend automatiquement l'expulsion, sauf la requête en annulation
-      d'une décision rendue par défaut.
+      d'une décision rendue par défaut, dont le sursis prend fin lorsque le
+      juge statue.
   - question: J'ai fait l'objet d'une mesure d'expulsion lors d'une audience dont je n'avais pas connaissance. La décision peut-elle être annulée ?
     answer: >-
-      Souvent, oui. Une décision rendue par défaut peut être annulée sur
+      Elle peut l'être dans certaines situations. Une décision rendue par défaut peut être annulée sur
       requête en réouverture déposée dans les 180 jours si des circonstances
       exceptionnelles, comme une maladie grave, vous ont empêché de comparaître,
       ou à tout moment si vous n'avez pas été régulièrement convoqué à
-      l'audience. Le dépôt de la requête suspend automatiquement l'expulsion.
-      Nous vérifions la manière dont la convocation a été notifiée et si votre
-      adresse était correctement enregistrée avant de préparer la requête.
+      l'audience ou si vous étiez détenu. Une convocation envoyée à la dernière adresse que vous avez
+      donnée au gouvernement est en général considérée comme régulière. Le dépôt
+      de la requête suspend automatiquement l'expulsion jusqu'à ce que le juge
+      statue. Avant de préparer la requête, nous vérifions la manière dont la
+      convocation a été notifiée et l'adresse qui figurait au dossier.
   - question: Peut-on présenter de nouvelles preuves en appel devant le BIA ?
     answer: >-
       Non. Le BIA statue sur le dossier constitué devant le juge de
       l'immigration et n'accepte pas de nouvelles preuves en appel. Si de
       nouvelles preuves importantes apparaissent pendant l'examen de l'appel,
       nous déposons une requête en renvoi demandant au BIA de renvoyer
-      l'affaire au juge pour qu'il les examine. Après la décision du BIA, les
+      l'affaire au juge pour qu'il les examine ou, si le BIA ne l'admet pas,
+      une requête en réouverture. Après la décision du BIA, les
       nouvelles preuves sont présentées par une requête en réouverture dans
       le délai applicable.
   - question: Où contester un refus de l'USCIS ?
@@ -158,19 +166,24 @@ faq:
       La requête est déposée devant la cour d'appel du circuit où le juge de
       l'immigration a clos votre procédure, dans les 30 jours suivant la
       décision du BIA. Les affaires jugées en Virginie et dans le Maryland
-      relèvent du quatrième circuit, celles de New York du deuxième circuit,
-      et celles du District of Columbia du circuit de D.C. Comme le dépôt ne
+      relèvent du quatrième circuit, et celles jugées à New York du deuxième
+      circuit. C'est le lieu des audiences qui compte, et non votre domicile :
+      les affaires des habitants du District of Columbia sont généralement
+      jugées en Virginie. Comme le dépôt ne
       suspend pas l'expulsion, nous déposons une demande de sursis avec la
       requête.
   - question: Une mesure d'expulsion peut-elle être réexaminée si mon précédent avocat a commis de graves erreurs ?
     answer: >-
-      Dans de nombreux cas. De nombreuses cours d'appel admettent que le délai
+      Parfois. De nombreuses cours d'appel ont admis que le délai
       de 90 jours de la requête en réouverture soit suspendu en équité lorsque
       l'assistance inefficace du précédent avocat a causé l'échec, à
       condition que vous ayez agi avec diligence et que la requête remplisse
       les exigences de la décision Matter of Lozada, notamment une déclaration
       sous serment, l'information du précédent avocat et une mention relative
-      à toute plainte auprès du barreau. Nous évaluons la représentation
+      à toute plainte auprès du barreau. En novembre 2026, le BIA a jugé que ni
+      lui ni les juges n'ont le pouvoir de prolonger des délais pour des raisons
+      d'équité ; une requête tardive sur ce fondement est donc beaucoup moins
+      sûre qu'auparavant. Nous évaluons la représentation
       antérieure et les règles du circuit avant le dépôt.
 seo:
   title: "Avocat appels BIA | Réouverture et réexamen"

@@ -1,7 +1,7 @@
 ---
 title: "¿Cuándo puede un asilado solicitar la green card?"
 excerpt: >-
-  Un asilado puede presentar el Formulario I-485 tras un año de presencia física desde la concesión. Qué fecha inicia el plazo, cómo cuentan los viajes y cuándo presenta la familia.
+  La green card del asilado exige un año de presencia física, medido cuando USCIS decide. Qué fecha inicia el plazo, cómo cuentan los viajes y cuándo presenta la familia.
 category: Immigration Law
 lang: es
 translationGroup: when-can-asylee-apply-for-green-card
@@ -12,38 +12,39 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-09-25T17:58:45.423-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card para asilados: la regla de un año y los plazos"
   description: >-
-    Un asilado puede pedir la green card tras un año de presencia física desde la concesión. Cómo contarlo, cuándo presenta la familia y por qué esperar cuesta.
+    La green card del asilado exige un año de presencia física, medido cuando USCIS decide. Cuándo presentar el I-485, cómo cuentan los viajes y la familia.
 seo:
   title: "Green card para asilados: la regla de un año y los plazos"
   description: >-
-    Un asilado puede pedir la green card tras un año de presencia física desde la concesión. Cómo contarlo, cuándo presenta la familia y por qué esperar cuesta.
+    La green card del asilado exige un año de presencia física, medido cuando USCIS decide. Cuándo presentar el I-485, cómo cuentan los viajes y la familia.
 ---
-Un asilado puede solicitar la green card después de un año de presencia física en Estados Unidos a partir de la concesión del asilo. Esa frase esconde tres preguntas en las que la gente se equivoca: qué fecha da inicio al año, si cuenta el tiempo pasado en el extranjero y cuándo presentan su solicitud el cónyuge o los hijos. También esconde una cuarta, porque la ley no fija ningún plazo para el ajuste de estatus (adjustment of status) de los asilados, y muchas personas interpretan que no haber plazo significa que no hay prisa. Nuestra práctica de [green card a través del asilo](/es/practice-area/key-services/green-card-through-asylum) se ocupa del Formulario I-485 para asilados principales y derivados, y este artículo responde las cuatro preguntas en el orden en que surgen.
+Para obtener la green card, un asilado necesita un año de presencia física en Estados Unidos después de la concesión del asilo, y USCIS mide ese año cuando decide el caso, no cuando usted presenta la solicitud. Esa regla esconde tres preguntas en las que la gente se equivoca: qué fecha da inicio al año, si cuenta el tiempo pasado en el extranjero y cuándo presentan su solicitud el cónyuge o los hijos. También esconde una cuarta, porque la ley no fija ningún plazo para el ajuste de estatus (adjustment of status) de los asilados, y muchas personas interpretan que no haber plazo significa que no hay prisa. Nuestra práctica de [green card a través del asilo](/es/practice-area/key-services/green-card-through-asylum) se ocupa del Formulario I-485 para asilados principales y derivados, y este artículo responde las cuatro preguntas en el orden en que surgen.
 
 ## La regla de un año para la green card del asilado
 
-La ley, en la INA 209(b), permite que USCIS ajuste el estatus de un asilado que haya estado físicamente presente en Estados Unidos durante al menos un año después de que se le concedió el asilo. El año empieza en la fecha de la concesión. En un caso afirmativo, es la fecha que figura en la carta de aprobación de USCIS, no la fecha de una aprobación recomendada. En un caso ganado en la corte de inmigración, es la fecha de la orden del juez; si el gobierno apeló esa orden, pregunte a su abogado qué fecha rige antes de empezar a contar, porque la concesión debe ser definitiva.
+La ley, en la INA 209(b), permite que USCIS ajuste el estatus de un asilado que haya estado físicamente presente en Estados Unidos durante al menos un año después de que se le concedió el asilo. El año empieza en la fecha de la concesión. En un caso afirmativo, es la fecha que figura en la carta de aprobación de USCIS. En un caso ganado en la corte de inmigración, es la fecha de la orden del juez; si el gobierno apeló esa orden, pregunte a su abogado qué fecha rige antes de empezar a contar, porque la concesión debe ser definitiva.
 
-La presencia física significa días dentro del país. Un viaje al extranjero no reinicia el plazo, pero los días que estuvo fuera no cuentan, de modo que un asilado que pasó seis semanas fuera de Estados Unidos durante el primer año será elegible seis semanas después del aniversario. Lleve una lista de cada salida y cada regreso con sus fechas; USCIS se la pedirá en el I-485, y su propio registro es más fiable que una reconstrucción a partir de los sellos del pasaporte.
+La presencia física significa días dentro del país. Un viaje al extranjero no reinicia el plazo, pero los días que estuvo fuera no cuentan, de modo que un asilado que pasó seis semanas fuera de Estados Unidos durante el primer año completa el año seis semanas después del aniversario. Lleve una lista de cada salida y cada regreso con sus fechas; USCIS se la pedirá en el I-485, y su propio registro es más fiable que una reconstrucción a partir de los sellos del pasaporte.
 
-Presente la solicitud el día en que se cumpla el año o después. Un I-485 presentado antes de tiempo se rechaza o se niega, y la tarifa de presentación no se reembolsa.
+Puede presentar la solicitud antes de que se cumpla el año, porque [USCIS verifica el año cuando decide la solicitud](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees), no cuando la recibe. Presentarla antes tiene un precio: USCIS puede pedirle más evidencia, y señala que el caso puede tramitarse más rápido si usted espera a que pase un año desde la concesión. Hable con un abogado sobre el momento adecuado antes de decidir.
 
 ## Los demás requisitos que verifica USCIS
 
-La regla de un año es la puerta de entrada, pero conforme a la INA 209(b) y al 8 CFR 209.2 se aplican cuatro condiciones más. Su asilo no debe haber sido terminado. Usted debe seguir cumpliendo la definición de refugiado, o ser el cónyuge o el hijo de alguien que la cumple, y por eso es peligroso viajar a su país de origen antes del ajuste. No debe haberse reasentado de manera firme en otro país. Y debe ser admisible, o calificar para un perdón (waiver) con el Formulario I-602; los asilados están exentos de las causales de carga pública, certificación laboral y documentos de ingreso, y la mayoría de las demás causales pueden perdonarse, como explica nuestro artículo sobre [los perdones de inadmisibilidad para asilados](/es/perdon-de-inadmisibilidad-para-asilados-i-602).
+La regla de un año es la puerta de entrada, pero conforme a la INA 209(b) y al 8 CFR 209.2 se aplican cuatro condiciones más, y la aprobación es discrecional aunque usted las cumpla todas. Su asilo no debe haber sido terminado. Usted debe seguir cumpliendo la definición de refugiado, o ser el cónyuge o el hijo de alguien que la cumple, y por eso es peligroso viajar a su país de origen antes del ajuste. No debe haberse reasentado de manera firme en otro país. Y debe ser admisible, o calificar para un perdón (waiver) con el Formulario I-602; los asilados están exentos de las causales de carga pública, certificación laboral y documentos de ingreso, y la mayoría de las demás causales pueden perdonarse, como explica nuestro artículo sobre [los perdones de inadmisibilidad para asilados](/es/perdon-de-inadmisibilidad-para-asilados-i-602).
 
 ## Cuándo presentan los derivados
 
-Cada asilado derivado presenta su propio Formulario I-485 después de completar su propio año. La forma de contar varía según cómo recibió el estatus el derivado.
+Cada asilado derivado presenta su propio Formulario I-485 y debe haber cumplido su propio año cuando USCIS decida. La forma de contar varía según cómo recibió el estatus el derivado.
 
 - El cónyuge o el hijo incluido en su I-589 y presente en el momento de la concesión cuenta desde la misma fecha que usted.
 - El familiar que llegó del extranjero con un Formulario I-730 aprobado cuenta desde la fecha en que fue admitido en Estados Unidos como asilado.
 - El familiar que ya estaba en Estados Unidos y cuyo I-730 fue aprobado cuenta desde la fecha de aprobación.
 
-Por eso las familias se vuelven elegibles por etapas, y no se exige que todos presenten juntos. Un hijo derivado que cumple 21 años después de la concesión no pierde el estatus de asilado derivado y todavía puede ajustar su estatus. Un matrimonio o un divorcio después de la concesión plantea una cuestión más difícil, porque el reglamento pregunta si el derivado sigue siendo el cónyuge o el hijo de un refugiado en el momento del ajuste; USCIS ha considerado que el estatus derivado continúa en muchos de estos casos, pero la respuesta depende de las fechas, así que pida asesoría antes de presentar la solicitud y no después de una denegación. Un derivado cuya relación con usted ha terminado, o que desea presentar una petición para su propia familia, puede solicitar el asilo como solicitante principal, nunc pro tunc, y ajustar su estatus sobre esa base.
+Por eso las familias se vuelven elegibles por etapas, y no se exige que todos presenten juntos. Un hijo derivado que cumple 21 años después de que usted presentó el I-589 por lo general está protegido por la Ley de Protección del Estatus del Menor (CSPA) y todavía puede ajustar su estatus. El matrimonio y el divorcio son distintos: el hijo que se casa, o el cónyuge que se divorcia de usted, conserva el estatus de asilado, pero [ya no puede ajustar su estatus como derivado](https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2). Lo mismo ocurre si usted se hace ciudadano estadounidense antes de que sus familiares ajusten su estatus. Por eso, pida asesoría antes de presentar la solicitud y no después de una denegación. Esa persona, o un derivado que desea presentar una petición para su propia familia, puede solicitar el asilo como solicitante principal, nunc pro tunc, y ajustar su estatus sobre esa base.
 
 ## Por qué esperar es un error
 

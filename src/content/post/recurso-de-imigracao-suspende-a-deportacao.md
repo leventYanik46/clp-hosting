@@ -1,7 +1,7 @@
 ---
 title: "O recurso de imigração suspende a deportação enquanto está pendente?"
 excerpt: >-
-  O recurso tempestivo ao Conselho de Apelações de Imigração suspende a remoção automaticamente. A petição de revisão, a moção de reabertura e a ação federal, não.
+  O recurso tempestivo ao Conselho de Apelações de Imigração contra uma ordem de remoção suspende a remoção automaticamente. A petição de revisão e a ação federal, não.
 category: Immigration Law
 lang: pt
 translationGroup: does-immigration-appeal-stop-deportation
@@ -11,26 +11,28 @@ tags:
   - Federal Court
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-15T16:43:42.088-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Recurso suspende a deportação? A suspensão da remoção"
   description: >-
-    O recurso de imigração suspende a deportação? O recurso tempestivo ao BIA, sim; petição de revisão, moção de reabertura ou ação, não. Como pedir a suspensão.
+    O recurso ao BIA contra a ordem de remoção, no prazo, suspende a deportação; petição de revisão, ação e a maioria das moções, não. Como pedir a suspensão.
 seo:
   title: "Recurso suspende a deportação? A suspensão da remoção"
   description: >-
-    O recurso de imigração suspende a deportação? O recurso tempestivo ao BIA, sim; petição de revisão, moção de reabertura ou ação, não. Como pedir a suspensão.
+    O recurso ao BIA contra a ordem de remoção, no prazo, suspende a deportação; petição de revisão, ação e a maioria das moções, não. Como pedir a suspensão.
 ---
-O recurso tempestivo ao Conselho de Apelações de Imigração (BIA) suspende a deportação automaticamente; quase nada além disso tem esse efeito. Há quem perca anos de trabalho, e às vezes o país em que vive, por supor que qualquer protocolo pendente oferece proteção. Então, o recurso de imigração suspende a deportação? Só um tipo faz isso por si só. Nos demais casos, alguém precisa pedir a suspensão da remoção (stay of removal) e obtê-la antes que o ICE aja. Os advogados da [área de recursos, atrasos e Justiça Federal em imigração](/pt/practice-area/key-services/immigration-appeals-delays-and-federal-court) da CLP tratam a suspensão como a primeira questão em todo caso posterior a uma ordem de remoção, porque um argumento jurídico vencedor vale pouco se o cliente já tiver sido removido.
+O recurso tempestivo ao Conselho de Apelações de Imigração (BIA) contra uma ordem de remoção suspende a deportação automaticamente; quase nada além disso tem esse efeito. Há quem perca anos de trabalho, e às vezes o país em que vive, por supor que qualquer protocolo pendente oferece proteção. Então, o recurso de imigração suspende a deportação? Só um tipo faz isso por si só. Nos demais casos, alguém precisa pedir a suspensão da remoção (stay of removal) e obtê-la antes que o ICE aja. Os advogados da [área de recursos, atrasos e Justiça Federal em imigração](/pt/practice-area/key-services/immigration-appeals-delays-and-federal-court) da CLP tratam a suspensão como a primeira questão em todo caso posterior a uma ordem de remoção, porque um argumento jurídico vencedor vale pouco se o cliente já tiver sido removido.
 
 ## Quando o recurso de imigração suspende a deportação automaticamente
 
-Protocolar o Notice of Appeal no Conselho em até 30 dias da decisão do juiz de imigração gera uma suspensão automática prevista nos regulamentos. O ICE não pode executar a ordem de remoção enquanto o recurso está pendente. A proteção dura até que o Conselho decida. Ela só se aplica ao recurso tempestivo; o recurso apresentado no 31º dia é rejeitado, e a ordem se torna definitiva e executável. A mesma proteção automática vale para a moção tempestiva para anular uma ordem in absentia, a ordem proferida quando a pessoa faltou a uma audiência. A apresentação dessa moção suspende a remoção até que o juiz de imigração a decida.
+Protocolar o Notice of Appeal no Conselho em até 30 dias da decisão do juiz de imigração que ordena a remoção gera uma suspensão automática [prevista nos regulamentos](https://www.law.cornell.edu/cfr/text/8/1003.6). O ICE não pode executar a ordem de remoção enquanto o recurso está pendente. A proteção dura até que o Conselho decida. Ela só se aplica ao recurso tempestivo; o recurso apresentado no 31º dia normalmente é rejeitado, e a ordem se torna definitiva e executável. Uma norma de novembro de 2026 reduziria os 30 dias para 10 na maioria dos casos; um tribunal federal a suspendeu em 16 de dezembro de 2026, mas ela ainda pode entrar em vigor, por isso recorra o quanto antes. A mesma proteção automática vale para a moção tempestiva para anular uma ordem in absentia, a ordem proferida quando a pessoa faltou a uma audiência. A apresentação dessa moção suspende a remoção só até que o juiz de imigração a decida. Se o juiz a negar, o recurso ao Conselho não prolonga a suspensão.
 
 ## Protocolos que não impedem a remoção por si sós
 
 A lista do que não suspende a remoção é mais longa do que a maioria das pessoas imagina.
 
 - A petição de revisão no tribunal federal de apelação. O Congresso eliminou a suspensão automática em 1996. É preciso apresentar ao tribunal um pedido de suspensão separado, e o governo pode remover você enquanto esse pedido estiver pendente, a menos que o tribunal ou um acordo com o governo disponha de outra forma. A prática varia de circuito para circuito, por isso pergunte qual regra vale onde o seu caso tramita.
+- O recurso ao Conselho contra a negativa de uma moção de reabertura ou de reconsideração, inclusive de uma moção para anular uma ordem in absentia. O Conselho pode suspender a remoção de forma discricionária, mas só se você pedir.
 - A moção de reabertura ou de reconsideração, exceto a moção para anular uma ordem in absentia. Você pode pedir ao Conselho ou ao juiz de imigração uma suspensão junto com a moção, mas ela é discricionária e leva tempo.
 - A ação de mandamus ou pela Administrative Procedure Act (APA) no tribunal distrital. Essas ações tratam de atraso ou da negativa de um benefício; não têm efeito algum sobre uma ordem de remoção, e o tribunal distrital em geral não tem poder sobre a ordem em si.
 - A petição de habeas corpus. Ela contesta a detenção, não a remoção, e o juiz que ordena a soltura não impede o ICE de executar mais tarde uma ordem definitiva.

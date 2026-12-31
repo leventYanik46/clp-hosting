@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-sunset-glow.jpg
 publishDate: 2026-10-15T08:13:36.582-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Asylum Declaration: Structure, Detail, and Corroboration"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     An asylum declaration must be specific, chronological, consistent with Form I-589 and backed by evidence. How to structure it and close the gaps officers see.
 ---
-Form I-589 gives you a few lines to explain why you fear return. The asylum declaration is where you actually tell it: a signed, dated statement, usually five to fifteen pages, that the asylum officer or immigration judge reads before they see you and that your testimony is measured against afterward. A good declaration makes the interview a confirmation. A bad one creates the inconsistencies that end cases. Our [I-589 asylum application team](/practice-area/key-services/affirmative-asylum-applications) spends more hours on the declaration than on any other document in the file, and this post explains how it is built: what it must do, how to structure it, how much detail belongs in it, and how to handle the parts you cannot prove.
+Form I-589 gives you a few lines to explain why you fear return. The asylum declaration is where you actually tell it: a signed, dated statement, usually five to fifteen pages, that the asylum officer or immigration judge reads before they see you and that your testimony is measured against afterward. A good declaration makes the interview a confirmation. A bad one creates the inconsistencies that end cases. It may also be all the officer reads: since July 28, 2026, [a rule now challenged in court](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) lets USCIS refer some cases to immigration court without an interview, for example when the application was filed late. Our [I-589 asylum application team](/practice-area/key-services/affirmative-asylum-applications) spends more hours on the declaration than on any other document in the file, and this post explains how it is built: what it must do, how to structure it, how much detail belongs in it, and how to handle the parts you cannot prove.
 
 ## What an asylum declaration has to do
 
@@ -57,7 +58,7 @@ The REAL ID Act allows an adjudicator to require corroborating evidence for any 
 
 ## The mistakes that cost cases
 
-The declaration is unsigned, undated, or missing a translation certificate. It was written by a notario or a document preparer and reused across clients. It overstates, so that the applicant retreats from it under questioning. It omits an event that then surfaces at the interview. It was never updated after filing, so new threats, a new child, or a changed address appear nowhere in the record. Each of these is avoidable with one more review before filing and one more before the [interview itself](/asylum-interview-what-to-expect).
+The declaration is unsigned, undated, or missing a translation certificate. It was written by a notario or a document preparer and reused across clients. It overstates, so that the applicant retreats from it under questioning. It omits an event that then surfaces at the interview. It was never updated after filing, so new threats, a new child, or a changed address appear nowhere in the record. Each of these is avoidable with one more review before filing and one more before the [interview itself](/asylum-interview-what-to-expect), in time for any update to reach the asylum office at least 14 calendar days ahead.
 
 If you are completing the form for the first time, our explanation of [Form I-589 and the asylum process](/removal-asylum-u-s-asylum-process-legal-advice) covers the sections the declaration must match, and our [asylum and humanitarian protection](/practice-area/key-services/asylum-and-humanitarian-protection) page describes the routes that remain if the asylum claim itself is barred.
 

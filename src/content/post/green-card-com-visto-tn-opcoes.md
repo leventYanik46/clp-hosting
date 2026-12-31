@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-10-08T15:23:22.686-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card com visto TN: intenção, prazos e viagens"
   description: >-
@@ -37,7 +38,7 @@ A etapa do PERM costuma ser a mais longa. Durante esse período, renove o TN ant
 
 ## Segunda via: passar primeiro para o H-1B
 
-Muitos titulares de TN passam para o status H-1B antes que o caso de green card chegue às etapas sensíveis. Como o H-1B tem dupla intenção, as viagens e as prorrogações deixam de depender da intenção temporária, e os trabalhadores H-1B podem prorrogar a estadia além dos seis anos habituais enquanto o caso de green card está pendente. O obstáculo é a loteria anual do H-1B, a menos que o empregador seja isento do limite (cap-exempt). Nossa comparação entre [TN e H-1B para profissionais canadenses e mexicanos](/pt/visto-tn-ou-h-1b-qual-escolher) explica quando a troca vale a pena.
+Muitos titulares de TN passam para o status H-1B antes que o caso de green card chegue às etapas sensíveis. Como o H-1B tem dupla intenção, as viagens e as prorrogações deixam de depender da intenção temporária, e os trabalhadores H-1B podem prorrogar a estadia além dos seis anos habituais enquanto o caso de green card está pendente. O obstáculo é a loteria anual do H-1B, ponderada por nível salarial desde fevereiro de 2026, a menos que o empregador seja isento do limite (cap-exempt). Nossa comparação entre [TN e H-1B para profissionais canadenses e mexicanos](/pt/visto-tn-ou-h-1b-qual-escolher) explica quando a troca vale a pena.
 
 ## Terceira via: autopetições e outras categorias
 
@@ -47,13 +48,15 @@ Vias baseadas em família, como o casamento com um cidadão americano, seguem re
 
 ## Como protocolar o I-485 e proteger o seu status
 
-Quando a sua data de prioridade estiver vigente, protocole o I-485 com o Formulário I-765 para a autorização de trabalho e o Formulário I-131 para o advance parole. Depois que o I-485 é protocolado, a maioria dos titulares de TN deixa de depender do status TN para viajar, porque um pedido de ajuste pendente é uma prova clara de intenção imigratória. Em vez disso, você pode viajar com o advance parole e trabalhar com a autorização de trabalho baseada no ajuste. Se você viajar com o TN enquanto um I-485 estiver pendente, corre o risco de ter a admissão recusada, e sair do país sem advance parole pode levar o USCIS a considerar o I-485 abandonado.
+Quando a sua data de prioridade estiver vigente, protocole o I-485 com o exame médico no Formulário I-693, o Formulário I-765 para a autorização de trabalho e o Formulário I-131 para o advance parole. Depois que o I-485 é protocolado, a maioria dos titulares de TN deixa de depender do status TN para viajar, porque um pedido de ajuste pendente é uma prova clara de intenção imigratória. Em vez disso, você pode viajar com o advance parole e trabalhar com a autorização de trabalho baseada no ajuste. Se você viajar com o TN enquanto um I-485 estiver pendente, corre o risco de ter a admissão recusada, e sair do país sem advance parole em geral leva o USCIS a considerar o I-485 abandonado. O advance parole protege o pedido, não a pessoa: se você já ficou mais de 180 dias sem status legal, fale antes com um advogado, porque [a saída pode disparar um impedimento de três ou dez anos mesmo com advance parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+Protocolar também não decide o caso. A aprovação é discricionária, e um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) trata o ajuste como um benefício extraordinário e espera que a maioria das pessoas em status temporário obtenha o visto de imigrante no exterior. Ele abre exceção para as categorias de dupla intenção, e o TN não é uma delas; por isso, compare o processamento consular antes de protocolar. Em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente.
 
 Se você for concluir o green card por meio do processamento consular no exterior, planeje com cuidado as suas últimas entradas com o TN. Em uma renovação, o oficial pode ver o caso de visto de imigrante.
 
 ## Uma sequência prática do TN ao green card
 
-Um plano comum é este: renove o TN pelos três anos completos antes do protocolo do PERM; deixe o empregador protocolar o PERM e o I-140 enquanto você limita as viagens; inscreva-se na loteria do H-1B se a espera pela sua data de prioridade parecer longa; e protocole o I-485 assim que a data estiver vigente. A ordem certa depende do seu país de nascimento, do seu empregador e das suas necessidades de viagem, então vale a pena mapeá-la antes do primeiro protocolo.
+Um plano comum é este: renove o TN pelos três anos completos antes do protocolo do PERM; deixe o empregador protocolar o PERM e o I-140 enquanto você limita as viagens; inscreva-se na loteria do H-1B se a espera pela sua data de prioridade parecer longa; e protocole o I-485, ou inicie o processamento consular, assim que a data estiver vigente. A ordem certa depende do seu país de nascimento, do seu empregador e das suas necessidades de viagem, então vale a pena mapeá-la antes do primeiro protocolo.
 
 Se você está com TN e quer iniciar um caso de green card sem arriscar o seu status, a Capitol Law Partners pode mapear o caminho e o calendário para a sua situação. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

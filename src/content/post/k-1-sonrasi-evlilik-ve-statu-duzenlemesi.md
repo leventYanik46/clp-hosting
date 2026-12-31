@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-11T11:19:39.896-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "K-1 Statü Düzeltmesi: Nişanlı Vizesinden Sonra I-485"
   description: >-
@@ -21,14 +22,14 @@ seo:
   description: >-
     Düğünden sonra K-1 statü düzeltmesi: I-864 ile I-485 paketi, çalışma izni ve advance parole, mülakat ve yalnızca K-1 eşlerine özgü kurallar.
 ---
-K-1 vizesi nişanlınızı Amerika Birleşik Devletleri'ne getirir. Ona green card vermez. K-1 statü düzeltmesi (adjustment of status), dosyanın ikinci yarısıdır: düğünden sonra yeni eş Form I-485'i USCIS'e sunar ve ülkeden ayrılmadan daimi oturum sahibi olur. Başvuru olağan bir eş statü düzeltmesine benzer; ancak önemli iki fark vardır. Form I-130 yoktur, çünkü onaylanmış I-129F ve dilekçe sahibiyle yapılan evlilik başvurunun dayanağıdır; ve K-1 eşi yalnızca o tek kişi üzerinden statü düzeltmesi yapabilir.
+K-1 vizesi nişanlınızı Amerika Birleşik Devletleri'ne getirir. Ona green card vermez. K-1 statü düzeltmesi (adjustment of status), dosyanın ikinci yarısıdır: düğünden sonra yeni eş Form I-485'i USCIS'e sunar ve başvuru onaylandığında ülkeden ayrılmadan daimi oturum sahibi olur. Başvuru olağan bir eş statü düzeltmesine benzer; ancak önemli iki fark vardır. Form I-130 yoktur, çünkü onaylanmış I-129F ve dilekçe sahibiyle yapılan evlilik başvurunun dayanağıdır; ve K-1 eşi yalnızca o tek kişi üzerinden statü düzeltmesi yapabilir.
 
 ## K-1 statü düzeltmesi: pakette neler yer alır
 
 Resmi evlilik belgesi elinize geçer geçmez başvurun. Paket şunları içerir:
 
 - K-1 vizesinin bir kopyası, I-94 giriş kaydı, I-129F onay bildirimi, evlilik belgesi, eşin doğum belgesi ve iki fotoğrafla birlikte Form I-485.
-- Vatandaş eşin imzaladığı, en son vergi beyannamesi ve güncel gelir kanıtıyla desteklenen Form I-864 mali destek taahhüdü (affidavit of support). Konsoloslukta kullanılan I-134 bu aşamaya taşınmaz; I-864, Federal Yoksulluk Sınırı'nın (Federal Poverty Guidelines) yüzde 125'i olarak belirlenmiş bir gelir testine sahip, icra edilebilir bir sözleşmedir ve vatandaşın geliri yetersiz kalırsa ortak bir sponsora (joint sponsor) izin verilir.
+- Vatandaş eşin imzaladığı, en son vergi beyannamesi ve güncel gelir kanıtıyla desteklenen Form I-864 mali destek taahhüdü (affidavit of support). Konsoloslukta kullanılan I-134 bu aşamaya taşınmaz; I-864, Federal Yoksulluk Sınırı'nın (Federal Poverty Guidelines) yüzde 125'i olarak belirlenmiş bir gelir testine sahip, icra edilebilir bir sözleşmedir ve vatandaşın geliri yetersiz kalırsa ortak bir sponsora (joint sponsor) izin verilir. 18 Eylül 2026'dan bu yana bu testi karşılamak, [kamu yükü (public charge) sorusunu](https://www.uscis.gov/policy-manual/volume-8-part-g-chapter-6) tek başına çözmez.
 - Çalışma izni için Form I-765 ve advance parole (seyahat izni) için Form I-131.
 - Tıbbi muayene için Form I-693. Konsoloslukta tam tıbbi muayeneden geçmiş bir K-1 başvuru sahibi, sınırlı bir süre boyunca bu muayeneye dayanabilir ve yalnızca aşı kaydını sunabilir; bunu güncel I-693 talimatları ve yurt dışındaki muayenenin zamanlaması belirler, biz de bunu varsaymak yerine kontrol ederiz.
 - Evliliğin kanıtları: evlilik belgesi zorunludur, ancak kısa bir ortak hayat belgeleri seti de faydalıdır ve ileride sunulacak I-751 dosyası şimdiden başlar.
@@ -37,9 +38,9 @@ Resmi evlilik belgesi elinize geçer geçmez başvurun. Paket şunları içerir:
 
 ## I-485 beklemedeyken çalışma ve seyahat
 
-I-485 sunulduktan sonra, 90 günlük K-1 kabulü sona ermiş olsa da eş izinli kalış süresi içindedir. Genellikle tek bir kart olarak birlikte düzenlenen çalışma izni ve advance parole, dosya beklemedeyken gelir; Form I-765 için güncel USCIS işlem sürelerini kontrol edin.
+I-485 sunulduktan sonra, 90 günlük K-1 kabulü sona ermiş olsa da eş izinli kalış süresi içindedir. Çalışma izni ve advance parole, dosya beklemedeyken gelir; Form I-765 için güncel USCIS işlem sürelerini kontrol edin.
 
-Advance parole onaylanana kadar eş Amerika Birleşik Devletleri'nden ayrılmamalıdır. K-1 tek girişlik bir vizeydi ve artık kullanılmıştır; advance parole olmadan ülkeden çıkış, I-485 başvurusundan vazgeçilmiş sayılmasına yol açar. Bu dönemde yurt dışında yaşanan bir aile acil durumu, K-1 dosyalarındaki en acı sorundur ve tek önlem, I-131'i ilk gün I-485 ile birlikte sunmaktır.
+Advance parole onaylanana kadar eş Amerika Birleşik Devletleri'nden ayrılmamalıdır. K-1 tek girişlik bir vizeydi ve artık kullanılmıştır; advance parole olmadan ülkeden çıkış, genellikle I-485 başvurusundan vazgeçilmiş sayılmasına yol açar. Bu dönemde yurt dışında yaşanan bir aile acil durumu, K-1 dosyalarındaki en acı sorundur ve tek önlem, I-131'i ilk gün I-485 ile birlikte sunmaktır. I-485, 90 günlük sürenin bitiminden uzun zaman sonra sunulduysa her seyahatten önce tarihleri bir avukata inceletin: 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ülkeden ayrılmak [advance parole olsa bile üç veya on yıllık giriş yasağını başlatabilir](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## Biyometrik randevu, mülakat ve karar
 
@@ -49,9 +50,9 @@ I-485'in onaylandığı gün evlilik iki yıldan yeniyse (bir K-1 çifti için b
 
 ## K-1 eşlerine özgü kurallar
 
-K-1 tek amaçlı bir vizedir ve kanun bu sınırlamayı statü düzeltmesine de taşır. K-1 ile giren biri, I-129F'yi sunan vatandaşla evlilik dışında hiçbir dayanakla statü düzeltmesi yapamaz. Nişan sona erer ve nişanlı daha sonra başka biriyle evlenirse ya da istihdama dayalı bir green card'ı destekleyecek bir iş teklifi alırsa, Amerika Birleşik Devletleri içinde statü düzeltmesi yolu kapanır; kişinin ülkeden ayrılıp süreci bir konsoloslukta yürütmesi gerekir. K-1 ayrıca başka herhangi bir göçmen olmayan statüye de dönüştürülemez.
+K-1 tek amaçlı bir vizedir ve kanun bu sınırlamayı statü düzeltmesine de taşır. K-1 ile giren biri, I-129F'yi sunan vatandaşla evlilik dışında hiçbir dayanakla statü düzeltmesi yapamaz. Nişan sona erer ve nişanlı daha sonra başka biriyle evlenirse ya da istihdama dayalı bir green card'ı destekleyecek bir iş teklifi alırsa, Amerika Birleşik Devletleri içinde statü düzeltmesi yolu kapanır; kişinin ülkeden ayrılıp süreci bir konsoloslukta yürütmesi gerekir; 180 günden fazla yasa dışı bulunmanın ardından ayrılmak ise buna bir giriş yasağı ekler. K-1 ayrıca başka herhangi bir göçmen olmayan statüye de dönüştürülemez.
 
-90 günlük evlilik süresi uygunluğu değil, statüyü etkiler. 90 gün geçtikten sonra birbiriyle evlenen bir çift yine statü düzeltmesi yapabilir; çünkü başvuru dilekçe sahibiyle yapılan evliliğe dayanır. Ancak eş bu arada statü dışında kalmıştır ve gecikme başvuruda açıklanmalıdır. Düğün hiç gerçekleşmezse ne olacağı [90 gün içinde evlenmezseniz ne olur](/tr/k-1-vizesi-90-gun-evlilik-suresi) yazımızda ele alınmaktadır.
+90 günlük evlilik süresi green card için de önem taşır. [Form I-485 talimatları](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf), K-1 eşinden düğünün 90 gün içinde yapıldığını gösteren bir evlilik belgesi ister. Birbiriyle daha sonra evlenen bir çift, başvurudan önce bir avukata danışmalıdır: burada anlatılan, Form I-130 gerektirmeyen yol artık onlara açık olmayabilir. Ayrıca eş bu arada statü dışında kalmıştır ve gecikme başvuruda açıklanmalıdır: onay takdire bağlıdır ve [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) memurlardan statü dışında geçen süreyi değerlendirmelerini ister (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor). Düğün hiç gerçekleşmezse ne olacağı [90 gün içinde evlenmezseniz ne olur](/tr/k-1-vizesi-90-gun-evlilik-suresi) yazımızda ele alınmaktadır.
 
 K-2 çocuklar, K-1 ebeveynle birlikte statü düzeltmesi yapar. Her çocuk ayrı bir I-485 sunar ve bekâr kalmalıdır. Göçmenlik İtiraz Kurulu'nun (Board of Immigration Appeals) emsal kararlarına göre, kabul edildiğinde 21 yaşından küçük olan bir K-2 çocuk, dosya beklemedeyken 21 yaşına girdiği için uygunluğunu kaybetmez; ancak bu yaşa yakın bir çocuğun başvurusu önce yapılmalı ve konunun hiç tartışılmasına gerek kalmaması için yakından takip edilmelidir.
 

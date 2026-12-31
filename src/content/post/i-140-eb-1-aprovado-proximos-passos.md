@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/globe-in-sunlight.jpg
 publishDate: 2026-09-28T10:58:31.367-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-140 do EB-1 aprovado: próximos passos até o green card"
   description: >-
@@ -35,9 +36,9 @@ Se a sua data não estiver corrente, você espera, e a própria espera é a prin
 
 ## Dentro dos Estados Unidos: o Formulário I-485
 
-Se você está em status legal nos Estados Unidos e há número de visto disponível, protocola o Formulário I-485 para ajustar o status. Muitos solicitantes de EB-1 protocolam o I-485 simultaneamente com o I-140; se você não fez isso, protocola agora. Junto com ele, você pode protocolar o Formulário I-765, para o documento de autorização de trabalho (EAD), e o Formulário I-131, para a permissão de viagem (advance parole), que juntos permitem trabalhar e viajar enquanto o pedido está pendente. Você vai comparecer a um agendamento de biometria, fazer o exame médico no Formulário I-693 com um médico credenciado (civil surgeon) e, em alguns casos, comparecer a uma entrevista.
+Se você está em status legal nos Estados Unidos e há número de visto disponível, protocola o Formulário I-485 para ajustar o status. Muitos solicitantes de EB-1 protocolam o I-485 simultaneamente com o I-140; se você não fez isso, protocola agora. O exame médico no Formulário I-693, feito por um médico credenciado (civil surgeon), é protocolado junto com ele. Você também pode protocolar o Formulário I-765, para o documento de autorização de trabalho (EAD), e o Formulário I-131, para a permissão de viagem (advance parole), que juntos, depois de aprovados, permitem trabalhar e viajar enquanto o pedido está pendente. Se você já ficou mais de 180 dias sem status legal, fale com um advogado antes de qualquer viagem: o advance parole [não protege você dos impedimentos de três e de dez anos](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Você vai comparecer a um agendamento de biometria e, em alguns casos, a uma entrevista. A aprovação é discricionária mesmo com o I-140 aprovado; um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) trata o ajuste como um benefício extraordinário (em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente).
 
-Dois cuidados. Se você tem status H-1B ou L-1, continuar trabalhando com base nesse status, e não no EAD, mantém uma alternativa caso o I-485 seja negado, e um visto H ou L válido permite viajar sem depender do advance parole. Se você tem status O-1, a mesma lógica se aplica, mas sair com advance parole faz você voltar como pessoa em parole, e não em status O-1, então planeje as viagens com cuidado. Veja nossa página do [visto H-1B](/pt/practice-area/key-services/h-1b-visa) sobre as regras de dupla intenção (dual intent) que facilitam isso para quem tem H-1B.
+Dois cuidados. Se você tem status H-1B ou L-1, continuar trabalhando com base nesse status, e não no EAD, mantém uma alternativa caso o I-485 seja negado, e um visto H ou L válido permite viajar sem depender do advance parole. Se você tem status O-1, a mesma lógica se aplica ao trabalho, mas não às viagens: o visto O-1 não substitui o advance parole, então sair sem ele em geral significa abandonar o I-485, e quem volta com ele entra em parole, e não em status O-1. Veja nossa página do [visto H-1B](/pt/practice-area/key-services/h-1b-visa) sobre as regras de dupla intenção (dual intent) que facilitam isso para quem tem H-1B.
 
 ## Fora dos Estados Unidos: o processamento consular
 
@@ -49,7 +50,7 @@ A resposta depende de quem protocolou. Um EB-1A aprovado é seu; você pode muda
 
 ## Familiares
 
-O seu cônjuge e os seus filhos solteiros menores de 21 anos são beneficiários dependentes (derivative beneficiaries). Eles protocolam os próprios pedidos de I-485 junto com o seu ou depois, ou fazem o processamento consular com você. Um filho que completa 21 anos durante a espera pode estar protegido pela Lei de Proteção do Status da Criança (Child Status Protection Act, CSPA), que subtrai da idade do filho o tempo em que o I-140 ficou pendente, quando há número de visto disponível; o cálculo é específico, então levante a questão cedo se algum filho estiver perto dos 21 anos.
+O seu cônjuge e os seus filhos solteiros menores de 21 anos são beneficiários dependentes (derivative beneficiaries). Eles protocolam os próprios pedidos de I-485 junto com o seu ou depois, ou fazem o processamento consular com você. Um filho que completa 21 anos durante a espera pode estar protegido pela Lei de Proteção do Status da Criança (Child Status Protection Act, CSPA), que subtrai da idade do filho o tempo em que o I-140 ficou pendente, quando há número de visto disponível pela tabela Final Action Dates; o cálculo é específico, então levante a questão cedo se algum filho estiver perto dos 21 anos.
 
 Se o seu I-140 do EB-1 foi aprovado e você quer um plano para a fase do I-485 ou consular, a Capitol Law Partners pode mapear os prazos e as regras de viagem e trabalho do seu status. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

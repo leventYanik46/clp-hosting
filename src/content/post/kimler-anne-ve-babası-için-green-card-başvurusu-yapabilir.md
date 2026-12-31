@@ -12,13 +12,14 @@ image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
 imageHeight: 3333
 publishDate: 2025-12-23T12:13:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/tr/kimler-anne-ve-babasi-icin-green-card-basvurusu-yapabilir
   description: >-
     Kimler Anne ve Babası İçin Green Card Başvurusu Yapabilir? Anne ve babam
     için Green Card başvurusu yapabilir miyim? Başvuru Şartları Neler?
-  title: "Anne ve Baba İçin Green Card Başvurusu"
+  title: "Kimler ebeveynleri için green card başvurusu yapabilir?"
 seo:
   description: >-
     Kimler Anne ve Babası İçin Green Card Başvurusu Yapabilir? Anne ve babam
@@ -49,7 +50,7 @@ Başvurunun nasıl ilerleyeceği ise anne ve babanın nerede bulunduğuna göre 
 
 ##### Anne & Baba ABD’deyse:
 
-Anne ve baba hâlihazırda ABD’de bulunuyorsa süreç tamamen ABD içinden yürütülebilir. Turist vizesiyle gelmiş olmaları, başka bir statüde bulunmaları hatta statülerinin olmaması tek başına engel değildir. Önemli olan ABD’ye yasal giriş yapılmış olmasıdır. Bu durumda göçmenlik başvurusu ile statü değişikliği (Adjustment of Status) aynı anda yapılabilir.
+Anne ve baba hâlihazırda ABD’de bulunuyorsa süreç tamamen ABD içinden yürütülebilir. Turist vizesiyle gelmiş olmaları, başka bir statüde bulunmaları hatta statülerinin olmaması tek başına engel değildir. Önemli olan ABD’ye yasal giriş yapılmış olmasıdır. Bu durumda göçmenlik başvurusu ile statü düzeltmesi (Adjustment of Status) başvurusu aynı anda yapılabilir. Onay yine de takdire bağlıdır: [USCIS’in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf), memurlardan ülkeden zamanında ayrılmamış olmayı da değerlendirmelerini ister (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor).
 
 ### Turist Vizesi Olan Anne Baba İçin Green Card Mantıklı mı?
 
@@ -60,7 +61,7 @@ Burada çok önemli bir noktaya değinmek gerekir. Her anne-baba için Green Car
 Bunun yanında, Green Card alan anne ve babaların ABD vergi sistemine tabi olacağını da unutmamak gerekir. Emekli ve düşük gelirli anne-babalar için bu genellikle sorun olmazken, yüksek gelir sahibi olanlar için mutlaka önceden değerlendirme yapılmalıdır.
 
 
-ABD içinden yapılan başvurularda bir diğer kritik konu da seyahat kısıtıdır. Başvuru yapıldıktan sonra, seyahat izni (Advance Parole) gelene kadar anne ve babanın ABD dışına çıkmaması gerekir. Günümüzde bu izinlerin gelmesi 8–12 ay, bazı dosyalarda daha da uzun sürebilmektedir. Bu durum baştan açıkça konuşulmazsa, anne-babalar kendilerini Amerika’ya “kilitlenmiş” gibi hissedebilir.
+ABD içinden yapılan başvurularda bir diğer kritik konu da seyahat kısıtıdır. Başvuru yapıldıktan sonra, seyahat izni (Advance Parole) gelene kadar anne ve babanın ABD dışına çıkmaması gerekir; güncel bekleme süresi USCIS işlem süreleri sayfasında yer alır. Advance Parole başvuruyu korur, ancak geçmişte 180 günden uzun süre yasal statüsü olmadan kalmış bir anne veya babayı korumaz: 14 Ağustos 2026’dan bu yana ülkeden ayrılmak, [Advance Parole olsa bile üç veya on yıllık giriş yasağını başlatabilir](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Bilet almadan önce bir avukatla görüşün. Seyahat kısıtı baştan açıkça konuşulmazsa, anne-babalar kendilerini Amerika’ya “kilitlenmiş” gibi hissedebilir.
 
 #### Küçük Kardeşler Bu Başvurudan Yararlanabilir mi?
 

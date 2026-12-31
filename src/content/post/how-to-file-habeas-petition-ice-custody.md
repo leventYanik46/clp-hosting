@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-09-22T10:35:12.810-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Filing a Habeas Petition for an ICE Detainee"
   description: >-
@@ -44,6 +45,8 @@ If records are missing, our [FOIA practice](/practice-area/key-services/foia-req
 ## Step 3: Decide whether a bond hearing must come first
 
 A habeas court will ask whether the person tried the agency route. If the detainee is eligible for a bond hearing under INA 236(a) and has not requested one, requesting it is usually the first move: it is faster, and a grant moots the need for federal court. If the immigration judge has already declined jurisdiction, or Board precedent makes the request futile, the petition can explain why exhaustion should be excused. We make this call at the first consultation, and our [detention and bond](/practice-area/key-services/immigration-detention-and-bond) team handles the hearing when one is available. For what to do when the judge has already said no, see [what to do when an immigration judge denies a bond hearing](/bond-hearing-denied-habeas-corpus).
+
+For someone who entered without inspection and is not held under INA 236(c), the place of detention decides. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) say there is no bond hearing. The appeals courts for all other states, including New York, Virginia and Maryland, require one for people arrested while living here. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Call a lawyer at once, before ICE moves the person to another state.
 
 ## Step 4: Draft and file the habeas petition
 

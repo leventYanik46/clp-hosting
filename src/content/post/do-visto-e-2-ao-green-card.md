@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-10-04T14:47:05.665-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Do visto E-2 ao green card: caminhos para investidores"
   description: >-
@@ -50,7 +51,7 @@ Alguns investidores E-2 se qualificam, pelo próprio histórico, para a categori
 
 ## Prazos e viagens enquanto o pedido de green card está pendente
 
-Dois pontos práticos pegam investidores E-2 de surpresa. Primeiro, se você protocola o Formulário I-485 para o ajuste de status (adjustment of status) nos Estados Unidos, viajar para o exterior sem advance parole em geral é tratado como abandono do pedido. Titulares de H-1B e L-1 têm uma exceção especial que permite viajar com os seus vistos enquanto um I-485 está pendente; titulares de E-2 não estão cobertos por ela. Obtenha o documento de advance parole antes de viajar.
+Dois pontos práticos pegam investidores E-2 de surpresa. Primeiro, se você protocola o Formulário I-485 para o ajuste de status (adjustment of status) nos Estados Unidos, viajar para o exterior sem advance parole em geral é tratado como abandono do pedido. Titulares de H-1B e L-1 têm uma exceção especial que permite viajar com os seus vistos enquanto um I-485 está pendente; titulares de E-2 não estão cobertos por ela. Obtenha o documento de advance parole antes de viajar. Se você já ficou mais de 180 dias sem status legal, fale primeiro com um advogado, porque esse documento [não protege você dos impedimentos de três e de dez anos](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). A aprovação do I-485 também é discricionária, e um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) espera que a maioria das pessoas em status temporário obtenha o visto de imigrante no exterior (em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente); por isso, considere também concluir o caso em um consulado.
 
 Segundo, mantenha o negócio E-2 qualificado o tempo todo. O seu status E-2 é a sua rede de segurança se o caso de imigrante atrasar ou for negado, e o negócio precisa continuar atendendo aos requisitos do E-2 em cada renovação.
 

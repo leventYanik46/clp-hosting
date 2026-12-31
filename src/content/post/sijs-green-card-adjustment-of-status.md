@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/lady-justice-statue.jpg
 publishDate: 2026-10-12T10:16:21.992-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "SIJS Green Card: EB-4 Wait, Form I-485 and Waivers"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     The SIJS green card comes through EB-4 adjustment of status: the Visa Bulletin wait, Form I-485, inadmissibility grounds that do not apply, and the parent bar.
 ---
-An approved Form I-360 is a classification, not a green card. The young person still has to apply for adjustment of status on Form I-485, and that application cannot be filed, or cannot be approved, until a visa number is available in the employment-based fourth preference category, known as EB-4. For nationals of some countries that wait has stretched for years. This post explains how the SIJS green card process runs from approval to permanent residence, which inadmissibility grounds fall away, and the one permanent tradeoff every family should understand before the first filing.
+An approved Form I-360 is a classification, not a green card. The young person still has to apply for adjustment of status on Form I-485, and that application cannot be filed, or cannot be approved, until a visa number is available in the employment-based fourth preference category, known as EB-4. That wait has stretched for years. This post explains how the SIJS green card process runs from approval to permanent residence, which inadmissibility grounds fall away, and the one permanent tradeoff every family should understand before the first filing.
 
 ## Why the SIJS green card runs through the EB-4 category
 
@@ -36,13 +37,13 @@ When the priority date is current under the applicable chart, the young person f
 
 INA 245(h) is what makes SIJS adjustment different. The statute deems the special immigrant juvenile to have been paroled into the United States, which removes the usual requirement of a lawful admission. It then lists inadmissibility grounds that do not apply at all: public charge, the labor certification requirement, presence without admission, misrepresentation, stowaway status, lack of valid entry documents, and unlawful presence. A young person who crossed the border without inspection at age twelve, or who used a false document at entry, does not need a waiver for those facts.
 
-For most other grounds, USCIS may grant a waiver for humanitarian purposes, family unity or the public interest, a standard that is more forgiving than the extreme hardship test used in family cases. The exceptions are the criminal and security grounds: most criminal inadmissibility grounds cannot be waived, with a narrow exception for a single simple possession offense involving a small amount of marijuana, and the security and terrorism grounds cannot be waived at all. A juvenile delinquency adjudication is generally not a conviction for immigration purposes, but an adult conviction, even a minor one, needs careful analysis before the I-485 is filed.
+For most other grounds, USCIS may grant a waiver for humanitarian purposes, family unity or the public interest, a standard that is more forgiving than the extreme hardship test used in family cases. The exceptions are the criminal and security grounds: most criminal inadmissibility grounds cannot be waived, with a narrow exception for a single simple possession offense involving a small amount of marijuana, and the security and terrorism grounds cannot be waived at all. A juvenile delinquency adjudication is generally not a conviction for immigration purposes, but an adult conviction, even a minor one, needs careful analysis before the I-485 is filed. Clearing every ground does not finish the review either: approval of the I-485 is [discretionary](https://www.uscis.gov/policy-manual/volume-7-part-f-chapter-7), so USCIS also weighs the rest of the record, good and bad.
 
 ## Keeping eligibility alive during the wait
 
-The wait for a visa number is where cases quietly fall apart. The young person must remain unmarried until the I-360 is decided; talk to counsel before marrying at any point before the green card is issued. Travel outside the United States without advance parole can abandon a pending I-485 and can trigger problems at reentry, so we advise against it. Every address change must be reported to USCIS within ten days on Form AR-11, or notices about the I-485 may never arrive. Any arrest, even one that ends in dismissal, must be disclosed with certified records.
+The wait for a visa number is where cases quietly fall apart. The young person must remain unmarried until the I-360 is decided; talk to counsel before marrying at any point before the green card is issued. Travel outside the United States without advance parole usually abandons a pending I-485 and can trigger problems at reentry, so we advise against it. Advance parole does not guarantee reentry either: have a lawyer review the file before any trip. Every address change must be reported to USCIS within ten days on Form AR-11, or notices about the I-485 may never arrive. Any arrest, even one that ends in dismissal, must be disclosed with certified records.
 
-Work authorization during the wait is the open question. From 2022, USCIS considered deferred action and employment authorization for approved SIJS petitioners who could not yet adjust. That policy changed in 2025 and is in litigation as of this writing. We review each client's options, which may include work authorization through a pending I-485 if the Dates for Filing chart allows an early filing.
+Work authorization during the wait has become harder to get. For petitions filed on or after May 10, 2026, USCIS [no longer considers deferred action automatically](https://www.uscis.gov/working-in-US/eb4/SIJ), so an approved I-360 does not lead to a work permit on its own. A young person who already has deferred action generally keeps it until it expires, although USCIS can end it sooner. We review each client's options, which may include work authorization through a pending I-485 if the Dates for Filing chart allows an early filing.
 
 ## The permanent tradeoff: no petition for parents
 

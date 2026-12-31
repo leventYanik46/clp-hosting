@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-09-08T08:36:18.226-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-485 después del asilo: lista de documentos para asilados"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     I-485 tras el asilo: prueba de la concesión, I-693, identidad, historial de viajes, registros judiciales y exención de tarifa, y cómo suplir lo que falte.
 ---
-Presentar el Formulario I-485 después del asilo es más sencillo que la mayoría de las solicitudes de green card. No hay petición, no hay patrocinador, no hay declaración jurada de patrocinio (affidavit of support) ni fecha de prioridad que esperar. Aun así, la evidencia debe estar completa, porque la falta de prueba de la concesión o del examen médico provoca un rechazo o una solicitud de evidencia que suma meses. Nuestra práctica de [ajuste de estatus para asilados](/es/practice-area/key-services/green-card-through-asylum) arma el paquete en el orden que sigue, y esta lista de documentos del I-485 para asilados señala los puntos en los que los asilados se equivocan con más frecuencia. Confirme primero que completó el período de un año de presencia, que se explica en nuestro artículo sobre [cuándo puede un asilado solicitar la green card](/es/cuando-puede-un-asilado-pedir-la-green-card), porque el mejor expediente del mundo se rechaza si se presenta antes de tiempo.
+Presentar el Formulario I-485 después del asilo es más sencillo que la mayoría de las solicitudes de green card. No hay petición, no hay patrocinador, no hay declaración jurada de patrocinio (affidavit of support) ni fecha de prioridad que esperar. Aun así, la evidencia debe estar completa, porque la falta de prueba de la concesión o del examen médico puede llevar a un rechazo, a una denegación o a una solicitud de evidencia que suma meses. Nuestra práctica de [ajuste de estatus para asilados](/es/practice-area/key-services/green-card-through-asylum) arma el paquete en el orden que sigue, y esta lista de documentos del I-485 para asilados señala los puntos en los que los asilados se equivocan con más frecuencia. Confirme primero cuándo se cumplirá su año de presencia física, porque USCIS lo mide cuando decide el caso; nuestro artículo sobre [cuándo puede un asilado solicitar la green card](/es/cuando-puede-un-asilado-pedir-la-green-card) explica cómo se cuenta y qué cuesta presentar la solicitud antes.
 
 ## Prueba de la concesión del asilo, el núcleo del I-485 del asilado
 
@@ -40,7 +41,7 @@ Si perdió la carta de aprobación, no presente la solicitud sin ella. Pida una 
 
 ## Evidencia de presencia física y registro de viajes
 
-USCIS quiere comprobar que usted ha estado en Estados Unidos durante al menos un año desde la concesión. Los contratos de arrendamiento, los talones de pago, los formularios W-2, las declaraciones de impuestos, los registros de inscripción escolar y los registros médicos con fecha lo demuestran. Luego enumere cada viaje fuera del país desde la concesión, con las fechas de salida y de regreso y el destino, e incluya copias de las páginas del documento de viaje de refugiado y de los sellos de entrada. Los días en el extranjero no cuentan para el año, por lo que esta lista es la que USCIS usa para verificar su fecha de elegibilidad, y debe coincidir con su pasaporte y con los propios registros de entrada del gobierno. Un viaje al país de origen no debería figurar en esta lista, porque invita a revisar la concesión misma del asilo.
+USCIS quiere comprobar que usted ha estado en Estados Unidos durante al menos un año desde la concesión. Los contratos de arrendamiento, los talones de pago, los formularios W-2, las declaraciones de impuestos, los registros de inscripción escolar y los registros médicos con fecha lo demuestran. Luego enumere cada viaje fuera del país desde la concesión, con las fechas de salida y de regreso y el destino, e incluya copias de las páginas del documento de viaje de refugiado y de los sellos de entrada. Los días en el extranjero no cuentan para el año, por lo que esta lista es la que USCIS usa para verificar su fecha de elegibilidad, y debe coincidir con su pasaporte y con los propios registros de entrada del gobierno. Si regresó a su país de origen, no deje ese viaje fuera de la lista, porque una omisión puede tratarse como tergiversación de hechos. Hable con un abogado antes de presentar la solicitud: un viaje así invita a revisar la concesión misma del asilo.
 
 ## Formulario I-693, el examen médico
 
@@ -58,7 +59,7 @@ Incluya una resolución judicial certificada de cada arresto, citación o acusac
 - El Formulario G-28 si lo representa un abogado.
 - Una carta de presentación y un índice de anexos, para que quien decide pueda encontrar cada documento.
 
-Conserve una copia completa de todo lo que presente. El formulario en sí tiene sus propias trampas, desde el formato del nombre hasta las preguntas sobre ciudadanías y afiliaciones anteriores. Una vez presentada la solicitud, USCIS emite un recibo, programa la cita de datos biométricos y puede citarlo a una entrevista en la oficina local. Si falta algo de esta lista, no presente una solicitud incompleta con la esperanza de recibir una solicitud de evidencia; una breve demora para completar el expediente cuesta menos que los meses que cuesta una solicitud de evidencia (RFE). Si no está seguro de que su situación encaje en la categoría de asilado, la [guía de asilo y protección humanitaria](/es/practice-area/key-services/asylum-and-humanitarian-protection) describe las vías que conducen hasta aquí.
+Conserve una copia completa de todo lo que presente. El formulario en sí tiene sus propias trampas, desde el formato del nombre hasta las preguntas sobre ciudadanías y afiliaciones anteriores. Una vez presentada la solicitud, USCIS emite un recibo, programa la cita de datos biométricos y puede citarlo a una entrevista en la oficina local. Si falta algo de esta lista, no presente una solicitud incompleta con la esperanza de recibir una solicitud de evidencia (RFE): desde el 5 de agosto de 2026, USCIS [puede negar el caso sin pedirla antes](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) cuando falta una prueba obligatoria. Una breve demora para completar el expediente cuesta menos. Si no está seguro de que su situación encaje en la categoría de asilado, la [guía de asilo y protección humanitaria](/es/practice-area/key-services/asylum-and-humanitarian-protection) describe las vías que conducen hasta aquí.
 
 Si está armando un I-485 como asilado, una consulta con Capitol Law Partners puede revisar el paquete antes de enviarlo. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

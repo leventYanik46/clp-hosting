@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-10-04T14:47:05.665-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Du visa E-2 à la green card : voies pour investisseurs"
   description: >-
@@ -50,7 +51,7 @@ Certains investisseurs E-2 remplissent, sur la base de leur propre parcours, les
 
 ## Calendrier et voyages pendant l'instruction du dossier de green card
 
-Deux points pratiques prennent les investisseurs E-2 au dépourvu. D'abord, si vous déposez le formulaire I-485 pour ajuster votre statut (adjustment of status) aux États-Unis, un voyage à l'étranger sans autorisation de retour anticipé (advance parole) est en général considéré comme un abandon de la demande. Les titulaires H-1B et L-1 bénéficient d'une exception particulière qui leur permet de voyager avec leur visa pendant l'instruction d'un I-485 ; les titulaires E-2 n'en bénéficient pas. Obtenez le document d'advance parole avant de voyager.
+Deux points pratiques prennent les investisseurs E-2 au dépourvu. D'abord, si vous déposez le formulaire I-485 pour ajuster votre statut (adjustment of status) aux États-Unis, un voyage à l'étranger sans autorisation de retour anticipé (advance parole) est en général considéré comme un abandon de la demande. Les titulaires H-1B et L-1 bénéficient d'une exception particulière qui leur permet de voyager avec leur visa pendant l'instruction d'un I-485 ; les titulaires E-2 n'en bénéficient pas. Obtenez le document d'advance parole avant de voyager. Si vous êtes déjà resté plus de 180 jours sans statut régulier, consultez d'abord un avocat, car ce document [ne vous protège pas des interdictions de trois et dix ans](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). L'approbation de l'I-485 est aussi discrétionnaire, et une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) attend de la plupart des personnes en statut temporaire qu'elles obtiennent leur visa d'immigrant à l'étranger (un recours contre cette note est en cours en décembre 2026) ; envisagez donc aussi de terminer le dossier au consulat.
 
 Ensuite, veillez à ce que l'entreprise E-2 reste admissible pendant toute la durée de la procédure. Votre statut E-2 est votre solution de repli si le dossier d'immigrant est retardé ou refusé, et l'entreprise doit continuer à remplir les conditions de l'E-2 à chaque renouvellement. Pour une comparaison plus large des deux voies d'investisseur, notre [présentation des visas d'investisseur et de traité](/fr/practice-area/key-services/investor-and-treaty-visas) constitue un bon point de départ.
 

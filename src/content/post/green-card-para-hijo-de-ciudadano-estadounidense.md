@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/parents-with-toddler.jpg
 publishDate: 2026-10-08T14:35:15.888-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card para hijo de ciudadano estadounidense: IR-2"
   description: >-
@@ -44,7 +45,7 @@ La fecha de presentación importa más de lo que la mayoría de los padres imagi
 
 El lugar donde se encuentra su hijo, y la forma en que llegó allí, definen la segunda mitad del caso.
 
-Si su hijo está en Estados Unidos tras una admisión legal (una visa de visitante, una visa de estudiante, incluso una que ya venció), por lo general usted puede presentar el I-485 junto con el I-130. A los familiares inmediatos se les perdona la permanencia más allá del plazo autorizado (overstay) y el trabajo no autorizado a efectos del ajuste, por lo que el estatus vencido no impide obtener la green card. La presentación simultánea incluye el examen médico en el Formulario I-693, los datos biométricos y la declaración jurada de patrocinio económico (affidavit of support). Todos esos documentos forman parte del mismo paquete del I-485.
+Si su hijo está en Estados Unidos tras una admisión legal (una visa de visitante, una visa de estudiante, incluso una que ya venció), por lo general usted puede presentar el I-485 junto con el I-130. Los impedimentos para el ajuste por permanencia más allá del plazo autorizado (overstay) y por trabajo no autorizado no se aplican a los familiares inmediatos, por lo que el estatus vencido no impide presentar la solicitud. La aprobación sigue siendo [discrecional](https://www.uscis.gov/policy-manual/volume-7-part-a-chapter-10), y USCIS puede tener en cuenta ambas cosas en contra del solicitante. La presentación simultánea incluye el examen médico en el Formulario I-693, los datos biométricos y la declaración jurada de patrocinio económico (affidavit of support). Todos esos documentos forman parte del mismo paquete del I-485.
 
 Si su hijo ingresó sin inspección, el ajuste por lo general no está disponible y el caso termina en un consulado de Estados Unidos. Un hijo de 18 años o más con más de 180 días de presencia ilegal (unlawful presence) puede necesitar un perdón provisional (provisional waiver) con el Formulario I-601A antes de salir, porque la salida activa una prohibición de reingreso.
 
@@ -52,7 +53,7 @@ Si su hijo está en el extranjero, USCIS aprueba el I-130 y lo transfiere al Cen
 
 ## La declaración jurada de patrocinio y el atajo hacia la ciudadanía
 
-La mayoría de los padres firma el Formulario I-864, en el que demuestra ingresos del hogar iguales o superiores al 125 por ciento de las Pautas Federales de Pobreza (Federal Poverty Guidelines) para el tamaño de su hogar, con un copatrocinador (joint sponsor) si hace falta. Existe una excepción que a menudo se aplica a los niños pequeños. Según la sección 320 de la INA, un hijo menor de 18 años que es admitido como residente permanente y vive bajo la custodia legal y física de un padre ciudadano estadounidense se convierte automáticamente en ciudadano. Como ese hijo no seguirá siendo residente permanente, el padre presenta el Formulario I-864W, una solicitud de exención, en lugar de la declaración jurada completa.
+La mayoría de los padres firma el Formulario I-864, en el que demuestra ingresos del hogar iguales o superiores al 125 por ciento de las Pautas Federales de Pobreza (Federal Poverty Guidelines) para el tamaño de su hogar, con un copatrocinador (joint sponsor) si hace falta. Existe una excepción que a menudo se aplica a los niños pequeños. Según la sección 320 de la INA, un hijo menor de 18 años que es admitido como residente permanente y vive bajo la custodia legal y física de un padre ciudadano estadounidense se convierte automáticamente en ciudadano. Como ese hijo no seguirá siendo residente permanente, la familia solicita una exención en lugar de presentar la declaración jurada completa. Si el hijo hace el trámite dentro de Estados Unidos, esa solicitud se hace ahora en la Parte 3 del Formulario I-485 y ya no en el Formulario I-864W ([instrucciones del I-485](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf)).
 
 Revise otras dos vías antes de empezar. Un hijo nacido en el extranjero de un padre ciudadano estadounidense puede ser ya ciudadano desde su nacimiento, según la presencia física previa de ese padre en Estados Unidos. Un hijo menor de 18 años que vive en el extranjero puede calificar para la naturalización con el Formulario N-600K a través de un padre o abuelo ciudadano. Nuestra página de [ciudadanía y naturalización](/es/practice-area/key-services/citizenship-and-naturalization) explica esas opciones; cuando alguna de ellas se aplica, la green card es innecesaria.
 
@@ -60,7 +61,7 @@ Revise otras dos vías antes de empezar. Un hijo nacido en el extranjero de un p
 
 Los tiempos de procesamiento varían según la carga de trabajo de USCIS y la oficina que intervenga, así que consulte los tiempos de procesamiento actuales de USCIS. Los retrasos que usted sí puede controlar son estos:
 
-- Un padre que presenta una petición para un hijo nacido fuera del matrimonio sin pruebas de legitimación o de la relación. USCIS emitirá una Solicitud de Evidencia (Request for Evidence, RFE) y, a veces, pedirá una prueba de ADN.
+- Un padre que presenta una petición para un hijo nacido fuera del matrimonio sin pruebas de legitimación o de la relación. USCIS puede emitir una Solicitud de Evidencia (Request for Evidence, RFE), a veces con una prueba de ADN, o negar la petición sin emitirla.
 - Una petición de hijastro en la que el matrimonio se celebró cuando el hijo ya tenía 18 años. En ese caso no existe relación de hijastro según la ley de inmigración.
 - Un I-864 que no alcanza el umbral de ingresos, sin un copatrocinador previsto.
 - Un examen médico no realizado o un registro de vacunas vencido en la entrevista.

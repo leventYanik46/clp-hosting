@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
 publishDate: 2026-10-04T12:56:00.780-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Perdón de inadmisibilidad para asilados: I-602 y INA 209(c)"
   description: >-
@@ -49,7 +50,7 @@ La causal relacionada con el terrorismo merece una nota aparte, porque está red
 
 El perdón es discrecional, y el solicitante debe demostrar que concederlo cumple uno de tres fines: razones humanitarias, unidad familiar o interés público. Para un asilado, el fundamento humanitario tiene un peso real, porque la denegación significa permanecer en un estatus que puede terminarse, sin un camino hacia la residencia permanente, y no regresar al país de la persecución. La unidad familiar se basa en familiares ciudadanos estadounidenses o residentes permanentes, en especial los hijos. El fundamento del interés público abarca el empleo, el servicio a la comunidad y la ausencia de cualquier peligro.
 
-Frente a esos factores, quien decide pondera la gravedad de la causal y cuán reciente es, el número de incidentes, la rehabilitación y la franqueza. Para los delitos violentos o peligrosos, el estándar sube de manera drástica: conforme a Matter of Jean, una decisión del Fiscal General, un perdón de la 209(c) para un delito de ese tipo exige circunstancias extraordinarias, como una consideración de seguridad nacional o de política exterior o una dificultad excepcional y sumamente inusual, y rara vez se concede. La evidencia que convence es concreta: resoluciones judiciales certificadas, prueba de que se cumplió cada pena y cada condición, registros de tratamiento, cartas de empleadores y de la comunidad, declaraciones de impuestos y una declaración personal que reconozca la conducta en lugar de minimizarla. Presente el I-602 junto con el I-485 cuando conozca la causal, pague la tarifa vigente o solicite su exención, y espere que USCIS lo invite a presentar un perdón mediante una solicitud de evidencia cuando detecte una causal que usted no abordó.
+Frente a esos factores, quien decide pondera la gravedad de la causal y cuán reciente es, el número de incidentes, la rehabilitación y la franqueza. Para los delitos violentos o peligrosos, el estándar sube de manera drástica: conforme a Matter of Jean, una decisión del Fiscal General, un perdón de la 209(c) para un delito de ese tipo exige circunstancias extraordinarias, como una consideración de seguridad nacional o de política exterior o una dificultad excepcional y sumamente inusual, y rara vez se concede. La evidencia que convence es concreta: resoluciones judiciales certificadas, prueba de que se cumplió cada pena y cada condición, registros de tratamiento, cartas de empleadores y de la comunidad, declaraciones de impuestos y una declaración personal que reconozca la conducta en lugar de minimizarla. Presente el I-602 junto con el I-485 cuando conozca la causal; este formulario [no tiene tarifa de presentación](https://www.uscis.gov/g-1055). No cuente con una solicitud de evidencia si deja fuera una causal: desde el 5 de agosto de 2026, USCIS [puede negar el caso sin pedirla antes](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6) cuando falta una prueba obligatoria.
 
 ## Revise antes de presentar
 

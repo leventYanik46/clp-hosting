@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/immigration-newspaper.jpg
 publishDate: 2026-09-09T15:32:04.937-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Demora no green card do asilado: causas e o que fazer"
   description: >-
@@ -27,15 +28,17 @@ Quando a demora no green card do asilado chega ao ponto de a página de prazos d
 
 - Verificações de antecedentes e de segurança. Os resultados das digitais, as verificações de nome do FBI e as verificações entre órgãos são feitos para todos os requerentes, e demoram mais para nomes comuns, nomes usados anteriormente, viagens a certos países ou qualquer registro que exija análise manual. Esta é a causa mais frequente e aquela sobre a qual você tem menos controle.
 - Uma revisão do processo de asilo. O USCIS compara o I-485 com o I-589, a declaração e o registro da entrevista. Uma data que não coincide, uma viagem ao exterior que não foi declarada, um passaporte novo ou uma mudança nas condições do país podem levar o processo ao escritório de asilo para uma revisão de cassação, que é lenta e séria.
-- Um Formulário I-693 ausente ou com falhas. Um exame não apresentado com o pedido, um erro do médico credenciado (civil surgeon) ou um formulário vencido gera um pedido de evidências adicionais (RFE) e, até que ele seja respondido, nada avança.
+- Um Formulário I-693 ausente ou com falhas. Um exame não apresentado com o pedido pode levar o USCIS a rejeitá-lo ou negá-lo. Um erro do médico credenciado (civil surgeon) pode gerar um pedido de evidências adicionais (RFE) e, até que ele seja respondido, nada avança.
 - O volume de trabalho do escritório local. Os ajustes de asilados costumam ser decididos no escritório local do USCIS (field office), e a fila de entrevistas e a disponibilidade de oficiais variam de um escritório para outro. Os casos também ficam parados quando o processo está em trânsito entre o National Benefits Center e o escritório local.
 - Uma questão não resolvida no seu histórico. Uma acusação criminal pendente, uma dúvida sem resposta sobre o vínculo de um derivado ou uma causa de inadmissibilidade que exige um perdão no Formulário I-602 seguram o caso até serem resolvidas.
+
+Os nacionais dos países incluídos nas listas presidenciais de restrição de viagem enfrentaram uma sexta causa: desde dezembro de 2025, o USCIS deixou em espera seus casos de asilo e de outros benefícios. Um tribunal federal [bloqueou essa medida](https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies) em 24 de agosto de 2026 e ordenou ao USCIS que decidisse os casos no curso normal. O USCIS disse que cumpriria a ordem, mas uma nova revisão judicial era possível, então pergunte a um advogado em que ponto está a questão.
 
 ## Como ler os sinais
 
 A página de status do caso e a sua correspondência indicam qual causa é a mais provável. Um pedido de evidências adicionais indica um problema de conteúdo, e a solução é uma resposta completa, dentro do prazo, que trate de cada item. Uma notificação de entrevista significa que o caso está andando e que o processo está sendo lido com atenção; prepare-se como para a entrevista de asilo original, com o I-589 em mãos, porque o oficial vai fazer perguntas sobre ele. Uma notificação para comparecer ao escritório de asilo, ou uma notificação de intenção de cassar o asilo, significa que a concessão está sob revisão, e essa notificação exige um advogado no mesmo dia em que chega. Um status que não muda há muitos meses, sem nenhuma correspondência, normalmente indica verificações de segurança ou um processo que ainda não chegou à mesa certa. Uma notificação de biometria que nunca chegou, ou que chegou para uma data que você perdeu, significa que o caso pode já estar sendo tratado como abandonado, e um pedido de reagendamento deve ser enviado imediatamente.
 
-Três hábitos evitam que um caso lento se torne um caso perdido. Mantenha seu endereço atualizado no USCIS pelo Formulário AR-11 e com o seu advogado. Não viaje sem um documento de viagem de refugiado válido, e não viaje ao seu país de origem de forma alguma. E mantenha renovada a sua autorização de trabalho baseada no asilo, porque um I-485 pendente não garante, por si só, que você continue trabalhando, a menos que você tenha apresentado o Formulário I-765 junto com ele.
+Três hábitos evitam que um caso lento se torne um caso perdido. Mantenha seu endereço [atualizado no USCIS](https://www.uscis.gov/addresschange) e com o seu advogado. Não viaje sem um documento de viagem de refugiado válido, e não viaje ao seu país de origem de forma alguma. E mantenha em ordem a prova do seu direito de trabalhar: [o asilado pode trabalhar em razão do próprio status](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/benefits-and-responsibilities-of-asylees), com ou sem cartão de autorização de trabalho, mas um cartão válido é a prova mais simples para mostrar ao empregador.
 
 ## As ferramentas de consulta, em ordem
 

@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/immigration-newspaper.jpg
 publishDate: 2026-09-09T15:32:04.937-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İltica Sahibi Green Card Gecikmeleri: Nedenler ve Çözümler"
   description: >-
@@ -27,15 +28,17 @@ seo:
 
 - Geçmiş ve güvenlik taramaları. Parmak izi sonuçları, FBI isim taramaları ve kurumlar arası taramalar her başvurucu için yapılır; yaygın isimlerde, önceden kullanılmış takma adlarda, belirli ülkelere yapılan seyahatlerde veya elle çözülmesi gereken herhangi bir kayıtta daha uzun sürer. Bu en sık görülen nedendir ve üzerinde en az etkiniz olan nedendir.
 - İltica dosyasının incelenmesi. USCIS, I-485'i I-589, beyan ve mülakat kaydıyla karşılaştırır. Uyuşmayan bir tarih, bildirilmemiş bir yurt dışı seyahati, yeni bir pasaport veya ülke koşullarındaki bir değişiklik, dosyanın sona erdirme incelemesi için iltica ofisine gönderilmesine yol açabilir; bu inceleme yavaş ve ciddidir.
-- Eksik veya kusurlu bir Form I-693. Başvuruyla birlikte sunulmamış bir muayene, yetkili hekimin (civil surgeon) bir hatası veya süresi dolmuş bir form, bir ek delil talebine yol açar ve bu talep cevaplanana kadar hiçbir şey ilerlemez.
+- Eksik veya kusurlu bir Form I-693. Başvuruyla birlikte sunulmamış bir muayene, USCIS'in başvuruyu iade etmesine veya reddetmesine yol açabilir. Yetkili hekimin (civil surgeon) bir hatası ise bir ek delil talebi getirebilir ve bu talep cevaplanana kadar hiçbir şey ilerlemez.
 - Saha ofisinin iş yükü. İltica sahiplerinin statü düzeltmesi başvuruları çoğu zaman yerel saha ofisinde karara bağlanır ve mülakat sırası ile memur müsaitliği ofisten ofise değişir. Dosya Ulusal Yardımlar Merkezi (National Benefits Center) ile saha ofisi arasında aktarılırken de dosyalar takılıp kalır.
 - Kaydınızda çözülmemiş bir sorun. Bekleyen bir ceza davası, türev lehtar ilişkisiyle ilgili cevaplanmamış bir soru veya Form I-602 ile muafiyet gerektiren bir kabul edilemezlik gerekçesi, çözülene kadar dosyayı bekletir.
+
+Başkanlık bildirilerindeki seyahat kısıtlaması listelerinde yer alan ülkelerin vatandaşları altıncı bir nedenle de karşılaştı: USCIS, Aralık 2025'ten itibaren bu kişilerin iltica ve diğer başvurularını beklemeye aldı. Bir federal mahkeme 24 Ağustos 2026'da [bu bekletme uygulamasını durdurdu](https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies) ve USCIS'in bu dosyaları olağan akışında karara bağlamasını emretti. USCIS karara uyacağını, ancak kararın yeniden incelenmesinin mümkün olduğunu açıkladı; bu yüzden güncel durumu bir avukata sorun.
 
 ## İşaretleri okumak
 
 Dosya durumu sayfası ve postanız, hangi nedenin olası olduğunu gösterir. Ek delil talebi bir içerik sorunu anlamına gelir; çözüm, süresi içinde ve her kalemi ele alan eksiksiz bir cevaptır. Mülakat bildirimi dosyanın ilerlediği ve dikkatle okunduğu anlamına gelir; memur I-589 hakkında soru soracağı için I-589 elinizde, ilk iltica mülakatına hazırlandığınız gibi hazırlanın. İltica ofisine çağrı bildirimi veya sona erdirme niyeti bildirimi, iltica kararının incelemede olduğu anlamına gelir ve bu bildirim geldiği gün bir avukata danışmanız gerekir. Aylardır değişmeyen ve hiç posta gelmeyen bir durum genellikle güvenlik taramalarına veya doğru masaya ulaşmamış bir dosyaya işaret eder. Hiç gelmeyen ya da kaçırdığınız bir tarih için gelen biyometrik randevu bildirimi, dosyanın şimdiden terk edilmiş olarak değerlendirilebileceği anlamına gelir; derhal yeni randevu talebinde bulunulmalıdır.
 
-Üç alışkanlık yavaş bir dosyanın kaybolmasını önler. Adresinizi Form AR-11 ile USCIS'te ve avukatınızda güncel tutun. Geçerli bir mülteci seyahat belgesi olmadan seyahat etmeyin ve kendi ülkenize hiç gitmeyin. Ve iltica temelli çalışma izninizi yenilenmiş tutun, çünkü bekleyen bir I-485, onunla birlikte Form I-765 dosyalamadıysanız tek başına çalışmaya devam etmenizi sağlamaz.
+Üç alışkanlık yavaş bir dosyanın kaybolmasını önler. Adresinizi [USCIS'te](https://www.uscis.gov/addresschange) ve avukatınızda güncel tutun. Geçerli bir mülteci seyahat belgesi olmadan seyahat etmeyin ve kendi ülkenize hiç gitmeyin. Ve çalışma hakkınızın kanıtını hazır tutun: [iltica sahipleri statüleri gereği çalışabilir](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/benefits-and-responsibilities-of-asylees), çalışma kartı olsa da olmasa da; ancak geçerli bir kart, işverene gösterilecek en kolay kanıttır.
 
 ## Sorgu araçları, sırasıyla
 

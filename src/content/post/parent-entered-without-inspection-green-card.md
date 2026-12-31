@@ -12,6 +12,7 @@ tags:
   - Waivers
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-10-17T13:58:11.809-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green Card for a Parent Who Entered Without Inspection"
   description: >-
@@ -25,13 +26,13 @@ Sometimes, but not the way most families expect. A parent who crossed the border
 
 ## Why a parent who entered without inspection cannot adjust
 
-Adjustment of status requires that the applicant was inspected and admitted or paroled. Immediate relatives are excused from the overstay and unauthorized-work bars, which is why a parent who came on a visitor visa and stayed can adjust, as explained in [adjustment of status for parents](/adjustment-of-status-for-parents). They are not excused from the admission requirement. A parent who was never inspected has no admission, and the I-485 is denied on that ground alone.
+Adjustment of status requires that the applicant was inspected and admitted or paroled. Immediate relatives are excused from the overstay and unauthorized-work bars, which is why a parent who came on a visitor visa and stayed can still apply to adjust, as explained in [adjustment of status for parents](/adjustment-of-status-for-parents). They are not excused from the admission requirement. A parent who was never inspected has no admission, and the I-485 is denied on that ground alone.
 
 That leaves consular processing. The Form I-130 is filed and approved in the normal way, since the petition tests only the relationship. The problem comes at the next step. A person who leaves the United States after more than 180 days of unlawful presence is barred from returning for three years; after a year or more, for ten. Nearly every parent in this situation faces the ten-year bar the moment they depart for the interview. Our [green card for parents](/practice-area/key-services/green-card-for-parents) practice does not file the I-130 in these cases until the family understands what happens after approval.
 
 ## The I-601A problem for parents
 
-Form I-601A asks USCIS to waive the unlawful presence bar before the applicant leaves, so the family knows the outcome in advance. The general mechanics are in [how the I-601A provisional waiver works](/i-601a-provisional-waiver-explained). The waiver requires extreme hardship to a U.S. citizen or lawful permanent resident spouse or parent of the applicant. A U.S. citizen son or daughter, however severe the hardship to them, does not qualify.
+Form I-601A asks USCIS to waive the unlawful presence bar before the applicant leaves, so the family has a provisional answer in advance. The general mechanics are in [how the I-601A provisional waiver works](/i-601a-provisional-waiver-explained). The waiver requires extreme hardship to a U.S. citizen or lawful permanent resident spouse or parent of the applicant. A U.S. citizen son or daughter, however severe the hardship to them, does not qualify.
 
 In practice this means the waiver is available only when your parent has a spouse or a parent with U.S. citizenship or a green card. The most common version: your other parent is a citizen or permanent resident, and hardship to that spouse supports the waiver. Where your parent is widowed, divorced or married to someone without status, and your grandparents have no status, there is no qualifying relative and no I-601A. The petition can still be approved, but the consular interview would mean a decade abroad.
 

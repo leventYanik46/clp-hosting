@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/passport-and-cards.jpg
 publishDate: 2026-10-18T13:05:44.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Processo do visto K-1: I-129F, NVC, entrevista e entrada"
   description: >-
@@ -58,9 +59,9 @@ O casamento pode ser uma cerimônia simples no fórum (courthouse). O que import
 
 ## O que vem depois do casamento
 
-O K-1 é só metade do caso. Depois do casamento, o novo cônjuge protocola no USCIS o Formulário I-485 para fazer o ajuste de status (adjustment of status), junto com os Formulários I-864, I-765 e I-131. Não é preciso um I-130 separado, porque o I-129F aprovado e o casamento com o peticionário são a base do pedido. Essa etapa, incluindo a entrevista e a residência condicional, é tratada em [como funciona o ajuste de status K-1](/pt/ajuste-de-status-k-1-depois-do-casamento).
+O K-1 é só metade do caso. Depois do casamento, o novo cônjuge protocola no USCIS o Formulário I-485 para fazer o ajuste de status (adjustment of status), junto com o exame médico no Formulário I-693 e os Formulários I-864, I-765 e I-131. Não é preciso um I-130 separado, porque o I-129F aprovado e o casamento com o peticionário são a base do pedido. Essa etapa, incluindo a entrevista e a residência condicional, é tratada em [como funciona o ajuste de status K-1](/pt/ajuste-de-status-k-1-depois-do-casamento).
 
-Dois alertas para o intervalo entre a entrada e o ajuste. Não saia dos Estados Unidos depois dos 90 dias até a aprovação da permissão de viagem (advance parole); o K-1 é um visto de entrada única, e o cônjuge que sai pode não conseguir voltar. E protocole o I-485 assim que a certidão de casamento for emitida: o status K-1 termina quando terminam os 90 dias e, embora um casamento com o peticionário depois desse prazo ainda permita o ajuste, a demora precisa ser explicada.
+Dois alertas para o intervalo entre a entrada e o ajuste. Não saia dos Estados Unidos até a aprovação da permissão de viagem (advance parole); o K-1 é um visto de entrada única, e o cônjuge que sai pode não conseguir voltar. Essa permissão não protege o cônjuge que acumulou mais de 180 dias de permanência ilegal (unlawful presence): desde 14 de agosto de 2026, sair [pode disparar um impedimento de três ou dez anos mesmo com ela](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). E protocole o I-485 assim que a certidão de casamento for emitida: o status K-1 termina quando terminam os 90 dias, e o pedido precisa mostrar que o casamento ocorreu dentro desses 90 dias. O casal que se casa mais tarde deve consultar um advogado antes de protocolar qualquer pedido.
 
 Se você está começando um I-129F ou seu noivo ou sua noiva já tem entrevista marcada, uma consulta com a Capitol Law Partners pode revisar o processo em busca das lacunas que os oficiais consulares procuram. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - Removal Defense
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-16T11:00:10.504-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Perdeu a Audiência de Imigração? Entenda a Ordem In Absentia"
   description: >-
@@ -40,13 +41,13 @@ Se você recebeu a notificação, mas não pôde comparecer, tem 180 dias a part
 
 ### A qualquer tempo: falta de notificação
 
-Se você nunca recebeu notificação por escrito da audiência, não há prazo. O mesmo vale se você estava sob custódia federal ou estadual e a ausência não foi culpa sua. A falta de notificação é uma questão de fato que depende de para onde a notificação foi enviada e de se você tinha informado ao tribunal o seu endereço atual. A notificação enviada ao endereço mais recente que você deu ao tribunal é considerada válida mesmo que você nunca a tenha visto, embora a presunção de que a correspondência comum foi entregue possa ser afastada com provas, e é por isso que a regra do endereço, explicada abaixo, importa tanto.
+Se você nunca recebeu notificação por escrito da audiência, não há prazo. O mesmo vale se você estava sob custódia federal ou estadual e a ausência não foi culpa sua. A falta de notificação é uma questão de fato que depende de para onde a notificação foi enviada e de qual endereço você tinha dado. A notificação enviada ao endereço mais recente que você deu ao governo, [mesmo antes do início do caso](https://www.justice.gov/eoir/media/1460146/dl?inline), é considerada válida mesmo que você nunca a tenha visto, embora a presunção de que a correspondência comum foi entregue possa ser afastada com provas, e é por isso que a regra do endereço, explicada abaixo, importa tanto.
 
 Um limite importante: em 2024, a Suprema Corte decidiu que uma notificação de audiência que informe a data, a hora e o local basta para fins de ordem in absentia, mesmo que a Notificação para Comparecimento original tenha deixado esses dados em branco. Uma NTA com defeito, sozinha, não anula a ordem se uma notificação posterior chegou até você.
 
 ## Protocolar a moção suspende a remoção automaticamente
 
-Este é o fato mais importante para quem tem uma ordem in absentia. Pela INA 240(b)(5)(C), protocolar uma moção para anular uma ordem in absentia suspende automaticamente a sua remoção até que o juiz de imigração decida. A maioria das outras moções de reabertura não tem suspensão automática. Se o ICE deteve você ou marcou a sua remoção, colocar essa moção no processo é a primeira prioridade, e as provas de apoio podem ser complementadas depois, se o prazo assim exigir.
+Este é o fato mais importante para quem tem uma ordem in absentia. Pela INA 240(b)(5)(C), protocolar uma moção para anular uma ordem in absentia suspende automaticamente a sua remoção até que o juiz de imigração decida. A maioria das outras moções de reabertura não tem suspensão automática. Se o ICE deteve você ou marcou a sua remoção, colocar essa moção no processo é a primeira prioridade. Anexe as provas que você já tem: em geral só é permitida uma moção desse tipo, e a suspensão termina quando o juiz a decide.
 
 A moção é dirigida ao tribunal de imigração que proferiu a ordem, com cópia entregue ao advogado do DHS (trial attorney). Ela deve incluir uma declaração juramentada explicando o que aconteceu, provas documentais (registros médicos, certidões de óbito, comprovante do seu endereço na época, o envelope ou o aviso de recebimento, se você tiver) e os pedidos de alívio que você apresentaria se o caso fosse reaberto, para que o juiz veja que a reabertura não seria inútil.
 
@@ -60,7 +61,7 @@ Se você não tem certeza se uma audiência chegou a ser marcada ou se foi perdi
 
 Se o juiz conceder a moção, a ordem é anulada e o seu caso volta à pauta, em geral com uma nova audiência preliminar (master calendar hearing). Você então segue como se a audiência perdida não tivesse acontecido, inclusive com qualquer pedido de alívio para o qual tivesse direito. O impedimento de dez anos deixa de existir quando a ordem é anulada.
 
-Se o juiz negar a moção, você pode recorrer ao Conselho de Apelações de Imigração (BIA) em até 30 dias. Esse recurso não impede a remoção por si só. A suspensão automática termina quando o juiz decide, por isso peça ao Conselho, ao mesmo tempo, uma suspensão discricionária (discretionary stay) ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). A regra é diferente apenas nos processos antigos de deportação iniciados antes de 1º de abril de 1997. Nossa equipe de [recursos e moções perante o BIA](/pt/practice-area/key-services/bia-appeals-and-motions) cuida desses recursos, e nosso guia sobre [prazos e exceções da moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes) explica como a moção contra a ordem in absentia se relaciona com a regra dos 90 dias que rege as demais reaberturas. Se você foi detido depois da ordem, um pedido de fiança por meio da nossa equipe de [detenção migratória e fiança](/pt/practice-area/key-services/immigration-detention-and-bond) pode correr ao mesmo tempo.
+Se o juiz negar a moção, você pode recorrer ao Conselho de Apelações de Imigração (BIA) em até 30 dias (uma norma que reduziria esse prazo para 10 dias na maioria dos casos está suspensa por ordem judicial desde 16 de dezembro de 2026). Esse recurso não impede a remoção por si só. A suspensão automática termina quando o juiz decide, por isso peça ao Conselho, ao mesmo tempo, uma suspensão discricionária (discretionary stay) ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). A regra é diferente apenas nos processos antigos de deportação iniciados antes de 1º de abril de 1997. Nossa equipe de [recursos e moções perante o BIA](/pt/practice-area/key-services/bia-appeals-and-motions) cuida desses recursos, e nosso guia sobre [prazos e exceções da moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes) explica como a moção contra a ordem in absentia se relaciona com a regra dos 90 dias que rege as demais reaberturas. Se você foi detido depois da ordem, em geral um juiz só pode analisar a fiança depois que a ordem for anulada; enquanto isso, nossa equipe de [detenção migratória e fiança](/pt/practice-area/key-services/immigration-detention-and-bond) pode avaliar as suas opções.
 
 Para mais contexto sobre como funcionam os processos de remoção no tribunal de imigração, veja nossa página de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense).
 

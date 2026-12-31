@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/employer-handshake.jpg
 publishDate: 2026-09-14T08:13:45.800-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-1B1 to Green Card: Routes, Timing, and Intent"
   description: >-
@@ -33,7 +34,7 @@ In practice, this means a PERM filing, an I-140 petition, or an I-485 adjustment
 
 The most common path is an employer-sponsored green card in the EB-2 or EB-3 category. The employer obtains a prevailing wage determination, runs a recruitment campaign to test the U.S. labor market, files the labor certification on Form ETA-9089, and then files an I-140 petition with USCIS. Our walkthrough of the [PERM labor certification process](/perm-labor-certification-process) covers each stage.
 
-Chile and Singapore are charged to the worldwide category in the Visa Bulletin, so your wait depends on demand from all countries other than the most oversubscribed ones, not on the long backlogs that affect India and China. Your priority date is the date the PERM was filed, and you can file for adjustment of status once that date is current. Our explainer on [priority dates and filing dates](/priority-date-vs-filing-date) explains how to read the chart.
+The line in the Visa Bulletin follows your country of birth, not your passport. If you were born in Chile or Singapore, you fall in the worldwide category, so your wait depends on demand from all countries other than the most oversubscribed ones, not on the long backlogs that affect India and China. Your priority date is the date the PERM was filed, and you can file for adjustment of status once that date is current. Our explainer on [priority dates and filing dates](/priority-date-vs-filing-date) explains how to read the chart.
 
 ## Route 2: Self-petitions without an employer
 
@@ -47,13 +48,13 @@ Marriage to a U.S. citizen, or a petition by a U.S. citizen parent or adult chil
 
 For many clients, the cleanest answer is to move into H-1B status before the immigrant process gets far along. H-1B status is dual intent, H-1B renewals are not refused for immigrant intent, H-1B workers can extend past six years based on a pending or approved PERM or I-140, and the H-4 spouse of an H-1B worker can apply for work authorization once the I-140 is approved. None of that is available to H-1B1 families.
 
-The catch is the H-1B cap. Unless the employer is cap-exempt, it must register you in the March lottery, and a selected worker cannot start H-1B employment before October 1. In the meantime, keep the H-1B1 renewed so you never lose status. Our [H-1B specialty occupation visa](/practice-area/key-services/h-1b-visa) page explains how the switch is filed.
+The catch is the H-1B cap. Unless the employer is cap-exempt, it must register you in the March lottery, now weighted by wage level, and a selected worker cannot start H-1B employment before October 1. In the meantime, keep the H-1B1 renewed so you never lose status. Our [H-1B specialty occupation visa](/practice-area/key-services/h-1b-visa) page explains how the switch is filed.
 
 ## Staying in H-1B1 until adjustment of status
 
-You can also remain in H-1B1 status throughout and file Form I-485 inside the United States once your priority date is current. While the I-485 is pending, you are in a period of authorized stay and can apply for an employment authorization document and advance parole.
+You can also remain in H-1B1 status throughout and file Form I-485 inside the United States once your priority date is current. While the I-485 is pending, you are in a period of authorized stay and can apply for an employment authorization document and advance parole. Approval is discretionary, though: a [USCIS memo of May 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) calls adjustment extraordinary relief and expects most people in temporary status to get their immigrant visa abroad, with an exception for dual intent categories. The H-1B1 is not one of them, so compare consular processing first (a lawsuit against the memo is pending as of December 2026).
 
-Two cautions. First, once immigrant intent is on file, rely on in-country H-1B1 extensions through USCIS rather than consular renewals where you can, because an in-country extension avoids a 214(b) interview. Second, do not travel on your H-1B1 visa while an I-485 is pending without advice. The travel rules that protect H-1B workers with pending adjustment applications do not map neatly onto the H-1B1.
+Two cautions. First, once immigrant intent is on file, rely on in-country H-1B1 extensions through USCIS rather than consular renewals where you can, because an in-country extension avoids a 214(b) interview. Second, do not travel on your H-1B1 visa while an I-485 is pending without advice. The travel rules that protect H-1B workers with pending adjustment applications do not map neatly onto the H-1B1. If you have ever stayed more than 180 days without lawful status, get that advice even with approved advance parole, which [does not protect you from the three- and ten-year bars](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## A sequence that works for most clients
 

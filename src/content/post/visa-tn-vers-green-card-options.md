@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-10-08T15:23:22.686-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Du visa TN à la green card : intention, calendrier, voyages"
   description: >-
@@ -37,7 +38,7 @@ L'étape PERM est généralement la plus longue. Pendant cette période, renouve
 
 ## Deuxième voie : passer d'abord au H-1B
 
-De nombreux titulaires du TN passent au statut H-1B avant que le dossier de green card n'atteigne les étapes sensibles. Le H-1B étant un statut à double intention, les voyages et les prolongations ne dépendent plus de l'intention temporaire, et les travailleurs H-1B peuvent prolonger leur séjour au-delà des six ans habituels pendant l'examen du dossier de green card. L'obstacle est le tirage au sort annuel du H-1B, sauf si l'employeur est exempté du quota. Notre comparaison du [TN et du H-1B pour les professionnels canadiens et mexicains](/fr/visa-tn-ou-h-1b-comparaison) explique dans quels cas ce changement en vaut la peine.
+De nombreux titulaires du TN passent au statut H-1B avant que le dossier de green card n'atteigne les étapes sensibles. Le H-1B étant un statut à double intention, les voyages et les prolongations ne dépendent plus de l'intention temporaire, et les travailleurs H-1B peuvent prolonger leur séjour au-delà des six ans habituels pendant l'examen du dossier de green card. L'obstacle est le tirage au sort annuel du H-1B, pondéré selon le niveau de salaire depuis février 2026, sauf si l'employeur est exempté du quota. Notre comparaison du [TN et du H-1B pour les professionnels canadiens et mexicains](/fr/visa-tn-ou-h-1b-comparaison) explique dans quels cas ce changement en vaut la peine.
 
 ## Troisième voie : l'auto-pétition et les autres catégories
 
@@ -47,13 +48,15 @@ Les voies familiales, comme le mariage avec un citoyen américain, obéissent à
 
 ## Déposer l'I-485 et protéger votre statut
 
-Lorsque votre date de priorité est courante, déposez l'I-485 accompagné du formulaire I-765 pour l'autorisation de travail et du formulaire I-131 pour l'advance parole. Une fois l'I-485 déposé, la plupart des titulaires du TN cessent de s'appuyer sur le statut TN pour voyager, car une demande d'ajustement de statut en cours constitue une preuve manifeste d'intention d'immigrer. Vous pouvez alors voyager avec l'advance parole et travailler sous couvert de l'autorisation de travail liée à l'ajustement de statut. Si vous voyagez avec votre TN pendant l'examen d'un I-485, vous risquez un refus d'admission, et quitter le pays sans advance parole peut conduire l'USCIS à considérer l'I-485 comme abandonné.
+Lorsque votre date de priorité est courante, déposez l'I-485 accompagné de l'examen médical sur le formulaire I-693, du formulaire I-765 pour l'autorisation de travail et du formulaire I-131 pour l'advance parole. Une fois l'I-485 déposé, la plupart des titulaires du TN cessent de s'appuyer sur le statut TN pour voyager, car une demande d'ajustement de statut en cours constitue une preuve manifeste d'intention d'immigrer. Vous pouvez alors voyager avec l'advance parole et travailler sous couvert de l'autorisation de travail liée à l'ajustement de statut. Si vous voyagez avec votre TN pendant l'examen d'un I-485, vous risquez un refus d'admission, et quitter le pays sans advance parole conduit en général l'USCIS à considérer l'I-485 comme abandonné. L'advance parole protège la demande, pas la personne : si vous êtes déjà resté plus de 180 jours sans statut régulier, consultez d'abord un avocat, car [le départ peut déclencher une interdiction de trois ou dix ans même avec un advance parole](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+Le dépôt ne décide pas non plus de l'issue. L'approbation est discrétionnaire, et une [note de service de l'USCIS de mai 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) qualifie l'ajustement de mesure extraordinaire et attend de la plupart des personnes en statut temporaire qu'elles obtiennent leur visa d'immigrant à l'étranger. Elle fait exception pour les catégories à double intention, dont le TN ne fait pas partie : comparez donc avec la procédure consulaire avant de déposer. Un recours contre cette note est en cours en décembre 2026.
 
 Si vous devez obtenir la green card par la procédure consulaire à l'étranger, planifiez avec soin vos dernières entrées en TN. L'agent chargé d'un renouvellement peut voir le dossier de visa d'immigrant.
 
 ## Une séquence pratique du visa TN à la green card
 
-Un plan courant se présente ainsi : renouvelez votre TN pour trois ans complets avant le dépôt de la demande PERM ; laissez l'employeur déposer la demande PERM et l'I-140 pendant que vous limitez vos voyages ; inscrivez-vous au tirage au sort H-1B si l'attente de votre date de priorité s'annonce longue ; et déposez l'I-485 dès que la date est courante. Le bon ordre dépend de votre pays de naissance, de votre employeur et de vos besoins de déplacement : il vaut donc la peine de l'établir avant le premier dépôt.
+Un plan courant se présente ainsi : renouvelez votre TN pour trois ans complets avant le dépôt de la demande PERM ; laissez l'employeur déposer la demande PERM et l'I-140 pendant que vous limitez vos voyages ; inscrivez-vous au tirage au sort H-1B si l'attente de votre date de priorité s'annonce longue ; et déposez l'I-485, ou engagez la procédure consulaire, dès que la date est courante. Le bon ordre dépend de votre pays de naissance, de votre employeur et de vos besoins de déplacement : il vaut donc la peine de l'établir avant le premier dépôt.
 
 Si vous êtes titulaire d'un TN et souhaitez lancer un dossier de green card sans mettre votre statut en danger, Capitol Law Partners peut établir la voie et le calendrier adaptés à votre situation. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

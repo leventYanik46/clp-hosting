@@ -41,8 +41,8 @@ post:
 
     <h2>Nossos serviços nesta área</h2>
     <ul>
-      <li><strong><a href="/pt/practice-area/key-services/affirmative-asylum-applications">Pedidos de asilo afirmativo</a>.</strong> Para quem está nos Estados Unidos, fora de processo de remoção, e teme perseguição por raça, religião, nacionalidade, opinião política ou pertencimento a determinado grupo social. Preparamos o Formulário I-589 e as provas, acompanhamos a entrevista no Serviço de Cidadania e Imigração dos EUA (USCIS) e seguimos com você se o caso for encaminhado ao tribunal.</li>
-      <li><strong><a href="/pt/practice-area/key-services/green-card-through-asylum">Green card por meio do asilo</a>.</strong> Um ano após a concessão do asilo, você e seus familiares derivados podem pedir a residência permanente pelo Formulário I-485. Preparamos o pedido, resolvemos cedo questões de inadmissibilidade e cobramos o USCIS quando o caso fica parado.</li>
+      <li><strong><a href="/pt/practice-area/key-services/affirmative-asylum-applications">Pedidos de asilo afirmativo</a>.</strong> Para quem está nos Estados Unidos, fora de processo de remoção, e teme perseguição por raça, religião, nacionalidade, opinião política ou pertencimento a determinado grupo social. Preparamos o Formulário I-589 e as provas, acompanhamos a entrevista no Serviço de Cidadania e Imigração dos EUA (USCIS), se for marcada, e seguimos com você se o caso for encaminhado ao tribunal.</li>
+      <li><strong><a href="/pt/practice-area/key-services/green-card-through-asylum">Green card por meio do asilo</a>.</strong> Depois da concessão do asilo, você e seus familiares derivados podem pedir a residência permanente pelo Formulário I-485. Cada um precisa de um ano de presença física nos Estados Unidos, que o USCIS verifica no momento da decisão. Preparamos o pedido, resolvemos cedo questões de inadmissibilidade e cobramos o USCIS quando o caso fica parado.</li>
       <li><strong><a href="/pt/practice-area/key-services/special-immigrant-juvenile-status">Status de Imigrante Juvenil Especial (SIJS)</a>.</strong> Para crianças e jovens menores de 21 anos que não podem se reunir com segurança a um dos pais por causa de abuso, negligência ou abandono. Cuidamos das decisões do tribunal estadual, da petição I-360, da proteção enquanto o jovem aguarda um número de visto e do green card.</li>
       <li><strong><a href="/pt/practice-area/key-services/u-visa-vawa-humanitarian-protection">Visto U, visto T e VAWA</a>.</strong> Para sobreviventes de crimes, tráfico de pessoas e violência doméstica que precisam de um status que não dependa de quem os agrediu. Preparamos petições de visto U e a certificação policial, pedidos de visto T, autopetições VAWA para cônjuges e filhos agredidos por cidadãos ou residentes americanos e para pais agredidos por filhos cidadãos americanos, além do cancelamento de remoção VAWA no tribunal.</li>
       <li><strong><a href="/pt/practice-area/key-services/immigration-detention-and-bond">Detenção migratória e fiança</a>.</strong> Quando o Serviço de Imigração e Controle de Alfândegas (ICE) prende alguém, localizamos a pessoa, pedimos uma audiência de fiança, defendemos a soltura perante o juiz de imigração, recorremos de negativas de fiança ao Conselho de Apelações de Imigração (BIA) e mantemos o caso principal em andamento.</li>
@@ -52,17 +52,17 @@ post:
 
     <h2>Qual caminho se encaixa na sua situação</h2>
     <ul>
-      <li><strong>Você tem medo de voltar ao seu país.</strong> O asilo é o caminho principal, com acesso ao green card e status para seu cônjuge e filhos. Se o asilo estiver barrado, quase sempre pelo prazo de um ano, a suspensão de remoção e a proteção da Convenção contra a Tortura continuam disponíveis; ambas exigem demonstrar um risco de dano mais alto e só são decididas por um juiz de imigração.</li>
+      <li><strong>Você tem medo de voltar ao seu país.</strong> O asilo é o caminho principal, com acesso ao green card e status para seu cônjuge e filhos. Ele também é discricionário, e <a href="https://www.justice.gov/eoir/media/1465531/dl">uma decisão de outubro de 2026 do Conselho de Apelações de Imigração</a> presume inelegíveis os cidadãos de países da União Europeia e orienta os juízes a negar, em geral, os pedidos de pessoas de outras democracias altamente desenvolvidas, como o Canadá e o Reino Unido. Se o asilo estiver barrado, quase sempre pelo prazo de um ano, a suspensão de remoção e a proteção da Convenção contra a Tortura podem continuar disponíveis; ambas exigem demonstrar um risco de dano mais alto e só são decididas por um juiz de imigração.</li>
       <li><strong>Você foi vítima de um crime ou sofreu abuso de cônjuge ou genitor cidadão americano ou residente permanente.</strong> O visto U protege vítimas de crimes qualificados que colaboraram com as autoridades, o visto T protege sobreviventes de tráfico de pessoas, e a autopetição VAWA permite que o familiar agredido faça o pedido sozinho, sem que o agressor saiba.</li>
       <li><strong>Uma criança menor de 21 anos sofreu abuso, negligência ou abandono por parte de um dos pais.</strong> O SIJS foi criado para isso e, como o tribunal estadual precisa agir enquanto ainda tem jurisdição sobre o jovem, o caso deve começar cedo.</li>
-      <li><strong>Você já tem asilo.</strong> Depois de um ano, o próximo passo é o green card por meio do asilo, inclusive para cônjuge e filhos com asilo derivado.</li>
+      <li><strong>Você já tem asilo.</strong> O próximo passo é o green card por meio do asilo, que exige um ano de presença física depois da concessão, inclusive para cônjuge e filhos com asilo derivado.</li>
       <li><strong>Você ou um familiar está detido.</strong> Comece pedindo uma audiência de fiança. Se o juiz negar a fiança, não tiver competência para analisá-la ou a detenção se prolongar, o passo seguinte é um habeas corpus na Justiça Federal.</li>
       <li><strong>Você recebeu uma Notificação de Comparecimento ou tem audiência marcada.</strong> A defesa em processo de remoção é o contexto em que as medidas acima são apresentadas; petições de visto U e VAWA continuam sendo enviadas ao USCIS enquanto o processo judicial segue.</li>
     </ul>
     <p>Esses caminhos muitas vezes se sobrepõem, e a ordem em que são seguidos faz diferença, por isso mapeamos todas as opções antes de protocolar qualquer coisa.</p>
 
     <h2>O prazo de um ano para pedir asilo</h2>
-    <p>Em regra, o Formulário I-589 deve ser apresentado em até um ano após sua última entrada nos Estados Unidos. Há exceções para mudança de circunstâncias, como uma nova ameaça, e para circunstâncias extraordinárias, como doença grave ou um período de status legal, mas cada uma precisa ser comprovada e o pedido deve ser apresentado em prazo razoável depois disso. Se você está perto de completar um ano no país ou já passou desse prazo, fale conosco imediatamente.</p>
+    <p>Em regra, o Formulário I-589 deve ser apresentado em até um ano após sua última entrada nos Estados Unidos. Há exceções para mudança de circunstâncias, como uma nova ameaça, e para circunstâncias extraordinárias, como doença grave ou um período de status legal, mas cada uma precisa ser comprovada e o pedido deve ser apresentado em prazo razoável depois disso. Envie essas provas junto com o formulário: desde 28 de julho de 2026, <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm">uma norma atualmente contestada na Justiça</a> permite que o USCIS encaminhe ao tribunal de imigração, sem entrevista, um pedido feito fora do prazo. O Formulário I-589 também tem <a href="https://www.uscis.gov/g-1055">taxas do governo</a> das quais não há isenção. Se você está perto de completar um ano no país ou já passou desse prazo, fale conosco imediatamente.</p>
 
     <h2>Como fazemos a triagem do seu caso na primeira consulta</h2>
     <p>A primeira reunião é uma análise estruturada das suas datas de entrada e do seu status, de qualquer notificação ou data de audiência, de eventual detenção, do dano que você sofreu ou teme, dos seus vínculos familiares, de prisões ou condenações e de pedidos anteriores. A partir disso identificamos os prazos decisivos, os caminhos realmente abertos e as provas que cada um exige. Traga o que tiver: passaportes e registros de entrada, cartas do USCIS, do ICE ou do tribunal de imigração, boletins de ocorrência, prontuários médicos e de acompanhamento psicológico, medidas protetivas, documentos judiciais referentes a uma criança e comprovantes de parentesco. A falta de documentos não é motivo para deixar de nos procurar; muitos pedidos se apoiam no seu próprio relato, que ajudamos você a preparar.</p>
@@ -79,21 +79,24 @@ faq:
   - question: Qual é a diferença entre asilo, suspensão de remoção e proteção pela Convenção contra a Tortura?
     answer: >-
       O asilo exige um temor fundado de perseguição por um motivo protegido e
-      leva ao green card, a status derivado para seu cônjuge e filhos e a
+      pode levar ao green card, a status derivado para seu cônjuge e filhos e a
       documentos de viagem. A suspensão de remoção (withholding of removal) e a
       proteção da Convenção contra a Tortura exigem demonstrar que o dano é mais
-      provável do que improvável, são decididas apenas por um juiz de imigração e
-      impedem a deportação para o país onde há risco, sem oferecer caminho para a
-      residência permanente nem status para familiares.
+      provável do que improvável, são decididas apenas por um juiz de imigração
+      e impedem a deportação para o país onde há risco, sem oferecer caminho
+      para a residência permanente nem status para familiares.
   - question: Estou nos Estados Unidos há mais de um ano. Ainda posso pedir asilo?
     answer: >-
       É possível. O prazo de um ano tem exceções para mudança de circunstâncias,
       como uma nova ameaça ou uma mudança de governo no seu país, e para
       circunstâncias extraordinárias, como doença grave ou um período de status
       legal, desde que o pedido seja apresentado em prazo razoável depois que a
-      circunstância surgir. Se nenhuma exceção se aplicar, a suspensão de remoção
-      e a proteção da Convenção contra a Tortura continuam disponíveis no processo
-      de remoção. Avaliamos a questão do prazo já na primeira consulta.
+      circunstância surgir. Envie a prova da exceção junto com o formulário,
+      porque o USCIS agora pode encaminhar ao tribunal de imigração, sem
+      entrevista, um pedido feito fora do prazo. Se nenhuma exceção se aplicar,
+      a suspensão de remoção e a proteção da Convenção contra a Tortura podem
+      continuar disponíveis no processo de remoção. Avaliamos a questão do prazo
+      já na primeira consulta.
   - question: Já estou em processo de remoção. Ainda posso pedir asilo, visto U ou VAWA?
     answer: >-
       Sim. Asilo, suspensão de remoção e proteção da Convenção contra a Tortura
@@ -122,13 +125,14 @@ faq:
       o jovem.
   - question: Quanto tempo depois de ganhar o asilo posso pedir o green card, e minha família também pede?
     answer: >-
-      Você pode protocolar o Formulário I-485 depois de um ano de presença
-      física nos Estados Unidos como asilado. O cônjuge e os filhos solteiros que
-      receberam asilo derivado apresentam seus próprios pedidos quando cumprirem
-      o mesmo requisito de um ano. Não há prazo final para pedir, mas a demora
-      traz riscos, por isso recomendamos protocolar assim que houver
-      elegibilidade. Se existir alguma causa de inadmissibilidade, pode haver um
-      perdão (waiver) disponível.
+      Você precisa de um ano de presença física nos Estados Unidos depois da
+      concessão do asilo. O USCIS verifica esse ano no momento da decisão, então
+      você pode protocolar o Formulário I-485 antes, embora o USCIS informe que
+      o caso pode andar mais rápido se você esperar completar o ano. O cônjuge e
+      os filhos solteiros que receberam asilo derivado apresentam seus próprios
+      pedidos e precisam completar o próprio ano. Não há prazo final para pedir,
+      mas a demora traz riscos. Se existir alguma causa de inadmissibilidade,
+      pode haver um perdão (waiver) disponível.
   - question: O ICE deteve um familiar meu. O que devemos fazer primeiro?
     answer: >-
       Localize a pessoa pelo localizador de detidos on-line do ICE, anote o

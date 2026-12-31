@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/border-wall.jpg
 publishDate: 2026-10-16T13:00:55.381-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "ICE Gözaltısından Çıkarma: İlk 48 Saatte Yapılacaklar"
   description: >-
@@ -36,7 +37,11 @@ Aile üyenize, tesis üzerinden telefonla, avukat istediğini ve avukatı olmada
 
 ## Dördüncü adım: ICE gözaltısından çıkış için hangi yol geçerli
 
-ICE gözaltısındaki herkes aynı tür serbest bırakılmaya uygun değildir. ABD içinde gözaltına alınan kişilerin çoğu INA 236(a) kapsamında tutulur ve ayrı bir duruşmada bir göçmenlik hakiminden kefalet belirlemesini isteyebilir; bu süreci [ICE gözaltısında kefalet duruşmasında neler olduğunu](/tr/ice-gozaltisi-kefalet-durusmasi-nasil-isler) anlatan yazımızda açıklıyoruz. Belirli suç sebepleriyle suçlanan kişiler INA 236(c) kapsamında kefaletsiz tutulur ve mücadele, bu hükmün gerçekten uygulanıp uygulanmadığı üzerinde yoğunlaşır. Sınırda yakalanan veya ülkeye kabul başvurusunda bulunan kişi (applicant for admission) olarak işlem gören kişiler INA 235(b) kapsamında tutulur ve serbest bırakılmaları bir hakime değil, ICE'ın şartlı serbest bırakma (parole) kararına bağlıdır; bu yazının yazıldığı tarih itibarıyla hükümet bu tutumunu yıllar önce denetimden geçmeden ülkeye girmiş birçok kişiye de genişletmiştir ve federal mahkemeler bu konuda bölünmüş durumdadır. Önceden verilmiş bir sınır dışı etme kararı bulunan kişiler bu kararın yeniden yürürlüğe konmasıyla (reinstatement) karşı karşıyadır ve geri dönmekten korktuklarını belirtmedikleri sürece hızla sınır dışı edilebilirler. Her yolun karar makamı farklıdır; bu nedenle ilk hukuki görev, kişinin hangi yolda olduğunu ve ICE'ın kendi belgelerinin bu konuda ne söylediğini tespit etmektir.
+ICE gözaltısındaki herkes aynı tür serbest bırakılmaya uygun değildir. ABD'ye örneğin vizeyle kabul edilmiş ve sonradan ülke içinde gözaltına alınmış kişiler INA 236(a) kapsamında tutulur ve ayrı bir duruşmada bir göçmenlik hakiminden kefalet belirlemesini isteyebilir; bu süreci [ICE gözaltısında kefalet duruşmasında neler olduğunu](/tr/ice-gozaltisi-kefalet-durusmasi-nasil-isler) anlatan yazımızda açıklıyoruz. Belirli suç sebepleriyle suçlanan kişiler INA 236(c) kapsamında kefaletsiz tutulur ve mücadele, bu hükmün gerçekten uygulanıp uygulanmadığı üzerinde yoğunlaşır. Sınırda yakalanan kişiler INA 235(b) kapsamında tutulur ve serbest bırakılmaları bir hakime değil, ICE'ın şartlı serbest bırakma (parole) kararına bağlıdır.
+
+Hükümet, yıllar önce bile olsa denetimden geçmeden ülkeye girmiş herkese 235(b)'yi uyguluyor. Bir hakimin bu kişiler için yine de kefalet belirleyip belirleyemeyeceği, nerede tutulduklarına bağlıdır. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri buna hayır diyor. New York, Virginia ve Maryland dahil diğer bütün eyaletlere bakan istinaf mahkemeleri ise ABD'de yaşarken gözaltına alınan kişiler için evet diyor. [ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecek](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). Hemen bir avukatı arayın; çünkü ICE kişiyi kefalet duruşmasının mümkün olmadığı bir eyalete nakledebilir.
+
+Önceden verilmiş bir sınır dışı etme kararı bulunan kişiler bu kararın yeniden yürürlüğe konmasıyla (reinstatement) karşı karşıyadır ve geri dönmekten korktuklarını belirtmedikleri sürece hızla sınır dışı edilebilirler. Her yolun karar makamı farklıdır; bu nedenle ilk hukuki görev, kişinin hangi yolda olduğunu ve ICE'ın kendi belgelerinin bu konuda ne söylediğini tespit etmektir.
 
 ## Beşinci adım: serbest bırakılma dosyasını hazırlayın
 

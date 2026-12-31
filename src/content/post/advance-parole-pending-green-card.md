@@ -1,7 +1,7 @@
 ---
 title: "How Advance Parole Works for Pending Green Card Applicants"
 excerpt: >-
-  Leaving with a pending I-485 and no advance parole abandons the case. Here is how Form I-131 works, what Arrabally protects, and who should stay home.
+  Leaving with a pending I-485 and no advance parole usually abandons the case. Even with it, a past overstay can trigger a three-year or ten-year bar. How Form I-131 works.
 category: Immigration Law
 lang: en
 translationGroup: advance-parole-pending-green-card
@@ -11,16 +11,17 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/us-passport-dark.jpg
 publishDate: 2026-10-05T10:42:23.551-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Advance Parole With a Pending I-485: How It Works"
   description: >-
-    Advance parole lets an adjustment applicant travel without abandoning Form I-485. Learn the Form I-131 steps, the Arrabally rule and who should not travel.
+    Advance parole keeps a pending I-485 alive while you travel. Since August 2026 it no longer shields you from the unlawful presence bars. See who is at risk.
 seo:
   title: "Advance Parole With a Pending I-485: How It Works"
   description: >-
-    Advance parole lets an adjustment applicant travel without abandoning Form I-485. Learn the Form I-131 steps, the Arrabally rule and who should not travel.
+    Advance parole keeps a pending I-485 alive while you travel. Since August 2026 it no longer shields you from the unlawful presence bars. See who is at risk.
 ---
-Advance parole is permission, granted before you leave, to be paroled back into the United States without a visa. For most people with a pending Form I-485 it is the only thing that makes a trip abroad survivable, because a departure without it is treated as abandonment of the adjustment application. The document is requested on Form I-131, it is usually granted to adjustment applicants without any showing of emergency, and it carries one well-known legal benefit and several less-known limits. This post explains who needs advance parole, how to apply, what the Arrabally decision protects, and who should not travel even with the document in hand.
+Advance parole is a document, granted before you leave, that lets you ask to be paroled back into the United States without a visa. For most people with a pending Form I-485 it is the only thing that keeps the application alive during a trip abroad, because a departure without it is usually treated as abandonment of the adjustment application. The document is requested on Form I-131 and is usually granted to adjustment applicants without any showing of emergency. What it no longer does is protect someone with a past overstay from the three-year and ten-year bars. This post explains who needs advance parole, how to apply, what the document does not protect, and who should not travel even with it in hand.
 
 ## Who needs advance parole and who is exempt
 
@@ -28,16 +29,19 @@ Anyone with a pending adjustment application needs advance parole to travel, wit
 
 ## Applying on Form I-131
 
-Most applicants file the I-131 together with the I-485 and Form I-765, and USCIS often issues the travel permission and the employment authorization on a single combined card. Check the current USCIS fee rule for an I-131 filed with an I-485, because the fee structure for travel documents has changed in recent years and the form page states what applies. You do not have to prove an emergency; a short statement of the purpose of travel, such as visiting family or attending a conference, with supporting documents, is enough. Two timing rules matter. Do not leave while the initial request is pending, because departure abandons it and, with it, the I-485. And watch the expiration date, because advance parole is valid for a set period and you must be back inside the United States before it ends. Renewals should be filed well before the current document expires. Our guide to [Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) explains where the I-131 sits in the full filing.
+Most applicants file the I-131 together with the I-485 and Form I-765. These are separate requests, so a work permit does not by itself mean that travel has been approved. Check the current USCIS fee rule for an I-131 filed with an I-485, because the fee structure for travel documents has changed in recent years and the form page states what applies. You do not have to prove an emergency; a short statement of the purpose of travel, such as visiting family or attending a conference, with supporting documents, is enough. Two timing rules matter. Do not leave while the initial request is pending: only an approved document keeps the I-485 alive. And watch the expiration date, because advance parole is valid for a set period and you must be back inside the United States before it ends. Renewals should be filed well before the current document expires. Our guide to [Form I-485](/what-is-form-i-485-how-to-complete-step-by-step) explains where the I-131 sits in the full filing.
 
-## What advance parole protects: the Arrabally rule
+## What advance parole does not protect: the three-year and ten-year bars
 
-The three-year and ten-year bars of INA 212(a)(9)(B) are triggered by a departure after accruing unlawful presence. In Matter of Arrabally and Yerrabelly, the Board of Immigration Appeals held that an adjustment applicant who leaves under a grant of advance parole has not made the kind of departure that triggers those bars. That ruling is what allows someone who overstayed before marrying a U.S. citizen to visit a sick parent abroad without becoming inadmissible for a decade. The protection has edges. It covers advance parole granted to adjustment applicants, and its application to other travel authorizations is decided case by case. It does nothing for other grounds of inadmissibility: criminal convictions, fraud, a prior removal order, or the permanent bar for someone who accrued a year of unlawful presence and later entered without inspection. Our post on [unlawful presence versus being out of status](/unlawful-presence-vs-out-of-status) explains how those grounds are counted.
+Advance parole protects the pending I-485, not you. The three-year and ten-year bars of INA 212(a)(9)(B) are triggered by leaving the United States after accruing unlawful presence, with or without the document. A 2012 decision, Matter of Arrabally and Yerrabelly, used to spare adjustment applicants who left on advance parole, but the Board of Immigration Appeals overruled it in Matter of Delcarmen-Lara, 29 I&N Dec. 830 (BIA 2026), and [USCIS applies the new rule](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility) to every departure on or after August 14, 2026. More than 180 days of unlawful presence in a single stay means a three-year bar, and one year or more a ten-year bar. So someone who overstayed before marrying a U.S. citizen and flies out to see a sick parent may be paroled back in and still need a waiver before the green card can be approved. The days before the I-485 was filed count, even though the pending application stopped the clock.
+
+The same rule covers TPS travel authorization, and trips that began before that date are judged under the old decision. If you never had more than 180 days of unlawful presence, these bars do not concern you. Other grounds of inadmissibility remain: criminal convictions, fraud, a prior removal order, or the permanent bar for someone who accrued more than a year of unlawful presence in total and later entered without inspection. Our post on [unlawful presence versus being out of status](/unlawful-presence-vs-out-of-status) explains how the days are counted.
 
 ## Who should not travel even with the document
 
-The card does not guarantee admission. On return you are inspected by CBP, which can deny parole at the port. Applicants in these groups should have the whole history reviewed before booking:
+The document does not guarantee admission. On return you are inspected by CBP, which can deny parole at the port. Applicants in these groups should have the whole history reviewed before booking:
 
+- Anyone who has ever stayed without lawful status for more than 180 days after turning 18, for whom leaving can now trigger the three-year or ten-year bar.
 - Anyone with a prior removal, deportation or expedited removal order, including an old in absentia order they may not know about.
 - Anyone with an arrest or conviction, since a departure gives CBP a fresh chance to find inadmissibility that an I-485 interview might have handled with a waiver.
 - Anyone who entered without inspection more than once, or after a prior order.
@@ -48,11 +52,11 @@ A consultation with our [removal defense](/practice-area/key-services/removal-de
 
 ## Emergencies and expedites
 
-If a parent is gravely ill or has died abroad and you have no document, USCIS field offices can issue emergency advance parole in person, usually on the same day, with proof of the emergency and of the pending I-485. For urgent but less immediate situations, file the I-131 with an expedite request that documents severe financial loss, an urgent humanitarian reason, or a similar ground recognized in USCIS policy. Expedites are discretionary and the documentation does the persuading.
+If a parent is gravely ill or has died abroad and you have no document, USCIS can issue emergency advance parole through a field office, with proof of the emergency and of the pending I-485. The unlawful presence bars apply to an emergency trip too, so have your history checked even when time is short. For urgent but less immediate situations, file the I-131 with an expedite request that documents severe financial loss, an urgent humanitarian reason, or a similar ground recognized in USCIS policy. Expedites are discretionary and the documentation does the persuading.
 
 ## Returning: parole is not admission
 
-When you come back on advance parole, you are paroled into the United States rather than admitted. For adjustment purposes that is fine, because INA 245(a) requires that you were inspected and admitted or paroled, and a parolee qualifies. For nonimmigrant status it is different. An H-1B worker who enters on parole is no longer in H-1B status on arrival, even though the underlying petition remains valid, and USCIS policy allows continued employment for the petitioning employer in that situation; whether to use the visa or the parole document is a choice to make with counsel before each trip. For the broader picture of which pending forms allow travel at all, see our post on [traveling while an immigration application is pending](/travel-while-immigration-application-pending).
+When you come back on advance parole, you are paroled into the United States rather than admitted. For adjustment purposes that is fine, as long as the trip did not trigger one of the bars above, because INA 245(a) requires that you were inspected and admitted or paroled, and a parolee qualifies. For nonimmigrant status it is different. An H-1B worker who enters on parole is no longer in H-1B status on arrival, even though the underlying petition remains valid, and USCIS policy allows continued employment for the petitioning employer in that situation; whether to use the visa or the parole document is a choice to make with counsel before each trip. For the broader picture of which pending forms allow travel at all, see our post on [traveling while an immigration application is pending](/travel-while-immigration-application-pending).
 
 If you have a pending green card application and a reason to travel, a consultation with Capitol Law Partners can confirm whether advance parole is enough in your case and how to time the request. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

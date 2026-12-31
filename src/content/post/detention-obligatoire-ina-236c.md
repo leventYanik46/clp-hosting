@@ -1,7 +1,7 @@
 ---
 title: "Qu'est-ce que la détention obligatoire au titre de l'INA 236(c) ?"
 excerpt: >-
-  L'INA 236(c) impose à l'ICE de détenir certaines personnes sans caution pendant toute la procédure d'expulsion. Les condamnations qui la déclenchent et les deux moyens de la contester.
+  L'INA 236(c) impose à l'ICE de détenir certaines personnes sans caution pendant toute la procédure d'expulsion. Les arrestations et condamnations qui la déclenchent et les deux moyens de la contester.
 category: Immigration Law
 lang: fr
 translationGroup: mandatory-detention-ina-236c
@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-12T15:55:21.373-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Détention obligatoire 236(c) : qui est détenu sans caution"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     La détention obligatoire de l'INA 236(c) exclut la caution des personnes expulsables pour motifs pénaux énumérés. Infractions visées, audience Joseph, habeas.
 ---
-La plupart des personnes arrêtées par l'ICE à l'intérieur des États-Unis peuvent demander à un juge de l'immigration de fixer une caution. Un groupe plus restreint ne le peut pas. L'INA 236(c) impose au gouvernement de détenir sans caution toute personne expulsable pour les motifs pénaux et de sécurité énumérés par cet article, pendant toute la durée de sa procédure d'expulsion (removal proceedings). Cela peut représenter de longs mois de détention sans aucune audience sur la dangerosité de la personne ou sur son risque de fuite. Cet article explique ce qui déclenche la détention obligatoire (mandatory detention) au titre de l'INA 236(c), ce qu'a ajouté l'extension de 2025, et les deux moyens de la contester.
+Beaucoup de personnes arrêtées par l'ICE à l'intérieur des États-Unis peuvent demander à un juge de l'immigration de fixer une caution. Un groupe ne le peut dans aucun État. L'INA 236(c) impose au gouvernement de détenir sans caution toute personne expulsable pour les motifs pénaux et de sécurité énumérés par cet article, pendant toute la durée de sa procédure d'expulsion (removal proceedings). Cela peut représenter de longs mois de détention sans aucune audience sur la dangerosité de la personne ou sur son risque de fuite. Cet article explique ce qui déclenche la détention obligatoire (mandatory detention) au titre de l'INA 236(c), ce qu'a ajouté l'extension de 2025, et les deux moyens de la contester.
 
 ## Ce qu'exige l'INA 236(c)
 
@@ -41,6 +42,8 @@ Chacun de ces motifs a sa propre jurisprudence sur les infractions des États qu
 ## L'extension de la loi Laken Riley
 
 Promulguée en janvier 2025, la loi Laken Riley (Laken Riley Act) a ajouté une nouvelle catégorie à l'INA 236(c). Elle vise les personnes inadmissibles pour présence sans admission, pour fausse déclaration ou pour défaut de documents d'entrée valides, qui ont été inculpées, arrêtées ou condamnées pour un cambriolage, un vol, un larcin, un vol à l'étalage, une agression contre un agent des forces de l'ordre ou toute infraction ayant causé la mort ou des blessures corporelles graves, ou qui admettent avoir commis de tels faits. La disposition se distingue parce qu'une arrestation ou une inculpation suffit ; aucune condamnation n'est exigée. Pour une personne entrée sans inspection, une seule arrestation pour vol à l'étalage, même classée sans suite par la suite, peut désormais entraîner une détention sans caution pendant toute la durée de la procédure. L'approche catégorielle qui régit les anciens motifs ne s'applique pas aisément à cette nouvelle catégorie, et le contentieux sur sa portée se poursuit à la date de rédaction.
+
+Les personnes entrées sans inspection peuvent aussi se voir refuser une caution sans aucun casier judiciaire, car le gouvernement les détient toutes en vertu d'un autre article, l'INA 235(b). Les cours d'appel fédérales compétentes pour le Texas, la Louisiane et le Mississippi (cinquième circuit) et pour l'Arkansas, l'Iowa, le Minnesota, le Missouri, le Nebraska, le Dakota du Nord et le Dakota du Sud (huitième circuit) l'acceptent. Celles de tous les autres États, dont New York, la Virginie et le Maryland, exigent une audience de caution pour les personnes arrêtées alors qu'elles vivaient déjà aux États-Unis. [La Cour suprême examinera cette question à l'audience du 22 février 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). C'est l'État où la personne est détenue qui est déterminant ; appelez donc un avocat sans attendre, avant un transfert.
 
 ## L'audience Joseph : soutenir que l'article ne s'applique pas
 

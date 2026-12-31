@@ -1,7 +1,7 @@
 ---
 title: "What Is Mandatory Detention Under INA 236(c)?"
 excerpt: >-
-  INA 236(c) requires ICE to hold certain people without bond for the whole removal case. Which convictions trigger it and the two ways to challenge it.
+  INA 236(c) requires ICE to hold certain people without bond for the whole removal case. Which arrests and convictions trigger it and the two ways to challenge it.
 category: Immigration Law
 lang: en
 translationGroup: mandatory-detention-ina-236c
@@ -11,6 +11,7 @@ tags:
   - Detention
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-10-12T15:55:21.373-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mandatory Detention 236(c): Who Is Held Without Bond"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Mandatory detention under INA 236(c) bars bond for people removable on listed criminal grounds. Which offenses trigger it, the Joseph hearing and habeas.
 ---
-Most people arrested by ICE inside the United States can ask an immigration judge to set bond. A smaller group cannot. INA 236(c) requires the government to detain, without bond, anyone who is removable on the criminal and security grounds the section lists, for the entire length of their removal proceedings. That can mean many months in custody with no hearing on whether the person is dangerous or likely to flee. This post explains what triggers mandatory detention under INA 236(c), what the 2025 expansion added, and the two ways to challenge it.
+Many people arrested by ICE inside the United States can ask an immigration judge to set bond. One group cannot, in any state. INA 236(c) requires the government to detain, without bond, anyone who is removable on the criminal and security grounds the section lists, for the entire length of their removal proceedings. That can mean many months in custody with no hearing on whether the person is dangerous or likely to flee. This post explains what triggers mandatory detention under INA 236(c), what the 2025 expansion added, and the two ways to challenge it.
 
 ## What INA 236(c) requires
 
@@ -41,6 +42,8 @@ Each of these grounds has its own body of case law about which state offenses qu
 ## The Laken Riley Act expansion
 
 Signed in January 2025, the Laken Riley Act added a new category to INA 236(c). It applies to people who are inadmissible for being present without admission, for misrepresentation or for lacking valid entry documents, and who have been charged with, arrested for, convicted of, or admit committing burglary, theft, larceny, shoplifting, assault of a law enforcement officer, or any crime that results in death or serious bodily injury. The provision is notable because an arrest or charge alone is enough; no conviction is required. For a person who entered without inspection, a single shoplifting arrest that was later dismissed can now mean detention without bond for the duration of the case. The categorical approach that governs the older grounds does not map neatly onto this new category, and litigation over its scope is ongoing as of this writing.
+
+People who entered without inspection can also be refused bond without any criminal record, because the government holds all of them under a different section, INA 235(b). The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) accept that. The appeals courts for all other states, including New York, Virginia and Maryland, require a bond hearing for people arrested while living here. [The Supreme Court hears the question on February 22, 2027](https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html). The state of detention decides, so call a lawyer at once, before a transfer.
 
 ## The Joseph hearing: arguing the section does not apply
 

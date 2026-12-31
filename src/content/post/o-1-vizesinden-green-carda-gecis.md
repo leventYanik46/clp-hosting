@@ -12,6 +12,7 @@ tags:
   - EB-1
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-09-18T16:10:18.907-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "O-1 Vizesinden Green Card'a Geçiş: Yollar ve Zamanlama"
   description: >-
@@ -31,7 +32,7 @@ Geçici vizelerin çoğu göçmen olmayan niyet (nonimmigrant intent) şartı ar
 
 ### EB-1A: doğal devam yolu
 
-O-1A kriterleri ile EB-1A kriterleri büyük ölçüde örtüşür: ödüller, üyelikler, basın, jüri üyeliği, özgün katkılar, akademik makaleler, kritik roller ve yüksek ücret her iki listede de yer alır. Fark ölçüttedir. O-1A seçkinlik (distinction) ararken EB-1A, sürekli tanınırlık ve alanın en tepesindeki küçük yüzdelik dilimde yer alan bir konum arar. Birçok O-1 sahibi, O-1'in onaylandığı gün EB-1A çıtasını karşılayamaz; ancak çalışmalarına atıf yapıldıktan, basında yer aldıktan ve benimsendikten iki üç yıl sonra karşılayabilir. Kriterler için [EB-1A olağanüstü yetenek green card](/tr/practice-area/key-services/eb-1a-green-card) sayfamıza bakabilirsiniz.
+O-1A kriterleri ile EB-1A kriterleri büyük ölçüde örtüşür: ödüller, üyelikler, basın, jüri üyeliği, özgün katkılar, akademik makaleler, kritik roller ve yüksek ücret her iki listede de yer alır. Ölçütlerin ifadesi de birbirine yakındır: hem O-1A hem EB-1A, alanın en tepesindeki küçük yüzdelik dilimde yer almayı arar; seçkinlik (distinction) ise O-1B sanatçılarının ölçütüdür ve bu sanatçılar EB-1A'da daha yüksek bir çıtayla karşılaşır. Yine de O-1A onayı EB-1A'nın sonucunu belirlemez: USCIS o dilekçeyi ayrıca inceler ve dosyanın bütününün sürekli tanınırlığı gösterip göstermediğine bakar. Birçok O-1 sahibi, O-1'in onaylandığı gün EB-1A çıtasını karşılayamaz; ancak çalışmalarına atıf yapıldıktan, basında yer aldıktan ve benimsendikten iki üç yıl sonra karşılayabilir. Kriterler için [EB-1A olağanüstü yetenek green card](/tr/practice-area/key-services/eb-1a-green-card) sayfamıza bakabilirsiniz.
 
 ### EB-2 Ulusal Çıkar Muafiyeti
 
@@ -43,9 +44,11 @@ O-1 işvereniniz size sponsor olmak isterse, kalıcı bir pozisyondaki araştır
 
 ## I-140 ve I-485'in zamanlaması
 
-I-140'ı dosyaladığınız tarih öncelik tarihiniz (priority date) olur. Vize Bülteni (Visa Bulletin), kategoriniz ve doğum ülkeniz için vize numarası bulunup bulunmadığını gösterir. Numara mevcutsa ve Amerika Birleşik Devletleri'nde yasal O-1 statüsünde bulunuyorsanız, statü düzeltmesi (adjustment of status) için Form I-485'i I-140 ile birlikte veya onaydan sonra dosyalayabilirsiniz; buna çalışma izni belgesi (EAD) için Form I-765 ve advance parole (seyahat izni) için Form I-131 eşlik eder.
+I-140'ı dosyaladığınız tarih öncelik tarihiniz (priority date) olur; dosya PERM iş gücü sertifikası gerektiriyorsa bunun yerine PERM'in dosyalandığı tarih esas alınır. Vize Bülteni (Visa Bulletin), kategoriniz ve doğum ülkeniz için vize numarası bulunup bulunmadığını gösterir. Numara mevcutsa ve Amerika Birleşik Devletleri'nde yasal O-1 statüsünde bulunuyorsanız, statü düzeltmesi (adjustment of status) için Form I-485'i I-140 ile birlikte veya onaydan sonra dosyalayabilirsiniz; buna tıbbi muayene formu olan Form I-693, çalışma izni belgesi (EAD) için Form I-765 ve advance parole (seyahat izni) için Form I-131 eşlik eder.
 
-İki uyarı var. Birincisi, I-485 dosyalandıktan sonra birçok O-1 sahibi EAD yerine O-1 kapsamında çalışmayı sürdürmeyi tercih eder; çünkü I-485 reddedilse bile O-1 geçerliliğini korur. İkincisi seyahattir: geçerli bir O-1 vize damgası olmadan advance parole ile Amerika Birleşik Devletleri'nden çıkarsanız, O-1 statüsünde değil parole kapsamında geri dönersiniz. Uluslararası seyahatlerinizi pasaportunuzdaki geçerli bir O-1 vizesine göre veya statü düzeltmesine dayalı parole'a geçme yönünde bilinçli bir karara göre planlayın.
+İki uyarı var. Birincisi, I-485 dosyalandıktan sonra birçok O-1 sahibi EAD yerine O-1 kapsamında çalışmayı sürdürmeyi tercih eder; çünkü I-485 reddedilse bile O-1 geçerliliğini korur. İkincisi seyahattir. I-485 beklerken belirli koşullarla advance parole olmadan ülkeden çıkabilen statüler (H-1B, L, K-3, V) arasında O-1 yoktur; bu nedenle advance parole olmadan yapılan bir seyahat, pasaportunuzda geçerli bir O-1 vizesi olsa bile genellikle başvurudan vazgeçmek anlamına gelir. Yalnızca onaylanmış advance parole ile seyahat edin ve O-1 statüsünde değil, parole kapsamında geri döneceğinizi hesaba katın. Geçmişte 180 günden uzun süre yasal statünüz olmadan kaldıysanız ayrılmadan önce bir avukatla görüşün: advance parole [sizi üç ve on yıllık giriş yasaklarından korumaz](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
+
+I-485'in onayı da takdire bağlıdır. [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) statü düzeltmesini olağanüstü bir imkân olarak niteler ve geçici statüdeki kişilerin çoğundan göçmen vizesini yurt dışında almasını bekler; çifte niyetli (dual intent) kategorileri ise istisna sayar. Genelge, O-1'in bu istisnaya girip girmediğini söylemez; bu nedenle başvurmadan önce konsolosluk işlemlerini de değerlendirin. Genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor.
 
 Doğum ülkeniz kategorinizde birikme yaşıyorsa I-485 bekler ve bu süre zarfında O-1'i uzatmaya devam edersiniz. O-1 uzatmalarının sayısına ilişkin yasal bir sınır yoktur; bu da O-1'i, altı yıllık üst sınırı olan H-1B'ye kıyasla daha rahat bir bekleme odası yapan nedenlerden biridir.
 

@@ -50,18 +50,18 @@ post:
     <p>Each parent is a separate beneficiary with a separate Form I-130. Immediate relative petitions carry no derivatives, so one parent cannot be added to the other's case and your parents' other children cannot be included. Your siblings and your own children have their own categories; see <a href="/practice-area/key-services/child-green-card">green cards for children</a> and <a href="/practice-area/key-services/sibling-green-card">sibling green cards</a>.</p>
 
     <h2>Parents outside the United States: consular processing</h2>
-    <p>After USCIS approves the I-130, the National Visa Center collects the fees, the DS-260, your parent's civil documents and police certificates and your Form I-864, then schedules the interview at the U.S. embassy or consulate in your parent's country. Your parent completes a medical examination with a panel physician shortly before the interview and, if the visa is issued, pays the USCIS immigrant fee and enters the United States as a permanent resident. Our <a href="/locations/istanbul">Istanbul office</a> prepares parents applying from Türkiye.</p>
+    <p>After USCIS approves the I-130, the National Visa Center collects the fees, the DS-260, your parent's civil documents and police certificates and your Form I-864, then schedules the interview at the U.S. embassy or consulate in your parent's country. Your parent completes a medical examination with a panel physician shortly before the interview and, if the visa is issued, pays the USCIS immigrant fee and enters the United States as a permanent resident. <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamation 10998</a> suspends most immigrant visas for nationals of the countries it lists, with no general exception for parents of U.S. citizens, and many immigrant visa interviews have been delayed since August 2026. Our <a href="/locations/istanbul">Istanbul office</a> prepares parents applying from Türkiye.</p>
 
     <h2>Parents already in the United States: adjustment of status</h2>
     <h3>After a lawful entry</h3>
-    <p>A parent who was inspected and admitted can usually file Form I-485 together with the I-130 and remain in the United States while the case is pending. Because parents of adult citizens are immediate relatives, an expired status, a long overstay or unauthorized work does not bar adjustment. We file Form I-765 for a work permit and Form I-131 for advance parole at the same time; a parent who travels without advance parole abandons the I-485.</p>
+    <p>A parent who was inspected and admitted can usually file Form I-485 together with the I-130 and remain in the United States while the case is pending. Because parents of adult citizens are immediate relatives, an expired status, a long overstay or unauthorized work does not bar adjustment, though each can count against approval, which is <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">discretionary</a>. We file Form I-765 for a work permit and Form I-131 for advance parole at the same time; a parent who leaves without approved advance parole usually abandons the I-485. A parent with more than 180 days of unlawful presence should not leave, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">even with advance parole</a>, before speaking with a lawyer: since August 14, 2026, the departure triggers a three-year or ten-year bar, and many parents have no waiver available, as explained below.</p>
     <h3>Entry without inspection</h3>
     <p>A parent who crossed the border without inspection generally cannot adjust status unless a petition or labor certification filed on or before April 30, 2001 protects them under section 245(i). Otherwise the case finishes at a consulate abroad, and leaving after more than 180 days of unlawful presence triggers a bar to returning. The Form I-601A provisional waiver can forgive that unlawful presence before departure, but it requires extreme hardship to a U.S. citizen or permanent resident spouse or parent of the applicant. A U.S. citizen son or daughter does not count, so many parents have no waiver available.</p>
     <h3>The visitor visa caution</h3>
     <p>A parent who enters on a visitor visa with a preformed plan to stay and adjust risks a finding of misrepresentation, which is difficult to waive, and may be refused entry while a petition is pending. Adjustment fits when the decision to stay developed after a lawful arrival. If your parent is abroad and intends to immigrate, consular processing is usually the safer path.</p>
 
     <h2>The affidavit of support and public charge</h2>
-    <p>You sign Form I-864 and must show household income at or above 125 percent of the Federal Poverty Guidelines for a household that counts you, your dependents, anyone else you have sponsored and every parent you are sponsoring now. Where income falls short, certain assets, a household member's income on Form I-864A or a joint sponsor on a separate I-864 can close the gap; the affidavit is an enforceable contract. The officer also weighs the public charge ground, considering your parent's age, health, family status, resources, education and skills.</p>
+    <p>You sign Form I-864 and must show household income at or above 125 percent of the Federal Poverty Guidelines for a household that counts you, your dependents, anyone else you have sponsored and every parent you are sponsoring now. Where income falls short, certain assets, a household member's income on Form I-864A or a joint sponsor on a separate I-864 can close the gap; the affidavit is an enforceable contract. The officer also weighs the public charge ground, considering your parent's age, health, family status, resources, education and skills, so meeting the income test does not settle the matter by itself; a <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">new rule</a> applies to Form I-485 filed since September 18, 2026.</p>
 
     <h2>Medical examination and the interview</h2>
     <p>A parent adjusting in the United States completes Form I-693 with a USCIS-designated civil surgeon, including the required vaccinations, and we file it with the I-485. USCIS may interview you and your parent or decide the case on the record; consular cases always include an interview.</p>
@@ -121,12 +121,15 @@ faq:
   - question: Can I sponsor my parents if they overstayed a visitor visa?
     answer: >-
       Usually, yes. Parents of adult U.S. citizens are immediate relatives, and
-      an overstay after a lawful admission does not bar adjustment of status. We
-      file the I-130 and I-485 together and your parent remains in the United
-      States while the case is pending, with a work permit available. The
-      analysis changes if the parent entered without inspection, has a prior
-      removal order or misrepresented something at entry, so we review the full
-      history first.
+      an overstay after a lawful admission does not bar adjustment of status,
+      although approval is discretionary. We file the I-130 and I-485 together
+      and your parent remains in the United States while the case is pending,
+      with a work permit available. A parent with more than 180 days of unlawful
+      presence should not travel without legal advice, even with advance parole,
+      because leaving triggers a three-year or ten-year bar. The analysis
+      changes if the parent entered without inspection, has a prior removal
+      order or misrepresented something at entry, so we review the full history
+      first.
   - question: My parent entered the United States without inspection. Can they still get a green card?
     answer: >-
       Generally not through adjustment of status, unless an old petition or labor

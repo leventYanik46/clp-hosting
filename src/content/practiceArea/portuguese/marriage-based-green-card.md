@@ -56,18 +56,18 @@ post:
     <p>O cônjuge de um portador de green card se enquadra na categoria de preferência F2A. A data de protocolo do I-130 passa a ser a data de prioridade (priority date), e o cônjuge só pode protocolar o I-485 ou concluir o processo consular quando essa data estiver corrente no Visa Bulletin. O cônjuge que faz o ajuste dentro dos Estados Unidos, em regra, também precisa ter mantido status legal.</p>
 
     <h2>Ajuste de status ou processo consular</h2>
-    <p><strong>Ajuste de status.</strong> O cônjuge de um cidadão americano que foi inspecionado e admitido pode protocolar o Formulário I-485 dentro dos Estados Unidos mesmo depois de vencido o prazo de permanência autorizado. Permanência além do prazo (overstay) ou trabalho não autorizado não impedem o ajuste para um parente imediato. Protocolamos o I-485 junto com o I-130, acompanhado do Formulário I-765 para autorização de trabalho e do Formulário I-131 para a permissão de viagem (advance parole).</p>
-    <p><strong>Processo consular.</strong> Se o cônjuge está no exterior ou não pode fazer o ajuste, o Serviço de Cidadania e Imigração dos EUA (USCIS) aprova o I-130 e o envia ao Centro Nacional de Vistos (NVC), que recebe o DS-260, os documentos civis e a declaração de apoio financeiro e agenda a entrevista na embaixada ou no consulado americano. O cônjuge entra com um visto de imigrante CR-1 ou IR-1.</p>
+    <p><strong>Ajuste de status.</strong> O cônjuge de um cidadão americano que foi inspecionado e admitido pode protocolar o Formulário I-485 dentro dos Estados Unidos mesmo depois de vencido o prazo de permanência autorizado. Permanência além do prazo (overstay) ou trabalho não autorizado não impedem o ajuste para um parente imediato, mas ambos podem pesar contra a aprovação, que é discricionária: um <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">memorando de maio de 2026 do Serviço de Cidadania e Imigração dos EUA (USCIS)</a> trata o ajuste como um benefício extraordinário (em dezembro de 2026, uma ação judicial contra o memorando ainda está pendente). Protocolamos o I-485 junto com o I-130, acompanhado do Formulário I-765 para autorização de trabalho e do Formulário I-131 para a permissão de viagem (advance parole).</p>
+    <p><strong>Processo consular.</strong> Se o cônjuge está no exterior ou não pode fazer o ajuste, o USCIS aprova o I-130 e o envia ao Centro Nacional de Vistos (NVC), que recebe o DS-260, os documentos civis e a declaração de apoio financeiro e agenda a entrevista na embaixada ou no consulado americano. O cônjuge entra com um visto de imigrante CR-1 ou IR-1. A <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamação 10998</a> suspende a maioria dos vistos de imigrante para nacionais dos países que lista, sem exceção geral para cônjuges de cidadãos americanos, e muitas entrevistas de visto de imigrante estão atrasadas desde agosto de 2026.</p>
     <p><strong>Entrada sem inspeção.</strong> O cônjuge que cruzou a fronteira sem inspeção, em regra, não pode ajustar o status, mesmo casado com um cidadão, a menos que uma petição mais antiga o proteja pela seção 245(i). Nesse caso, obtemos a aprovação do I-130, protocolamos o perdão provisório por permanência ilegal no Formulário I-601A enquanto o cônjuge ainda está nos Estados Unidos e concluímos o caso em um consulado depois da aprovação do perdão.</p>
 
     <h2>A declaração de apoio financeiro no Formulário I-864</h2>
-    <p>O cônjuge peticionário deve assinar o Formulário I-864 e demonstrar renda familiar acima do limite das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para uma família que inclua o futuro imigrante. Se a renda for insuficiente, bens, a renda de um membro da família no Formulário I-864A ou um copatrocinador (joint sponsor) com um I-864 próprio podem cobrir a diferença. A declaração é um contrato exigível, por isso explicamos as obrigações antes de qualquer assinatura.</p>
+    <p>O cônjuge peticionário deve assinar o Formulário I-864 e demonstrar renda familiar acima do limite das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para uma família que inclua o futuro imigrante. Se a renda for insuficiente, bens, a renda de um membro da família no Formulário I-864A ou um copatrocinador (joint sponsor) com um I-864 próprio podem cobrir a diferença. A declaração é um contrato exigível, por isso explicamos as obrigações antes de qualquer assinatura. Cumprir o critério de renda não resolve, por si só, a questão do encargo público (public charge); uma <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">nova regra</a> se aplica aos Formulários I-485 protocolados desde 18 de setembro de 2026.</p>
 
     <h2>Processo e prazos</h2>
     <ol>
       <li><strong>Análise de elegibilidade.</strong> Confirmamos o status do peticionário, o casamento, o histórico de entrada do cônjuge e qualquer questão de inadmissibilidade.</li>
-      <li><strong>Protocolo.</strong> Cônjuges de cidadãos que estão nos Estados Unidos protocolam juntos o I-130, o I-130A, o I-485, o I-765 e o I-131. Cônjuges F2A protocolam primeiro o I-130 e aguardam a data de prioridade ficar corrente. Casos consulares começam apenas com o I-130.</li>
-      <li><strong>Biometria e exame médico.</strong> O USCIS agenda a coleta de digitais e um médico credenciado (civil surgeon) preenche o Formulário I-693.</li>
+      <li><strong>Protocolo.</strong> Cônjuges de cidadãos que estão nos Estados Unidos protocolam juntos o I-130, o I-130A, o I-485, o I-765 e o I-131. O exame médico no Formulário I-693, preenchido por um médico credenciado (civil surgeon), deve ir junto com o I-485; sem ele, o USCIS pode rejeitar o pedido. Cônjuges F2A protocolam primeiro o I-130 e aguardam a data de prioridade ficar corrente. Casos consulares começam apenas com o I-130.</li>
+      <li><strong>Biometria.</strong> O USCIS agenda a coleta de digitais depois do protocolo.</li>
       <li><strong>Entrevista e decisão.</strong> Preparamos os dois cônjuges e acompanhamos você nas entrevistas do USCIS.</li>
       <li><strong>Depois da aprovação.</strong> Controlamos a janela do I-751 para residentes condicionais.</li>
     </ol>
@@ -92,8 +92,8 @@ post:
     <h2>Problemas comuns que ajudamos você a evitar</h2>
     <ul>
       <li><strong>Casar logo depois de entrar como visitante.</strong> Quem entra com visto B-2 ou pelo Programa de Isenção de Visto e se casa ou protocola nas primeiras semanas pode ser suspeito de ter declarado falsamente sua intenção na entrada. Nos casos consulares, o Departamento de Estado aplica a regra dos 90 dias.</li>
-      <li><strong>Constatação anterior de fraude.</strong> Pela seção 204(c) da INA, a constatação de que o beneficiário alguma vez contraiu ou tentou contrair casamento para burlar a lei de imigração impede para sempre a aprovação de qualquer petição familiar posterior para essa pessoa.</li>
-      <li><strong>Viajar sem advance parole</strong> com o I-485 pendente, o que equivale a abandonar o pedido.</li>
+      <li><strong>Constatação anterior de fraude.</strong> Pela seção 204(c) da INA, a constatação de que o beneficiário alguma vez contraiu ou tentou contrair casamento para burlar a lei de imigração impede para sempre a aprovação de qualquer petição de imigrante posterior para essa pessoa, inclusive as baseadas em emprego.</li>
+      <li><strong>Viajar com o I-485 pendente.</strong> Sair sem advance parole aprovado em geral equivale a abandonar o pedido; há exceções para titulares de H-1B, L, K-3 e V e suas famílias. Além disso, desde 14 de agosto de 2026, sair depois de mais de 180 dias de permanência ilegal gera um impedimento de retorno de três ou de dez anos <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">mesmo com o advance parole</a>.</li>
       <li><strong>Casamento durante o processo de remoção.</strong> O casal que se casa depois de uma Notificação de Comparecimento (Notice to Appear) precisa provar perante o juiz de imigração, com provas claras e convincentes, que o casamento é genuíno. Nossa equipe de <a href="/pt/practice-area/key-services/removal-defense">defesa em processos de remoção</a> cuida desses casos.</li>
       <li><strong>Escolher o caminho errado a partir do exterior.</strong> Se vocês ainda não se casaram, compare o <a href="/pt/practice-area/key-services/k-1-fiance-visa">visto K-1 de noivo(a)</a> com a opção de casar no exterior e pedir um visto de imigrante CR-1 ou IR-1.</li>
     </ul>
@@ -111,13 +111,14 @@ post:
 faq:
   - question: Meu cônjuge pode obter o green card depois de ficar além do prazo do visto?
     answer: >-
-      Sim, se seu cônjuge for casado com um cidadão americano e tiver sido
-      inspecionado e admitido na chegada, por exemplo com visto de turista ou de
-      estudante. Permanência além do prazo ou trabalho não autorizado não
-      impedem o ajuste de status para um parente imediato. O cônjuge de um
-      residente permanente recebe tratamento diferente e, em regra, precisa ter
-      mantido status legal para fazer o ajuste dentro dos Estados Unidos.
-      Analisamos todo o registro de entrada antes do protocolo.
+      Sim, é possível se seu cônjuge for casado com um cidadão americano e tiver
+      sido inspecionado e admitido na chegada, por exemplo com visto de turista
+      ou de estudante. Permanência além do prazo ou trabalho não autorizado não
+      impedem o ajuste de status para um parente imediato, embora a aprovação
+      seja discricionária e ambos possam pesar contra. O cônjuge de um residente
+      permanente recebe tratamento diferente e, em regra, precisa ter mantido
+      status legal para fazer o ajuste dentro dos Estados Unidos. Analisamos
+      todo o registro de entrada antes do protocolo.
   - question: Qual é a diferença entre o visto CR-1 e o IR-1?
     answer: >-
       Os dois são vistos de imigrante para cônjuge emitidos por um consulado
@@ -137,12 +138,16 @@ faq:
       neles.
   - question: Meu cônjuge pode trabalhar e viajar com o I-485 pendente?
     answer: >-
-      Sim. Protocolamos o Formulário I-765 para a autorização de trabalho e o
-      Formulário I-131 para a permissão de viagem (advance parole) junto com o
-      I-485. Seu cônjuge pode trabalhar quando a autorização for emitida e
-      viajar ao exterior quando o advance parole for aprovado. Sair dos Estados
-      Unidos sem advance parole com o I-485 pendente equivale a abandonar o
-      pedido, então nenhuma viagem deve ser marcada antes de o documento chegar.
+      Seu cônjuge pode trabalhar quando a autorização de trabalho for emitida;
+      já viajar depende do histórico migratório do cônjuge. Protocolamos o
+      Formulário I-765 para a autorização de trabalho e o Formulário I-131 para
+      a permissão de viagem (advance parole) junto com o I-485. Sair sem o
+      advance parole aprovado em geral equivale a abandonar o pedido, então
+      nenhuma viagem deve ser marcada antes de o documento chegar; há exceções
+      para titulares de H-1B, L, K-3 e V. Se o seu cônjuge tem mais de 180 dias
+      de permanência ilegal, sair gera um impedimento de três ou de dez anos
+      mesmo com o advance parole, por isso fale com um advogado antes de
+      qualquer viagem.
   - question: O que acontece se nos divorciarmos antes de protocolar o Formulário I-751?
     answer: >-
       O residente condicional cujo casamento terminou ainda pode protocolar o

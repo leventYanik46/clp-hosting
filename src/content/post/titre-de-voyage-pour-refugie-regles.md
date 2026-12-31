@@ -11,6 +11,7 @@ tags:
   - Asylum
 image: ~/assets/images/practice-areas/flag-on-pole.jpg
 publishDate: 2026-09-25T14:10:26.221-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Titre de voyage pour réfugié : les règles à connaître"
   description: >-
@@ -40,7 +41,7 @@ Y retourner est le voyage le plus préjudiciable qu'un bénéficiaire de l'asile
 
 ## Voyager avec une demande de green card fondée sur l'asile en cours
 
-Les bénéficiaires de l'asile et les réfugiés ayant un formulaire I-485 en cours occupent une position privilégiée : la réglementation les dispense de la règle selon laquelle un départ vaut abandon d'une demande d'ajustement de statut (adjustment of status), à condition qu'ils disposent d'un titre de voyage pour réfugié valide pour revenir. Vous n'avez pas besoin d'un advance parole en plus de ce document, même si certains demandeurs obtiennent les deux. Le risque pratique est celui déjà décrit : le voyage ne doit concerner ni le pays d'origine ni son passeport, et il doit être assez court pour que la convocation à la biométrie ou à l'entretien n'arrive pas pendant votre absence. Pour un panorama, formulaire par formulaire, des demandes en cours qui permettent de voyager, consultez notre article sur [les voyages pendant l'examen d'une demande d'immigration](/fr/voyager-avec-une-demande-d-immigration-en-cours).
+Les bénéficiaires de l'asile et les réfugiés ayant un formulaire I-485 en cours occupent une position privilégiée : la réglementation les dispense de la règle selon laquelle un départ vaut abandon d'une demande d'ajustement de statut (adjustment of status), à condition qu'ils disposent d'un titre de voyage pour réfugié valide pour revenir. Vous n'avez pas besoin d'un advance parole en plus de ce document, même si certains demandeurs obtiennent les deux. Aucun des deux ne lève les interdictions liées à la présence irrégulière (unlawful presence) : si vous avez passé plus de 180 jours aux États-Unis sans statut régulier avant de demander l'asile, un départ [peut déclencher l'interdiction de trois ou dix ans même avec ce titre](https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5). Le bénéficiaire de l'asile peut demander à l'USCIS une dérogation à cette interdiction avec le formulaire I-602, mais consultez un avocat avant le voyage. L'autre risque est celui déjà décrit : le voyage ne doit concerner ni le pays d'origine ni son passeport, et il doit être assez court pour que la convocation à la biométrie ou à l'entretien n'arrive pas pendant votre absence. Pour un panorama, formulaire par formulaire, des demandes en cours qui permettent de voyager, consultez notre article sur [les voyages pendant l'examen d'une demande d'immigration](/fr/voyager-avec-une-demande-d-immigration-en-cours).
 
 ## Liste de contrôle pratique
 

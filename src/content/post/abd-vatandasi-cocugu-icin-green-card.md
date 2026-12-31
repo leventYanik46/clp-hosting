@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/parents-with-toddler.jpg
 publishDate: 2026-10-08T14:35:15.888-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "ABD Vatandaşının Çocuğu İçin Green Card: IR-2 Adımları"
   description: >-
@@ -44,7 +45,7 @@ Başvuru tarihi, çoğu ebeveynin sandığından daha önemlidir. Çocuk Statüs
 
 Çocuğunuzun nerede olduğu ve oraya nasıl gittiği, dosyanın ikinci yarısını belirler.
 
-Çocuğunuz Amerika Birleşik Devletleri'ne yasal bir kabulle (ziyaretçi vizesi, öğrenci vizesi, hatta süresi sonradan dolmuş bir vize ile) girmişse, I-485'i genellikle I-130 ile birlikte sunabilirsiniz. Statü düzeltmesi bakımından yakın akrabaların vize süresini aşması ve izinsiz çalışması affedilir; bu nedenle süresi dolmuş statü green card'a engel olmaz. Eş zamanlı başvuru, Form I-693 ile yapılan sağlık muayenesini, biyometrik işlemleri ve mali destek taahhüdünü (affidavit of support) içerir. [I-485 formunun nasıl doldurulacağını](/tr/i-485-formu-nedir-nasil-doldurulur) anlatan yazımız bu dosyayı ele alır.
+Çocuğunuz Amerika Birleşik Devletleri'ne yasal bir kabulle (ziyaretçi vizesi, öğrenci vizesi, hatta süresi sonradan dolmuş bir vize ile) girmişse, I-485'i genellikle I-130 ile birlikte sunabilirsiniz. Vize süresinin aşılmasına ve izinsiz çalışmaya bağlı statü düzeltmesi engelleri yakın akrabalara uygulanmaz; bu nedenle süresi dolmuş statü başvuruya engel olmaz. Onay yine de [takdire bağlıdır](https://www.uscis.gov/policy-manual/volume-7-part-a-chapter-10) ve USCIS bunların ikisini de başvuru sahibinin aleyhine değerlendirebilir. Eş zamanlı başvuru, Form I-693 ile yapılan sağlık muayenesini, biyometrik işlemleri ve mali destek taahhüdünü (affidavit of support) içerir. [I-485 formunun nasıl doldurulacağını](/tr/i-485-formu-nedir-nasil-doldurulur) anlatan yazımız bu dosyayı ele alır.
 
 Çocuğunuz denetimden geçmeden (without inspection) giriş yaptıysa statü düzeltmesi genellikle mümkün değildir ve dosya bir ABD konsolosluğunda sonuçlanır. 18 yaşında veya daha büyük olup 180 günden fazla yasa dışı bulunma (unlawful presence) süresi olan bir çocuğun ayrılmadan önce Form I-601A ile geçici muafiyet (provisional waiver) alması gerekebilir, çünkü ülkeden çıkış bir yeniden giriş yasağını tetikler.
 
@@ -52,7 +53,7 @@ Başvuru tarihi, çoğu ebeveynin sandığından daha önemlidir. Çocuk Statüs
 
 ## Mali destek taahhüdü ve vatandaşlığa giden kısa yol
 
-Ebeveynlerin çoğu, hane büyüklüklerine göre Federal Yoksulluk Sınırı Yönergeleri'nin (Federal Poverty Guidelines) yüzde 125'i veya üzerinde hane geliri olduğunu gösteren Form I-864'ü imzalar; gerekirse bir ortak sponsor (joint sponsor) da eklenir. Küçük çocuklar için sıkça uygulanan bir istisna vardır. INA'nın 320. maddesi uyarınca daimi oturum sahibi olarak kabul edilen ve ABD vatandaşı bir ebeveynin yasal ve fiili velayetinde yaşayan 18 yaşından küçük bir çocuk otomatik olarak vatandaş olur. Bu çocuk daimi oturum sahibi olarak kalmayacağı için ebeveyn tam taahhütname yerine bir muafiyet talebi olan Form I-864W'yi sunar.
+Ebeveynlerin çoğu, hane büyüklüklerine göre Federal Yoksulluk Sınırı Yönergeleri'nin (Federal Poverty Guidelines) yüzde 125'i veya üzerinde hane geliri olduğunu gösteren Form I-864'ü imzalar; gerekirse bir ortak sponsor (joint sponsor) da eklenir. Küçük çocuklar için sıkça uygulanan bir istisna vardır. INA'nın 320. maddesi uyarınca daimi oturum sahibi olarak kabul edilen ve ABD vatandaşı bir ebeveynin yasal ve fiili velayetinde yaşayan 18 yaşından küçük bir çocuk otomatik olarak vatandaş olur. Bu çocuk daimi oturum sahibi olarak kalmayacağı için aile tam taahhütname sunmak yerine muafiyet talep eder. Çocuk başvurusunu Amerika Birleşik Devletleri içinde yapıyorsa bu talep artık Form I-864W ile değil, Form I-485'in 3. bölümünde yapılır ([I-485 talimatları](https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf)).
 
 Başlamadan önce iki yolu daha kontrol edin. ABD vatandaşı bir ebeveynden yurt dışında doğan bir çocuk, ebeveynin daha önce Amerika Birleşik Devletleri'nde fiziksel olarak bulunduğu süreye bağlı olarak doğuştan zaten vatandaş olabilir. Yurt dışında yaşayan 18 yaşından küçük bir çocuk, vatandaş bir ebeveyn veya büyükanne ya da büyükbaba aracılığıyla Form N-600K ile vatandaşlığa geçmeye hak kazanabilir. [Vatandaşlık ve vatandaşlığa geçiş](/tr/practice-area/key-services/citizenship-and-naturalization) sayfamız bu seçenekleri ele alır; bunlardan biri uygulanıyorsa green card'a gerek kalmaz.
 
@@ -60,7 +61,7 @@ Başlamadan önce iki yolu daha kontrol edin. ABD vatandaşı bir ebeveynden yur
 
 İşlem süreleri USCIS'in iş yüküne ve ilgili ofise göre değişir; bu nedenle güncel USCIS işlem sürelerini kontrol edin. Sizin kontrol edebileceğiniz gecikmeler şunlardır:
 
-- Evlilik dışı doğan bir çocuk için nesep düzeltme veya ilişki delili olmadan dilekçe veren bir baba. USCIS bir ek delil talebi (Request for Evidence, RFE), bazen de DNA testi talebi gönderir.
+- Evlilik dışı doğan bir çocuk için nesep düzeltme veya ilişki delili olmadan dilekçe veren bir baba. USCIS, bazen DNA testi de isteyen bir ek delil talebi (Request for Evidence, RFE) gönderebilir veya talep göndermeden dilekçeyi reddedebilir.
 - Evliliğin çocuk 18 yaşına girdikten sonra gerçekleştiği bir üvey çocuk dilekçesi. Bu durumda göçmenlik hukuku açısından üvey ilişki yoktur.
 - Gelir eşiğini karşılamayan ve hazırda bir ortak sponsoru bulunmayan bir I-864.
 - Mülakatta eksik kalan bir sağlık muayenesi veya süresi geçmiş bir aşı kaydı.

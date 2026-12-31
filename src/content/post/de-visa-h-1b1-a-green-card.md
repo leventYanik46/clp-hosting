@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/employer-handshake.jpg
 publishDate: 2026-09-14T08:13:45.800-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "De H-1B1 a green card: vías, plazos e intención"
   description: >-
@@ -33,7 +34,7 @@ En la práctica, esto significa que una presentación PERM, una petición I-140 
 
 El camino más común es una green card patrocinada por el empleador en la categoría EB-2 o EB-3. El empleador obtiene una determinación de salario prevaleciente (prevailing wage determination), realiza un proceso de reclutamiento para poner a prueba el mercado laboral estadounidense, presenta la certificación laboral en el Formulario ETA-9089 y luego presenta una petición I-140 ante USCIS.
 
-En el Boletín de Visas (Visa Bulletin), Chile y Singapur se imputan a la categoría general del resto del mundo, así que su espera depende de la demanda de todos los países salvo los de mayor sobredemanda, y no de los largos atrasos que afectan a India y China. Su fecha de prioridad es la fecha en que se presentó la PERM, y puede solicitar el ajuste de estatus una vez que esa fecha esté vigente.
+En el Boletín de Visas (Visa Bulletin), la fila depende de su país de nacimiento, no de su pasaporte. Si nació en Chile o Singapur, le corresponde la categoría general del resto del mundo, así que su espera depende de la demanda de todos los países salvo los de mayor sobredemanda, y no de los largos atrasos que afectan a India y China. Su fecha de prioridad es la fecha en que se presentó la PERM, y puede solicitar el ajuste de estatus una vez que esa fecha esté vigente.
 
 ## Vía 2: Autopeticiones sin empleador
 
@@ -47,13 +48,13 @@ El matrimonio con un ciudadano estadounidense, o una petición de un padre o de 
 
 Para muchos clientes, la respuesta más limpia es pasar al estatus H-1B antes de que el proceso de inmigrante avance demasiado. El estatus H-1B es de doble intención (dual intent), las renovaciones H-1B no se niegan por intención inmigrante, los trabajadores H-1B pueden extender su estadía más allá de seis años con base en una PERM o un I-140 pendiente o aprobado, y el cónyuge H-4 de un trabajador H-1B puede solicitar autorización de trabajo una vez aprobado el I-140. Nada de eso está disponible para las familias H-1B1.
 
-La dificultad es el límite anual de la H-1B. Salvo que el empleador esté exento del límite (cap-exempt), debe registrarlo en el sorteo de marzo, y un trabajador seleccionado no puede empezar un empleo H-1B antes del 1 de octubre. Mientras tanto, mantenga renovada la H-1B1 para no perder nunca el estatus. Nuestra página sobre la [visa H-1B para ocupaciones especializadas](/es/practice-area/key-services/h-1b-visa) explica cómo se presenta el cambio.
+La dificultad es el límite anual de la H-1B. Salvo que el empleador esté exento del límite (cap-exempt), debe registrarlo en el sorteo de marzo, ahora ponderado por nivel salarial, y un trabajador seleccionado no puede empezar un empleo H-1B antes del 1 de octubre. Mientras tanto, mantenga renovada la H-1B1 para no perder nunca el estatus. Nuestra página sobre la [visa H-1B para ocupaciones especializadas](/es/practice-area/key-services/h-1b-visa) explica cómo se presenta el cambio.
 
 ## Mantenerse en H-1B1 hasta el ajuste de estatus
 
-También puede permanecer con estatus H-1B1 durante todo el proceso y presentar el Formulario I-485 dentro de Estados Unidos una vez que su fecha de prioridad esté vigente. Mientras el I-485 está pendiente, usted se encuentra en un período de estadía autorizada y puede solicitar un documento de autorización de empleo y un permiso de viaje anticipado (advance parole).
+También puede permanecer con estatus H-1B1 durante todo el proceso y presentar el Formulario I-485 dentro de Estados Unidos una vez que su fecha de prioridad esté vigente. Mientras el I-485 está pendiente, usted se encuentra en un período de estadía autorizada y puede solicitar un documento de autorización de empleo y un permiso de viaje anticipado (advance parole). La aprobación, sin embargo, es discrecional: un [memorando de USCIS de mayo de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) califica el ajuste de beneficio extraordinario y espera que la mayoría de las personas con estatus temporal obtengan la visa de inmigrante en el extranjero, con una excepción para las categorías de doble intención. La H-1B1 no es una de ellas, así que compare antes el procesamiento consular (en diciembre de 2026 sigue pendiente una demanda contra el memorando).
 
-Dos advertencias. Primero, una vez que la intención inmigrante consta en el expediente, recurra a las extensiones H-1B1 dentro del país ante USCIS en lugar de las renovaciones consulares siempre que pueda, porque una extensión dentro del país evita una entrevista bajo la sección 214(b). Segundo, no viaje con su visa H-1B1 mientras un I-485 esté pendiente sin antes pedir asesoría. Las reglas de viaje que protegen a los trabajadores H-1B con solicitudes de ajuste pendientes no se trasladan con facilidad a la H-1B1.
+Dos advertencias. Primero, una vez que la intención inmigrante consta en el expediente, recurra a las extensiones H-1B1 dentro del país ante USCIS en lugar de las renovaciones consulares siempre que pueda, porque una extensión dentro del país evita una entrevista bajo la sección 214(b). Segundo, no viaje con su visa H-1B1 mientras un I-485 esté pendiente sin antes pedir asesoría. Las reglas de viaje que protegen a los trabajadores H-1B con solicitudes de ajuste pendientes no se trasladan con facilidad a la H-1B1. Si alguna vez permaneció más de 180 días sin estatus legal, pida esa asesoría incluso con el permiso de viaje anticipado aprobado, que [no lo protege de las prohibiciones de tres y diez años](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility).
 
 ## Una secuencia que funciona para la mayoría de los clientes
 
