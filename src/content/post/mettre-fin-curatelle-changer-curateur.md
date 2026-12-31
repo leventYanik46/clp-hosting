@@ -1,7 +1,7 @@
 ---
 title: "Comment mettre fin à une curatelle ou changer de curateur"
 excerpt: >-
-  Une curatelle prend fin par le rétablissement de la capacité, le décès ou la clôture du patrimoine, et un curateur peut être révoqué ou remplacé. Chaque voie et le compte final.
+  Une curatelle prend fin quand la personne peut de nouveau gérer son argent, décède ou n'en a plus besoin. Comment saisir le tribunal en Virginie, à DC et à New York, et comment révoquer ou remplacer un curateur.
 category: Trusts & Estates
 lang: fr
 translationGroup: when-conservatorship-ends-or-modified
@@ -12,44 +12,79 @@ tags:
   - Conservatorship
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-09-23T13:42:03.145-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mettre fin à une curatelle : révocation et compte final"
   description: >-
-    Mettre fin à une curatelle : capacité rétablie, décès de la personne protégée, révocation du curateur, modification de l'ordonnance et compte final.
+    Une curatelle est-elle réversible ? Prend-elle fin au décès ? Y mettre fin, changer de curateur et rendre le compte final en Virginie, à DC et à New York.
 seo:
   title: "Mettre fin à une curatelle : révocation et compte final"
   description: >-
-    Mettre fin à une curatelle : capacité rétablie, décès de la personne protégée, révocation du curateur, modification de l'ordonnance et compte final.
+    Une curatelle est-elle réversible ? Prend-elle fin au décès ? Y mettre fin, changer de curateur et rendre le compte final en Virginie, à DC et à New York.
 ---
-Il existe quatre façons de mettre fin à une curatelle (conservatorship) : la personne protégée recouvre sa capacité et le tribunal lui rend ses droits, la personne décède, le patrimoine est épuisé ou devenu assez modeste pour que le tribunal clôture le dossier, ou, pour un mineur, l'enfant atteint la majorité. Par ailleurs, un curateur (conservator) peut être révoqué ou remplacé alors que la curatelle se poursuit, et l'ordonnance elle-même peut être élargie ou restreinte à mesure que l'état de la personne évolue. Chaque voie passe par le tribunal, et chacune se termine de la même façon : par un compte final que le tribunal approuve avant que le curateur ne soit déchargé et la caution libérée. Voici comment mettre fin à une curatelle, comment changer de curateur et ce qu'exige le compte final. Les mêmes règles s'appliquent en Virginie et à Washington, DC, ainsi qu'à son équivalent à New York, le tuteur aux biens (guardian of the property).
+Une curatelle (conservatorship) dure jusqu'à ce qu'un tribunal y mette fin ou que la personne décède. Elle est réversible : si la personne est de nouveau capable de gérer son argent, le tribunal lui rend ses droits. Pendant que l'affaire se poursuit, le curateur (conservator) peut aussi être révoqué, remplacé ou autorisé à démissionner, et l'ordonnance peut être restreinte ou élargie à mesure que l'état de la personne évolue. Le décès met fin au pouvoir du curateur de gérer l'argent, mais pas à son obligation d'en rendre compte. Voici comment fonctionne chaque voie en Virginie, à Washington, DC, et à New York, où la même fonction revient à un tuteur chargé de la gestion des biens (guardian for property management, souvent appelé guardian of the property). Si l'ordonnance a été rendue par un tribunal d'un autre État, ce sont ce tribunal et la loi de cet État qui décident.
 
-## Rétablissement de la capacité : quand la personne peut mettre fin à une curatelle
+| | Virginie | Washington, DC | New York |
+| --- | --- | --- | --- |
+| Qui peut demander la fin | La personne, le curateur, toute autre personne, ou le tribunal d'office | La personne, le curateur ou toute personne intéressée | Le tuteur, la personne ou quiconque aurait pu engager la procédure |
+| Ce qu'il faut démontrer pour rétablir les droits | Qu'il est plus probable qu'improbable que la personne ait retrouvé, pour l'essentiel, la capacité de gérer son patrimoine | Que l'incapacité, ou le besoin de protection, a cessé | Celui qui s'y oppose doit prouver que la tutelle doit continuer |
+| Après le décès de la personne | La curatelle prend fin de plein droit. Le compte final va au commissaire aux comptes (commissioner of accounts) | Un compte final remis au tribunal et une ordonnance qui clôt l'affaire | Déclaration de décès dans les 20 jours, rapport final dans les 150 jours |
 
-La personne placée sous curatelle, ou toute personne agissant en son nom, peut demander au tribunal de lever l'ordonnance au motif que l'incapacité n'existe plus. Cela arrive plus souvent que les familles ne le pensent : rétablissement après un AVC ou un traumatisme crânien, stabilisation d'une affection psychiatrique, ou jeune adulte devenu, en mûrissant, capable de gérer son argent. Le tribunal voudra des preuves médicales récentes, en général une nouvelle évaluation, et tiendra une audience. Il peut rétablir l'ensemble des droits, ou transformer l'ordonnance en ordonnance limitée qui maintient le curateur pour certains biens tout en rendant à la personne la gestion du quotidien.
+## Comment une personne peut-elle sortir d'une curatelle ?
 
-La personne a droit à un avocat dans cette procédure, et le curateur a le devoir de coopérer plutôt que de défendre sa propre position. Un curateur qui s'oppose à une demande de rétablissement bien fondée suscite des questions sur l'intérêt qu'il sert réellement. Notre [pratique en curatelle](/fr/practice-area/key-services/conservatorship) intervient des deux côtés de ces requêtes.
+En le demandant au tribunal qui a rendu l'ordonnance. La personne sous curatelle peut le faire, tout comme un proche ou le curateur. Cela arrive plus souvent que les familles ne le pensent : rétablissement après un AVC ou un traumatisme crânien, stabilisation d'une affection psychiatrique, ou jeune adulte qui a appris à gérer son argent. Ce qui aide le plus, ce sont des preuves médicales récentes, en général une nouvelle évaluation qui dit ce que la personne sait faire aujourd'hui avec son argent, accompagnées d'éléments tels que des factures payées à temps. Il y a normalement une audience, et la personne a droit à un avocat.
 
-## Le décès de la personne protégée
+Chaque juridiction a une particularité à connaître :
 
-Au décès de la personne, le pouvoir du curateur de gérer les biens prend fin, mais pas son obligation de rendre des comptes. Le curateur préserve les biens, dépose un compte final couvrant la période allant jusqu'à la date du décès et remet ce qui reste au représentant successoral (personal representative) dès que celui-ci est nommé. Si le curateur est aussi désigné exécuteur testamentaire, les deux fonctions restent distinctes sur le papier : la curatelle se clôt par son propre compte, et la succession s'ouvre par son propre inventaire. L'administration de la succession à partir de ce moment est décrite sur notre [page consacrée aux testaments, fiducies et à l'administration successorale](/fr/practice-area/key-services/wills-trusts-probate-administration).
+- **Virginie :** la personne qui n'a pas d'avocat peut commencer par [une simple lettre au tribunal](https://law.lis.virginia.gov/vacode/title64.2/chapter20/section64.2-2012/). Il n'y a pas de frais de dépôt, et le tribunal doit répondre par une ordonnance écrite, qui fixe une audience ou ne donne pas suite faute de motif valable. Les ordonnances de Virginie rendues depuis le 1er juillet 2023 comportent aussi un calendrier d'audiences de réexamen, la première dans l'année sauf décision contraire du juge, et un réexamen est un bon moment pour soulever la question.
+- **Washington, DC :** la personne a [les mêmes droits que dans la procédure initiale](https://code.dccouncil.gov/us/dc/council/code/sections/21-2075), y compris un avocat désigné par le tribunal si elle n'en a pas choisi un.
+- **New York :** la charge de la preuve pèse sur l'autre partie. [Celui qui s'oppose à la fin de la tutelle](https://www.nysenate.gov/legislation/laws/MHY/81.36) doit prouver qu'elle est encore nécessaire, et la personne peut exiger un jury sur cette question.
+
+Le tribunal n'a pas à choisir entre tout et rien. Il peut par exemple maintenir le curateur pour les placements et rendre à la personne son compte courant. Le curateur doit sa loyauté à la personne, et non à sa fonction ; celui qui s'oppose à une demande bien fondée suscite donc des questions. Notre [pratique en curatelle](/fr/practice-area/key-services/conservatorship) intervient des deux côtés de ces requêtes.
+
+Si c'est l'ordonnance elle-même qui était erronée, l'appel est une autre voie, avec un délai court : 30 jours à compter de l'ordonnance définitive en Virginie et, à New York, 30 jours après la signification de l'ordonnance et de l'avis de son enregistrement.
+
+## La curatelle prend-elle fin au décès ?
+
+Oui, mais pas le travail du curateur. À partir de ce jour, il cesse de gérer l'argent pour la personne, préserve les biens, dépose un compte final allant jusqu'à la date du décès et remet ce qui reste. Si c'est le curateur qui décède, l'affaire se poursuit et le tribunal peut nommer un successeur.
+
+En Virginie, [les biens immobiliers reviennent aux héritiers ou aux personnes désignées par le testament, et tout le reste à l'exécuteur testamentaire ou à l'administrateur](https://law.lis.virginia.gov/vacode/title64.2/chapter20/section64.2-2026/). Il existe un raccourci pour les petits patrimoines. S'il reste 35 000 dollars ou moins de biens mobiliers, que personne n'a été habilité à représenter la succession dans les 60 jours et que le curateur ne s'attend pas à ce que quelqu'un le soit, il peut verser le solde au conjoint survivant ou, à défaut, à ceux qui ont droit à l'héritage.
+
+New York a le calendrier le plus strict. Le tuteur doit signifier une [déclaration de décès dans les 20 jours](https://www.nysenate.gov/legislation/laws/MHY/81.44) et la déposer au tribunal. Dans les 150 jours, il doit remettre les biens au représentant successoral, ou à un officier public s'il n'y en a pas, et déposer le rapport final. Il ne peut retenir des biens que pour couvrir les dettes connues, les sûretés et les frais.
+
+Supposons qu'un père vivant dans le Queens décède le 1er mars. Sa fille, qui était sa tutrice, a jusqu'au 21 mars pour signifier et déposer la déclaration de décès et jusqu'au 29 juillet pour remettre les biens et déposer le rapport final. Si elle est aussi exécutrice testamentaire, les deux fonctions restent distinctes sur le papier : la tutelle se clôt par son propre compte, et la succession s'ouvre par son propre inventaire. La [procédure de probate](/fr/comment-fonctionne-le-probate-etapes) commence à ce moment, et notre [page consacrée aux testaments, fiducies et à l'administration successorale](/fr/practice-area/key-services/wills-trusts-probate-administration) décrit comment nous vous aidons.
+
+## Combien de temps dure une curatelle ?
+
+Aussi longtemps que le besoin. De nombreuses ordonnances n'indiquent pas de date de fin, même si, en Virginie, le juge peut limiter la nomination à une période déterminée. En dehors du rétablissement et du décès, une affaire peut aussi se terminer parce que l'argent est épuisé ou parce qu'une mesure plus légère suffit désormais, comme un représentant qui reçoit les prestations de la Social Security (representative payee). Dans les trois juridictions, le tribunal peut clore une affaire qui n'est plus nécessaire.
+
+En Virginie et à DC, les curateurs sont nommés pour des adultes. La personne qui y gère l'argent d'un enfant relève d'une autre nomination, qui prend fin en Virginie à la majorité de l'enfant.
 
 ## Révoquer ou remplacer un curateur
 
-Un curateur peut être révoqué pour un motif légitime, et les parties intéressées, notamment la personne elle-même, ses proches et le tribunal, peuvent engager la démarche. Les motifs habituels sont le défaut de dépôt de l'inventaire ou des comptes, la confusion des fonds ou les opérations à son propre profit, une vente ou une donation non autorisée, la négligence des besoins de la personne, un conflit d'intérêts apparu après la nomination, ou l'incapacité ou le déménagement du curateur lui-même. La procédure commence par une requête ou une ordonnance de justification (show-cause order), suivie d'une audience au cours de laquelle le curateur doit répondre. S'il est révoqué, le curateur dépose tout de même un compte final, et le tribunal peut le condamner à rembourser toute perte (surcharge) et mettre en jeu la caution. Les défaillances comptables qui entraînent le plus souvent une révocation sont décrites dans [ce que doit montrer le compte de gestion annuel d'un curateur](/fr/compte-de-gestion-annuel-curateur).
+Un curateur peut être révoqué pour un motif légitime. Les motifs habituels sont des inventaires ou des comptes manquants, la confusion de l'argent de la personne avec le sien, des opérations à son propre profit, une donation non autorisée, la négligence ou un conflit d'intérêts apparu après la nomination. La procédure commence par une requête, une demande incidente ou une ordonnance de justification (show-cause order), et le curateur est avisé et peut répondre. À New York, l'examinateur judiciaire (court examiner) qui lit les rapports annuels peut aussi demander la révocation, et le juge peut faire payer les frais au tuteur sur ses propres deniers. À DC, un curateur [révoqué pour maltraitance, négligence ou exploitation financière](https://code.dccouncil.gov/us/dc/council/code/sections/21-2061) ne peut pas être nommé pour une autre personne pendant au moins cinq ans.
 
-Un curateur peut aussi partir volontairement. La démission exige l'autorisation du tribunal, qui ne l'acceptera pas tant qu'un successeur n'est pas prêt à être habilité ; un curateur qui souhaite se retirer devrait donc proposer un remplaçant dans la même requête. Un déménagement, une maladie ou un emploi qui ne laisse plus le temps nécessaire sont autant de raisons que les tribunaux acceptent. La nomination du successeur suit la même analyse de priorité et d'aptitude que la nomination initiale, présentée dans [comment devenir curateur des finances d'un parent](/fr/devenir-curateur-finances-parent).
+Le curateur révoqué doit tout de même un compte final. Le tribunal peut ordonner le remboursement d'une perte, et la caution garantit cette décision. Les défaillances comptables qui causent le plus de difficultés sont décrites dans [ce que doit montrer le compte de gestion annuel d'un curateur](/fr/compte-de-gestion-annuel-curateur).
+
+Un curateur peut aussi partir volontairement, avec l'autorisation du tribunal. En Virginie, la démission suppose que les comptes soient d'abord réglés. Proposez un remplaçant dans la même requête, car aucun juge ne veut laisser les biens sans responsable. New York peut nommer un tuteur intérimaire (interim guardian) dans l'intervalle, ou un tuteur suppléant (standby guardian) dès le départ. Le successeur est choisi à peu près comme le premier curateur : la loi de DC classe les candidats, tandis que celle de Virginie n'établit aucun ordre entre les proches. Voir [comment devenir curateur des finances d'un parent](/fr/devenir-curateur-finances-parent).
 
 ## Modifier l'ordonnance
 
-La situation évolue, et l'ordonnance doit évoluer avec elle. Un curateur peut demander au tribunal des pouvoirs supplémentaires lorsqu'un nouveau besoin apparaît, par exemple l'autorisation de vendre la maison pour financer les soins. La personne ou un proche peut demander au tribunal de restreindre l'ordonnance lorsque les capacités de la personne s'améliorent. Chaque partie peut demander au tribunal d'ajouter ou de supprimer une [tutelle (guardianship) portant sur les décisions personnelles](/fr/practice-area/key-services/legal-guardianship) si la situation médicale ou le cadre de vie de la personne a changé. Chaque demande prend la forme d'une requête notifiée aux parties intéressées, et le tribunal applique le même principe de la mesure la moins restrictive qu'au départ.
+L'ordonnance doit changer lorsque la vie de la personne change. La personne ou un proche peut demander au tribunal de la restreindre lorsque ses capacités s'améliorent. Un curateur peut demander davantage de pouvoirs lorsqu'un nouveau besoin apparaît, par exemple l'autorisation de faire des donations ou, à New York, de vendre la maison. En Virginie et à DC, un curateur peut en général déjà vendre un bien immobilier, sauf si l'ordonnance ou son acte de nomination limite ce pouvoir.
+
+Il est plus difficile d'élargir les pouvoirs que de les réduire. En Virginie, le juge exige des preuves claires et convaincantes (clear and convincing evidence) pour élargir une curatelle, mais seulement une prépondérance de la preuve pour la réduire, et la personne peut demander un jury lorsque quelqu'un veut l'élargir. Chaque partie peut aussi demander au tribunal d'ajouter ou de supprimer une [tutelle (guardianship) portant sur les décisions personnelles](/fr/practice-area/key-services/legal-guardianship).
 
 ## Le compte final et la décharge
 
-Toute fin de curatelle passe par un compte final. Il couvre la période allant de la clôture du dernier compte annuel approuvé jusqu'à la date de fin, dans le même format, avec les mêmes pièces justificatives et les mêmes relevés, et il se termine par un état indiquant où est allé chaque bien restant : à la personne rétablie dans ses droits, au représentant successoral, au curateur successeur, ou à l'adulte qui était mineur. Le vérificateur l'examine aussi attentivement que n'importe quel compte annuel, et plus attentivement encore si la curatelle prend fin en raison d'une révocation.
+Chaque voie se termine par un compte final. Il va de la clôture du dernier compte jusqu'au dernier jour, avec les mêmes reçus et relevés, et indique où est allé chaque bien restant. La libération qui suit varie :
 
-Une fois le compte final approuvé, le curateur demande au tribunal une ordonnance de décharge (order of discharge), qui le libère de toute responsabilité ultérieure au titre de sa gestion et libère la caution. Ne sautez pas cette étape. Sans décharge, la caution reste en vigueur, la prime continue d'être due et le curateur reste exposé à des réclamations pendant des années. En Virginie, c'est l'approbation du compte final par le commissaire aux comptes (commissioner of accounts) qui déclenche la libération ; à DC et à New York, c'est le tribunal qui rend l'ordonnance. Conservez de toute façon tous les documents pendant plusieurs années après la décharge : les bénéficiaires et les héritiers soulèvent parfois des questions longtemps après la clôture du dossier.
+- **Virginie :** le commissaire aux comptes remet au tribunal de circuit son rapport sur le compte final. Si personne ne dépose d'objection, le rapport est réputé confirmé une fois 15 jours écoulés.
+- **Washington, DC :** l'ordonnance qui approuve le compte final, après notification et audience, règle les responsabilités encore ouvertes du curateur envers la personne ou les héritiers.
+- **New York :** le juge peut signer une décision qui libère le tuteur et le garant de la caution.
 
-Si vous devez mettre fin à une curatelle, quitter vos fonctions de curateur ou faire révoquer un curateur qui ne remplit pas son rôle, une consultation avec Capitol Law Partners permet de bâtir la requête et le compte final sur de bonnes bases. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Ne sautez pas cette étape. Tant que le compte n'est pas approuvé, la caution et sa prime peuvent continuer de courir, et vous restez exposé à des réclamations. Conservez vos documents encore plusieurs années, car les héritiers soulèvent parfois des questions longtemps après la clôture du dossier.
+
+Si vous voulez mettre fin à une curatelle, quitter vos fonctions ou remplacer un curateur qui ne remplit pas son rôle, apportez l'ordonnance et le dernier compte à notre bureau de [Herndon, en Virginie](/fr/locations/herndon-va), ou de [Washington, DC](/fr/locations/washington-dc). [Prenez rendez-vous](/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

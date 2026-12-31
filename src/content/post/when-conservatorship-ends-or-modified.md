@@ -1,7 +1,7 @@
 ---
 title: "How to End a Conservatorship or Change the Conservator"
 excerpt: >-
-  A conservatorship ends by restoration of capacity, death or a closed estate, and a conservator can be removed or replaced. Each route and the final account.
+  A conservatorship ends when the person can manage again, dies, or no longer needs it. How to ask the court in Virginia, DC and New York, and how to remove or replace a conservator.
 category: Trusts & Estates
 lang: en
 translationGroup: when-conservatorship-ends-or-modified
@@ -12,44 +12,79 @@ tags:
   - Conservatorship
 image: ~/assets/images/practice-areas/gavel-white.jpg
 publishDate: 2026-09-23T13:42:03.145-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "End a Conservatorship: Restoration, Removal, Final Account"
   description: >-
-    How to end a conservatorship: restoration of capacity, death of the protected person, removing a conservator for misconduct, modifying the order, final account.
+    Can a conservatorship be reversed, and does it end at death? How to end it, change the conservator and file the final account in Virginia, DC and New York.
 seo:
   title: "End a Conservatorship: Restoration, Removal, Final Account"
   description: >-
-    How to end a conservatorship: restoration of capacity, death of the protected person, removing a conservator for misconduct, modifying the order, final account.
+    Can a conservatorship be reversed, and does it end at death? How to end it, change the conservator and file the final account in Virginia, DC and New York.
 ---
-A conservatorship ends in one of four ways: the protected person regains capacity and the court restores their rights, the person dies, the estate is exhausted or small enough that the court closes it, or, for a minor, the child reaches adulthood. Separately, a conservator can be removed or replaced while the conservatorship continues, and the order itself can be expanded or narrowed as the person's condition changes. Each route runs through the court, and each finishes the same way: with a final accounting that the court approves before the conservator is discharged and the bond released. Here is how to end a conservatorship, how to change the conservator, and what the final account requires. The same rules apply in Virginia and Washington, DC, and to the equivalent guardian of the property in New York.
+A conservatorship lasts until a court ends it or the person dies. It can be reversed: if the person can manage their own money again, the court restores their rights. A conservator can also be removed, replaced, or allowed to resign while the case goes on, and the order can be narrowed or widened as the person's condition changes. Death ends the conservator's power to manage the money, but not the duty to account for it. Here is how each route works in Virginia, in Washington, DC, and in New York, where the same role is a guardian for property management (often called guardian of the property). If a court in another state made the order, that court and that state's law decide.
 
-## Restoration of capacity: when the person can end a conservatorship
+| | Virginia | Washington, DC | New York |
+| --- | --- | --- | --- |
+| Who can ask the court to end it | The person, the conservator, anyone else, or the court on its own | The person, the conservator, or any interested person | The guardian, the person, or anyone who could have started the case |
+| What has to be shown to restore the person's rights | More likely than not, the person has substantially regained the ability to handle their estate | The incapacity, or the need for protection, has ceased | The one who objects has to prove that the guardianship should continue |
+| After the person dies | The case ends by law. The final account goes to the commissioner of accounts | A final account to the court, and an order that closes the case | Statement of death within 20 days, final report within 150 days |
 
-The person under conservatorship, or anyone acting on their behalf, can petition the court to end the order on the ground that the incapacity no longer exists. This happens more often than families expect: recovery from a stroke or brain injury, stabilization of a psychiatric condition, or a young adult who has matured into managing money. The court will want current medical evidence, typically a new evaluation, and will hold a hearing. It can restore all rights, or it can modify the order into a limited one that keeps the conservator in place for particular assets while returning day-to-day control to the person.
+## How can a person get out of a conservatorship?
 
-The person has the right to counsel in this proceeding, and the conservator has a duty to cooperate rather than defend their own position. A conservator who resists a well-founded restoration petition invites questions about whose interest they are serving. Our [conservatorship practice](/practice-area/key-services/conservatorship) handles both sides of these petitions.
+By asking the court that made the order. The person under conservatorship can do this, and so can a relative or the conservator. It happens more often than families expect: recovery from a stroke or brain injury, stabilization of a psychiatric condition, or a young adult who has learned to manage money. Current medical evidence helps most, typically a new evaluation that says what the person can do with money today, together with proof such as bills paid on time. There is normally a hearing, and the person has the right to a lawyer.
 
-## Death of the protected person
+Each place has a feature worth knowing:
 
-When the person dies, the conservator's authority to manage assets ends, but the duty to account does not. The conservator preserves the assets, files a final account covering the period through the date of death, and transfers what remains to the personal representative of the estate once one is appointed. If the conservator is also named executor in the will, the two roles are kept separate on paper: the conservatorship closes with its own account, and the estate opens with its own inventory. Probate administration from that point is described on our [wills, trusts, and probate page](/practice-area/key-services/wills-trusts-probate-administration).
+- **Virginia:** a person who has no lawyer can start with [an informal letter to the court](https://law.lis.virginia.gov/vacode/title64.2/chapter20/section64.2-2012/). There is no filing fee, and the court has to answer with a written order, which either sets a hearing or takes no action because it sees no good cause. Virginia orders made since July 1, 2023 also carry a schedule of review hearings, the first within a year unless the judge orders otherwise, and a review is a natural moment to raise the question.
+- **Washington, DC:** the person has [the same rights as in the original case](https://code.dccouncil.gov/us/dc/council/code/sections/21-2075), which includes a court-appointed lawyer if they have not chosen one.
+- **New York:** the burden is on the other side. [Whoever opposes ending the guardianship](https://www.nysenate.gov/legislation/laws/MHY/81.36) has to prove that it is still needed, and the person can demand a jury on that question.
+
+The court does not have to choose between everything and nothing. It can keep the conservator for the investments, for example, and return the checking account to the person. A conservator owes loyalty to the person, not to the position, so one who resists a well-founded request invites questions. Our [conservatorship practice](/practice-area/key-services/conservatorship) handles both sides of these petitions.
+
+If the order itself was wrong, an appeal is a separate route with a short deadline: 30 days from the final order in Virginia, and in New York 30 days after you are served with the order and notice of its entry.
+
+## Does a conservatorship end at death?
+
+Yes, but the conservator's work does not. From that day the conservator stops managing the money for the person, keeps the property safe, files a final account through the date of death, and hands over what is left. If it is the conservator who dies, the case goes on and the court can appoint a successor.
+
+In Virginia, [real estate goes to the heirs or the people named in the will, and everything else to the executor or administrator](https://law.lis.virginia.gov/vacode/title64.2/chapter20/section64.2-2026/). There is a shortcut for small estates. If $35,000 or less of personal property is left, nobody has qualified within 60 days, and the conservator does not expect that anyone will, the conservator may pay the balance to the surviving spouse or, if there is none, to those entitled to inherit.
+
+New York has the strictest calendar. The guardian has to serve a [statement of death within 20 days](https://www.nysenate.gov/legislation/laws/MHY/81.44) and file it with the court. Within 150 days the guardian has to deliver the property to the estate's representative, or to a public official if there is none, and file the final report. Property can be held back only to cover known debts, liens, and costs.
+
+Suppose a father in Queens dies on March 1. His daughter, who was his guardian, has until March 21 to serve and file the statement of death and until July 29 to deliver the property and file the final report. If she is also the executor, the two jobs stay separate on paper: the guardianship closes with its own account, and the estate opens with its own inventory. The [probate process](/how-probate-works-step-by-step) starts from there, and our [wills, trusts, and probate page](/practice-area/key-services/wills-trusts-probate-administration) describes how we help with it.
+
+## How long does a conservatorship last?
+
+As long as the need lasts. Many orders name no end date, although a Virginia judge can limit the appointment to a set period. Apart from recovery and death, a case can also end because the money has run out or because something less, such as a representative payee for Social Security, now does the job. In all three places the court can close a case that is no longer necessary.
+
+Conservators in Virginia and DC serve adults. The person who manages a child's money there holds a different appointment, which in Virginia ends when the child comes of age.
 
 ## Removing or replacing a conservator
 
-A conservator can be removed for cause, and interested parties, including the person, relatives, and the court itself, can initiate that. The usual grounds are failure to file the inventory or accountings, commingling or self-dealing, an unapproved sale or gift, neglect of the person's needs, a conflict of interest that emerged after appointment, or the conservator's own incapacity or relocation. The process starts with a petition or a show-cause order, followed by a hearing at which the conservator must answer. If removed, the conservator still files a final account, and the court can surcharge them for any loss and pursue the bond. The accounting failures that most often trigger removal are described in [what a conservator's annual accounting must show](/conservator-annual-accounting-requirements).
+A conservator can be removed for cause. The usual grounds are missing inventories or accounts, mixing the person's money with their own, self-dealing, an unapproved gift, neglect, or a conflict of interest that appeared after the appointment. The process starts with a petition, a motion, or a show-cause order, and the conservator is given notice and a chance to answer. In New York the court examiner who reads the yearly reports can ask for removal too, and the judge can make the guardian personally pay the costs. In DC a conservator [removed for abuse, neglect, or financial exploitation](https://code.dccouncil.gov/us/dc/council/code/sections/21-2061) cannot be appointed for anyone else for at least five years.
 
-A conservator can also leave voluntarily. Resignation requires court approval, and the court will not accept it until a successor is ready to qualify, so a conservator who wants out should propose a replacement in the same petition. Moving away, illness, or a job that no longer allows the time are all reasons courts accept. The successor's appointment follows the same priority and suitability analysis as the original one, outlined in [how to become conservator of a parent's finances](/how-to-become-conservator-for-parent).
+A removed conservator still owes a final account. The court can order repayment of a loss, and the bond stands behind that order. The accounting failures that most often cause trouble are described in [what a conservator's annual accounting must show](/conservator-annual-accounting-requirements).
+
+A conservator can also leave voluntarily, with the court's permission. In Virginia the resignation depends on the accounts being settled first. Propose a replacement in the same petition, because no judge wants to leave the property without anyone in charge. New York can name an interim guardian in the meantime, or a standby guardian at the very beginning. The successor is chosen much like the first conservator: DC's statute ranks the candidates, while Virginia's sets no order among relatives. See [how to become conservator of a parent's finances](/how-to-become-conservator-for-parent).
 
 ## Modifying the order
 
-Conditions change, and the order should change with them. A conservator can ask the court for additional powers when a new need arises, such as authority to sell the house to fund care. The person or a relative can ask the court to narrow the order when the person's abilities improve. Either side can ask the court to add or remove a [guardianship over personal decisions](/practice-area/key-services/legal-guardianship) if the person's medical or living situation has shifted. Each request is a petition with notice to the interested parties, and the court applies the same least-restrictive principle it applied at the start.
+The order should change when the person's life does. The person or a relative can ask the court to narrow it when abilities improve. A conservator can ask for more power when a new need arises, for example permission to make gifts or, in New York, to sell the house. In Virginia and DC a conservator can usually sell real estate already, unless the order or the letters limit that power.
+
+Wider powers are harder to get than narrower ones. In Virginia the judge needs clear and convincing evidence to expand a conservatorship, but only a preponderance to reduce it, and the person can ask for a jury when someone wants to expand it. Either side can also ask the court to add or remove a [guardianship over personal decisions](/practice-area/key-services/legal-guardianship).
 
 ## The final accounting and discharge
 
-Every ending passes through a final account. It runs from the close of the last approved annual account to the termination date, in the same format, with the same vouchers and statements, and it ends with a schedule showing where every remaining asset went: to the restored person, to the estate's personal representative, to the successor conservator, or to the adult who was a minor. The reviewer examines it as closely as any annual account, and more closely if the conservatorship is ending because of removal.
+Every route ends with a final account. It runs from the close of the last account to the last day, with the same receipts and statements, and shows where every remaining asset went. The release that follows differs:
 
-Once the final account is approved, the conservator asks the court for an order of discharge, which releases them from further liability for the administration and releases the surety on the bond. Do not skip this step. Without a discharge, the bond stays in force, the premium keeps coming due, and the conservator remains exposed to claims for years. In Virginia the commissioner of accounts' approval of the final account is the trigger for release; in DC and New York the court enters the order. Keep every record for several years after discharge regardless; beneficiaries and heirs sometimes raise questions long after the file is closed.
+- **Virginia:** the commissioner of accounts reports on the final account to the circuit court. If nobody files an objection, the report stands confirmed once 15 days have passed.
+- **Washington, DC:** an order approving the final account, after notice and a hearing, settles the conservator's open liabilities to the person or the heirs.
+- **New York:** the judge can sign a decree that releases the guardian and the surety on the bond.
 
-If you need to end a conservatorship, step down as conservator, or remove one who is not performing, a consultation with Capitol Law Partners can set the petition and the final account on the right footing. [Schedule a consultation](https://capitollawpartners.com/schedule).
+Do not skip this step. Until the account is approved, the bond and its premium can continue, and you remain open to claims. Keep your records for several years afterward, because heirs sometimes raise questions long after the file is closed.
+
+If you want to end a conservatorship, step down, or replace a conservator who is not doing the job, bring the order and the last account to our [Herndon, Virginia](/locations/herndon-va) or [Washington, DC](/locations/washington-dc) office. [Schedule a consultation](/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 
