@@ -131,8 +131,9 @@ const STOP_WORDS = new Set([
 const keywordsFor = (slug: string): string[] =>
   KEYWORDS[slug] ?? slug.split('-').filter((word) => word.length > 2 && !STOP_WORDS.has(word));
 
+// The category slug, not its name: the slug is the same in every language, the name is translated.
 const searchTextOf = (post: Post): string =>
-  [post.title, post.excerpt, post.category?.title, ...(post.tags ?? []).map((tag) => tag.title)]
+  [post.title, post.excerpt, post.category?.slug.replace(/-/g, ' '), ...(post.tags ?? []).map((tag) => tag.title)]
     .filter(Boolean)
     .join(' ')
     .toLowerCase();

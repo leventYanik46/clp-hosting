@@ -20,7 +20,9 @@ export const getPostLastModified = (postDir: string): Map<string, string> => {
     if (!data || data.draft === true || !date) continue;
 
     const lang = typeof data.lang === 'string' && data.lang !== 'en' ? `/${data.lang}` : '';
-    dates.set(`${lang}/${slugify(file.replace(/\.mdx?$/, ''))}`, new Date(date as string).toISOString());
+    // A few file names contain non-breaking spaces, which the site drops from the address.
+    const slug = slugify(file.replace(/\.mdx?$/, '').replace(/\u00a0/g, ''));
+    dates.set(`${lang}/${slug}`, new Date(date as string).toISOString());
   }
 
   return dates;

@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Layout from '~/layouts/PageLayout.astro';
 import BlogList from '~/components/blog/List.astro';
-import { fetchEvents, getEventLanguageCodes, eventsListRobots } from '~/utils/events';
+import { fetchEvents, getEventLanguageCodes } from '~/utils/events';
 import { resolveEventTagArchivePath, shouldGenerateEventTagRoute } from '~/utils/archiveRoutes';
 import { getPermalink } from '~/utils/permalinks';
 import type { MetaData } from '~/types';
@@ -96,9 +96,10 @@ const metadata: MetaData = {
   title: uiText.eventsTitle(tag.title),
   description: uiText.eventsDescription(tag.title),
   canonical: String(new URL(getPermalink(tagPath, 'page'), Astro.site ?? 'https://capitollawpartners.com')),
+  // Most event tags list a single event, so these pages stay out of search, like the blog tag pages.
   robots: {
-    index: eventsListRobots.index,
-    follow: eventsListRobots.follow,
+    index: false,
+    follow: true,
   },
   openGraph: {
     locale: getOgLocaleForLang(lang),
