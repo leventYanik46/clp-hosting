@@ -4,9 +4,9 @@ import config from '~/config/config.json';
 import {
   getHubSlug,
   getServiceContentId,
+  getServiceLabel,
   getServicePath,
   getServiceSlug,
-  getShortServiceName,
 } from '~/utils/relatedService';
 
 /**
@@ -14,7 +14,7 @@ import {
  * grouped columns of service links and a row of practice-area hub pages.
  *
  * Link labels: English uses the short labels below; other languages use the
- * localized page title from the practiceArea collection.
+ * short name of the localized page (see getServiceLabel).
  *
  * RULE: a localized menu never links to another language's page. When a
  * service has no translation for the requested language, the item is left
@@ -449,10 +449,7 @@ export const getPracticeAreaMenu = async (rawLang?: string): Promise<PracticeAre
     // falls back to the English page.
     const entry = folder ? byId.get(getServiceContentId(slug, folder)) : undefined;
     if (!entry) return undefined;
-    const label =
-      lang === DEFAULT_LANG
-        ? (EN_LABELS[slug] ?? entry.data.post?.title ?? slug)
-        : (entry.data.post?.title ?? EN_LABELS[slug] ?? slug);
+    const label = (lang === DEFAULT_LANG && EN_LABELS[slug]) || getServiceLabel(slug, entry.data, lang);
     return { slug, label, href: getServicePath(slug, lang) };
   };
 
@@ -509,9 +506,9 @@ export const getPracticeAreaDirectory = async (lang: string, otherTitle: string)
   const groupTitles = COPY[lang].groups;
 
   const toItem = (slug: string): MenuItem => {
-    const title = byId.get(getServiceContentId(slug, folder))?.data.post.title ?? slug;
-    const label = getHubSlug(slug) && lang === DEFAULT_LANG ? (EN_LABELS[slug] ?? title) : title;
-    return { slug, label: getShortServiceName(label), href: getServicePath(slug, lang) };
+    const page = byId.get(getServiceContentId(slug, folder))?.data;
+    const shortLabel = getHubSlug(slug) && lang === DEFAULT_LANG ? EN_LABELS[slug] : undefined;
+    return { slug, label: shortLabel ?? getServiceLabel(slug, page, lang), href: getServicePath(slug, lang) };
   };
 
   const slugs = [...byId.keys()].filter((id) => id.startsWith(`${folder}/`)).map(getServiceSlug);

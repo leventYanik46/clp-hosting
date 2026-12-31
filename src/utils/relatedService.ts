@@ -5,16 +5,61 @@ import { cleanSlug } from '~/utils/permalinks';
 import languages from '~/config/language.json';
 import config from '~/config/config.json';
 
+/**
+ * The hub pages and their names in menus, lists and breadcrumbs. The names are
+ * fixed here because the heading of a hub page is written for search and can
+ * be a whole sentence.
+ */
+const HUB_NAMES: Record<string, Record<string, string>> = {
+  en: {
+    'business-corporate-law': 'Business & Corporate Law',
+    'estate-planning': 'Trusts & Estates',
+    'general-counsel-services': 'General Counsel & Advisory Services',
+    'immigration-law': 'Immigration Law',
+    'ip-law': 'Intellectual Property Law',
+    'personal-injury-law': 'Personal Injury',
+    'real-estate': 'Real Estate Law',
+  },
+  tr: {
+    'business-corporate-law': 'İş ve Şirketler Hukuku',
+    'estate-planning': 'Vasiyetler ve Miras',
+    'general-counsel-services': 'Genel Hukuk Müşavirliği ve Danışmanlık',
+    'immigration-law': 'Göçmenlik Hukuku',
+    'ip-law': 'Fikri Mülkiyet Hukuku',
+    'personal-injury-law': 'Kişisel Yaralanma',
+    'real-estate': 'Gayrimenkul Hukuku',
+  },
+  es: {
+    'business-corporate-law': 'Derecho Empresarial y Corporativo',
+    'estate-planning': 'Fideicomisos y Sucesiones',
+    'general-counsel-services': 'Asesoría General y Servicios Consultivos',
+    'immigration-law': 'Derecho Migratorio',
+    'ip-law': 'Propiedad Intelectual',
+    'personal-injury-law': 'Lesiones Personales',
+    'real-estate': 'Derecho Inmobiliario',
+  },
+  pt: {
+    'business-corporate-law': 'Direito Empresarial e Societário',
+    'estate-planning': 'Trusts e Sucessões',
+    'general-counsel-services': 'Consultoria Jurídica Externa e Serviços de Assessoria',
+    'immigration-law': 'Direito de Imigração',
+    'ip-law': 'Direito de Propriedade Intelectual',
+    'personal-injury-law': 'Direito de Lesões Pessoais',
+    'real-estate': 'Direito Imobiliário',
+  },
+  fr: {
+    'business-corporate-law': 'Droit des affaires et des sociétés',
+    'estate-planning': 'Trusts et successions',
+    'general-counsel-services': 'Conseil juridique externe et services d’accompagnement',
+    'immigration-law': 'Droit de l’immigration',
+    'ip-law': 'Propriété intellectuelle',
+    'personal-injury-law': 'Préjudice Corporel',
+    'real-estate': 'Droit immobilier',
+  },
+};
+
 /** Practice-area hub pages live at /practice-area/<slug>; everything else is a key service. */
-const HUB_SLUGS = new Set([
-  'business-corporate-law',
-  'estate-planning',
-  'general-counsel-services',
-  'immigration-law',
-  'ip-law',
-  'personal-injury-law',
-  'real-estate',
-]);
+const HUB_SLUGS = new Set(Object.keys(HUB_NAMES.en));
 
 const DEFAULT_SERVICE = 'immigration-law';
 
@@ -234,18 +279,35 @@ export const getServiceSlug = (contentId: string): string => {
 export const getHubSlug = (slug: string): string | undefined =>
   HUB_SLUGS.has(slug) ? undefined : fallbackChain(slug).find((candidate) => HUB_SLUGS.has(candidate));
 
-/** "E-2 Visa Attorney: Treaty Investor Lawyers" -> "E-2 Visa Attorney" */
-export const getShortServiceName = (title: string): string => title.split(/\s*:\s/)[0].trim();
+/** The part of a page heading before its colon: "E-2 Visa Attorney: Treaty Investor Lawyers" -> "E-2 Visa Attorney" */
+const beforeColon = (title: string): string => title.split(/\s*:\s/)[0].trim();
+
+type ServiceNames = { post?: { title?: string }; contactForm?: { infoTitle?: string } };
+
+/**
+ * Short name of a service page for menus, lists and breadcrumbs: the fixed name
+ * of a hub, otherwise the page heading up to its colon, or the title of the
+ * contact form when that is shorter.
+ */
+export const getServiceLabel = (slug: string, page: ServiceNames | undefined, lang: string): string => {
+  const hubName = HUB_NAMES[lang]?.[slug];
+  if (hubName) return hubName;
+
+  const heading = beforeColon(page?.post?.title ?? slug);
+  const formTitle = page?.contactForm?.infoTitle?.trim();
+  return formTitle && formTitle.length < heading.length ? formTitle : heading;
+};
 
 /** Practice Areas > hub > service, always in the page's own language. */
-export const getServiceBreadcrumb = async (slug: string, title: string, lang: string): Promise<PageBreadcrumb> => {
+export const getServiceBreadcrumb = async (slug: string, page: ServiceNames, lang: string): Promise<PageBreadcrumb> => {
   const hubSlug = getHubSlug(slug);
   const folder = LANG_TO_FOLDER[lang];
   const hub = hubSlug && folder ? await getEntry('practiceArea', getServiceContentId(hubSlug, folder)) : undefined;
 
   return {
-    title: getShortServiceName(title),
-    parents: hubSlug && hub ? [{ name: hub.data.post.title, path: getServicePath(hubSlug, lang) }] : [],
+    title: getServiceLabel(slug, page, lang),
+    parents:
+      hubSlug && hub ? [{ name: getServiceLabel(hubSlug, hub.data, lang), path: getServicePath(hubSlug, lang) }] : [],
   };
 };
 

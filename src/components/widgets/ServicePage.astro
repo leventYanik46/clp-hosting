@@ -28,7 +28,7 @@ const pinnedPosts = seo?.strategy?.internalLinks ?? [];
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname, DEFAULT_SEO_LANG);
 const serviceSlug = routePath.split('/').pop() ?? '';
-const breadcrumb = await getServiceBreadcrumb(serviceSlug, post.title, lang);
+const breadcrumb = await getServiceBreadcrumb(serviceSlug, entry.data, lang);
 const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, false);
 const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, false);
 ---
