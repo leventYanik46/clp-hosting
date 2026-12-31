@@ -4,6 +4,7 @@ excerpt: >-
   A trademark cease and desist letter is cheap and often works, but it can invite a declaratory judgment suit or a counterattack on your own registration.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-cease-and-desist-letter-risks
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

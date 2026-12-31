@@ -4,6 +4,7 @@ excerpt: >-
   Artistas com muitas datas nos EUA normalmente precisam de um agente como peticionário. Quem pode ser agente, o que o itinerário deve mostrar e como incluir datas após a aprovação.
 category: Business Immigration Law
 lang: pt
+translationGroup: o-1b-agent-petition-touring-artists
 service: o-1b-visa
 tags:
   - Immigration

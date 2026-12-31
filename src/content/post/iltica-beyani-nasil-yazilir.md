@@ -4,6 +4,7 @@ excerpt: >-
   İltica beyanı, mülakatınızın karşılaştırılacağı kaydı oluşturur. Nasıl yapılandırılacağı, ne kadar ayrıntı içereceği ve kanıtlarla nasıl destekleneceği.
 category: Immigration Law
 lang: tr
+translationGroup: how-to-write-asylum-declaration
 service: affirmative-asylum-applications
 tags:
   - Immigration

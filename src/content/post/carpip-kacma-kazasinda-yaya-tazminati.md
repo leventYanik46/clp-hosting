@@ -4,6 +4,7 @@ excerpt: >-
   Çarpıp kaçma kazasında yaralanan yaya, sürücü hiç bulunamasa bile sigortasız sürücü teminatı ve New York'ta devletin kurduğu bir fon aracılığıyla tazminat alabilir.
 category: Personal Injury Law
 lang: tr
+translationGroup: hit-and-run-pedestrian-compensation
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

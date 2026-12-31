@@ -4,6 +4,7 @@ excerpt: >-
   An approved SIJS petition is not a green card. The young person waits for an EB-4 visa number, then files Form I-485 under rules that forgive unlawful entry.
 category: Immigration Law
 lang: en
+translationGroup: sijs-green-card-adjustment-of-status
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

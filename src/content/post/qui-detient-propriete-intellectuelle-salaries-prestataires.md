@@ -4,6 +4,7 @@ excerpt: >-
   Les règles de titularité par défaut diffèrent pour le droit d'auteur, les inventions et les marques. Voici qui détient quoi sans accord signé, et comment combler les lacunes.
 category: Intellectual Property
 lang: fr
+translationGroup: who-owns-ip-employees-contractors
 service: ip-law
 tags:
   - Intellectual Property

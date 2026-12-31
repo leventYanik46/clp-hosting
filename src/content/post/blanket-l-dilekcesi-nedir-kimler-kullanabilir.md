@@ -4,6 +4,7 @@ excerpt: >-
   Blanket L dilekçesi, büyük çok uluslu grupların yönetici ve uzmanlarını her seferinde yeni bir USCIS dilekçesi olmadan konsolosluk üzerinden ABD'ye göndermesini sağlar.
 category: Business Immigration Law
 lang: tr
+translationGroup: blanket-l-petition-explained
 service: l-1a-visa
 tags:
   - Immigration

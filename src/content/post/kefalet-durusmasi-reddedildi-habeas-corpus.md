@@ -4,6 +4,7 @@ excerpt: >-
   Esastan verilen kefalet reddine BIA nezdinde itiraz edilir. Duruşmanın hiç yapılmaması ise çoğu zaman federal mahkemede habeas corpus gerektirir. İkisini nasıl ayırt edersiniz?
 category: Immigration Law
 lang: tr
+translationGroup: bond-hearing-denied-habeas-corpus
 service: habeas-corpus
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Uma auditoria de PI lista o que a sua empresa possui, confirma quem de fato detém a titularidade e aponta prazos e lacunas antes que um investidor, comprador ou infrator os encontre.
 category: Intellectual Property
 lang: pt
+translationGroup: how-to-conduct-ip-audit
 service: ip-portfolio-management
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Who is liable for a defective product can include the manufacturer, a component maker, the importer, the retailer, and sometimes an installer or landlord.
 category: Personal Injury Law
 lang: en
+translationGroup: who-is-liable-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   An estate plan goes stale quietly. These life events, asset changes, and law changes are the signals that your will, trust, and beneficiary forms need a review.
 category: Trusts & Estates
 lang: en
+translationGroup: when-to-update-your-estate-plan
 service: estate-planning
 tags:
   - Estate Planning

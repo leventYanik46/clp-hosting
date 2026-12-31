@@ -4,6 +4,7 @@ excerpt: >-
   L'O-1A est approuvé pour trois ans au plus pour un événement ou une activité précis, puis prolongé d'un an à la fois, sans durée maximale fixe. Voici comment le délai court.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1a-visa-validity-extensions
 service: o-1a-visa
 tags:
   - Immigration

@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: Personal Injury
+  title: "Personal Injury Attorneys in DC and Virginia"
   description: >-
     Our Personal Injury team protects clients who have been harmed by
     negligence, helping them pursue justice, compensation, and peace of mind
@@ -132,7 +132,7 @@ seo:
       - /damages-in-personal-injury-case
       - /mistakes-that-weaken-injury-claim
       - /contributory-negligence-virginia-dc-explained
-  title: "Personal Injury Services | Capitol Law Partners"
+  title: "Personal Injury Attorneys in DC and Virginia"
   description: >-
     Our Personal Injury team protects clients who have been harmed by
     negligence, helping them pursue justice, compensation, and peace of mind

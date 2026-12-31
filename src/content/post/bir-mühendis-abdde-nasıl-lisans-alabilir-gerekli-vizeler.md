@@ -12,6 +12,7 @@ excerpt: >-
   da açıklar.
 category: Göçmenlik ve Mesleki Lisanslama
 lang: tr
+translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: h-1b-visa
 image: /images/engineering.jpg
 imageWidth: 7804
@@ -32,8 +33,6 @@ seo:
     https://capitollawpartners.com/tr/bir-muhendis-abdde-nasil-lisans-alabilir-gerekli-vizeler
   title: "Bir Mühendis ABD'de Nasıl Lisans Alabilir?| Gerekli Vizeler"
 ---
-# Yabancı Bir Mühendis ABD'de Nasıl Lisans Alabilir? | Adım Adım 
-
 Mühendislik, Amerika Birleşik Devletleri'nde en çok düzenlemeye tabi mesleklerden biridir. Yurtdışında eğitim almış mühendisler için, kariyer gelişimi, daha yüksek kazanç potansiyeli ve mühendislik belgelerini imzalamak ve mühürlemek için yasal yetki almak için ABD mühendislik lisansı (Profesyonel Mühendis – PE Lisansı) almak çok önemlidir. Ancak bu süreç, her biri karmaşık olabilen birkaç adımı içerir: değerlendirmeler, sınavlar, vize prosedürleri ve eyalet kurulunun gereklilikleri. 
 
 Capitol Law Partners, yabancı profesyonellerin ABD göçmenlik ve lisans alma süreçlerinde onlara yardımcı olma konusunda geniş deneyime sahiptir. Bu kılavuz, tüm süreci açıklamakta ve profesyonel hukuki desteğin bu süreci nasıl önemli ölçüde kolaylaştırabileceğini vurgulamaktadır. 

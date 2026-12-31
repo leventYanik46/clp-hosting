@@ -4,6 +4,7 @@ excerpt: >-
   Les déclarations et garanties décrivent l'entreprise à la signature ; l'indemnisation joue lorsqu'elles se révèlent fausses. Plafonds, franchises et durées de survie.
 category: Corporate & Business Law
 lang: fr
+translationGroup: reps-warranties-indemnification-explained
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

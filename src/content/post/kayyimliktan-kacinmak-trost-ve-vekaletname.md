@@ -4,6 +4,7 @@ excerpt: >-
   Ehliyet devam ederken imzalanan kalıcı vekaletname ve varlıkları aktarılmış dönülebilir tröst, çoğu aileyi kayyımlık davasından uzak tutar. Her biri nasıl işler.
 category: Trusts & Estates
 lang: tr
+translationGroup: avoid-conservatorship-trust-power-of-attorney
 service: conservatorship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   An I-130 for a parent is decided on paper. Here is the evidence for a mother, a father not on the birth certificate, a stepparent and an adoptive parent.
 category: Immigration Law
 lang: en
+translationGroup: i-130-petition-for-parents-documents
 service: green-card-for-parents
 tags:
   - Immigration

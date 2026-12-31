@@ -1,11 +1,13 @@
 ---
+import { getUiText } from '~/utils/uiText';
+
 export interface Props {
   label?: string;
   class?: string;
 }
 
 const {
-  label = 'Toggle Menu',
+  label = getUiText(Astro.url.pathname).toggleMenu,
   class: className = 'flex flex-col h-12 w-12 rounded justify-center items-center cursor-pointer group',
 } = Astro.props;
 ---

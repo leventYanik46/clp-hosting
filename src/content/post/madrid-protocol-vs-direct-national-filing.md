@@ -4,6 +4,7 @@ excerpt: >-
   There is no worldwide trademark. International trademark registration means choosing between a Madrid filing and direct national applications for each market.
 category: Intellectual Property
 lang: en
+translationGroup: madrid-protocol-vs-direct-national-filing
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

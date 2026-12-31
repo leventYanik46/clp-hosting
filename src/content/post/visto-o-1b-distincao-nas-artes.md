@@ -4,6 +4,7 @@ excerpt: >-
   O O-1B não exige que o artista esteja no topo absoluto da sua área. Exige distinção, um padrão mais baixo que o do O-1A. O que isso significa e quem ele abrange.
 category: Business Immigration Law
 lang: pt
+translationGroup: o-1b-distinction-in-the-arts-standard
 service: o-1b-visa
 tags:
   - Immigration

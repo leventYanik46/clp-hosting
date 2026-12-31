@@ -4,6 +4,7 @@ excerpt: >-
   The E-1 needs no investment. It needs trade that is substantial, already flowing, and mostly between the U.S. and your treaty country.
 category: Business Immigration Law
 lang: en
+translationGroup: e-1-treaty-trader-visa-requirements
 service: e-1-visa
 tags:
   - Immigration

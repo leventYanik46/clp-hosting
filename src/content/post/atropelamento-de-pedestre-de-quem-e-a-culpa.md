@@ -4,6 +4,7 @@ excerpt: >-
   Nem sempre o motorista é o culpado por atropelar um pedestre. A culpa depende da preferência de passagem, do que cada um podia ver e de uma regra estadual que pode impedir a indenização.
 category: Personal Injury Law
 lang: pt
+translationGroup: who-is-at-fault-car-hits-pedestrian
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

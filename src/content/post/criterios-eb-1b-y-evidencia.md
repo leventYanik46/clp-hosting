@@ -4,6 +4,7 @@ excerpt: >-
   Dos de seis criterios abren la puerta; la calidad de la evidencia que los respalda decide el caso. Qué reunir para cada criterio EB-1B y por qué importa.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1b-criteria-evidence
 service: eb-1b-green-card
 tags:
   - Immigration

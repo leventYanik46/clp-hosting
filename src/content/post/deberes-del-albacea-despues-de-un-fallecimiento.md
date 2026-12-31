@@ -4,6 +4,7 @@ excerpt: >-
   El albacea protege bienes, avisa a los acreedores, paga deudas e impuestos, rinde cuentas y distribuye la herencia. Vea la lista completa y dónde surgen los riesgos.
 category: Trusts & Estates
 lang: es
+translationGroup: executor-duties-after-death
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

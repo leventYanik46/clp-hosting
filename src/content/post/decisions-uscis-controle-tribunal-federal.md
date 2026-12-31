@@ -4,6 +4,7 @@ excerpt: >-
   Les tribunaux fédéraux peuvent contrôler les refus de l'USCIS fondés sur l'admissibilité, mais le Congrès a protégé les révocations, les décisions discrétionnaires et les refus consulaires.
 category: Immigration Law
 lang: fr
+translationGroup: which-uscis-decisions-federal-court-review
 service: immigration-litigation
 tags:
   - Immigration

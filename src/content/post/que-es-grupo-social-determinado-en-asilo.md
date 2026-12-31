@@ -4,6 +4,7 @@ excerpt: >-
   Un grupo social determinado debe compartir un rasgo inmutable, estar definido con particularidad y ser socialmente distinto. Cómo funciona la prueba y cómo definir el grupo.
 category: Immigration Law
 lang: es
+translationGroup: particular-social-group-asylum-explained
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

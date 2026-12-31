@@ -4,6 +4,7 @@ excerpt: >-
   Três requisitos e dois de seis critérios decidem um caso de EB-1B. Quem conta como professor ou pesquisador de destaque e onde as petições deixam a desejar.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1b-outstanding-researcher-requirements
 service: eb-1b-green-card
 tags:
   - Immigration

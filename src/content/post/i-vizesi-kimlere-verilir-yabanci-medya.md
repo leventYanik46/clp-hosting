@@ -4,6 +4,7 @@ excerpt: >-
   I vizesi, yurt dışında merkezi bulunan bir medya kuruluşu için bilgilendirici ve temel nitelikte iş yapan gazeteciler ve ekipler içindir. Bu testin nasıl uygulandığını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: who-qualifies-i-visa-foreign-media
 service: i-visa
 tags:
   - Immigration

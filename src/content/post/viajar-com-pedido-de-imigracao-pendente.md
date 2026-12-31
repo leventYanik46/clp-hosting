@@ -4,6 +4,7 @@ excerpt: >-
   Sair do país pode significar o abandono de um pedido pendente e não afetar outro. Veja a regra para os pedidos pelos Formulários I-539, I-129, I-485, I-131 e N-400.
 category: Immigration Law
 lang: pt
+translationGroup: travel-while-immigration-application-pending
 service: citizenship-status-and-travel
 tags:
   - Immigration

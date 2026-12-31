@@ -9,6 +9,7 @@ excerpt: >-
   perspective. 
 category: Work and Travel
 lang: en
+translationGroup: work-and-travel-2026-expenses-things-students-want-to-know
 service: j-1-visa
 image: /images/work-and-travel.jpg
 imageWidth: 6000
@@ -213,13 +214,13 @@ The Work and Travel application process, document preparation, visa interview, a
 
 **More:** 
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📧[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 
 

@@ -4,6 +4,7 @@ excerpt: >-
   Mülteci seyahat belgesi, kaçtığınız ülkenin pasaportunun yerini alır. Kimin ihtiyaç duyduğunu, Form I-131 başvurusunu ve ülkeye dönmenin ilticayı neden bitirebileceğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: refugee-travel-document-rules
 service: travel-and-reentry-permits
 tags:
   - Immigration

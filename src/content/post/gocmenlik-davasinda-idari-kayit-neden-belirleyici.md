@@ -4,6 +4,7 @@ excerpt: >-
   Federal hâkimler göçmenlik ret kararlarını yalnızca idari kayıt üzerinden inceler. Yeni mektup yok, yeni bilirkişi yok. Ret kararından önce oluşturduğunuz dosya, davanın kendisidir.
 category: Immigration Law
 lang: tr
+translationGroup: administrative-record-immigration-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

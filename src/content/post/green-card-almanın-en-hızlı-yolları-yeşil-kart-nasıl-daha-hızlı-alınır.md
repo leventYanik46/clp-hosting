@@ -7,6 +7,7 @@ excerpt: >-
   belirlemek için bir göçmenlik avukatına danışmak çok önemlidir..
 category: Green Card
 lang: tr
+translationGroup: the-fastest-ways-to-get-a-green-card-in-the-u-s
 service: immigration-law
 tags:
   - Green Card
@@ -26,8 +27,6 @@ seo:
     https://capitollawpartners.com/tr/green-card-almanin-en-hizli-yollari-yesil-kart-nasil-daha-hizli-alinir
   title: "Green Card Almanın En Hızlı Yolları| Hızlı Süreç"
 ---
-# ABD'de Yeşil Kart Almanın En Hızlı Yolları | Green Card Nasıl Daha Hızlı Alınır ?
-
 ## Green Card Alma Yolları
 
 ABD'de belgesiz olarak bulunan ve hızlı bir şekilde Yeşil Kart almak isteyenler için birkaç seçenek mevcuttur. Ancak, herkes her yönteme uygun değildir. Bu nedenle, bu makalenin sonunda, daha yavaş olmasına rağmen daha geniş bir gruba uygulanabilecek bir “bonus seçenek” de ekledik.  

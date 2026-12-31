@@ -4,6 +4,7 @@ excerpt: >-
   L'asile, la suspension du renvoi et la protection CAT n'exigent pas le même niveau de preuve, ne connaissent pas les mêmes exclusions et ouvrent des avenirs très différents.
 category: Immigration Law
 lang: fr
+translationGroup: asylum-vs-withholding-of-removal-cat
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

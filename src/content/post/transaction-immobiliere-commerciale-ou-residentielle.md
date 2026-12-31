@@ -4,6 +4,7 @@ excerpt: >-
   Le résidentiel repose sur des formulaires types et la protection du consommateur ; le commercial, sur des contrats négociés et la due diligence. Ce qui change, et pourquoi.
 category: Real Estate
 lang: fr
+translationGroup: commercial-vs-residential-real-estate-transactions
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des difficultés d'une I-140 EB-3 tiennent à deux démonstrations : la capacité de payer de l'employeur et l'expérience requise du travailleur. Voici comment chacune peut échouer.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-3-i-140-rfe-ability-to-pay
 service: eb-3-green-card
 tags:
   - Immigration

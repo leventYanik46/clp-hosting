@@ -4,6 +4,7 @@ excerpt: >-
   İkisi de işveren olmadan başvurmanıza imkân tanır, ancak farklı şeyleri ölçer. EB-1A ile EB-2 NIW ölçüt, kanıt ve bekleme süresi açısından nasıl ayrışır?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1a-vs-eb-2-niw-comparison
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

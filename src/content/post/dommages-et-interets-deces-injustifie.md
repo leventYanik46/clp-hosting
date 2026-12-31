@@ -4,6 +4,7 @@ excerpt: >-
   Les dommages et intérêts pour décès injustifié couvrent la perte de revenus et de services, les obsèques et, en Virginie, le chagrin de la famille. Ce que chaque État admet.
 category: Personal Injury Law
 lang: fr
+translationGroup: wrongful-death-damages-explained
 service: wrongful-death
 tags:
   - Personal Injury

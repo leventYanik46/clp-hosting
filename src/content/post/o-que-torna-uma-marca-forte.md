@@ -4,6 +4,7 @@ excerpt: >-
   Uma marca forte é aquela que o USPTO registra e que um tribunal faz valer. Os cinco níveis de distintividade e por que nomes descritivos custam mais com o tempo.
 category: Intellectual Property
 lang: pt
+translationGroup: what-makes-a-strong-trademark
 service: trademark-law
 tags:
   - Intellectual Property

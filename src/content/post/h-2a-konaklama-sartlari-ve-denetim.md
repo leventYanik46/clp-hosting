@@ -4,6 +4,7 @@ excerpt: >-
   H-2A işverenleri, her gün evine dönemeyecek işçilere denetlenmiş ücretsiz konaklama sağlamalıdır. Hangi standartların uygulandığını ve sertifikasyonu neyin geciktirdiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2a-housing-requirements
 service: h-2a-visa
 tags:
   - Immigration

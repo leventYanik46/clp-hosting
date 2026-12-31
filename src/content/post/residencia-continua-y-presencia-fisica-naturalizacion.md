@@ -4,6 +4,7 @@ excerpt: >-
   Los viajes pueden costarle años en el camino a la ciudadanía. Cómo cuenta USCIS la residencia continua y la presencia física, y qué viajes reinician el conteo.
 category: Immigration Law
 lang: es
+translationGroup: continuous-residence-vs-physical-presence
 service: citizenship-status-and-travel
 tags:
   - Immigration

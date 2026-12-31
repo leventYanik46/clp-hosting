@@ -4,6 +4,7 @@ excerpt: >-
   Federal law lets a child file for SIJS until 21, but the state court that issues the findings may lose jurisdiction at 18. Timing decides many SIJS cases.
 category: Immigration Law
 lang: en
+translationGroup: sijs-age-out-deadlines
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

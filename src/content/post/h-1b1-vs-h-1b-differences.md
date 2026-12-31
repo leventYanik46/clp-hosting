@@ -4,6 +4,7 @@ excerpt: >-
   The H-1B1 skips the lottery but trades away dual intent, three-year validity, and H-4 spouse work. Here is the side-by-side for Chile and Singapore nationals.
 category: Business Immigration Law
 lang: en
+translationGroup: h-1b1-vs-h-1b-differences
 service: h-1b1-visa
 tags:
   - Immigration

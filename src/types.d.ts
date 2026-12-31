@@ -35,6 +35,9 @@ export interface Post {
   /** Slug of the practice-area page this post supports (see src/utils/relatedService.ts). */
   service?: string;
 
+  /** Shared by a post and its translations (see src/content.config.ts). */
+  translationGroup?: string;
+
   /**  */
   metadata?: MetaData;
   seo?: SeoData;

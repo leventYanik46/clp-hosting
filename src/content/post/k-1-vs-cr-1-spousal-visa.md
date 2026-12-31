@@ -4,6 +4,7 @@ excerpt: >-
   Marry here on a K-1 or marry abroad and enter on a CR-1? It turns on where you can marry, work and travel after arrival, cost and the fiancé's history.
 category: Immigration Law
 lang: en
+translationGroup: k-1-vs-cr-1-spousal-visa
 service: k-1-fiance-visa
 tags:
   - Immigration

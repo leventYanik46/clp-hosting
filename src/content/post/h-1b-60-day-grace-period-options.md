@@ -4,6 +4,7 @@ excerpt: >-
   Lose an H-1B job and the clock starts the next day. Here is how the 60-day grace period works, what you can file inside it, and what happens on day 61.
 category: Immigration Law
 lang: en
+translationGroup: h-1b-60-day-grace-period-options
 service: change-and-extension-of-status
 tags:
   - Immigration

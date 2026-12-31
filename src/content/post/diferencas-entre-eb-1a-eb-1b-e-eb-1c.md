@@ -4,6 +4,7 @@ excerpt: >-
   As três dispensam a certificação trabalhista, mas diferem em quem protocola, no que é avaliado e na portabilidade do caso. Um guia lado a lado para escolher.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1a-vs-eb-1b-vs-eb-1c
 service: eb-1-green-card
 tags:
   - Immigration

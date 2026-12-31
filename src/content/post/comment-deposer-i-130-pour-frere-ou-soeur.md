@@ -4,6 +4,7 @@ excerpt: >-
   Seul un citoyen américain âgé de 21 ans ou plus peut déposer un I-130 pour un frère ou une sœur. Qui est admissible, quelles preuves établissent le lien et ce qui suit l'approbation.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-file-i-130-for-sibling
 service: sibling-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A knockout search screens obvious conflicts in the USPTO database. A comprehensive trademark search reaches state, common-law and web sources. When each fits.
 category: Intellectual Property
 lang: en
+translationGroup: knockout-search-vs-comprehensive-trademark-search
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

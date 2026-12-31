@@ -4,6 +4,7 @@ excerpt: >-
   Vasiyetname probate sürecinden geçer, fonlanmış bir yaşam tröstü ise bu süreçten kaçınır. Maliyet, mahremiyet, ehliyetsizlik ve kontrol açısından karşılaştırma ve tröste kimin ihtiyacı olduğu.
 category: Trusts & Estates
 lang: tr
+translationGroup: revocable-living-trust-vs-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

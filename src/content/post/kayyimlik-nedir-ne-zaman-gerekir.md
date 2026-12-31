@@ -4,6 +4,7 @@ excerpt: >-
   Kayyımlık, bir kişiye başka bir yetişkinin mali işleri üzerinde mahkeme kararıyla yetki verir. Neyi kapsadığı, vesayetten farkı ve kimlerin buna ihtiyaç duyduğu.
 category: Trusts & Estates
 lang: tr
+translationGroup: what-is-conservatorship-when-needed
 service: conservatorship
 tags:
   - Estate Planning

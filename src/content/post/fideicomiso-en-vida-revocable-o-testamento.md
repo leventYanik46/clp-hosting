@@ -4,6 +4,7 @@ excerpt: >-
   Un testamento pasa por el proceso testamentario y un fideicomiso en vida fondeado lo evita. Compare costo, privacidad, incapacidad y control, y vea quién necesita uno.
 category: Trusts & Estates
 lang: es
+translationGroup: revocable-living-trust-vs-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

@@ -11,8 +11,8 @@ or_text: ou remplissez notre
 instagram: https://www.instagram.com/capitollawpartners/
 facebook: https://www.facebook.com/CapitolLaw/
 linkedin: https://www.linkedin.com/company/capitollawpartners
-events_announcement_text: Consultez notre
-events_link_text: Evenements
+events_announcement_text: Consultez nos
+events_link_text: Événements
 events_url: /fr/events
 turknetwork_feature_text: Dans TurkNetwork
 turknetwork_feature_url: /fr/events/capitol-law-partners-dans-le-magazine-turknetwork

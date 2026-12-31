@@ -4,6 +4,7 @@ excerpt: >-
   Pour prouver la négligence, il faut établir l'obligation de diligence, le manquement, le lien de causalité et le préjudice. Voici les preuves utiles et les points faibles.
 category: Personal Injury Law
 lang: fr
+translationGroup: how-to-prove-negligence-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   APA davası, kanunu yanlış yorumlayan veya kaydı görmezden gelen bir USCIS ret kararının federal hâkimce iptalini ister. Mahkeme yeni bir şey değil, USCIS dosyasını inceler.
 category: Immigration Law
 lang: tr
+translationGroup: apa-lawsuit-uscis-denial
 service: immigration-litigation
 tags:
   - Immigration

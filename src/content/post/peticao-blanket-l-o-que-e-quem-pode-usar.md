@@ -4,6 +4,7 @@ excerpt: >-
   A petição blanket L permite que grandes grupos multinacionais enviem gerentes e especialistas aos EUA pelo consulado, sem uma nova petição ao USCIS a cada vez.
 category: Business Immigration Law
 lang: pt
+translationGroup: blanket-l-petition-explained
 service: l-1a-visa
 tags:
   - Immigration

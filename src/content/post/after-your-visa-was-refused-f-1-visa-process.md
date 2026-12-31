@@ -159,16 +159,16 @@ At Capitol Law Partners, our goal is to expertly manage the entire p
 
 📞 **Contact us.** 
 
-[🔗Instagram](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[🔗Instagram](https://www.instagram.com/capitollawpartners/) 
 
 More: 
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 *Need help with this topic? See our [F-1 Student Visa](/practice-area/key-services/f-1-visa) page or [schedule a consultation](/schedule).*

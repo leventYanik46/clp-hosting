@@ -4,6 +4,7 @@ excerpt: >-
   La audiencia de fianza es independiente del caso de deportación. El juez hace dos preguntas: ¿es esta persona un peligro y se presentará a sus audiencias? Así se responden ambas.
 category: Immigration Law
 lang: es
+translationGroup: ice-detention-bond-hearing-explained
 service: immigration-detention-and-bond
 tags:
   - Immigration

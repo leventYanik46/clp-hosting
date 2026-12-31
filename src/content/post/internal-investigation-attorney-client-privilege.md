@@ -4,6 +4,7 @@ excerpt: >-
   Privilege can protect an internal investigation or compliance audit, but only if counsel directs it for legal advice and the company guards the results.
 category: Corporate & Business Law
 lang: en
+translationGroup: internal-investigation-attorney-client-privilege
 service: risk-management-and-legal-compliance
 tags:
   - Business law

@@ -6,6 +6,7 @@ excerpt: >-
   Başvuru Yapmak İçin Gerekli Şartlar..
 category: Green Card
 lang: tr
+translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents
 image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
@@ -26,8 +27,6 @@ seo:
     https://capitollawpartners.com/tr/kimler-anne-ve-babasi-icin-green-card-basvurusu-yapabilir
   title: "Kimler ebeveynleri için green card başvurusu yapabilir?"
 ---
-# Kimler Anne ve Babası İçin Green Card Başvurusu Yapabilir?
-
 Amerika’da yaşayan ve vatandaşlık almış birçok kişinin aklındaki en önemli sorulardan biri şudur:
 
 ## *Anne ve babam için Green Card başvurusu yapabilir miyim?*

@@ -4,6 +4,7 @@ excerpt: >-
   Una opinión de disponibilidad de marca convierte un informe de búsqueda en un juicio legal: qué marcas importan, cuánto riesgo plantea cada una y qué hacer antes de presentar.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-availability-opinion-explained
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   One filing through the USPTO can reach dozens of countries under the Madrid Protocol, but the result rides on your U.S. mark for five years. Here are the steps.
 category: Intellectual Property
 lang: en
+translationGroup: madrid-protocol-international-trademark-process
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

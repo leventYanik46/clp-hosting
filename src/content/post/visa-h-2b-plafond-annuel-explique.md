@@ -4,6 +4,7 @@ excerpt: >-
   Le plafond H-2B est de 66 000 travailleurs par an, en deux moitiés de 33 000. Voici le décompte de l'USCIS, les exemptions et les options des employeurs une fois le plafond atteint.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2b-visa-cap-explained
 service: h-2b-visa
 tags:
   - Immigration

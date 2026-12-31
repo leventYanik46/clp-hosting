@@ -4,6 +4,7 @@ excerpt: >-
   The Copyright Office's eCO system takes an application, a deposit copy, and a fee. Here is each step, the choices that matter, and what sets the effective date.
 category: Intellectual Property
 lang: en
+translationGroup: how-to-register-a-copyright-online
 service: copyright-registration
 tags:
   - Intellectual Property
@@ -11,11 +12,11 @@ tags:
 image: ~/assets/images/practice-areas/press-camera.jpg
 publishDate: 2026-09-12T14:05:55.245-04:00
 metadata:
-  title: "Register a Copyright Online: Steps and Choices"
+  title: "Copyright Registration in 6 Steps: Forms, Deposit, Timing"
   description: >-
     How to register a copyright online with the U.S. Copyright Office: choosing the application type, completing the form, uploading the deposit, and what follows.
 seo:
-  title: "Register a Copyright Online: Steps and Choices"
+  title: "Copyright Registration in 6 Steps: Forms, Deposit, Timing"
   description: >-
     How to register a copyright online with the U.S. Copyright Office: choosing the application type, completing the form, uploading the deposit, and what follows.
 ---

@@ -4,6 +4,7 @@ excerpt: >-
   Landlords ask new businesses for a personal guaranty because the LLC has no track record. Here is what you are signing and the limits you can negotiate.
 category: Real Estate
 lang: en
+translationGroup: personal-guaranty-commercial-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

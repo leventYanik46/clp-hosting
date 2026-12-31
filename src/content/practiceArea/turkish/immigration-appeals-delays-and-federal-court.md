@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Göçmenlik İtirazları ve Federal Mahkeme Avukatı | Genel Bakış"
+  title: "Göçmenlik İtirazları ve Federal Mahkeme Avukatı"
   description: >-
     Mandamus, habeas corpus, BIA itirazları, APA davaları ve FOIA talepleri tek
     bir dava ekibinden. Washington DC, Virginia ve New York ofisleri.
@@ -144,7 +144,7 @@ faq:
       yer alırız ve bir dosya gerektirdiğinde diğer federal mahkemelerde de
       kabul talep edebiliriz.
 seo:
-  title: "Göçmenlik İtirazları ve Federal Mahkeme Avukatı | Genel Bakış"
+  title: "Göçmenlik İtirazları ve Federal Mahkeme Avukatı"
   description: >-
     Mandamus, habeas corpus, BIA itirazları, APA davaları ve FOIA talepleri tek
     bir dava ekibinden. Washington DC, Virginia ve New York ofisleri.

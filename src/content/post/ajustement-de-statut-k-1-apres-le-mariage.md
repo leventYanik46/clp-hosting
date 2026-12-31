@@ -4,6 +4,7 @@ excerpt: >-
   Le visa K-1 prend fin avec le mariage ; la green card passe par le formulaire I-485. Le dossier d'ajustement K-1, le travail et les voyages pendant l'examen, et les règles propres au K-1.
 category: Immigration Law
 lang: fr
+translationGroup: k-1-adjustment-of-status-after-marriage
 service: k-1-fiance-visa
 tags:
   - Immigration

@@ -2,8 +2,8 @@
 metadata:
   title: "Advogado de Green Card para Irmãos | Categoria F4"
   description: >-
-    Advogados de green card para irmãos na categoria F4: petições I-130 para
-    irmão e irmã e espera no Visa Bulletin. Escritórios em Washington DC, Virgínia e Nova York.
+    Advogados de green card para irmãos na categoria F4: petições I-130 e espera
+    no Visa Bulletin. Escritórios em Washington DC, Virgínia e Nova York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -173,8 +173,8 @@ faq:
 seo:
   title: "Advogado de Green Card para Irmãos | Categoria F4"
   description: >-
-    Advogados de green card para irmãos na categoria F4: petições I-130 para
-    irmão e irmã e espera no Visa Bulletin. Escritórios em Washington DC, Virgínia e Nova York.
+    Advogados de green card para irmãos na categoria F4: petições I-130 e espera
+    no Visa Bulletin. Escritórios em Washington DC, Virgínia e Nova York.
   schema:
     mode: merge
     includeBreadcrumbs: true

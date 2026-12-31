@@ -4,6 +4,7 @@ excerpt: >-
   Una denegación de USCIS puede apelarse ante la AAO o impugnarse con una moción en el Formulario I-290B, pero solo dentro de 30 días. Qué opción conviene y qué casos van a otra instancia.
 category: Immigration Law
 lang: es
+translationGroup: how-to-appeal-uscis-denial-form-i-290b
 service: bia-appeals-and-motions
 tags:
   - Immigration

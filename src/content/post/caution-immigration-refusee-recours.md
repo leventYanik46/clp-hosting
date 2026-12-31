@@ -4,6 +4,7 @@ excerpt: >-
   Un refus de caution n'est pas la fin. Quatre voies restent ouvertes : un appel devant le BIA sous 30 jours, une nouvelle demande sur faits nouveaux, une demande à l'ICE et l'habeas corpus fédéral.
 category: Immigration Law
 lang: fr
+translationGroup: immigration-bond-denied-next-steps
 service: immigration-detention-and-bond
 tags:
   - Immigration

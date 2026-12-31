@@ -4,6 +4,7 @@ excerpt: >-
   O que acontece em um caso de EB-1B desde o dia em que o departamento aceita patrocinar até o dia em que o green card chega, e o que cada parte precisa fazer em cada etapa.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1b-process-step-by-step
 service: eb-1b-green-card
 tags:
   - Immigration

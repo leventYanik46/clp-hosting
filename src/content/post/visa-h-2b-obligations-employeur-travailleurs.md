@@ -4,6 +4,7 @@ excerpt: >-
   Les employeurs H-2B s'engagent sur les salaires, les heures, le voyage, le recrutement et les registres pour toute la saison. Voici ce que chaque obligation exige et comment le DOL contrôle.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2b-employer-obligations-workers
 service: h-2b-visa
 tags:
   - Immigration

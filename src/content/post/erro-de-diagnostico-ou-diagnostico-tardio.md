@@ -4,6 +4,7 @@ excerpt: >-
   Um erro de diagnóstico só é erro médico quando um profissional cuidadoso teria chegado antes à resposta certa e o atraso realmente mudou o seu resultado.
 category: Personal Injury Law
 lang: pt
+translationGroup: misdiagnosis-delayed-diagnosis-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

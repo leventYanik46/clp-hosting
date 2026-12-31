@@ -4,6 +4,7 @@ excerpt: >-
   Un piéton victime d'un délit de fuite peut être indemnisé même si le conducteur n'est jamais retrouvé, grâce à la garantie conducteur non assuré et, à New York, à un fonds public.
 category: Personal Injury Law
 lang: fr
+translationGroup: hit-and-run-pedestrian-compensation
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

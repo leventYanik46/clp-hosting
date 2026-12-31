@@ -4,6 +4,7 @@ excerpt: >-
   La EAJA puede trasladar sus honorarios legales al gobierno tras una victoria migratoria federal, pero una demanda que termina porque USCIS por fin decidió por lo general no cuenta.
 category: Immigration Law
 lang: es
+translationGroup: eaja-fees-immigration-cases
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Tout dossier de green card pour enfant exige les mêmes preuves de base : votre statut, l'acte de naissance de l'enfant et le lien qui vous unit. La liste par type de lien.
 category: Immigration Law
 lang: fr
+translationGroup: child-green-card-documents-checklist
 service: child-green-card
 tags:
   - Immigration

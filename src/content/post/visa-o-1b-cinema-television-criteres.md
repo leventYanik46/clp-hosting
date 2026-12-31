@@ -4,6 +4,7 @@ excerpt: >-
   Au cinéma et à la télévision, l'O-1B est plus exigeant que pour les autres artistes : réalisations extraordinaires, aucune preuve comparable et deux avis consultatifs.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1b-film-television-standard
 service: o-1b-visa
 tags:
   - Immigration

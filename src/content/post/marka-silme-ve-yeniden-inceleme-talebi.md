@@ -4,6 +4,7 @@ excerpt: >-
   Sicilden silme, markanın hiç kullanılmadığı malları tescilden çıkarır; yeniden inceleme ise iddia edilen tarihte var olmayan kullanımı hedefler. Hangisinin uygun olduğunu zamanlama belirler.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-expungement-vs-reexamination
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   O visto P-2 exige um acordo real de intercâmbio entre uma organização americana e uma estrangeira, com artistas comparáveis nos dois sentidos. Veja quem se encaixa.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-2-visa-reciprocal-exchange-requirements
 service: p-2-visa
 tags:
   - Immigration

@@ -24,6 +24,14 @@
 # Redirect outdated CLP routes → current site routes
 # ─────────────────────────────────────────────────────────────
 
+# The Netlify address serves a second copy of the whole site; send it to the real domain.
+# First, so nothing below can answer for it. Deploy previews have other host names and still work.
+[[redirects]]
+  from = "https://clp-hosting.netlify.app/*"
+  to   = "https://capitollawpartners.com/:splat"
+  status = 301
+  force = true
+
 # Localized terms/privacy moved into the language tree (2026-10-19)
 [[redirects]]
   from = "/terms/turkish/terms"
@@ -898,6 +906,163 @@
 [[redirects]]
   from = "/pt/our-team/mehmet/"
   to   = "/pt/team"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────
+# Dead addresses Google still asks for (Search Console, 2026-12-31).
+# One rule each: Netlify treats /page and /page/ as the same address.
+# ─────────────────────────────────────────────────────────────
+[[redirects]]
+  from = "/home"
+  to   = "/"
+  status = 301
+
+[[redirects]]
+  from = "/forms"
+  to   = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/maps"
+  to   = "/locations"
+  status = 301
+
+[[redirects]]
+  from = "/appointments"
+  to   = "/schedule"
+  status = 301
+
+[[redirects]]
+  from = "/immigration-attorneys"
+  to   = "/practice-area/immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/category/immigration/3"
+  to   = "/category/immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/trademark-"
+  to   = "/practice-area/key-services/trademark-law"
+  status = 301
+
+[[redirects]]
+  from = "/what-is-the-m-1-vis"
+  to   = "/what-is-the-m-1-visa-step-by-step"
+  status = 301
+
+[[redirects]]
+  from = "/chamber-of-commerce-sues-over-trumps-new-100,000-dollar-H-1B-visa-fee"
+  to   = "/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2"
+  status = 301
+
+# Former staff bio pages → the team page
+[[redirects]]
+  from = "/our-team/kemal"
+  to   = "/team"
+  status = 301
+
+[[redirects]]
+  from = "/our-team/selman"
+  to   = "/team"
+  status = 301
+
+[[redirects]]
+  from = "/our-team/shafeek"
+  to   = "/team"
+  status = 301
+
+[[redirects]]
+  from = "/tr/our-team/kemal"
+  to   = "/tr/team"
+  status = 301
+
+[[redirects]]
+  from = "/tr/our-team/selman"
+  to   = "/tr/team"
+  status = 301
+
+[[redirects]]
+  from = "/tr/our-team/shafeek"
+  to   = "/tr/team"
+  status = 301
+
+[[redirects]]
+  from = "/es/our-team/kemal"
+  to   = "/es/team"
+  status = 301
+
+[[redirects]]
+  from = "/es/our-team/selman"
+  to   = "/es/team"
+  status = 301
+
+[[redirects]]
+  from = "/es/our-team/shafeek"
+  to   = "/es/team"
+  status = 301
+
+[[redirects]]
+  from = "/pt/our-team/kemal"
+  to   = "/pt/team"
+  status = 301
+
+[[redirects]]
+  from = "/pt/our-team/selman"
+  to   = "/pt/team"
+  status = 301
+
+[[redirects]]
+  from = "/pt/our-team/shafeek"
+  to   = "/pt/team"
+  status = 301
+
+[[redirects]]
+  from = "/fr/our-team/kemal"
+  to   = "/fr/team"
+  status = 301
+
+[[redirects]]
+  from = "/fr/our-team/selman"
+  to   = "/fr/team"
+  status = 301
+
+[[redirects]]
+  from = "/fr/our-team/shafeek"
+  to   = "/fr/team"
+  status = 301
+
+# Placeholder service page, removed
+[[redirects]]
+  from = "/practice-area/key-services/example-service"
+  to   = "/practice-area/general-counsel-services"
+  status = 301
+
+[[redirects]]
+  from = "/tr/practice-area/key-services/example-service"
+  to   = "/tr/practice-area/general-counsel-services"
+  status = 301
+
+[[redirects]]
+  from = "/es/practice-area/key-services/example-service"
+  to   = "/es/practice-area/general-counsel-services"
+  status = 301
+
+[[redirects]]
+  from = "/pt/practice-area/key-services/example-service"
+  to   = "/pt/practice-area/general-counsel-services"
+  status = 301
+
+[[redirects]]
+  from = "/fr/practice-area/key-services/example-service"
+  to   = "/fr/practice-area/general-counsel-services"
+  status = 301
+
+# Post about a Chicago office the firm does not have, removed
+[[redirects]]
+  from = "/chicago-immigration-attorneys-at-capitol-law-partners"
+  to   = "/practice-area/immigration-law"
   status = 301
 
 # Sitemap canonicalization

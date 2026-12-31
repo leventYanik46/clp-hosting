@@ -4,6 +4,7 @@ excerpt: >-
   A maioria das disputas de PI termina em acordo, licença ou acordo de coexistência. Veja como negociação, mediação, arbitragem e o TTAB se comparam a uma ação judicial.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-dispute-mediation-arbitration-settlement
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   A due diligence na compra de uma empresa significa ler contratos, registros e passivos antes de se comprometer. Veja o que pedir e o que os achados mudam.
 category: Corporate & Business Law
 lang: pt
+translationGroup: due-diligence-checklist-buying-a-business
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

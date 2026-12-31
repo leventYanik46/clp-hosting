@@ -4,6 +4,7 @@ excerpt: >-
   Good contract negotiation is preparation, not posturing. Rank what matters, redline with reasons, trade instead of conceding, and keep the deal moving.
 category: Corporate & Business Law
 lang: en
+translationGroup: how-to-negotiate-business-contract
 service: contract-drafting-review-negotiation
 tags:
   - Business law

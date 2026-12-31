@@ -2,6 +2,7 @@
 title: "Know Your Rights: Legal Rights During ICE Enforcement"
 excerpt: Join Capitol Law Partners attorney Esra Nur for a free live webinar in Turkish about your legal rights during ICE enforcement.
 lang: en
+translationGroup: know-your-rights-ice-webinar
 image: ~/assets/images/webinar-esra-wide.png
 detailImage: ~/assets/images/webinar-esra-wide.png
 category: Webinar
@@ -13,9 +14,9 @@ publishDate: 2026-08-13T16:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/events/know-your-rights-ice-webinar
   description: Join attorney Esra Nur on August 20, 2026, for a free live Turkish-language webinar about your legal rights during ICE enforcement.
-  title: "Know Your Rights During ICE Enforcement Webinar | Capitol Law Partners"
+  title: "Know Your Rights During ICE Enforcement Webinar"
 seo:
-  title: "Know Your Rights During ICE Enforcement Webinar | Capitol Law Partners"
+  title: "Know Your Rights During ICE Enforcement Webinar"
   description: Join attorney Esra Nur on August 20, 2026, for a free live Turkish-language webinar about your legal rights during ICE enforcement.
   canonicalOverride: https://capitollawpartners.com/events/know-your-rights-ice-webinar
 ---

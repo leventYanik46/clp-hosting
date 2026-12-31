@@ -4,6 +4,7 @@ excerpt: >-
   À la fin de la formation H-3, vous faites face au plafond de deux ans, à la règle des six mois à l'étranger avant un nouveau statut H ou L et à un délai de grâce court. Les suites réalistes.
 category: Business Immigration Law
 lang: fr
+translationGroup: after-h-3-training-ends-options
 service: h-3-visa
 tags:
   - Immigration

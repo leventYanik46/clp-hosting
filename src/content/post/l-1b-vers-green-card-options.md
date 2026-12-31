@@ -4,6 +4,7 @@ excerpt: >-
   Les salariés L-1B ne peuvent pas utiliser la voie EB-1C des gestionnaires et passent donc surtout par PERM ou une dérogation dans l'intérêt national. Voici chaque voie face au compteur L-1B.
 category: Business Immigration Law
 lang: fr
+translationGroup: l-1b-to-green-card-options
 service: l-1b-visa
 tags:
   - Immigration

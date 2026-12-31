@@ -4,6 +4,7 @@ excerpt: >-
   O L-1A de novo escritório permite que uma empresa estrangeira envie um executivo ou gerente para abrir sua primeira operação nos EUA. Veja o que o USCIS exige.
 category: Business Immigration Law
 lang: pt
+translationGroup: new-office-l-1a-petition-requirements
 service: l-1a-visa
 tags:
   - Immigration

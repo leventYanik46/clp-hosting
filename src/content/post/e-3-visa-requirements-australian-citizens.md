@@ -4,6 +4,7 @@ excerpt: >-
   Australian citizenship, a specialty occupation job offer, a certified LCA, and a qualifying degree. Here is how each E-3 requirement is judged.
 category: Business Immigration Law
 lang: en
+translationGroup: e-3-visa-requirements-australian-citizens
 service: e-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   ABD'de her türlü habercilik için gazetecilerin B-1 veya ESTA değil, I vizesi alması gerekir. Eğlence ekiplerinin ise O veya P vizesine ihtiyacı vardır. Hangisinin geçerli olduğunu açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: i-visa-vs-b1-vs-o1-media
 service: i-visa
 tags:
   - Immigration

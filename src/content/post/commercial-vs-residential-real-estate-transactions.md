@@ -4,6 +4,7 @@ excerpt: >-
   Residential deals run on standard forms and consumer rules. Commercial deals run on negotiated contracts and due diligence. Here is what changes and why.
 category: Real Estate
 lang: en
+translationGroup: commercial-vs-residential-real-estate-transactions
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

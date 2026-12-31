@@ -4,6 +4,7 @@ excerpt: >-
   Para probar la negligencia médica necesita el expediente completo, un experto calificado y una teoría de causalidad que resista a los expertos de la defensa. Así se hace.
 category: Personal Injury Law
 lang: es
+translationGroup: how-to-prove-medical-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

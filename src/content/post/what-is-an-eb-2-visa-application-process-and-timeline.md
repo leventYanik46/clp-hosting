@@ -13,6 +13,7 @@ image: /images/pexels-travis-saylor-271738-951382.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-09-14T11:34:00.000Z
+translationGroup: what-is-an-eb-2-visa-application-process-and-timeline
 metadata:
   canonical: >-
     https://capitollawpartners.com/what-is-an-eb-2-visa-application-process-and-timeline

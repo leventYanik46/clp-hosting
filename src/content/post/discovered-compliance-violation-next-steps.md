@@ -4,6 +4,7 @@ excerpt: >-
   Finding a compliance problem inside your company starts a clock. Stop the conduct, preserve records, investigate under privilege, then decide on disclosure.
 category: Corporate & Business Law
 lang: en
+translationGroup: discovered-compliance-violation-next-steps
 service: risk-management-and-legal-compliance
 tags:
   - Business law

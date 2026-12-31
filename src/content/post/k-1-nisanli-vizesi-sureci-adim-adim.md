@@ -4,6 +4,7 @@ excerpt: >-
   K-1 nişanlı vizesi süreci USCIS, Ulusal Vize Merkezi ve bir konsolosluk üzerinden belirli bir sırayla ilerler. Her aşama ve dosyaların takıldığı noktalar.
 category: Immigration Law
 lang: tr
+translationGroup: k-1-fiance-visa-process-steps
 service: k-1-fiance-visa
 tags:
   - Immigration

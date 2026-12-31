@@ -47,7 +47,7 @@ This flexibility makes EB-3 a popular option for both employers seeking talent a
 
 \*About employer sponsorship. 
 
-🔗[Click here for detailed information on sponsored Green Card applications.](https://capitollawpartners.com/how-to-get-a-green-card)
+🔗[Click here for detailed information on sponsored Green Card applications.](https://capitollawpartners.com/howtogetagreencard)
 
 
 **The Application Process** 

@@ -4,6 +4,7 @@ excerpt: >-
   USCIS birçok L-1A dilekçesini, iş tanımı bizzat yürütülen operasyonel bir iş gibi okunduğu için reddeder. Yönetici sıfatının tanımı ve kâğıt üzerinde nasıl kanıtlanacağı.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1a-managerial-capacity-requirements
 service: l-1a-visa
 tags:
   - Immigration

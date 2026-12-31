@@ -4,6 +4,7 @@ excerpt: >-
   Una moción aporta pruebas nuevas; la otra sostiene que la decisión fue errónea. Plazos, requisitos y estrategia de las mociones para reabrir y para reconsiderar.
 category: Immigration Law
 lang: es
+translationGroup: motion-to-reopen-vs-motion-to-reconsider
 service: bia-appeals-and-motions
 tags:
   - Immigration

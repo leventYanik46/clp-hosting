@@ -6,6 +6,7 @@ excerpt: >-
   Application Requirements...
 category: Green Card
 lang: en
+translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents
 image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
@@ -16,16 +17,14 @@ metadata:
   description: >-
     How to Get a Green Card for Your Parents? Can I apply for a Green Card for
     my parents? What are the application requirements? 
-  title: "How to Get a Green Card for Your Parents | Capitol Law Partners Blog"
+  title: "Green Card for Parents: Who Qualifies and How to Apply"
 seo:
   description: >-
     How to Get a Green Card for Your Parents? Can I apply for a Green Card for
     my parents? What are the application requirements? 
   canonicalOverride: https://capitollawpartners.com/how-to-get-a-green-card-for-your-parents
-  title: "How to Get a Green Card for Your Parents | Capitol Law Partners Blog"
+  title: "Green Card for Parents: Who Qualifies and How to Apply"
 ---
-# How to Get a Green Card for Your Parents
-
 One of the most common questions U.S. citizens ask after obtaining their citizenship is:
 
 ## *Can I apply for a Green Card for my parents?*
@@ -87,13 +86,13 @@ At [Capitol Law Partners](https://capitollawpartners.com/), we evaluate parent s
 If you are considering applying for a Green Card for your parents, professional legal guidance from the very beginning can make a meaningful difference in both the process and the outcome.
 
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📩 [info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📩 [info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 🔗[Instagram](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)[](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==) 
 

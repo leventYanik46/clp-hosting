@@ -4,6 +4,7 @@ excerpt: >-
   Une office action définitive laisse trois voies : la demande de réexamen, le recours devant le Trademark Trial and Appeal Board ou l'abandon. Le fonctionnement de chacune.
 category: Intellectual Property
 lang: fr
+translationGroup: final-office-action-trademark-next-steps
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

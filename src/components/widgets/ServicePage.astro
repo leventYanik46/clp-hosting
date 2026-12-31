@@ -11,6 +11,8 @@ import {
   getAlternateOgLocalesForLangs,
   stripLangPrefix,
 } from '~/data/seo';
+import { getHeroImageAlt } from '~/utils/heroImageAlt';
+import { getServiceBreadcrumb } from '~/utils/relatedService';
 
 export interface Props {
   entry: CollectionEntry<'practiceArea'>;
@@ -21,13 +23,14 @@ export interface Props {
 const { entry, lang, availableLangs } = Astro.props;
 const { metadata, seo, post, contactForm, hero, faq } = entry.data;
 const postImageSrc = typeof post.image === 'string' ? post.image : post.image?.src;
-const serviceSlug = entry.id.split('/').pop() ?? '';
 const pinnedPosts = seo?.strategy?.internalLinks ?? [];
 
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname, DEFAULT_SEO_LANG);
-const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, true);
-const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, true);
+const serviceSlug = routePath.split('/').pop() ?? '';
+const breadcrumb = await getServiceBreadcrumb(serviceSlug, post.title, lang);
+const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, false);
+const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, false);
 ---
 
 <Layout
@@ -36,6 +39,7 @@ const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, t
   faq={faq}
   languageAlternates={languageAlternates}
   ogLocaleAlternates={ogLocaleAlternates}
+  breadcrumb={breadcrumb}
 >
   <section class="py-2 sm:py-6 lg:py-8 mx-auto">
     {
@@ -74,7 +78,7 @@ const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, t
               class="max-w-full lg:max-w-[900px] mx-auto mb-6 sm:rounded-md bg-gray-400"
               widths={[400, 900]}
               sizes="(max-width: 900px) 400px, 900px"
-              alt=""
+              alt={getHeroImageAlt(postImageSrc, lang)}
               width={900}
               height={506}
               loading="eager"

@@ -4,6 +4,7 @@ excerpt: >-
   A litigation hold is due once a lawsuit or investigation is reasonably anticipated, often before anyone sues. Here is the trigger, the scope, and the steps.
 category: Corporate & Business Law
 lang: en
+translationGroup: litigation-hold-notice-for-businesses
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

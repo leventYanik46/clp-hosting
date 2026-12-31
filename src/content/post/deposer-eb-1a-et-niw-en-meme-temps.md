@@ -4,6 +4,7 @@ excerpt: >-
   Deux pétitions I-140 peuvent avancer en parallèle, chacune jugée séparément. Quand un double dépôt EB-1A et NIW se justifie, les dates de priorité et les compromis.
 category: Business Immigration Law
 lang: fr
+translationGroup: file-eb-1a-and-niw-together
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Quitter le pays peut entraîner l'abandon d'une demande en cours et laisser une autre intacte. La règle applicable aux formulaires I-539, I-129, I-485, I-131 et N-400.
 category: Immigration Law
 lang: fr
+translationGroup: travel-while-immigration-application-pending
 service: citizenship-status-and-travel
 tags:
   - Immigration

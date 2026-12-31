@@ -4,6 +4,7 @@ excerpt: >-
   Une pétition SIJS approuvée n'est pas une green card. Le jeune attend un numéro de visa EB-4, puis dépose le formulaire I-485 selon des règles qui pardonnent l'entrée irrégulière.
 category: Immigration Law
 lang: fr
+translationGroup: sijs-green-card-adjustment-of-status
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

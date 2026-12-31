@@ -4,6 +4,7 @@ excerpt: >-
   An EB-1C I-140 rests on four kinds of proof: the corporate link, active business, managerial duties on both sides, and ability to pay. Here is what to gather.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1c-i-140-evidence-checklist
 service: eb-1c-green-card
 tags:
   - Immigration

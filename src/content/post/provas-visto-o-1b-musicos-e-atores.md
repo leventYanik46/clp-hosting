@@ -4,6 +4,7 @@ excerpt: >-
   Os documentos que atendem a cada critério do O-1B para músicos e atores, de programas de espetáculo e dados de paradas a cartas sindicais, e como provar a reputação de uma casa.
 category: Business Immigration Law
 lang: pt
+translationGroup: o-1b-evidence-checklist-musicians-actors
 service: o-1b-visa
 tags:
   - Immigration

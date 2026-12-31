@@ -4,6 +4,7 @@ excerpt: >-
   Her çocuk green card dosyası aynı temel kanıtları ister: sizin statünüz, çocuğun doğum kaydı ve aranızdaki bağ. İlişki türüne göre belge kontrol listesi.
 category: Immigration Law
 lang: tr
+translationGroup: child-green-card-documents-checklist
 service: child-green-card
 tags:
   - Immigration

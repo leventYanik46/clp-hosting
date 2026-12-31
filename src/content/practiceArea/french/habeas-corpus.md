@@ -2,9 +2,9 @@
 metadata:
   title: "Avocat habeas corpus | Détention par l'ICE"
   description: >-
-    Avocats en habeas corpus qui contestent devant les tribunaux fédéraux la
-    détention illégale ou prolongée par l'ICE. Bureaux à Washington DC, en
-    Virginie et à New York.
+    Avocats en habeas corpus qui contestent devant un juge fédéral la détention
+    illégale ou prolongée par l'ICE. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -191,9 +191,9 @@ faq:
 seo:
   title: "Avocat habeas corpus | Détention par l'ICE"
   description: >-
-    Avocats en habeas corpus qui contestent devant les tribunaux fédéraux la
-    détention illégale ou prolongée par l'ICE. Bureaux à Washington DC, en
-    Virginie et à New York.
+    Avocats en habeas corpus qui contestent devant un juge fédéral la détention
+    illégale ou prolongée par l'ICE. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

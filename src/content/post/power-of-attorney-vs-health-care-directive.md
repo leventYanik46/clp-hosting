@@ -4,6 +4,7 @@ excerpt: >-
   A durable power of attorney covers money and property; a health care directive covers medical decisions. Here is what each does and what happens without them.
 category: Trusts & Estates
 lang: en
+translationGroup: power-of-attorney-vs-health-care-directive
 service: estate-planning
 tags:
   - Estate Planning

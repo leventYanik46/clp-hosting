@@ -4,6 +4,7 @@ excerpt: >-
   Avukat-müvekkil gizliliği bir şirket içi soruşturmayı veya uyum denetimini koruyabilir; ancak yalnızca süreci hukuki danışmanlık için avukat yönetirse ve şirket sonuçları korursa.
 category: Corporate & Business Law
 lang: tr
+translationGroup: internal-investigation-attorney-client-privilege
 service: risk-management-and-legal-compliance
 tags:
   - Business law

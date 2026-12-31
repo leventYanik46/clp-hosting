@@ -4,6 +4,7 @@ excerpt: >-
   Un refus pour caractère simplement descriptif selon la section 2(e)(1) admet trois réponses : caractère évocateur, caractère distinctif acquis ou registre supplémentaire.
 category: Intellectual Property
 lang: fr
+translationGroup: merely-descriptive-trademark-refusal-options
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

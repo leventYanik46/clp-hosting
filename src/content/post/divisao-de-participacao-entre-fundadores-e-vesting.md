@@ -4,6 +4,7 @@ excerpt: >-
   A divisão igual parece justa no primeiro dia e gera brigas no segundo ano. Como dividir a participação dos fundadores, definir vesting com cliff e cumprir o prazo da 83(b).
 category: Corporate & Business Law
 lang: pt
+translationGroup: founder-equity-split-and-vesting
 service: business-formation-structuring
 tags:
   - Business law

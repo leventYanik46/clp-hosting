@@ -4,6 +4,7 @@ excerpt: >-
   Le conducteur qui renverse un piéton n'est pas toujours fautif. Tout se joue sur la priorité, ce que chacun pouvait voir et une règle d'État qui peut exclure l'indemnisation.
 category: Personal Injury Law
 lang: fr
+translationGroup: who-is-at-fault-car-hits-pedestrian
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

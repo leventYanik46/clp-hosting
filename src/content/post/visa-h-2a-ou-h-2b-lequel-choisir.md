@@ -4,6 +4,7 @@ excerpt: >-
   C'est le travail qui décide : agricole, il relève du H-2A ; autre travail saisonnier, du H-2B. Là où la frontière est floue, plafond, salaires, logement et dates de dépôt font la différence.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2a-vs-h-2b-which-visa
 service: h-2a-visa
 tags:
   - Immigration

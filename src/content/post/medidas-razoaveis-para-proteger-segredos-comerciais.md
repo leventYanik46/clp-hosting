@@ -4,6 +4,7 @@ excerpt: >-
   Os tribunais perguntam o que você realmente fez para manter a informação em sigilo. Veja o checklist em camadas, de NDAs e controles de acesso a entrevistas de desligamento.
 category: Intellectual Property
 lang: pt
+translationGroup: reasonable-measures-to-protect-trade-secrets
 service: trade-secret-protection
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Une action en annulation de marque peut viser un enregistrement sur presque tous les motifs pendant ses cinq premières années. Ensuite, la liste se réduit fortement.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-cancellation-proceeding-grounds
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

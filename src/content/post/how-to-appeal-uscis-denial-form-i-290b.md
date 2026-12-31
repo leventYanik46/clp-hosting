@@ -4,6 +4,7 @@ excerpt: >-
   A USCIS denial can be appealed to the AAO or challenged by motion on Form I-290B, but only within 30 days. Which option fits and which denials go elsewhere.
 category: Immigration Law
 lang: en
+translationGroup: how-to-appeal-uscis-denial-form-i-290b
 service: bia-appeals-and-motions
 tags:
   - Immigration

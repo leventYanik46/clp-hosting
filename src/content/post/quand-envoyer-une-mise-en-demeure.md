@@ -4,6 +4,7 @@ excerpt: >-
   Une mise en demeure coûte peu à envoyer et cher si elle est mal envoyée. Confirmez vos droits, réunissez les preuves, pesez le risque d'action déclaratoire, puis écrivez.
 category: Intellectual Property
 lang: fr
+translationGroup: when-to-send-cease-and-desist-letter
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

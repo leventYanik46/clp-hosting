@@ -4,6 +4,7 @@ excerpt: >-
   A breach of contract demand letter should cite the clause, show the harm, set a deadline, and protect your rights without boxing you in. Here is the structure.
 category: Corporate & Business Law
 lang: en
+translationGroup: breach-of-contract-demand-letter
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

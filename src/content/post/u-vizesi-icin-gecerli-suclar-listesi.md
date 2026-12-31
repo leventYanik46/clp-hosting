@@ -4,6 +4,7 @@ excerpt: >-
   U vizesi, listelenen yirmiden fazla suçtan birinin mağduru olan, ciddi zarar gören ve kolluğa yardımcı olan kişileri kapsar. Listede neler var, kimler mağdur sayılır?
 category: Immigration Law
 lang: tr
+translationGroup: u-visa-qualifying-crimes-list
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

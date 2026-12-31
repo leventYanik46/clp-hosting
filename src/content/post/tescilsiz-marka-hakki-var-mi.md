@@ -4,6 +4,7 @@ excerpt: >-
   Evet. ABD'de bir markayı ticarette kullanmak tescilsiz (common-law) marka hakları doğurur, ancak bu haklar itibarınızın ulaştığı yerde biter. USPTO tescili size ne katar?
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-rights-without-registration
 service: trademark-law
 tags:
   - Intellectual Property

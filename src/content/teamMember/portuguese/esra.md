@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Esra Nur Bulan
+  title: "Esra Nur Bulan | Capitol Law Partners"
   description: >-
     Conheça a dedicação de Esra Nur Bulan ao direito de imigração, à proteção
-    humanitária e às petições baseadas em família. Advogada bilíngue fluente em
-    turco e inglês.
+    humanitária e às petições baseadas em família. Advogada fluente em turco e
+    inglês.
 profile:
   id: about
   columns: 2
@@ -128,8 +128,8 @@ seo:
   title: 'Esra Nur Bulan | Capitol Law Partners'
   description: >-
     Conheça a dedicação de Esra Nur Bulan ao direito de imigração, à proteção
-    humanitária e às petições baseadas em família. Advogada bilíngue fluente em
-    turco e inglês.
+    humanitária e às petições baseadas em família. Advogada fluente em turco e
+    inglês.
   schema:
     mode: merge
     includeBreadcrumbs: true

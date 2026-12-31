@@ -4,6 +4,7 @@ excerpt: >-
   EB-1 genellikle günceldir, ta ki olmayana kadar. Birinci tercih vize numaraları nasıl dağıtılır, bazı ülkeler neden bekler ve iki aylık tablo nasıl okunur?
 category: Business Immigration Law
 lang: tr
+translationGroup: visa-bulletin-eb-1-first-preference
 service: eb-1-green-card
 tags:
   - Immigration

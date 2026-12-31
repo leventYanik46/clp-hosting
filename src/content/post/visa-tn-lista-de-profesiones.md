@@ -4,6 +4,7 @@ excerpt: >-
   Solo las profesiones de la lista del T-MEC califican para el estatus TN, cada una con su propio requisito de título o licencia. Esta es la lista y estos son los errores más comunes.
 category: Business Immigration Law
 lang: es
+translationGroup: tn-visa-eligible-professions-list
 service: tn-visa
 tags:
   - Immigration

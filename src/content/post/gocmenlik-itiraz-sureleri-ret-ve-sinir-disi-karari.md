@@ -4,6 +4,7 @@ excerpt: >-
   Göçmenlik itirazlarının çoğu 30 gün içinde yapılmalıdır ve Kurul postaya veriliş tarihini değil, teslim alınma tarihini esas alır. Bir karar çıktığında işlemeye başlayan tüm süreler.
 category: Immigration Law
 lang: tr
+translationGroup: immigration-appeal-deadlines-explained
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

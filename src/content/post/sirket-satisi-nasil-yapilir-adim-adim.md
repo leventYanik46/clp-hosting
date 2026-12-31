@@ -4,6 +4,7 @@ excerpt: >-
   Şirket satışı; hazırlık, gizlilik sözleşmesi, niyet mektubu, inceleme, satın alma sözleşmesi, kapanış ve kapanış sonrası şartlardan oluşur. Her adımı tek tek anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: steps-to-sell-a-business-loi-to-closing
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

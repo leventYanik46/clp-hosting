@@ -4,6 +4,7 @@ excerpt: >-
   Un artiste aux nombreuses dates américaines passe généralement par un agent. Qui peut être agent, ce que doit montrer l'itinéraire et comment ajouter des dates après l'approbation.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1b-agent-petition-touring-artists
 service: o-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A lei federal permite pedir o SIJS até os 21 anos, mas o tribunal estadual que emite as constatações pode perder a jurisdição aos 18. O prazo decide muitos casos de SIJS.
 category: Immigration Law
 lang: pt
+translationGroup: sijs-age-out-deadlines
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

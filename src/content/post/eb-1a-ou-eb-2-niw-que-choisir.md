@@ -4,6 +4,7 @@ excerpt: >-
   Les deux se déposent sans employeur, mais elles n'évaluent pas la même chose. Voici en quoi l'EB-1A et l'EB-2 NIW diffèrent : critère, preuves et attente.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1a-vs-eb-2-niw-comparison
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A P-1 case runs from choosing the petitioner and getting the union consultation through Form I-129, premium processing and the consular interview.
 category: Business Immigration Law
 lang: en
+translationGroup: p-1-visa-petition-process-steps
 service: p-1-visa
 tags:
   - Immigration

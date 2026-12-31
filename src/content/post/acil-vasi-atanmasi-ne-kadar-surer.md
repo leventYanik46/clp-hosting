@@ -4,6 +4,7 @@ excerpt: >-
   Yakın bir zarar tehlikesi altındaki yetişkine mahkeme birkaç gün içinde acil vasi atayabilir, ancak karar dar ve kısa sürelidir. Ne gösterilmeli, sonra ne olur.
 category: Trusts & Estates
 lang: tr
+translationGroup: emergency-temporary-guardianship-how-fast
 service: legal-guardianship
 tags:
   - Estate Planning

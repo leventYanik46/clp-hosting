@@ -4,6 +4,7 @@ excerpt: >-
   Localisez la personne grâce à son numéro A, demandez une audience de caution et veillez à ce qu'elle ne signe rien. Ce que la famille doit faire dans les 48 heures après une arrestation par l'ICE.
 category: Immigration Law
 lang: fr
+translationGroup: get-someone-out-of-ice-detention
 service: immigration-detention-and-bond
 tags:
   - Immigration

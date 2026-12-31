@@ -4,6 +4,7 @@ excerpt: >-
   H-2B kotası yılda 66.000 işçidir ve 33.000'lik iki yarıya bölünür. USCIS'in bunları nasıl saydığını, kimlerin muaf olduğunu ve kota dolunca işverenlerin neler yapabileceğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2b-visa-cap-explained
 service: h-2b-visa
 tags:
   - Immigration

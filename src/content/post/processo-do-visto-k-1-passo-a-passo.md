@@ -4,6 +4,7 @@ excerpt: >-
   O processo do visto K-1 de noivo(a) passa pelo USCIS, pelo Centro Nacional de Vistos e por um consulado, em ordem fixa. Veja cada etapa e onde os casos travam.
 category: Immigration Law
 lang: pt
+translationGroup: k-1-fiance-visa-process-steps
 service: k-1-fiance-visa
 tags:
   - Immigration

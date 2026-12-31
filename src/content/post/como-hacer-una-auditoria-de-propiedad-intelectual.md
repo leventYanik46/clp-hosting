@@ -4,6 +4,7 @@ excerpt: >-
   Una auditoría de propiedad intelectual enumera lo que posee su empresa, confirma quién es realmente el titular y detecta plazos y vacíos antes que un inversionista, un comprador o un infractor.
 category: Intellectual Property
 lang: es
+translationGroup: how-to-conduct-ip-audit
 service: ip-portfolio-management
 tags:
   - Intellectual Property

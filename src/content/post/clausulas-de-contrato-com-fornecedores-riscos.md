@@ -4,6 +4,7 @@ excerpt: >-
   Indenização, limite de responsabilidade, seguro, segurança de dados e condições de saída decidem quem paga quando a relação com um fornecedor falha. Veja o que verificar antes de assinar.
 category: Corporate & Business Law
 lang: pt
+translationGroup: vendor-contract-clauses-legal-risk
 service: risk-management-and-legal-compliance
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Muchas personas en proceso de deportación pueden ajustar su estatus ante el juez. Quién califica, cómo se combinan el I-130 y el I-485 y qué exige la audiencia.
 category: Immigration Law
 lang: es
+translationGroup: green-card-during-removal-proceedings
 service: removal-defense
 tags:
   - Immigration

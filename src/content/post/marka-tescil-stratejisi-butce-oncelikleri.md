@@ -4,6 +4,7 @@ excerpt: >-
   Çoğu şirket her ismi, logoyu ve sloganı aynı anda tescil ettiremez. Marka tescil stratejisi; markaları, sınıfları ve ülkeleri koruduğu gelire göre sıralar.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-filing-strategy-budget-priorities
 service: ip-portfolio-management
 tags:
   - Intellectual Property

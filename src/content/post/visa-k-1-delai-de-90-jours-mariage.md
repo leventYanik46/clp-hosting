@@ -4,6 +4,7 @@ excerpt: >-
   L'admission K-1 dure 90 jours et ne peut pas être prolongée. Ce que signifient un mariage tardif, des fiançailles rompues ou un dépassement de séjour pour le statut et la green card.
 category: Immigration Law
 lang: fr
+translationGroup: k-1-visa-90-day-marriage-deadline
 service: k-1-fiance-visa
 tags:
   - Immigration

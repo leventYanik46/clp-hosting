@@ -4,6 +4,7 @@ excerpt: >-
   Cidadania australiana, uma oferta de emprego em ocupação especializada, uma LCA certificada e um diploma compatível. Veja como cada requisito do E-3 é avaliado.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-3-visa-requirements-australian-citizens
 service: e-3-visa
 tags:
   - Immigration

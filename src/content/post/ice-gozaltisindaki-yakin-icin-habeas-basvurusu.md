@@ -4,6 +4,7 @@ excerpt: >-
   Kişinin yerini bulun, gözaltı kayıtlarını toplayın, kefalet talebine karar verin, ardından doğru bölgede doğru gözetim sorumlusuna karşı başvurun. Aileler için rehber.
 category: Immigration Law
 lang: tr
+translationGroup: how-to-file-habeas-petition-ice-custody
 service: habeas-corpus
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Section 2(e)(1) kapsamındaki tanımlayıcılık reddinin üç cevabı vardır: çağrıştırıcılığı savunmak, kazanılmış ayırt ediciliği ispatlamak veya Yardımcı Sicil'i kullanmak.
 category: Intellectual Property
 lang: tr
+translationGroup: merely-descriptive-trademark-refusal-options
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

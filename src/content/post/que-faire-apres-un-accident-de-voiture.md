@@ -4,6 +4,7 @@ excerpt: >-
   Les sept jours qui suivent un accident décident de la plupart des réclamations : le rapport de police, la première consultation, la déclaration à l'assureur et les preuves.
 category: Personal Injury Law
 lang: fr
+translationGroup: first-week-after-car-accident
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

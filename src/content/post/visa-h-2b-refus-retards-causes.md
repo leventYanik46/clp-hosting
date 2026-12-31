@@ -4,6 +4,7 @@ excerpt: >-
   Les dossiers H-2B échouent au DOL, à l'USCIS ou au consulat, le plus souvent à cause du besoin temporaire, de dates incohérentes, d'erreurs dans l'offre d'emploi ou d'un plafond déjà atteint.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2b-denial-delay-reasons
 service: h-2b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Uma informação é segredo comercial quando tem valor por ser secreta e você adota medidas razoáveis para mantê-la assim. Veja o teste e alguns exemplos.
 category: Intellectual Property
 lang: pt
+translationGroup: what-qualifies-as-a-trade-secret
 service: trade-secret-protection
 tags:
   - Intellectual Property

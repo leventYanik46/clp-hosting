@@ -4,6 +4,7 @@ excerpt: >-
   Le financement, la liste des compétences et la formation médicale déterminent si l'obligation de résidence de deux ans du J-1 s'applique. Comment le vérifier, et ce qu'exige une dérogation.
 category: Immigration Law
 lang: fr
+translationGroup: j-1-two-year-home-residency-requirement
 service: j-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-3 comporte trois sous-catégories, et ce sont les exigences minimales du poste, pas votre CV, qui déterminent celle qui s'applique. Voici le fonctionnement de chacune.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-3-skilled-worker-vs-other-worker
 service: eb-3-green-card
 tags:
   - Immigration

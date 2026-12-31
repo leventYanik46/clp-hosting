@@ -4,6 +4,7 @@ excerpt: >-
   Da consulta ao sindicato à entrevista consular, veja a ordem das etapas de uma petição P-2 e de onde costumam vir os atrasos.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-2-visa-petition-process-steps
 service: p-2-visa
 tags:
   - Immigration

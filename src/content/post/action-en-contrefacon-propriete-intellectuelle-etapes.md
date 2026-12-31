@@ -4,6 +4,7 @@ excerpt: >-
   De la plainte aux demandes d'injonction, à la discovery, aux rapports d'experts et au procès, une action en contrefaçon de PI suit un parcours prévisible. Voici chaque étape.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-infringement-lawsuit-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -101,13 +101,13 @@ Mandamus lawsuits require a strategic and carefully structured approach, as they
 
 With a strong focus on **immigration litigation and mandamus cases**, Capitol Law Partners works with clients to assess eligibility, develop effective legal strategies, and pursue timely resolutions. Our experienced mandamus attorneys understand the procedural and legal complexities involved and are committed to advancing our clients’ cases efficiently and lawfully. 
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📩 [info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📩 [info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 🔗[Instagram](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)[](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==) 
 

@@ -4,6 +4,7 @@ excerpt: >-
   The EB-1C skips PERM, so the process runs from corporate review to the I-140 and then the I-485 or consular visa. Here is each step and what drives the wait.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1c-green-card-process-steps
 service: eb-1c-green-card
 tags:
   - Immigration

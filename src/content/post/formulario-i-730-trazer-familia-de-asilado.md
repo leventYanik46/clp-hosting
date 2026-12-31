@@ -4,6 +4,7 @@ excerpt: >-
   Asilados e refugiados têm dois anos da concessão para protocolar o I-730 do cônjuge e dos filhos solteiros menores de 21 anos. Sem número de visto nem I-864, mas com regras rígidas.
 category: Immigration Law
 lang: pt
+translationGroup: i-730-asylee-relative-petition-family
 service: family-reunification
 tags:
   - Immigration

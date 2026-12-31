@@ -4,6 +4,7 @@ excerpt: >-
   A contingency is your exit with your deposit intact, but only until its deadline passes. Here are the main ones and the mechanics that make them work.
 category: Real Estate
 lang: en
+translationGroup: real-estate-contract-contingencies
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

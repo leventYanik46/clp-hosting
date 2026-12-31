@@ -4,6 +4,7 @@ excerpt: >-
   Leaving the country can abandon one pending application and leave another untouched. Here is the rule for I-539, I-129, I-485, I-131 and N-400 filings.
 category: Immigration Law
 lang: en
+translationGroup: travel-while-immigration-application-pending
 service: citizenship-status-and-travel
 tags:
   - Immigration

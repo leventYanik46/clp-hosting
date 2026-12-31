@@ -4,6 +4,7 @@ excerpt: >-
   La règle : une seule requête en réouverture dans les 90 jours suivant la décision définitive. Mais cinq exceptions ouvrent d'autres voies, notamment après une décision par défaut.
 category: Immigration Law
 lang: fr
+translationGroup: motion-to-reopen-deadline-exceptions
 service: bia-appeals-and-motions
 tags:
   - Immigration

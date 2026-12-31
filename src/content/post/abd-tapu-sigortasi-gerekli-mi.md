@@ -4,6 +4,7 @@ excerpt: >-
   Kredi verenin tapu sigortası poliçesi sizi değil bankayı korur. Malik poliçesinin neleri kapsadığını, neleri hariç tuttuğunu ve ne zaman almaya değdiğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: do-you-need-title-insurance
 service: real-estate
 tags:
   - Real Estate

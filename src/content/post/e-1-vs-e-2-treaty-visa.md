@@ -4,6 +4,7 @@ excerpt: >-
   The E-1 tests your trade and the E-2 tests your investment. Most other rules are shared, so the choice turns on which record is stronger.
 category: Business Immigration Law
 lang: en
+translationGroup: e-1-vs-e-2-treaty-visa
 service: e-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   No tribunal de imigração, o cancelamento de remoção VAWA é uma defesa decidida pelo juiz, com uma regra de três anos de presença que a Notificação de Comparecimento não interrompe.
 category: Immigration Law
 lang: pt
+translationGroup: vawa-cancellation-of-removal-explained
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   If USCIS, ICE, CBP or EOIR misses the statutory deadline on your records request, you can go to federal court. What a FOIA lawsuit does and what it costs.
 category: Immigration Law
 lang: en
+translationGroup: foia-lawsuit-immigration-records
 service: foia-requests
 tags:
   - Immigration

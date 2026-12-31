@@ -4,6 +4,7 @@ excerpt: >-
   El MSA reúne los términos legales que rara vez cambian; cada SOW fija el alcance, el precio y las fechas de un proyecto. Qué va en cada documento y cuál prevalece.
 category: Corporate & Business Law
 lang: es
+translationGroup: msa-vs-statement-of-work
 service: contract-drafting-review-negotiation
 tags:
   - Business law

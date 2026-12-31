@@ -4,6 +4,7 @@ excerpt: >-
   Alcance, exclusividad, territorio, regalías, control de calidad y terminación deciden si una licencia crea valor o lo regala. Repasamos cada término.
 category: Intellectual Property
 lang: es
+translationGroup: ip-licensing-agreement-key-terms
 service: ip-law
 tags:
   - Intellectual Property

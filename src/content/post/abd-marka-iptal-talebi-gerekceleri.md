@@ -4,6 +4,7 @@ excerpt: >-
   Marka iptal talebi, tescilin ilk beş yılında neredeyse her gerekçeye dayanabilir. Bu süreden sonra ileri sürülebilecek gerekçelerin listesi belirgin biçimde daralır.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-cancellation-proceeding-grounds
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

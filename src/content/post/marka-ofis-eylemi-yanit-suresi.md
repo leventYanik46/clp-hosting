@@ -4,6 +4,7 @@ excerpt: >-
   USPTO ofis eylemlerinin çoğuna düzenlenme tarihinden itibaren üç ay içinde ve ücretli tek bir uzatımla yanıt verilmelidir. Süre neyi kapsar, kaçırılırsa bedeli nedir?
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-office-action-response-deadline
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

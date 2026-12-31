@@ -4,6 +4,7 @@ excerpt: >-
   Le dossier de procédure regroupe tout ce que le tribunal de l'immigration détient sur votre affaire, y compris les enregistrements des audiences. Comment le demander à l'EOIR et pourquoi il compte.
 category: Immigration Law
 lang: fr
+translationGroup: eoir-foia-record-of-proceedings
 service: foia-requests
 tags:
   - Immigration

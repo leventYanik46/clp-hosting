@@ -1,5 +1,6 @@
 ---
 import { Icon } from 'astro-icon/components';
+import { getUiText } from '~/utils/uiText';
 ---
 
 {/* z-30 keeps the bubble underneath the open mobile menu (header is z-40); the link itself is the 48px+ tap target. */}
@@ -9,7 +10,7 @@ import { Icon } from 'astro-icon/components';
     target="_blank"
     rel="noopener noreferrer"
     data-track-location="chat_button"
-    aria-label="Chat with us on WhatsApp"
+    aria-label={getUiText(Astro.url.pathname).whatsapp}
     class="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-green-500 rounded-full shadow-lg"
   >
     <Icon name="tabler:brand-whatsapp" class="w-7 h-7 sm:w-8 sm:h-8 text-white" />

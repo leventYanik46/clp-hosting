@@ -4,6 +4,7 @@ excerpt: >-
   İş teklifi, araştırma sicilinden daha fazla EB-1B dosyasını batırır. Hangi pozisyonlar kalıcı sayılır, hangileri sayılmaz ve teklif mektubu nasıl hazırlanmalı?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1b-permanent-job-offer
 service: eb-1b-green-card
 tags:
   - Immigration

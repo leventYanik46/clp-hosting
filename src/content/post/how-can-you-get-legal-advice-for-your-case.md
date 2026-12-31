@@ -27,10 +27,6 @@ seo:
 
 
 
-# How Can You Get Legal Advice for Your Case? -Capitol Law Partners
-
-
-
 ## Start with the Right Law Firm
 
 Not all legal issues are the same, and not all law firms handle every type of case. That’s why the first step in getting proper legal advice is to **find a law firm that specializes in your area of need**. For example, if you’re dealing with a visa or immigration matter, you’ll want a firm with proven experience in immigration law. The same goes for business law, family disputes, or real estate transactions. **Expertise matters.**

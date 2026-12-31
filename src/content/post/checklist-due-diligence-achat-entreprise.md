@@ -4,6 +4,7 @@ excerpt: >-
   La due diligence à l'achat d'une entreprise consiste à examiner contrats, registres et passifs avant de vous engager. Voici quoi demander et ce que changent les constats.
 category: Corporate & Business Law
 lang: fr
+translationGroup: due-diligence-checklist-buying-a-business
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

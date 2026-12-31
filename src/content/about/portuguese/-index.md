@@ -3,8 +3,7 @@ metadata:
   title: Sobre Nós
   description: >-
     Descubra o compromisso do nosso escritório com excelência, integridade e um
-    serviço voltado para o cliente. Conheça nossos advogados experientes e
-    nossas diversas áreas de atuação.
+    serviço voltado para o cliente. Conheça nossos advogados e áreas de atuação.
 hero:
   tagline: Sobre Nós
   title: Tornamos o complexo simples
@@ -135,6 +134,5 @@ seo:
   title: Sobre Nós
   description: >-
     Descubra o compromisso do nosso escritório com excelência, integridade e um
-    serviço voltado para o cliente. Conheça nossos advogados experientes e
-    nossas diversas áreas de atuação.
+    serviço voltado para o cliente. Conheça nossos advogados e áreas de atuação.
 ---

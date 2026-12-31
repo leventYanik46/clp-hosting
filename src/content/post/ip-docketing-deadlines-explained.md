@@ -4,6 +4,7 @@ excerpt: >-
   IP docketing is the calendar that keeps trademarks and other rights alive. Most lost registrations trace back to a deadline nobody owned, not to a legal defeat.
 category: Intellectual Property
 lang: en
+translationGroup: ip-docketing-deadlines-explained
 service: ip-portfolio-management
 tags:
   - Intellectual Property

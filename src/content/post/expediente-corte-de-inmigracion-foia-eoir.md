@@ -4,6 +4,7 @@ excerpt: >-
   El Expediente del Proceso es todo lo que la corte de inmigración tiene sobre su caso, incluidas las grabaciones de las audiencias. Cómo pedirlo a EOIR y por qué importa.
 category: Immigration Law
 lang: es
+translationGroup: eoir-foia-record-of-proceedings
 service: foia-requests
 tags:
   - Immigration

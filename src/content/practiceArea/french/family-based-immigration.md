@@ -33,7 +33,7 @@ seo:
   strategy:
     internalLinks:
       - /fr/derogation-provisoire-i-601a-fonctionnement
-  title: "Avocats en immigration familiale aux Etats-Unis"
+  title: "Avocats en immigration familiale aux États-Unis"
   description: "Dossiers clairs et rapides pour réunir les familles grâce aux pétitions, dérogations et procédures consulaires."
   schema:
     mode: "merge"

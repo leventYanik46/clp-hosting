@@ -4,6 +4,7 @@ excerpt: >-
   A 214(b) refusal is not a lifetime bar, but reapplying with the same file rarely works. Here is how to diagnose the refusal and rebuild the case.
 category: Business Immigration Law
 lang: en
+translationGroup: e-2-visa-refused-214b-what-next
 service: e-2-visa
 tags:
   - Immigration

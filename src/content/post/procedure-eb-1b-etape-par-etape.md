@@ -4,6 +4,7 @@ excerpt: >-
   Ce qui se passe dans un dossier EB-1B, du jour où le département accepte de parrainer jusqu'à l'arrivée de la green card, et ce que chaque partie doit faire à chaque étape.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1b-process-step-by-step
 service: eb-1b-green-card
 tags:
   - Immigration

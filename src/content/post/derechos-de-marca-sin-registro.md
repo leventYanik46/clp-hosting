@@ -4,6 +4,7 @@ excerpt: >-
   Sí. Usar una marca en el comercio crea derechos bajo el derecho consuetudinario en EE. UU., pero terminan donde termina su reputación. Lo que agrega un registro ante la USPTO.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-rights-without-registration
 service: trademark-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Las visas F-1, J-1 y M-1 parecen iguales en la frontera, pero difieren en trabajo, transferencias, período de gracia y la regla de dos años. Compárelas antes de decidir.
 category: Immigration Law
 lang: es
+translationGroup: student-visa-comparison-f1-j1-m1
 service: citizenship-status-and-travel
 tags:
   - Immigration

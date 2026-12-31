@@ -4,6 +4,7 @@ excerpt: >-
   O visto M-1 exige um curso profissionalizante certificado pelo SEVP e em tempo integral: 12 créditos, ou 18 a 22 horas-aula por semana. Veja o que conta.
 category: Immigration Law
 lang: pt
+translationGroup: which-programs-qualify-m-1-visa
 service: m-1-visa
 tags:
   - Immigration

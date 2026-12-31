@@ -4,6 +4,7 @@ excerpt: >-
   Missing an immigration court hearing usually means a removal order entered in your absence. Learn how in absentia orders work and the two ways to rescind them.
 category: Immigration Law
 lang: en
+translationGroup: missed-immigration-court-hearing
 service: removal-defense
 tags:
   - Immigration
@@ -59,7 +60,7 @@ If you are unsure whether a hearing was ever scheduled or missed, the EOIR autom
 
 If the judge grants the motion, the order is rescinded and your case is put back on the calendar, usually at a new master calendar hearing. You then proceed as if the missed hearing had not happened, including any relief application you were eligible for. The ten-year bar on relief falls away once the order is rescinded.
 
-If the judge denies the motion, you can appeal to the Board of Immigration Appeals within 30 days, and the appeal carries its own automatic stay. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) practice handles these appeals, and our guide to [motion to reopen deadlines and exceptions](/motion-to-reopen-deadline-exceptions) explains how an in absentia motion fits alongside the 90-day rule that governs other reopenings. If you were detained after the order, a bond request through our [detention and bond](/practice-area/key-services/immigration-detention-and-bond) practice can run at the same time.
+If the judge denies the motion, you can appeal to the Board of Immigration Appeals within 30 days. That appeal does not stop your removal by itself. The automatic stay ends when the judge rules, so ask the Board for a discretionary stay at the same time ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). The rule is different only for old deportation cases that began before April 1, 1997. Our [BIA appeals and motions](/practice-area/key-services/bia-appeals-and-motions) practice handles these appeals, and our guide to [motion to reopen deadlines and exceptions](/motion-to-reopen-deadline-exceptions) explains how an in absentia motion fits alongside the 90-day rule that governs other reopenings. If you were detained after the order, a bond request through our [detention and bond](/practice-area/key-services/immigration-detention-and-bond) practice can run at the same time.
 
 For context on how hearings normally unfold and what the master calendar is for, see our guide to [removal proceedings](/removal-proceedings).
 

@@ -4,6 +4,7 @@ excerpt: >-
   The EB-4 special immigrant religious worker category is the usual green card route after R-1. Here is the two-year rule, the I-360, and the timing traps.
 category: Business Immigration Law
 lang: en
+translationGroup: r-1-visa-to-green-card-eb-4
 service: r-1-visa
 tags:
   - Immigration

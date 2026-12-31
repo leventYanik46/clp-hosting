@@ -4,6 +4,7 @@ excerpt: >-
   O parole humanitário é uma entrada temporária e discricionária por razões urgentes, não um visto nem um status. Quando serve a uma emergência familiar, como pedir e seus limites.
 category: Immigration Law
 lang: pt
+translationGroup: humanitarian-parole-for-family-member
 service: family-reunification
 tags:
   - Immigration

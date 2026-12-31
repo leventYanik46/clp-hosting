@@ -4,6 +4,7 @@ excerpt: >-
   Votre acte d'appel doit parvenir au BIA dans les 30 jours, et les moyens indiqués sur le formulaire EOIR-26 déterminent tout le dossier. Le guide étape par étape.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-appeal-immigration-judge-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

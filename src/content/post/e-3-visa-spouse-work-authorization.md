@@ -4,6 +4,7 @@ excerpt: >-
   Spouses of E-3 workers may work for any employer without a separate petition. Here is how E-3D status works, what proves it, and what children can do.
 category: Business Immigration Law
 lang: en
+translationGroup: e-3-visa-spouse-work-authorization
 service: e-3-visa
 tags:
   - Immigration

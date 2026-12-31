@@ -4,6 +4,7 @@ excerpt: >-
   Un padre que entró sin inspección no puede hacer el ajuste de estatus, y un hijo ciudadano no es familiar calificado para el I-601A. Estas son las excepciones.
 category: Immigration Law
 lang: es
+translationGroup: parent-entered-without-inspection-green-card
 service: green-card-for-parents
 tags:
   - Immigration

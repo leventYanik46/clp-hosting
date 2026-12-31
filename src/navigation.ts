@@ -183,7 +183,7 @@ export const headerDataFr = {
           href: getPermalink('/fr/locations'),
         },
         {
-          text: 'Evenements',
+          text: 'Événements',
           href: getPermalink('/fr/events'),
         },
       ],
@@ -304,6 +304,7 @@ export const footerData = {
     {
       title: 'Practice Areas',
       links: [
+        { text: 'All Practice Areas', href: getPermalink('/practice-area') },
         { text: 'General Counsel Services', href: getPermalink('/practice-area/general-counsel-services') },
         { text: 'Business & Corporate Law', href: getPermalink('/practice-area/business-corporate-law') },
         { text: 'Trusts & Estates', href: getPermalink('/practice-area/estate-planning') },
@@ -377,6 +378,7 @@ export const footerDataTr = {
     {
       title: 'Çalışma Alanları',
       links: [
+        { text: 'Tüm Çalışma Alanları', href: getPermalink('/tr/practice-area') },
         { text: 'Danışmanlık Hizmetleri', href: getPermalink('/tr/practice-area/general-counsel-services') },
         { text: 'İş ve Şirketler Hukuku', href: getPermalink('/tr/practice-area/business-corporate-law') },
         { text: 'Vasiyet ve Miras Hukuku', href: getPermalink('/tr/practice-area/estate-planning') },
@@ -450,6 +452,7 @@ export const footerDataSpanish = {
     {
       title: 'Áreas de Práctica',
       links: [
+        { text: 'Todas las Áreas de Práctica', href: getPermalink('/es/practice-area') },
         { text: 'Servicios de Asesoría General', href: getPermalink('/es/practice-area/general-counsel-services') },
         { text: 'Derecho Empresarial y Corporativo', href: getPermalink('/es/practice-area/business-corporate-law') },
         { text: 'Fideicomisos y Sucesiones', href: getPermalink('/es/practice-area/estate-planning') },
@@ -524,6 +527,7 @@ export const footerDataFr = {
     {
       title: 'Domaines de pratique',
       links: [
+        { text: 'Tous les domaines de pratique', href: getPermalink('/fr/practice-area') },
         { text: 'Conseil juridique externe', href: getPermalink('/fr/practice-area/general-counsel-services') },
         { text: 'Droit des affaires et des sociétés', href: getPermalink('/fr/practice-area/business-corporate-law') },
         { text: 'Trusts et successions', href: getPermalink('/fr/practice-area/estate-planning') },
@@ -597,6 +601,7 @@ export const footerDataPt = {
     {
       title: 'Áreas de Atuação',
       links: [
+        { text: 'Todas as Áreas de Atuação', href: getPermalink('/pt/practice-area') },
         { text: 'Consultoria Jurídica Externa', href: getPermalink('/pt/practice-area/general-counsel-services') },
         { text: 'Direito Empresarial e Societário', href: getPermalink('/pt/practice-area/business-corporate-law') },
         { text: 'Trusts e Sucessões', href: getPermalink('/pt/practice-area/estate-planning') },

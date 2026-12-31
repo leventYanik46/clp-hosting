@@ -4,6 +4,7 @@ excerpt: >-
   Sí. La EB-1C no exige un estatus L-1A previo. Los gerentes en el extranjero, con H-1B o con E-2 pueden calificar si la empresa y su historial laboral cumplen las reglas.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1c-without-l-1a-visa
 service: eb-1c-green-card
 tags:
   - Immigration

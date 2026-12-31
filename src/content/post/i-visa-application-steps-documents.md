@@ -4,6 +4,7 @@ excerpt: >-
   There is no USCIS petition for an I visa. You apply at a consulate with a DS-160, an employer letter, and press credentials. Here is the sequence.
 category: Business Immigration Law
 lang: en
+translationGroup: i-visa-application-steps-documents
 service: i-visa
 tags:
   - Immigration

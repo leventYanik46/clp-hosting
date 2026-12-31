@@ -4,6 +4,7 @@ excerpt: >-
   A regra é uma única moção de reabertura em até 90 dias da ordem final, mas cinco exceções mantêm a porta aberta para ordens in absentia, mudança nas condições do país e mais.
 category: Immigration Law
 lang: pt
+translationGroup: motion-to-reopen-deadline-exceptions
 service: bia-appeals-and-motions
 tags:
   - Immigration

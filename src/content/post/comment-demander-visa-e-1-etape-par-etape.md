@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des demandeurs E-1 passent par un consulat américain avec les formulaires DS-160 et DS-156E. Voici l'ordre des étapes et ce qui ralentit chacune d'elles.
 category: Business Immigration Law
 lang: fr
+translationGroup: how-to-apply-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

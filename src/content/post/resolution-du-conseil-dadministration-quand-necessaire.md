@@ -4,6 +4,7 @@ excerpt: >-
   Une résolution du conseil consigne une décision que les administrateurs ou gérants doivent approuver : emprunt, émission de titres, vente. Voici quand elle est requise.
 category: Corporate & Business Law
 lang: fr
+translationGroup: when-do-you-need-board-resolution
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

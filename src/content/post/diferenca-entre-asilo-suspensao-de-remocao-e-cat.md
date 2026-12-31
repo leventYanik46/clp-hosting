@@ -4,6 +4,7 @@ excerpt: >-
   Asilo, suspensão de remoção e proteção da CAT usam padrões de prova e impedimentos diferentes, e levam a futuros muito diferentes.
 category: Immigration Law
 lang: pt
+translationGroup: asylum-vs-withholding-of-removal-cat
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Una LLC conviene a negocios gestionados por sus dueños que reparten utilidades. Una corporación C conviene a empresas que buscarán capital de riesgo u otorgarán opciones sobre acciones.
 category: Corporate & Business Law
 lang: es
+translationGroup: llc-vs-corporation-for-startup
 service: business-formation-structuring
 tags:
   - Business law

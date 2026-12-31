@@ -4,6 +4,7 @@ excerpt: >-
   Une RFE est un avant-goût du refus, et une seconde chance. Comment lire une demande de preuves EB-1A, quoi ajouter et les erreurs qui la transforment en refus.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1a-rfe-response
 service: eb-1a-green-card
 tags:
   - Immigration

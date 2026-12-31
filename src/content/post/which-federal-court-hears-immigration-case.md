@@ -4,6 +4,7 @@ excerpt: >-
   Mandamus, habeas and FOIA cases go to district court; removal orders go to the court of appeals. Where you file depends on the claim and where you live.
 category: Immigration Law
 lang: en
+translationGroup: which-federal-court-hears-immigration-case
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

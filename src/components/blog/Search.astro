@@ -1,4 +1,6 @@
 ---
+import { getDateLocale } from '~/data/seo';
+
 export interface SearchCopy {
   title?: string;
   label: string;
@@ -20,15 +22,7 @@ export interface Props {
 
 const { lang = 'en', searchIndexUrl, copy } = Astro.props;
 
-const localeByLanguage = {
-  en: 'en-US',
-  tr: 'tr-TR',
-  es: 'es-ES',
-  pt: 'pt-PT',
-  fr: 'fr-FR',
-} as const;
-
-const dateLocale = localeByLanguage[lang as keyof typeof localeByLanguage] ?? localeByLanguage.en;
+const dateLocale = getDateLocale(lang);
 ---
 
 <div

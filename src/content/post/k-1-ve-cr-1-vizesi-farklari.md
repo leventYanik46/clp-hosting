@@ -4,6 +4,7 @@ excerpt: >-
   K-1 ile ABD'de mi evlenmeli, yurt dışında evlenip CR-1 ile mi gelmeli? Karar; nerede evlenebileceğinize, varışta çalışma ve seyahate, maliyete ve nişanlının geçmişine bağlıdır.
 category: Immigration Law
 lang: tr
+translationGroup: k-1-vs-cr-1-spousal-visa
 service: k-1-fiance-visa
 tags:
   - Immigration

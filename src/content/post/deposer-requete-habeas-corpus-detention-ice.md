@@ -4,6 +4,7 @@ excerpt: >-
   Localiser la personne, réunir le dossier de détention, décider d'une demande de caution, puis déposer dans le bon district contre le bon gardien. Un guide pour les familles.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-file-habeas-petition-ice-custody
 service: habeas-corpus
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O testamento passa pelo inventário; um trust em vida financiado o evita. Veja como os dois se comparam em custo, privacidade, incapacidade e controle, e quem de fato precisa de um trust.
 category: Trusts & Estates
 lang: pt
+translationGroup: revocable-living-trust-vs-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

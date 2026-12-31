@@ -4,6 +4,7 @@ excerpt: >-
   Entrer avec l'ESTA ferme la plupart des portes au changement de statut depuis les États-Unis. Les exceptions, le départ satisfaisant et les autres catégories exclues.
 category: Immigration Law
 lang: fr
+translationGroup: change-status-after-visa-waiver-entry
 service: change-and-extension-of-status
 tags:
   - Immigration

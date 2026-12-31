@@ -4,6 +4,7 @@ excerpt: >-
   Un changement de statut du J-1 vers le H-1B aux États-Unis n'est possible que si la section 212(e) ne s'applique pas ou a été levée, et si le calendrier concorde avec le quota H-1B.
 category: Immigration Law
 lang: fr
+translationGroup: change-j-1-to-h-1b-status
 service: j-1-visa
 tags:
   - Immigration

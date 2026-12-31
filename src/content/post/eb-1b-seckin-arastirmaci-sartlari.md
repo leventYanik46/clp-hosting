@@ -4,6 +4,7 @@ excerpt: >-
   Bir EB-1B dosyasını üç şart ve altı kriterden ikisi belirler. Kimler seçkin profesör veya araştırmacı sayılır ve dilekçeler nerede yetersiz kalır?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1b-outstanding-researcher-requirements
 service: eb-1b-green-card
 tags:
   - Immigration

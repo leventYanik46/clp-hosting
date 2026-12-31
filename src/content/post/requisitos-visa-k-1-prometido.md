@@ -4,6 +4,7 @@ excerpt: >-
   Los requisitos de la visa K-1 son pocos y fáciles de incumplir: un peticionario ciudadano, libertad para casarse, un encuentro en persona, intención de casarse e IMBRA.
 category: Immigration Law
 lang: es
+translationGroup: k-1-visa-requirements-who-qualifies
 service: k-1-fiance-visa
 tags:
   - Immigration

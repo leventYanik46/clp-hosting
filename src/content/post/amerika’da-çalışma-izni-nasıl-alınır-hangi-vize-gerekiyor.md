@@ -19,13 +19,6 @@ seo:
     https://capitollawpartners.com/tr/amerikada-calisma-izni-nasil-alinir-hangi-vize-gerekiyor
   title: "Amerika’da çalışma izni için hangi vize gerekir?"
 ---
-# Amerika’da Çalışma İzni Nasıl Alınır? 
-
-# Hangi Vize Gerekiyor?
-
-
-
-
 ## **Amerika’da Çalışma İzni Nasıl Alınır?** 
 
 Amerika’da çalışma izni almak isteyen kişilerin, yalnızca bir iş bulmaları yeterli değildir. Amerika’da iş yapmayı planlayan kişilerin, ticari planlama yaparken aynı zamanda göçmenlik planlamasını da birlikte düşünmesi gerekir. Çünkü Amerika’da iş yapayım dediğinizde, ticaretin yanında göçmenlik ana bir unsur olarak karşınıza çıkar. Uzun süre Amerika’da nasıl bulunacağınız, giriş çıkışlarda problem yaşayıp yaşamayacağınız, sosyal güvenlik numarasını nasıl alacağınız ve çalışma iznini hangi statüyle elde edeceğiniz bu planlamanın temel parçalarıdır. 

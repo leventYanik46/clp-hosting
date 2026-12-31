@@ -4,6 +4,7 @@ excerpt: >-
   El conductor no siempre es culpable de atropellar a un peatón. La culpa depende del derecho de paso, de lo que cada uno podía ver y de una regla estatal que puede impedir cobrar.
 category: Personal Injury Law
 lang: es
+translationGroup: who-is-at-fault-car-hits-pedestrian
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

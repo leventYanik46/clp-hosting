@@ -4,6 +4,7 @@ excerpt: >-
   Ante el tribunal de inmigración, la cancelación de deportación VAWA es una defensa que decide el juez, con una regla de presencia de tres años que la Notificación de Comparecencia no detiene.
 category: Immigration Law
 lang: es
+translationGroup: vawa-cancellation-of-removal-explained
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Oui. L'usage d'une marque dans le commerce crée des droits de common law aux États-Unis, mais ils s'arrêtent là où s'arrête votre réputation. Ce qu'ajoute l'USPTO.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-rights-without-registration
 service: trademark-law
 tags:
   - Intellectual Property

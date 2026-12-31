@@ -4,6 +4,7 @@ excerpt: >-
   Las demoras del I-485 de un asilado suelen deberse a verificaciones de antecedentes, a una revisión del expediente de asilo o a un I-693 faltante. Cómo leer las señales y cuándo demandar.
 category: Immigration Law
 lang: es
+translationGroup: why-asylee-green-card-taking-so-long
 service: green-card-through-asylum
 tags:
   - Immigration

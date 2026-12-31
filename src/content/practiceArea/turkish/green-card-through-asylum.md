@@ -1,9 +1,10 @@
 ---
 metadata:
-  title: "İltica Yoluyla Green Card Avukatı | İltica Sahipleri İçin I-485"
+  title: "İltica Yoluyla Green Card Avukatı | İltica Sonrası I-485"
   description: >-
-    İltica sahipleri için green card avukatları: iltica sonrası bir yılda Form
-    I-485, feragatler, seyahat ve aile. Washington DC, Virginia ve New York.
+    İltica sahipleri için green card avukatları: iltica onayından bir yıl sonra
+    Form I-485, feragatler, seyahat ve aile. Washington DC, Virginia ve New
+    York.
 hero:
   tagline: Bize Ulaşın
   title: Bağlanalım!
@@ -174,10 +175,11 @@ faq:
       riskten çıkarır; iltica sahiplerini vakit kaybetmeden statü düzeltmeye
       teşvik etmemizin bir nedeni de budur.
 seo:
-  title: "İltica Yoluyla Green Card Avukatı | İltica Sahipleri İçin I-485"
+  title: "İltica Yoluyla Green Card Avukatı | İltica Sonrası I-485"
   description: >-
-    İltica sahipleri için green card avukatları: iltica sonrası bir yılda Form
-    I-485, feragatler, seyahat ve aile. Washington DC, Virginia ve New York.
+    İltica sahipleri için green card avukatları: iltica onayından bir yıl sonra
+    Form I-485, feragatler, seyahat ve aile. Washington DC, Virginia ve New
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

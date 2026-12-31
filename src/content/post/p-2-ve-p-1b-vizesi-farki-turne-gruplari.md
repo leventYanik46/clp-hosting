@@ -4,6 +4,7 @@ excerpt: >-
   P-2 için bir değişim anlaşması, P-1B için ise uluslararası tanınırlık ve oturmuş bir grup gerekir. Bir turne için doğru vizeyi nasıl seçeceğinizi açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-2-vs-p-1-visa-artists
 service: p-2-visa
 tags:
   - Immigration

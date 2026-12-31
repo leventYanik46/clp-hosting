@@ -4,6 +4,7 @@ excerpt: >-
   Les athlètes choisissent souvent entre le P-1A et l'O-1A ; les groupes, entre un P-1B et des O-1B individuels. Le critère, la durée de séjour et la résidence à l'étranger tranchent.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-1-vs-o-1-athletes-performers
 service: p-1-visa
 tags:
   - Immigration

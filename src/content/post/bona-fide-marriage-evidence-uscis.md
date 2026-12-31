@@ -4,6 +4,7 @@ excerpt: >-
   A marriage certificate proves you married, not why. Here is the bona fide marriage evidence USCIS weighs most, what adds little, and how to fill the gaps.
 category: Immigration Law
 lang: en
+translationGroup: bona-fide-marriage-evidence-uscis
 service: marriage-based-green-card
 tags:
   - Immigration

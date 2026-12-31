@@ -4,6 +4,7 @@ excerpt: >-
   Um RFE é uma prévia da negativa e uma segunda chance. Como ler um pedido de provas no EB-1A, o que acrescentar e os erros que o transformam em negativa.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1a-rfe-response
 service: eb-1a-green-card
 tags:
   - Immigration

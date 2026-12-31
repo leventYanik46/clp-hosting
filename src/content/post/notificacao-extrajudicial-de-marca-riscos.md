@@ -4,6 +4,7 @@ excerpt: >-
   A notificação extrajudicial de marca é barata e muitas vezes funciona, mas pode provocar uma ação declaratória ou um contra-ataque ao seu próprio registro.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-cease-and-desist-letter-risks
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   L'admissibilité au H-2A repose sur deux critères : le travail doit être agricole, et le besoin de l'employeur saisonnier ou temporaire. Les emplois à l'année échouent sur le second.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2a-visa-eligibility-farm-work
 service: h-2a-visa
 tags:
   - Immigration

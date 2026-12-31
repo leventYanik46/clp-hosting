@@ -2,6 +2,7 @@
 import { Icon } from 'astro-icon/components';
 import { getPermalink } from '~/utils/permalinks';
 import Button from '~/components/ui/Button.astro';
+import { getUiText } from '~/utils/uiText';
 
 export interface Props {
   prevUrl?: string;
@@ -10,7 +11,8 @@ export interface Props {
   nextText?: string;
 }
 
-const { prevUrl, nextUrl, prevText = 'Newer posts', nextText = 'Older posts' } = Astro.props;
+const uiText = getUiText(Astro.url.pathname);
+const { prevUrl, nextUrl, prevText = uiText.newerPosts, nextText = uiText.olderPosts } = Astro.props;
 ---
 
 {

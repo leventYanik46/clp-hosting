@@ -4,6 +4,7 @@ excerpt: >-
   Haksız ölüm davası aileyi, terekeye geçen dava (survival action) ise ölen kişinin çektikleri için terekeyi tazmin eder. Üç yargı bölgesi bu iki davayı farklı ele alır.
 category: Personal Injury Law
 lang: tr
+translationGroup: wrongful-death-vs-survival-action
 service: wrongful-death
 tags:
   - Personal Injury

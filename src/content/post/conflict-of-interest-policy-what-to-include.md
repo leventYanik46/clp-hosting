@@ -4,6 +4,7 @@ excerpt: >-
   A conflict of interest policy should define who is covered, what must be disclosed, who decides, and how the decision is recorded. Here is each element and why.
 category: Corporate & Business Law
 lang: en
+translationGroup: conflict-of-interest-policy-what-to-include
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

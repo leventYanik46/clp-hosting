@@ -4,6 +4,7 @@ excerpt: >-
   USCIS, kültürel benzersizliği bir ülke, etnik köken, din veya topluluğa atıfla tanımlar. Bu testin nasıl işlediğini ve füzyon ile modern formların nerede durduğunu açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: what-counts-as-culturally-unique-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

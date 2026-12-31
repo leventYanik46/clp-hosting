@@ -4,6 +4,7 @@ excerpt: >-
   E-3 süreci, işverenin LCA'sından konsolosluk mülakatınıza ya da ABD içinden I-129 ile statü değişikliğine kadar uzanır. Her adımı sırasıyla açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: how-to-apply-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

@@ -104,7 +104,7 @@ seo:
       - /pt/tutor-de-menor-quando-os-pais-nao-podem
       - /pt/tutela-ou-procuracao-qual-a-diferenca
       - /pt/quando-um-adulto-precisa-de-tutor-judicial
-  title: "Tutela Legal | Servicos Juridicos da Capitol Law Partners"
+  title: "Tutela Legal | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Soluções de tutela que protegem menores ou adultos vulneráveis, respeitando
     a dinâmica familiar.

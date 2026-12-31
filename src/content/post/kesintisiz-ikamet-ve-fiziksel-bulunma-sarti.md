@@ -4,6 +4,7 @@ excerpt: >-
   Seyahatler vatandaşlık yolunda size yıllar kaybettirebilir. USCIS'in kesintisiz ikamet ve fiziksel bulunmayı nasıl hesapladığını ve hangi seyahatlerin süreyi sıfırladığını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: continuous-residence-vs-physical-presence
 service: citizenship-status-and-travel
 tags:
   - Immigration

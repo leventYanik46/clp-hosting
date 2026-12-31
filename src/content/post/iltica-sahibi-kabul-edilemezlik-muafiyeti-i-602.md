@@ -4,6 +4,7 @@ excerpt: >-
   İltica sahiplerine INA 209 nedeniyle bazı kabul edilemezlik gerekçeleri uygulanmaz, çoğu için Form I-602 ile muafiyet istenebilir. Hangi gerekçe nereye düşer, USCIS neyi tartar.
 category: Immigration Law
 lang: tr
+translationGroup: asylee-inadmissibility-waiver-i-602
 service: green-card-through-asylum
 tags:
   - Immigration

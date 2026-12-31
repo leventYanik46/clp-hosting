@@ -4,6 +4,7 @@ excerpt: >-
   La escritura de garantía respalda el título; la quitclaim deed transfiere lo que tenga el otorgante, sin promesas. Así sabrá qué escritura requiere su operación.
 category: Real Estate
 lang: es
+translationGroup: warranty-deed-vs-quitclaim-deed
 service: real-estate
 tags:
   - Real Estate

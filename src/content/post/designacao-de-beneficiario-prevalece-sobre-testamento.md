@@ -4,6 +4,7 @@ excerpt: >-
   Sim. Contas de aposentadoria, seguros de vida e contas POD seguem o formulário registrado, e não o testamento. Veja os erros que isso provoca e como corrigi-los.
 category: Trusts & Estates
 lang: pt
+translationGroup: beneficiary-designations-override-will
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

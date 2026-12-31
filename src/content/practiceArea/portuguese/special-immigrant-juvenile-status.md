@@ -1,9 +1,9 @@
 ---
 metadata:
-  title: "Advogado de SIJS | Status de Imigrante Juvenil Especial nos EUA"
+  title: "Advogado de SIJS | Status de Imigrante Juvenil Especial"
   description: >-
     Advogados de SIJS para crianças vítimas de abuso, negligência ou abandono:
-    ordem judicial, I-360 e green card. Escritórios em Washington DC, Virgínia e Nova York.
+    ordem judicial, I-360 e green card. Escritórios em DC, Virgínia e Nova York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -170,10 +170,10 @@ faq:
       protocolo, para que a decisão de buscar o SIJS seja tomada com informação
       completa.
 seo:
-  title: "Advogado de SIJS | Status de Imigrante Juvenil Especial nos EUA"
+  title: "Advogado de SIJS | Status de Imigrante Juvenil Especial"
   description: >-
     Advogados de SIJS para crianças vítimas de abuso, negligência ou abandono:
-    ordem judicial, I-360 e green card. Escritórios em Washington DC, Virgínia e Nova York.
+    ordem judicial, I-360 e green card. Escritórios em DC, Virgínia e Nova York.
   schema:
     mode: merge
     includeBreadcrumbs: true

@@ -4,6 +4,7 @@ excerpt: >-
   A contract is only as good as the clauses that decide what happens when something goes wrong. The terms every business agreement should contain, and why.
 category: Corporate & Business Law
 lang: en
+translationGroup: essential-business-contract-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

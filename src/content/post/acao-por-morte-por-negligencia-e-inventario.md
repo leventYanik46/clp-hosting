@@ -4,6 +4,7 @@ excerpt: >-
   A ação por morte por negligência passa pelo inventário: abertura do espólio, nomeação de um representante, aprovação judicial de qualquer acordo e distribuição à família.
 category: Personal Injury Law
 lang: pt
+translationGroup: wrongful-death-claim-and-probate
 service: wrongful-death
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   A bond denial is not the end. Four routes remain: a BIA appeal within 30 days, a new request on changed facts, an ICE release request and federal habeas corpus.
 category: Immigration Law
 lang: en
+translationGroup: immigration-bond-denied-next-steps
 service: immigration-detention-and-bond
 tags:
   - Immigration

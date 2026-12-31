@@ -4,6 +4,7 @@ excerpt: >-
   La négligence médicale n'est pas un simple mauvais résultat. Le critère : un praticien raisonnable de la même spécialité aurait-il agi autrement ?
 category: Personal Injury Law
 lang: fr
+translationGroup: medical-negligence-vs-bad-outcome
 service: medical-negligence
 tags:
   - Personal Injury

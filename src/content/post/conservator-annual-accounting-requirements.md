@@ -4,6 +4,7 @@ excerpt: >-
   A conservator's annual accounting must trace every dollar in and out with proof, starting from the inventory. What it contains and who reviews it.
 category: Trusts & Estates
 lang: en
+translationGroup: conservator-annual-accounting-requirements
 service: conservatorship
 tags:
   - Estate Planning

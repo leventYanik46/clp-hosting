@@ -4,6 +4,7 @@ excerpt: >-
   Virginia, DC ve New York, haksız ölüm davası açmak için ölüm tarihinden itibaren iki yıl tanır; ancak bildirim kuralları ve tereke işlemleri bu süreyi kısaltabilir.
 category: Personal Injury Law
 lang: tr
+translationGroup: wrongful-death-filing-deadline
 service: wrongful-death
 tags:
   - Personal Injury

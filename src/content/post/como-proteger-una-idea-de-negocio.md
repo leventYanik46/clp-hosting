@@ -4,6 +4,7 @@ excerpt: >-
   La ley de EE. UU. no protege una idea por sí sola. Protege la expresión, la marca, el secreto y la invención construidos sobre ella. Así funciona cada capa.
 category: Intellectual Property
 lang: es
+translationGroup: how-to-protect-a-business-idea
 service: ip-law
 tags:
   - Intellectual Property

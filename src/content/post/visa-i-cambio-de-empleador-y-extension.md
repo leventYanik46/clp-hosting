@@ -4,6 +4,7 @@ excerpt: >-
   La visa I está ligada al medio nombrado en la entrevista. Un nuevo empleador exige una nueva visa, y un I-94 con fecha, una extensión con el I-539. Así funciona cada caso.
 category: Business Immigration Law
 lang: es
+translationGroup: i-visa-change-employer-or-extension
 service: i-visa
 tags:
   - Immigration

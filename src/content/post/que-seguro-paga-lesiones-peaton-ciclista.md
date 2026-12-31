@@ -4,6 +4,7 @@ excerpt: >-
   Varias pólizas pueden pagar las lesiones de un peatón o ciclista: la del conductor, su propia póliza de auto, el no-fault de New York y el seguro médico.
 category: Personal Injury Law
 lang: es
+translationGroup: which-insurance-pays-pedestrian-cyclist-injury
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

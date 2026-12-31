@@ -4,6 +4,7 @@ excerpt: >-
   Un tribunal peut nommer un tuteur d'urgence en quelques jours si un adulte court un danger immédiat, mais l'ordonnance est étroite et brève. Ce qu'il faut prouver et la suite.
 category: Trusts & Estates
 lang: fr
+translationGroup: emergency-temporary-guardianship-how-fast
 service: legal-guardianship
 tags:
   - Estate Planning

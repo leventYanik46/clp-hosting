@@ -4,6 +4,7 @@ excerpt: >-
   Mandamus, habeas corpus et FOIA relèvent du tribunal de district ; les mesures d'expulsion, de la cour d'appel. Le lieu de dépôt dépend de la demande et de votre domicile.
 category: Immigration Law
 lang: fr
+translationGroup: which-federal-court-hears-immigration-case
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

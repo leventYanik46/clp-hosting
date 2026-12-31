@@ -4,6 +4,7 @@ excerpt: >-
   Kusurlu ürün yaralanmasında davanın kendisi üründür. Ürünü, ambalajını ve faturayı saklayın, her şeyi fotoğraflayın ve ürünü geri göndermeyin.
 category: Personal Injury Law
 lang: tr
+translationGroup: defective-product-injury-evidence-to-keep
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

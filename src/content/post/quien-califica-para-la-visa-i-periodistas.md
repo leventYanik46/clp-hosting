@@ -4,6 +4,7 @@ excerpt: >-
   La visa I es para periodistas y equipos cuyo trabajo es informativo y esencial para un medio con sede en el extranjero. Así aplican esa prueba los funcionarios consulares.
 category: Business Immigration Law
 lang: es
+translationGroup: who-qualifies-i-visa-foreign-media
 service: i-visa
 tags:
   - Immigration

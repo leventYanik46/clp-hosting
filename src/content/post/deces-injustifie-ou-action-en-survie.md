@@ -4,6 +4,7 @@ excerpt: >-
   L'action pour décès injustifié indemnise la famille ; l'action en survie indemnise la succession pour ce que le défunt a subi. Les trois juridictions les traitent différemment.
 category: Personal Injury Law
 lang: fr
+translationGroup: wrongful-death-vs-survival-action
 service: wrongful-death
 tags:
   - Personal Injury

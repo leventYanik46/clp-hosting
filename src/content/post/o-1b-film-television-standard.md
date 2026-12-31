@@ -4,6 +4,7 @@ excerpt: >-
   Film and TV professionals face a stricter O-1B test than other artists: extraordinary achievement, no comparable evidence, and two advisory opinions.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1b-film-television-standard
 service: o-1b-visa
 tags:
   - Immigration

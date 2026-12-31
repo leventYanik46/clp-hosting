@@ -4,6 +4,7 @@ excerpt: >-
   Los canadienses pueden solicitar el estatus TN en la frontera, mientras que los mexicanos necesitan primero una visa TN de un consulado de EE. UU. Este es cada proceso, paso a paso.
 category: Business Immigration Law
 lang: es
+translationGroup: tn-visa-application-process-canada-mexico
 service: tn-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Estudantes M-1 não podem mudar para F-1 dentro dos EUA, nem para status H se o treinamento profissionalizante for o que os qualifica. Veja os caminhos que restam.
 category: Immigration Law
 lang: pt
+translationGroup: change-m-1-to-f-1-status
 service: m-1-visa
 tags:
   - Immigration

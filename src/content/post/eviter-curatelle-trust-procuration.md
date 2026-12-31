@@ -4,6 +4,7 @@ excerpt: >-
   Une procuration durable et une fiducie révocable alimentée, signées tant que la capacité demeure, évitent la curatelle à la plupart des familles. Le fonctionnement de chacun.
 category: Trusts & Estates
 lang: fr
+translationGroup: avoid-conservatorship-trust-power-of-attorney
 service: conservatorship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   El cierre es el último paso, pero casi todo el trabajo ocurre antes. La secuencia desde la búsqueda de título hasta la escritura registrada, y dónde se estancan las operaciones.
 category: Real Estate
 lang: es
+translationGroup: real-estate-closing-step-by-step
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   A final office action leaves three paths: a request for reconsideration, an appeal to the Trademark Trial and Appeal Board, or abandonment. How each works.
 category: Intellectual Property
 lang: en
+translationGroup: final-office-action-trademark-next-steps
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

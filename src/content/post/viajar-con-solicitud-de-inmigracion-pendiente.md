@@ -4,6 +4,7 @@ excerpt: >-
   Salir del país puede abandonar una solicitud pendiente y dejar intacta otra. La regla para las solicitudes I-539, I-129, I-485, I-131 y N-400.
 category: Immigration Law
 lang: es
+translationGroup: travel-while-immigration-application-pending
 service: citizenship-status-and-travel
 tags:
   - Immigration

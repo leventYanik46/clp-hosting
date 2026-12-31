@@ -4,6 +4,7 @@ excerpt: >-
   Oui. Comptes de retraite, assurance-vie et comptes POD sont transmis selon le formulaire déposé, et non selon votre testament. Voici les erreurs qui en découlent et comment les corriger.
 category: Trusts & Estates
 lang: fr
+translationGroup: beneficiary-designations-override-will
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

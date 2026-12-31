@@ -4,6 +4,7 @@ excerpt: >-
   An approved I-130 is revoked automatically when the petitioner dies, but section 204(l) and humanitarian reinstatement can save a sibling case. How each works.
 category: Immigration Law
 lang: en
+translationGroup: sibling-petition-when-petitioner-dies
 service: sibling-green-card
 tags:
   - Immigration

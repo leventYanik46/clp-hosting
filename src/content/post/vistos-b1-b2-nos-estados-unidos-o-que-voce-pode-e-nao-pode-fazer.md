@@ -1,12 +1,13 @@
 ---
-title: "Vistos B1/B2 nos Estados Unidos: o que voce pode e nao pode fazer"
+title: "Vistos B1/B2 nos Estados Unidos: o que você pode e não pode fazer"
 excerpt: >-
-  O visto B1/B2 permite viagens temporarias para negocios, turismo, visitas e
-  tratamento medico. No entanto, nao autoriza trabalho nem estudo em tempo
-  integral. Este guia explica as atividades permitidas, as restricoes
+  O visto B1/B2 permite viagens temporárias para negócios, turismo, visitas e
+  tratamento médico. No entanto, não autoriza trabalho nem estudo em tempo
+  integral. Este guia explica as atividades permitidas, as restrições
   principais e os riscos de uso inadequado.
 category: Green Card
 lang: pt
+translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 service: immigration-law
 image: /images/b1-b2visa.jpg
 imageWidth: 1280
@@ -16,43 +17,43 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/pt/vistos-b1-b2-nos-estados-unidos-o-que-voce-pode-e-nao-pode-fazer
   description: >-
-    Saiba o que voce pode e nao pode fazer com um visto B1/B2 nos Estados
-    Unidos e evite erros que prejudiquem futuros pedidos migratorios.
+    Saiba o que você pode e não pode fazer com um visto B1/B2 nos Estados
+    Unidos e evite erros que prejudiquem futuros pedidos migratórios.
   title: "Regras do visto B1/B2 nos EUA"
 seo:
   description: >-
-    Saiba o que voce pode e nao pode fazer com um visto B1/B2 nos Estados
-    Unidos e evite erros que prejudiquem futuros pedidos migratorios.
+    Saiba o que você pode e não pode fazer com um visto B1/B2 nos Estados
+    Unidos e evite erros que prejudiquem futuros pedidos migratórios.
   canonicalOverride: >-
     https://capitollawpartners.com/pt/vistos-b1-b2-nos-estados-unidos-o-que-voce-pode-e-nao-pode-fazer
-  title: "O que voce pode e nao pode fazer com visto B1/B2"
+  title: "O que você pode e não pode fazer com visto B1/B2"
 ---
-### **Vistos B1/B2 nos Estados Unidos: o que voce pode e nao pode fazer**
+### **Vistos B1/B2 nos Estados Unidos: o que você pode e não pode fazer**
 
-Viajar para os Estados Unidos com um **visto B1/B2** pode abrir muitas oportunidades, mas tambem impõe limites claros. Na **Capitol Law Partners**, recebemos perguntas frequentes sobre quais atividades sao permitidas e quais podem causar problemas imigratorios.
+Viajar para os Estados Unidos com um **visto B1/B2** pode abrir muitas oportunidades, mas também impõe limites claros. Na **Capitol Law Partners**, recebemos perguntas frequentes sobre quais atividades são permitidas e quais podem causar problemas imigratórios.
 
-### **O que voce pode fazer com um visto B1/B2**
+### **O que você pode fazer com um visto B1/B2**
 
-O **visto B1** e voltado para **atividades de negocios**, enquanto o **visto B2** cobre **turismo e visitas pessoais**. Atividades normalmente permitidas incluem:
+O **visto B1** é voltado para **atividades de negócios**, enquanto o **visto B2** cobre **turismo e visitas pessoais**. Atividades normalmente permitidas incluem:
 
-* **Negocios (B1):** participar de reunioes, negociar contratos, comparecer a feiras, conferencias e treinamentos de curta duracao.
-* **Turismo (B2):** ferias, visitas a amigos e familiares, passeios e eventos sociais.
-* **Tratamento medico:** receber cuidados medicos especializados nos EUA tambem pode ser permitido.
-* **Cursos recreativos de curta duracao:** algumas aulas ou workshops nao academicos podem ser aceitos.
+* **Negócios (B1):** participar de reuniões, negociar contratos, comparecer a feiras, conferências e treinamentos de curta duração.
+* **Turismo (B2):** férias, visitas a amigos e familiares, passeios e eventos sociais.
+* **Tratamento médico:** receber cuidados médicos especializados nos EUA também pode ser permitido.
+* **Cursos recreativos de curta duração:** algumas aulas ou workshops não acadêmicos podem ser aceitos.
 
-### **O que voce nao pode fazer**
+### **O que você não pode fazer**
 
-Existem limitacoes importantes:
+Existem limitações importantes:
 
-* **Nao pode trabalhar:** nao e permitido exercer emprego para empregador americano nem receber salario por trabalho realizado nos EUA.
-* **Nao pode estudar em tempo integral:** o B1/B2 nao substitui um visto de estudante.
-* **Nao leva diretamente a residencia permanente:** esta categoria e temporaria e nao imigrante.
-* **Nao permite administrar ativamente um negocio como atividade laboral.**
+* **Não pode trabalhar:** não é permitido exercer emprego para empregador americano nem receber salário por trabalho realizado nos EUA.
+* **Não pode estudar em tempo integral:** o B1/B2 não substitui um visto de estudante.
+* **Não leva diretamente à residência permanente:** esta categoria é temporária e não imigrante.
+* **Não permite administrar ativamente um negócio como atividade laboral.**
 
-Violacoes podem resultar em cancelamento do visto, recusas futuras e outros problemas migratorios.
+Violações podem resultar em cancelamento do visto, recusas futuras e outros problemas migratórios.
 
-#### **Por que a orientacao juridica importa**
+#### **Por que a orientação jurídica importa**
 
-As regras imigratorias americanas sao tecnicas e mudam com frequencia. Na **[Capitol Law Partners](/pt)** ajudamos clientes a usar o visto B1/B2 de forma estrategica e em conformidade com a lei.
+As regras imigratórias americanas são técnicas e mudam com frequência. Na **[Capitol Law Partners](/pt)** ajudamos clientes a usar o visto B1/B2 de forma estratégica e em conformidade com a lei.
 
 *Precisa de ajuda com este tema? Veja nossa página de [Direito de Imigração](/pt/practice-area/immigration-law) ou [agende uma consulta](/pt/schedule).*

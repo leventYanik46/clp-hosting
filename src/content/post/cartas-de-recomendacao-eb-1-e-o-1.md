@@ -4,6 +4,7 @@ excerpt: >-
   Cartas não substituem provas, mas cartas fracas derrubam casos fortes. Quem deve escrever, o que incluir e como o USCIS lê as cartas de apoio em petições de talento.
 category: Business Immigration Law
 lang: pt
+translationGroup: recommendation-letters-extraordinary-ability
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

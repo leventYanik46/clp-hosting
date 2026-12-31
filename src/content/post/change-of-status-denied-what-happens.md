@@ -4,6 +4,7 @@ excerpt: >-
   A denied I-539 or I-129 change of status can leave you out of status that day. Here is what the denial triggers, the 30-day motion window, and the safer exits.
 category: Immigration Law
 lang: en
+translationGroup: change-of-status-denied-what-happens
 service: change-and-extension-of-status
 tags:
   - Immigration

@@ -11,17 +11,17 @@ publishDate: 2026-10-22T09:01:24.202-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/blog/uscis-mandamus-davasi
   description: >-
-    USCIS'e karsi mandamus davasi sureci, hazirlik, dosyalama, roket etkisi, maliyetler ve gercekci sonuc beklentileri rehberi.
-  title: "USCIS Mandamus Davasi: Surec ve Beklentiler"
+    USCIS'e karşı mandamus davası süreci, hazırlık, dosyalama, roket etkisi, maliyetler ve gerçekçi sonuç beklentileri rehberi.
+  title: "USCIS Mandamus Davası: Süreç ve Beklentiler"
 seo:
   description: >-
-    USCIS'e karsi mandamus davasi sureci, hazirlik, dosyalama, roket etkisi, maliyetler ve gercekci sonuc beklentileri rehberi.
+    USCIS'e karşı mandamus davası süreci, hazırlık, dosyalama, roket etkisi, maliyetler ve gerçekçi sonuç beklentileri rehberi.
   canonicalOverride: https://capitollawpartners.com/tr/blog/uscis-mandamus-davasi
-  title: "USCIS Mandamus Davasi: Surec ve Beklentiler"
+  title: "USCIS Mandamus Davası: Süreç ve Beklentiler"
 ---
 ## Neden USCIS'e Karşı Mandamus Davası Açılır
 
-Bir göçmenlik davası aylarca veya yıllarca normal işlem sürelerinin ötesinde USCIS'te beklediyse ve her sorgulama, kongre talebi ve ombudsman şikayeti sonuçsuz kaldıysa, mandamus davası pratik bir seçenek haline gelir. Bu, bir federal mahkeme eylemidir ve hakimden USCIS'e işini yapmasını emretmesini ister: rafta bekleyen başvuruyu değerlendirmek.
+Bir göçmenlik davası aylarca veya yıllarca normal işlem sürelerinin ötesinde USCIS'te beklediyse ve her sorgulama, kongre talebi ve ombudsman şikâyeti sonuçsuz kaldıysa, mandamus davası pratik bir seçenek haline gelir. Bu, bir federal mahkeme eylemidir ve hâkimden USCIS'e işini yapmasını emretmesini ister: rafta bekleyen başvuruyu değerlendirmek.
 
 Bu, bir davayı esasa göre kazanmak veya kaybetmekle ilgili değildir. Mandamus davası, mahkemeden green kartınızı veya vizenizi onaylamasını istemez. Mahkemeden USCIS'i makul bir süre içinde herhangi bir karar vermeye zorlamasını ister.
 
@@ -51,19 +51,19 @@ Bu "roket etkisi" insanların mandamus davaları açmasının temel nedenlerinde
 
 ## Dava Hızla Çözülmezse
 
-Bazen hükümet dosyalamadan sonra davayı hızla değerlendirmez. Adalet Bakanlığı gecikmenin makul olmadığını veya davanın ek süreyi haklı kılan karmaşık güvenlik veya geçmiş kontrollerini içerdiğini savunan bir yanıt dosyalayabilir.
+Bazen hükümet dosyalamadan sonra davayı hızla değerlendirmez. Adalet Bakanlığı gecikmenin makul olduğunu veya davanın ek süreyi haklı kılan karmaşık güvenlik veya geçmiş kontrollerini içerdiğini savunan bir yanıt dosyalayabilir.
 
 Bu aşamada mahkeme bir durum konferansı planlayabilir. Mahkeme TRAC faktörlerini değerlendirir ve USCIS'e belirli bir tarihe kadar harekete geçmesini emredip emretmeyeceğine karar verir.
 
 ## Sonuçlar Hakkında Gerçekçi Beklentiler
 
-Anlaşılması gereken en önemli şey, mandamusın eylemi zorladığı, belirli bir sonucu değil. USCIS davanızı değerlendirip onaylayabilir. Ayrıca reddedebilir de. Mandamus davası esasa ilişkin sonucu etkilemez; yalnızca eylemsizlik tıkanıklığını kırar.
+Anlaşılması gereken en önemli şey, mandamusun eylemi zorladığı, belirli bir sonucu değil. USCIS davanızı değerlendirip onaylayabilir. Ayrıca reddedebilir de. Mandamus davası esasa ilişkin sonucu etkilemez; yalnızca eylemsizlik tıkanıklığını kırar.
 
 Bununla birlikte, pratikte yıllardır sıkışmış birçok dava USCIS nihayet değerlendirdiğinde onaylandı. Gecikme genellikle başvurudaki özsel bir sorundan ziyade idari birikimden veya kayıp dosyadan kaynaklanıyordu.
 
 ## Maliyetler
 
-Mandamus davaları genellikle diğer federal davalardan daha az maliyetlidir. Hukuki soru dardır, keşif minimumdur ve birçok dava ihtilafli duruşmaya ulaşmadan çözülür.
+Mandamus davaları genellikle diğer federal davalardan daha az maliyetlidir. Hukuki soru dardır, keşif minimumdur ve birçok dava ihtilaflı duruşmaya ulaşmadan çözülür.
 
 Federal mahkeme dosyalama ücreti 405 dolardır. Avukat ücretleri firmaya ve karmaşıklığa göre değişir ancak basit davalar için genellikle birkaç bin dolar civarındadır.
 
@@ -75,7 +75,7 @@ USCIS'e dava açmanın kurumu kızdırıp misilleme reddine yol açıp açmayaca
 
 Mandamus özellikle değerlendirmede makul olmayan gecikme içindir. Şu durumlar için uygun değildir:
 
-Bir reddi itiraz etmek. USCIS başvurunuzu reddettiyse, çare idari itiraz veya farklı hukuki teoriler altında federal mahkemede inceleme dilekçesidir.
+Bir redde itiraz etmek. USCIS başvurunuzu reddettiyse, çare idari itiraz veya farklı hukuki teoriler altında federal mahkemede inceleme dilekçesidir.
 
 Belirli bir sonucu zorlamak. Mahkeme USCIS'e davanızı onaylamasını emredemez.
 

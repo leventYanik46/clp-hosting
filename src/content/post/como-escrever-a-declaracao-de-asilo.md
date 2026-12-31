@@ -4,6 +4,7 @@ excerpt: >-
   A declaração de asilo cria o registro com o qual sua entrevista será comparada. Como estruturá-la, quanto detalhe incluir e como corroborá-la.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-write-asylum-declaration
 service: affirmative-asylum-applications
 tags:
   - Immigration

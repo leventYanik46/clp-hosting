@@ -4,6 +4,7 @@ excerpt: >-
   Çıkar çatışması politikası; kimleri kapsadığını, neyin açıklanacağını, kimin karar vereceğini ve kararın nasıl kaydedileceğini tanımlamalıdır. Her unsuru nedenleriyle anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: conflict-of-interest-policy-what-to-include
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

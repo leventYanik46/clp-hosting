@@ -4,6 +4,7 @@ excerpt: >-
   Profissionais de cinema e TV enfrentam um teste de O-1B mais rígido que outros artistas: realização extraordinária, sem provas comparáveis e com dois pareceres consultivos.
 category: Business Immigration Law
 lang: pt
+translationGroup: o-1b-film-television-standard
 service: o-1b-visa
 tags:
   - Immigration

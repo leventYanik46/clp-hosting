@@ -4,7 +4,7 @@ excerpt: >-
   E-2 vizesinin doğrudan green card yolu yoktur, ancak birkaç alternatif mevcuttur. En pratik seçenekler burada.
 category: Business Immigration Law
 lang: tr
-author: "Attorney Cagatay Ersoy"
+author: Cagatay Ersoy
 tags:
   - Immigration
   - Green Card
@@ -13,13 +13,13 @@ publishDate: 2026-10-24T11:00:04.777-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/e2-vizesinden-yesil-kart
   description: >-
-    E-2 vizesinin dogrudan green card yolu yoktur ancak EB-5, EB-1C, NIW ve diger secenekler mevcuttur. Hangisinin uygun oldugunu ogrenin.
-  title: "E-2 Vizesiyle Green Card: Secenekleriniz"
+    E-2 vizesinin doğrudan green card yolu yoktur ancak EB-5, EB-1C, NIW ve diğer seçenekler mevcuttur. Hangisinin uygun olduğunu öğrenin.
+  title: "E-2 Vizesiyle Green Card: Seçenekleriniz"
 seo:
   description: >-
-    E-2 vizesinin dogrudan green card yolu yoktur ancak EB-5, EB-1C, NIW ve diger secenekler mevcuttur. Hangisinin uygun oldugunu ogrenin.
+    E-2 vizesinin doğrudan green card yolu yoktur ancak EB-5, EB-1C, NIW ve diğer seçenekler mevcuttur. Hangisinin uygun olduğunu öğrenin.
   canonicalOverride: https://capitollawpartners.com/tr/e2-vizesinden-yesil-kart
-  title: "E-2 Vizesiyle Green Card: Secenekleriniz"
+  title: "E-2 Vizesiyle Green Card: Seçenekleriniz"
 ---
 ## E-2'nin En Büyük Sınırlaması
 
@@ -29,7 +29,7 @@ Bu, E-2 sahiplerinin green card alamayacağı anlamına gelmez. Yolun dolaylı o
 
 ## Seçenek 1: EB-5 Göçmen Yatırımcı Programı
 
-EB-5 programı, E-2 yatırımcıları için en sezgisel uyum sağlayan seçenektir çünkü o da yatırıma dayalıdır. Yeni bir ticari işletmeye en az 1.050.000 dolar (veya yatırım Hedefli İstihdam Bölgesi'ndeyse 800.000 dolar) yatırım yapmanız ve ABD'li işçiler için en az 10 tam zamanlı iş yaratmanız gerekir.
+EB-5 programı, E-2 yatırımcıları için en sezgisel uyum sağlayan seçenektir çünkü o da yatırıma dayalıdır. 1 Ocak 2027 ve sonrasında yapılan başvurularda yeni bir ticari işletmeye [en az 1.250.000 dolar](https://www.federalregister.gov/d/2026-26241) (veya yatırım Hedefli İstihdam Bölgesi'ndeyse 937.500 dolar) yatırım yapmanız ve ABD'li işçiler için en az 10 tam zamanlı iş yaratmanız gerekir.
 
 **E-2 ile bağlantısı:** Bazı E-2 sahipleri, yatırım tutarı ve iş yaratma eşikleri karşılanıyorsa mevcut işletmelerini EB-5 gereksinimleri için sayabilir. Ancak EB-5, yeni yatırım veya risk altındaki yatırım gerektirir ve mevcut bir E-2 işletmesini EB-5 standartlarına uyacak şekilde yeniden yapılandırmak dikkatli planlama gerektirir.
 
@@ -45,7 +45,7 @@ ABD'deki ve yurt dışındaki bir kuruluşla (ana şirket, iştirak, şube veya 
 
 ## Seçenek 3: EB-2 Ulusal Çıkar Muafiyeti (NIW)
 
-NIW, işveren sponsorluğu veya PERM iş sertifikası olmadan kendi dilekçenizi vermenize olanak tanır. Çalışmanızın önemli değer ve ulusal öneme sahip bir alanda olduğunu, bu çalışmayı ilerletmek için iyi konumda olduğunuzu ve iş teklifi gereksiniminden muafiyet tanınmasının ABD'nin yararma olacağını göstermeniz gerekir.
+NIW, işveren sponsorluğu veya PERM iş sertifikası olmadan kendi dilekçenizi vermenize olanak tanır. Çalışmanızın önemli değer ve ulusal öneme sahip bir alanda olduğunu, bu çalışmayı ilerletmek için iyi konumda olduğunuzu ve iş teklifi gereksiniminden muafiyet tanınmasının ABD'nin yararına olacağını göstermeniz gerekir.
 
 **E-2 ile bağlantısı:** Güçlü bir geçmişe sahip E-2 işletme sahipleri (iş yaratma, ekonomik etki, inovasyon) hak kazanabilir.
 
@@ -55,11 +55,11 @@ Bir ABD vatandaşıyla evliyseniz, eşiniz sizi sayısal sınırı veya bekleme 
 
 ## Seçenek 5: İşveren Sponsorluğu (PERM + EB-2 veya EB-3)
 
-Nitelikli bir pozisyonda çalışıyorsanız (sınırlı koşullarda kendi şirketiniz dahil), işveren PERM iş sertifikası süreci ve ardından EB-2 veya EB-3 kategorisinde I-140 dilekçesi ile sizi sponsor olabilir. Kendi kendini sponsorlama mümkündür ancak sıkı denetime tabidir.
+Nitelikli bir pozisyonda çalışıyorsanız (sınırlı koşullarda kendi şirketiniz dahil), işveren PERM iş sertifikası süreci ve ardından EB-2 veya EB-3 kategorisinde I-140 dilekçesi ile size sponsor olabilir. Kendi kendini sponsorlama mümkündür ancak sıkı denetime tabidir.
 
 ## Green Card Peşindeyken E-2 Statüsünü Korumak
 
-E-2'nin avantajlarından biri, green card başvurusu yapmanın sizi otomatik olarak E-2 yenilemelerinden diskalifiye etmemesidir. E-2, teknik olarak göçmen olmayan vize olarak sınıflandırılsa da pratikte "ift niyet"e izin verir. Gerçek bir E-2 işletmesini sürdürmeye devam ettiğiniz ve E-2 statünüz sona ererse ABD'den ayrılma niyetinde olduğunuz sürece, göçmen dilekçesi beklemedeyken genellikle yenileyebilirsiniz.
+E-2'nin avantajlarından biri, green card başvurusu yapmanın sizi otomatik olarak E-2 yenilemelerinden diskalifiye etmemesidir. E-2, teknik olarak göçmen olmayan vize olarak sınıflandırılsa da pratikte "çift niyet"e izin verir. Gerçek bir E-2 işletmesini sürdürmeye devam ettiğiniz ve E-2 statünüz sona ererse ABD'den ayrılma niyetinde olduğunuz sürece, göçmen dilekçesi beklemedeyken genellikle yenileyebilirsiniz.
 
 Ancak konsolosluk memurlarının takdir yetkisi vardır ve bazıları bekleyen green card başvurusunu E-2 statüsünü sürdürme niyetinizin olmadığına kanıt olarak görebilir. Dikkatli zamanlama ve belgeleme önemlidir.
 

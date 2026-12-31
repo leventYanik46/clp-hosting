@@ -4,6 +4,7 @@ excerpt: >-
   La LLC convient aux entreprises dirigées par leurs associés qui distribuent leurs bénéfices, la C corporation à celles qui lèveront du capital-risque ou attribueront des stock options.
 category: Corporate & Business Law
 lang: fr
+translationGroup: llc-vs-corporation-for-startup
 service: business-formation-structuring
 tags:
   - Business law

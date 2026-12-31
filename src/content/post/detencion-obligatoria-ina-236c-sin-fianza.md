@@ -4,6 +4,7 @@ excerpt: >-
   La INA 236(c) obliga a ICE a detener sin fianza a ciertas personas durante todo el caso de deportación. Qué condenas la activan y las dos formas de impugnarla.
 category: Immigration Law
 lang: es
+translationGroup: mandatory-detention-ina-236c
 service: immigration-detention-and-bond
 tags:
   - Immigration

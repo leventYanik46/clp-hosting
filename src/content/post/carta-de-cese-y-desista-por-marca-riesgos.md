@@ -4,6 +4,7 @@ excerpt: >-
   Una carta de cese y desista por marca es económica y a menudo funciona, pero puede provocar una demanda de sentencia declarativa o un contraataque contra su propio registro.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-cease-and-desist-letter-risks
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

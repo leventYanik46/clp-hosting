@@ -15,7 +15,13 @@ import { getBreadcrumbSchema } from '~/js/schema/breadcrumb';
 import { getServiceSchema } from '~/js/schema/service';
 import { getPersonSchema } from '~/js/schema/person';
 import { getFaqPageSchema } from '~/js/schema/faq';
-import { resolveSeo, buildBreadcrumbItemsFromPath, type SeoPageType, type SeoArticleData } from '~/utils/seo/resolveSeo';
+import {
+  resolveSeo,
+  buildBreadcrumbItems,
+  type SeoPageType,
+  type SeoArticleData,
+  type PageBreadcrumb,
+} from '~/utils/seo/resolveSeo';
 
 interface Props {
   metadata?: MetaData;
@@ -26,6 +32,8 @@ interface Props {
   ogLocaleAlternates?: string[];
   /** Visible FAQ items on the page; emitted as FAQPage structured data. */
   faq?: FaqItem[];
+  /** Short name and parent pages for the breadcrumb data; see PageBreadcrumb. */
+  breadcrumb?: PageBreadcrumb;
 }
 
 const {
@@ -36,6 +44,7 @@ const {
   languageAlternates,
   ogLocaleAlternates,
   faq,
+  breadcrumb,
 } = Astro.props;
 
 const siteUrl = String(Astro.site ?? SITE?.site ?? 'https://capitollawpartners.com');
@@ -119,6 +128,9 @@ const includeBreadcrumbs = seo.schema?.includeBreadcrumbs ?? true;
 const customSchemas = Array.isArray(seo.schema?.custom) ? seo.schema.custom : [];
 const schemaEntity = seo.schema?.entity ?? (pageType === 'service' ? 'service' : pageType === 'profile' ? 'person' : undefined);
 
+// "Sena Sahin | Capitol Law Partners" is a page title; the person or service is just "Sena Sahin".
+const entityName = breadcrumb?.title ?? resolved.title?.split(' | ')[0];
+
 const pageSchemas: Record<string, unknown>[] = [];
 
 if (schemaMode !== 'replace') {
@@ -156,29 +168,28 @@ if (schemaMode !== 'replace') {
     );
   }
 
-  if (schemaEntity === 'service' && resolved.title) {
+  if (schemaEntity === 'service' && entityName) {
     pageSchemas.push(
       getServiceSchema({
-        name: resolved.title,
+        name: entityName,
         description: resolved.description,
         url: resolved.canonical,
         serviceType:
           seo.schema?.serviceType ??
           (Astro.url.pathname.includes('/key-services/') ? 'Key Legal Service' : 'Legal Service'),
-        inLanguage: resolved.lang,
         siteUrl,
       })
     );
   }
 
-  if (schemaEntity === 'person' && resolved.title) {
+  if (schemaEntity === 'person' && entityName) {
     const personSchema = seo.schema?.person ?? {};
     const personImage =
       (await resolveSchemaImageUrl(personSchema.image ?? seo.schema?.personImage)) ?? fallbackSchemaImage;
 
     pageSchemas.push(
       getPersonSchema({
-        name: resolved.title,
+        name: entityName,
         description: resolved.description,
         url: resolved.canonical,
         image: personImage,
@@ -195,7 +206,6 @@ if (schemaMode !== 'replace') {
         knowsLanguage: personSchema.knowsLanguage,
         alumniOf: personSchema.alumniOf,
         worksFor: personSchema.worksFor,
-        inLanguage: resolved.lang,
         siteUrl,
       })
     );
@@ -206,10 +216,12 @@ if (schemaMode !== 'replace') {
   }
 
   if (includeBreadcrumbs) {
-    const breadcrumbItems = buildBreadcrumbItemsFromPath({
+    const breadcrumbItems = buildBreadcrumbItems({
       pathname: Astro.url.pathname,
       siteUrl,
-      lastSegmentTitle: resolved.title,
+      pageTitle: resolved.title,
+      breadcrumb,
+      isArticle: pageType === 'article',
     });
     if (breadcrumbItems.length > 1) {
       pageSchemas.push(getBreadcrumbSchema(breadcrumbItems));

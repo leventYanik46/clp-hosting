@@ -4,6 +4,7 @@ excerpt: >-
   A CBP guarda o seu histórico de I-94, anotações de inspeção, declarações juramentadas e registros de remoção sumária. Como pedi-los e o que definem no seu próximo pedido.
 category: Immigration Law
 lang: pt
+translationGroup: cbp-foia-entry-exit-records
 service: foia-requests
 tags:
   - Immigration

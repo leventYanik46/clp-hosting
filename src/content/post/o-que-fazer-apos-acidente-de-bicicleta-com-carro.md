@@ -4,6 +4,7 @@ excerpt: >-
   A primeira semana após um acidente de bicicleta com carro decide a maior parte do caso. Obtenha o boletim, guarde a bicicleta como está e garanta logo as imagens das câmeras.
 category: Personal Injury Law
 lang: pt
+translationGroup: bicycle-accident-with-car-next-steps
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

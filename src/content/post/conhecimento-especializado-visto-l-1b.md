@@ -4,6 +4,7 @@ excerpt: >-
   No L-1B, conhecimento especializado é o conhecimento dos produtos ou processos da sua empresa que outros profissionais do setor não têm. Veja como o USCIS avalia.
 category: Business Immigration Law
 lang: pt
+translationGroup: l-1b-specialized-knowledge-explained
 service: l-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Citizens of Chile and Singapore can take specialty occupation jobs without the H-1B lottery. Here is what the H-1B1 requires of you and your employer.
 category: Business Immigration Law
 lang: en
+translationGroup: h-1b1-visa-requirements-chile-singapore
 service: h-1b1-visa
 tags:
   - Immigration

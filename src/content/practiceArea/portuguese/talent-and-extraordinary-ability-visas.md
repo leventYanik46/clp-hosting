@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Vistos de Talento e Habilidade Extraordinária | Visão Geral"
+  title: "Advogado de Vistos de Talento e Habilidade Extraordinária"
   description: >-
     Advogados de imigração para EB-1, EB-2 NIW e O-1 para pesquisadores,
     fundadores, artistas e atletas. Escritórios em Washington DC, Virgínia e Nova York.
@@ -158,7 +158,7 @@ faq:
       instituição patrocinaria você. A partir disso, identificamos as categorias
       realistas e a sequência que recomendamos.
 seo:
-  title: "Advogado de Vistos de Talento e Habilidade Extraordinária | Visão Geral"
+  title: "Advogado de Vistos de Talento e Habilidade Extraordinária"
   description: >-
     Advogados de imigração para EB-1, EB-2 NIW e O-1 para pesquisadores,
     fundadores, artistas e atletas. Escritórios em Washington DC, Virgínia e Nova York.

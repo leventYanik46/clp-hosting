@@ -4,6 +4,7 @@ excerpt: >-
   Vasiyeti yerine getirme görevlisi varlıkları korur, alacaklıları bilgilendirir, borçları ve vergileri öder, mahkemeye hesap verir ve terekeyi dağıtır. Tam liste ve sorumluluk riskleri.
 category: Trusts & Estates
 lang: tr
+translationGroup: executor-duties-after-death
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   A aprovação do I-140 é a metade do caminho, não o fim. O que o aviso de aprovação significa, quando você pode protocolar o I-485 e o que acompanhar durante a espera.
 category: Business Immigration Law
 lang: pt
+translationGroup: after-eb-1-i-140-approved
 service: eb-1-green-card
 tags:
   - Immigration

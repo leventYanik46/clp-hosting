@@ -4,6 +4,7 @@ excerpt: >-
   E-2 vizesi kendiliğinden green card'a dönüşmez. E-2 yatırımcılarının fiilen kullandığı yolları ve başvuru ile seyahatin nasıl zamanlanacağını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-2-visa-to-green-card-paths
 service: investor-and-treaty-visas
 tags:
   - Immigration

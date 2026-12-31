@@ -4,6 +4,7 @@ excerpt: >-
   Humanitarian parole is a discretionary, temporary entry for urgent reasons, not a visa or a status. When it fits a family emergency, how to ask, and its limits.
 category: Immigration Law
 lang: en
+translationGroup: humanitarian-parole-for-family-member
 service: family-reunification
 tags:
   - Immigration

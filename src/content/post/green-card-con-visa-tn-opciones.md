@@ -4,6 +4,7 @@ excerpt: >-
   Sí, pero la TN exige intención temporal, así que los plazos y los viajes importan. Así pasan los titulares de TN a la green card sin perder su estatus en la frontera.
 category: Business Immigration Law
 lang: es
+translationGroup: tn-visa-to-green-card-options
 service: tn-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   SIJS is for children under 21 who cannot reunite with a parent because of abuse, neglect or abandonment. Here are the four requirements and the traps.
 category: Immigration Law
 lang: en
+translationGroup: who-qualifies-for-sijs
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   El cambio de J-1 a H-1B dentro de Estados Unidos solo funciona si la sección 212(e) no se aplica o fue eximida, y solo si los plazos coinciden con el límite anual de la H-1B.
 category: Immigration Law
 lang: es
+translationGroup: change-j-1-to-h-1b-status
 service: j-1-visa
 tags:
   - Immigration

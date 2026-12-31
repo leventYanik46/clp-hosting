@@ -4,6 +4,7 @@ excerpt: >-
   A parent who entered lawfully can get a green card without leaving. Here is who qualifies, the entry intent question, the filing package and what follows.
 category: Immigration Law
 lang: en
+translationGroup: adjustment-of-status-for-parents
 service: green-card-for-parents
 tags:
   - Immigration

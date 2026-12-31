@@ -4,6 +4,7 @@ excerpt: >-
   Le partage à parts égales semble juste au premier jour et crée des conflits dès la deuxième année. Répartir le capital, fixer un vesting avec cliff, respecter le délai 83(b).
 category: Corporate & Business Law
 lang: fr
+translationGroup: founder-equity-split-and-vesting
 service: business-formation-structuring
 tags:
   - Business law

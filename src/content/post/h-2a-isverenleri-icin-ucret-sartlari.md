@@ -4,6 +4,7 @@ excerpt: >-
   H-2A ücreti saatlik ücretin ötesine geçer: AEWR tabanı, çalışma saatlerinin dörtte üç garantisi, yol masrafı iadesi, yemek, aletler ve ücretsiz günlük ulaşım.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2a-wage-requirements-employers
 service: h-2a-visa
 tags:
   - Immigration

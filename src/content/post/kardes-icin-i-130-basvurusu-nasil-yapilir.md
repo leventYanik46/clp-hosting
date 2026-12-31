@@ -4,6 +4,7 @@ excerpt: >-
   Kardeşi için I-130 sunabilen tek kişi, 21 yaşında veya daha büyük bir ABD vatandaşıdır. Kimler şartları karşılar, ilişki hangi delillerle kanıtlanır ve onaydan sonra ne olur?
 category: Immigration Law
 lang: tr
+translationGroup: how-to-file-i-130-for-sibling
 service: sibling-green-card
 tags:
   - Immigration

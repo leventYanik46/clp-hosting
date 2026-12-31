@@ -4,6 +4,7 @@ excerpt: >-
   En Virginia y DC, cualquier grado de culpa puede anular una reclamación por lesiones. Vea cómo funciona la regla, sus excepciones y en qué se distingue la de New York.
 category: Personal Injury Law
 lang: es
+translationGroup: contributory-negligence-virginia-dc-explained
 service: personal-injury-law
 tags:
   - Personal Injury

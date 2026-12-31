@@ -4,6 +4,7 @@ excerpt: >-
   Haksız ölüm tazminatı gelir kaybını, hizmet kaybını, cenaze giderlerini ve Virginia'da ailenin kederini kapsar. Her eyaletin neye izin verdiğini ve bunun nasıl kanıtlandığını anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: wrongful-death-damages-explained
 service: wrongful-death
 tags:
   - Personal Injury

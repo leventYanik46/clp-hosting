@@ -4,6 +4,7 @@ excerpt: >-
   The H-3 petition rises or falls on proving the training is unavailable abroad and will support a career outside the U.S. Here is what USCIS accepts as proof.
 category: Business Immigration Law
 lang: en
+translationGroup: h-3-training-not-available-home-country
 service: h-3-visa
 tags:
   - Immigration

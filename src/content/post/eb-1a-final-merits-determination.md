@@ -4,6 +4,7 @@ excerpt: >-
   Meeting three criteria is step one. Step two asks whether the whole record shows sustained acclaim. How USCIS applies the Kazarian final merits review.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1a-final-merits-determination
 service: eb-1a-green-card
 tags:
   - Immigration

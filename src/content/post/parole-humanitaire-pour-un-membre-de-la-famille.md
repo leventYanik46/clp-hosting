@@ -4,6 +4,7 @@ excerpt: >-
   La parole humanitaire est une entrée temporaire et discrétionnaire pour des raisons urgentes, et non un visa ni un statut. Quand elle répond à une urgence familiale, comment la demander, ses limites.
 category: Immigration Law
 lang: fr
+translationGroup: humanitarian-parole-for-family-member
 service: family-reunification
 tags:
   - Immigration

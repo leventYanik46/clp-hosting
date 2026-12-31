@@ -4,6 +4,7 @@ excerpt: >-
   La visa I no requiere una petición ante USCIS. Se solicita en un consulado con el DS-160, una carta del empleador y credenciales de prensa. Esta es la secuencia.
 category: Business Immigration Law
 lang: es
+translationGroup: i-visa-application-steps-documents
 service: i-visa
 tags:
   - Immigration

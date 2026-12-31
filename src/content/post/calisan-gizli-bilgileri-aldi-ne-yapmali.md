@@ -4,6 +4,7 @@ excerpt: >-
   Ayrılan bir çalışanın gizli dosyaları almasının ardından gelen ilk günler davanın kaderini belirler. Delilleri koruyun, sözleşmeleri çıkarın ve hukuki yolu hızla seçin.
 category: Intellectual Property
 lang: tr
+translationGroup: employee-took-confidential-information-what-to-do
 service: trade-secret-protection
 tags:
   - Intellectual Property

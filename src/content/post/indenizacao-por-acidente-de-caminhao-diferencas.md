@@ -4,6 +4,7 @@ excerpt: >-
   Pedidos por acidente de caminhão envolvem normas federais de segurança, vários réus e provas eletrônicas que somem em meses. Veja o que muda e por quê.
 category: Personal Injury Law
 lang: pt
+translationGroup: truck-accident-claims-differences
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

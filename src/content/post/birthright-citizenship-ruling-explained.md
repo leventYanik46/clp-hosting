@@ -4,6 +4,7 @@ excerpt: >-
   The Supreme Court has reaffirmed that babies born in the U.S. still acquire citizenship at birth under the 14th Amendment.
 category: Immigration Law
 lang: en
+translationGroup: birthright-citizenship-ruling-explained
 service: citizenship-and-naturalization
 tags:
   - Immigration

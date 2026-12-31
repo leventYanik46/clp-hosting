@@ -4,6 +4,7 @@ excerpt: >-
   Le retard de l'I-485 après l'asile tient souvent aux vérifications de sécurité, à l'examen du dossier d'asile ou à un I-693 manquant. Signaux, relances et action en justice.
 category: Immigration Law
 lang: fr
+translationGroup: why-asylee-green-card-taking-so-long
 service: green-card-through-asylum
 tags:
   - Immigration

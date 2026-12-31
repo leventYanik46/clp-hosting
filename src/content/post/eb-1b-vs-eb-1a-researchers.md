@@ -4,6 +4,7 @@ excerpt: >-
   Two criteria and an employer, or three criteria and independence. How researchers should weigh the EB-1B against the EB-1A, and why many file both.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1b-vs-eb-1a-researchers
 service: eb-1b-green-card
 tags:
   - Immigration

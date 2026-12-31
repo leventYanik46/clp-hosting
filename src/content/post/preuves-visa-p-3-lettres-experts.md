@@ -4,6 +4,7 @@ excerpt: >-
   Une pétition P-3 repose sur des attestations d'experts et des publications consacrées à la forme artistique. Voici ce que chaque pièce doit dire et les omissions qui entraînent une RFE.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-3-visa-evidence-expert-letters
 service: p-3-visa
 tags:
   - Immigration

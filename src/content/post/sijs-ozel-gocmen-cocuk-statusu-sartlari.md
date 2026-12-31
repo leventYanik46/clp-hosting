@@ -4,6 +4,7 @@ excerpt: >-
   SIJS, istismar, ihmal veya terk nedeniyle bir ebeveyniyle yeniden bir araya gelemeyen 21 yaş altı çocuklara yöneliktir. Dört şartı ve sık yapılan hataları anlatıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: who-qualifies-for-sijs
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

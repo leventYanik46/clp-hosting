@@ -4,6 +4,7 @@ excerpt: >-
   Un documento firmado no siempre es vinculante. Los defectos que hacen que un contrato no sea exigible, desde la falta de facultades hasta los términos vagos, y cómo evitarlos.
 category: Corporate & Business Law
 lang: es
+translationGroup: what-makes-contract-unenforceable
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   O recall de um produto não prova que ele era defeituoso, e um produto sem recall ainda pode ser. Veja como os recalls ajudam, atrapalham e se relacionam com a sua ação.
 category: Personal Injury Law
 lang: pt
+translationGroup: does-product-recall-prove-defect
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

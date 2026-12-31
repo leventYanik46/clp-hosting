@@ -4,6 +4,7 @@ excerpt: >-
   Un I-130 aprobado queda revocado automáticamente cuando fallece el peticionario, pero la sección 204(l) y el restablecimiento humanitario pueden salvar el caso de un hermano.
 category: Immigration Law
 lang: es
+translationGroup: sibling-petition-when-petitioner-dies
 service: sibling-green-card
 tags:
   - Immigration

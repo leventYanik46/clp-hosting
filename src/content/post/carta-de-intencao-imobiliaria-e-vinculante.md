@@ -4,6 +4,7 @@ excerpt: >-
   A maioria das cartas de intenção diz que não é vinculante, mas tribunais já as executaram quando as partes agiram como se houvesse negócio. Veja como manter a sua sob controle.
 category: Real Estate
 lang: pt
+translationGroup: is-a-letter-of-intent-binding
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

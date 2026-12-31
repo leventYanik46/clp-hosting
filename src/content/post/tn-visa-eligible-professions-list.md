@@ -4,6 +4,7 @@ excerpt: >-
   Only the professions on the USMCA list qualify for TN status, each with its own degree or license rule. Here is the list and where applicants slip up.
 category: Business Immigration Law
 lang: en
+translationGroup: tn-visa-eligible-professions-list
 service: tn-visa
 tags:
   - Immigration

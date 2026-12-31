@@ -4,6 +4,7 @@ excerpt: >-
   La perte de statut et la présence irrégulière sont deux problèmes distincts, aux sanctions différentes. Quand chacun commence, les interdictions de trois et dix ans, et les exceptions.
 category: Immigration Law
 lang: fr
+translationGroup: unlawful-presence-vs-out-of-status
 service: citizenship-status-and-travel
 tags:
   - Immigration

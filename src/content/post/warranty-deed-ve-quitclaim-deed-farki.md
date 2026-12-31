@@ -4,6 +4,7 @@ excerpt: >-
   Warranty deed mülkiyeti garanti eder; quitclaim deed ise devredenin elinde ne varsa onu hiçbir güvence vermeden devreder. İşleminizin hangi senedi gerektirdiğini nasıl anlayacağınızı açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: warranty-deed-vs-quitclaim-deed
 service: real-estate
 tags:
   - Real Estate

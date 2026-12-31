@@ -4,6 +4,7 @@ excerpt: >-
   Demora no tratamento, depoimentos gravados, redes sociais, quitações precipitadas e prazos perdidos derrubam mais pedidos por lesão do que fatos ruins. Veja como evitar cada um.
 category: Personal Injury Law
 lang: pt
+translationGroup: mistakes-that-weaken-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

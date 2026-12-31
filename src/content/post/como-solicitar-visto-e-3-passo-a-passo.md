@@ -4,6 +4,7 @@ excerpt: >-
   O processo do E-3 vai da LCA do empregador à sua entrevista consular, ou a uma mudança de status pelo I-129 dentro dos EUA. Veja cada etapa, na ordem.
 category: Business Immigration Law
 lang: pt
+translationGroup: how-to-apply-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

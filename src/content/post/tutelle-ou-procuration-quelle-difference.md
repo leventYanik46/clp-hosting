@@ -4,6 +4,7 @@ excerpt: >-
   Une procuration est signée par une personne capable ; une tutelle est imposée par un tribunal. Ce que couvre chacune, ce qu'elle coûte et ce qui se passe quand les deux coexistent.
 category: Trusts & Estates
 lang: fr
+translationGroup: guardianship-vs-power-of-attorney
 service: legal-guardianship
 tags:
   - Estate Planning

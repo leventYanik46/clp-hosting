@@ -4,6 +4,7 @@ excerpt: >-
   Una pequeña empresa debe conservar sus documentos de constitución, estatutos o acuerdo operativo, actas, un registro de propiedad y sus presentaciones estatales. La lista y el porqué.
 category: Corporate & Business Law
 lang: es
+translationGroup: corporate-records-small-company-must-keep
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

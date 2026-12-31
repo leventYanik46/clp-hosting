@@ -4,6 +4,7 @@ excerpt: >-
   A ação por morte por negligência indeniza a família; a ação de sobrevivência indeniza o espólio pelo que o falecido sofreu. As três jurisdições as tratam de formas diferentes.
 category: Personal Injury Law
 lang: pt
+translationGroup: wrongful-death-vs-survival-action
 service: wrongful-death
 tags:
   - Personal Injury

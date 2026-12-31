@@ -6,6 +6,7 @@ excerpt: >-
   sürecin sorunsuz ilerlemesi açısından önemlidir.
 category: Corporate & Business Law
 lang: tr
+translationGroup: documents-required-to-set-up-a-company-in-america
 service: business-corporate-law
 image: /images/capitol-law-partners.jpg
 imageWidth: 6000

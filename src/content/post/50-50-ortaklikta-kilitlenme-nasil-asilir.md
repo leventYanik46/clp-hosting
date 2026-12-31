@@ -4,6 +4,7 @@ excerpt: >-
   Anlaşamayan iki eşit ortak şirketi felç edebilir. Kilitlenme hükümleri, alım-satım tetikleyicileri, arabuluculuk ve mahkeme kararıyla fesih başlıca çıkış yollarıdır.
 category: Corporate & Business Law
 lang: tr
+translationGroup: breaking-50-50-owner-deadlock
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

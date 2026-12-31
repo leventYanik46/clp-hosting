@@ -26,6 +26,7 @@ instagram: https://www.instagram.com/capitollawpartners/
 facebook: https://www.facebook.com/CapitolLaw/
 linkedin: https://www.linkedin.com/company/capitollawpartners
 seo:
+  noindex: true
   title: Confirmation
   description: >-
     Nous avons bien reçu votre message. Un membre de notre équipe spécialisée en

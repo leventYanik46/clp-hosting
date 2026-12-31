@@ -4,6 +4,7 @@ excerpt: >-
   Una alianza estratégica fracasa por las preguntas que nadie hizo al firmar: quién es dueño de lo que se crea en conjunto, quién puede retirarse y cuánto cuesta la exclusividad.
 category: Corporate & Business Law
 lang: es
+translationGroup: strategic-partnership-agreement-key-questions
 service: contract-review-and-executive-counsel
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Un appel déposé à temps devant le BIA suspend automatiquement l'expulsion. Une requête en révision, une requête en réouverture ou une action fédérale ne la suspend pas.
 category: Immigration Law
 lang: fr
+translationGroup: does-immigration-appeal-stop-deportation
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

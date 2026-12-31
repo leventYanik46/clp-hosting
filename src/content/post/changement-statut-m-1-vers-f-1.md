@@ -4,6 +4,7 @@ excerpt: >-
   Un étudiant M-1 ne peut pas passer au F-1 depuis les États-Unis, ni au statut H si c'est sa formation professionnelle qui le qualifie. Voici les voies qui restent ouvertes.
 category: Immigration Law
 lang: fr
+translationGroup: change-m-1-to-f-1-status
 service: m-1-visa
 tags:
   - Immigration

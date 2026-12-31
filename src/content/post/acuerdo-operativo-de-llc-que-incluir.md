@@ -4,6 +4,7 @@ excerpt: >-
   Sin un acuerdo operativo, las reglas supletorias del estado deciden el reparto de utilidades, los votos y las salidas de su LLC. Esto es lo que el documento debe resolver antes de una disputa.
 category: Corporate & Business Law
 lang: es
+translationGroup: llc-operating-agreement-what-to-include
 service: business-formation-structuring
 tags:
   - Business law

@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de Green Card para Padres | Petición I-130 para Padres"
+  title: "Abogado de Green Card para Padres | Petición I-130"
   description: >-
     Abogados para peticiones I-130 para padres, ajuste de estatus, casos
     consulares y perdones I-601A. Oficinas en Washington DC, Virginia y Nueva York.
@@ -177,7 +177,7 @@ faq:
       patrocinio incluidos, evita las demoras más comunes. Al iniciar le damos
       un cálculo realista basado en los tiempos publicados.
 seo:
-  title: "Abogado de Green Card para Padres | Petición I-130 para Padres"
+  title: "Abogado de Green Card para Padres | Petición I-130"
   description: >-
     Abogados para peticiones I-130 para padres, ajuste de estatus, casos
     consulares y perdones I-601A. Oficinas en Washington DC, Virginia y Nueva York.

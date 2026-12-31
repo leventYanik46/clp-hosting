@@ -4,6 +4,7 @@ excerpt: >-
   Un refus de caution sur le fond relève d'un appel devant le BIA. Un refus de tenir l'audience appelle souvent un habeas corpus devant un tribunal fédéral. Comment les distinguer.
 category: Immigration Law
 lang: fr
+translationGroup: bond-hearing-denied-habeas-corpus
 service: habeas-corpus
 tags:
   - Immigration

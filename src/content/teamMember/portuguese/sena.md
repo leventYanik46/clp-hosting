@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: Sena Sahin
+  title: "Sena Sahin | Capitol Law Partners"
   description: >-
     Saiba como Sena Sahin apoia clientes em litígios cíveis, consultoria
-    corporativa e questões de privacidade de dados com orientação bilíngue e
-    focada em resultados.
+    corporativa e questões de privacidade de dados com orientação bilíngue.
 profile:
   id: about
   columns: 2
@@ -135,8 +134,7 @@ seo:
   title: "Sena Sahin | Capitol Law Partners"
   description: >-
     Saiba como Sena Sahin apoia clientes em litígios cíveis, consultoria
-    corporativa e questões de privacidade de dados com orientação bilíngue e
-    focada em resultados.
+    corporativa e questões de privacidade de dados com orientação bilíngue.
   schema:
     mode: merge
     includeBreadcrumbs: true

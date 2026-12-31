@@ -4,6 +4,7 @@ excerpt: >-
   P-2 status runs for the length of the exchange engagement, up to one year at a time, with extensions available. Here is what that means for you and your family.
 category: Business Immigration Law
 lang: en
+translationGroup: p-2-visa-duration-extensions-family
 service: p-2-visa
 tags:
   - Immigration

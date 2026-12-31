@@ -4,6 +4,7 @@ excerpt: >-
   Antes de lançar um produto, verifique o nome, comprove as alegações de marketing, cheque as regras regulatórias e atualize seus termos e sua política de privacidade. Veja o checklist.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: legal-checklist-new-product-launch
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

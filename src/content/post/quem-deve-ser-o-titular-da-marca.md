@@ -4,6 +4,7 @@ excerpt: >-
   O requerente no USPTO deve ser quem controla os produtos ou serviços, e um pedido feito no nome errado é nulo. Veja como fundadores e empresas decidem.
 category: Intellectual Property
 lang: pt
+translationGroup: who-should-own-trademark-founder-or-company
 service: trademark-law
 tags:
   - Intellectual Property

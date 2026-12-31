@@ -4,6 +4,7 @@ excerpt: >-
   Virginia ve DC'de en küçük kusur payı bile yaralanma talebini ortadan kaldırabilir. Kuralın işleyişini, istisnalarını ve New York'taki karşılaştırmalı kuraldan farkını öğrenin.
 category: Personal Injury Law
 lang: tr
+translationGroup: contributory-negligence-virginia-dc-explained
 service: personal-injury-law
 tags:
   - Personal Injury

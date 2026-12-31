@@ -4,6 +4,7 @@ excerpt: >-
   La première semaine après un manquement détermine la position que vous conserverez. Lire la clause de régularisation, notifier, préserver les preuves et choisir un recours.
 category: Corporate & Business Law
 lang: fr
+translationGroup: other-party-breached-contract-next-steps
 service: contract-review-and-executive-counsel
 tags:
   - Business law

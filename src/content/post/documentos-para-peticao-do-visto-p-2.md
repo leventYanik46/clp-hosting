@@ -4,6 +4,7 @@ excerpt: >-
   Acordo de intercâmbio, declaração do patrocinador, prova de habilidades comparáveis, documentos do sindicato e contratos: as provas do P-2 e o que gera um RFE.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-2-visa-documents-checklist
 service: p-2-visa
 tags:
   - Immigration

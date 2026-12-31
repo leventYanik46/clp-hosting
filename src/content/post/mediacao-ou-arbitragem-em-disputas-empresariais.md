@@ -4,6 +4,7 @@ excerpt: >-
   A mediação ajuda as partes a fechar o próprio acordo; a arbitragem entrega a decisão a um julgador privado, com pouca margem para recurso. Veja como escolher.
 category: Corporate & Business Law
 lang: pt
+translationGroup: mediation-vs-arbitration-business-disputes
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

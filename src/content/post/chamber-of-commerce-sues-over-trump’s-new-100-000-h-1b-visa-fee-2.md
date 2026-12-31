@@ -124,16 +124,16 @@ Whether the court sides with the Chamber or the administration, the o
 
 Follow us to stay informed about new updates and further developments.
 
-[🔗Instagram](<>)
+[🔗Instagram](https://www.instagram.com/capitollawpartners/)
 
 More:
 
-[Contact Us Now.](<>)
+[Contact Us Now.](/contact)
 
-[](<>)Whatsapp [+1 (202) 440-2272](<>)
+Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272)
 
-[](<>)Phone [+1 (202) 440-2272](<>)
+Phone [+1 (202) 440-2272](tel:+12024402272)
 
-[info@capitollawpartners.com](<>)
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 *Need help with this topic? See our [H-1B Specialty Occupation](/practice-area/key-services/h-1b-visa) page or [schedule a consultation](/schedule).*

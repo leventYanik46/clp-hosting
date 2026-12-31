@@ -4,6 +4,7 @@ excerpt: >-
   A letter of intent is usually non-binding on price and structure, but exclusivity, confidentiality, and good-faith language can bind you from the day you sign.
 category: Corporate & Business Law
 lang: en
+translationGroup: letter-of-intent-business-acquisition
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

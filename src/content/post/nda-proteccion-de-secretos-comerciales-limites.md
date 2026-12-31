@@ -4,6 +4,7 @@ excerpt: >-
   Un NDA es necesario, pero rara vez suficiente. Las cláusulas de marcado, los plazos fijos, la información residual y la falta del aviso a denunciantes pueden debilitar su reclamación.
 category: Intellectual Property
 lang: es
+translationGroup: nda-trade-secret-protection-limits
 service: trade-secret-protection
 tags:
   - Intellectual Property

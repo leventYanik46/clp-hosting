@@ -4,6 +4,7 @@ excerpt: >-
   O controle de prazos de PI é o calendário que mantém marcas e outros direitos em vigor. A maioria dos registros perdidos vem de um prazo sem responsável, e não de uma derrota jurídica.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-docketing-deadlines-explained
 service: ip-portfolio-management
 tags:
   - Intellectual Property

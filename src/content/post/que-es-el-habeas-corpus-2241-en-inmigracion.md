@@ -4,6 +4,7 @@ excerpt: >-
   Una petición conforme a 28 U.S.C. 2241 pide a un juez federal que decida si ICE lo detiene legalmente. Qué puede ordenar, dónde se presenta y en qué se diferencia de la fianza.
 category: Immigration Law
 lang: es
+translationGroup: what-is-2241-habeas-petition-immigration
 service: habeas-corpus
 tags:
   - Immigration

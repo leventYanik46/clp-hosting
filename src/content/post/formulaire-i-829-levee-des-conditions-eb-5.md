@@ -4,6 +4,7 @@ excerpt: >-
   Deux ans après votre green card EB-5 conditionnelle, le formulaire I-829 doit prouver que l'investissement a tenu et que les emplois existent. Voici ce que ce dépôt exige.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-5-removal-of-conditions-i-829
 service: eb-5-green-card
 tags:
   - Immigration

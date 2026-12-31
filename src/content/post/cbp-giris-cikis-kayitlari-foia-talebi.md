@@ -4,6 +4,7 @@ excerpt: >-
   CBP; I-94 geçmişinizi, kontrol notlarını, yeminli ifadeleri ve hızlandırılmış sınır dışı etme kayıtlarını tutar. Nasıl istenir ve sonraki başvurunuzda neyi belirler?
 category: Immigration Law
 lang: tr
+translationGroup: cbp-foia-entry-exit-records
 service: foia-requests
 tags:
   - Immigration

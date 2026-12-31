@@ -4,6 +4,7 @@ excerpt: >-
   Les citoyens du Chili et de Singapour peuvent occuper des postes en profession spécialisée sans passer par la loterie H-1B. Voici ce que le H-1B1 exige de vous et de votre employeur.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-1b1-visa-requirements-chile-singapore
 service: h-1b1-visa
 tags:
   - Immigration

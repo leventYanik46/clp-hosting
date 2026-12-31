@@ -4,6 +4,7 @@ excerpt: >-
   A certidão prova que vocês se casaram, não por quê. Veja as provas de casamento de boa-fé que o USCIS mais valoriza, o que pouco acrescenta e como cobrir lacunas.
 category: Immigration Law
 lang: pt
+translationGroup: bona-fide-marriage-evidence-uscis
 service: marriage-based-green-card
 tags:
   - Immigration

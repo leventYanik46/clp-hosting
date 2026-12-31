@@ -4,6 +4,7 @@ excerpt: >-
   A USCIS FOIA request gets you a copy of your own immigration file. What to include, how to file online or on Form G-639, and how to read what comes back.
 category: Immigration Law
 lang: en
+translationGroup: how-to-file-uscis-foia-request
 service: foia-requests
 tags:
   - Immigration

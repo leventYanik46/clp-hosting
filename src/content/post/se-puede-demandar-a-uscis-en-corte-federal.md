@@ -4,6 +4,7 @@ excerpt: >-
   Puede demandar a USCIS en un tribunal federal solo por problemas concretos: demora, una negación con error legal, detención o registros retenidos. Qué puede hacer un juez.
 category: Immigration Law
 lang: es
+translationGroup: can-you-sue-uscis-federal-court
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O P-2 exige um acordo de intercâmbio; o P-1B exige reconhecimento internacional e um grupo estável. Veja como escolher o visto certo para uma turnê.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-2-vs-p-1-visa-artists
 service: p-2-visa
 tags:
   - Immigration

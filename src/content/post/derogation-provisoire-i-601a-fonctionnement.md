@@ -4,6 +4,7 @@ excerpt: >-
   L'I-601A efface la présence irrégulière avant le départ pour l'entretien consulaire. Qui est admissible, ce que sont les difficultés extrêmes et où les dossiers échouent.
 category: Immigration Law
 lang: fr
+translationGroup: i-601a-provisional-waiver-explained
 service: family-based-immigration
 tags:
   - Immigration

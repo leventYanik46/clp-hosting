@@ -4,6 +4,7 @@ excerpt: >-
   A indenização por lesões pessoais cobre despesas médicas, perda de renda, dor e, às vezes, punição. Veja o que cada categoria exige e como os gravames reduzem o cheque.
 category: Personal Injury Law
 lang: pt
+translationGroup: damages-in-personal-injury-case
 service: personal-injury-law
 tags:
   - Personal Injury

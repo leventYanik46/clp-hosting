@@ -3,6 +3,7 @@ title: 'Amerika Birleşik Devletleri''nde Yeşil Kart Almanın Yolları '
 excerpt: ' Yeşil Kart almak için birçok yol vardır: aile sponsorluğu (ebeveynler, kardeşler, nişanlı/eş), istihdam temelli vizeler (EB kategorileri), Çeşitlilik Vizesi Çekilişi ve diğer özel programlar. Capitol Law Partners, müşterilerin en uygun yolu seçmelerine yardımcı olur ve kalıcı oturma izni almaları için hukuki destek sağlar. Rehber, her seçeneğin temel uygunluk şartlarını ve başvuru planlamasında nelere dikkat edilmesi gerektiğini de özetler. '
 category: Green Card Başvurusu
 lang: tr
+translationGroup: ways-to-get-a-green-card-in-the-united-states
 service: immigration-law
 image: /images/blogpost4.jpg
 imageWidth: 4918

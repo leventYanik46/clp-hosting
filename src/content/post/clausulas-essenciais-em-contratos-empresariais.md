@@ -4,6 +4,7 @@ excerpt: >-
   Um contrato vale o que valem as cláusulas que decidem o que acontece quando algo dá errado. Os termos que todo contrato empresarial deve conter, e por quê.
 category: Corporate & Business Law
 lang: pt
+translationGroup: essential-business-contract-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

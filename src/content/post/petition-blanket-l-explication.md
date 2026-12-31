@@ -4,6 +4,7 @@ excerpt: >-
   La pétition blanket L permet aux grands groupes multinationaux d'envoyer gestionnaires et spécialistes aux États-Unis via le consulat, sans nouvelle pétition à l'USCIS à chaque fois.
 category: Business Immigration Law
 lang: fr
+translationGroup: blanket-l-petition-explained
 service: l-1a-visa
 tags:
   - Immigration

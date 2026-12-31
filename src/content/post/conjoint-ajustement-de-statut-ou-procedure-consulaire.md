@@ -4,6 +4,7 @@ excerpt: >-
   Certains couples peuvent choisir entre un ajustement de statut aux États-Unis et une fin de dossier au consulat. Le déroulement de chaque voie et ce qui fait pencher la balance.
 category: Immigration Law
 lang: fr
+translationGroup: spouse-adjustment-vs-consular-processing
 service: marriage-based-green-card
 tags:
   - Immigration

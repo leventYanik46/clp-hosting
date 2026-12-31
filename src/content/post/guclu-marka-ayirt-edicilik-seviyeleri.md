@@ -4,6 +4,7 @@ excerpt: >-
   Güçlü marka, USPTO'nun tescil ettiği ve mahkemenin koruduğu markadır. Ayırt ediciliğin beş seviyesi ve tanımlayıcı isimlerin zamanla neden daha pahalıya mal olduğu.
 category: Intellectual Property
 lang: tr
+translationGroup: what-makes-a-strong-trademark
 service: trademark-law
 tags:
   - Intellectual Property

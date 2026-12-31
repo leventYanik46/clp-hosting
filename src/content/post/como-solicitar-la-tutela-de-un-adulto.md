@@ -4,6 +4,7 @@ excerpt: >-
   Solicitar la tutela de un adulto exige una evaluación de capacidad, una petición, aviso a los familiares y una audiencia. Los pasos en orden y dónde se atascan los casos.
 category: Trusts & Estates
 lang: es
+translationGroup: how-to-file-adult-guardianship-petition
 service: legal-guardianship
 tags:
   - Estate Planning

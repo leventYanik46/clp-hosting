@@ -4,6 +4,7 @@ excerpt: >-
   I-601A, konsolosluk mülakatına gitmeden önce yasa dışı bulunmayı affeder. Kimler başvurabilir, aşırı mağduriyet ne demektir ve dosyalar nerede başarısız olur?
 category: Immigration Law
 lang: tr
+translationGroup: i-601a-provisional-waiver-explained
 service: family-based-immigration
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O carimbo do visto e o registro do I-94 têm datas diferentes, e só uma delas define quanto tempo você pode ficar. Veja como ler os dois e quanto custa ficar além do prazo.
 category: Immigration Law
 lang: pt
+translationGroup: i-94-expiration-vs-visa-expiration
 service: citizenship-status-and-travel
 tags:
   - Immigration

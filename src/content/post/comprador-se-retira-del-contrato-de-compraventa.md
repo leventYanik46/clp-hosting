@@ -4,6 +4,7 @@ excerpt: >-
   Retirarse dentro de una contingencia no cuesta nada. Hacerlo después de los plazos puede costar el depósito o más. Esto es lo que permiten el contrato y la ley.
 category: Real Estate
 lang: es
+translationGroup: buyer-backs-out-of-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

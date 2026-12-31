@@ -4,6 +4,7 @@ excerpt: >-
   Canadenses podem pedir o status TN na fronteira, enquanto mexicanos precisam primeiro de um visto TN emitido por um consulado americano. Veja cada processo, passo a passo.
 category: Business Immigration Law
 lang: pt
+translationGroup: tn-visa-application-process-canada-mexico
 service: tn-visa
 tags:
   - Immigration

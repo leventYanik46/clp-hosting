@@ -4,6 +4,7 @@ excerpt: >-
   Your visa stamp and your I-94 record carry different dates, and only one controls how long you can stay. Here is how to read both and what an overstay costs.
 category: Immigration Law
 lang: en
+translationGroup: i-94-expiration-vs-visa-expiration
 service: citizenship-status-and-travel
 tags:
   - Immigration

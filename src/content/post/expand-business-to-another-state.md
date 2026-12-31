@@ -4,6 +4,7 @@ excerpt: >-
   Expanding a business to another state means foreign registration, tax and payroll accounts, new employment rules, and licenses. Here is the order to do it in.
 category: General Counsel & Advisory
 lang: en
+translationGroup: expand-business-to-another-state
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

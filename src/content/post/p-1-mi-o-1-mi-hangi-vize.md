@@ -4,6 +4,7 @@ excerpt: >-
   Sporcular çoğu zaman P-1A ile O-1A, gruplar ise tek bir P-1B ile üyeler için ayrı O-1B'ler arasında seçim yapar. Kararı standart, kalış süresi ve ikametgâh kuralları belirler.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-1-vs-o-1-athletes-performers
 service: p-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La recherche préliminaire écarte les conflits évidents dans la base de l'USPTO. La recherche approfondie couvre les États, la common law et le web. Quand choisir l'une ou l'autre.
 category: Intellectual Property
 lang: fr
+translationGroup: knockout-search-vs-comprehensive-trademark-search
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

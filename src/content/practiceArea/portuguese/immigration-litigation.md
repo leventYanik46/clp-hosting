@@ -103,7 +103,7 @@ seo:
       - /pt/recurso-i-290b-ou-acao-na-justica-federal
       - /pt/decisoes-do-uscis-que-a-justica-federal-revisa
       - /pt/acao-pela-apa-contra-negativa-do-uscis
-  title: "Contencioso Migratório | Servicos Juridicos da Capitol Law Partners"
+  title: "Contencioso Migratório | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Litígios federais e administrativos para contestar negativas, atrasos e
     decisões migratórias desfavoráveis.

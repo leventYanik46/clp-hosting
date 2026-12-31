@@ -4,6 +4,7 @@ excerpt: >-
   La garantie conducteur non assuré paie quand le responsable n'a pas d'assurance ; la garantie sous-assuré, quand la sienne est épuisée. Comment faire jouer les deux.
 category: Personal Injury Law
 lang: fr
+translationGroup: uninsured-underinsured-motorist-coverage-explained
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

@@ -5,14 +5,12 @@ metadata:
   title: "Herndon, VA Göçmenlik Avukatı | Kuzey Virginia"
   description: >-
     Dulles ve Reston yakınında, Herndon'da Kuzey Virginia göçmenlik ve şirketler
-    hukuku avukatları. H-1B, L-1, EB-2 NIW, aile yoluyla green card, iltica ve
-    mandamus.
+    hukuku avukatları. H-1B, L-1, EB-2 NIW, aile yoluyla green card ve iltica.
 seo:
   title: "Herndon, VA Göçmenlik Avukatı | Kuzey Virginia"
   description: >-
     Dulles ve Reston yakınında, Herndon'da Kuzey Virginia göçmenlik ve şirketler
-    hukuku avukatları. H-1B, L-1, EB-2 NIW, aile yoluyla green card, iltica ve
-    mandamus.
+    hukuku avukatları. H-1B, L-1, EB-2 NIW, aile yoluyla green card ve iltica.
   schema:
     mode: merge
     includeBreadcrumbs: true

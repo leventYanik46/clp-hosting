@@ -4,6 +4,7 @@ excerpt: >-
   O R-1 é concedido por até 30 meses, prorrogado uma vez até cinco anos no total, e depois exige um ano fora do país antes de ser usado de novo. Veja como o prazo corre.
 category: Business Immigration Law
 lang: pt
+translationGroup: r-1-visa-maximum-stay-extensions
 service: r-1-visa
 tags:
   - Immigration

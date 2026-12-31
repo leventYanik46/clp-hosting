@@ -4,6 +4,7 @@ excerpt: >-
   Lire un contrat ne revient pas à le réviser. Une méthode pour repérer, avant de signer, les obligations, les échéances et les clauses de risque qui comptent.
 category: Corporate & Business Law
 lang: fr
+translationGroup: how-to-review-contract-before-signing
 service: contract-review-and-executive-counsel
 tags:
   - Business law

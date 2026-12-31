@@ -3,7 +3,6 @@ export interface ServiceSchemaInput {
   description?: string;
   url: string;
   serviceType?: string;
-  inLanguage?: string;
   siteUrl: string;
 }
 
@@ -12,9 +11,10 @@ export const getServiceSchema = ({
   description,
   url,
   serviceType,
-  inLanguage,
   siteUrl,
 }: ServiceSchemaInput) => {
+  const origin = new URL(siteUrl).origin;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -22,7 +22,7 @@ export const getServiceSchema = ({
     url,
     ...(description ? { description } : {}),
     ...(serviceType ? { serviceType } : {}),
-    ...(inLanguage ? { inLanguage } : {}),
+    provider: { '@id': `${origin}/#legal-service` },
     areaServed: ['US'],
   };
 };

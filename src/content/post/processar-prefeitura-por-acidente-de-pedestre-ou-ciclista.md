@@ -4,6 +4,7 @@ excerpt: >-
   É possível processar a prefeitura por um acidente de pedestre ou ciclista causado por faixa, semáforo ou buraco com defeito, mas antes vêm prazos de notificação de 90 dias a seis meses.
 category: Personal Injury Law
 lang: pt
+translationGroup: sue-the-city-pedestrian-bike-crash
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

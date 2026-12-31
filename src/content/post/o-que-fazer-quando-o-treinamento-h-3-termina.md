@@ -4,6 +4,7 @@ excerpt: >-
   Quando o treinamento H-3 termina, valem o teto de dois anos, a regra dos seis meses no exterior antes de novo status H ou L e um curto período de tolerância. Veja as opções reais.
 category: Business Immigration Law
 lang: pt
+translationGroup: after-h-3-training-ends-options
 service: h-3-visa
 tags:
   - Immigration

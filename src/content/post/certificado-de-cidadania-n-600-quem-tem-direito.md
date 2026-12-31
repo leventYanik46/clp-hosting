@@ -4,6 +4,7 @@ excerpt: >-
   Muitos filhos de pais naturalizados já são cidadãos americanos sem saber. Veja quem se qualifica pela INA 320 e pela INA 301 e como o Formulário N-600 comprova isso.
 category: Immigration Law
 lang: pt
+translationGroup: n-600-certificate-of-citizenship-eligibility
 service: citizenship-and-naturalization
 tags:
   - Immigration

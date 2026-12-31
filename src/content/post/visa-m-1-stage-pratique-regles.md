@@ -4,6 +4,7 @@ excerpt: >-
   Les étudiants M-1 ne peuvent pas travailler pendant leur programme. Le stage pratique n'intervient qu'après la formation, à raison d'un mois par quatre mois d'études, dans la limite de six mois.
 category: Immigration Law
 lang: fr
+translationGroup: m-1-visa-practical-training-rules
 service: m-1-visa
 tags:
   - Immigration

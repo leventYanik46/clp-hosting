@@ -4,6 +4,7 @@ excerpt: >-
   Konut işlemleri standart formlar ve tüketici kurallarıyla yürür. Ticari işlemler ise müzakere edilen sözleşmeler ve due diligence incelemesiyle ilerler. Nelerin, neden değiştiğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: commercial-vs-residential-real-estate-transactions
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

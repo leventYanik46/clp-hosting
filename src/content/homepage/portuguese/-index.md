@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: Capitol Law Partners | Imigração, Direito Empresarial e Sucessório
+  title: Capitol Law Partners | Imigração, Empresas e Sucessões
   description: >-
     A Capitol Law Partners oferece consultoria jurídica confiável em direito
     empresarial, imigração, planejamento sucessório e propriedade intelectual.
-    Agende sua consulta hoje mesmo.
   ignoreTitleTemplate: true
 hero:
   title:
@@ -246,9 +245,8 @@ cta:
       text: Fale conosco
       href: /pt/contact
 seo:
-  title: Capitol Law Partners | Imigração, Direito Empresarial e Sucessório
+  title: Capitol Law Partners | Imigração, Empresas e Sucessões
   description: >-
     A Capitol Law Partners oferece consultoria jurídica confiável em direito
     empresarial, imigração, planejamento sucessório e propriedade intelectual.
-    Agende sua consulta hoje mesmo.
 ---

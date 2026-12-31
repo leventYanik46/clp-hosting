@@ -4,6 +4,7 @@ excerpt: >-
   La petición H-3 depende de probar que la capacitación no está disponible en el extranjero y que servirá para una carrera fuera de EE. UU. Esto es lo que USCIS acepta como prueba.
 category: Business Immigration Law
 lang: es
+translationGroup: h-3-training-not-available-home-country
 service: h-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Le conjoint et les enfants non mariés de moins de 21 ans de votre frère ou sœur bénéficient de la même pétition F4. Les risques : un enfant qui atteint 21 ans ou se marie, un nouveau conjoint.
 category: Immigration Law
 lang: fr
+translationGroup: sibling-green-card-spouse-children-derivatives
 service: sibling-green-card
 tags:
   - Immigration

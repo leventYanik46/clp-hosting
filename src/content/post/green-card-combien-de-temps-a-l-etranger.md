@@ -4,6 +4,7 @@ excerpt: >-
   Les titulaires d'une green card demandent un chiffre ; la réponse honnête tient en deux seuils et un critère d'intention. Ce que signifient 180 jours et un an à l'étranger.
 category: Immigration Law
 lang: fr
+translationGroup: how-long-green-card-holder-stay-abroad
 service: travel-and-reentry-permits
 tags:
   - Immigration

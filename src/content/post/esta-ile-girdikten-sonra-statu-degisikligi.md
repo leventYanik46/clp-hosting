@@ -4,6 +4,7 @@ excerpt: >-
   ESTA ile giriş yapmak, ABD içinde statü değiştirmenin kapılarının çoğunu kapatır. İstisnaları, tatmin edici ayrılış imkânını ve statü değiştiremeyen diğer grupları açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: change-status-after-visa-waiver-entry
 service: change-and-extension-of-status
 tags:
   - Immigration

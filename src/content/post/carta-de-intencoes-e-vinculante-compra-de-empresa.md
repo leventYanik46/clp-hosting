@@ -4,6 +4,7 @@ excerpt: >-
   A carta de intenções costuma não vincular quanto a preço e estrutura, mas cláusulas de exclusividade, confidencialidade e boa-fé podem obrigar você desde a assinatura.
 category: Corporate & Business Law
 lang: pt
+translationGroup: letter-of-intent-business-acquisition
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

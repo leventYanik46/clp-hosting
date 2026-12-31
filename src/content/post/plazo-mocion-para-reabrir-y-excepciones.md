@@ -4,6 +4,7 @@ excerpt: >-
   La regla es una sola moción para reabrir dentro de 90 días desde la orden final, pero cinco excepciones mantienen la puerta abierta para órdenes in absentia y otros casos.
 category: Immigration Law
 lang: es
+translationGroup: motion-to-reopen-deadline-exceptions
 service: bia-appeals-and-motions
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   INA 236(c) requires ICE to hold certain people without bond for the whole removal case. Which convictions trigger it and the two ways to challenge it.
 category: Immigration Law
 lang: en
+translationGroup: mandatory-detention-ina-236c
 service: immigration-detention-and-bond
 tags:
   - Immigration

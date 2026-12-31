@@ -4,6 +4,7 @@ excerpt: >-
   El plazo de prescripción por negligencia médica es de dos años en Virginia, tres en DC y dos años y medio en New York, con excepciones que lo cambian todo.
 category: Personal Injury Law
 lang: es
+translationGroup: medical-malpractice-deadlines-dc-va-ny
 service: medical-negligence
 tags:
   - Personal Injury

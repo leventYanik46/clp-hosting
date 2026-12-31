@@ -4,6 +4,7 @@ excerpt: >-
   Ler um contrato não é o mesmo que revisá-lo. Um método para encontrar as obrigações, os prazos e as cláusulas de risco que importam antes de assinar.
 category: Corporate & Business Law
 lang: pt
+translationGroup: how-to-review-contract-before-signing
 service: contract-review-and-executive-counsel
 tags:
   - Business law

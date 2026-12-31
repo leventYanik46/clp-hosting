@@ -4,6 +4,7 @@ excerpt: >-
   Un conseil juridique externe examine les contrats, répond aux questions de droit du travail et de conformité, tient les registres sociaux à jour et repère tôt les problèmes.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: what-outside-general-counsel-does
 service: general-counsel-services
 tags:
   - Business law

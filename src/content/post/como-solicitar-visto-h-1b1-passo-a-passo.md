@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos casos de H-1B1 nem passa pelo USCIS: uma LCA certificada, um DS-160 e uma entrevista consular. Veja a sequência do pedido e onde ela dá errado.
 category: Business Immigration Law
 lang: pt
+translationGroup: how-to-apply-h-1b1-visa
 service: h-1b1-visa
 tags:
   - Immigration

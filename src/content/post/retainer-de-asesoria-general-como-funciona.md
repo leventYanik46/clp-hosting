@@ -4,6 +4,7 @@ excerpt: >-
   Un retainer de asesoría general suele ser una tarifa mensual fija por un alcance definido de trabajo legal continuo. Así funcionan el precio, el alcance y la contratación.
 category: General Counsel & Advisory
 lang: es
+translationGroup: general-counsel-retainer-how-it-works
 service: general-counsel-services
 tags:
   - Business law

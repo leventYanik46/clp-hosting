@@ -3,8 +3,7 @@ metadata:
   title: Sobre Nosotros
   description: >-
     Descubra el compromiso de nuestro bufete con la excelencia, la integridad y
-    el servicio enfocado en el cliente. Conozca a nuestros abogados
-    experimentados y nuestras diversas áreas de práctica.
+    el servicio enfocado en el cliente. Conozca nuestras áreas de práctica.
 hero:
   tagline: Sobre Nosotros
   title: Hacemos sencillo lo complejo
@@ -135,6 +134,5 @@ seo:
   title: Sobre Nosotros
   description: >-
     Descubra el compromiso de nuestro bufete con la excelencia, la integridad y
-    el servicio enfocado en el cliente. Conozca a nuestros abogados
-    experimentados y nuestras diversas áreas de práctica.
+    el servicio enfocado en el cliente. Conozca nuestras áreas de práctica.
 ---

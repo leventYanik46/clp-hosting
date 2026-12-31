@@ -4,6 +4,7 @@ excerpt: >-
   El estatus P-2 dura lo que dure el compromiso del intercambio, hasta un año a la vez, con posibilidad de extensiones. Esto es lo que significa para usted y su familia.
 category: Business Immigration Law
 lang: es
+translationGroup: p-2-visa-duration-extensions-family
 service: p-2-visa
 tags:
   - Immigration

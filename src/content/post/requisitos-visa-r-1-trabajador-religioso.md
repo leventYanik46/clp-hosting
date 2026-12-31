@@ -4,6 +4,7 @@ excerpt: >-
   La visa R-1 exige un puesto religioso que califique, dos años de afiliación a la denominación, al menos 20 horas de trabajo semanales y un empleador religioso sin fines de lucro.
 category: Business Immigration Law
 lang: es
+translationGroup: r-1-visa-requirements-religious-worker
 service: r-1-visa
 tags:
   - Immigration

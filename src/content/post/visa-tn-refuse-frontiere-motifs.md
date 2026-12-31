@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des refus de TN tiennent à un poste qui ne correspond pas à une profession de la liste, à une lettre d'employeur vague ou à des doutes sur l'intention. Comment corriger chacun.
 category: Business Immigration Law
 lang: fr
+translationGroup: tn-visa-denied-at-border-reasons
 service: tn-visa
 tags:
   - Immigration

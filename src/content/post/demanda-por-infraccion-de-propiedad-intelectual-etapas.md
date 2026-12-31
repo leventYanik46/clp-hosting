@@ -4,6 +4,7 @@ excerpt: >-
   De la demanda a la medida cautelar, el descubrimiento, los informes periciales y el juicio, una demanda por infracción de PI sigue un camino previsible. Estas son sus etapas.
 category: Intellectual Property
 lang: es
+translationGroup: ip-infringement-lawsuit-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

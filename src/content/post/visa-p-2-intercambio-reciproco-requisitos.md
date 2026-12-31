@@ -4,6 +4,7 @@ excerpt: >-
   La visa P-2 exige un acuerdo de intercambio real entre una organización estadounidense y una extranjera, con artistas comparables en cada dirección. Así se sabe quién califica.
 category: Business Immigration Law
 lang: es
+translationGroup: p-2-visa-reciprocal-exchange-requirements
 service: p-2-visa
 tags:
   - Immigration

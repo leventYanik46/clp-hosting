@@ -4,6 +4,7 @@ excerpt: >-
   EB-4 özel göçmen din görevlisi kategorisi, R-1 sonrasında olağan green card yoludur. İki yıl kuralını, I-360 dilekçesini ve zamanlama tuzaklarını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: r-1-visa-to-green-card-eb-4
 service: r-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Dois de seis critérios abrem a porta; a qualidade das provas por trás deles decide o caso. O que reunir em cada critério do EB-1B e por que isso importa.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1b-criteria-evidence
 service: eb-1b-green-card
 tags:
   - Immigration

@@ -1,9 +1,10 @@
 ---
 metadata:
-  title: "Avocat en immigration d’affaires | Employeurs et investisseurs"
+  title: "Avocat en immigration d’affaires | Employeurs, investisseurs"
   description: >-
     Avocats en immigration d’affaires pour employeurs et investisseurs : visas
-    de travail, visas de traité, green cards. Bureaux à Washington DC, en Virginie et à New York.
+    de travail, E-2 et green cards. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -188,10 +189,11 @@ faq:
       lors de la consultation les règles et les coûts applicables à votre
       dépôt, plutôt que de nous fier à des résumés généraux.
 seo:
-  title: "Avocat en immigration d’affaires | Employeurs et investisseurs"
+  title: "Avocat en immigration d’affaires | Employeurs, investisseurs"
   description: >-
     Avocats en immigration d’affaires pour employeurs et investisseurs : visas
-    de travail, visas de traité, green cards. Bureaux à Washington DC, en Virginie et à New York.
+    de travail, E-2 et green cards. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

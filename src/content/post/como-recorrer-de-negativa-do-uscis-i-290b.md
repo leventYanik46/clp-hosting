@@ -4,6 +4,7 @@ excerpt: >-
   Uma negativa do USCIS pode ser objeto de recurso ao AAO ou de moção pelo Formulário I-290B, mas só em 30 dias. Qual opção se encaixa e quais negativas seguem outro caminho.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-appeal-uscis-denial-form-i-290b
 service: bia-appeals-and-motions
 tags:
   - Immigration

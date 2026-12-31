@@ -4,6 +4,7 @@ excerpt: >-
   Humanitarian parole, acil nedenlerle takdire bağlı olarak verilen geçici bir giriş iznidir; vize veya statü değildir. Aile acil durumlarına ne zaman uyar, nasıl talep edilir ve sınırları nelerdir?
 category: Immigration Law
 lang: tr
+translationGroup: humanitarian-parole-for-family-member
 service: family-reunification
 tags:
   - Immigration

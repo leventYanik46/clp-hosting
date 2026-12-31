@@ -2,12 +2,12 @@
 order: 1
 city: Washington, DC
 metadata:
-  title: "Immigration Attorney in Washington, DC | Capitol Law Partners"
+  title: "Immigration Attorney in Washington DC | Capitol Law Partners"
   description: >-
     Immigration, business and estate attorneys at 1200 G Street NW in downtown
     Washington, DC. EB-2 NIW, H-1B, family green cards, asylum and mandamus.
 seo:
-  title: "Immigration Attorney in Washington, DC | Capitol Law Partners"
+  title: "Immigration Attorney in Washington DC | Capitol Law Partners"
   description: >-
     Immigration, business and estate attorneys at 1200 G Street NW in downtown
     Washington, DC. EB-2 NIW, H-1B, family green cards, asylum and mandamus.

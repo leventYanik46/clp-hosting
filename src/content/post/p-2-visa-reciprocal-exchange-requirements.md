@@ -4,6 +4,7 @@ excerpt: >-
   A P-2 visa needs a real exchange agreement between a U.S. organization and a foreign one, with comparable artists moving in each direction. Here is who fits.
 category: Business Immigration Law
 lang: en
+translationGroup: p-2-visa-reciprocal-exchange-requirements
 service: p-2-visa
 tags:
   - Immigration

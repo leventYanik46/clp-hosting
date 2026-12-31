@@ -4,6 +4,7 @@ excerpt: >-
   Um pedido com intenção de uso garante a sua data de prioridade no USPTO antes do lançamento. Intenção genuína, aviso de deferimento e prazos da declaração de uso.
 category: Intellectual Property
 lang: pt
+translationGroup: intent-to-use-trademark-application-explained
 service: trademark-and-intellectual-property-registration
 tags:
   - Intellectual Property

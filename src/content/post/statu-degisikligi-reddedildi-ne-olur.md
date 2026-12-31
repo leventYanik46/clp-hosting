@@ -4,6 +4,7 @@ excerpt: >-
   Reddedilen bir I-539 veya I-129 statü değişikliği sizi aynı gün statü dışı bırakabilir. Ret kararının neleri tetiklediğini, 30 günlük talep süresini ve daha güvenli çıkış yollarını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: change-of-status-denied-what-happens
 service: change-and-extension-of-status
 tags:
   - Immigration

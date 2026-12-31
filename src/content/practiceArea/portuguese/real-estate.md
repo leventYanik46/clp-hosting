@@ -134,7 +134,7 @@ seo:
       - /pt/seguro-de-titulo-na-compra-de-imovel
       - /pt/joint-tenancy-ou-tenancy-in-common-diferencas
       - /pt/warranty-deed-ou-quitclaim-deed-diferencas
-  title: "Direito Imobiliário | Servicos Juridicos da Capitol Law Partners"
+  title: "Direito Imobiliário | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Orientação em transações imobiliárias comerciais e residenciais, aquisições
     de imóveis, locação, desenvolvimento e negociação contratual para negócios

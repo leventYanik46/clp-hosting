@@ -4,6 +4,7 @@ excerpt: >-
   Cesiones de fundadores sin firmar, nombres sin búsqueda previa, contaminación por código abierto y registros vencidos le cuestan caro a una startup. Así se detecta cada uno.
 category: Intellectual Property
 lang: es
+translationGroup: ip-mistakes-early-stage-companies
 service: ip-law
 tags:
   - Intellectual Property

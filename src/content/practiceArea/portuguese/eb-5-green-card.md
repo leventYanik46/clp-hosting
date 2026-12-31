@@ -101,7 +101,7 @@ seo:
       - /pt/processo-eb-5-passo-a-passo
       - /pt/formulario-i-829-remocao-das-condicoes-eb-5
       - /pt/eb-5-centro-regional-ou-investimento-direto
-  title: "Green Card EB-5 | Servicos Juridicos da Capitol Law Partners"
+  title: "Green Card EB-5 | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Green cards baseadas em investimento por meio de capital qualificado e
     criação de empregos.

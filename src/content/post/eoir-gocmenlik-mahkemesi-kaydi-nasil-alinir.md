@@ -4,6 +4,7 @@ excerpt: >-
   Yargılama kaydı, göçmenlik mahkemesinin davanız hakkında elinde bulunan her şeydir; duruşma ses kayıtları da dahil. EOIR'dan nasıl istenir ve neden önemlidir?
 category: Immigration Law
 lang: tr
+translationGroup: eoir-foia-record-of-proceedings
 service: foia-requests
 tags:
   - Immigration

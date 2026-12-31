@@ -4,6 +4,7 @@ excerpt: >-
   Founders, contractors and former employees often still own pieces of a company's IP on paper. Chain of title is the record that proves the company holds it.
 category: Intellectual Property
 lang: en
+translationGroup: ip-ownership-chain-of-title-assignments
 service: ip-portfolio-management
 tags:
   - Intellectual Property

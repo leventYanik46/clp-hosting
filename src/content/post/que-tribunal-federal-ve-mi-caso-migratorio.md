@@ -4,6 +4,7 @@ excerpt: >-
   Los casos de mandamus, habeas y FOIA van al tribunal de distrito; las órdenes de deportación, al tribunal de apelaciones. Dónde presentar depende del reclamo y de dónde vive.
 category: Immigration Law
 lang: es
+translationGroup: which-federal-court-hears-immigration-case
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

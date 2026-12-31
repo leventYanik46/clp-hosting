@@ -4,6 +4,7 @@ excerpt: >-
   Una petición I-130 para padres se decide con documentos. Las pruebas para una madre, un padre que no figura en el acta de nacimiento, un padrastro y un padre adoptivo.
 category: Immigration Law
 lang: es
+translationGroup: i-130-petition-for-parents-documents
 service: green-card-for-parents
 tags:
   - Immigration

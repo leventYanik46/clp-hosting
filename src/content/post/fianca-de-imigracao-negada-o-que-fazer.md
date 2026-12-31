@@ -4,6 +4,7 @@ excerpt: >-
   A negativa de fiança não é o fim. Restam quatro caminhos: recurso ao BIA em 30 dias, novo pedido por fatos novos, pedido de soltura ao ICE e habeas corpus federal.
 category: Immigration Law
 lang: pt
+translationGroup: immigration-bond-denied-next-steps
 service: immigration-detention-and-bond
 tags:
   - Immigration

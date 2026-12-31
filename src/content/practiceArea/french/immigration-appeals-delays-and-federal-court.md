@@ -2,9 +2,9 @@
 metadata:
   title: "Avocat recours en immigration et tribunaux fédéraux"
   description: >-
-    Mandamus, habeas corpus, appels devant le BIA, recours APA et demandes
-    FOIA confiés à une seule équipe contentieuse. Bureaux à Washington DC, en
-    Virginie et à New York.
+    Mandamus, habeas corpus, appels devant le BIA, recours APA et demandes FOIA
+    confiés à une seule équipe. Bureaux à Washington DC, en Virginie et à New
+    York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -159,9 +159,9 @@ faq:
 seo:
   title: "Avocat recours en immigration et tribunaux fédéraux"
   description: >-
-    Mandamus, habeas corpus, appels devant le BIA, recours APA et demandes
-    FOIA confiés à une seule équipe contentieuse. Bureaux à Washington DC, en
-    Virginie et à New York.
+    Mandamus, habeas corpus, appels devant le BIA, recours APA et demandes FOIA
+    confiés à une seule équipe. Bureaux à Washington DC, en Virginie et à New
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

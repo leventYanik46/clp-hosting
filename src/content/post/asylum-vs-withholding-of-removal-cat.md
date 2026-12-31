@@ -4,6 +4,7 @@ excerpt: >-
   Asylum, withholding of removal, and CAT protection use different standards of proof and different bars, and they lead to very different futures.
 category: Immigration Law
 lang: en
+translationGroup: asylum-vs-withholding-of-removal-cat
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

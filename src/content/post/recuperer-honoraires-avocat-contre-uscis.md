@@ -4,6 +4,7 @@ excerpt: >-
   L'EAJA peut faire supporter vos honoraires par l'État après une victoire devant un tribunal fédéral, mais une action close parce que l'USCIS a enfin statué ne compte généralement pas.
 category: Immigration Law
 lang: fr
+translationGroup: eaja-fees-immigration-cases
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

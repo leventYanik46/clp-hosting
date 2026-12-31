@@ -4,6 +4,7 @@ excerpt: >-
   La H-1B1 evita el sorteo, pero renuncia a la doble intención, a la vigencia de tres años y al trabajo del cónyuge H-4. Esta es la comparación para chilenos y singapurenses.
 category: Business Immigration Law
 lang: es
+translationGroup: h-1b1-vs-h-1b-differences
 service: h-1b1-visa
 tags:
   - Immigration

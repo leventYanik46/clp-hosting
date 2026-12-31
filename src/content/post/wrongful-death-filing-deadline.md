@@ -4,6 +4,7 @@ excerpt: >-
   Virginia, DC, and New York give two years from the date of death to file a wrongful death lawsuit, but notice rules and estate steps can shorten it.
 category: Personal Injury Law
 lang: en
+translationGroup: wrongful-death-filing-deadline
 service: wrongful-death
 tags:
   - Personal Injury

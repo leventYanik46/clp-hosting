@@ -4,6 +4,7 @@ excerpt: >-
   A wrongful death claim runs through probate: opening the estate, appointing a representative, court approval of any settlement, and distribution to the family.
 category: Personal Injury Law
 lang: en
+translationGroup: wrongful-death-claim-and-probate
 service: wrongful-death
 tags:
   - Personal Injury

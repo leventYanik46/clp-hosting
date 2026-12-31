@@ -4,6 +4,7 @@ excerpt: >-
   Descubrir un incumplimiento normativo dentro de su empresa pone en marcha el reloj. Detenga la conducta, preserve los registros, investigue bajo privilegio y luego decida si lo revela.
 category: Corporate & Business Law
 lang: es
+translationGroup: discovered-compliance-violation-next-steps
 service: risk-management-and-legal-compliance
 tags:
   - Business law

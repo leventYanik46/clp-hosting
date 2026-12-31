@@ -4,6 +4,7 @@ excerpt: >-
   An H-3 training plan must state objectives, schedule, supervision, classroom and on-the-job hours, and the share of productive work. Vague plans are denied.
 category: Business Immigration Law
 lang: en
+translationGroup: h-3-training-plan-requirements
 service: h-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Le droit d'auteur naît dès la fixation de l'œuvre, mais sans enregistrement vous ne pouvez ni agir en justice, ni obtenir des statutory damages, ni récupérer vos frais.
 category: Intellectual Property
 lang: fr
+translationGroup: is-copyright-automatic-why-register
 service: copyright-registration
 tags:
   - Intellectual Property

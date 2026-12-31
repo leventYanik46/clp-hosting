@@ -4,6 +4,7 @@ excerpt: >-
   Quem tem green card e ficou preso no exterior por mais de um ano precisa de outro caminho para voltar. Veja como funciona o visto SB-1, o que ele exige e as alternativas.
 category: Immigration Law
 lang: pt
+translationGroup: sb-1-returning-resident-visa
 service: travel-and-reentry-permits
 tags:
   - Immigration

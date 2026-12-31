@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Capitol Law Partners | Immigration, Droit des affaires et successions
+  title: Capitol Law Partners | Immigration, affaires et successions
   description: >-
     Capitol Law Partners propose des conseils juridiques de confiance en droit
     des affaires, immigration, planification successorale et propriété
-    intellectuelle. Prenez rendez-vous dès aujourd'hui.
+    intellectuelle.
   ignoreTitleTemplate: true
 hero:
   title:
@@ -246,9 +246,9 @@ cta:
       text: Nous contacter
       href: /fr/contact
 seo:
-  title: Capitol Law Partners | Immigration, Droit des affaires et successions
+  title: Capitol Law Partners | Immigration, affaires et successions
   description: >-
     Capitol Law Partners propose des conseils juridiques de confiance en droit
     des affaires, immigration, planification successorale et propriété
-    intellectuelle. Prenez rendez-vous dès aujourd'hui.
+    intellectuelle.
 ---

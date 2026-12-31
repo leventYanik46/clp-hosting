@@ -4,6 +4,7 @@ excerpt: >-
   Escopo da concessão, exclusividade, território, royalties, controle de qualidade e rescisão decidem se uma licença gera valor ou o entrega. Veja cada cláusula.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-licensing-agreement-key-terms
 service: ip-law
 tags:
   - Intellectual Property

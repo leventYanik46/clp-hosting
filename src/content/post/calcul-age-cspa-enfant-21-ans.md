@@ -4,6 +4,7 @@ excerpt: >-
   La loi CSPA peut maintenir un enfant sous les 21 ans sur le papier après son 21e anniversaire réel. La formule varie selon la catégorie, et un délai d'un an s'applique ensuite.
 category: Immigration Law
 lang: fr
+translationGroup: cspa-age-out-calculation-explained
 service: child-green-card
 tags:
   - Immigration

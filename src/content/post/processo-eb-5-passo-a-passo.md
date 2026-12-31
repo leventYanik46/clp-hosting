@@ -4,6 +4,7 @@ excerpt: >-
   O EB-5 tem duas fases: uma petição de investidor que leva a um green card condicional e, depois, um pedido de remoção das condições. Veja aqui a primeira fase.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-5-process-step-by-step
 service: eb-5-green-card
 tags:
   - Immigration

@@ -7,6 +7,7 @@ excerpt: >-
   empleo es clave para evitar errores y perder oportunidades.
 category: Visa
 lang: es
+translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa
 image: /images/understanding-the-h-1b-visa-process.jpg
 imageWidth: 6000

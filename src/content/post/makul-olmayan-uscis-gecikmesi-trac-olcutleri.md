@@ -4,6 +4,7 @@ excerpt: >-
   Bir USCIS gecikmesini makul olmaktan çıkaran sabit bir ay sayısı yoktur. Mahkemeler altı TRAC ölçütünü tartar ve her biri için sunduğunuz deliller davayı belirler.
 category: Immigration Law
 lang: tr
+translationGroup: how-courts-decide-uscis-delay-unreasonable
 service: immigration-mandamus
 tags:
   - Immigration

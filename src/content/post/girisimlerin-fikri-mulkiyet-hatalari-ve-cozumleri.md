@@ -4,6 +4,7 @@ excerpt: >-
   İmzasız kurucu devirleri, araştırılmadan seçilen marka adları, açık kaynak bulaşması ve kaçırılan süreler girişimlere en kötü anda pahalıya patlar. Her birini nasıl yakalarsınız?
 category: Intellectual Property
 lang: tr
+translationGroup: ip-mistakes-early-stage-companies
 service: ip-law
 tags:
   - Intellectual Property

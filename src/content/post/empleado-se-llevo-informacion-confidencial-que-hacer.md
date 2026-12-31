@@ -4,6 +4,7 @@ excerpt: >-
   Los primeros días después de que un empleado se lleva archivos confidenciales deciden el caso. Preserve las pruebas, reúna los acuerdos y elija el remedio con rapidez.
 category: Intellectual Property
 lang: es
+translationGroup: employee-took-confidential-information-what-to-do
 service: trade-secret-protection
 tags:
   - Intellectual Property

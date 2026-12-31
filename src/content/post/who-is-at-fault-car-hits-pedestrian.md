@@ -4,6 +4,7 @@ excerpt: >-
   Drivers are not always at fault for hitting a pedestrian. Fault turns on right of way, what each person could see, and a state rule that can bar recovery.
 category: Personal Injury Law
 lang: en
+translationGroup: who-is-at-fault-car-hits-pedestrian
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

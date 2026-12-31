@@ -4,6 +4,7 @@ excerpt: >-
   Os vistos F-1, J-1 e M-1 parecem iguais na fronteira, mas diferem em trabalho, transferências, períodos de tolerância e na regra dos dois anos. Compare antes de decidir.
 category: Immigration Law
 lang: pt
+translationGroup: student-visa-comparison-f1-j1-m1
 service: citizenship-status-and-travel
 tags:
   - Immigration

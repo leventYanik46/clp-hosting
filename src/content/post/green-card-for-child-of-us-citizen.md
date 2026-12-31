@@ -4,6 +4,7 @@ excerpt: >-
   An unmarried child under 21 of a U.S. citizen is an immediate relative: no visa wait, one I-130 per child, and often a same-day I-485 filing.
 category: Immigration Law
 lang: en
+translationGroup: green-card-for-child-of-us-citizen
 service: child-green-card
 tags:
   - Immigration

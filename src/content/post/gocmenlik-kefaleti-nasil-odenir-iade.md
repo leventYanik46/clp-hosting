@@ -4,6 +4,7 @@ excerpt: >-
   Kefaleti yalnızca bir ABD vatandaşı veya daimi oturum sahibi, CeBONDS üzerinden çevrimiçi ya da şahsen yatırabilir. Kefilin neyi taahhüt ettiği ve paranın nasıl geri alınacağı.
 category: Immigration Law
 lang: tr
+translationGroup: how-to-pay-immigration-bond
 service: immigration-detention-and-bond
 tags:
   - Immigration

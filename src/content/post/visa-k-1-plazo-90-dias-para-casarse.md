@@ -4,6 +4,7 @@ excerpt: >-
   La admisión K-1 dura 90 días y no se puede extender. Qué significan una boda tardía, un compromiso roto o una estadía excedida para su estatus y su green card.
 category: Immigration Law
 lang: es
+translationGroup: k-1-visa-90-day-marriage-deadline
 service: k-1-fiance-visa
 tags:
   - Immigration

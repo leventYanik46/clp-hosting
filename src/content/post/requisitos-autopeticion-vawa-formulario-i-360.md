@@ -4,6 +4,7 @@ excerpt: >-
   Cónyuges, hijos y padres maltratados por ciudadanos o residentes permanentes pueden presentar su propia petición en el Formulario I-360 sin que el agresor lo sepa ni colabore.
 category: Immigration Law
 lang: es
+translationGroup: vawa-self-petition-requirements
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

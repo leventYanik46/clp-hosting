@@ -6,6 +6,7 @@ excerpt: >-
   içermektedir.
 category: 'Visa & Green Card '
 lang: tr
+translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa
 image: /images/istockphoto-838825674-612x612.jpg
 imageWidth: 612

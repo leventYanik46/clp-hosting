@@ -4,6 +4,7 @@ excerpt: >-
   Officers read the E-2 business plan to decide whether your company will grow past supporting your family. Here is what the plan has to prove.
 category: Business Immigration Law
 lang: en
+translationGroup: e-2-visa-business-plan-requirements
 service: e-2-visa
 tags:
   - Immigration

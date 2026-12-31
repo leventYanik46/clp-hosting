@@ -4,6 +4,7 @@ excerpt: >-
   La debida diligencia al comprar una empresa consiste en revisar contratos, registros y pasivos antes de comprometerse. Esto es lo que debe pedir y lo que cambian los hallazgos.
 category: Corporate & Business Law
 lang: es
+translationGroup: due-diligence-checklist-buying-a-business
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

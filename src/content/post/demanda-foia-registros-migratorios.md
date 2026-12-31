@@ -4,6 +4,7 @@ excerpt: >-
   Si USCIS, ICE, CBP o EOIR incumplen el plazo legal de su solicitud de registros, puede acudir a un tribunal federal. Qué logra una demanda FOIA y cuánto cuesta.
 category: Immigration Law
 lang: es
+translationGroup: foia-lawsuit-immigration-records
 service: foia-requests
 tags:
   - Immigration

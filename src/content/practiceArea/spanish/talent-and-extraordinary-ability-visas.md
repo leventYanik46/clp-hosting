@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de Visas por Talento y Habilidad Extraordinaria | Guía"
+  title: "Abogado de Visas por Talento y Habilidad Extraordinaria"
   description: >-
     Abogados de visas EB-1, EB-2 NIW y O-1 para investigadores, fundadores,
     artistas y deportistas. Oficinas en Washington DC, Virginia y Nueva York.
@@ -162,7 +162,7 @@ faq:
       patrocinaría. Con eso identificamos las categorías realistas y el orden
       que recomendamos.
 seo:
-  title: "Abogado de Visas por Talento y Habilidad Extraordinaria | Guía"
+  title: "Abogado de Visas por Talento y Habilidad Extraordinaria"
   description: >-
     Abogados de visas EB-1, EB-2 NIW y O-1 para investigadores, fundadores,
     artistas y deportistas. Oficinas en Washington DC, Virginia y Nueva York.

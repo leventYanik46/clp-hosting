@@ -4,6 +4,7 @@ excerpt: >-
   Los daños por lesiones personales cubren gastos médicos, ingresos perdidos, dolor y a veces un castigo. Vea qué exige cada categoría y cómo los gravámenes reducen el cheque.
 category: Personal Injury Law
 lang: es
+translationGroup: damages-in-personal-injury-case
 service: personal-injury-law
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   La EB-3 tiene tres subcategorías, y son los requisitos mínimos del puesto, no su currículum, los que deciden cuál se aplica. Así funciona cada una.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-3-skilled-worker-vs-other-worker
 service: eb-3-green-card
 tags:
   - Immigration

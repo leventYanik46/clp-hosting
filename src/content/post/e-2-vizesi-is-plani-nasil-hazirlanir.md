@@ -4,6 +4,7 @@ excerpt: >-
   Memurlar E-2 iş planını, şirketinizin ailenizi geçindirmenin ötesine geçip geçmeyeceğine karar vermek için okur. Planın kanıtlaması gerekenleri açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-2-visa-business-plan-requirements
 service: e-2-visa
 tags:
   - Immigration

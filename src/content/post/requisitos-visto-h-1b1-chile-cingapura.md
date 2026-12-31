@@ -4,6 +4,7 @@ excerpt: >-
   Cidadãos do Chile e de Cingapura podem assumir cargos em ocupação especializada sem a loteria do H-1B. Veja o que o H-1B1 exige de você e do seu empregador.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-1b1-visa-requirements-chile-singapore
 service: h-1b1-visa
 tags:
   - Immigration

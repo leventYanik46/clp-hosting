@@ -4,6 +4,7 @@ excerpt: >-
   Um conflito entre sócios costuma terminar em compra da participação, saída negociada ou processo judicial. O acordo operacional e os deveres fiduciários definem o que é realista.
 category: Corporate & Business Law
 lang: pt
+translationGroup: business-partner-dispute-options
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

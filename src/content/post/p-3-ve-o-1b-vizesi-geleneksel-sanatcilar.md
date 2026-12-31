@@ -4,6 +4,7 @@ excerpt: >-
   P-3, sanat formunun kültürel olarak benzersiz olduğunu; O-1B ise sanatçının seçkinliğe ulaştığını kanıtlar. Doğru seçim, hangi kaydı oluşturabileceğinize bağlıdır.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-3-vs-o-1b-visa-traditional-artists
 service: p-3-visa
 tags:
   - Immigration

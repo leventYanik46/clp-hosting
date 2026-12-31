@@ -4,6 +4,7 @@ excerpt: >-
   En pahalıya mal olan kuruluş hataları yıllar sonra, bir finansman turunda, bir davada veya bir denetimde ortaya çıkar. En sık gördüklerimiz ve nasıl düzeltildikleri.
 category: Corporate & Business Law
 lang: tr
+translationGroup: business-formation-mistakes-to-avoid
 service: business-formation-structuring
 tags:
   - Business law

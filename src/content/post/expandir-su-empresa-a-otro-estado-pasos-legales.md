@@ -4,6 +4,7 @@ excerpt: >-
   Expandir su empresa a otro estado implica registrarla como entidad extranjera, abrir cuentas fiscales y de nómina, cumplir nuevas normas laborales y obtener licencias. Este es el orden.
 category: General Counsel & Advisory
 lang: es
+translationGroup: expand-business-to-another-state
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

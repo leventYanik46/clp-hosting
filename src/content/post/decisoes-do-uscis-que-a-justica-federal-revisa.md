@@ -4,6 +4,7 @@ excerpt: >-
   A Justiça Federal pode revisar negativas de elegibilidade do USCIS, mas o Congresso protegeu revogações, decisões discricionárias e recusas consulares. Onde fica a linha.
 category: Immigration Law
 lang: pt
+translationGroup: which-uscis-decisions-federal-court-review
 service: immigration-litigation
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Um contrato de licença de marca sem controle de qualidade real pode ser tratado como abandono da marca. Estas são as cláusulas que protegem licenciante e licenciado.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-licensing-quality-control-requirements
 service: ip-portfolio-management
 tags:
   - Intellectual Property

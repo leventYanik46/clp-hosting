@@ -4,6 +4,7 @@ excerpt: >-
   Los artistas con muchas fechas en Estados Unidos suelen necesitar que un agente presente la petición. Quién puede ser agente, qué debe mostrar el itinerario y cómo añadir fechas.
 category: Business Immigration Law
 lang: es
+translationGroup: o-1b-agent-petition-touring-artists
 service: o-1b-visa
 tags:
   - Immigration

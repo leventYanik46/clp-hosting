@@ -4,6 +4,7 @@ excerpt: >-
   Un plan successoral complet ne se limite pas à un testament. Voici les documents dont la plupart des adultes ont besoin, leur rôle et les lacunes qui posent problème plus tard.
 category: Trusts & Estates
 lang: fr
+translationGroup: estate-planning-documents-checklist
 service: estate-planning
 tags:
   - Estate Planning

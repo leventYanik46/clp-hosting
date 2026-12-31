@@ -4,6 +4,7 @@ excerpt: >-
   O USCIS negou o seu N-400. Veja o que significa a decisão de negativa, o prazo de 30 dias para pedir uma audiência e quando é melhor protocolar um novo pedido.
 category: Immigration Law
 lang: pt
+translationGroup: n-400-naturalization-denied-next-steps
 service: citizenship-and-naturalization
 tags:
   - Immigration

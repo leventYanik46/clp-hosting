@@ -4,6 +4,7 @@ excerpt: >-
   Embaucher votre premier salarié suppose un EIN, des comptes de taxes sur les salaires, le formulaire I-9, la déclaration d'embauche, l'assurance accidents du travail et une lettre d'offre claire.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: hiring-first-employee-legal-steps
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

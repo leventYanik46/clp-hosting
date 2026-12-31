@@ -8,6 +8,7 @@ excerpt: >-
   opción para la familia.
 category: Green Card
 lang: es
+translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents
 image: /images/pexels-olly-3768168.jpg
 imageWidth: 5000
@@ -28,8 +29,6 @@ seo:
     https://capitollawpartners.com/es/como-obtener-la-green-card-para-sus-padres
   title: "Cómo pedir la Green Card para sus padres"
 ---
-# Cómo obtener la Green Card para sus padres
-
 Una de las preguntas más comunes después de obtener la ciudadanía estadounidense es: **¿puedo pedir la Green Card para mis padres?** La respuesta es sí, pero únicamente si se cumplen ciertos requisitos legales y si la estrategia migratoria es la adecuada.
 
 ## *¿Quién puede presentar la solicitud?*

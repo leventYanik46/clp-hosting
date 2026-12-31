@@ -4,6 +4,7 @@ excerpt: >-
   Geri alınabilir tröst, kontrol hâlâ sizde olduğu için alacaklılara karşı hiçbir şeyi korumaz. Geri alınamaz tröst kontrol pahasına koruyabilir. Bu ödünleşimin nasıl tartılacağı.
 category: Trusts & Estates
 lang: tr
+translationGroup: revocable-vs-irrevocable-trust-asset-protection
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

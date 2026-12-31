@@ -4,6 +4,7 @@ excerpt: >-
   A culpa em um acidente de moto depende da preferência, da visibilidade, da velocidade e do capacete, e o motociclista enfrenta preconceito desde o início. Veja como funciona a prova.
 category: Personal Injury Law
 lang: pt
+translationGroup: motorcycle-accident-claim-fault-helmet
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

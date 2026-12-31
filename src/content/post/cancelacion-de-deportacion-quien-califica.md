@@ -4,6 +4,7 @@ excerpt: >-
   La cancelación de deportación solo la concede un juez de inmigración a quien cumple cada requisito. Vea quién califica y qué exige la prueba de dificultad.
 category: Immigration Law
 lang: es
+translationGroup: who-qualifies-cancellation-of-removal
 service: removal-defense
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   İltica, U ve T vizeleri, VAWA ve SIJS farklı zararlara karşı korur ve farklı statülerle sonuçlanır. Davanıza hangi yolun uyduğunu belirleyen sorular.
 category: Immigration Law
 lang: tr
+translationGroup: asylum-or-u-visa-which-humanitarian-route
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

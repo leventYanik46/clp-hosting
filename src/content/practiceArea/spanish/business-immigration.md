@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Abogado de Inmigración de Negocios | Empleadores e Inversionistas"
+  title: "Abogado de Inmigración de Negocios e Inversionistas"
   description: >-
-    Abogados de inmigración de negocios para empleadores e inversionistas:
-    visas de trabajo, visas de tratado y green cards. Oficinas en Washington DC,
-    Virginia y Nueva York.
+    Abogados de inmigración de negocios para empleadores e inversionistas: visas
+    de trabajo, visas de tratado y green cards. Oficinas en DC, Virginia y Nueva
+    York.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -188,11 +188,11 @@ faq:
       aplican a su presentación específica en lugar de basarnos en resúmenes
       generales.
 seo:
-  title: "Abogado de Inmigración de Negocios | Empleadores e Inversionistas"
+  title: "Abogado de Inmigración de Negocios e Inversionistas"
   description: >-
-    Abogados de inmigración de negocios para empleadores e inversionistas:
-    visas de trabajo, visas de tratado y green cards. Oficinas en Washington DC,
-    Virginia y Nueva York.
+    Abogados de inmigración de negocios para empleadores e inversionistas: visas
+    de trabajo, visas de tratado y green cards. Oficinas en DC, Virginia y Nueva
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

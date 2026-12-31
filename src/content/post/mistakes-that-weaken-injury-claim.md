@@ -4,6 +4,7 @@ excerpt: >-
   Delayed treatment, recorded statements, social media, early releases, and missed deadlines sink more injury claims than bad facts. Here is how to avoid each.
 category: Personal Injury Law
 lang: en
+translationGroup: mistakes-that-weaken-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

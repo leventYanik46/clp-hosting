@@ -1,12 +1,13 @@
 ---
-title: "Comment un ingenieur etranger peut obtenir une licence aux Etats-Unis"
+title: "Comment un ingénieur étranger peut obtenir une licence aux États-Unis"
 excerpt: >-
-  Les ingenieurs formes a l'etranger doivent generalement faire evaluer leurs
-  diplomes, passer les examens FE et PE, satisfaire aux exigences des conseils
-  d'Etat et coordonner leur strategie migratoire avec leur projet de licence
-  professionnelle. Cette vue d'ensemble resume les etapes essentielles.
+  Les ingénieurs formés à l'étranger doivent généralement faire évaluer leurs
+  diplômes, passer les examens FE et PE, satisfaire aux exigences des conseils
+  d'État et coordonner leur stratégie migratoire avec leur projet de licence
+  professionnelle. Cette vue d'ensemble résume les étapes essentielles.
 category: Immigration et licence professionnelle
 lang: fr
+translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: business-employment-immigration-solutions
 image: /images/engineering.jpg
 imageWidth: 7804
@@ -16,67 +17,65 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/fr/comment-un-ingenieur-etranger-peut-obtenir-une-licence-aux-etats-unis
   description: >-
-    Guide pour les ingenieurs etrangers qui souhaitent obtenir une licence
-    professionnelle aux Etats-Unis, avec equivalence, examens et options
+    Guide pour les ingénieurs étrangers qui souhaitent obtenir une licence
+    professionnelle aux États-Unis, avec équivalence, examens et options
     migratoires.
-  title: "Licence d'ingenieur pour les professionnels etrangers"
+  title: "Licence d'ingénieur pour les professionnels étrangers"
 seo:
   description: >-
-    Guide pour les ingenieurs etrangers qui souhaitent obtenir une licence
-    professionnelle aux Etats-Unis, avec equivalence, examens et options
+    Guide pour les ingénieurs étrangers qui souhaitent obtenir une licence
+    professionnelle aux États-Unis, avec équivalence, examens et options
     migratoires.
   canonicalOverride: >-
     https://capitollawpartners.com/fr/comment-un-ingenieur-etranger-peut-obtenir-une-licence-aux-etats-unis
-  title: "Comment obtenir une licence d'ingenieur aux Etats-Unis"
+  title: "Comment obtenir une licence d'ingénieur aux États-Unis"
 ---
-# Comment un ingenieur etranger peut obtenir une licence aux Etats-Unis
+L'ingénierie est l'une des professions les plus réglementées aux États-Unis.
+Pour un ingénieur formé à l'étranger, obtenir une licence professionnelle peut
+être indispensable pour évoluer, accéder à des postes plus qualifiés et signer
+des documents techniques de façon officielle.
 
-L'ingenierie est l'une des professions les plus reglementees aux Etats-Unis.
-Pour un ingenieur forme a l'etranger, obtenir une licence professionnelle peut
-etre indispensable pour evoluer, acceder a des postes plus qualifies et signer
-des documents techniques de facon officielle.
+## 1. Comprendre le système américain
 
-## 1. Comprendre le systeme americain
+Les licences sont gérées **au niveau des États**. Chaque conseil d'État fixe
+ses propres exigences, mais le parcours général comprend souvent :
 
-Les licences sont gerees **au niveau des Etats**. Chaque conseil d'Etat fixe
-ses propres exigences, mais le parcours general comprend souvent :
-
-1. l'evaluation des diplomes ;
-2. l'examen **FE** ;
-3. l'experience professionnelle requise ;
-4. l'examen **PE** ;
+1. l'évaluation des diplômes ;
+2. l'examen **FE** ;
+3. l'expérience professionnelle requise ;
+4. l'examen **PE** ;
 5. la demande finale d'enregistrement.
 
-## 2. L'evaluation des diplomes
+## 2. L'évaluation des diplômes
 
-Avant les examens ou le depot d'un dossier, le diplome obtenu hors des
-Etats-Unis doit en general etre verifie par un organisme reconnu, comme :
+Avant les examens ou le dépôt d'un dossier, le diplôme obtenu hors des
+États-Unis doit en général être vérifié par un organisme reconnu, comme :
 
-* **NCEES Credentials Evaluation** ;
-* **ECE** ;
+* **NCEES Credentials Evaluation** ;
+* **ECE** ;
 * **WES**.
 
-Cette etape permet de determiner si la formation est equivalente a un programme
-accredite aux Etats-Unis.
+Cette étape permet de déterminer si la formation est équivalente à un programme
+accrédité aux États-Unis.
 
-## 3. Les examens et l'experience
+## 3. Les examens et l'expérience
 
-L'examen **Fundamentals of Engineering (FE)** est souvent la premiere grande
-etape. Une fois reussi, de nombreux Etats exigent une periode d'experience
-supervisee avant de permettre l'acces au **Professional Engineer Exam (PE)**.
+L'examen **Fundamentals of Engineering (FE)** est souvent la première grande
+étape. Une fois réussi, de nombreux États exigent une période d'expérience
+supervisée avant de permettre l'accès au **Professional Engineer Exam (PE)**.
 
 ## 4. Immigration et licence doivent avancer ensemble
 
-Le projet de licence ne peut pas etre separe du bon statut migratoire. Selon le
-profil, les options les plus frequentes sont :
+Le projet de licence ne peut pas être séparé du bon statut migratoire. Selon le
+profil, les options les plus fréquentes sont :
 
-* **H-1B** pour les postes specialises ;
-* **TN** pour certaines nationalites eligibles ;
-* **EB-2** ou **NIW** pour les profils qualifies visant la residence
+* **H-1B** pour les postes spécialisés ;
+* **TN** pour certaines nationalités éligibles ;
+* **EB-2** ou **NIW** pour les profils qualifiés visant la résidence
   permanente.
 
-Chez **Capitol Law Partners**, nous aidons les ingenieurs etrangers a coordonner
-leur strategie de licence professionnelle avec leur strategie migratoire afin de
+Chez **Capitol Law Partners**, nous aidons les ingénieurs étrangers à coordonner
+leur stratégie de licence professionnelle avec leur stratégie migratoire afin de
 limiter les retards et les erreurs.
 
-*Besoin d'aide sur ce sujet ? Consultez notre page [Solutions d'Immigration d'Affaires et d'Emploi](/fr/practice-area/key-services/business-employment-immigration-solutions) ou [prenez rendez-vous](/fr/schedule).*
+*Besoin d'aide sur ce sujet ? Consultez notre page [Solutions d'Immigration d'Affaires et d'Emploi](/fr/practice-area/key-services/business-employment-immigration-solutions) ou [prenez rendez-vous](/fr/schedule).*

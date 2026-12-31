@@ -4,6 +4,7 @@ excerpt: >-
   Antes de cerrar una ronda o una adquisición, el abogado revisará su cadena de titularidad, registros, licencias y uso de código abierto. Esta es la lista, en orden.
 category: Intellectual Property
 lang: es
+translationGroup: ip-due-diligence-checklist-startups
 service: ip-law
 tags:
   - Intellectual Property

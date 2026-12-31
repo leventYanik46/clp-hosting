@@ -4,6 +4,7 @@ excerpt: >-
   Bien négocier un contrat relève de la préparation, pas de la posture. Hiérarchisez vos priorités, motivez vos révisions, échangez au lieu de céder et faites avancer l'accord.
 category: Corporate & Business Law
 lang: fr
+translationGroup: how-to-negotiate-business-contract
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   O inventário segue uma sequência previsível: abertura, notificações, relação de bens, credores, impostos e partilha. Veja cada etapa e o que costuma atrasar o processo.
 category: Trusts & Estates
 lang: pt
+translationGroup: how-probate-works-step-by-step
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

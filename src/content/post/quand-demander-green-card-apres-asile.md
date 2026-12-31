@@ -4,6 +4,7 @@ excerpt: >-
   Un bénéficiaire de l'asile peut déposer l'I-485 après un an de présence physique suivant l'octroi. Point de départ du délai, effet des voyages et dépôt de la famille.
 category: Immigration Law
 lang: fr
+translationGroup: when-can-asylee-apply-for-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

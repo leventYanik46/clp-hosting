@@ -4,6 +4,7 @@ excerpt: >-
   Yanlış teşhis, ancak dikkatli bir hekim doğru sonuca daha erken ulaşacak idiyse ve gecikme sonucunuzu gerçekten değiştirdiyse tıbbi malpraktis sayılır.
 category: Personal Injury Law
 lang: tr
+translationGroup: misdiagnosis-delayed-diagnosis-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

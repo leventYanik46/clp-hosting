@@ -8,6 +8,7 @@ excerpt: >-
   ettiği konular uzman bakışıyla ele alınıyor. 
 category: Work and Travel
 lang: tr
+translationGroup: work-and-travel-2026-expenses-things-students-want-to-know
 service: j-1-visa
 image: /images/work-and-travel.jpg
 imageWidth: 5998

@@ -4,6 +4,7 @@ excerpt: >-
   A conservatorship ends by restoration of capacity, death or a closed estate, and a conservator can be removed or replaced. Each route and the final account.
 category: Trusts & Estates
 lang: en
+translationGroup: when-conservatorship-ends-or-modified
 service: conservatorship
 tags:
   - Estate Planning

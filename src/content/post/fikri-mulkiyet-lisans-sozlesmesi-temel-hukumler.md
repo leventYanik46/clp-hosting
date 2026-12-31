@@ -4,6 +4,7 @@ excerpt: >-
   Lisans kapsamı, münhasırlık, bölge, royalti, kalite kontrolü ve fesih, bir lisansın değer mi yaratacağını yoksa değeri elden mi çıkaracağını belirler. Her hükmü ele alıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-licensing-agreement-key-terms
 service: ip-law
 tags:
   - Intellectual Property

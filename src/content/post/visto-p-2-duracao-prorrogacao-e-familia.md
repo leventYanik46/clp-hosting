@@ -4,6 +4,7 @@ excerpt: >-
   O status P-2 dura o tempo do compromisso de intercâmbio, até um ano por vez, com prorrogações possíveis. Veja o que isso significa para você e sua família.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-2-visa-duration-extensions-family
 service: p-2-visa
 tags:
   - Immigration

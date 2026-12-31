@@ -4,6 +4,7 @@ excerpt: >-
   Uma marca extinta na base do USPTO significa que o registro não está mais ativo, e não que o titular parou de usar o nome. O que verificar antes de adotá-la.
 category: Intellectual Property
 lang: pt
+translationGroup: can-you-use-a-dead-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

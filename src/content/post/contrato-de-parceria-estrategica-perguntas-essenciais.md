@@ -4,6 +4,7 @@ excerpt: >-
   Uma parceria estratégica fracassa nas perguntas que ninguém fez na assinatura: quem é dono do que é construído em conjunto, quem pode sair e quanto custa a exclusividade.
 category: Corporate & Business Law
 lang: pt
+translationGroup: strategic-partnership-agreement-key-questions
 service: contract-review-and-executive-counsel
 tags:
   - Business law

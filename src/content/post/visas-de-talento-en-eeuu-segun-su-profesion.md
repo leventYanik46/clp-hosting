@@ -4,6 +4,7 @@ excerpt: >-
   Investigadores, fundadores, médicos, artistas y deportistas construyen historiales distintos. Qué visa de talento o green card suele encajar con cada perfil y por qué.
 category: Business Immigration Law
 lang: es
+translationGroup: us-talent-visa-by-profession
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

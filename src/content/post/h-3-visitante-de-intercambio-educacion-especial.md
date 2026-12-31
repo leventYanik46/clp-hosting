@@ -4,6 +4,7 @@ excerpt: >-
   El programa H-3 de educación especial permite 18 meses de capacitación práctica en la educación de niños con discapacidad, con un tope de 50 aprobaciones al año.
 category: Business Immigration Law
 lang: es
+translationGroup: h-3-special-education-exchange-visitor
 service: h-3-visa
 tags:
   - Immigration

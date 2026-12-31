@@ -4,6 +4,7 @@ excerpt: >-
   Un seul dépôt par l'USPTO peut couvrir des dizaines de pays grâce au Protocole de Madrid, mais le résultat dépend de votre marque américaine pendant cinq ans. Voici les étapes.
 category: Intellectual Property
 lang: fr
+translationGroup: madrid-protocol-international-trademark-process
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

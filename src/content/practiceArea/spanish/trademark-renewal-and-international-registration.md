@@ -3,8 +3,8 @@ metadata:
   title: "Abogado de Renovación de Marcas y Protocolo de Madrid"
   description: >-
     Abogados de renovación de marcas: declaraciones de las Secciones 8 y 15,
-    auditorías de la USPTO y Protocolo de Madrid. Oficinas en Washington DC,
-    Virginia y Nueva York.
+    auditorías de la USPTO y Protocolo de Madrid. Oficinas en DC, Virginia y
+    Nueva York.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -169,8 +169,8 @@ seo:
   title: "Abogado de Renovación de Marcas y Protocolo de Madrid"
   description: >-
     Abogados de renovación de marcas: declaraciones de las Secciones 8 y 15,
-    auditorías de la USPTO y Protocolo de Madrid. Oficinas en Washington DC,
-    Virginia y Nueva York.
+    auditorías de la USPTO y Protocolo de Madrid. Oficinas en DC, Virginia y
+    Nueva York.
   schema:
     mode: merge
     includeBreadcrumbs: true

@@ -4,6 +4,7 @@ excerpt: >-
   Faire une recherche de marque, étape par étape : la base de l'USPTO, les homophones et les traductions, les sources des États et de common law, et les limites de l'exercice.
 category: Intellectual Property
 lang: fr
+translationGroup: how-to-search-for-a-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

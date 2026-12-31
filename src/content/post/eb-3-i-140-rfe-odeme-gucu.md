@@ -4,6 +4,7 @@ excerpt: >-
   EB-3 I-140 sorunlarının çoğu iki unsura dayanır: işverenin ödeme gücü ve çalışanın gerekli deneyimi. Her birinin nerede ters gittiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-3-i-140-rfe-ability-to-pay
 service: eb-3-green-card
 tags:
   - Immigration

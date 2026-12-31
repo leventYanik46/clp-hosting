@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Avocat en réunification familiale | Faire venir ses proches aux États-Unis"
+  title: "Avocat en réunification familiale aux États-Unis"
   description: >-
     Avocats en réunification familiale : procédure consulaire, regroupement des
     ayants droit, I-730 et parole. Bureaux à Washington DC, en Virginie et à New York.
@@ -185,7 +185,7 @@ faq:
       approuvé. Votre date de priorité doit atteindre le tableau applicable pour
       que chaque étape puisse avancer.
 seo:
-  title: "Avocat en réunification familiale | Faire venir ses proches aux États-Unis"
+  title: "Avocat en réunification familiale aux États-Unis"
   description: >-
     Avocats en réunification familiale : procédure consulaire, regroupement des
     ayants droit, I-730 et parole. Bureaux à Washington DC, en Virginie et à New York.

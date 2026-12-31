@@ -4,6 +4,7 @@ excerpt: >-
   Un acta de matrimonio prueba que se casaron, no por qué. Estas son las pruebas de matrimonio de buena fe que más pesan para USCIS, las que aportan poco y cómo cubrir los vacíos.
 category: Immigration Law
 lang: es
+translationGroup: bona-fide-marriage-evidence-uscis
 service: marriage-based-green-card
 tags:
   - Immigration

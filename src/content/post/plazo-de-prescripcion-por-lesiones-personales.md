@@ -4,6 +4,7 @@ excerpt: >-
   Virginia le da dos años, y DC y New York tres, pero las reclamaciones contra gobiernos y hospitales tienen plazos más cortos. Conozca el suyo antes de negociar.
 category: Personal Injury Law
 lang: es
+translationGroup: injury-claim-deadlines-dc-virginia-new-york
 service: personal-injury-law
 tags:
   - Personal Injury

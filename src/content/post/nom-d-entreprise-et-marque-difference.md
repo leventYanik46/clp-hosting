@@ -4,6 +4,7 @@ excerpt: >-
   Non. Créer une LLC, déclarer un DBA ou acheter un nom de domaine réserve un nom pour un usage étroit. Les droits de marque naissent de l'usage et du dépôt à l'USPTO.
 category: Intellectual Property
 lang: fr
+translationGroup: business-name-vs-trademark-protection
 service: trademark-law
 tags:
   - Intellectual Property

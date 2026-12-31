@@ -4,6 +4,7 @@ excerpt: >-
   Casar aqui com um K-1 ou casar no exterior e entrar com um CR-1? Depende de onde vocês podem casar, de trabalho e viagens na chegada, do custo e do histórico do noivo ou da noiva.
 category: Immigration Law
 lang: pt
+translationGroup: k-1-vs-cr-1-spousal-visa
 service: k-1-fiance-visa
 tags:
   - Immigration

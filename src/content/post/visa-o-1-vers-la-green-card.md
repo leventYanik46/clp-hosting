@@ -4,6 +4,7 @@ excerpt: >-
   L'O-1 n'a ni plafond ni voie fixe vers la résidence, mais il bâtit le dossier dont une EB-1A ou une NIW a besoin. Voici comment passer de l'O-1 à la green card.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1-visa-to-green-card
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

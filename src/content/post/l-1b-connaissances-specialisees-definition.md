@@ -4,6 +4,7 @@ excerpt: >-
   Les connaissances spécialisées L-1B portent sur les produits ou procédés de votre entreprise que les autres acteurs du secteur ne maîtrisent pas. Voici comment l'USCIS les évalue.
 category: Business Immigration Law
 lang: fr
+translationGroup: l-1b-specialized-knowledge-explained
 service: l-1b-visa
 tags:
   - Immigration

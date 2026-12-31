@@ -4,6 +4,7 @@ excerpt: >-
   O visto R-1 exige uma função religiosa qualificada, dois anos de filiação à denominação, pelo menos 20 horas de trabalho por semana e um empregador religioso sem fins lucrativos.
 category: Business Immigration Law
 lang: pt
+translationGroup: r-1-visa-requirements-religious-worker
 service: r-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   El expediente A es el registro principal que USCIS guarda sobre usted: solicitudes, decisiones, notas de entrevista, declaraciones juradas y órdenes. Qué contiene y cómo leerlo.
 category: Immigration Law
 lang: es
+translationGroup: what-is-in-your-a-file
 service: foia-requests
 tags:
   - Immigration

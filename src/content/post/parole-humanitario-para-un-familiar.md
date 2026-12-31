@@ -4,6 +4,7 @@ excerpt: >-
   El parole humanitario es un ingreso temporal y discrecional por razones urgentes, no una visa ni un estatus. Cuándo encaja en una emergencia familiar, cómo pedirlo y sus límites.
 category: Immigration Law
 lang: es
+translationGroup: humanitarian-parole-for-family-member
 service: family-reunification
 tags:
   - Immigration
@@ -12,11 +13,11 @@ tags:
 image: ~/assets/images/practice-areas/two-passports-boarding-passes.jpg
 publishDate: 2026-09-28T12:28:18.212-04:00
 metadata:
-  title: "Parole humanitario para familiares: reglas y límites"
+  title: "Parole humanitario: qué es, quién califica y cómo pedirlo"
   description: >-
     Parole humanitario para familiares: la razón humanitaria urgente, los Formularios I-131 e I-134, cuánto dura, lo que no le otorga y las alternativas.
 seo:
-  title: "Parole humanitario para familiares: reglas y límites"
+  title: "Parole humanitario: qué es, quién califica y cómo pedirlo"
   description: >-
     Parole humanitario para familiares: la razón humanitaria urgente, los Formularios I-131 e I-134, cuánto dura, lo que no le otorga y las alternativas.
 ---

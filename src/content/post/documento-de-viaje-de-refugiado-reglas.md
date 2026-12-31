@@ -4,6 +4,7 @@ excerpt: >-
   El documento de viaje de refugiado reemplaza el pasaporte del país del que huyó. Quién lo necesita, cómo pedirlo con el I-131 y por qué volver a su país puede terminar el asilo.
 category: Immigration Law
 lang: es
+translationGroup: refugee-travel-document-rules
 service: travel-and-reentry-permits
 tags:
   - Immigration

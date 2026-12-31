@@ -4,6 +4,7 @@ excerpt: >-
   Os sete dias após uma batida decidem a maioria dos pedidos: o boletim de ocorrência, a primeira consulta médica, o aviso à seguradora e as provas guardadas. Veja a ordem certa.
 category: Personal Injury Law
 lang: pt
+translationGroup: first-week-after-car-accident
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

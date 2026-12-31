@@ -4,6 +4,7 @@ excerpt: >-
   Canadians can apply for TN status at the border, while Mexicans need a TN visa from a U.S. consulate first. Here is each process, step by step.
 category: Business Immigration Law
 lang: en
+translationGroup: tn-visa-application-process-canada-mexico
 service: tn-visa
 tags:
   - Immigration

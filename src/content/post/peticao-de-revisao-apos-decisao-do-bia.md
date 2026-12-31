@@ -4,6 +4,7 @@ excerpt: >-
   Depois que o BIA decide contra você, a petição de revisão no tribunal federal de apelação é a última etapa, e ela não impede a remoção por si só. Veja como funciona.
 category: Immigration Law
 lang: pt
+translationGroup: petition-for-review-after-bia-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

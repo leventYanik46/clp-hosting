@@ -4,6 +4,7 @@ excerpt: >-
   H-2A pay goes beyond the hourly rate: the AEWR floor, a three-fourths hours guarantee, travel reimbursement, meals, tools, and free daily transportation.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2a-wage-requirements-employers
 service: h-2a-visa
 tags:
   - Immigration

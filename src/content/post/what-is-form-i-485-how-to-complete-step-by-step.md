@@ -8,6 +8,7 @@ excerpt: >-
   immigration filings. 
 category: Form Guide
 lang: en
+translationGroup: what-is-form-i-485-how-to-complete-step-by-step
 service: family-based-immigration
 tags:
   - i-485

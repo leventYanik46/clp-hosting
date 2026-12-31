@@ -4,6 +4,7 @@ excerpt: >-
   Federal bir göçmenlik davasını kazandığınızda EAJA avukatlık ücretinizi hükümete yükleyebilir; ancak USCIS'in sonunda karar vermesiyle biten dava genellikle sayılmaz.
 category: Immigration Law
 lang: tr
+translationGroup: eaja-fees-immigration-cases
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

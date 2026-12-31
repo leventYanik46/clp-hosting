@@ -4,6 +4,7 @@ excerpt: >-
   Una petición L-1B necesita pruebas del vínculo corporativo, del año en el extranjero y del conocimiento especializado del empleado. Esta lista indica qué reunir y por qué.
 category: Business Immigration Law
 lang: es
+translationGroup: l-1b-petition-documents-checklist
 service: l-1b-visa
 tags:
   - Immigration

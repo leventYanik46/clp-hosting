@@ -4,6 +4,7 @@ excerpt: >-
   Un partenariat stratégique échoue sur les questions que personne n'a posées à la signature : propriété de ce qui est créé ensemble, droit de partir, coût de l'exclusivité.
 category: Corporate & Business Law
 lang: fr
+translationGroup: strategic-partnership-agreement-key-questions
 service: contract-review-and-executive-counsel
 tags:
   - Business law

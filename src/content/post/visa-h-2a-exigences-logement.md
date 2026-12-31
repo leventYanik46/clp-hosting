@@ -4,6 +4,7 @@ excerpt: >-
   Les employeurs H-2A doivent fournir un logement gratuit et inspecté aux travailleurs qui ne peuvent pas rentrer chez eux chaque jour. Voici les normes applicables et ce qui retarde la certification.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2a-housing-requirements
 service: h-2a-visa
 tags:
   - Immigration

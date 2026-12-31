@@ -4,6 +4,7 @@ excerpt: >-
   A P-1 athlete can be approved for up to five years and stay up to ten in total; teams and groups get one year. How extensions, trades and releases work.
 category: Business Immigration Law
 lang: en
+translationGroup: p-1-visa-validity-athlete-trades
 service: p-1-visa
 tags:
   - Immigration

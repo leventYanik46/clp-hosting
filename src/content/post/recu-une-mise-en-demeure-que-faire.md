@@ -4,6 +4,7 @@ excerpt: >-
   Ne l'ignorez pas et n'y répondez pas sous le coup de la colère. Notez le délai, conservez les preuves, vérifiez les droits de l'expéditeur, puis choisissez l'une des quatre réponses.
 category: Intellectual Property
 lang: fr
+translationGroup: received-cease-and-desist-letter-next-steps
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

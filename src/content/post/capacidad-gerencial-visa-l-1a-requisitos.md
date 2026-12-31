@@ -4,6 +4,7 @@ excerpt: >-
   USCIS niega muchas peticiones L-1A porque el puesto parece trabajo operativo. Así se define la capacidad gerencial y así se demuestra por escrito.
 category: Business Immigration Law
 lang: es
+translationGroup: l-1a-managerial-capacity-requirements
 service: l-1a-visa
 tags:
   - Immigration

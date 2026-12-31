@@ -4,6 +4,7 @@ excerpt: >-
   A recusa da prova de uso (specimen) significa que o USPTO não vê a sua marca em uso real. As causas comuns, como é uma prova aceitável e como corrigir o problema.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-specimen-refusal-how-to-fix
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

@@ -8,7 +8,7 @@ export const OG_LOCALE_BY_LANG: Record<SeoLang, string> = {
   en: 'en_US',
   tr: 'tr_TR',
   es: 'es_ES',
-  pt: 'pt_PT',
+  pt: 'pt_BR',
   fr: 'fr_FR',
 };
 
@@ -41,7 +41,8 @@ export const SEO_BUSINESS: SeoBusinessData = {
   legalName: 'Capitol Law Partners LLC',
   siteUrl: 'https://capitollawpartners.com',
   telephone: '+1-202-440-2272',
-  logoPath: '/_astro/favicon.BotMtrnE.svg',
+  // Served from public/ so the address stays the same between builds.
+  logoPath: '/capitol-law-partners-logo.png',
   sameAs: [
     'https://www.instagram.com/capitollawpartners/',
     'https://www.facebook.com/CapitolLaw/',
@@ -134,7 +135,8 @@ export const SEO_AREA_SERVED = ['US', 'District of Columbia', 'Virginia', 'New Y
 
 export const SEO_KNOWS_LANGUAGE = ['en', 'tr', 'es', 'pt', 'fr'];
 
-const NON_LOCALIZED_PREFIXES = ['/admin', '/api', '/terms', '/404'];
+/** Pages that exist in English only, so they have no translations to list. */
+const NON_LOCALIZED_PREFIXES = ['/admin', '/api', '/terms', '/404', '/counsel-crm-privacy'];
 
 const normalizePathname = (pathname: string): string => {
   if (!pathname) return '/';
@@ -202,6 +204,9 @@ export const getOgLocaleForLang = (lang: string): string => {
   return OG_LOCALE_BY_LANG[resolvedLang];
 };
 
+/** The same locale in the form dates and numbers are formatted with, e.g. "pt-BR". */
+export const getDateLocale = (lang: string): string => getOgLocaleForLang(lang).replace('_', '-');
+
 export const getAlternateOgLocales = (lang: string): string[] => {
   const currentLocale = getOgLocaleForLang(lang);
   return Object.values(OG_LOCALE_BY_LANG).filter((locale) => locale !== currentLocale);
@@ -224,20 +229,6 @@ export interface HreflangAlternate {
   href: string;
 }
 
-const withTrailingSlashForLocalizedHomeHreflang = (
-  path: string,
-  routePath: string,
-  lang: SeoLang,
-  defaultLang: SeoLang
-): string => {
-  const isHomeRoute = normalizePathname(routePath) === '/';
-  if (isHomeRoute && lang !== defaultLang && !path.endsWith('/')) {
-    return `${path}/`;
-  }
-
-  return path;
-};
-
 const toUniqueSeoLangs = (
   languages: readonly string[],
   defaultLang: SeoLang = DEFAULT_SEO_LANG,
@@ -254,6 +245,37 @@ const toUniqueSeoLangs = (
   return Array.from(new Set(normalized));
 };
 
+/** One address per language, plus x-default (the English page, or the first language listed when there is none). */
+export const buildLanguageAlternatesFromPaths = (
+  pages: readonly { lang: string; path: string }[],
+  siteUrl: string,
+  defaultLang: SeoLang = DEFAULT_SEO_LANG
+): HreflangAlternate[] => {
+  const pathByLang = new Map<SeoLang, string>();
+  for (const { lang, path } of pages) {
+    const seoLang = toSeoLang(lang);
+    if (seoLang && !pathByLang.has(seoLang)) pathByLang.set(seoLang, path);
+  }
+
+  const langs = SEO_LANGS.filter((lang) => pathByLang.has(lang));
+  if (langs.length === 0) return [];
+
+  const toHref = (lang: SeoLang) => new URL(pathByLang.get(lang)!, siteUrl).toString();
+  const xDefaultLang = pathByLang.has(defaultLang) ? defaultLang : langs[0];
+
+  return [
+    ...langs.map((lang) => ({ hreflang: HREFLANG_BY_LANG[lang], href: toHref(lang) })),
+    { hreflang: 'x-default', href: toHref(xDefaultLang) },
+  ];
+};
+
+/** Terms and privacy: English lives at /terms/english/<doc>, the other languages at /<lang>/<doc>. */
+const getLegalDoc = (pathname: string): string | undefined => {
+  const { routePath, hadLangPrefix } = stripLangPrefix(pathname);
+  const pattern = hadLangPrefix ? /^\/(terms|privacy)$/ : /^\/terms\/english\/(terms|privacy)$/;
+  return pattern.exec(routePath)?.[1];
+};
+
 export const buildLanguageAlternates = (
   pathname: string,
   siteUrl: string,
@@ -261,72 +283,42 @@ export const buildLanguageAlternates = (
 ): HreflangAlternate[] => {
   const normalizedPath = normalizePathname(pathname);
 
-  if (NON_LOCALIZED_PREFIXES.some((prefix) => normalizedPath.startsWith(prefix))) {
-    return [];
+  const legalDoc = getLegalDoc(normalizedPath);
+  if (legalDoc) {
+    return buildLanguageAlternatesFromPaths(
+      SEO_LANGS.map((lang) => ({
+        lang,
+        path: lang === defaultLang ? `/terms/english/${legalDoc}` : `/${lang}/${legalDoc}`,
+      })),
+      siteUrl,
+      defaultLang
+    );
   }
 
   const { routePath } = stripLangPrefix(normalizedPath, defaultLang);
-  if (NON_LOCALIZED_PREFIXES.some((prefix) => routePath.startsWith(prefix))) {
+  if (NON_LOCALIZED_PREFIXES.some((prefix) => routePath === prefix || routePath.startsWith(`${prefix}/`))) {
     return [];
   }
-  const links: HreflangAlternate[] = SEO_LANGS.map((lang) => ({
-    hreflang: HREFLANG_BY_LANG[lang],
-    href: new URL(
-      withTrailingSlashForLocalizedHomeHreflang(buildPathForLang(routePath, lang, defaultLang), routePath, lang, defaultLang),
-      siteUrl
-    ).toString(),
-  }));
 
-  links.push({
-    hreflang: 'x-default',
-    href: new URL(buildPathForLang(routePath, defaultLang, defaultLang), siteUrl).toString(),
-  });
-
-  return links;
+  return buildLanguageAlternatesForLangs(routePath, siteUrl, SEO_LANGS, defaultLang);
 };
 
+/** The same route in each of the given languages. */
 export const buildLanguageAlternatesForLangs = (
   routePath: string,
   siteUrl: string,
   languages: readonly string[],
   defaultLang: SeoLang = DEFAULT_SEO_LANG,
   includeDefault = true
-): HreflangAlternate[] => {
-  const resolvedLangs = toUniqueSeoLangs(languages, defaultLang, includeDefault);
-  const xDefaultLang = resolvedLangs.includes(defaultLang) ? defaultLang : resolvedLangs[0] ?? defaultLang;
-
-  const links: HreflangAlternate[] = resolvedLangs.map((lang) => ({
-    hreflang: HREFLANG_BY_LANG[lang],
-    href: new URL(
-      withTrailingSlashForLocalizedHomeHreflang(buildPathForLang(routePath, lang, defaultLang), routePath, lang, defaultLang),
-      siteUrl
-    ).toString(),
-  }));
-
-  links.push({
-    hreflang: 'x-default',
-    href: new URL(
-      withTrailingSlashForLocalizedHomeHreflang(
-        buildPathForLang(routePath, xDefaultLang, defaultLang),
-        routePath,
-        xDefaultLang,
-        defaultLang
-      ),
-      siteUrl
-    ).toString(),
-  });
-
-  return links;
-};
-
-export const titleCaseFromSlug = (segment: string): string => {
-  if (!segment) return '';
-
-  return segment
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, (match) => match.toUpperCase())
-    .trim();
-};
+): HreflangAlternate[] =>
+  buildLanguageAlternatesFromPaths(
+    toUniqueSeoLangs(languages, defaultLang, includeDefault).map((lang) => ({
+      lang,
+      path: buildPathForLang(routePath, lang, defaultLang),
+    })),
+    siteUrl,
+    defaultLang
+  );
 
 export interface CanonicalSanitizeOptions {
   siteUrl: string;

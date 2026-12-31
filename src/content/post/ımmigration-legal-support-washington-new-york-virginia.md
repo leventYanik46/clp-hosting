@@ -36,13 +36,13 @@ At **[Capitol Law Partners](https://capitollawpartners.com/)**, we combine lega
 
 📞 **Contact us today** to schedule a consultation with an experienced **immigration lawyer**. 
 
-[+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[+1 (202) 440-2272](tel:+12024402272) 
 
-[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com) 
 
-💬[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)  
+💬[Contact Us Now.](/contact)  
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)  
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272)  
 
 ![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg "Capitol Law Partners")
 

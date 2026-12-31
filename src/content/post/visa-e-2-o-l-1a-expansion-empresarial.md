@@ -4,6 +4,7 @@ excerpt: >-
   Ambas visas sirven para dotar de personal una nueva oficina en EE. UU. La E-2 depende de la nacionalidad del tratado y la inversión; la L-1A, de una empresa relacionada en el extranjero.
 category: Business Immigration Law
 lang: es
+translationGroup: e-2-vs-l-1a-business-expansion
 service: investor-and-treaty-visas
 tags:
   - Immigration

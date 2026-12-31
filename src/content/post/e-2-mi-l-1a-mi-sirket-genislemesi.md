@@ -4,6 +4,7 @@ excerpt: >-
   Her iki vize de yeni bir ABD ofisine personel sağlayabilir. E-2 antlaşma ülkesi vatandaşlığına ve yatırıma, L-1A ise yurt dışındaki bağlantılı bir şirkete dayanır.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-2-vs-l-1a-business-expansion
 service: investor-and-treaty-visas
 tags:
   - Immigration

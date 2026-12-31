@@ -4,6 +4,7 @@ excerpt: >-
   Kanadalılar TN statüsüne sınırda başvurabilir; Meksikalıların ise önce bir ABD konsolosluğundan TN vizesi alması gerekir. Her iki süreci adım adım açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: tn-visa-application-process-canada-mexico
 service: tn-visa
 tags:
   - Immigration

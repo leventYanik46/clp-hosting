@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Busca de Anterioridade de Marca | Parecer de Disponibilidade"
+  title: "Advogado de Busca de Anterioridade de Marca nos EUA"
   description: >-
     Advogados de busca de anterioridade de marca: buscas completas e pareceres
     escritos de disponibilidade. Escritórios em Washington DC, Virgínia e Nova York.
@@ -181,7 +181,7 @@ faq:
       quantos nomes candidatos e classes estão envolvidos. Prazos mais curtos
       são possíveis quando a data de lançamento é fixa.
 seo:
-  title: "Advogado de Busca de Anterioridade de Marca | Parecer de Disponibilidade"
+  title: "Advogado de Busca de Anterioridade de Marca nos EUA"
   description: >-
     Advogados de busca de anterioridade de marca: buscas completas e pareceres
     escritos de disponibilidade. Escritórios em Washington DC, Virgínia e Nova York.

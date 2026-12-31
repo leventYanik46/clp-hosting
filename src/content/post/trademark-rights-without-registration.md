@@ -4,6 +4,7 @@ excerpt: >-
   Yes. Using a mark in commerce creates common-law trademark rights in the U.S., but they stop where your reputation stops. What a USPTO registration adds.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-rights-without-registration
 service: trademark-law
 tags:
   - Intellectual Property

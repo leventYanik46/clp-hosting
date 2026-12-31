@@ -4,6 +4,7 @@ excerpt: >-
   Um caso de P-1 vai da escolha do peticionário e da consulta sindical ao Formulário I-129, ao processamento premium e à entrevista consular.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-1-visa-petition-process-steps
 service: p-1-visa
 tags:
   - Immigration

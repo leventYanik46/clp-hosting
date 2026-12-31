@@ -4,6 +4,7 @@ excerpt: >-
   INA 236(c), ICE'ın belirli kişileri sınır dışı etme davası boyunca kefaletsiz tutmasını zorunlu kılar. Hangi mahkûmiyetler bunu tetikler ve itirazın iki yolu nedir?
 category: Immigration Law
 lang: tr
+translationGroup: mandatory-detention-ina-236c
 service: immigration-detention-and-bond
 tags:
   - Immigration

@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Advance Parole e Re-Entry Permit | Documentos de Viagem"
+  title: "Advogado de Advance Parole e Re-Entry Permit"
   description: >-
     Advogados para advance parole, re-entry permit e documento de viagem de
     refugiado pelo Formulário I-131. Escritórios em Washington DC, Virgínia e
@@ -163,7 +163,7 @@ faq:
       viagens de acordo com os avisos do USCIS e mantenha o seu endereço
       atualizado.
 seo:
-  title: "Advogado de Advance Parole e Re-Entry Permit | Documentos de Viagem"
+  title: "Advogado de Advance Parole e Re-Entry Permit"
   description: >-
     Advogados para advance parole, re-entry permit e documento de viagem de
     refugiado pelo Formulário I-131. Escritórios em Washington DC, Virgínia e

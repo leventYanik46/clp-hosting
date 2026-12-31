@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos recursos em imigração precisa ser apresentada em 30 dias, e o Conselho conta o recebimento, não a postagem. Veja cada prazo que começa quando sai uma decisão.
 category: Immigration Law
 lang: pt
+translationGroup: immigration-appeal-deadlines-explained
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

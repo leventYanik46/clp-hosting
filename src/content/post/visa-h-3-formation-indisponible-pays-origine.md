@@ -4,6 +4,7 @@ excerpt: >-
   La pétition H-3 tient ou tombe sur la preuve que la formation est indisponible à l'étranger et servira une carrière hors des États-Unis. Ce que l'USCIS accepte comme preuve.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-3-training-not-available-home-country
 service: h-3-visa
 tags:
   - Immigration

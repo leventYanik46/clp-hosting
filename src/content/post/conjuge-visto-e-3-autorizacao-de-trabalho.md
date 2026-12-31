@@ -4,6 +4,7 @@ excerpt: >-
   O cônjuge de um trabalhador E-3 pode trabalhar para qualquer empregador sem petição separada. Veja como funciona o status E-3D, o que o comprova e o que os filhos podem fazer.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-3-visa-spouse-work-authorization
 service: e-3-visa
 tags:
   - Immigration

@@ -3,12 +3,13 @@ import type { Form as Props } from '~/types';
 import Button from '~/components/ui/Button.astro';
 import config from '~/config/config.json';
 import languages from '~/config/language.json';
+import { getUiText } from '~/utils/uiText';
 
 const {
   inputs,
   textarea,
   disclaimer,
-  button = 'Contact us',
+  button = getUiText(Astro.url.pathname).contactUs,
   description = '',
   compact = false,
 } = Astro.props;

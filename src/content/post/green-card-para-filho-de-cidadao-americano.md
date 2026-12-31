@@ -4,6 +4,7 @@ excerpt: >-
   O filho solteiro menor de 21 anos de um cidadão americano é parente imediato: sem espera por visto, um I-130 por filho e, muitas vezes, o I-485 protocolado no mesmo dia.
 category: Immigration Law
 lang: pt
+translationGroup: green-card-for-child-of-us-citizen
 service: child-green-card
 tags:
   - Immigration

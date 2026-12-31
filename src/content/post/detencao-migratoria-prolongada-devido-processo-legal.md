@@ -4,6 +4,7 @@ excerpt: >-
   Nenhuma lei limita a detenção durante o processo de remoção, então os tribunais avaliam a detenção migratória prolongada pelo devido processo. Veja os fatores e o remédio.
 category: Immigration Law
 lang: pt
+translationGroup: prolonged-immigration-detention-due-process
 service: habeas-corpus
 tags:
   - Immigration

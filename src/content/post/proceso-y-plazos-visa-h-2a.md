@@ -4,6 +4,7 @@ excerpt: >-
   El calendario H-2A se cuenta hacia atrás desde su fecha de necesidad: la orden de trabajo entre 60 y 75 días antes, la solicitud al DOL 45 días antes, y luego USCIS y el consulado.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2a-visa-process-timeline
 service: h-2a-visa
 tags:
   - Immigration

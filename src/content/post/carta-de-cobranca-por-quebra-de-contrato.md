@@ -4,6 +4,7 @@ excerpt: >-
   Uma carta de cobrança por quebra de contrato deve citar a cláusula, demonstrar o dano, fixar um prazo e proteger seus direitos sem engessar sua posição. Veja a estrutura.
 category: Corporate & Business Law
 lang: pt
+translationGroup: breach-of-contract-demand-letter
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

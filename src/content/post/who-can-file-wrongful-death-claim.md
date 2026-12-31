@@ -4,6 +4,7 @@ excerpt: >-
   In Virginia, DC, and New York, only the estate's personal representative can file a wrongful death claim. Here is who benefits and how that person is chosen.
 category: Personal Injury Law
 lang: en
+translationGroup: who-can-file-wrongful-death-claim
 service: wrongful-death
 tags:
   - Personal Injury

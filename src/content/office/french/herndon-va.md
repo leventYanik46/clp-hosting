@@ -5,14 +5,14 @@ metadata:
   title: "Avocat en immigration à Herndon, VA | Virginie du Nord"
   description: >-
     Avocats en immigration et en droit des affaires à Herndon, en Virginie du
-    Nord, près de Dulles et de Reston. H-1B, L-1, EB-2 NIW, cartes vertes
-    familiales, asile et mandamus.
+    Nord, près de Dulles et de Reston. H-1B, L-1, EB-2 NIW, cartes vertes et
+    asile.
 seo:
   title: "Avocat en immigration à Herndon, VA | Virginie du Nord"
   description: >-
     Avocats en immigration et en droit des affaires à Herndon, en Virginie du
-    Nord, près de Dulles et de Reston. H-1B, L-1, EB-2 NIW, cartes vertes
-    familiales, asile et mandamus.
+    Nord, près de Dulles et de Reston. H-1B, L-1, EB-2 NIW, cartes vertes et
+    asile.
   schema:
     mode: merge
     includeBreadcrumbs: true

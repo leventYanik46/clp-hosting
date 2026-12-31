@@ -4,6 +4,7 @@ excerpt: >-
   Un recours APA demande à un juge fédéral d'annuler un refus de l'USCIS qui interprète mal la loi ou ignore le dossier. Le tribunal examine le dossier de l'USCIS, rien de nouveau.
 category: Immigration Law
 lang: fr
+translationGroup: apa-lawsuit-uscis-denial
 service: immigration-litigation
 tags:
   - Immigration

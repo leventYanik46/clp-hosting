@@ -4,6 +4,7 @@ excerpt: >-
   El reparto en partes iguales parece justo el primer día y provoca peleas al segundo año. Cómo dividir las acciones, fijar la consolidación con cliff y cumplir el plazo de la 83(b).
 category: Corporate & Business Law
 lang: es
+translationGroup: founder-equity-split-and-vesting
 service: business-formation-structuring
 tags:
   - Business law

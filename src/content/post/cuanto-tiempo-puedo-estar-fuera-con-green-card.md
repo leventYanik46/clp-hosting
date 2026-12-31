@@ -4,6 +4,7 @@ excerpt: >-
   Los residentes permanentes piden una cifra, y la respuesta honesta son dos cifras y una prueba de intención. Qué significan para su estatus 180 días y un año en el extranjero.
 category: Immigration Law
 lang: es
+translationGroup: how-long-green-card-holder-stay-abroad
 service: travel-and-reentry-permits
 tags:
   - Immigration

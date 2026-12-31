@@ -4,6 +4,7 @@ excerpt: >-
   Une marque expirée ou abandonnée (dead) dans la base de l'USPTO signifie que la fiche n'est plus active, pas que le titulaire a cessé d'utiliser le nom. Ce qu'il faut vérifier.
 category: Intellectual Property
 lang: fr
+translationGroup: can-you-use-a-dead-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

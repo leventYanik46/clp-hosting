@@ -4,6 +4,7 @@ excerpt: >-
   L-1B specialized knowledge is knowledge of your company's products or processes that others in the industry do not have. Here is how USCIS tests it.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1b-specialized-knowledge-explained
 service: l-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Avant une levée de fonds, mettez en ordre la table de capitalisation, les cessions de PI, les registres sociaux et la conformité boursière. Les investisseurs vérifieront chaque point.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: legal-prep-before-raising-capital
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

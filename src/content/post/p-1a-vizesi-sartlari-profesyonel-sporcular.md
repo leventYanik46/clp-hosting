@@ -4,6 +4,7 @@ excerpt: >-
   P-1A sporcusunun bir ABD sözleşmesine ve yedi kriterden en az ikisiyle kanıtlanan uluslararası tanınırlığa ihtiyacı vardır. Her kriterin neler gerektirdiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-1a-visa-requirements-athletes
 service: p-1-visa
 tags:
   - Immigration

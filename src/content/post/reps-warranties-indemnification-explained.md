@@ -4,6 +4,7 @@ excerpt: >-
   Representations and warranties describe the business at signing; indemnification pays when they prove false. How caps, baskets, and survival periods work.
 category: Corporate & Business Law
 lang: en
+translationGroup: reps-warranties-indemnification-explained
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

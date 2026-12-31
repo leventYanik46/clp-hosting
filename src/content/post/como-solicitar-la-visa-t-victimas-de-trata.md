@@ -4,6 +4,7 @@ excerpt: >-
   El estatus T protege a sobrevivientes de trata sexual y laboral que están en EE. UU. por esa causa. Los cuatro requisitos, la excepción por trauma y cómo funciona el Formulario I-914.
 category: Immigration Law
 lang: es
+translationGroup: t-visa-application-trafficking-survivors
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

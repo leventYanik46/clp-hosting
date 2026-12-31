@@ -4,6 +4,7 @@ excerpt: >-
   El hijo soltero menor de 21 años de un ciudadano estadounidense es familiar inmediato: sin espera de visa, un I-130 por hijo y, a menudo, el I-485 el mismo día.
 category: Immigration Law
 lang: es
+translationGroup: green-card-for-child-of-us-citizen
 service: child-green-card
 tags:
   - Immigration

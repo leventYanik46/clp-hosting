@@ -4,6 +4,7 @@ excerpt: >-
   Solo un ciudadano estadounidense o residente permanente puede pagar la fianza, en línea por CeBONDS o en persona. Qué promete el obligado y cómo recuperar el dinero.
 category: Immigration Law
 lang: es
+translationGroup: how-to-pay-immigration-bond
 service: immigration-detention-and-bond
 tags:
   - Immigration

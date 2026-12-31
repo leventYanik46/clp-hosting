@@ -4,6 +4,7 @@ excerpt: >-
   Nenhuma petição de visto U está completa sem o Formulário I-918, Suplemento B, assinado por um órgão certificador nos seis meses anteriores ao protocolo. Quem assina e como pedir.
 category: Immigration Law
 lang: pt
+translationGroup: i-918-supplement-b-certification
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

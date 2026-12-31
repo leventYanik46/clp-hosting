@@ -4,6 +4,7 @@ excerpt: >-
   Le work made for hire fait de la société l'auteur ; la cession transfère les droits de l'auteur. La différence change la durée, le droit de résiliation et ce qu'il faut signer.
 category: Intellectual Property
 lang: fr
+translationGroup: work-for-hire-vs-copyright-assignment
 service: copyright-registration
 tags:
   - Intellectual Property

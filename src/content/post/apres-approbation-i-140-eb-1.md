@@ -4,6 +4,7 @@ excerpt: >-
   L'approbation de l'I-140 marque la mi-parcours, pas l'arrivée. Ce que signifie l'avis d'approbation, quand déposer l'I-485 et ce qu'il faut surveiller pendant l'attente.
 category: Business Immigration Law
 lang: fr
+translationGroup: after-eb-1-i-140-approved
 service: eb-1-green-card
 tags:
   - Immigration

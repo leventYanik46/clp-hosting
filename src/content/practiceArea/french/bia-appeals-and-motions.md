@@ -3,8 +3,8 @@ metadata:
   title: "Avocat appels BIA | Réouverture et réexamen"
   description: >-
     Avocats en appels devant le BIA pour les requêtes en réouverture et en
-    réexamen, les recours AAO et les requêtes en révision. Bureaux à
-    Washington DC, en Virginie et à New York.
+    réexamen, ainsi que les recours AAO. Bureaux à Washington DC, en Virginie et
+    à New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -176,8 +176,8 @@ seo:
   title: "Avocat appels BIA | Réouverture et réexamen"
   description: >-
     Avocats en appels devant le BIA pour les requêtes en réouverture et en
-    réexamen, les recours AAO et les requêtes en révision. Bureaux à
-    Washington DC, en Virginie et à New York.
+    réexamen, ainsi que les recours AAO. Bureaux à Washington DC, en Virginie et
+    à New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

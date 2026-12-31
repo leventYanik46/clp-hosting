@@ -4,6 +4,7 @@ excerpt: >-
   Una LLC puede proteger sus demás bienes de un reclamo vinculado a una propiedad en alquiler, pero complica la hipoteca y el panorama fiscal. Así puede decidir.
 category: Real Estate
 lang: es
+translationGroup: buying-property-through-an-llc
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

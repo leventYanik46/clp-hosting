@@ -4,6 +4,7 @@ excerpt: >-
   A Section 2(d) likelihood of confusion refusal is answered with evidence, not opinion. Six ways to respond, from du Pont arguments to consent agreements.
 category: Intellectual Property
 lang: en
+translationGroup: respond-to-likelihood-of-confusion-refusal
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

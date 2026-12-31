@@ -4,6 +4,7 @@ excerpt: >-
   Delaware tiene sentido si los inversionistas lo van a exigir. Para la mayoría de las empresas pequeñas, constituirse donde operan evita una segunda capa de tarifas, trámites y agentes.
 category: Corporate & Business Law
 lang: es
+translationGroup: where-to-incorporate-delaware-or-home-state
 service: business-formation-structuring
 tags:
   - Business law

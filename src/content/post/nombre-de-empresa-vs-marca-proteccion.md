@@ -4,6 +4,7 @@ excerpt: >-
   No. Constituir una LLC, inscribir un DBA o comprar un dominio reserva un nombre para un fin limitado. Los derechos de marca nacen del uso y de una solicitud ante la USPTO, no del estado.
 category: Intellectual Property
 lang: es
+translationGroup: business-name-vs-trademark-protection
 service: trademark-law
 tags:
   - Intellectual Property

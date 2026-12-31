@@ -3,7 +3,8 @@ metadata:
   title: "Avocat en droit des marques | Nos services en marques"
   description: >-
     Avocats en marques pour la recherche d’antériorités, l’enregistrement USPTO,
-    les office actions, les renouvellements et la défense. Bureaux à Washington DC, en Virginie et à New York.
+    le maintien et la défense. Bureaux à Washington DC, en Virginie et à New
+    York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -159,7 +160,8 @@ seo:
   title: "Avocat en droit des marques | Nos services en marques"
   description: >-
     Avocats en marques pour la recherche d’antériorités, l’enregistrement USPTO,
-    les office actions, les renouvellements et la défense. Bureaux à Washington DC, en Virginie et à New York.
+    le maintien et la défense. Bureaux à Washington DC, en Virginie et à New
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

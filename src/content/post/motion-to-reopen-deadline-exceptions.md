@@ -4,6 +4,7 @@ excerpt: >-
   The rule is one motion to reopen within 90 days of a final order, but five exceptions keep the door open for in absentia orders, changed conditions and more.
 category: Immigration Law
 lang: en
+translationGroup: motion-to-reopen-deadline-exceptions
 service: bia-appeals-and-motions
 tags:
   - Immigration

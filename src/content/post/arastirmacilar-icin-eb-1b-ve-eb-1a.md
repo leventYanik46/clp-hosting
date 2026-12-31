@@ -4,6 +4,7 @@ excerpt: >-
   İki kriter ve bir işveren mi, yoksa üç kriter ve bağımsızlık mı? Araştırmacılar EB-1B'yi EB-1A karşısında nasıl tartmalı ve neden birçoğu ikisini birden dosyalar?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1b-vs-eb-1a-researchers
 service: eb-1b-green-card
 tags:
   - Immigration

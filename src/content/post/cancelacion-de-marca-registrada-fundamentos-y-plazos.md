@@ -4,6 +4,7 @@ excerpt: >-
   Durante sus primeros cinco años, la cancelación de una marca registrada puede basarse en casi cualquier fundamento. Después, la lista se reduce de forma drástica.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-cancellation-proceeding-grounds
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

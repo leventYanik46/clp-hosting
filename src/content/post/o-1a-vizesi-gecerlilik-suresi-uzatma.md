@@ -4,6 +4,7 @@ excerpt: >-
   O-1A, belirli bir etkinlik veya faaliyet için en fazla üç yıllığına onaylanır, ardından sabit bir üst sınır olmadan birer yıl uzatılır. Sürenin nasıl işlediğini anlatıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1a-visa-validity-extensions
 service: o-1a-visa
 tags:
   - Immigration

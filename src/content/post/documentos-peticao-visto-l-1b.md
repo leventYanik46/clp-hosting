@@ -4,6 +4,7 @@ excerpt: >-
   A petição L-1B precisa provar o vínculo societário, o ano no exterior e o conhecimento especializado do funcionário. Este checklist mostra o que reunir e por quê.
 category: Business Immigration Law
 lang: pt
+translationGroup: l-1b-petition-documents-checklist
 service: l-1b-visa
 tags:
   - Immigration

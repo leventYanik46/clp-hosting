@@ -4,6 +4,7 @@ excerpt: >-
   Kiraya verenler yeni işletmelerden şahsi kefalet ister, çünkü LLC'nin bir geçmişi yoktur. Neyi imzaladığınızı ve hangi sınırları pazarlık edebileceğinizi açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: personal-guaranty-commercial-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

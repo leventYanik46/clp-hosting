@@ -4,6 +4,7 @@ excerpt: >-
   ABD'de çok sayıda sahne anlaşması olan sanatçılar genellikle acente aracılığıyla başvurur. Kimler acente olabilir, program neyi göstermeli, onaydan sonra tarih nasıl eklenir?
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1b-agent-petition-touring-artists
 service: o-1b-visa
 tags:
   - Immigration

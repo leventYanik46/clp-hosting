@@ -4,6 +4,7 @@ excerpt: >-
   O TM pode acompanhar qualquer marca que você reivindica, sem nenhum pedido. O ® é reservado às marcas registradas no USPTO, e usá-lo cedo pode prejudicar você.
 category: Intellectual Property
 lang: pt
+translationGroup: tm-vs-registered-trademark-symbol
 service: trademark-law
 tags:
   - Intellectual Property

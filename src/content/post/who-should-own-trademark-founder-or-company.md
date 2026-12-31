@@ -4,6 +4,7 @@ excerpt: >-
   The USPTO applicant must be the party that controls the goods or services, and a filing in the wrong name is void. How founders and companies decide.
 category: Intellectual Property
 lang: en
+translationGroup: who-should-own-trademark-founder-or-company
 service: trademark-law
 tags:
   - Intellectual Property

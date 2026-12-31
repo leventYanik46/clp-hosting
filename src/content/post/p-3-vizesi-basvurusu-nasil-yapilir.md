@@ -4,6 +4,7 @@ excerpt: >-
   P-3 dilekçesi ABD'li bir dilekçe sahibi, bir işçi sendikası, USCIS ve bir konsolosluktan geçer. Adımların sırasını ve zamanın gerçekte nereye gittiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-3-visa-application-steps
 service: p-3-visa
 tags:
   - Immigration

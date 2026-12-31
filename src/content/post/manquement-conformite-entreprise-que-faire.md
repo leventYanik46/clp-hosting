@@ -4,6 +4,7 @@ excerpt: >-
   Un manquement à la conformité découvert dans l'entreprise lance le compte à rebours : faire cesser les faits, conserver les documents, enquêter sous secret professionnel, puis décider.
 category: Corporate & Business Law
 lang: fr
+translationGroup: discovered-compliance-violation-next-steps
 service: risk-management-and-legal-compliance
 tags:
   - Business law

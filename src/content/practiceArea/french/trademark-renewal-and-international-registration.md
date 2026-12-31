@@ -1,9 +1,10 @@
 ---
 metadata:
-  title: "Avocat renouvellement de marque et Protocole de Madrid | Maintien"
+  title: "Avocat renouvellement de marque et Protocole de Madrid"
   description: >-
     Avocats en renouvellement de marques : déclarations des sections 8 et 15,
-    audits de l’USPTO, dépôts selon le Protocole de Madrid. Bureaux à Washington DC, en Virginie et à New York.
+    dépôts via le Protocole de Madrid. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -169,10 +170,11 @@ faq:
       section 8 déposée par le mauvais titulaire est nulle et, si l’échéance
       est passée lorsque l’erreur est découverte, l’enregistrement est perdu.
 seo:
-  title: "Avocat renouvellement de marque et Protocole de Madrid | Maintien"
+  title: "Avocat renouvellement de marque et Protocole de Madrid"
   description: >-
     Avocats en renouvellement de marques : déclarations des sections 8 et 15,
-    audits de l’USPTO, dépôts selon le Protocole de Madrid. Bureaux à Washington DC, en Virginie et à New York.
+    dépôts via le Protocole de Madrid. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

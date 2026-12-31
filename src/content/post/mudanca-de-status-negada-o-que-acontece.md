@@ -4,6 +4,7 @@ excerpt: >-
   Uma mudança de status negada pelo I-539 ou I-129 pode deixar você fora de status no mesmo dia. Veja o que a negativa aciona, o prazo de 30 dias da moção e as saídas mais seguras.
 category: Immigration Law
 lang: pt
+translationGroup: change-of-status-denied-what-happens
 service: change-and-extension-of-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Avant la conclusion d'une levée de fonds ou d'une acquisition, l'avocat examinera votre chaîne des droits, vos enregistrements, vos licences et l'open source. Voici la liste, dans l'ordre.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-due-diligence-checklist-startups
 service: ip-law
 tags:
   - Intellectual Property

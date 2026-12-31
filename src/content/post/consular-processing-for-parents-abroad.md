@@ -4,6 +4,7 @@ excerpt: >-
   When a parent lives abroad, the green card is issued as an immigrant visa. Here is the I-130, National Visa Center and consular interview sequence in order.
 category: Immigration Law
 lang: en
+translationGroup: consular-processing-for-parents-abroad
 service: green-card-for-parents
 tags:
   - Immigration

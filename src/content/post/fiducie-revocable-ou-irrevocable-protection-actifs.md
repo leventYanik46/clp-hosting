@@ -4,6 +4,7 @@ excerpt: >-
   Une fiducie révocable ne protège rien contre les créanciers, car vous la contrôlez toujours. Une fiducie irrévocable le peut, au prix du contrôle. Voici comment peser ce compromis.
 category: Trusts & Estates
 lang: fr
+translationGroup: revocable-vs-irrevocable-trust-asset-protection
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

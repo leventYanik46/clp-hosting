@@ -4,6 +4,7 @@ excerpt: >-
   O pagamento no H-2A vai além do valor por hora: o piso da AEWR, a garantia de três quartos das horas, o reembolso de viagem, refeições, ferramentas e transporte diário gratuito.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2a-wage-requirements-employers
 service: h-2a-visa
 tags:
   - Immigration

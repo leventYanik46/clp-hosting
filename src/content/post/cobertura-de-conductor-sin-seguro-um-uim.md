@@ -4,6 +4,7 @@ excerpt: >-
   La cobertura de conductor sin seguro paga cuando el culpable no tiene seguro; la de seguro insuficiente paga cuando el suyo se agota. Así se reclaman ambas.
 category: Personal Injury Law
 lang: es
+translationGroup: uninsured-underinsured-motorist-coverage-explained
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

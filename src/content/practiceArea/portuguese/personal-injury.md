@@ -114,7 +114,7 @@ seo:
       - /pt/danos-indenizaveis-em-acao-de-lesoes-pessoais
       - /pt/erros-que-enfraquecem-seu-pedido-de-indenizacao
       - /pt/negligencia-contributiva-na-virginia-e-em-dc
-  title: "Direito de Lesões Pessoais | Servicos Juridicos da Capitol Law Partners"
+  title: "Direito de Lesões Pessoais | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Nossa equipe de Lesões Pessoais protege clientes prejudicados por
     negligência, ajudando-os a buscar justiça, compensação e tranquilidade em

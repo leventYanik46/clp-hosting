@@ -4,6 +4,7 @@ excerpt: >-
   U.S. law does not protect an idea by itself. It protects the expression, the brand, the secret, and the invention built on it. Here is how each layer works.
 category: Intellectual Property
 lang: en
+translationGroup: how-to-protect-a-business-idea
 service: ip-law
 tags:
   - Intellectual Property

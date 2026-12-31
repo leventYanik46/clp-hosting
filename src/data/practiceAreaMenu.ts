@@ -1,7 +1,13 @@
 import { getCollection } from 'astro:content';
 import languages from '~/config/language.json';
 import config from '~/config/config.json';
-import { getServicePath } from '~/utils/relatedService';
+import {
+  getHubSlug,
+  getServiceContentId,
+  getServicePath,
+  getServiceSlug,
+  getShortServiceName,
+} from '~/utils/relatedService';
 
 /**
  * Practice-area mega menu: two audiences (individuals / businesses), each with
@@ -44,6 +50,8 @@ export interface PracticeAreaMenu {
   lang: string;
   tabs: MenuTab[];
   hubsTitle: string;
+  /** /practice-area, the page that lists every service. */
+  indexHref: string;
   ctas: { label: string; href: string }[];
 }
 
@@ -55,10 +63,8 @@ const EN_LABELS: Record<string, string> = {
   'immigration-appeals-delays-and-federal-court': 'Appeals, Delays & Federal Court Overview',
   'business-immigration': 'Business Immigration Overview',
   'investor-and-treaty-visas': 'Investor & Treaty Visas Overview',
-  'business-employment-immigration-solutions': 'PERM & Employer Sponsorship Overview',
   'trademark-law': 'Trademark Law Overview',
   'estate-planning': 'Trusts & Estates Overview',
-  'personal-injury-law': 'Personal Injury Overview',
   'business-corporate-law': 'Business & Corporate Law Overview',
   'ip-law': 'Intellectual Property Overview',
   'real-estate': 'Real Estate Law Overview',
@@ -422,6 +428,11 @@ const LANG_TO_FOLDER: Record<string, string> = Object.fromEntries(
 
 const withLang = (path: string, lang: string) => (lang && lang !== DEFAULT_LANG ? `/${lang}${path}` : path);
 
+const getServiceEntries = async () => {
+  const entries = await getCollection('practiceArea', ({ data }) => !(data as { draft?: boolean }).draft);
+  return new Map(entries.map((entry) => [entry.id, entry] as const));
+};
+
 const cache = new Map<string, PracticeAreaMenu>();
 
 export const getPracticeAreaMenu = async (rawLang?: string): Promise<PracticeAreaMenu> => {
@@ -429,15 +440,14 @@ export const getPracticeAreaMenu = async (rawLang?: string): Promise<PracticeAre
   const cached = cache.get(lang);
   if (cached) return cached;
 
-  const entries = await getCollection('practiceArea', ({ data }) => !(data as { draft?: boolean }).draft);
-  const byId = new Map(entries.map((entry) => [entry.id, entry]));
+  const byId = await getServiceEntries();
   const folder = LANG_TO_FOLDER[lang];
   const copy = COPY[lang];
 
   const resolve = (slug: string): MenuItem | undefined => {
     // Same-language only: a missing translation hides the item, it never
     // falls back to the English page.
-    const entry = folder ? byId.get(`${folder}/${slug}`) : undefined;
+    const entry = folder ? byId.get(getServiceContentId(slug, folder)) : undefined;
     if (!entry) return undefined;
     const label =
       lang === DEFAULT_LANG
@@ -465,8 +475,67 @@ export const getPracticeAreaMenu = async (rawLang?: string): Promise<PracticeAre
     lang,
     tabs,
     hubsTitle: copy.hubsTitle,
+    indexHref: withLang('/practice-area', lang),
     ctas: copy.ctas.map(({ label, path }) => ({ label, href: withLang(path, lang) })),
   };
   cache.set(lang, menu);
   return menu;
+};
+
+export interface DirectorySection {
+  hub: MenuItem;
+  groups: { title?: string; links: MenuItem[] }[];
+}
+
+const HUB_ORDER = [
+  'immigration-law',
+  'business-corporate-law',
+  'general-counsel-services',
+  'ip-law',
+  'estate-planning',
+  'real-estate',
+  'personal-injury-law',
+];
+
+/**
+ * Every service page in one language, under its hub, for /practice-area. The
+ * menu shows a selection; this list is complete, so no service page is left
+ * without a link. Immigration is split into the same groups as the menu, and
+ * services the menu leaves out go into a last group titled `otherTitle`.
+ */
+export const getPracticeAreaDirectory = async (lang: string, otherTitle: string): Promise<DirectorySection[]> => {
+  const byId = await getServiceEntries();
+  const folder = LANG_TO_FOLDER[lang];
+  const groupTitles = COPY[lang].groups;
+
+  const toItem = (slug: string): MenuItem => {
+    const title = byId.get(getServiceContentId(slug, folder))?.data.post.title ?? slug;
+    const label = getHubSlug(slug) && lang === DEFAULT_LANG ? (EN_LABELS[slug] ?? title) : title;
+    return { slug, label: getShortServiceName(label), href: getServicePath(slug, lang) };
+  };
+
+  const slugs = [...byId.keys()].filter((id) => id.startsWith(`${folder}/`)).map(getServiceSlug);
+  const menuGroups = Object.values(STRUCTURE).flatMap((tab) => tab.groups);
+  const menuOrder = menuGroups.flatMap((group) => group.slugs);
+  const rank = (slug: string) => (menuOrder.includes(slug) ? menuOrder.indexOf(slug) : menuOrder.length);
+
+  return HUB_ORDER.filter((hubSlug) => slugs.includes(hubSlug)).map((hubSlug) => {
+    const services = slugs
+      .filter((slug) => getHubSlug(slug) === hubSlug)
+      .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+
+    if (hubSlug !== 'immigration-law') {
+      return {
+        hub: toItem(hubSlug),
+        groups: [{ links: services.map(toItem) }].filter(({ links }) => links.length > 0),
+      };
+    }
+
+    const grouped = menuGroups.map(({ key, slugs: groupSlugs }) => ({
+      title: groupTitles[key],
+      links: services.filter((slug) => groupSlugs.includes(slug)).map(toItem),
+    }));
+    const other = { title: otherTitle, links: services.filter((slug) => !menuOrder.includes(slug)).map(toItem) };
+    return { hub: toItem(hubSlug), groups: [...grouped, other].filter(({ links }) => links.length > 0) };
+  });
 };

@@ -4,6 +4,7 @@ excerpt: >-
   USCIS aleyhine federal mahkemede dava açabilirsiniz, ancak yalnızca belirli sorunlarda: gecikme, hukuki hataya dayanan ret, gözaltı veya verilmeyen kayıtlar. Hâkimin yapabilecekleri.
 category: Immigration Law
 lang: tr
+translationGroup: can-you-sue-uscis-federal-court
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

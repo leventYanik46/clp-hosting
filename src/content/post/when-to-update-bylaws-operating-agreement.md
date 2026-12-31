@@ -4,6 +4,7 @@ excerpt: >-
   Bylaws and operating agreements go stale when ownership, management, or funding changes. Here are the events that should trigger a review and what to fix.
 category: Corporate & Business Law
 lang: en
+translationGroup: when-to-update-bylaws-operating-agreement
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

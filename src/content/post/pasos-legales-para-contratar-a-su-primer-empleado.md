@@ -4,6 +4,7 @@ excerpt: >-
   Contratar a su primer empleado requiere un EIN, cuentas de impuestos sobre la nómina, el Formulario I-9, el reporte de nuevas contrataciones, seguro laboral y una carta de oferta clara.
 category: General Counsel & Advisory
 lang: es
+translationGroup: hiring-first-employee-legal-steps
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

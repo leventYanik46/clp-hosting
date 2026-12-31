@@ -4,6 +4,7 @@ excerpt: >-
   Mahkeme bir yetişkine ancak güvenli kararlar artık mümkün değilse ve daha az kısıtlayıcı hiçbir çözüm işe yaramıyorsa vasi atar. Ölçüt ve alternatifler.
 category: Trusts & Estates
 lang: tr
+translationGroup: when-adult-needs-court-appointed-guardian
 service: legal-guardianship
 tags:
   - Estate Planning

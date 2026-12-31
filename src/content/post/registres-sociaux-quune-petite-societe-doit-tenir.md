@@ -4,6 +4,7 @@ excerpt: >-
   Une petite société doit conserver ses documents de constitution, ses statuts ou son accord d'exploitation, ses procès-verbaux, son registre des titres et ses déclarations.
 category: Corporate & Business Law
 lang: fr
+translationGroup: corporate-records-small-company-must-keep
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Les employeurs H-2B doivent prouver un besoin ponctuel, saisonnier, lié à un pic d'activité ou intermittent. C'est le besoin de l'employeur qui compte, non le poste, et la paie le prouve.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2b-temporary-need-types
 service: h-2b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   H-1B1 statüsü birer yıllık dönemler halinde işler. USCIS'e I-129 ile süre uzatımı yapabilir veya konsoloslukta yenileyebilirsiniz; doğru seçim seyahat planınıza ve zamanlamaya bağlıdır.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-1b1-visa-extension-renewal
 service: h-1b1-visa
 tags:
   - Immigration

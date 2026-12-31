@@ -4,6 +4,7 @@ excerpt: >-
   A apólice de título do credor protege o banco, não você. Veja o que a apólice de seguro de título do proprietário cobre, o que exclui e quando vale a pena.
 category: Real Estate
 lang: pt
+translationGroup: do-you-need-title-insurance
 service: real-estate
 tags:
   - Real Estate

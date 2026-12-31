@@ -4,6 +4,7 @@ excerpt: >-
   O EB-1 costuma estar corrente, até deixar de estar. Como os números de visto da primeira preferência são distribuídos, por que alguns países esperam e como ler as duas tabelas mensais.
 category: Business Immigration Law
 lang: pt
+translationGroup: visa-bulletin-eb-1-first-preference
 service: eb-1-green-card
 tags:
   - Immigration

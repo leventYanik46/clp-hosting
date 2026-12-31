@@ -4,6 +4,7 @@ excerpt: >-
   L'avis de disponibilité de marque transforme un rapport de recherche en jugement juridique : quelles marques comptent, quel risque chacune présente et que faire avant de déposer.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-availability-opinion-explained
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

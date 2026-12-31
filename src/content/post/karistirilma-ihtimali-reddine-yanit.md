@@ -4,6 +4,7 @@ excerpt: >-
   Section 2(d) kapsamındaki karıştırılma ihtimali reddine görüşle değil delille yanıt verilir. du Pont argümanlarından muvafakat sözleşmelerine altı yanıt yolu.
 category: Intellectual Property
 lang: tr
+translationGroup: respond-to-likelihood-of-confusion-refusal
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

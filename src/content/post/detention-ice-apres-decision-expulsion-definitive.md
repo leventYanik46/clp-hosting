@@ -4,6 +4,7 @@ excerpt: >-
   Après une mesure définitive, la détention est obligatoire pendant 90 jours et présumée raisonnable pendant six mois. Au-delà, l'arrêt Zadvydas v. Davis ouvre une voie vers la libération.
 category: Immigration Law
 lang: fr
+translationGroup: ice-detention-after-final-removal-order
 service: habeas-corpus
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Um caso de EB-3 passa pelo Departamento do Trabalho, depois pelo USCIS e, por fim, pela espera por um número de visto. Veja cada fase e o que define quanto tempo ela leva.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-3-green-card-process-steps
 service: eb-3-green-card
 tags:
   - Immigration

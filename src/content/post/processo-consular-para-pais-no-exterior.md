@@ -4,6 +4,7 @@ excerpt: >-
   Quando o genitor mora no exterior, o green card é emitido como visto de imigrante. Veja a sequência do I-130, do Centro Nacional de Vistos e da entrevista consular, em ordem.
 category: Immigration Law
 lang: pt
+translationGroup: consular-processing-for-parents-abroad
 service: green-card-for-parents
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   You have 30 days from publication in the Official Gazette to oppose a trademark application, or to buy time with an extension. Here is how the process runs.
 category: Intellectual Property
 lang: en
+translationGroup: how-to-oppose-trademark-application-ttab
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

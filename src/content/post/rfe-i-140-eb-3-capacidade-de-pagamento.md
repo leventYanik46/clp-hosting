@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos problemas no I-140 do EB-3 vem de duas demonstrações: a capacidade de pagamento do empregador e a experiência qualificada do trabalhador. Veja como cada uma falha.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-3-i-140-rfe-ability-to-pay
 service: eb-3-green-card
 tags:
   - Immigration

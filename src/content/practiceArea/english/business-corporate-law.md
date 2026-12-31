@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: Business & Corporate Law
+  title: "Business Attorneys in DC and Virginia"
   description: >-
     Our Business & Corporate Law experts guide companies through commercial
     litigation & dispute resolution, contract drafting, M&A, and business
@@ -122,7 +122,7 @@ post:
 
     <p>Well-prepared legal documents can reduce confusion later, especially when a company is growing or facing a dispute. We help clients protect the transaction, preserve relationships where possible, and make sure the legal work supports the commercial objective instead of slowing it down.</p>
 seo:
-  title: "Business & Corporate Law Services | Capitol Law Partners"
+  title: "Business Attorneys in DC and Virginia"
   description: >-
     Our Business & Corporate Law experts guide companies through commercial
     litigation & dispute resolution, contract drafting, M&A, and business

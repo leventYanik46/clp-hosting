@@ -4,6 +4,7 @@ excerpt: >-
   Bir P-1 dosyası, dilekçe sahibinin seçilmesi ve sendika görüşünün alınmasından Form I-129'a, hızlandırılmış işleme ve konsolosluk mülakatına kadar uzanır.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-1-visa-petition-process-steps
 service: p-1-visa
 tags:
   - Immigration

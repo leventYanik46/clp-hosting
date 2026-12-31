@@ -9,7 +9,7 @@ excerpt: >-
   commercial litigation attorney. It further highlights early case assessment,
   evidence preservation, and negotiation strategies that can influence business
   dispute outcomes.
-category: ⁠  ⁠Business Litigation
+category: Business Litigation
 service: commercial-litigation-dispute-resolution
 image: >-
   /images/canva-partner-lawyers-or-attorneys-discussing-a-contract-agreement.-maev6ejcubo.jpg

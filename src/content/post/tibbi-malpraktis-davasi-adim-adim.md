@@ -4,6 +4,7 @@ excerpt: >-
   Tıbbi malpraktis davası kayıt incelemesi, uzman değerlendirmesi, dava öncesi bildirim, dava açma, delil keşfi, arabuluculuk ve duruşma aşamalarından geçer.
 category: Personal Injury Law
 lang: tr
+translationGroup: medical-malpractice-case-step-by-step
 service: medical-negligence
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Estatutos e acordos operacionais ficam desatualizados quando mudam os sócios, a administração ou o financiamento. Veja os eventos que pedem revisão e o que corrigir.
 category: Corporate & Business Law
 lang: pt
+translationGroup: when-to-update-bylaws-operating-agreement
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

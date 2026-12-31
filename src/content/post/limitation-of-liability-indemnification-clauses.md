@@ -4,6 +4,7 @@ excerpt: >-
   The liability cap, the consequential damages waiver, and the indemnity decide who pays when a deal fails. How each works and which carve-outs to negotiate.
 category: Corporate & Business Law
 lang: en
+translationGroup: limitation-of-liability-indemnification-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

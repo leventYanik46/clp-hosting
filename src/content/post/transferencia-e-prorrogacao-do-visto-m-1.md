@@ -4,6 +4,7 @@ excerpt: >-
   O estudante M-1 só pode trocar de escola nos primeiros seis meses e prorrogar a estadia até três anos no total. Ambos exigem o Formulário I-539 e um I-20 endossado pelo DSO.
 category: Immigration Law
 lang: pt
+translationGroup: m-1-transfer-and-extension-rules
 service: m-1-visa
 tags:
   - Immigration

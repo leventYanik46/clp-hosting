@@ -4,6 +4,7 @@ excerpt: >-
   Dos socios con partes iguales que no se ponen de acuerdo pueden paralizar una empresa. Las salidas: cláusulas de bloqueo, compraventa entre socios, mediación y disolución judicial.
 category: Corporate & Business Law
 lang: es
+translationGroup: breaking-50-50-owner-deadlock
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

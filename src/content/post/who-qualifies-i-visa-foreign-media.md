@@ -4,6 +4,7 @@ excerpt: >-
   The I visa is for journalists and crews whose work is informational and essential to a foreign media outlet based abroad. Here is how officers apply that test.
 category: Business Immigration Law
 lang: en
+translationGroup: who-qualifies-i-visa-foreign-media
 service: i-visa
 tags:
   - Immigration

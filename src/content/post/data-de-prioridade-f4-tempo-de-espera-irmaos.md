@@ -4,6 +4,7 @@ excerpt: >-
   A F4 tem um número anual fixo de vistos, limites por país e muito mais petições do que vistos. Veja como ler o Visa Bulletin em um caso de irmão e se planejar para a espera.
 category: Immigration Law
 lang: pt
+translationGroup: f4-sibling-priority-date-wait
 service: sibling-green-card
 tags:
   - Immigration

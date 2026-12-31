@@ -4,6 +4,7 @@ excerpt: >-
   Um imóvel em outro estado significa um segundo inventário, a menos que você planeje. Veja as ferramentas, de trusts a escrituras TOD, e as regras extras para imóveis no exterior.
 category: Trusts & Estates
 lang: pt
+translationGroup: real-estate-in-multiple-states-estate-plan
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

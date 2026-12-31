@@ -4,6 +4,7 @@ excerpt: >-
   Le dossier A est le dossier principal que l'USCIS tient sur vous : demandes, décisions, notes d'entretien, déclarations sous serment et mesures. Son contenu et comment le lire.
 category: Immigration Law
 lang: fr
+translationGroup: what-is-in-your-a-file
 service: foia-requests
 tags:
   - Immigration

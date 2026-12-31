@@ -4,6 +4,7 @@ excerpt: >-
   MSA nadiren değişen hukuki koşulları içerir; her SOW ise tek bir projenin kapsamını, fiyatını ve tarihlerini belirler. Hangi bilgi nereye girer ve hangisi üstün gelir.
 category: Corporate & Business Law
 lang: tr
+translationGroup: msa-vs-statement-of-work
 service: contract-drafting-review-negotiation
 tags:
   - Business law

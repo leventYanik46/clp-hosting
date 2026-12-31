@@ -10,6 +10,7 @@ excerpt: >-
   başvurusunda gecikmeye yol açabilecek riskler hakkında da yol gösterir.
 category: Form Kılavuzu
 lang: tr
+translationGroup: what-is-form-i-485-how-to-complete-step-by-step
 service: family-based-immigration
 image: /images/ds-160-form-full-out.jpg
 imageWidth: 6000
@@ -24,8 +25,6 @@ seo:
   canonicalOverride: https://capitollawpartners.com/tr/i-485-formu-nedir-nasil-doldurulur
   title: "I-485 Formu Nedir? Nasıl Doldurulur? | Capitol Law Partners Blog"
 ---
-# Form I-485 Nedir? Nasıl Doldurulur? Adım Adım
-
 ## Form I-485 Nedir ve Kimler Doldurabilir?
 
 ### Form I-485 Nedir? 

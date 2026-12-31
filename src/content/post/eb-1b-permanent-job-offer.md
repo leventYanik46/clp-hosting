@@ -4,6 +4,7 @@ excerpt: >-
   The job offer sinks more EB-1B cases than the research record does. Which positions qualify as permanent, which do not, and how to draft the offer letter.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1b-permanent-job-offer
 service: eb-1b-green-card
 tags:
   - Immigration

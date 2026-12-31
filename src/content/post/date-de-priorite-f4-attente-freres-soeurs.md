@@ -4,6 +4,7 @@ excerpt: >-
   La catégorie F4 dispose d'un nombre annuel fixe de visas, de plafonds par pays et de bien plus de pétitions que de visas. Lire le Visa Bulletin pour un frère ou une sœur et préparer l'attente.
 category: Immigration Law
 lang: fr
+translationGroup: f4-sibling-priority-date-wait
 service: sibling-green-card
 tags:
   - Immigration

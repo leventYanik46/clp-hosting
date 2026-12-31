@@ -4,6 +4,7 @@ excerpt: >-
   La O-1A se aprueba por hasta tres años para un evento o actividad concretos y luego se prorroga año por año, sin un máximo fijo. Así corre el reloj.
 category: Business Immigration Law
 lang: es
+translationGroup: o-1a-visa-validity-extensions
 service: o-1a-visa
 tags:
   - Immigration

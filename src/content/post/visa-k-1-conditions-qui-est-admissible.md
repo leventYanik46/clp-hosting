@@ -4,6 +4,7 @@ excerpt: >-
   Les conditions du visa K-1 tiennent en quelques lignes et sont faciles à manquer : un pétitionnaire citoyen, la liberté de se marier, une rencontre en personne, l'intention de se marier et l'IMBRA.
 category: Immigration Law
 lang: fr
+translationGroup: k-1-visa-requirements-who-qualifies
 service: k-1-fiance-visa
 tags:
   - Immigration

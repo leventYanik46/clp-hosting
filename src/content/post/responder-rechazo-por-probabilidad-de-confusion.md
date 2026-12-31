@@ -4,6 +4,7 @@ excerpt: >-
   Un rechazo por probabilidad de confusión bajo la Sección 2(d) se contesta con evidencia, no con opiniones. Seis formas de responder, desde los factores du Pont hasta los acuerdos de consentimiento.
 category: Intellectual Property
 lang: es
+translationGroup: respond-to-likelihood-of-confusion-refusal
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

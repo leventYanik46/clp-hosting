@@ -4,6 +4,7 @@ excerpt: >-
   Ninguna ley limita la detención mientras el caso de deportación está pendiente, así que las cortes evalúan la detención migratoria prolongada según el debido proceso. Factores y remedio.
 category: Immigration Law
 lang: es
+translationGroup: prolonged-immigration-detention-due-process
 service: habeas-corpus
 tags:
   - Immigration

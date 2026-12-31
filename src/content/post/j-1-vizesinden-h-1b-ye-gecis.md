@@ -4,6 +4,7 @@ excerpt: >-
   ABD içinde J-1'den H-1B'ye geçiş, yalnızca 212(e) maddesi uygulanmıyorsa veya muafiyet alınmışsa ve zamanlama H-1B kotasıyla örtüşüyorsa mümkündür.
 category: Immigration Law
 lang: tr
+translationGroup: change-j-1-to-h-1b-status
 service: j-1-visa
 tags:
   - Immigration

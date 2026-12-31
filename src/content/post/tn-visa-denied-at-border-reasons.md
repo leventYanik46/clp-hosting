@@ -4,6 +4,7 @@ excerpt: >-
   Most TN refusals come from a job that does not match a listed profession, a vague employer letter, or intent concerns. Here is how to fix each one.
 category: Business Immigration Law
 lang: en
+translationGroup: tn-visa-denied-at-border-reasons
 service: tn-visa
 tags:
   - Immigration

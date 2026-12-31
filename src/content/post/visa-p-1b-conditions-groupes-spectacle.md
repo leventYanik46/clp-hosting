@@ -4,6 +4,7 @@ excerpt: >-
   Le P-1B vise les groupes, non les artistes solo : reconnaissance internationale du groupe, 75 % des membres présents depuis un an, et ce que l'USCIS vérifie d'autre.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-1b-entertainment-group-requirements
 service: p-1-visa
 tags:
   - Immigration

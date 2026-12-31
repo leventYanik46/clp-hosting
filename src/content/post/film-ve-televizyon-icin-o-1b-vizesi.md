@@ -4,6 +4,7 @@ excerpt: >-
   Film ve televizyon profesyonelleri diğer sanatçılardan daha katı bir O-1B ölçütüyle karşılaşır: olağanüstü başarı, karşılaştırılabilir kanıt yasağı ve iki danışma görüşü.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1b-film-television-standard
 service: o-1b-visa
 tags:
   - Immigration

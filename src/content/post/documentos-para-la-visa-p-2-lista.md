@@ -4,6 +4,7 @@ excerpt: >-
   El acuerdo de intercambio, la declaración del patrocinador, la prueba de habilidades comparables, los documentos sindicales y los contratos: la lista P-2 y lo que provoca una RFE.
 category: Business Immigration Law
 lang: es
+translationGroup: p-2-visa-documents-checklist
 service: p-2-visa
 tags:
   - Immigration

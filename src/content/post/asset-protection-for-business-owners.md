@@ -4,6 +4,7 @@ excerpt: >-
   Entity structure, insurance, exempt assets, and trusts each block a different kind of claim. Here is how a business owner layers them before a creditor appears.
 category: Trusts & Estates
 lang: en
+translationGroup: asset-protection-for-business-owners
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

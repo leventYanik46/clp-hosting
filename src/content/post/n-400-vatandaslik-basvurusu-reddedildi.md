@@ -4,6 +4,7 @@ excerpt: >-
   USCIS N-400 başvurunuzu reddetti. Ret kararının ne anlama geldiğini, duruşma talebi için 30 günlük süreyi ve yeniden başvurunun ne zaman daha doğru olduğunu açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: n-400-naturalization-denied-next-steps
 service: citizenship-and-naturalization
 tags:
   - Immigration

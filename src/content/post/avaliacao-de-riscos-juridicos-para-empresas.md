@@ -4,6 +4,7 @@ excerpt: >-
   A avaliação de riscos jurídicos mapeia suas obrigações, classifica as lacunas por probabilidade e custo e define as correções. Veja como o processo funciona e o que você recebe.
 category: Corporate & Business Law
 lang: pt
+translationGroup: legal-risk-assessment-for-business
 service: risk-management-and-legal-compliance
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   P-3 proves the art form is culturally unique; O-1B proves the artist has reached distinction. The right choice depends on which record you can build.
 category: Business Immigration Law
 lang: en
+translationGroup: p-3-vs-o-1b-visa-traditional-artists
 service: p-3-visa
 tags:
   - Immigration

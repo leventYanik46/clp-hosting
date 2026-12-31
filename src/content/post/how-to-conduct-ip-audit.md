@@ -4,6 +4,7 @@ excerpt: >-
   An IP audit lists what your company owns, confirms who actually holds title, and flags deadlines and gaps before an investor, buyer or infringer finds them.
 category: Intellectual Property
 lang: en
+translationGroup: how-to-conduct-ip-audit
 service: ip-portfolio-management
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Ürün geri çağırma, ürünün kusurlu olduğunu kanıtlamaz; geri çağrılmamış bir ürün de kusurlu olabilir. Geri çağırmanın talebinize etkisini anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: does-product-recall-prove-defect
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

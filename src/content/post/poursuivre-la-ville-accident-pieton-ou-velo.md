@@ -4,6 +4,7 @@ excerpt: >-
   Vous pouvez poursuivre la ville pour un accident de piéton ou de vélo dû à un passage piéton, un feu ou un nid-de-poule, mais un avis préalable s'impose sous 90 jours à six mois.
 category: Personal Injury Law
 lang: fr
+translationGroup: sue-the-city-pedestrian-bike-crash
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

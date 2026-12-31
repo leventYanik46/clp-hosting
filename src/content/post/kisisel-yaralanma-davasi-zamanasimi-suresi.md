@@ -4,6 +4,7 @@ excerpt: >-
   Virginia size iki yıl, DC ve New York üç yıl tanır; ancak kamu kurumlarına ve hastanelere karşı talepler daha kısa sürelere tabidir. Pazarlığa başlamadan önce kendi sürenizi bilin.
 category: Personal Injury Law
 lang: tr
+translationGroup: injury-claim-deadlines-dc-virginia-new-york
 service: personal-injury-law
 tags:
   - Personal Injury

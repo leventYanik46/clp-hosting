@@ -4,6 +4,7 @@ excerpt: >-
   Toda reclamación por productos defectuosos se basa en uno de tres tipos de defectos de producto: diseño, fabricación o advertencia. El que alegue cambia la prueba.
 category: Personal Injury Law
 lang: es
+translationGroup: three-types-of-product-defects
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Toda ação de responsabilidade por produtos se apoia em um dos três tipos de defeito de produto: projeto, fabricação ou advertência. A escolha muda as provas de que você precisa.
 category: Personal Injury Law
 lang: pt
+translationGroup: three-types-of-product-defects
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

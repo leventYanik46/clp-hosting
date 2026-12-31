@@ -4,6 +4,7 @@ excerpt: >-
   The EB-5 asks for a set capital investment, ten full-time jobs for U.S. workers, and money you can trace to a lawful source. Here is each element.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-5-green-card-requirements
 service: eb-5-green-card
 tags:
   - Immigration

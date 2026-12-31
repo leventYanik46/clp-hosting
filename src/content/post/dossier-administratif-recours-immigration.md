@@ -4,6 +4,7 @@ excerpt: >-
   Les juges fédéraux contrôlent les refus en immigration sur le seul dossier administratif. Pas de nouvelles lettres, pas de nouveaux experts. Le dossier constitué avant le refus fait l'affaire.
 category: Immigration Law
 lang: fr
+translationGroup: administrative-record-immigration-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

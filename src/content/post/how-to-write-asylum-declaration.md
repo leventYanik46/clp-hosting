@@ -4,6 +4,7 @@ excerpt: >-
   An asylum declaration sets the record your interview is measured against. How to structure it, how much detail to include, and how to corroborate it.
 category: Immigration Law
 lang: en
+translationGroup: how-to-write-asylum-declaration
 service: affirmative-asylum-applications
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Oui, mais le H-1B1 exige une intention de départ : la green card doit donc être planifiée autour des renouvellements et des voyages. Voici les voies possibles et le bon calendrier.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-1b1-to-green-card-path
 service: h-1b1-visa
 tags:
   - Immigration

@@ -1,0 +1,75 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import { getPracticeAreaDirectory, getPracticeAreaMenu } from '~/data/practiceAreaMenu';
+import { PRACTICE_AREA_INDEX } from '~/data/practiceAreaIndex';
+import { DEFAULT_SEO_LANG } from '~/data/seo';
+import { supportedLang } from '~/utils/lib/languageParser';
+
+// Lists every service page in the visitor's language, so none is left without a link.
+export function getStaticPaths() {
+  return supportedLang.map((lang) => ({ params: { lang: lang || undefined } }));
+}
+
+const lang = Astro.params.lang ?? DEFAULT_SEO_LANG;
+const copy = PRACTICE_AREA_INDEX[lang];
+const sections = await getPracticeAreaDirectory(lang, copy.otherVisas);
+const { ctas } = await getPracticeAreaMenu(lang);
+
+const metadata = { title: copy.metaTitle, description: copy.metaDescription };
+---
+
+<Layout metadata={metadata} seo={metadata} breadcrumb={{ title: copy.heading }}>
+  <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-12 md:pt-20 pb-10 text-center">
+    {/* The side padding on phones keeps the heading clear of the floating WhatsApp button. */}
+    <h1 class="px-12 md:px-0 mb-4 text-4xl md:text-6xl font-bold font-heading leading-tighter tracking-tighter">
+      {copy.heading}
+    </h1>
+    <p class="mx-auto max-w-3xl text-xl text-muted">{copy.intro}</p>
+  </div>
+
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 pb-16 space-y-8">
+    {
+      sections.map(({ hub, groups }) => (
+        <section
+          class="rounded-lg border border-gray-200 bg-white p-6 sm:p-8 shadow-sm"
+          aria-labelledby={`area-${hub.slug}`}
+        >
+          <h2
+            id={`area-${hub.slug}`}
+            class="text-2xl md:text-3xl font-bold font-heading leading-tighter tracking-tighter"
+          >
+            <a class="hover:text-link hover:underline" href={hub.href}>
+              {hub.label}
+            </a>
+          </h2>
+          <p class="mt-2 text-muted">{copy.summaries[hub.slug]}</p>
+
+          {groups.map(({ title, links }) => (
+            <div class="mt-6">
+              {title && <h3 class="text-sm font-semibold uppercase tracking-wider text-gray-500 mb-2">{title}</h3>}
+              <ul class="grid gap-x-8 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+                {links.map((link) => (
+                  <li>
+                    <a class="block py-1.5 leading-snug text-gray-800 hover:text-link hover:underline" href={link.href}>
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>
+      ))
+    }
+
+    <div class="flex flex-col sm:flex-row sm:justify-center gap-4 pt-4">
+      {
+        ctas.map((cta, index) => (
+          <a href={cta.href} class={index === 0 ? 'btn-primary' : 'btn-secondary'}>
+            {cta.label}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</Layout>

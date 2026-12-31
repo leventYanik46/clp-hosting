@@ -4,6 +4,7 @@ excerpt: >-
   Sorumluluk üst sınırı, netice zararı feragati ve tazminat maddesi, anlaşma başarısız olduğunda kimin ödeyeceğini belirler. İşleyişleri ve müzakere edilecek istisnalar.
 category: Corporate & Business Law
 lang: tr
+translationGroup: limitation-of-liability-indemnification-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Un poder notarial lo firma una persona con capacidad; una tutela la impone un tribunal. Qué cubre cada uno, cuánto cuesta y qué pasa cuando existen ambos.
 category: Trusts & Estates
 lang: es
+translationGroup: guardianship-vs-power-of-attorney
 service: legal-guardianship
 tags:
   - Estate Planning

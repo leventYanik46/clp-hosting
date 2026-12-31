@@ -4,6 +4,7 @@ excerpt: >-
   Un retiro del mercado no prueba que el producto fuera defectuoso, y un producto sin retiro puede serlo. Cómo el retiro ayuda, perjudica e influye en su caso.
 category: Personal Injury Law
 lang: es
+translationGroup: does-product-recall-prove-defect
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

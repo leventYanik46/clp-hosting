@@ -4,6 +4,7 @@ excerpt: >-
   Si l'USCIS, l'ICE, le CBP ou l'EOIR dépasse le délai légal pour votre demande de documents, vous pouvez saisir un tribunal fédéral. Ce que permet une action FOIA et ce qu'elle coûte.
 category: Immigration Law
 lang: fr
+translationGroup: foia-lawsuit-immigration-records
 service: foia-requests
 tags:
   - Immigration

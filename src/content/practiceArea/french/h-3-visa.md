@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Visa H-3 aux Etats-Unis"
+  title: "Visa H-3 aux États-Unis"
   description: "Visas de stagiaire pour formations pratiques indisponibles dans le pays d’origine."
 hero:
   tagline: "Contactez-nous"
@@ -37,7 +37,7 @@ seo:
       - /fr/visa-h-3-formation-indisponible-pays-origine
       - /fr/visa-h-3-education-specialisee
       - /fr/visa-h-3-ou-j-1-trainee
-  title: "Avocat visa H-3 aux Etats-Unis"
+  title: "Avocat visa H-3 aux États-Unis"
   description: "Visas de stagiaire pour formations pratiques indisponibles dans le pays d’origine."
   schema:
     mode: "merge"

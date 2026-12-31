@@ -4,6 +4,7 @@ excerpt: >-
   M-1 öğrencileri program süresince çalışamaz. Pratik eğitim yalnızca program bittikten sonra, her dört aylık eğitim için bir ay olmak üzere toplam en fazla altı ay mümkündür.
 category: Immigration Law
 lang: tr
+translationGroup: m-1-visa-practical-training-rules
 service: m-1-visa
 tags:
   - Immigration

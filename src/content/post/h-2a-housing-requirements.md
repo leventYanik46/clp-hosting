@@ -4,6 +4,7 @@ excerpt: >-
   H-2A employers must give free, inspected housing to workers who cannot return home each day. Here is which standards apply and what delays certification.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2a-housing-requirements
 service: h-2a-visa
 tags:
   - Immigration

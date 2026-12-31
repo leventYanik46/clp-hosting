@@ -4,6 +4,7 @@ excerpt: >-
   T status protects survivors of sex and labor trafficking who are in the U.S. because of it. The four requirements, the trauma exception and how Form I-914 works.
 category: Immigration Law
 lang: en
+translationGroup: t-visa-application-trafficking-survivors
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

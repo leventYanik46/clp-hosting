@@ -4,6 +4,7 @@ excerpt: >-
   Un inmueble en otro estado implica un segundo proceso testamentario si no lo planifica. Vea las herramientas, del fideicomiso a la escritura TOD, y las reglas adicionales en el extranjero.
 category: Trusts & Estates
 lang: es
+translationGroup: real-estate-in-multiple-states-estate-plan
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

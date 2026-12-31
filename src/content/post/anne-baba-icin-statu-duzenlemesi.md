@@ -4,6 +4,7 @@ excerpt: >-
   Yasal yollarla giriş yapmış bir ebeveyn, ülkeden ayrılmadan green card alabilir. Kimlerin yararlanabileceği, giriş niyeti sorusu, başvuru paketi ve sonrası.
 category: Immigration Law
 lang: tr
+translationGroup: adjustment-of-status-for-parents
 service: green-card-for-parents
 tags:
   - Immigration

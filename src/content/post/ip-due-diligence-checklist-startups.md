@@ -4,6 +4,7 @@ excerpt: >-
   Before a financing or acquisition closes, counsel will test your chain of title, registrations, licenses, and open-source use. Here is the list, in order.
 category: Intellectual Property
 lang: en
+translationGroup: ip-due-diligence-checklist-startups
 service: ip-law
 tags:
   - Intellectual Property

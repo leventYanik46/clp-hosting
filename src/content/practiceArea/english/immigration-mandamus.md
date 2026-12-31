@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Immigration Mandamus Lawyer | Writ of Mandamus for USCIS Delays"
+  title: "Immigration Mandamus Lawyer | Writ of Mandamus Against USCIS"
   description: >-
     Writ of mandamus lawyers who sue USCIS and the State Department over
     delayed green card, visa, asylum and citizenship cases. Offices in DC, VA
@@ -133,7 +133,7 @@ faq:
       across the United States and abroad. Consultations are available by phone
       and video.
 seo:
-  title: "Immigration Mandamus Lawyer | Writ of Mandamus for USCIS Delays"
+  title: "Immigration Mandamus Lawyer | Writ of Mandamus Against USCIS"
   description: >-
     Writ of mandamus lawyers who sue USCIS and the State Department over
     delayed green card, visa, asylum and citizenship cases. Offices in DC, VA

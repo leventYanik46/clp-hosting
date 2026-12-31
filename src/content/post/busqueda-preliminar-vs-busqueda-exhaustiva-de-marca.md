@@ -4,6 +4,7 @@ excerpt: >-
   La búsqueda preliminar detecta conflictos evidentes en la USPTO. La búsqueda exhaustiva de marca llega a fuentes estatales, de derecho consuetudinario y web. Cuándo conviene cada una.
 category: Intellectual Property
 lang: es
+translationGroup: knockout-search-vs-comprehensive-trademark-search
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   El estatus H-1B1 dura un año a la vez. Puede extenderlo con un I-129 ante USCIS o renovarlo en un consulado, y la elección correcta depende de sus viajes y sus plazos.
 category: Business Immigration Law
 lang: es
+translationGroup: h-1b1-visa-extension-renewal
 service: h-1b1-visa
 tags:
   - Immigration

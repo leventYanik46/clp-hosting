@@ -4,6 +4,7 @@ excerpt: >-
   Várias apólices podem pagar a lesão de um pedestre ou ciclista: o seguro de responsabilidade civil do motorista, o seu próprio seguro de automóvel, o no-fault em New York e o plano de saúde.
 category: Personal Injury Law
 lang: pt
+translationGroup: which-insurance-pays-pedestrian-cyclist-injury
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

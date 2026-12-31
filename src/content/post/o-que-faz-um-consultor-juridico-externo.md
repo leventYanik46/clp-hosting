@@ -4,6 +4,7 @@ excerpt: >-
   O consultor jurídico externo revisa contratos, responde a dúvidas trabalhistas e de compliance, mantém os registros societários em dia e detecta problemas cedo.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: what-outside-general-counsel-does
 service: general-counsel-services
 tags:
   - Business law

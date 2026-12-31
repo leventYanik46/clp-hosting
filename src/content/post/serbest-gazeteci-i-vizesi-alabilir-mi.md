@@ -4,6 +4,7 @@ excerpt: >-
   Serbest gazeteciler I vizesi alabilir, ancak yalnızca yabancı bir medya kuruluşuyla yapılmış bir sözleşme ve bir basın kartıyla. İçerik üreticileri ise genellikle alamaz.
 category: Business Immigration Law
 lang: tr
+translationGroup: freelance-journalist-i-visa
 service: i-visa
 tags:
   - Immigration

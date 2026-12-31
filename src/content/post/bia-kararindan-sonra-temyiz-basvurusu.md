@@ -4,6 +4,7 @@ excerpt: >-
   BIA aleyhinize karar verdikten sonra istinaf mahkemesine temyiz başvurusu son adımdır ve tek başına sınır dışı etmeyi durdurmaz. Sürecin nasıl işlediğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: petition-for-review-after-bia-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

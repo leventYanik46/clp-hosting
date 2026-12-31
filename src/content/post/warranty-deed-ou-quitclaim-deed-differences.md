@@ -4,6 +4,7 @@ excerpt: >-
   Un warranty deed garantit le titre ; un quitclaim deed transfère ce que détient le cédant, sans aucune promesse. Voici comment savoir quel acte votre opération exige.
 category: Real Estate
 lang: fr
+translationGroup: warranty-deed-vs-quitclaim-deed
 service: real-estate
 tags:
   - Real Estate

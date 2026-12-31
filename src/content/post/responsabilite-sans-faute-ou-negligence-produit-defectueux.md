@@ -4,6 +4,7 @@ excerpt: >-
   La responsabilité sans faute demande si le produit était défectueux ; la négligence, si le fabricant a été imprudent. Le fondement possible dépend de l'État où vous agissez.
 category: Personal Injury Law
 lang: fr
+translationGroup: strict-liability-vs-negligence-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

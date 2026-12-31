@@ -4,6 +4,7 @@ excerpt: >-
   El proceso testamentario sigue una secuencia previsible: apertura, avisos, inventario, acreedores, impuestos y distribución. Vea cada paso y qué lo retrasa.
 category: Trusts & Estates
 lang: es
+translationGroup: how-probate-works-step-by-step
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

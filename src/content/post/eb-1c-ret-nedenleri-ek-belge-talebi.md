@@ -4,6 +4,7 @@ excerpt: >-
   EB-1C retlerinin çoğu, ABD'deki görevin gerçekten yöneticilik olup olmadığı sorusuna dayanır. Yaygın ret gerekçeleri, RFE'ye yanıt ve ret sonrası seçenekler.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1c-denial-reasons-rfe
 service: eb-1c-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   As is significa que el vendedor no arreglará nada, no que el comprador renuncie a todo reclamo. Qué hace la cláusula, qué no puede hacer y cómo negociarla.
 category: Real Estate
 lang: es
+translationGroup: as-is-clause-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

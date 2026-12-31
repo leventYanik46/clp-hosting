@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Sena Şahin
+  title: "Sena Şahin | Capitol Law Partners"
   description: >-
     Sena Şahin’in medeni davalar, kurumsal danışmanlık ve veri gizliliği
-    konularında iki dilli ve sonuç odaklı hukuki desteğiyle müvekkillerine nasıl
-    yardımcı olduğunu keşfedin.
+    konularında iki dilli hukuki desteğiyle müvekkillerine nasıl yardımcı
+    olduğunu keşfedin.
 profile:
   id: about
   columns: 2
@@ -135,8 +135,8 @@ seo:
   title: "Sena Şahin | Capitol Law Partners"
   description: >-
     Sena Şahin’in medeni davalar, kurumsal danışmanlık ve veri gizliliği
-    konularında iki dilli ve sonuç odaklı hukuki desteğiyle müvekkillerine nasıl
-    yardımcı olduğunu keşfedin.
+    konularında iki dilli hukuki desteğiyle müvekkillerine nasıl yardımcı
+    olduğunu keşfedin.
   schema:
     mode: merge
     includeBreadcrumbs: true

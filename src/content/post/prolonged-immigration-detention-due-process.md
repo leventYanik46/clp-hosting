@@ -4,6 +4,7 @@ excerpt: >-
   No statute caps detention while a removal case is pending, so courts test prolonged immigration detention under due process. Learn the factors and the remedy.
 category: Immigration Law
 lang: en
+translationGroup: prolonged-immigration-detention-due-process
 service: habeas-corpus
 tags:
   - Immigration

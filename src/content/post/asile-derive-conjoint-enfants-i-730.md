@@ -4,6 +4,7 @@ excerpt: >-
   L'asile peut s'étendre à votre conjoint et à vos enfants non mariés de moins de 21 ans, ici ou à l'étranger. Qui est ayant droit, le délai de deux ans de l'I-730 et les pièges.
 category: Immigration Law
 lang: fr
+translationGroup: derivative-asylum-spouse-children-i-730
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

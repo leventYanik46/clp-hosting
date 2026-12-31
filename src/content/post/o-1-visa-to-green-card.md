@@ -4,6 +4,7 @@ excerpt: >-
   The O-1 has no cap and no fixed path to residence, but it builds the record an EB-1A or NIW needs. Here is how the transition from O-1 to green card works.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1-visa-to-green-card
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

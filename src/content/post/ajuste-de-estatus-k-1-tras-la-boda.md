@@ -4,6 +4,7 @@ excerpt: >-
   La visa K-1 termina con la boda; la green card llega con el Formulario I-485. El paquete de ajuste K-1, el trabajo y los viajes mientras está pendiente y las reglas propias de la K-1.
 category: Immigration Law
 lang: es
+translationGroup: k-1-adjustment-of-status-after-marriage
 service: k-1-fiance-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Los arrendadores piden una garantía personal a los negocios nuevos porque la LLC no tiene historial. Esto es lo que usted firma y los límites que puede negociar.
 category: Real Estate
 lang: es
+translationGroup: personal-guaranty-commercial-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

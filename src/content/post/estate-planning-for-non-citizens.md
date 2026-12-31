@@ -4,6 +4,7 @@ excerpt: >-
   Green card holders and visa holders face different estate tax rules, spousal limits, and cross-border issues. Here is what changes when you are not a citizen.
 category: Trusts & Estates
 lang: en
+translationGroup: estate-planning-for-non-citizens
 service: estate-planning
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   La elegibilidad para la H-2A depende de dos pruebas: el trabajo debe ser agrícola y la necesidad del empleador, estacional o temporal. Los empleos de todo el año no superan la segunda.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2a-visa-eligibility-farm-work
 service: h-2a-visa
 tags:
   - Immigration

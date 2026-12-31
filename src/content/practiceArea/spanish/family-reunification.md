@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de Reunificación Familiar | Traer Familiares a EE. UU."
+  title: "Abogado de Reunificación Familiar | Traer Familia a EE. UU."
   description: >-
     Abogados de reunificación familiar para proceso consular, reunión posterior
     de derivados, I-730 y parole. Oficinas en Washington DC, Virginia y Nueva York.
@@ -184,7 +184,7 @@ faq:
       fecha de prioridad debe alcanzar la tabla correspondiente para que avance
       cada etapa.
 seo:
-  title: "Abogado de Reunificación Familiar | Traer Familiares a EE. UU."
+  title: "Abogado de Reunificación Familiar | Traer Familia a EE. UU."
   description: >-
     Abogados de reunificación familiar para proceso consular, reunión posterior
     de derivados, I-730 y parole. Oficinas en Washington DC, Virginia y Nueva York.

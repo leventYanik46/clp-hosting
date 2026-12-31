@@ -4,6 +4,7 @@ excerpt: >-
   İç tüzük ve işletme sözleşmeleri; ortaklık yapısı, yönetim veya finansman değiştiğinde güncelliğini yitirir. İncelemeyi gerektiren olayları ve düzeltilmesi gerekenleri anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: when-to-update-bylaws-operating-agreement
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

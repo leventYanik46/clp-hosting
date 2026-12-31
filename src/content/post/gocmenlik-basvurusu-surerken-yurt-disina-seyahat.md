@@ -4,6 +4,7 @@ excerpt: >-
   Ülkeden ayrılmak bekleyen bir başvurunuzu terk edilmiş saydırabilir, bir başkasını ise hiç etkilemeyebilir. I-539, I-129, I-485, I-131 ve N-400 başvuruları için kuralı açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: travel-while-immigration-application-pending
 service: citizenship-status-and-travel
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Kalıcı vekaletname para ve mal varlığını, sağlık talimatı ise tıbbi kararları kapsar. Her birinin işlevini ve bu belgeler olmadığında neler olduğunu açıklıyoruz.
 category: Trusts & Estates
 lang: tr
+translationGroup: power-of-attorney-vs-health-care-directive
 service: estate-planning
 tags:
   - Estate Planning

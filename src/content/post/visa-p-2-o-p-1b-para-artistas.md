@@ -4,6 +4,7 @@ excerpt: >-
   La P-2 requiere un acuerdo de intercambio; la P-1B, reconocimiento internacional y un grupo consolidado. Así se elige la opción correcta para una gira.
 category: Business Immigration Law
 lang: es
+translationGroup: p-2-vs-p-1-visa-artists
 service: p-2-visa
 tags:
   - Immigration

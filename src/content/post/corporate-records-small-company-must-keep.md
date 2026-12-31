@@ -4,6 +4,7 @@ excerpt: >-
   Small companies must keep formation documents, bylaws or an operating agreement, minutes, an ownership ledger, and state filings. Here is the list and why.
 category: Corporate & Business Law
 lang: en
+translationGroup: corporate-records-small-company-must-keep
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

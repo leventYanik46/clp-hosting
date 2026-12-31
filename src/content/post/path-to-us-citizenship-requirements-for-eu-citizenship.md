@@ -11,6 +11,7 @@ image: /images/law.jpg
 imageWidth: 1060
 imageHeight: 1055
 publishDate: 2025-07-07T20:38:00.000Z
+translationGroup: path-to-us-citizenship-requirements-for-eu-citizenship
 metadata:
   canonical: >-
     https://capitollawpartners.com/path-to-us-citizenship-requirements-for-eu-citizenship

@@ -4,6 +4,7 @@ excerpt: >-
   El TM puede ir junto a cualquier marca que usted reclame, sin presentar nada. El símbolo ® se reserva a las marcas registradas por la USPTO, y usarlo antes de tiempo puede perjudicarlo.
 category: Intellectual Property
 lang: es
+translationGroup: tm-vs-registered-trademark-symbol
 service: trademark-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Un journaliste pigiste peut obtenir un visa I, mais seulement avec un contrat d'un média étranger et une accréditation de presse. Les créateurs de contenu, en général, ne le peuvent pas.
 category: Business Immigration Law
 lang: fr
+translationGroup: freelance-journalist-i-visa
 service: i-visa
 tags:
   - Immigration

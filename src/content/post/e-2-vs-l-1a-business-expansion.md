@@ -4,6 +4,7 @@ excerpt: >-
   Both visas can staff a new U.S. office. The E-2 turns on treaty nationality and investment; the L-1A turns on a related company abroad.
 category: Business Immigration Law
 lang: en
+translationGroup: e-2-vs-l-1a-business-expansion
 service: investor-and-treaty-visas
 tags:
   - Immigration

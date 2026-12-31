@@ -4,6 +4,7 @@ excerpt: >-
   USCIS, ICE, CBP veya EOIR kayıt talebinizde kanuni süreyi kaçırırsa federal mahkemeye gidebilirsiniz. FOIA davasının neler sağladığı ve maliyeti.
 category: Immigration Law
 lang: tr
+translationGroup: foia-lawsuit-immigration-records
 service: foia-requests
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Le bail type du bailleur favorise le bailleur. Voici les clauses qui déterminent le coût réel des locaux et votre capacité à partir, et comment les négocier.
 category: Real Estate
 lang: fr
+translationGroup: commercial-lease-terms-to-negotiate
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

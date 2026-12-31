@@ -4,6 +4,7 @@ excerpt: >-
   Residentes permanentes y titulares de visa enfrentan otras reglas fiscales, límites para el cónyuge y temas transfronterizos. Vea qué cambia si no es ciudadano.
 category: Trusts & Estates
 lang: es
+translationGroup: estate-planning-for-non-citizens
 service: estate-planning
 tags:
   - Estate Planning

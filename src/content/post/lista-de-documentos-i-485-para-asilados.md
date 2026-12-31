@@ -4,6 +4,7 @@ excerpt: >-
   Presentar el I-485 tras el asilo exige prueba de la concesión, documentos de identidad, historial de viajes, el examen médico I-693 y registros judiciales. La lista completa y los vacíos comunes.
 category: Immigration Law
 lang: es
+translationGroup: asylee-i-485-documents-checklist
 service: green-card-through-asylum
 tags:
   - Immigration

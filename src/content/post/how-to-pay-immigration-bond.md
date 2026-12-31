@@ -4,6 +4,7 @@ excerpt: >-
   Only a U.S. citizen or permanent resident can post the bond, online through CeBONDS or in person. What the obligor promises and how to get the money back.
 category: Immigration Law
 lang: en
+translationGroup: how-to-pay-immigration-bond
 service: immigration-detention-and-bond
 tags:
   - Immigration

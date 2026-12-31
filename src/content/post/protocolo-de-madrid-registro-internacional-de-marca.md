@@ -4,6 +4,7 @@ excerpt: >-
   Con el Protocolo de Madrid, una sola presentación ante la USPTO puede llegar a decenas de países, pero el resultado depende de su marca en EE. UU. durante cinco años. Estos son los pasos.
 category: Intellectual Property
 lang: es
+translationGroup: madrid-protocol-international-trademark-process
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

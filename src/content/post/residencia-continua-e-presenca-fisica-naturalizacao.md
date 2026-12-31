@@ -4,6 +4,7 @@ excerpt: >-
   Viagens podem custar anos no caminho para a cidadania. Veja como o USCIS conta a residência contínua e a presença física e quais viagens reiniciam a contagem.
 category: Immigration Law
 lang: pt
+translationGroup: continuous-residence-vs-physical-presence
 service: citizenship-status-and-travel
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-2 exige un diplôme d'études supérieures ou des capacités exceptionnelles ; l'EB-3 demande moins. C'est souvent le Visa Bulletin, et non le prestige, qui désigne la file la plus rapide.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-3-vs-eb-2-which-category
 service: eb-3-green-card
 tags:
   - Immigration

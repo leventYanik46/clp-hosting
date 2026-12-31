@@ -4,6 +4,7 @@ excerpt: >-
   L'exécuteur protège les biens, avise les créanciers, paie dettes et impôts, rend des comptes au tribunal et distribue la succession. Voici la liste complète et les risques de responsabilité.
 category: Trusts & Estates
 lang: fr
+translationGroup: executor-duties-after-death
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

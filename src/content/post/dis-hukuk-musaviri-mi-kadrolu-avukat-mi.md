@@ -4,6 +4,7 @@ excerpt: >-
   Kadrolu bir avukat her gün yanınızdadır; dış hukuk müşaviri ise tam zamanlı maaş ödemeden bir uzmanlar ekibine erişim sağlar. Nasıl seçeceğinizi anlatıyoruz.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: outside-general-counsel-vs-in-house
 service: general-counsel-services
 tags:
   - Business law

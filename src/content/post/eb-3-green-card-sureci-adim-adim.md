@@ -4,6 +4,7 @@ excerpt: >-
   Bir EB-3 dosyası önce Çalışma Bakanlığı'ndan, ardından USCIS'ten geçer ve sonra bir vize numarası beklenir. Her aşamayı ve süreyi neyin belirlediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-3-green-card-process-steps
 service: eb-3-green-card
 tags:
   - Immigration

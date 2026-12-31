@@ -4,6 +4,7 @@ excerpt: >-
   EB-5 şartlı green card'ınızdan iki yıl sonra Form I-829, yatırımın sürdürüldüğünü ve istihdamın var olduğunu kanıtlamalıdır. Bu başvurunun gerektirdiklerini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-5-removal-of-conditions-i-829
 service: eb-5-green-card
 tags:
   - Immigration

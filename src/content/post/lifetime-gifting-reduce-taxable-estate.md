@@ -4,6 +4,7 @@ excerpt: >-
   Annual exclusion gifts, direct tuition and medical payments, and larger gifts against the lifetime exemption all shrink an estate. Here is how each works, and the catch.
 category: Trusts & Estates
 lang: en
+translationGroup: lifetime-gifting-reduce-taxable-estate
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

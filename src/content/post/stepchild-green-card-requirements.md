@@ -4,6 +4,7 @@ excerpt: >-
   A stepchild qualifies for a green card only if you married the child's parent before the child turned 18. What proof USCIS wants and what a divorce changes.
 category: Immigration Law
 lang: en
+translationGroup: stepchild-green-card-requirements
 service: child-green-card
 tags:
   - Immigration

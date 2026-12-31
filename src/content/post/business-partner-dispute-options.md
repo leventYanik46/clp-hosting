@@ -4,6 +4,7 @@ excerpt: >-
   A business partner dispute usually ends in a buyout, a negotiated exit, or a court case. Your operating agreement and fiduciary duties shape which is realistic.
 category: Corporate & Business Law
 lang: en
+translationGroup: business-partner-dispute-options
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

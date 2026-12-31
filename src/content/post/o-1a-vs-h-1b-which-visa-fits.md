@@ -4,6 +4,7 @@ excerpt: >-
   The H-1B has a lottery, a degree rule and a six-year clock. The O-1A has none of those but demands proof of sustained acclaim. Here is how to choose.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1a-vs-h-1b-which-visa-fits
 service: o-1a-visa
 tags:
   - Immigration

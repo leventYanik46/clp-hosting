@@ -4,6 +4,7 @@ excerpt: >-
   Le statut H-1B1 est accordé pour un an à la fois. Vous pouvez le prolonger par un I-129 auprès de l'USCIS ou le renouveler au consulat, selon vos voyages et votre calendrier.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-1b1-visa-extension-renewal
 service: h-1b1-visa
 tags:
   - Immigration

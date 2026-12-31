@@ -4,6 +4,7 @@ excerpt: >-
   Regional center projects let indirect jobs count; a direct EB-5 gives you control but needs ten W-2 jobs. Here is how to weigh the two structures.
 category: Business Immigration Law
 lang: en
+translationGroup: regional-center-vs-direct-eb-5
 service: eb-5-green-card
 tags:
   - Immigration

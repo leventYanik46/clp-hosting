@@ -4,6 +4,7 @@ excerpt: >-
   A petição I-130 para pai ou mãe é decidida com base nos documentos. Veja as provas para a mãe, para o pai que não consta da certidão, para padrastos, madrastas e pais adotivos.
 category: Immigration Law
 lang: pt
+translationGroup: i-130-petition-for-parents-documents
 service: green-card-for-parents
 tags:
   - Immigration

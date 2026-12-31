@@ -4,6 +4,7 @@ excerpt: >-
   O jornalista freelancer pode obter o visto I, mas só com um contrato de uma organização de mídia estrangeira e uma credencial de imprensa. Criadores de conteúdo, em geral, não podem.
 category: Business Immigration Law
 lang: pt
+translationGroup: freelance-journalist-i-visa
 service: i-visa
 tags:
   - Immigration

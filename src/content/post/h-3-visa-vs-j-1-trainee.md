@@ -4,6 +4,7 @@ excerpt: >-
   H-3 uses a USCIS petition and allows two years; the J-1 trainee uses a sponsor and allows 18 months. The choice turns on control, cost, and what comes after.
 category: Business Immigration Law
 lang: en
+translationGroup: h-3-visa-vs-j-1-trainee
 service: h-3-visa
 tags:
   - Immigration

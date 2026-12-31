@@ -4,6 +4,7 @@ excerpt: >-
   Negar la fianza no es el final. Quedan cuatro vías: una apelación ante la BIA en 30 días, una nueva solicitud por hechos nuevos, un pedido de liberación a ICE y el habeas corpus federal.
 category: Immigration Law
 lang: es
+translationGroup: immigration-bond-denied-next-steps
 service: immigration-detention-and-bond
 tags:
   - Immigration

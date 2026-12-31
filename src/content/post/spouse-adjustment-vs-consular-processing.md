@@ -4,6 +4,7 @@ excerpt: >-
   Some couples can choose between a spouse adjusting in the United States and finishing at a consulate. Here is how each route runs and what decides it.
 category: Immigration Law
 lang: en
+translationGroup: spouse-adjustment-vs-consular-processing
 service: marriage-based-green-card
 tags:
   - Immigration

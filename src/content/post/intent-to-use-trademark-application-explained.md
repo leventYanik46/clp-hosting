@@ -4,6 +4,7 @@ excerpt: >-
   An intent-to-use application reserves your USPTO priority date before launch. Bona fide intent, the Notice of Allowance and the Statement of Use deadlines.
 category: Intellectual Property
 lang: en
+translationGroup: intent-to-use-trademark-application-explained
 service: trademark-and-intellectual-property-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Yes. Source code is a literary work, but the deposit rules, trade secret options, and version strategy decide how much the registration is worth. Here is how.
 category: Intellectual Property
 lang: en
+translationGroup: copyright-registration-for-software
 service: copyright-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Los empleados L-1B no pueden usar la vía EB-1C para gerentes, así que la mayoría pasa por PERM o por una exención por interés nacional. Así funciona cada vía con el reloj L-1B.
 category: Business Immigration Law
 lang: es
+translationGroup: l-1b-to-green-card-options
 service: l-1b-visa
 tags:
   - Immigration

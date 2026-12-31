@@ -4,6 +4,7 @@ excerpt: >-
   Okumak isteyen bir ziyaretçi, dersler başlamadan önce F-1 statüsüne geçmelidir. I-20, SEVIS ve I-539 adımlarını, ders yasağını ve yurt dışından ne zaman başvurulacağını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: b2-to-f1-change-of-status
 service: change-and-extension-of-status
 tags:
   - Immigration

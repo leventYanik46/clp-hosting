@@ -4,6 +4,7 @@ excerpt: >-
   Motosiklet kazası talebinde kusur; geçiş üstünlüğüne, görünürlüğe, hıza ve kask kullanımına bağlıdır ve sürücüler en baştan önyargıyla karşılaşır. İspatın nasıl işlediğini anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: motorcycle-accident-claim-fault-helmet
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

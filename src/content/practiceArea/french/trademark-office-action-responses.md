@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Avocat office action de marque | Réponses aux refus de l’USPTO"
+  title: "Avocat office action de marque | Réponses aux refus USPTO"
   description: >-
     Avocats qui répondent aux office actions, refus définitifs et recours devant
     l’USPTO. Bureaux à Washington DC, en Virginie et à New York.
@@ -186,7 +186,7 @@ faq:
       protection inscrite pendant que le caractère distinctif se construit par
       l’usage.
 seo:
-  title: "Avocat office action de marque | Réponses aux refus de l’USPTO"
+  title: "Avocat office action de marque | Réponses aux refus USPTO"
   description: >-
     Avocats qui répondent aux office actions, refus définitifs et recours devant
     l’USPTO. Bureaux à Washington DC, en Virginie et à New York.

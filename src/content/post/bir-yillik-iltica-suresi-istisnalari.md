@@ -4,6 +4,7 @@ excerpt: >-
   Bir yıllık iltica süresinin iki kanuni istisnası vardır: değişen koşullar ve olağanüstü koşullar. Her birinin neyi kapsadığı ve nasıl ispatlanacağı.
 category: Immigration Law
 lang: tr
+translationGroup: one-year-asylum-deadline-exceptions
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

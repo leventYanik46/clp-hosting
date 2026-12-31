@@ -4,6 +4,7 @@ excerpt: >-
   Un programa de cumplimiento para pequeñas empresas necesita un responsable, reglas escritas, capacitación, un canal de denuncias y seguimiento. Así se dimensiona cada pieza.
 category: Corporate & Business Law
 lang: es
+translationGroup: small-business-compliance-program-elements
 service: risk-management-and-legal-compliance
 tags:
   - Business law

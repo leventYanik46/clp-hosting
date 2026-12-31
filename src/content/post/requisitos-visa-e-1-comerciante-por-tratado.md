@@ -4,6 +4,7 @@ excerpt: >-
   La visa E-1 no exige inversión. Exige un comercio sustancial, que ya esté en marcha y que se realice principalmente entre EE. UU. y su país del tratado.
 category: Business Immigration Law
 lang: es
+translationGroup: e-1-treaty-trader-visa-requirements
 service: e-1-visa
 tags:
   - Immigration

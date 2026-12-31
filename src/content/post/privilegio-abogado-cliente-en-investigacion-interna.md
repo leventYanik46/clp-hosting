@@ -4,6 +4,7 @@ excerpt: >-
   El privilegio puede proteger una investigación interna o una auditoría de cumplimiento, pero solo si la dirige un abogado para dar asesoría legal y la empresa resguarda los resultados.
 category: Corporate & Business Law
 lang: es
+translationGroup: internal-investigation-attorney-client-privilege
 service: risk-management-and-legal-compliance
 tags:
   - Business law

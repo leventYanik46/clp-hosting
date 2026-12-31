@@ -4,6 +4,7 @@ excerpt: >-
   İltica, ABD'de veya yurt dışında bulunan eşinizi ve 21 yaşından küçük bekar çocuklarınızı kapsayabilir. Kimlerin türev lehtar sayıldığı, iki yıllık I-730 süresi ve tuzaklar.
 category: Immigration Law
 lang: tr
+translationGroup: derivative-asylum-spouse-children-i-730
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

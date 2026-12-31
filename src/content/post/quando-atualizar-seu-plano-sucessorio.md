@@ -4,6 +4,7 @@ excerpt: >-
   Um plano sucessório envelhece em silêncio. Estes eventos de vida e mudanças no patrimônio e na lei indicam que seu testamento, trust e beneficiários precisam de revisão.
 category: Trusts & Estates
 lang: pt
+translationGroup: when-to-update-your-estate-plan
 service: estate-planning
 tags:
   - Estate Planning

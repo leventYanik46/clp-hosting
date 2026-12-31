@@ -4,6 +4,7 @@ excerpt: >-
   Travel can cost you years on the road to citizenship. Here is how USCIS counts continuous residence and physical presence, and which trips reset the clock.
 category: Immigration Law
 lang: en
+translationGroup: continuous-residence-vs-physical-presence
 service: citizenship-status-and-travel
 tags:
   - Immigration

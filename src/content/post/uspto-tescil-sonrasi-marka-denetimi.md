@@ -4,6 +4,7 @@ excerpt: >-
   USPTO tescil sonrası denetimi, Section 8 beyanınızdaki ek mallar için kullanım kanıtı ister. Cevap vermezseniz tescilin tamamı iptal edilir.
 category: Intellectual Property
 lang: tr
+translationGroup: uspto-post-registration-audit-response
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

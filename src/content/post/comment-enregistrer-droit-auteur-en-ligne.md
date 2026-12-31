@@ -4,6 +4,7 @@ excerpt: >-
   Le système eCO du Copyright Office demande un formulaire, une copie de dépôt et une taxe. Voici chaque étape, les choix qui comptent et ce qui fixe la date d'effet.
 category: Intellectual Property
 lang: fr
+translationGroup: how-to-register-a-copyright-online
 service: copyright-registration
 tags:
   - Intellectual Property

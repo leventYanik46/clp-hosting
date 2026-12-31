@@ -4,6 +4,7 @@ excerpt: >-
   Most EB-1C denials come down to whether the U.S. role is truly managerial. Here are the common grounds, how to answer an RFE, and the options after a denial.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1c-denial-reasons-rfe
 service: eb-1c-green-card
 tags:
   - Immigration

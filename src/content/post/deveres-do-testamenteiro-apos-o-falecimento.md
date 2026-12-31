@@ -4,6 +4,7 @@ excerpt: >-
   O testamenteiro protege os bens, avisa os credores, paga dívidas e impostos, presta contas ao tribunal e faz a partilha. Veja a lista completa e onde se esconde a responsabilidade.
 category: Trusts & Estates
 lang: pt
+translationGroup: executor-duties-after-death
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

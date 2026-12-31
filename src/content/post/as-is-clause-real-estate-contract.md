@@ -4,6 +4,7 @@ excerpt: >-
   As-is means the seller will not fix anything, not that the buyer gives up every claim. Here is what the clause does, what it cannot do, and how to negotiate it.
 category: Real Estate
 lang: en
+translationGroup: as-is-clause-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

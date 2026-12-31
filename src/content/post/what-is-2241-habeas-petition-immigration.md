@@ -4,6 +4,7 @@ excerpt: >-
   A petition under 28 U.S.C. 2241 asks a federal judge whether ICE is lawfully holding you. What it can order, where it is filed and how it differs from bond.
 category: Immigration Law
 lang: en
+translationGroup: what-is-2241-habeas-petition-immigration
 service: habeas-corpus
 tags:
   - Immigration

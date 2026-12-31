@@ -4,6 +4,7 @@ excerpt: >-
   Antes de captar investimento, organize a cap table, as cessões de PI, os registros societários e as regras de valores mobiliários. O investidor vai checar cada item na due diligence.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: legal-prep-before-raising-capital
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

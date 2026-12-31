@@ -4,6 +4,7 @@ excerpt: >-
   An APA lawsuit asks a federal judge to vacate a USCIS denial that misreads the law or ignores the record. The court reviews the file USCIS had, nothing new.
 category: Immigration Law
 lang: en
+translationGroup: apa-lawsuit-uscis-denial
 service: immigration-litigation
 tags:
   - Immigration

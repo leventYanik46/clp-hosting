@@ -4,6 +4,7 @@ excerpt: >-
   A INA 236(c) obriga o ICE a manter certas pessoas detidas sem fiança durante todo o processo de remoção. Quais condenações a acionam e as duas formas de contestá-la.
 category: Immigration Law
 lang: pt
+translationGroup: mandatory-detention-ina-236c
 service: immigration-detention-and-bond
 tags:
   - Immigration

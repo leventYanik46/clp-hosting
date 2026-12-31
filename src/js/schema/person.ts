@@ -4,7 +4,6 @@ export interface PersonSchemaInput {
   url: string;
   image?: string;
   jobTitle?: string;
-  inLanguage?: string;
   givenName?: string;
   familyName?: string;
   honorificPrefix?: string;
@@ -39,7 +38,6 @@ export const getPersonSchema = ({
   url,
   image,
   jobTitle,
-  inLanguage,
   givenName,
   familyName,
   honorificPrefix,
@@ -109,7 +107,6 @@ export const getPersonSchema = ({
     ...(description ? { description } : {}),
     ...(normalizedImage ? { image: normalizedImage } : {}),
     ...(jobTitle ? { jobTitle } : {}),
-    ...(inLanguage ? { inLanguage } : {}),
     ...(givenName ? { givenName } : {}),
     ...(familyName ? { familyName } : {}),
     ...(honorificPrefix ? { honorificPrefix } : {}),

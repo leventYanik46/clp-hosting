@@ -1,8 +1,9 @@
 ---
 title: Green Card - Vize Başvurum Reddedildi Ne Yapmalıyım?
-excerpt: ' ABD vizesinin reddedilmesi, göçmenlik yolculuğunuzun sonu anlamına gelmez. Başvurunuz reddedildikten sonra atmanız gereken adımları, ret gerekçesini nasıl analiz edeceğinizi, hangi belgeleri güçlendirmeniz gerektiğini ve Washington, D.C. ile Chicago''daki Capitol Law Partners avukatlarının yeniden başvuru veya itiraz sürecinde size nasıl rehberlik edebileceğini öğrenin.'
+excerpt: ' ABD vizesinin reddedilmesi, göçmenlik yolculuğunuzun sonu anlamına gelmez. Başvurunuz reddedildikten sonra atmanız gereken adımları, ret gerekçesini nasıl analiz edeceğinizi, hangi belgeleri güçlendirmeniz gerektiğini ve Washington, D.C. ile New York''taki Capitol Law Partners avukatlarının yeniden başvuru veya itiraz sürecinde size nasıl rehberlik edebileceğini öğrenin.'
 category: ABD Vize Reddi, Reddetme ve İade
 lang: tr
+translationGroup: my-visa-application-was-denied-what-should-i-do
 service: immigration-law
 image: /images/pexels-steve-845246.jpg
 imageWidth: 4379
@@ -43,7 +44,7 @@ Yeniden başvuru yapmayı planlıyorsanız, önceki red nedenlerini ele aldığ�
 
 ### 4. Erken Hukuki Danışmanlık Alın 
 
-Nitelikli bir göçmenlik avukatı ile çalışmak, davanızın hukuki açıdan incelenmesini sağlar. Capitol Law Partners'ta, Washington, D.C. ve Chicago'daki avukatlarımız, müşterilerimizin karmaşık göçmenlik düzenlemelerini anlamalarına, daha güçlü başvurular hazırlamalarına ve gerektiğinde itiraz süreçlerinde onlara rehberlik etmelerine yardımcı olur. 
+Nitelikli bir göçmenlik avukatı ile çalışmak, davanızın hukuki açıdan incelenmesini sağlar. Capitol Law Partners'ta, Washington, D.C. ve New York'taki avukatlarımız, müşterilerimizin karmaşık göçmenlik düzenlemelerini anlamalarına, daha güçlü başvurular hazırlamalarına ve gerektiğinde itiraz süreçlerinde onlara rehberlik etmelerine yardımcı olur. 
 
 ### 5. Bilgi Sahibi Olun ve Sabırlı Olun 
 
@@ -53,7 +54,7 @@ Profesyonel Yardıma mı İhtiyacınız Var?
 
  Vize başvurunuz reddedildiyse, süreci tek başınıza yürütmeyin. Capitol Law Partners ekibi, davanızı değerlendirmenize ve en iyi yolu bulmanıza yardımcı olmak için burada. 
 
-📍İstanbul, Washington, D.C., Chicago ve Virginia'da ofislerimiz bulunmaktadır.  
+📍İstanbul, Washington, D.C., New York ve Virginia'da ofislerimiz bulunmaktadır.  
 
 📞 Bize ulaşın. 
 

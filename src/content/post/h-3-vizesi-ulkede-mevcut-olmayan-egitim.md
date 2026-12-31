@@ -4,6 +4,7 @@ excerpt: >-
   H-3 dilekçesinin sonucu, eğitimin yurt dışında mevcut olmadığını ve ABD dışında bir kariyeri destekleyeceğini kanıtlamaya bağlıdır. USCIS'in neleri kanıt olarak kabul ettiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-3-training-not-available-home-country
 service: h-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Hukuk müşavirliği sözleşmesi genellikle belirli kapsamdaki süregelen hukuki işler için sabit aylık ücret demektir. Fiyatlandırma, kapsam ve koşulları anlatıyoruz.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: general-counsel-retainer-how-it-works
 service: general-counsel-services
 tags:
   - Business law

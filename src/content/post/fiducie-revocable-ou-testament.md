@@ -4,6 +4,7 @@ excerpt: >-
   Le testament passe par le probate ; une fiducie du vivant alimentée l'évite. Voici comment les deux se comparent en coût, confidentialité, incapacité et contrôle, et qui a besoin d'une fiducie.
 category: Trusts & Estates
 lang: fr
+translationGroup: revocable-living-trust-vs-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Uma recusa pela seção 214(b) não é um impedimento para toda a vida, mas pedir de novo com o mesmo processo raramente funciona. Veja como diagnosticar a recusa e reconstruir o caso.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-2-visa-refused-214b-what-next
 service: e-2-visa
 tags:
   - Immigration

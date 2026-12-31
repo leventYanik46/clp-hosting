@@ -4,6 +4,7 @@ excerpt: >-
   Ortaklar arası uyuşmazlık genellikle pay satın alma, müzakereyle ayrılık ya da davayla biter. Hangisinin gerçekçi olduğunu şirket sözleşmeniz ve ortakların yükümlülükleri belirler.
 category: Corporate & Business Law
 lang: tr
+translationGroup: business-partner-dispute-options
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

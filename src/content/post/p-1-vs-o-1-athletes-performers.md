@@ -4,6 +4,7 @@ excerpt: >-
   Athletes often choose between the P-1A and the O-1A; bands choose between one P-1B and individual O-1Bs. The standard, stay and residence rules decide it.
 category: Business Immigration Law
 lang: en
+translationGroup: p-1-vs-o-1-athletes-performers
 service: p-1-visa
 tags:
   - Immigration

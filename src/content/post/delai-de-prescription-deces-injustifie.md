@@ -4,6 +4,7 @@ excerpt: >-
   La Virginie, DC et New York accordent deux ans à compter du décès pour agir pour décès injustifié, mais les règles de notification et la succession peuvent écourter ce délai.
 category: Personal Injury Law
 lang: fr
+translationGroup: wrongful-death-filing-deadline
 service: wrongful-death
 tags:
   - Personal Injury

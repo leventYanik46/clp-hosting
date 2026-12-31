@@ -4,6 +4,7 @@ excerpt: >-
   Funding, the Skills List, and medical training decide whether the J-1 two-year home residency rule applies. Here is how to check and what a waiver needs.
 category: Immigration Law
 lang: en
+translationGroup: j-1-two-year-home-residency-requirement
 service: j-1-visa
 tags:
   - Immigration

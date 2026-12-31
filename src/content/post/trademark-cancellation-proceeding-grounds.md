@@ -4,6 +4,7 @@ excerpt: >-
   A trademark cancellation proceeding can attack a registration on almost any ground in its first five years. After that, the list of grounds narrows sharply.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-cancellation-proceeding-grounds
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

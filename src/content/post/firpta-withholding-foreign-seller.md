@@ -4,6 +4,7 @@ excerpt: >-
   When a foreign person sells U.S. real estate, the buyer must withhold part of the price and send it to the IRS. Here is how FIRPTA works and how to reduce it.
 category: Real Estate
 lang: en
+translationGroup: firpta-withholding-foreign-seller
 service: real-estate
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   La indemnización, los topes de responsabilidad, los seguros, la seguridad de datos y la salida deciden quién paga si falla un proveedor. Esto debe revisar antes de firmar.
 category: Corporate & Business Law
 lang: es
+translationGroup: vendor-contract-clauses-legal-risk
 service: risk-management-and-legal-compliance
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Após uma lesão por produto defeituoso, o próprio produto é o caso. Guarde-o junto com a embalagem e o recibo, fotografe tudo e não o devolva.
 category: Personal Injury Law
 lang: pt
+translationGroup: defective-product-injury-evidence-to-keep
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

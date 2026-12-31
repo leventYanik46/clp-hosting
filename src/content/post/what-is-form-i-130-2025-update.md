@@ -121,16 +121,16 @@ The hardest part for families awaiting I-130 approvals is the wait. However, pro
 
 Follow us to stay informed about new updates and further developments.
 
-[🔗Instagram](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+[🔗Instagram](https://www.instagram.com/capitollawpartners/)
 
 More:
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+[Contact Us Now.](/contact)
 
-[](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272)
 
-[](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+Phone [+1 (202) 440-2272](tel:+12024402272)
 
-[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 *Bringing a family member to the United States? Our [family immigration attorneys](/practice-area/key-services/family-based-immigration) handle I-130 petitions, [marriage-based green cards](/practice-area/key-services/marriage-based-green-card), [green cards for parents and children](/practice-area/key-services/green-card-for-parents) and [K-1 fiancé visas](/practice-area/key-services/k-1-fiance-visa).*

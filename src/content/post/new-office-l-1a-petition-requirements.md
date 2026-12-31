@@ -4,6 +4,7 @@ excerpt: >-
   A new office L-1A lets a foreign company send an executive or manager to open its first U.S. operation. Here is what USCIS expects before and after year one.
 category: Business Immigration Law
 lang: en
+translationGroup: new-office-l-1a-petition-requirements
 service: l-1a-visa
 tags:
   - Immigration

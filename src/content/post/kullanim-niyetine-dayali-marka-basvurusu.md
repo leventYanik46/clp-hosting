@@ -4,6 +4,7 @@ excerpt: >-
   Kullanım niyetine dayalı başvuru, lansmandan önce USPTO öncelik tarihinizi ayırır. İyi niyetli kullanım niyeti, kabul bildirimi ve kullanım beyanı süreleri.
 category: Intellectual Property
 lang: tr
+translationGroup: intent-to-use-trademark-application-explained
 service: trademark-and-intellectual-property-registration
 tags:
   - Intellectual Property

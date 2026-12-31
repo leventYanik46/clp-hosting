@@ -4,6 +4,7 @@ excerpt: >-
   Pour prouver une faute médicale, il faut le dossier complet, un expert qualifié et une thèse causale qui résiste aux experts de la défense. Voici comment procéder.
 category: Personal Injury Law
 lang: fr
+translationGroup: how-to-prove-medical-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

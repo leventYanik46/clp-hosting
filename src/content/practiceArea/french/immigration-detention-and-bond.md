@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Avocat détention et caution en immigration | Arrestations ICE"
+  title: "Avocat détention et caution en immigration | Arrestation ICE"
   description: >-
     Avocats en détention et caution d'immigration : arrestations par l'ICE,
     audiences de caution et libération. Bureaux à Washington DC, en Virginie et à New York.
@@ -182,7 +182,7 @@ faq:
       sur la détention avec le dossier de fond pour que la libération et la
       protection avancent ensemble.
 seo:
-  title: "Avocat détention et caution en immigration | Arrestations ICE"
+  title: "Avocat détention et caution en immigration | Arrestation ICE"
   description: >-
     Avocats en détention et caution d'immigration : arrestations par l'ICE,
     audiences de caution et libération. Bureaux à Washington DC, en Virginie et à New York.

@@ -4,6 +4,7 @@ excerpt: >-
   Les visas F-1, J-1 et M-1 se ressemblent à la frontière mais diffèrent sur le travail, les transferts, les délais de grâce et la règle des deux ans. Comparez-les avant de vous engager.
 category: Immigration Law
 lang: fr
+translationGroup: student-visa-comparison-f1-j1-m1
 service: citizenship-status-and-travel
 tags:
   - Immigration

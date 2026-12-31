@@ -4,6 +4,7 @@ excerpt: >-
   To prove negligence you must show duty, breach, causation, and damages. Here is the evidence that carries each element and where claims usually fall apart.
 category: Personal Injury Law
 lang: en
+translationGroup: how-to-prove-negligence-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

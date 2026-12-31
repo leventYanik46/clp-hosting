@@ -4,6 +4,7 @@ excerpt: >-
   La marque mondiale n'existe pas. L'enregistrement international de marque oblige à choisir, pour chaque marché, entre un dépôt Madrid et des demandes nationales directes.
 category: Intellectual Property
 lang: fr
+translationGroup: madrid-protocol-vs-direct-national-filing
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

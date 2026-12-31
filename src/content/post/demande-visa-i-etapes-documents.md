@@ -4,6 +4,7 @@ excerpt: >-
   Le visa I ne passe par aucune pétition auprès de l'USCIS. Vous le demandez au consulat avec un DS-160, une lettre de l'employeur et vos accréditations de presse. Voici l'ordre des étapes.
 category: Business Immigration Law
 lang: fr
+translationGroup: i-visa-application-steps-documents
 service: i-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Evet, ancak H-1B1 ülkeden ayrılma niyeti gerektirdiğinden green card süreci yenilemeler ve seyahatler etrafında planlanmalıdır. Yolları ve işe yarayan zamanlamayı açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-1b1-to-green-card-path
 service: h-1b1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Kesinleşmiş karar sonrası gözaltı 90 gün boyunca zorunludur ve altı aya kadar makul kabul edilir. Bu süreden sonra Zadvydas v. Davis kararı serbest kalma yolu açar.
 category: Immigration Law
 lang: tr
+translationGroup: ice-detention-after-final-removal-order
 service: habeas-corpus
 tags:
   - Immigration

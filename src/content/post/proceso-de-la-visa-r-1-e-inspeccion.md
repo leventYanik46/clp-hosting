@@ -4,6 +4,7 @@ excerpt: >-
   Toda R-1 empieza con una petición del empleador ante USCIS, a menudo seguida de una inspección en el lugar, antes de que el trabajador pueda solicitar la visa. Esta es la secuencia.
 category: Business Immigration Law
 lang: es
+translationGroup: r-1-visa-process-i-129-site-visit
 service: r-1-visa
 tags:
   - Immigration

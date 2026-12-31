@@ -4,6 +4,7 @@ excerpt: >-
   A lender's title policy protects the bank, not you. Here is what an owner's title insurance policy covers, what it excludes, and when it is worth buying.
 category: Real Estate
 lang: en
+translationGroup: do-you-need-title-insurance
 service: real-estate
 tags:
   - Real Estate

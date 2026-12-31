@@ -4,6 +4,7 @@ excerpt: >-
   Deux associés à parts égales en désaccord peuvent paralyser une société. Clauses de blocage, mécanismes de rachat, médiation et dissolution judiciaire permettent d'en sortir.
 category: Corporate & Business Law
 lang: fr
+translationGroup: breaking-50-50-owner-deadlock
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

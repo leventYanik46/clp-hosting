@@ -4,6 +4,7 @@ excerpt: >-
   ABD'ye giren yabancı bir şirket genellikle şube ile yan şirket arasında seçim yapar, ardından eyalet seçer, vergi bildirimlerini kurar ve personeli için vizeleri planlar.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: foreign-company-us-market-entry
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

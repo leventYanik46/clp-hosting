@@ -4,6 +4,7 @@ excerpt: >-
   Bir yıldan uzun süre yurt dışında kalan green card sahibinin eve dönmek için yeni bir yola ihtiyacı vardır. SB-1 geri dönen mukim vizesinin işleyişini, şartlarını ve alternatiflerini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: sb-1-returning-resident-visa
 service: travel-and-reentry-permits
 tags:
   - Immigration

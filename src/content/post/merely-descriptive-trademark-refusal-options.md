@@ -4,6 +4,7 @@ excerpt: >-
   A merely descriptive refusal under Section 2(e)(1) has three answers: argue suggestiveness, prove acquired distinctiveness, or use the Supplemental Register.
 category: Intellectual Property
 lang: en
+translationGroup: merely-descriptive-trademark-refusal-options
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

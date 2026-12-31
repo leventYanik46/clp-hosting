@@ -4,6 +4,7 @@ excerpt: >-
   Um programa de compliance para pequenas empresas precisa de um responsável, regras escritas, treinamento, canal de denúncia e acompanhamento. Veja como dimensionar cada parte.
 category: Corporate & Business Law
 lang: pt
+translationGroup: small-business-compliance-program-elements
 service: risk-management-and-legal-compliance
 tags:
   - Business law

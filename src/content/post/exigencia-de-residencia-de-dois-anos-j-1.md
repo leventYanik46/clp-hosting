@@ -4,6 +4,7 @@ excerpt: >-
   O financiamento, a Skills List e a formação médica decidem se a exigência de residência de dois anos do J-1 se aplica. Veja como verificar e o que uma dispensa exige.
 category: Immigration Law
 lang: pt
+translationGroup: j-1-two-year-home-residency-requirement
 service: j-1-visa
 tags:
   - Immigration

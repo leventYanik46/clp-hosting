@@ -4,6 +4,7 @@ excerpt: >-
   Journalists need an I visa, not a B-1 or ESTA, for any reporting in the United States. Entertainment crews need O or P visas. Here is how to tell which applies.
 category: Business Immigration Law
 lang: en
+translationGroup: i-visa-vs-b1-vs-o1-media
 service: i-visa
 tags:
   - Immigration

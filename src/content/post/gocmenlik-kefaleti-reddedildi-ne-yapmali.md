@@ -4,6 +4,7 @@ excerpt: >-
   Kefaletin reddedilmesi son değildir. Dört yol açık kalır: 30 gün içinde BIA'ya itiraz, değişen olgulara dayalı yeni talep, ICE'tan serbest bırakma talebi ve federal habeas corpus.
 category: Immigration Law
 lang: tr
+translationGroup: immigration-bond-denied-next-steps
 service: immigration-detention-and-bond
 tags:
   - Immigration

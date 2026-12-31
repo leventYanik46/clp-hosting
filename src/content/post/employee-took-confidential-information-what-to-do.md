@@ -4,6 +4,7 @@ excerpt: >-
   The first days after a departing employee takes confidential files decide the case. Preserve the evidence, pull the agreements, and choose the remedy quickly.
 category: Intellectual Property
 lang: en
+translationGroup: employee-took-confidential-information-what-to-do
 service: trade-secret-protection
 tags:
   - Intellectual Property

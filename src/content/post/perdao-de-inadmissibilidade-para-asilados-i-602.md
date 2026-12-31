@@ -4,6 +4,7 @@ excerpt: >-
   Asilados fazem o ajuste pela INA 209: algumas causas de inadmissibilidade não se aplicam e a maioria pode ser perdoada no I-602. O que fica em cada grupo e o que o USCIS pondera.
 category: Immigration Law
 lang: pt
+translationGroup: asylee-inadmissibility-waiver-i-602
 service: green-card-through-asylum
 tags:
   - Immigration

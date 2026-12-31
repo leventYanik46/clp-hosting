@@ -4,6 +4,7 @@ excerpt: >-
   The Child Status Protection Act can keep a child under 21 on paper after a real 21st birthday. The formula differs by category, and a one-year deadline follows.
 category: Immigration Law
 lang: en
+translationGroup: cspa-age-out-calculation-explained
 service: child-green-card
 tags:
   - Immigration

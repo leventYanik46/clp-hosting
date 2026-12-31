@@ -4,6 +4,7 @@ excerpt: >-
   L'enfant non marié de moins de 21 ans d'un citoyen américain est un proche immédiat : aucune attente de visa, un I-130 par enfant et souvent un I-485 déposé le même jour.
 category: Immigration Law
 lang: fr
+translationGroup: green-card-for-child-of-us-citizen
 service: child-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Yeniden giriş izni, ABD'de bulunurken başvurulmalı ve biyometri ayrılmadan önce tamamlanmalıdır. Form I-131 sıralamasını, iznin geçerlilik süresini ve sınırlarını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: re-entry-permit-before-long-trip
 service: travel-and-reentry-permits
 tags:
   - Immigration

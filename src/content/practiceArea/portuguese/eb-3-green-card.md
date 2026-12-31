@@ -100,7 +100,7 @@ seo:
       - /pt/processo-green-card-eb-3-passo-a-passo
       - /pt/eb-3-ou-eb-2-qual-categoria-escolher
       - /pt/rfe-i-140-eb-3-capacidade-de-pagamento
-  title: "Green Card EB-3 | Servicos Juridicos da Capitol Law Partners"
+  title: "Green Card EB-3 | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Residência permanente baseada em emprego para trabalhadores qualificados,
     profissionais e outros.

@@ -4,6 +4,7 @@ excerpt: >-
   Nenhum número fixo de meses torna injustificado um atraso do USCIS. Os tribunais ponderam seis critérios TRAC, e as provas que você leva a cada um decidem o caso.
 category: Immigration Law
 lang: pt
+translationGroup: how-courts-decide-uscis-delay-unreasonable
 service: immigration-mandamus
 tags:
   - Immigration

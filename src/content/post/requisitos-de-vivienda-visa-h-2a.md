@@ -4,6 +4,7 @@ excerpt: >-
   Los empleadores H-2A deben dar vivienda gratuita e inspeccionada a quienes no pueden volver a su hogar cada día. Estas son las normas aplicables y lo que retrasa la certificación.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2a-housing-requirements
 service: h-2a-visa
 tags:
   - Immigration

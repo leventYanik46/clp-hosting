@@ -4,6 +4,7 @@ excerpt: >-
   Un contrat de licence de marque sans véritable contrôle de qualité peut être assimilé à un abandon de la marque. Voici les clauses qui protègent le concédant comme le licencié.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-licensing-quality-control-requirements
 service: ip-portfolio-management
 tags:
   - Intellectual Property

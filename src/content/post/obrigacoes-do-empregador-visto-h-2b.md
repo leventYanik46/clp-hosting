@@ -4,6 +4,7 @@ excerpt: >-
   O empregador H-2B declara deveres de salário, horas, viagem, recrutamento e registros que valem a temporada inteira. Veja o que cada um exige e como o DOL fiscaliza.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2b-employer-obligations-workers
 service: h-2b-visa
 tags:
   - Immigration

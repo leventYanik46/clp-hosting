@@ -17,7 +17,7 @@ import GlobalSearch from '~/components/search/GlobalSearch.astro';
 
 import type { MetaData as MetaDataType, SeoData, FaqItem } from '~/types';
 import { getLangFromPathname, type HreflangAlternate } from '~/data/seo';
-import type { SeoPageType, SeoArticleData } from '~/utils/seo/resolveSeo';
+import type { SeoPageType, SeoArticleData, PageBreadcrumb } from '~/utils/seo/resolveSeo';
 
 export interface Props {
   metadata?: MetaDataType;
@@ -27,9 +27,19 @@ export interface Props {
   languageAlternates?: HreflangAlternate[];
   ogLocaleAlternates?: string[];
   faq?: FaqItem[];
+  breadcrumb?: PageBreadcrumb;
 }
 
-const { metadata = {}, seo = {}, pageType = 'webpage', article, languageAlternates, ogLocaleAlternates, faq } = Astro.props;
+const {
+  metadata = {},
+  seo = {},
+  pageType = 'webpage',
+  article,
+  languageAlternates,
+  ogLocaleAlternates,
+  faq,
+  breadcrumb,
+} = Astro.props;
 const { language, textDirection } = I18N;
 const htmlLang = getLangFromPathname(Astro.url.pathname, language as 'en' | 'tr' | 'es' | 'pt' | 'fr');
 const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
@@ -55,6 +65,7 @@ const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
       languageAlternates={languageAlternates}
       ogLocaleAlternates={ogLocaleAlternates}
       faq={faq}
+      breadcrumb={breadcrumb}
     >
       <slot name="schema" slot="schema" />
     </Seo>
@@ -63,6 +74,7 @@ const shouldLoadNetlifyIdentity = Astro.url.pathname === '/';
 
   <body class="antialiased text-default bg-page tracking-tight">
     <GoogleTagManager part="body" />
+    <MetaPixel part="body" />
     <slot />
     <GlobalSearch lang={htmlLang} />
 

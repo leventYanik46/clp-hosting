@@ -88,7 +88,7 @@ seo:
       - /pt/morte-por-negligencia-vs-acao-de-sobrevivencia
       - /pt/prazo-para-acao-por-morte-por-negligencia
       - /pt/quem-pode-processar-por-morte-por-negligencia
-  title: "Homicídio Culposo | Servicos Juridicos da Capitol Law Partners"
+  title: "Homicídio Culposo | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Representação compassiva para famílias que buscam responsabilização e
     estabilidade financeira após uma perda.

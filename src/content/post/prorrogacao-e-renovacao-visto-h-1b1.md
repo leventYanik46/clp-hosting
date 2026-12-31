@@ -4,6 +4,7 @@ excerpt: >-
   O status H-1B1 vale um ano de cada vez. Você pode prorrogá-lo por um I-129 no USCIS ou renovar o visto em um consulado, e a escolha certa depende de viagens e prazos.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-1b1-visa-extension-renewal
 service: h-1b1-visa
 tags:
   - Immigration

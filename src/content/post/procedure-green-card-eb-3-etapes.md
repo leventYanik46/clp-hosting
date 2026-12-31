@@ -4,6 +4,7 @@ excerpt: >-
   Un dossier EB-3 passe par le Département du Travail, puis par l'USCIS, puis par l'attente d'un numéro de visa. Voici chaque étape et ce qui détermine sa durée.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-3-green-card-process-steps
 service: eb-3-green-card
 tags:
   - Immigration

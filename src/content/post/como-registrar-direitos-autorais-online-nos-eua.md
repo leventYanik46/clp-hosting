@@ -4,6 +4,7 @@ excerpt: >-
   O sistema eCO do Copyright Office exige um pedido, uma cópia de depósito e uma taxa. Veja cada etapa, as escolhas que importam e o que define a data de vigência.
 category: Intellectual Property
 lang: pt
+translationGroup: how-to-register-a-copyright-online
 service: copyright-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Une réclamation après un accident de camion fait intervenir des règles fédérales de sécurité, plusieurs défendeurs et des preuves électroniques qui disparaissent en quelques mois.
 category: Personal Injury Law
 lang: fr
+translationGroup: truck-accident-claims-differences
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Le statut T protège les victimes de traite sexuelle ou d'exploitation par le travail présentes aux États-Unis de ce fait. Quatre conditions, l'exception pour traumatisme et le formulaire I-914.
 category: Immigration Law
 lang: fr
+translationGroup: t-visa-application-trafficking-survivors
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

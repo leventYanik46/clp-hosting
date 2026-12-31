@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Visa H-1B1 aux Etats-Unis"
+  title: "Visa H-1B1 aux États-Unis"
   description: "Professionnels du Chili et de Singapour visant des postes spécialisés aux États-Unis."
 hero:
   tagline: "Contactez-nous"
@@ -37,7 +37,7 @@ seo:
       - /fr/visa-h-1b1-ou-h-1b-differences
       - /fr/visa-h-1b1-prolongation-renouvellement
       - /fr/du-visa-h-1b1-a-la-green-card
-  title: "Avocat visa H-1B1 aux Etats-Unis"
+  title: "Avocat visa H-1B1 aux États-Unis"
   description: "Professionnels du Chili et de Singapour visant des postes spécialisés aux États-Unis."
   schema:
     mode: "merge"

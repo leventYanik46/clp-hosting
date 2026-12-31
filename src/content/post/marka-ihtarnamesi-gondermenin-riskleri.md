@@ -4,6 +4,7 @@ excerpt: >-
   Marka ihtarnamesi ucuzdur ve çoğu zaman işe yarar; ancak karşı tarafı menfi tespit davası açmaya ya da kendi tescilinize saldırmaya da yöneltebilir.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-cease-and-desist-letter-risks
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   An R-1 is granted for up to 30 months, extended once to a five-year total, then needs a year abroad before it can be used again. Here is how the clock runs.
 category: Business Immigration Law
 lang: en
+translationGroup: r-1-visa-maximum-stay-extensions
 service: r-1-visa
 tags:
   - Immigration

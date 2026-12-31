@@ -4,6 +4,7 @@ excerpt: >-
   Bir cease and desist ihtarnamesini göndermek ucuz, kötü göndermek pahalıdır. Haklarınızı doğrulayın, delil toplayın, tespit davası riskini tartın ve ancak ondan sonra yazın.
 category: Intellectual Property
 lang: tr
+translationGroup: when-to-send-cease-and-desist-letter
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

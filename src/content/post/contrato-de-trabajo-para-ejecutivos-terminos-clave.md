@@ -4,6 +4,7 @@ excerpt: >-
   Para un ejecutivo, el contrato importa sobre todo a la salida. Causa, buena razón, indemnización por despido, acciones y pactos restrictivos: lo que conviene resolver desde el inicio.
 category: Corporate & Business Law
 lang: es
+translationGroup: executive-employment-agreement-key-terms
 service: contract-review-and-executive-counsel
 tags:
   - Business law

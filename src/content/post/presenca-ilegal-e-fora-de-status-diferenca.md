@@ -4,6 +4,7 @@ excerpt: >-
   Estar fora de status e acumular presença ilegal são problemas diferentes, com penalidades diferentes. Saiba quando cada um começa, os impedimentos de três e dez anos e as exceções.
 category: Immigration Law
 lang: pt
+translationGroup: unlawful-presence-vs-out-of-status
 service: citizenship-status-and-travel
 tags:
   - Immigration

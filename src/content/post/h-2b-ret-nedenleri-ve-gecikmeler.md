@@ -4,6 +4,7 @@ excerpt: >-
   H-2B dosyaları DOL'da, USCIS'te veya konsoloslukta başarısız olur; genellikle geçici ihtiyaç, tutarsız tarihler, iş ilanı hataları ya da önce dolan kota nedeniyle.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2b-denial-delay-reasons
 service: h-2b-visa
 tags:
   - Immigration

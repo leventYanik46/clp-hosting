@@ -4,6 +4,7 @@ excerpt: >-
   Dans un accident de moto, la responsabilité dépend de la priorité, de la visibilité, de la vitesse et du casque, et le motard part avec un préjugé. Comment se fait la preuve.
 category: Personal Injury Law
 lang: fr
+translationGroup: motorcycle-accident-claim-fault-helmet
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

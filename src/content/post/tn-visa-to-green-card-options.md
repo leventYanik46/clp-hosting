@@ -4,6 +4,7 @@ excerpt: >-
   Yes, but the TN requires temporary intent, so timing and travel matter. Here is how TN holders move to a green card without losing status at the border.
 category: Business Immigration Law
 lang: en
+translationGroup: tn-visa-to-green-card-options
 service: tn-visa
 tags:
   - Immigration

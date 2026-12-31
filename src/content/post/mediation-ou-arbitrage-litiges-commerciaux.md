@@ -4,6 +4,7 @@ excerpt: >-
   La médiation aide les parties à trouver leur propre accord ; l'arbitrage confie la décision à un juge privé, avec peu de possibilités de recours. Voici comment choisir.
 category: Corporate & Business Law
 lang: fr
+translationGroup: mediation-vs-arbitration-business-disputes
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

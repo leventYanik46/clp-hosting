@@ -4,6 +4,7 @@ excerpt: >-
   El informe de inspección es un documento de negociación, no una lista de tareas. Cómo priorizar los hallazgos, elegir entre reparaciones o créditos y cumplir el plazo.
 category: Real Estate
 lang: es
+translationGroup: negotiating-repairs-after-home-inspection
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

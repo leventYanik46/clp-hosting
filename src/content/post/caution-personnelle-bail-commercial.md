@@ -4,6 +4,7 @@ excerpt: >-
   Les bailleurs demandent une caution personnelle aux jeunes entreprises parce que la LLC n'a aucun historique. Voici ce que vous signez et les limites que vous pouvez négocier.
 category: Real Estate
 lang: fr
+translationGroup: personal-guaranty-commercial-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

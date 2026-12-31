@@ -75,12 +75,12 @@ metadata:
   title: Contactez-nous | Capitol Law Partners
   description: >-
     Contactez nos experts en droit de l’immigration et des affaires pour des
-    conseils sur mesure. Appelez, envoyez un e-mail ou remplissez notre
-    formulaire en ligne pour une consultation personnalisée.
+    conseils sur mesure. Appelez, envoyez un e-mail ou remplissez le formulaire
+    en ligne.
 seo:
   title: Contactez-nous | Capitol Law Partners
   description: >-
     Contactez nos experts en droit de l’immigration et des affaires pour des
-    conseils sur mesure. Appelez, envoyez un e-mail ou remplissez notre
-    formulaire en ligne pour une consultation personnalisée.
+    conseils sur mesure. Appelez, envoyez un e-mail ou remplissez le formulaire
+    en ligne.
 ---

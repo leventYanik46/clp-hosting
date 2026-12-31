@@ -4,6 +4,7 @@ excerpt: >-
   Un I-140 EB-1C se apoya en cuatro pruebas: el vínculo corporativo, la actividad comercial, las funciones gerenciales en ambos lados y la capacidad de pago. Esto es lo que debe reunir.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1c-i-140-evidence-checklist
 service: eb-1c-green-card
 tags:
   - Immigration

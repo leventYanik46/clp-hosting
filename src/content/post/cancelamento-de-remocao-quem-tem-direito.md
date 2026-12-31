@@ -4,6 +4,7 @@ excerpt: >-
   O cancelamento de remoção só é concedido por um juiz de imigração a quem cumpre todos os requisitos. Veja quem tem direito e o que exige o critério de dificuldade.
 category: Immigration Law
 lang: pt
+translationGroup: who-qualifies-cancellation-of-removal
 service: removal-defense
 tags:
   - Immigration

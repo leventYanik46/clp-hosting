@@ -70,13 +70,13 @@ features:
 metadata:
   title: Office Locations | Capitol Law Partners
   description: >-
-    Find our immigration, business, and trademark law offices near you. View
-    office addresses, hours, and directions to schedule an in-person
-    consultation.
+    Visit our immigration, business and trademark law offices in Washington, DC,
+    Northern Virginia, New York and Istanbul. See addresses, maps and phone
+    numbers.
 seo:
   title: Office Locations | Capitol Law Partners
   description: >-
-    Find our immigration, business, and trademark law offices near you. View
-    office addresses, hours, and directions to schedule an in-person
-    consultation.
+    Visit our immigration, business and trademark law offices in Washington, DC,
+    Northern Virginia, New York and Istanbul. See addresses, maps and phone
+    numbers.
 ---

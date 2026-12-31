@@ -4,6 +4,7 @@ excerpt: >-
   Before you raise capital, clean up the cap table, IP assignments, corporate records, and securities compliance. Investors will check each one in diligence.
 category: General Counsel & Advisory
 lang: en
+translationGroup: legal-prep-before-raising-capital
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   The asylum interview is non-adversarial but decisive. What the officer asks, who may attend, the interpreter rule, what to bring, and how credibility is judged.
 category: Immigration Law
 lang: en
+translationGroup: asylum-interview-what-to-expect
 service: affirmative-asylum-applications
 tags:
   - Immigration

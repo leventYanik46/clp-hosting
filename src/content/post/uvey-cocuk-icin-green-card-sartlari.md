@@ -4,6 +4,7 @@ excerpt: >-
   Üvey çocuk, ancak çocuğun ebeveyniyle çocuk 18 yaşına girmeden önce evlendiyseniz green card'a hak kazanır. USCIS hangi delilleri ister ve boşanma neyi değiştirir?
 category: Immigration Law
 lang: tr
+translationGroup: stepchild-green-card-requirements
 service: child-green-card
 tags:
   - Immigration

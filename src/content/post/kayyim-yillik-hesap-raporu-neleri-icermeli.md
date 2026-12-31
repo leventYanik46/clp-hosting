@@ -4,6 +4,7 @@ excerpt: >-
   Kayyımın yıllık hesap raporu, envanterden başlayarak giren ve çıkan her doları belgeleriyle göstermelidir. Raporun içeriği ve onu kimin incelediği.
 category: Trusts & Estates
 lang: tr
+translationGroup: conservator-annual-accounting-requirements
 service: conservatorship
 tags:
   - Estate Planning

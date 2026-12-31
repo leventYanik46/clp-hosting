@@ -4,6 +4,7 @@ excerpt: >-
   A K-1 admission lasts 90 days and cannot be extended. Here is what a late wedding, a broken engagement or an overstay means for status and the green card.
 category: Immigration Law
 lang: en
+translationGroup: k-1-visa-90-day-marriage-deadline
 service: k-1-fiance-visa
 tags:
   - Immigration

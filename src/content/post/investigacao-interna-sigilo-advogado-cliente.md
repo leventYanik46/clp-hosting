@@ -4,6 +4,7 @@ excerpt: >-
   O sigilo pode proteger uma investigação interna ou uma auditoria de compliance, mas só se o advogado a dirigir para fins de aconselhamento jurídico e a empresa resguardar os resultados.
 category: Corporate & Business Law
 lang: pt
+translationGroup: internal-investigation-attorney-client-privilege
 service: risk-management-and-legal-compliance
 tags:
   - Business law

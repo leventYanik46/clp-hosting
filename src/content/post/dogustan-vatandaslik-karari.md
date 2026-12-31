@@ -4,6 +4,7 @@ excerpt: >-
   Yüksek Mahkeme, ABD'de doğan bebeklerin 14. Anayasa Değişikliği uyarınca doğuştan vatandaşlık kazanmaya devam ettiğini teyit etti.
 category: Immigration Law
 lang: tr
+translationGroup: birthright-citizenship-ruling-explained
 service: citizenship-and-naturalization
 tags:
   - Immigration

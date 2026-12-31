@@ -4,6 +4,7 @@ excerpt: >-
   Un brevet offre vingt ans d'exclusivité en échange de la divulgation. Un secret des affaires peut durer toujours mais tombe face à l'ingénierie inverse. Voici comment choisir.
 category: Intellectual Property
 lang: fr
+translationGroup: trade-secret-vs-patent-protection
 service: trade-secret-protection
 tags:
   - Intellectual Property

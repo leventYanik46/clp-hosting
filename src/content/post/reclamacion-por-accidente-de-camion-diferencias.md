@@ -4,6 +4,7 @@ excerpt: >-
   Una reclamación por accidente de camión implica normas federales de seguridad, varios demandados y pruebas electrónicas que desaparecen en meses. Vea qué cambia y por qué.
 category: Personal Injury Law
 lang: es
+translationGroup: truck-accident-claims-differences
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

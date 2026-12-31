@@ -4,6 +4,7 @@ excerpt: >-
   From the complaint through injunction motions, discovery, expert reports, and trial, an IP infringement lawsuit follows a predictable path. Here is each stage.
 category: Intellectual Property
 lang: en
+translationGroup: ip-infringement-lawsuit-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Une plainte UDRP peut obtenir sans procès le transfert d'un nom de domaine qui copie votre marque, si vous prouvez la mauvaise foi et l'absence d'intérêt légitime adverse.
 category: Intellectual Property
 lang: fr
+translationGroup: udrp-complaint-domain-name-trademark
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

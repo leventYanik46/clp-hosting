@@ -4,6 +4,7 @@ excerpt: >-
   Beş yıllık kesintisiz kullanımdan sonra Section 15 beyanı, tescilinizi geçerliliğin ve sahipliğin kesin delili haline getirir. Sağlamadığı korumaları da bilmeniz gerekir.
 category: Intellectual Property
 lang: tr
+translationGroup: section-15-incontestability-benefits
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

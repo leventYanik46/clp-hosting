@@ -4,6 +4,7 @@ excerpt: >-
   Pour l'asile, l'ajustement relève de l'INA 209 : certains motifs d'inadmissibilité ne s'appliquent pas, la plupart se lèvent par l'I-602. Répartition et critères de l'USCIS.
 category: Immigration Law
 lang: fr
+translationGroup: asylee-inadmissibility-waiver-i-602
 service: green-card-through-asylum
 tags:
   - Immigration

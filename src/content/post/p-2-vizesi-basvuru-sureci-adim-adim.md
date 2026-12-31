@@ -4,6 +4,7 @@ excerpt: >-
   Sendika danışma görüşünden konsolosluk mülakatına kadar, P-2 dilekçesindeki adımların sırası ve gecikmelerin genellikle nereden kaynaklandığı.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-2-visa-petition-process-steps
 service: p-2-visa
 tags:
   - Immigration

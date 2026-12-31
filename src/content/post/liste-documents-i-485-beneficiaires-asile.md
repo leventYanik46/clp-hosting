@@ -4,6 +4,7 @@ excerpt: >-
   L'I-485 après l'asile exige la preuve de l'octroi, des pièces d'identité, l'historique de voyages, l'examen I-693 et les dossiers judiciaires. La liste et les lacunes fréquentes.
 category: Immigration Law
 lang: fr
+translationGroup: asylee-i-485-documents-checklist
 service: green-card-through-asylum
 tags:
   - Immigration

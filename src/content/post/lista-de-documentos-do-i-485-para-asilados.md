@@ -4,6 +4,7 @@ excerpt: >-
   O I-485 após o asilo exige prova da concessão, documentos de identidade, histórico de viagens, o exame médico I-693 e registros judiciais. A lista completa e as falhas comuns.
 category: Immigration Law
 lang: pt
+translationGroup: asylee-i-485-documents-checklist
 service: green-card-through-asylum
 tags:
   - Immigration

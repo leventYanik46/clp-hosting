@@ -20,14 +20,14 @@ metadata:
     Learn how to become a soldier in the USA. Capitol Law Partners explains
     enlistment requirements, legal considerations, and pathways for citizens and
     non-citizens. 
-  title: "How to Become a Soldier in the USA | Capitol Law Partners Blog"
+  title: "Can a Non-Citizen Join the U.S. Army? Requirements"
 seo:
   description: >-
     Learn how to become a soldier in the USA. Capitol Law Partners explains
     enlistment requirements, legal considerations, and pathways for citizens and
     non-citizens. 
   canonicalOverride: https://capitollawpartners.com/how-to-become-a-soldier-in-the-usa
-  title: "How to Become a Soldier in the USA | Capitol Law Partners Blog"
+  title: "Can a Non-Citizen Join the U.S. Army? Requirements"
 ---
 ## **How to Become a Soldier in the USA**
 

@@ -4,6 +4,7 @@ excerpt: >-
   Dois sócios iguais que não se entendem podem paralisar a empresa. Cláusulas de impasse, gatilhos de compra e venda, mediação e dissolução judicial são as saídas.
 category: Corporate & Business Law
 lang: pt
+translationGroup: breaking-50-50-owner-deadlock
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

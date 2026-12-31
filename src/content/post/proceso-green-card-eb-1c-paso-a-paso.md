@@ -4,6 +4,7 @@ excerpt: >-
   La EB-1C no requiere PERM, así que el proceso va de la revisión corporativa al I-140 y luego al I-485 o a la visa consular. Estos son los pasos y lo que determina la espera.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1c-green-card-process-steps
 service: eb-1c-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Kazadan sonraki yedi gün çoğu talebin kaderini belirler: tutanak, ilk muayene, sigorta bildirimi ve sakladığınız deliller. Doğru sıralamayı burada anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: first-week-after-car-accident
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

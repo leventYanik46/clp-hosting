@@ -4,6 +4,7 @@ excerpt: >-
   Le visa P-2 exige un véritable accord d'échange entre un organisme américain et un organisme étranger, avec des artistes comparables dans chaque sens. Voici qui est concerné.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-2-visa-reciprocal-exchange-requirements
 service: p-2-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des recours en immigration doivent être déposés dans les 30 jours, et le BIA tient compte de la réception, non de l'envoi. Voici chaque délai qui court après une décision.
 category: Immigration Law
 lang: fr
+translationGroup: immigration-appeal-deadlines-explained
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

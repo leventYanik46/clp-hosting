@@ -4,6 +4,7 @@ excerpt: >-
   Estrutura societária, seguros, bens impenhoráveis e trusts bloqueiam, cada um, um tipo diferente de cobrança. Veja como o empresário combina essas camadas antes de surgir um credor.
 category: Trusts & Estates
 lang: pt
+translationGroup: asset-protection-for-business-owners
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

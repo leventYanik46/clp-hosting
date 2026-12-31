@@ -4,6 +4,7 @@ excerpt: >-
   Portée de la concession, exclusivité, territoire, redevances, contrôle qualité et résiliation décident si une licence crée de la valeur ou la brade. Voici chaque clause.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-licensing-agreement-key-terms
 service: ip-law
 tags:
   - Intellectual Property

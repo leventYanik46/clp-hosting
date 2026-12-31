@@ -3,8 +3,8 @@ metadata:
   title: À propos de nous
   description: >-
     Découvrez l’engagement de notre cabinet pour l’excellence, l’intégrité et un
-    service centré sur le client. Faites connaissance avec nos avocats
-    expérimentés et nos diverses pratiques.
+    service centré sur le client, ainsi que nos domaines de pratique et nos
+    bureaux.
 hero:
   tagline: À propos de nous
   title: Nous rendons le complexe simple
@@ -135,6 +135,6 @@ seo:
   title: À propos de nous
   description: >-
     Découvrez l’engagement de notre cabinet pour l’excellence, l’intégrité et un
-    service centré sur le client. Faites connaissance avec nos avocats
-    expérimentés et nos diverses pratiques.
+    service centré sur le client, ainsi que nos domaines de pratique et nos
+    bureaux.
 ---

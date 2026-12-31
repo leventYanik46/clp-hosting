@@ -4,6 +4,7 @@ excerpt: >-
   Un bien dans un second État signifie un second probate, sauf planification. Voici les outils, de la fiducie à l'acte TOD, et les règles supplémentaires pour les biens à l'étranger.
 category: Trusts & Estates
 lang: fr
+translationGroup: real-estate-in-multiple-states-estate-plan
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

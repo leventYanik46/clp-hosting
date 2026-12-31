@@ -4,6 +4,7 @@ excerpt: >-
   Tıbbi malpraktisi kanıtlamak için eksiksiz kayıtlar, nitelikli bir uzman ve savunma uzmanlarına dayanabilecek bir nedensellik teorisi gerekir. İşte nasıl yapıldığı.
 category: Personal Injury Law
 lang: tr
+translationGroup: how-to-prove-medical-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

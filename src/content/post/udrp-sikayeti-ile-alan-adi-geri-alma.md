@@ -4,6 +4,7 @@ excerpt: >-
   UDRP şikâyeti, markanızı kopyalayan bir alan adını dava açmadan size devrettirebilir; yeter ki karşı tarafın kötü niyetini ve meşru bir menfaati olmadığını kanıtlayın.
 category: Intellectual Property
 lang: tr
+translationGroup: udrp-complaint-domain-name-trademark
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

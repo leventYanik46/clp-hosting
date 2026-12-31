@@ -4,6 +4,7 @@ excerpt: >-
   Kısa ifadeler, fikirler, kullanım eşyaları ve yapay zekâ ile üretilmiş materyal, telif hakkı tescilinin reddedilmesinin olağan nedenleridir. Her birini ve sonraki adımları açıklıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: why-copyright-office-refuses-registration
 service: copyright-registration
 tags:
   - Intellectual Property

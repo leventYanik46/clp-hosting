@@ -4,6 +4,7 @@ excerpt: >-
   Fikri mülkiyet denetimi şirketinizin neye sahip olduğunu listeler, hakların gerçekte kimde olduğunu teyit eder, süreleri ve eksikleri bir yatırımcı, alıcı veya ihlalci bulmadan önce ortaya çıkarır.
 category: Intellectual Property
 lang: tr
+translationGroup: how-to-conduct-ip-audit
 service: ip-portfolio-management
 tags:
   - Intellectual Property

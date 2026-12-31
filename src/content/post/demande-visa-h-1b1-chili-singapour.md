@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des dossiers H-1B1 ne passent jamais par l'USCIS : une LCA certifiée, un DS-160 et un entretien consulaire. Voici l'ordre des démarches et les points où elles déraillent.
 category: Business Immigration Law
 lang: fr
+translationGroup: how-to-apply-h-1b1-visa
 service: h-1b1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Marka başvurusuna itiraz için başvurunun Official Gazette'te yayımlanmasından itibaren 30 gününüz vardır; bu sürede itiraz edebilir veya süre uzatımı isteyebilirsiniz. Süreç şöyle işler.
 category: Intellectual Property
 lang: tr
+translationGroup: how-to-oppose-trademark-application-ttab
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

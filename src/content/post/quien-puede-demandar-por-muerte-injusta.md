@@ -4,6 +4,7 @@ excerpt: >-
   En Virginia, DC y New York, solo el representante personal del patrimonio puede presentar una demanda por muerte injusta. Vea quién se beneficia y cómo se elige a esa persona.
 category: Personal Injury Law
 lang: es
+translationGroup: who-can-file-wrongful-death-claim
 service: wrongful-death
 tags:
   - Personal Injury

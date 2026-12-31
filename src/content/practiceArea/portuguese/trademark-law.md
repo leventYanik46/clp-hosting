@@ -3,8 +3,8 @@ metadata:
   title: "Advogado de Marcas | Serviços de Direito Marcário nos EUA"
   description: >-
     Advogados de marcas para busca de anterioridade, registro no USPTO, office
-    actions, renovações e defesa da marca. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    actions, renovações e defesa. Escritórios em Washington DC, Virgínia e Nova
+    York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -153,8 +153,8 @@ seo:
   title: "Advogado de Marcas | Serviços de Direito Marcário nos EUA"
   description: >-
     Advogados de marcas para busca de anterioridade, registro no USPTO, office
-    actions, renovações e defesa da marca. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    actions, renovações e defesa. Escritórios em Washington DC, Virgínia e Nova
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

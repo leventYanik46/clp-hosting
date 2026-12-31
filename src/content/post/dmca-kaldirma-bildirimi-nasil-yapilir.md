@@ -4,6 +4,7 @@ excerpt: >-
   Geçerli bir DMCA kaldırma bildiriminin altı zorunlu unsuru vardır ve karşı bildirim süresini başlatır. Süreç, adil kullanım kontrolü ve bildirimin yetmediği durumlar.
 category: Intellectual Property
 lang: tr
+translationGroup: dmca-takedown-notice-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

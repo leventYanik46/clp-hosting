@@ -4,6 +4,7 @@ excerpt: >-
   Le closing est la dernière étape, mais l'essentiel du travail se fait dans les semaines qui précèdent. Voici l'enchaînement, de la recherche de titre à l'acte enregistré.
 category: Real Estate
 lang: fr
+translationGroup: real-estate-closing-step-by-step
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

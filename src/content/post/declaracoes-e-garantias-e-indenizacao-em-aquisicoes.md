@@ -4,6 +4,7 @@ excerpt: >-
   As declarações e garantias descrevem a empresa na assinatura; a indenização paga quando elas se revelam falsas. Veja como funcionam teto, franquia e prazos de sobrevivência.
 category: Corporate & Business Law
 lang: pt
+translationGroup: reps-warranties-indemnification-explained
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

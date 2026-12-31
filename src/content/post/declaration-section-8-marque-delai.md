@@ -4,6 +4,7 @@ excerpt: >-
   La première déclaration d'usage de la section 8 est due entre le cinquième et le sixième anniversaire de l'enregistrement. Délai de grâce passé, l'enregistrement est annulé.
 category: Intellectual Property
 lang: fr
+translationGroup: section-8-declaration-of-use-deadline
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

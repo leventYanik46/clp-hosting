@@ -4,6 +4,7 @@ excerpt: >-
   A treaty trader company can bring staff on E-1 visas, but only if they share its nationality and fill an executive, supervisory, or essential role.
 category: Business Immigration Law
 lang: en
+translationGroup: e-1-visa-for-employees
 service: e-1-visa
 tags:
   - Immigration

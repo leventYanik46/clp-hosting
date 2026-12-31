@@ -4,6 +4,7 @@ excerpt: >-
   Si vous perdez votre emploi H-1B, le compteur démarre dès le lendemain. Comment fonctionne le délai de grâce de 60 jours, ce que vous pouvez déposer et ce qui se passe le 61e jour.
 category: Immigration Law
 lang: fr
+translationGroup: h-1b-60-day-grace-period-options
 service: change-and-extension-of-status
 tags:
   - Immigration

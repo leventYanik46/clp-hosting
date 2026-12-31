@@ -4,6 +4,7 @@ excerpt: >-
   The K-1 visa requirements are short to list and easy to fail: a citizen petitioner, freedom to marry, an in-person meeting, intent to marry and IMBRA.
 category: Immigration Law
 lang: en
+translationGroup: k-1-visa-requirements-who-qualifies
 service: k-1-fiance-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O-1 vizesinin kotası ve daimi oturuma giden sabit bir yolu yoktur, ancak EB-1A veya NIW için gereken sicili oluşturur. O-1 vizesinden green card'a geçiş böyle işler.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1-visa-to-green-card
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

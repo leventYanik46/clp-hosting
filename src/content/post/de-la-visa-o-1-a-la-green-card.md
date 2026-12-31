@@ -4,6 +4,7 @@ excerpt: >-
   La O-1 no tiene tope ni una vía fija hacia la residencia, pero construye el historial que exigen la EB-1A o la NIW. Así funciona la transición de la O-1 a la green card.
 category: Business Immigration Law
 lang: es
+translationGroup: o-1-visa-to-green-card
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

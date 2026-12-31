@@ -4,6 +4,7 @@ excerpt: >-
   O pedido FOIA ao USCIS dá a você uma cópia do seu próprio dossiê de imigração. O que incluir, como protocolar on-line ou pelo Formulário G-639 e como ler a resposta.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-file-uscis-foia-request
 service: foia-requests
 tags:
   - Immigration

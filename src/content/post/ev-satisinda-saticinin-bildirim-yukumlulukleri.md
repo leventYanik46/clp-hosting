@@ -4,6 +4,7 @@ excerpt: >-
   Virginia satıcıdan çok az bildirim ister, New York ise ayrıntılı bir beyan şart koşar. Her bölgede neyin bildirilmesi gerektiğini ve hiçbir formun neyi kaldırmadığını açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: seller-disclosure-requirements-home-sale
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

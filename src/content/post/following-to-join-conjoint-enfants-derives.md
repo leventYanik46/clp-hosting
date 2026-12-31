@@ -4,6 +4,7 @@ excerpt: >-
   Si vous avez immigré dans une catégorie préférentielle ou professionnelle, votre conjoint et vos enfants non mariés de moins de 21 ans peuvent vous rejoindre plus tard, sans nouvelle pétition.
 category: Immigration Law
 lang: fr
+translationGroup: following-to-join-spouse-children
 service: family-reunification
 tags:
   - Immigration

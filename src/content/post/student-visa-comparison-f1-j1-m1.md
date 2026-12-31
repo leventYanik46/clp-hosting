@@ -4,6 +4,7 @@ excerpt: >-
   The F-1, J-1 and M-1 visas look alike at the border but differ on work, transfers, grace periods and the two-year home rule. Compare them before you commit.
 category: Immigration Law
 lang: en
+translationGroup: student-visa-comparison-f1-j1-m1
 service: citizenship-status-and-travel
 tags:
   - Immigration

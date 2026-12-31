@@ -4,6 +4,7 @@ excerpt: >-
   Two I-140 petitions can run side by side, each judged on its own. When a dual EB-1A and NIW filing makes sense, how priority dates work, and the tradeoffs.
 category: Business Immigration Law
 lang: en
+translationGroup: file-eb-1a-and-niw-together
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

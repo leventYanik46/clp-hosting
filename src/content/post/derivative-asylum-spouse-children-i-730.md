@@ -4,6 +4,7 @@ excerpt: >-
   Asylum can cover your spouse and unmarried children under 21, here or abroad. Who qualifies as a derivative, the two-year I-730 deadline, and the traps.
 category: Immigration Law
 lang: en
+translationGroup: derivative-asylum-spouse-children-i-730
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

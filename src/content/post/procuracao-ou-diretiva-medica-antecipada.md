@@ -4,6 +4,7 @@ excerpt: >-
   A procuração duradoura cobre dinheiro e bens; a diretiva médica antecipada cobre decisões de saúde. Veja o que cada uma faz e o que acontece quando elas não existem.
 category: Trusts & Estates
 lang: pt
+translationGroup: power-of-attorney-vs-health-care-directive
 service: estate-planning
 tags:
   - Estate Planning

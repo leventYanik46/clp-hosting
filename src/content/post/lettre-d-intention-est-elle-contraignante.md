@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des LOI se disent non contraignantes, mais des tribunaux les ont appliquées lorsque les parties se comportaient comme liées. Comment garder la maîtrise de la vôtre.
 category: Real Estate
 lang: fr
+translationGroup: is-a-letter-of-intent-binding
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

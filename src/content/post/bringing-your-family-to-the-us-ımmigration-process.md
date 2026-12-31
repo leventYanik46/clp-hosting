@@ -1,15 +1,12 @@
 ---
 title: How Can I Bring My Family to the USA? | Immigration Process
 excerpt: >-
-  The most critical elements in the US immigration process are preparing the
-  correct forms, providing complete information, and starting the process on
-  time. Correct Forms provides professional support to its clients in these
-  three key areas, ensuring that applications proceed without error. By
-  minimizing the long waiting times caused by incomplete or incorrect documents,
-  they make their clients' journey to build a new life in America reliable,
-  fast, and stress-free.
+  How sibling, parent and child petitions differ, the Form I-130 mistakes that
+  cost families time, and what happens at the National Visa Center before the
+  interview.
 category: 'Immigration '
 lang: en
+translationGroup: bringing-your-family-to-the-us-immigration-process
 service: family-based-immigration
 image: /images/bringg-fam.jpg
 imageWidth: 6016

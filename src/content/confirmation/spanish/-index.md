@@ -15,7 +15,7 @@ see_more_text: Ver más
 about_text: Conozca más sobre nosotros
 about_url: /es/about
 home_text: Visite nuestra página de inicio
-home_url: /es/
+home_url: /es
 about_button_text: Acerca de nosotros
 home_button_text: Inicio
 team_text: Conozca a nuestro equipo
@@ -26,6 +26,7 @@ instagram: https://www.instagram.com/capitollawpartners/
 facebook: https://www.facebook.com/CapitolLaw/
 linkedin: https://www.linkedin.com/company/capitollawpartners
 seo:
+  noindex: true
   title: Confirmación
   description: >-
     Hemos recibido su mensaje. Un miembro de nuestro equipo de derecho de

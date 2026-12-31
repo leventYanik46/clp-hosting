@@ -4,6 +4,7 @@ excerpt: >-
   Bir P-1 sporcusu en fazla beş yıllığına onay alabilir ve toplamda on yıla kadar kalabilir; takımlar ve gruplar bir yıl alır. Uzatma, transfer ve takımdan çıkarılma nasıl işler?
 category: Business Immigration Law
 lang: tr
+translationGroup: p-1-visa-validity-athlete-trades
 service: p-1-visa
 tags:
   - Immigration

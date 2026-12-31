@@ -4,6 +4,7 @@ excerpt: >-
   Marka kullanılabilirlik görüşü, bir arama raporunu hukuki bir değerlendirmeye dönüştürür: hangi markalar önemli, her biri ne kadar risk taşıyor ve başvurudan önce ne yapmalı.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-availability-opinion-explained
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Ürün lansmanından önce adı temize çıkarın, pazarlama iddialarını belgeleyin, düzenleyici kuralları kontrol edin, koşullarınızı ve gizlilik politikanızı güncelleyin.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: legal-checklist-new-product-launch
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Una carta de demanda por incumplimiento de contrato debe citar la cláusula, mostrar el daño, fijar un plazo y proteger sus derechos sin limitarle. Esta es la estructura.
 category: Corporate & Business Law
 lang: es
+translationGroup: breach-of-contract-demand-letter
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

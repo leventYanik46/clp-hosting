@@ -4,6 +4,7 @@ excerpt: >-
   F4 has a fixed annual visa supply, per-country caps and far more petitions than visas. How to read the Visa Bulletin for a sibling case and plan for the wait.
 category: Immigration Law
 lang: en
+translationGroup: f4-sibling-priority-date-wait
 service: sibling-green-card
 tags:
   - Immigration

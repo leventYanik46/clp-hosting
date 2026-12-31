@@ -12,6 +12,7 @@ excerpt: >-
   aşamasında bilgili, organize ve hazır olmanızı sağlar.
 category: 'Immigration '
 lang: tr
+translationGroup: u-s-visas-immigrant-visa-process-a-step-by-step-guide
 service: immigration-law
 tags:
   - Green Card
@@ -33,8 +34,6 @@ seo:
   canonicalOverride: https://capitollawpartners.com/tr/gocmen-vizesi-sureci-adim-adim-kilavuz
   title: "Göçmen Vizesi Süreci: Adım Adım Kılavuz | Capitol Law Partners Blog"
 ---
-# ABD Vizeleri – Göçmen Vizesi Süreci: Adım Adım Kılavuz  
-
  
 
 ## 1. Dilekçeyi Gönderin  

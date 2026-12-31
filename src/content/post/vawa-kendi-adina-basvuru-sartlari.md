@@ -4,6 +4,7 @@ excerpt: >-
   ABD vatandaşlarının veya daimi oturum sahiplerinin istismara uğrayan eşleri, çocukları ve ebeveynleri, istismarcının bilgisi veya yardımı olmadan Form I-360 ile kendi adlarına başvurabilir.
 category: Immigration Law
 lang: tr
+translationGroup: vawa-self-petition-requirements
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

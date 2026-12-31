@@ -4,6 +4,7 @@ excerpt: >-
   The EB-5 runs in two stages: an investor petition that leads to a conditional green card, then a filing to remove conditions. Here is stage one.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-5-process-step-by-step
 service: eb-5-green-card
 tags:
   - Immigration

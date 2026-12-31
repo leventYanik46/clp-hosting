@@ -4,6 +4,7 @@ excerpt: >-
   Vous avez 30 jours après la publication à l'Official Gazette pour former opposition à une demande de marque ou obtenir une prolongation. Voici le déroulement de la procédure.
 category: Intellectual Property
 lang: fr
+translationGroup: how-to-oppose-trademark-application-ttab
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

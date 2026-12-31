@@ -4,6 +4,7 @@ excerpt: >-
   La renta base dice poco hasta que se conoce el tipo de arrendamiento. Así reparten los impuestos, el seguro y el mantenimiento los arrendamientos triple net, brutos y brutos modificados.
 category: Real Estate
 lang: es
+translationGroup: triple-net-vs-gross-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   La rendición de cuentas anual del curador debe rastrear cada dólar que entra y sale, con comprobantes, a partir del inventario. Qué contiene y quién la revisa.
 category: Trusts & Estates
 lang: es
+translationGroup: conservator-annual-accounting-requirements
 service: conservatorship
 tags:
   - Estate Planning

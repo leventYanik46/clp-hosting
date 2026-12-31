@@ -71,12 +71,12 @@ metadata:
   title: Ofis Konumları | Capitol Law Partners
   description: >-
     Göçmenlik, ticaret ve marka hukuku ofislerimizi yakından keşfedin. Ofis
-    adreslerimizi, çalışma saatlerimizi ve yol tariflerini görüntüleyerek yüz
-    yüze danışmanlık randevusu alın.
+    adreslerimizi ve yol tariflerini görüntüleyerek yüz yüze danışmanlık
+    randevusu alın.
 seo:
   title: Ofis Konumları | Capitol Law Partners
   description: >-
     Göçmenlik, ticaret ve marka hukuku ofislerimizi yakından keşfedin. Ofis
-    adreslerimizi, çalışma saatlerimizi ve yol tariflerini görüntüleyerek yüz
-    yüze danışmanlık randevusu alın.
+    adreslerimizi ve yol tariflerini görüntüleyerek yüz yüze danışmanlık
+    randevusu alın.
 ---

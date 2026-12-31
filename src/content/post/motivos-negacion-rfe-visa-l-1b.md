@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las RFE y negaciones L-1B se deben a unos pocos problemas, empezando por una prueba débil del conocimiento especializado. Esto es lo que falla y cómo responder.
 category: Business Immigration Law
 lang: es
+translationGroup: l-1b-rfe-denial-reasons
 service: l-1b-visa
 tags:
   - Immigration

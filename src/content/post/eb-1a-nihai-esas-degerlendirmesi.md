@@ -4,6 +4,7 @@ excerpt: >-
   Üç kriteri karşılamak ilk adımdır. İkinci adım, dosyanın bütününün sürekli tanınırlığı gösterip göstermediğini sorar. USCIS, Kazarian nihai esas incelemesini nasıl uygular?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1a-final-merits-determination
 service: eb-1a-green-card
 tags:
   - Immigration

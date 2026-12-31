@@ -4,6 +4,7 @@ excerpt: >-
   H-2B runs in a fixed order: prevailing wage, DOL application and job order, U.S. recruitment, Form I-129, then consular visas. Here is each step and its window.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2b-visa-process-employers
 service: h-2b-visa
 tags:
   - Immigration

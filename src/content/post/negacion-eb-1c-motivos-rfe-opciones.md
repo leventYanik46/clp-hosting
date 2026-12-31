@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las negaciones EB-1C dependen de si el puesto en EE. UU. es realmente gerencial. Estos son los motivos comunes, cómo responder a una RFE y las opciones tras una negación.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1c-denial-reasons-rfe
 service: eb-1c-green-card
 tags:
   - Immigration

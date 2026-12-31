@@ -4,6 +4,7 @@ excerpt: >-
   Green card holders ask for a number, and the honest answer is two numbers and an intent test. Here is what 180 days and one year abroad mean for your status.
 category: Immigration Law
 lang: en
+translationGroup: how-long-green-card-holder-stay-abroad
 service: travel-and-reentry-permits
 tags:
   - Immigration

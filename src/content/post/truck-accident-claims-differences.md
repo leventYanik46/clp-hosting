@@ -4,6 +4,7 @@ excerpt: >-
   Truck accident claims involve federal safety rules, several defendants, and electronic evidence that disappears in months. Here is what changes and why.
 category: Personal Injury Law
 lang: en
+translationGroup: truck-accident-claims-differences
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

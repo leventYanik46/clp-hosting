@@ -4,6 +4,7 @@ excerpt: >-
   Virginia lets sellers say almost nothing; New York requires a detailed statement. Here is what sellers must disclose in each jurisdiction and what no form waives.
 category: Real Estate
 lang: en
+translationGroup: seller-disclosure-requirements-home-sale
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

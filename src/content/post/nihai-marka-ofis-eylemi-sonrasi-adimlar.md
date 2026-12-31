@@ -4,6 +4,7 @@ excerpt: >-
   Nihai ofis eylemi üç yol bırakır: yeniden değerlendirme talebi, Marka Yargılama ve Temyiz Kurulu'na temyiz veya başvurudan vazgeçme. Her biri nasıl işler?
 category: Intellectual Property
 lang: tr
+translationGroup: final-office-action-trademark-next-steps
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   A valid DMCA takedown notice has six required elements and triggers a counter-notice clock. Here is the process, the fair use check, and when it is not enough.
 category: Intellectual Property
 lang: en
+translationGroup: dmca-takedown-notice-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Negligência médica não é o mesmo que um resultado ruim. O critério é se um profissional razoável da mesma especialidade teria feito algo diferente.
 category: Personal Injury Law
 lang: pt
+translationGroup: medical-negligence-vs-bad-outcome
 service: medical-negligence
 tags:
   - Personal Injury

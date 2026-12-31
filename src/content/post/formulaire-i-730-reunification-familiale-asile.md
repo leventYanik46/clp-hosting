@@ -4,6 +4,7 @@ excerpt: >-
   Bénéficiaires de l'asile et réfugiés ont deux ans après l'octroi pour déposer l'I-730 pour leur conjoint et leurs enfants. Ni numéro de visa ni I-864, mais des règles strictes.
 category: Immigration Law
 lang: fr
+translationGroup: i-730-asylee-relative-petition-family
 service: family-reunification
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   H-1B'de kura, diploma şartı ve altı yıllık süre sınırı vardır. O-1A bunların hiçbirini içermez ama sürekli tanınırlığın kanıtlanmasını ister. Seçimi nasıl yapacağınızı anlatıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1a-vs-h-1b-which-visa-fits
 service: o-1a-visa
 tags:
   - Immigration

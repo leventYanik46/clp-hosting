@@ -4,6 +4,7 @@ excerpt: >-
   El tope de responsabilidad, la renuncia a daños consecuenciales y la indemnización deciden quién paga cuando un acuerdo fracasa. Cómo funciona cada uno y qué excepciones negociar.
 category: Corporate & Business Law
 lang: es
+translationGroup: limitation-of-liability-indemnification-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

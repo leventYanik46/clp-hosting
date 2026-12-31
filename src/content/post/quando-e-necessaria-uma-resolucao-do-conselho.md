@@ -4,6 +4,7 @@ excerpt: >-
   A resolução do conselho registra uma decisão que conselheiros ou administradores precisam aprovar, como empréstimos, emissão de participações ou uma venda. Veja quando é exigida.
 category: Corporate & Business Law
 lang: pt
+translationGroup: when-do-you-need-board-resolution
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

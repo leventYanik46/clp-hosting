@@ -4,6 +4,7 @@ excerpt: >-
   Se retirer pendant une condition suspensive ne coûte rien. Se retirer après les échéances peut coûter le dépôt, voire davantage. Voici ce que permettent le contrat et la loi.
 category: Real Estate
 lang: fr
+translationGroup: buyer-backs-out-of-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   Toutes trois dispensent de la certification de travail, mais diffèrent sur qui dépose, ce qui est évalué et la portabilité du dossier. Un comparatif pour bien choisir.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1a-vs-eb-1b-vs-eb-1c
 service: eb-1-green-card
 tags:
   - Immigration

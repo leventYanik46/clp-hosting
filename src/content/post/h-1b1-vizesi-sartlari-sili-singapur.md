@@ -4,6 +4,7 @@ excerpt: >-
   Şili ve Singapur vatandaşları, H-1B kurasına girmeden uzmanlık gerektiren işlerde çalışabilir. H-1B1'in sizden ve işvereninizden neler beklediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-1b1-visa-requirements-chile-singapore
 service: h-1b1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un asilado puede presentar el Formulario I-485 tras un año de presencia física desde la concesión. Qué fecha inicia el plazo, cómo cuentan los viajes y cuándo presenta la familia.
 category: Immigration Law
 lang: es
+translationGroup: when-can-asylee-apply-for-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Most companies cannot register every name, logo and tagline at once. A trademark filing strategy ranks marks, classes and countries by the revenue they protect.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-filing-strategy-budget-priorities
 service: ip-portfolio-management
 tags:
   - Intellectual Property

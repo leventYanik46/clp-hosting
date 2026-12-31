@@ -4,6 +4,7 @@ excerpt: >-
   A Virginia, DC e New York dão dois anos a partir do óbito para entrar com uma ação por morte por negligência, mas regras de notificação e etapas do espólio podem encurtar esse prazo.
 category: Personal Injury Law
 lang: pt
+translationGroup: wrongful-death-filing-deadline
 service: wrongful-death
 tags:
   - Personal Injury

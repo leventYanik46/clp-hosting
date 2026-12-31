@@ -4,6 +4,7 @@ excerpt: >-
   A indenização por morte por negligência cobre perda de renda e de serviços, custos do funeral e, na Virginia, o luto da família. Veja o que cada jurisdição permite e como se prova.
 category: Personal Injury Law
 lang: pt
+translationGroup: wrongful-death-damages-explained
 service: wrongful-death
 tags:
   - Personal Injury

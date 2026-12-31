@@ -4,6 +4,7 @@ excerpt: >-
   Telif hakkı eser tespit edildiği anda doğar, ancak tescil olmadan dava açamaz, kanuni tazminat isteyemez ve avukatlık ücretini geri alamazsınız. Tescilin size kazandırdıkları.
 category: Intellectual Property
 lang: tr
+translationGroup: is-copyright-automatic-why-register
 service: copyright-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   The H-2B cap is 66,000 workers a year, split into two halves of 33,000. Here is how USCIS counts them, who is exempt, and what employers can do once it fills.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2b-visa-cap-explained
 service: h-2b-visa
 tags:
   - Immigration

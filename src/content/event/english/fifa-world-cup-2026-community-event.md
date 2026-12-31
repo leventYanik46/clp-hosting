@@ -2,6 +2,7 @@
 title: FIFA World Cup 2026 Community Event
 excerpt: Join Capitol Law Partners for a FIFA World Cup 2026 community event with match viewing, networking, legal insights, and a welcoming space for local families, professionals, and business owners to connect.
 lang: en
+translationGroup: fifa-world-cup-2026-community-event
 image: ~/assets/images/world-cup.jpg
 category: World Cup Event
 tags:
@@ -10,11 +11,11 @@ tags:
 publishDate: 2026-06-01T14:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/events/fifa-world-cup-2026-community-event
-  description: Join our FIFA World Cup 2026 community event for match viewing, networking, and practical legal guidance.
-  title: "FIFA World Cup 2026 Community Event | Capitol Law Partners Event"
+  description: Join our FIFA World Cup 2026 community event in Washington, DC, for match viewing, networking, and practical legal guidance.
+  title: "FIFA World Cup 2026 Community Event | Capitol Law Partners"
 seo:
-  title: "FIFA World Cup 2026 Community Event | Capitol Law Partners Event"
-  description: Join our FIFA World Cup 2026 community event for match viewing, networking, and practical legal guidance.
+  title: "FIFA World Cup 2026 Community Event | Capitol Law Partners"
+  description: Join our FIFA World Cup 2026 community event in Washington, DC, for match viewing, networking, and practical legal guidance.
   canonicalOverride: https://capitollawpartners.com/events/fifa-world-cup-2026-community-event
 ---
 

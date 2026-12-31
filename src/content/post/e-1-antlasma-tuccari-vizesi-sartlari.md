@@ -4,6 +4,7 @@ excerpt: >-
   E-1 vizesi yatırım gerektirmez. Önemli ölçüde, halihazırda süren ve büyük kısmı ABD ile antlaşma ülkeniz arasında gerçekleşen bir ticaret gerektirir.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-1-treaty-trader-visa-requirements
 service: e-1-visa
 tags:
   - Immigration

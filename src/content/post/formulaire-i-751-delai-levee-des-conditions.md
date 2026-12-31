@@ -4,6 +4,7 @@ excerpt: >-
   Le formulaire I-751 doit parvenir à l'USCIS dans les 90 jours précédant l'expiration d'une green card conditionnelle. La période de dépôt, les preuves, les dispenses et le coût d'un retard.
 category: Immigration Law
 lang: fr
+translationGroup: form-i-751-removal-of-conditions-timing
 service: marriage-based-green-card
 tags:
   - Immigration

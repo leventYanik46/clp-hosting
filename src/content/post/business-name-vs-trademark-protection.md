@@ -4,6 +4,7 @@ excerpt: >-
   No. Forming an LLC, filing a DBA or buying a domain reserves a name for one narrow purpose. Trademark rights come from use and a USPTO filing, not the state.
 category: Intellectual Property
 lang: en
+translationGroup: business-name-vs-trademark-protection
 service: trademark-law
 tags:
   - Intellectual Property

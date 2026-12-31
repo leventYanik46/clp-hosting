@@ -4,6 +4,7 @@ excerpt: >-
   Le H-2B suit un ordre fixe : salaire en vigueur, demande au DOL et offre d'emploi, recrutement américain, formulaire I-129, puis visas consulaires. Voici chaque étape et sa fenêtre.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2b-visa-process-employers
 service: h-2b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Bir sözleşmeyi okumak, onu incelemekle aynı şey değildir. İmzadan önce önemli yükümlülükleri, süreleri ve risk maddelerini bulmak için bir yöntem.
 category: Corporate & Business Law
 lang: tr
+translationGroup: how-to-review-contract-before-signing
 service: contract-review-and-executive-counsel
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Desistir dentro de uma contingência não custa nada. Desistir depois dos prazos pode custar o sinal ou mais. Veja o que o contrato e a lei permitem.
 category: Real Estate
 lang: pt
+translationGroup: buyer-backs-out-of-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

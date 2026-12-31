@@ -4,6 +4,7 @@ excerpt: >-
   Federal judges review immigration denials on the administrative record alone. No new letters, no new experts. The file you build before the denial is the case.
 category: Immigration Law
 lang: en
+translationGroup: administrative-record-immigration-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

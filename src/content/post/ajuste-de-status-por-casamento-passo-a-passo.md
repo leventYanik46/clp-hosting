@@ -4,6 +4,7 @@ excerpt: >-
   Como o cônjuge obtém o green card sem sair dos Estados Unidos: o protocolo conjunto do I-130 e do I-485, biometria, autorização de trabalho, entrevista e aprovação.
 category: Immigration Law
 lang: pt
+translationGroup: marriage-based-adjustment-of-status-steps
 service: marriage-based-green-card
 tags:
   - Immigration

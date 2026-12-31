@@ -4,6 +4,7 @@ excerpt: >-
   A entrevista de asilo não é adversarial, mas é decisiva. O que o oficial pergunta, quem pode ir, a regra do intérprete, o que levar e como a credibilidade é avaliada.
 category: Immigration Law
 lang: pt
+translationGroup: asylum-interview-what-to-expect
 service: affirmative-asylum-applications
 tags:
   - Immigration

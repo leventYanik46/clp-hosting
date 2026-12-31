@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-1 est généralement à jour, jusqu'au jour où elle ne l'est plus. Répartition des numéros de première préférence, attente de certains pays et lecture des deux tableaux.
 category: Business Immigration Law
 lang: fr
+translationGroup: visa-bulletin-eb-1-first-preference
 service: eb-1-green-card
 tags:
   - Immigration

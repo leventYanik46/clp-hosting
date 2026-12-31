@@ -4,6 +4,7 @@ excerpt: >-
   H-2B employers must prove a one-time, seasonal, peakload, or intermittent need. The test is the employer's need, not the job, and the evidence is payroll.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2b-temporary-need-types
 service: h-2b-visa
 tags:
   - Immigration

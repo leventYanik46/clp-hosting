@@ -4,6 +4,7 @@ excerpt: >-
   Dava sürerken gözaltıya kanuni bir üst sınır yoktur; mahkemeler uzun süreli göçmenlik gözaltısını hukuki süreç güvencesine göre test eder. Ölçütler ve çare.
 category: Immigration Law
 lang: tr
+translationGroup: prolonged-immigration-detention-due-process
 service: habeas-corpus
 tags:
   - Immigration

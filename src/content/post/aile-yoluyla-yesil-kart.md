@@ -4,6 +4,7 @@ excerpt: >-
   Aile bazlı green card kategorileri, başvuru koşulları ve gerçekçi bekleme süreleri hakkında kapsamlı rehber.
 category: Immigration Law
 lang: tr
+translationGroup: family-based-green-cards
 tags:
   - Immigration
   - Green Card
@@ -12,11 +13,11 @@ publishDate: 2026-10-19T09:01:22.916-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/aile-yoluyla-yesil-kart
   description: >-
-    Aile bazli green card kategorileri, kimlerin basvurabileceegi ve her kategorinin ne kadar surdugunu ogrenin.
+    Aile bazlı green card kategorileri, kimlerin başvurabileceği ve her kategorinin ne kadar sürdüğünü öğrenin.
   title: "Aile Yoluyla Green Card: Kategoriler ve Bekleme"
 seo:
   description: >-
-    Aile bazli green card kategorileri, kimlerin basvurabileceegi ve her kategorinin ne kadar surdugunu ogrenin.
+    Aile bazlı green card kategorileri, kimlerin başvurabileceği ve her kategorinin ne kadar sürdüğünü öğrenin.
   canonicalOverride: https://capitollawpartners.com/tr/aile-yoluyla-yesil-kart
   title: "Aile Yoluyla Green Card: Kategoriler ve Bekleme"
 ---
@@ -52,7 +53,7 @@ Bu kategoride bekleme süreleri genellikle 6 ila 10 yılı aşar.
 En yavaş kategorilerden biridir. Yüksek talep gören ülkeler için yayınlanan öncelik tarihleri genellikle güncel tarihten 15 yıldan fazla geridedir.
 
 **F4: Yetişkin ABD vatandaşlarının kardeşleri.** 
-Sistemdeki en uzun bekleme. Filipinler'den bazı F4 başvuru sahiplerinin 2000'li yılların başından kalma öncelik tarihleri hala beklemektedir.
+Sistemdeki en uzun bekleme. Filipinler'den bazı F4 başvuru sahiplerinin 2000'li yılların başından kalma öncelik tarihleri hâlâ beklemektedir.
 
 ## Vize Bülteni Nasıl Okunur
 

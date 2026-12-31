@@ -4,6 +4,7 @@ excerpt: >-
   El tratamiento tardío, las declaraciones grabadas, las redes sociales, los finiquitos prematuros y los plazos vencidos hunden más reclamaciones que los malos hechos. Así se evitan.
 category: Personal Injury Law
 lang: es
+translationGroup: mistakes-that-weaken-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

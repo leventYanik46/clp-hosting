@@ -4,6 +4,7 @@ excerpt: >-
   Müzisyen ve oyuncular için her O-1B kriterini karşılayan belgeler: tiyatro programlarından liste verilerine ve sendika mektuplarına, mekânın itibarının nasıl kanıtlanacağı.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1b-evidence-checklist-musicians-actors
 service: o-1b-visa
 tags:
   - Immigration

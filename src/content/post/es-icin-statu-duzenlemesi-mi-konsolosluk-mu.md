@@ -4,6 +4,7 @@ excerpt: >-
   Bazı çiftler, eşin ABD'de statü düzeltmesi yapması ile süreci bir konsoloslukta tamamlaması arasında seçim yapabilir. Her yol nasıl işler, seçimi ne belirler?
 category: Immigration Law
 lang: tr
+translationGroup: spouse-adjustment-vs-consular-processing
 service: marriage-based-green-card
 tags:
   - Immigration

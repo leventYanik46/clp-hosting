@@ -4,6 +4,7 @@ excerpt: >-
   Só o cidadão americano com 21 anos ou mais pode protocolar o I-130 para um irmão. Quem se qualifica, quais provas demonstram o vínculo e o que vem depois da aprovação.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-file-i-130-for-sibling
 service: sibling-green-card
 tags:
   - Immigration

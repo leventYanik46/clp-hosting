@@ -4,6 +4,7 @@ excerpt: >-
   H-3 özel eğitim değişim ziyaretçisi programı, engelli çocukların eğitiminde 18 aylık uygulamalı eğitime izin verir ve yılda 50 onayla sınırlıdır.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-3-special-education-exchange-visitor
 service: h-3-visa
 tags:
   - Immigration

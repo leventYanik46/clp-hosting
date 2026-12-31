@@ -4,6 +4,7 @@ excerpt: >-
   Après l'entretien d'asile, l'USCIS peut accorder l'asile, renvoyer le dossier au tribunal de l'immigration ou émettre un avis d'intention de refus. Sens et suite de chaque issue.
 category: Immigration Law
 lang: fr
+translationGroup: what-happens-after-asylum-interview
 service: affirmative-asylum-applications
 tags:
   - Immigration

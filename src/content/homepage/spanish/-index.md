@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: Capitol Law Partners | Abogados de Inmigración, Negocios y Sucesiones
+  title: Capitol Law Partners | Abogados de Inmigración y Negocios
   description: >-
     Capitol Law Partners ofrece asesoría legal confiable en negocios,
     inmigración, planificación patrimonial y propiedad intelectual. Agende su
@@ -248,7 +248,7 @@ cta:
       text: Contáctenos
       href: /es/contact
 seo:
-  title: Capitol Law Partners | Abogados de Inmigración, Negocios y Sucesiones
+  title: Capitol Law Partners | Abogados de Inmigración y Negocios
   description: >-
     Capitol Law Partners ofrece asesoría legal confiable en negocios,
     inmigración, planificación patrimonial y propiedad intelectual. Agende su

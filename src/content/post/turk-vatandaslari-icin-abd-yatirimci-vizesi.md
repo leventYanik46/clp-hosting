@@ -4,6 +4,7 @@ excerpt: >-
   Türkiye bir E-2 antlaşma ülkesi olduğundan Türk yatırımcıların pek çok ülkeden daha fazla seçeneği vardır. E-2, E-1, EB-5, L-1A ve EB-1C yollarını karşılaştırıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: investor-visa-options-turkish-citizens
 service: investor-and-treaty-visas
 tags:
   - Immigration

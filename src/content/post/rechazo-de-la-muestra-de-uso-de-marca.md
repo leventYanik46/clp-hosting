@@ -4,6 +4,7 @@ excerpt: >-
   Un rechazo de la muestra de uso significa que la USPTO no ve su marca en uso real. Las causas comunes, cómo es una muestra aceptable y cómo corregir el problema.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-specimen-refusal-how-to-fix
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

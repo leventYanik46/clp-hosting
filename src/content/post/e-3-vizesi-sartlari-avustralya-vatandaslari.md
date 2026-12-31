@@ -4,6 +4,7 @@ excerpt: >-
   Avustralya vatandaşlığı, uzmanlık gerektiren bir meslekte iş teklifi, onaylı bir LCA ve uygun bir diploma. E-3 şartlarının her birinin nasıl değerlendirildiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-3-visa-requirements-australian-citizens
 service: e-3-visa
 tags:
   - Immigration

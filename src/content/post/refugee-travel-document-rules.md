@@ -4,6 +4,7 @@ excerpt: >-
   A refugee travel document replaces the passport of the country you fled. Here is who needs one, how to apply on Form I-131, and why going home can end asylum.
 category: Immigration Law
 lang: en
+translationGroup: refugee-travel-document-rules
 service: travel-and-reentry-permits
 tags:
   - Immigration

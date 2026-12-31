@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las RFE en casos R-1 se deben a vacíos del empleador: la carta de exención fiscal, la declaración y la prueba de remuneración. Esta es la lista completa.
 category: Business Immigration Law
 lang: es
+translationGroup: r-1-visa-documents-employer-checklist
 service: r-1-visa
 tags:
   - Immigration

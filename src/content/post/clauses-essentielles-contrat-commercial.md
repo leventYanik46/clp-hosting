@@ -4,6 +4,7 @@ excerpt: >-
   Un contrat ne vaut que par les clauses qui décident de ce qui se passe en cas de problème. Les clauses que tout accord commercial devrait contenir, et pourquoi.
 category: Corporate & Business Law
 lang: fr
+translationGroup: essential-business-contract-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

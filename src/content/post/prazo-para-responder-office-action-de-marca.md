@@ -4,6 +4,7 @@ excerpt: >-
   A maioria das office actions do USPTO deve ser respondida em três meses a partir da data de emissão, com uma prorrogação paga. O que o prazo cobre e quanto custa perdê-lo.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-office-action-response-deadline
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   No existe una marca mundial. El registro internacional de marca obliga a elegir, para cada mercado, entre una solicitud por la vía de Madrid y solicitudes nacionales directas.
 category: Intellectual Property
 lang: es
+translationGroup: madrid-protocol-vs-direct-national-filing
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

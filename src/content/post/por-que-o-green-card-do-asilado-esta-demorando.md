@@ -4,6 +4,7 @@ excerpt: >-
   A demora no I-485 do asilado costuma vir de verificações de antecedentes, revisão do processo de asilo ou I-693 ausente. Como ler os sinais, quando consultar e quando processar.
 category: Immigration Law
 lang: pt
+translationGroup: why-asylee-green-card-taking-so-long
 service: green-card-through-asylum
 tags:
   - Immigration

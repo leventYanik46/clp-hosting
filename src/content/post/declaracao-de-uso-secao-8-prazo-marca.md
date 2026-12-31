@@ -4,6 +4,7 @@ excerpt: >-
   A sua primeira declaração de uso da Seção 8 vence entre o quinto e o sexto aniversário do registro. Se você perder o prazo e o período de tolerância, o registro é cancelado.
 category: Intellectual Property
 lang: pt
+translationGroup: section-8-declaration-of-use-deadline
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

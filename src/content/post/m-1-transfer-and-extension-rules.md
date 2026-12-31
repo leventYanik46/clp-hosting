@@ -4,6 +4,7 @@ excerpt: >-
   M-1 students can transfer schools only in the first six months and extend stay only up to three years total. Both require Form I-539 and a DSO-endorsed I-20.
 category: Immigration Law
 lang: en
+translationGroup: m-1-transfer-and-extension-rules
 service: m-1-visa
 tags:
   - Immigration

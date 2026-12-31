@@ -4,6 +4,7 @@ excerpt: >-
   L-1B employees cannot use the EB-1C manager route, so most go through PERM or a national interest waiver. Here is how each path works with the L-1B clock.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1b-to-green-card-options
 service: l-1b-visa
 tags:
   - Immigration

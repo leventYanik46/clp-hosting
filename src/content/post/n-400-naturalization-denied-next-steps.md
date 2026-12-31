@@ -4,6 +4,7 @@ excerpt: >-
   USCIS denied your N-400. Here is what the denial notice means, the 30-day deadline to request a hearing, and when refiling is the better move.
 category: Immigration Law
 lang: en
+translationGroup: n-400-naturalization-denied-next-steps
 service: citizenship-and-naturalization
 tags:
   - Immigration

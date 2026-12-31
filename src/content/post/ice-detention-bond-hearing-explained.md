@@ -4,6 +4,7 @@ excerpt: >-
   The bond hearing is separate from the removal case. The judge asks two questions: is this person a danger, and will they show up? Here is how to answer both.
 category: Immigration Law
 lang: en
+translationGroup: ice-detention-bond-hearing-explained
 service: immigration-detention-and-bond
 tags:
   - Immigration

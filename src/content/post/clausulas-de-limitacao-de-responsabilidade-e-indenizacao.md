@@ -4,6 +4,7 @@ excerpt: >-
   O teto de responsabilidade, a renúncia a danos consequenciais e a indenização decidem quem paga quando um negócio dá errado. Como cada um funciona e quais exceções negociar.
 category: Corporate & Business Law
 lang: pt
+translationGroup: limitation-of-liability-indemnification-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

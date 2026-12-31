@@ -4,6 +4,7 @@ excerpt: >-
   As duas categorias permitem protocolar sem empregador, mas avaliam coisas diferentes. Veja como o EB-1A e o EB-2 NIW se diferenciam em padrão, provas e espera.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1a-vs-eb-2-niw-comparison
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

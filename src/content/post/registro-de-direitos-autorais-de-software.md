@@ -4,6 +4,7 @@ excerpt: >-
   Sim. O código-fonte é uma obra literária, mas as regras de depósito, as opções para segredos comerciais e a estratégia de versões definem o valor do registro. Veja como.
 category: Intellectual Property
 lang: pt
+translationGroup: copyright-registration-for-software
 service: copyright-registration
 tags:
   - Intellectual Property

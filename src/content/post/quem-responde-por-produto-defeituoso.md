@@ -4,6 +4,7 @@ excerpt: >-
   Quem responde por produto defeituoso pode incluir o fabricante, o fabricante de um componente, o importador, a loja e, às vezes, o instalador ou o locador.
 category: Personal Injury Law
 lang: pt
+translationGroup: who-is-liable-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

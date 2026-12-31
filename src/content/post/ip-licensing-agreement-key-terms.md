@@ -4,6 +4,7 @@ excerpt: >-
   Grant scope, exclusivity, territory, royalties, quality control, and termination decide whether a license builds value or gives it away. Here is each term.
 category: Intellectual Property
 lang: en
+translationGroup: ip-licensing-agreement-key-terms
 service: ip-law
 tags:
   - Intellectual Property

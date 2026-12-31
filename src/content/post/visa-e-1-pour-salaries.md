@@ -4,6 +4,7 @@ excerpt: >-
   Une société de négoce de traité peut faire venir son personnel sous visa E-1, mais seulement s'il partage sa nationalité et occupe un poste de direction, d'encadrement ou essentiel.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-1-visa-for-employees
 service: e-1-visa
 tags:
   - Immigration

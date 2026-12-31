@@ -4,6 +4,7 @@ excerpt: >-
   Due diligence süreniz, herhangi bir nedenle işlemden çekilebileceğiniz tek dönemdir. Tapu, arazi ölçümü, imar, çevre, kira sözleşmeleri ve diğer başlıklarda neleri incelemeniz gerektiğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: commercial-property-due-diligence-checklist
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

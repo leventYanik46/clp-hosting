@@ -100,7 +100,7 @@ seo:
   strategy:
     internalLinks:
       - /pt/perdao-provisorio-i-601a-como-funciona
-  title: "Imigração Baseada em Família | Servicos Juridicos da Capitol Law Partners"
+  title: "Imigração Baseada em Família | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Protocolos claros e ágeis que mantêm famílias unidas por meio de petições,
     dispensas e processamento consular.

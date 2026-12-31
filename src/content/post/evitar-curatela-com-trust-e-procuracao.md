@@ -4,6 +4,7 @@ excerpt: >-
   Uma procuração duradoura e um trust revogável com os bens transferidos, assinados enquanto há capacidade, mantêm a maioria das famílias longe da curatela. Como cada um funciona.
 category: Trusts & Estates
 lang: pt
+translationGroup: avoid-conservatorship-trust-power-of-attorney
 service: conservatorship
 tags:
   - Estate Planning

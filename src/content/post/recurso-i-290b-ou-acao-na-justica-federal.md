@@ -4,6 +4,7 @@ excerpt: >-
   O Formulário I-290B mantém a disputa dentro do USCIS e permite acrescentar provas. A ação pela APA põe um juiz no comando, mas congela os autos. Como escolher.
 category: Immigration Law
 lang: pt
+translationGroup: i-290b-appeal-vs-federal-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

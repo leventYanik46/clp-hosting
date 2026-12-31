@@ -4,6 +4,7 @@ excerpt: >-
   Un fideicomiso revocable no protege nada frente a los acreedores porque usted sigue controlándolo. Uno irrevocable sí puede, a costa del control. Vea cómo sopesarlo.
 category: Trusts & Estates
 lang: es
+translationGroup: revocable-vs-irrevocable-trust-asset-protection
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

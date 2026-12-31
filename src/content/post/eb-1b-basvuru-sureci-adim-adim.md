@@ -4,6 +4,7 @@ excerpt: >-
   Bölümün sponsor olmayı kabul ettiği günden green card'ın geldiği güne kadar bir EB-1B dosyasında neler olur ve her aşamada tarafların ne yapması gerekir?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1b-process-step-by-step
 service: eb-1b-green-card
 tags:
   - Immigration

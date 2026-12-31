@@ -4,6 +4,7 @@ excerpt: >-
   Un groupe social particulier doit partager un trait immuable, être défini avec précision et socialement distinct. Fonctionnement du critère et définition du groupe.
 category: Immigration Law
 lang: fr
+translationGroup: particular-social-group-asylum-explained
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

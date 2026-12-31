@@ -4,6 +4,7 @@ excerpt: >-
   A trademark availability opinion turns a search report into a legal judgment: which marks matter, how much risk each poses, and what to do next before you file.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-availability-opinion-explained
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

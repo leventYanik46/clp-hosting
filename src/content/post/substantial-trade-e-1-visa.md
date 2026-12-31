@@ -4,6 +4,7 @@ excerpt: >-
   There is no dollar minimum for E-1 trade. Officers weigh volume, frequency, and whether most of your international trade runs to one treaty country.
 category: Business Immigration Law
 lang: en
+translationGroup: substantial-trade-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

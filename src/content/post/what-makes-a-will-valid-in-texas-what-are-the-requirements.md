@@ -29,8 +29,6 @@ seo:
     https://capitollawpartners.com/what-makes-a-will-valid-in-texas-what-are-the-requirements
   title: "Texas Will Requirements: What Makes a Will Legal"
 ---
-# **What Makes a Will Valid in Texas? What are the Requirements?**
-
 ### **Why Having a Valid Will in Texas Matters**
 
 Creating a legally valid Will in Texas is one of the most important steps to protect your loved ones and ensure your assets are distributed according to your wishes.

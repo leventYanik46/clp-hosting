@@ -4,6 +4,7 @@ excerpt: >-
   Ebeveyn için sunulan I-130'a evraklar üzerinden karar verilir. Anne, doğum belgesinde adı geçmeyen baba, üvey ebeveyn ve evlat edinen ebeveyn için gereken kanıtlar.
 category: Immigration Law
 lang: tr
+translationGroup: i-130-petition-for-parents-documents
 service: green-card-for-parents
 tags:
   - Immigration

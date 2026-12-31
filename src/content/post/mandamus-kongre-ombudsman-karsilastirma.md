@@ -4,7 +4,8 @@ excerpt: >-
   Takılmış göçmenlik davaları için üç ana aracı karşılaştırma: mandamus, kongre soruşturması ve USCIS ombudsmanı.
 category: Immigration Law
 lang: tr
-author: "Attorney Sena Sahin"
+translationGroup: mandamus-vs-congressional-inquiry
+author: Sena Sahin
 tags:
   - Immigration
 image: /images/mandamus-kongre-ombudsman-karsilastirma.jpg
@@ -12,13 +13,13 @@ publishDate: 2026-10-23T12:00:06.730-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/mandamus-kongre-ombudsman-karsilastirma
   description: >-
-    Takilan gocmenlik davalari icin mandamus, kongre sorusturmasi ve ombudsmani karsilastirin, hangisinin uygun oldugunu ogrenin.
-  title: "Mandamus, Kongre Sorusturmasi, Ombudsman Karsilastirmasi"
+    Takılan göçmenlik davaları için mandamus, kongre soruşturması ve ombudsmanı karşılaştırın, hangisinin uygun olduğunu öğrenin.
+  title: "Mandamus, Kongre Soruşturması, Ombudsman Karşılaştırması"
 seo:
   description: >-
-    Takilan gocmenlik davalari icin mandamus, kongre sorusturmasi ve ombudsmani karsilastirin, hangisinin uygun oldugunu ogrenin.
+    Takılan göçmenlik davaları için mandamus, kongre soruşturması ve ombudsmanı karşılaştırın, hangisinin uygun olduğunu öğrenin.
   canonicalOverride: https://capitollawpartners.com/tr/mandamus-kongre-ombudsman-karsilastirma
-  title: "Mandamus, Kongre Sorusturmasi, Ombudsman Karsilastirmasi"
+  title: "Mandamus, Kongre Soruşturması, Ombudsman Karşılaştırması"
 ---
 ## Takılmış Bir Göçmenlik Davası İçin Üç Araç
 
@@ -38,21 +39,21 @@ Vatandaşlık ve Göçmenlik Hizmetleri Ombudsmanı, İç Güvenlik Bakanlığı
 
 ## Kongre Soruşturması
 
-Her Kongre üyesi, göçmenlik davası soruşturmalarını yürüten bir seçmen hizmetleri ofisine sahiptir. ABD Temsilcinizin veya Senatörünüzn ofisiyle iletişime geçersiniz, gizlilik onay formunu doldurursunuz ve sizin adınıza USCIS'e soruşturma gönderirler.
+Her Kongre üyesi, göçmenlik davası soruşturmalarını yürüten bir seçmen hizmetleri ofisine sahiptir. ABD Temsilcinizin veya Senatörünüzün ofisiyle iletişime geçersiniz, gizlilik onay formunu doldurursunuz ve sizin adınıza USCIS'e soruşturma gönderirler.
 
 **Nasıl çalışır:** Kongre ofisi USCIS Kongre İlişkileri Birimi ile iletişime geçer. USCIS kongre ofisine durum güncellemesi ile yanıt verir. Ofis bilgiyi size iletir.
 
 **Artıları:** Ücretsiz. Kurumsal ağırlık taşır. Genellikle gecikmenin nedeniyle ilgili spesifik durum güncellemesi üretir. Gelecekteki mandamus eylemi için güçlü belge izi oluşturur.
 
-**Eksileri:** Ombudsman gibi soruşturmanın bağlayıcı yetkisi yoktur. USCIS "hala işleniyor" diye yanıt verebilir ve mesele orada kalır.
+**Eksileri:** Ombudsman gibi soruşturmanın bağlayıcı yetkisi yoktur. USCIS "hâlâ işleniyor" diye yanıt verebilir ve mesele orada kalır.
 
 **En uygun:** Önemli ölçüde gecikmiş davalar, özellikle ombudsman girişiminin sonuç vermediği durumlar.
 
 ## Mandamus Davası
 
-Mandamus eylemi, 28 U.S.C. Bölüm 1361 kapsamında bir hakimden USCIS'e davanızı karara bağlamasını emretmesini isteyen federal davadır. Diğer iki seçeneğin aksine, bu çekişmeli bir hukuki süreçtir.
+Mandamus eylemi, 28 U.S.C. Bölüm 1361 kapsamında bir hâkimden USCIS'e davanızı karara bağlamasını emretmesini isteyen federal davadır. Diğer iki seçeneğin aksine, bu çekişmeli bir hukuki süreçtir.
 
-**Nasıl çalışır:** Avukat, USCIS yetkililerini davalı olarak adlandıran şikayeti hazırlar ve federal bölge mahkemesinde dosyalar. Hükümetin yanıt vermesi için 60 günü vardır. Birçok davada, dosyalamanın kendisi USCIS'i dava ilerlemeden önce başvuru üzerinde harekete geçmeye yönlendirir.
+**Nasıl çalışır:** Avukat, USCIS yetkililerini davalı olarak adlandıran şikâyeti hazırlar ve federal bölge mahkemesinde dosyalar. Hükümetin yanıt vermesi için 60 günü vardır. Birçok davada, dosyalamanın kendisi USCIS'i dava ilerlemeden önce başvuru üzerinde harekete geçmeye yönlendirir.
 
 **Artıları:** Gerçek yaptırım gücüne sahip tek seçenek. Karar üretmede en yüksek başarı oranına sahiptir. "Roket etkisi" birçok davanın aylar değil haftalar içinde çözüldüğü anlamına gelir.
 

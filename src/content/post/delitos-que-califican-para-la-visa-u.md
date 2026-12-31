@@ -4,6 +4,7 @@ excerpt: >-
   La visa U protege a víctimas de más de dos docenas de delitos enumerados que sufrieron un daño sustancial y ayudaron a las autoridades. Qué incluye la lista y quién cuenta.
 category: Immigration Law
 lang: es
+translationGroup: u-visa-qualifying-crimes-list
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

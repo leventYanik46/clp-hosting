@@ -4,6 +4,7 @@ excerpt: >-
   Dış hukuk müşaviri sözleşmeleri inceler, istihdam ve uyum sorularını yanıtlar, kurumsal kayıtları güncel tutar ve sorunları erkenden fark eder.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: what-outside-general-counsel-does
 service: general-counsel-services
 tags:
   - Business law

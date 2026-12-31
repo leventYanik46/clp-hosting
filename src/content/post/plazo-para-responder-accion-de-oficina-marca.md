@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las acciones de oficina de la USPTO deben contestarse dentro de los tres meses siguientes a su emisión, con una prórroga pagada. Qué cubre el plazo y qué cuesta perderlo.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-office-action-response-deadline
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

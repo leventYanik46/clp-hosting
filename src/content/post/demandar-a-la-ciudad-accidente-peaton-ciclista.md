@@ -4,6 +4,7 @@ excerpt: >-
   Puede demandar a la ciudad por un accidente de peatón o ciclista causado por un cruce, semáforo o bache defectuoso, pero antes vencen avisos de 90 días a seis meses.
 category: Personal Injury Law
 lang: es
+translationGroup: sue-the-city-pedestrian-bike-crash
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

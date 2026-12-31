@@ -4,6 +4,7 @@ excerpt: >-
   Yaya veya bisikletli yaralanmasında birden fazla poliçe ödeme yapabilir: sürücünün sorumluluk poliçesi, kendi otomobil poliçeniz, New York'ta no-fault ve sağlık sigortası.
 category: Personal Injury Law
 lang: tr
+translationGroup: which-insurance-pays-pedestrian-cyclist-injury
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

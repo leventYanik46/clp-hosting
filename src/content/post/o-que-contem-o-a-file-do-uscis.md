@@ -4,6 +4,7 @@ excerpt: >-
   O A-file é o registro principal que o USCIS mantém sobre você: pedidos, decisões, anotações de entrevistas, declarações juramentadas e ordens. O que contém e como ler.
 category: Immigration Law
 lang: pt
+translationGroup: what-is-in-your-a-file
 service: foia-requests
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Half-siblings, step-siblings and adopted siblings can all qualify for an F4 petition, but each relationship has its own test and its own evidence problem.
 category: Immigration Law
 lang: en
+translationGroup: half-sibling-step-sibling-green-card
 service: sibling-green-card
 tags:
   - Immigration

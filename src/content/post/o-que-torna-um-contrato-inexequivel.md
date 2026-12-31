@@ -4,6 +4,7 @@ excerpt: >-
   Um documento assinado nem sempre é vinculante. Os defeitos que tornam um contrato inexequível, da falta de poderes a termos vagos, e como evitá-los.
 category: Corporate & Business Law
 lang: pt
+translationGroup: what-makes-contract-unenforceable
 service: contract-drafting-review-negotiation
 tags:
   - Business law

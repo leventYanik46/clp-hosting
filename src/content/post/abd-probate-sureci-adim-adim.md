@@ -4,6 +4,7 @@ excerpt: >-
   Probate belirli bir sırayla ilerler: terekenin açılması, bildirim, envanter, alacaklılar, vergiler ve dağıtım. Her adımı ve süreci neyin yavaşlattığını açıklıyoruz.
 category: Trusts & Estates
 lang: tr
+translationGroup: how-probate-works-step-by-step
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

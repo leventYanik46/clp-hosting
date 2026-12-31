@@ -4,6 +4,7 @@ excerpt: >-
   O empregador H-2A precisa oferecer moradia gratuita e inspecionada aos trabalhadores que não podem voltar para casa todos os dias. Veja quais padrões se aplicam e o que atrasa a certificação.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2a-housing-requirements
 service: h-2a-visa
 tags:
   - Immigration

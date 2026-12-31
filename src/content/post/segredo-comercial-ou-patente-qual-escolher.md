@@ -4,6 +4,7 @@ excerpt: >-
   A patente dá vinte anos de exclusividade em troca da divulgação. O segredo comercial pode durar para sempre, mas morre com a engenharia reversa. Veja como escolher.
 category: Intellectual Property
 lang: pt
+translationGroup: trade-secret-vs-patent-protection
 service: trade-secret-protection
 tags:
   - Intellectual Property

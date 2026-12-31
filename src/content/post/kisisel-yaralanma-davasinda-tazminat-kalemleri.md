@@ -4,6 +4,7 @@ excerpt: >-
   Kişisel yaralanma tazminatı tıbbi faturaları, gelir kaybını, acıyı ve bazen cezalandırmayı kapsar. Her kalemin neyi gerektirdiğini ve rehin haklarının ödemeyi nasıl küçülttüğünü anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: damages-in-personal-injury-case
 service: personal-injury-law
 tags:
   - Personal Injury

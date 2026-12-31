@@ -4,6 +4,7 @@ excerpt: >-
   Pour tout reportage aux États-Unis, un journaliste a besoin d'un visa I, et non d'un B-1 ou de l'ESTA. Les équipes de divertissement ont besoin d'un visa O ou P. Comment savoir lequel s'applique.
 category: Business Immigration Law
 lang: fr
+translationGroup: i-visa-vs-b1-vs-o1-media
 service: i-visa
 tags:
   - Immigration

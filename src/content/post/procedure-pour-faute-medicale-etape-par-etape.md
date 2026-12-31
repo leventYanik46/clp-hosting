@@ -4,6 +4,7 @@ excerpt: >-
   Une procédure pour faute médicale passe par l'examen des dossiers, la sélection d'un expert, l'avis préalable, l'assignation, la discovery, la médiation et le procès.
 category: Personal Injury Law
 lang: fr
+translationGroup: medical-malpractice-case-step-by-step
 service: medical-negligence
 tags:
   - Personal Injury

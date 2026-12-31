@@ -4,6 +4,7 @@ excerpt: >-
   Un document signé n'est pas toujours un contrat contraignant. Les vices qui rendent un contrat non exécutoire, du défaut de pouvoir aux termes imprécis, et comment les éviter.
 category: Corporate & Business Law
 lang: fr
+translationGroup: what-makes-contract-unenforceable
 service: contract-drafting-review-negotiation
 tags:
   - Business law

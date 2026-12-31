@@ -4,6 +4,7 @@ excerpt: >-
   La declaración de asilo fija el registro con el que se medirá su entrevista. Cómo estructurarla, cuánto detalle incluir y cómo corroborarla.
 category: Immigration Law
 lang: es
+translationGroup: how-to-write-asylum-declaration
 service: affirmative-asylum-applications
 tags:
   - Immigration

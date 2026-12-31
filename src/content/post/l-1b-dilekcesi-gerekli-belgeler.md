@@ -4,6 +4,7 @@ excerpt: >-
   L-1B dilekçesi; şirketler arası bağın, yurt dışındaki bir yılın ve çalışanın özel bilgisinin kanıtını gerektirir. Bu kontrol listesi neyin, neden toplanacağını gösterir.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1b-petition-documents-checklist
 service: l-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Después de la entrevista de asilo, USCIS puede conceder el asilo, remitirlo a la corte de inmigración o emitir un aviso de intención de denegar. Qué significa cada opción y qué sigue.
 category: Immigration Law
 lang: es
+translationGroup: what-happens-after-asylum-interview
 service: affirmative-asylum-applications
 tags:
   - Immigration

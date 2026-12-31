@@ -4,6 +4,7 @@ excerpt: >-
   As-is, satıcının hiçbir şeyi onarmayacağı anlamına gelir; alıcının her türlü talepten vazgeçtiği anlamına gelmez. Maddenin ne yaptığını, neyi yapamayacağını ve nasıl pazarlık edileceğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: as-is-clause-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

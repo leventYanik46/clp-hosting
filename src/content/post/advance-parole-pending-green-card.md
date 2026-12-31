@@ -4,6 +4,7 @@ excerpt: >-
   Leaving with a pending I-485 and no advance parole abandons the case. Here is how Form I-131 works, what Arrabally protects, and who should stay home.
 category: Immigration Law
 lang: en
+translationGroup: advance-parole-pending-green-card
 service: travel-and-reentry-permits
 tags:
   - Immigration

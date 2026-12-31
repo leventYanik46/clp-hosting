@@ -4,6 +4,7 @@ excerpt: >-
   Aucun nombre de mois ne rend à lui seul un retard de l'USCIS déraisonnable. Les tribunaux pèsent six critères TRAC, et les preuves que vous apportez pour chacun décident de l'issue.
 category: Immigration Law
 lang: fr
+translationGroup: how-courts-decide-uscis-delay-unreasonable
 service: immigration-mandamus
 tags:
   - Immigration

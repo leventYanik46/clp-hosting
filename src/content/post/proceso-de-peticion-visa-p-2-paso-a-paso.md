@@ -4,6 +4,7 @@ excerpt: >-
   Desde la consulta con el sindicato hasta la entrevista consular, este es el orden de los pasos de una petición P-2 y el origen habitual de los retrasos.
 category: Business Immigration Law
 lang: es
+translationGroup: p-2-visa-petition-process-steps
 service: p-2-visa
 tags:
   - Immigration

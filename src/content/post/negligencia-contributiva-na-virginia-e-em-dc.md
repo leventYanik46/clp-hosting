@@ -4,6 +4,7 @@ excerpt: >-
   Na Virginia e em DC, qualquer parcela de culpa pode anular um pedido por lesão. Entenda como a regra funciona, as exceções e como a regra comparativa de New York difere.
 category: Personal Injury Law
 lang: pt
+translationGroup: contributory-negligence-virginia-dc-explained
 service: personal-injury-law
 tags:
   - Personal Injury

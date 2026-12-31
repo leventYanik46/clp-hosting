@@ -4,6 +4,7 @@ excerpt: >-
   Una auditoría posterior al registro de la USPTO le pide probar el uso de productos adicionales de su declaración de la Sección 8. Si no responde, se cancela todo el registro.
 category: Intellectual Property
 lang: es
+translationGroup: uspto-post-registration-audit-response
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

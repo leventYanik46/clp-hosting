@@ -4,6 +4,7 @@ excerpt: >-
   The A-file is the master record USCIS keeps on you: applications, decisions, interview notes, sworn statements and orders. What it holds and how to read it.
 category: Immigration Law
 lang: en
+translationGroup: what-is-in-your-a-file
 service: foia-requests
 tags:
   - Immigration

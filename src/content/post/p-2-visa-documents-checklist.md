@@ -4,6 +4,7 @@ excerpt: >-
   The exchange agreement, a sponsor statement, proof of comparable skills, union papers, and contracts: the P-2 evidence list and what triggers an RFE.
 category: Business Immigration Law
 lang: en
+translationGroup: p-2-visa-documents-checklist
 service: p-2-visa
 tags:
   - Immigration

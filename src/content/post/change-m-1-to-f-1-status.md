@@ -4,6 +4,7 @@ excerpt: >-
   M-1 students cannot change to F-1 inside the United States, or to H status if the vocational training is what qualifies them. Here are the routes that remain.
 category: Immigration Law
 lang: en
+translationGroup: change-m-1-to-f-1-status
 service: m-1-visa
 tags:
   - Immigration

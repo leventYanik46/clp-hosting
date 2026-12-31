@@ -4,6 +4,7 @@ excerpt: >-
   Cancellation of removal is granted only by an immigration judge to people who meet every element. Here is who qualifies and what the hardship test demands.
 category: Immigration Law
 lang: en
+translationGroup: who-qualifies-cancellation-of-removal
 service: removal-defense
 tags:
   - Immigration

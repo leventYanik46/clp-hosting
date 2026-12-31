@@ -4,6 +4,7 @@ excerpt: >-
   Most immigration appeals must be filed within 30 days, and the Board counts receipt, not mailing. Here is every clock that starts when a decision issues.
 category: Immigration Law
 lang: en
+translationGroup: immigration-appeal-deadlines-explained
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

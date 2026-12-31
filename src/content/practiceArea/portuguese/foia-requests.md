@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Advogado de FOIA em Imigração | Registros do USCIS, ICE e EOIR"
+  title: "Advogado de FOIA em Imigração | Registros do USCIS e do ICE"
   description: >-
-    Advogados de FOIA em imigração para A-files do USCIS, registros do EOIR,
-    dossiês da CBP e do ICE e ações FOIA. Escritórios em Washington DC, Virgínia
-    e Nova York.
+    Advogados de FOIA em imigração para A-files do USCIS, registros do EOIR, da
+    CBP e do ICE e ações FOIA. Escritórios em Washington DC, Virgínia e Nova
+    York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -152,11 +152,11 @@ faq:
       dossiê pela FOIA para avaliar a solidez do caso subjacente e, depois,
       ajuizamos o mandamus se o atraso for injustificado e o caso for sólido.
 seo:
-  title: "Advogado de FOIA em Imigração | Registros do USCIS, ICE e EOIR"
+  title: "Advogado de FOIA em Imigração | Registros do USCIS e do ICE"
   description: >-
-    Advogados de FOIA em imigração para A-files do USCIS, registros do EOIR,
-    dossiês da CBP e do ICE e ações FOIA. Escritórios em Washington DC, Virgínia
-    e Nova York.
+    Advogados de FOIA em imigração para A-files do USCIS, registros do EOIR, da
+    CBP e do ICE e ações FOIA. Escritórios em Washington DC, Virgínia e Nova
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

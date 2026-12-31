@@ -7,6 +7,7 @@ excerpt: >-
   yardımcı olur. 
 category: Green Card
 lang: tr
+translationGroup: understanding-the-b-1-b-2-visitor-visa
 service: immigration-law
 image: /images/studentvisa-attorney.jpg
 imageWidth: 6720
@@ -93,11 +94,11 @@ Capitol Law Partners olarak, müşterilerimize B-1/B-2 vize sürecinin her ad
 
 \-Gelecekte ABD'de çalışma veya ikamet isteniyorsa, uzun vadeli göçmenlik stratejisi sunmak.  
 
-Deneyimimiz, başvurunuzun sadece işleme alınmasını değil, başarıya ulaşmasını da garanti eder. 
+Deneyimimizle, başvurunuzu eksiksiz ve tutarlı bir dosyayla sunmanıza yardımcı oluruz. 
 
 Şimdi Bizimle İletişime Geçin. 
 
-📍İstanbul, Washington, D.C., Chicago ve Virginia’da ofislerimiz bulunmaktadır.  
+📍İstanbul, Washington, D.C., New York ve Virginia’da ofislerimiz bulunmaktadır.  
 
 Bize Ulaşın. 
 

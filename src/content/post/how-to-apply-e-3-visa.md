@@ -4,6 +4,7 @@ excerpt: >-
   The E-3 process runs from the employer's LCA to your consular interview, or an I-129 change of status from inside the U.S. Here is each step in order.
 category: Business Immigration Law
 lang: en
+translationGroup: how-to-apply-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

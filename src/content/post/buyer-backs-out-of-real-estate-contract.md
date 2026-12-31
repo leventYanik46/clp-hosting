@@ -4,6 +4,7 @@ excerpt: >-
   Backing out inside a contingency costs nothing. Backing out after the deadlines can cost the deposit or more. Here is what the contract and the law allow.
 category: Real Estate
 lang: en
+translationGroup: buyer-backs-out-of-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

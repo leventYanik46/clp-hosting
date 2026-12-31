@@ -4,6 +4,7 @@ excerpt: >-
   O SIJS é para crianças e jovens menores de 21 anos que não podem se reunir a um dos pais por abuso, negligência ou abandono. Veja os quatro requisitos e as armadilhas.
 category: Immigration Law
 lang: pt
+translationGroup: who-qualifies-for-sijs
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

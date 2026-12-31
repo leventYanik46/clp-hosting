@@ -4,6 +4,7 @@ excerpt: >-
   L-1B çalışanları EB-1C yönetici yolunu kullanamadığından çoğu PERM veya ulusal çıkar muafiyetiyle ilerler. Her yolun L-1B süresiyle nasıl işlediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1b-to-green-card-options
 service: l-1b-visa
 tags:
   - Immigration

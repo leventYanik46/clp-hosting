@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos RFEs e negativas de L-1B tem poucas causas, e a principal é a prova fraca de conhecimento especializado. Veja o que dá errado e como responder.
 category: Business Immigration Law
 lang: pt
+translationGroup: l-1b-rfe-denial-reasons
 service: l-1b-visa
 tags:
   - Immigration

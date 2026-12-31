@@ -4,6 +4,7 @@ excerpt: >-
   Negociar bem um contrato é preparação, não pose. Classifique o que importa, faça redlines justificados, troque em vez de ceder e mantenha o negócio andando.
 category: Corporate & Business Law
 lang: pt
+translationGroup: how-to-negotiate-business-contract
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: "Abogado de FOIA migratorio | Expedientes de USCIS, ICE y EOIR"
+  title: "Abogado de FOIA migratorio: expedientes de USCIS, ICE y EOIR"
   description: >-
     Abogados de FOIA migratorio para expedientes A de USCIS, registros de EOIR,
-    archivos de CBP e ICE y demandas FOIA. Oficinas en Washington DC, Virginia y
-    Nueva York.
+    CBP e ICE y demandas FOIA. Oficinas en Washington DC, Virginia y Nueva York.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -154,11 +153,10 @@ faq:
       expediente por FOIA para evaluar la solidez del caso de fondo y luego
       presentamos el mandamus si la demora es irrazonable y el caso es sólido.
 seo:
-  title: "Abogado de FOIA migratorio | Expedientes de USCIS, ICE y EOIR"
+  title: "Abogado de FOIA migratorio: expedientes de USCIS, ICE y EOIR"
   description: >-
     Abogados de FOIA migratorio para expedientes A de USCIS, registros de EOIR,
-    archivos de CBP e ICE y demandas FOIA. Oficinas en Washington DC, Virginia y
-    Nueva York.
+    CBP e ICE y demandas FOIA. Oficinas en Washington DC, Virginia y Nueva York.
   schema:
     mode: merge
     includeBreadcrumbs: true

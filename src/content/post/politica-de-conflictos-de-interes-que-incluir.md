@@ -4,6 +4,7 @@ excerpt: >-
   Una política de conflictos de interés debe definir a quién cubre, qué debe revelarse, quién decide y cómo se registra la decisión. Cada elemento y su razón de ser.
 category: Corporate & Business Law
 lang: es
+translationGroup: conflict-of-interest-policy-what-to-include
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

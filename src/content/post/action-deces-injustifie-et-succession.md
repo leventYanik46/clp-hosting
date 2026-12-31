@@ -4,6 +4,7 @@ excerpt: >-
   Une action pour décès injustifié passe par la procédure successorale : ouverture de la succession, nomination d'un représentant, approbation du règlement et répartition.
 category: Personal Injury Law
 lang: fr
+translationGroup: wrongful-death-claim-and-probate
 service: wrongful-death
 tags:
   - Personal Injury

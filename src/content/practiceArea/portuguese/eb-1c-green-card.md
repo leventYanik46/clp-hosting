@@ -100,7 +100,7 @@ seo:
       - /pt/green-card-eb-1c-sem-visto-l-1a
       - /pt/eb-1c-negado-motivos-rfe-opcoes
       - /pt/provas-i-140-eb-1c-lista-documentos
-  title: "Green Card EB-1C | Servicos Juridicos da Capitol Law Partners"
+  title: "Green Card EB-1C | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Residência permanente para executivos e gerentes multinacionais por meio de
     entidades americanas qualificadas.

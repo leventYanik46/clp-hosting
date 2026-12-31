@@ -4,6 +4,7 @@ excerpt: >-
   Les lettres ne remplacent pas les preuves, mais des lettres faibles coulent de bons dossiers. Qui doit écrire, que dire et comment l'USCIS lit ces lettres.
 category: Business Immigration Law
 lang: fr
+translationGroup: recommendation-letters-extraordinary-ability
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

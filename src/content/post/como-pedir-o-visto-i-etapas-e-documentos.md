@@ -4,6 +4,7 @@ excerpt: >-
   Não há petição ao USCIS para o visto I. O pedido é feito no consulado, com o DS-160, uma carta do empregador e as credenciais de imprensa. Veja a sequência.
 category: Business Immigration Law
 lang: pt
+translationGroup: i-visa-application-steps-documents
 service: i-visa
 tags:
   - Immigration

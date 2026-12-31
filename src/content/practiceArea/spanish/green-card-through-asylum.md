@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de Green Card por Asilo | Formulario I-485 para Asilados"
+  title: "Abogado de Green Card por Asilo | I-485 para Asilados"
   description: >-
     Abogados de green card para asilados: Formulario I-485 un año después del
     asilo, perdones, viajes y familia. Oficinas en Washington DC, Virginia y Nueva York.
@@ -178,7 +178,7 @@ faq:
       asilo, y esa es una de las razones por las que animamos a los asilados a
       ajustar su estatus pronto.
 seo:
-  title: "Abogado de Green Card por Asilo | Formulario I-485 para Asilados"
+  title: "Abogado de Green Card por Asilo | I-485 para Asilados"
   description: >-
     Abogados de green card para asilados: Formulario I-485 un año después del
     asilo, perdones, viajes y familia. Oficinas en Washington DC, Virginia y Nueva York.

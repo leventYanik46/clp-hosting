@@ -4,6 +4,7 @@ excerpt: >-
   Yabancı bir kişi ABD'deki bir gayrimenkulü sattığında, alıcı satış bedelinin bir kısmını kesip IRS'e göndermek zorundadır. FIRPTA'nın nasıl işlediğini ve stopajın nasıl azaltılabileceğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: firpta-withholding-foreign-seller
 service: real-estate
 tags:
   - Real Estate

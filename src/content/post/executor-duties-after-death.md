@@ -4,6 +4,7 @@ excerpt: >-
   An executor secures assets, notifies creditors, pays debts and taxes, accounts to the court, and distributes the estate. Here is the full list and where liability hides.
 category: Trusts & Estates
 lang: en
+translationGroup: executor-duties-after-death
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

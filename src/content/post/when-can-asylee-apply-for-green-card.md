@@ -4,6 +4,7 @@ excerpt: >-
   An asylee can file Form I-485 after one year of physical presence following the grant. Which date starts the clock, how travel counts, and when family files.
 category: Immigration Law
 lang: en
+translationGroup: when-can-asylee-apply-for-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

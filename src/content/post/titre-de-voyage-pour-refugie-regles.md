@@ -4,6 +4,7 @@ excerpt: >-
   Le titre de voyage pour réfugié remplace le passeport du pays que vous avez fui. Qui en a besoin, comment le demander sur formulaire I-131 et pourquoi un retour au pays peut mettre fin à l'asile.
 category: Immigration Law
 lang: fr
+translationGroup: refugee-travel-document-rules
 service: travel-and-reentry-permits
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Le L-1A nouveau bureau permet à une société étrangère d'envoyer un dirigeant ouvrir sa première implantation américaine. Ce qu'attend l'USCIS avant et après la première année.
 category: Business Immigration Law
 lang: fr
+translationGroup: new-office-l-1a-petition-requirements
 service: l-1a-visa
 tags:
   - Immigration

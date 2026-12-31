@@ -4,6 +4,7 @@ excerpt: >-
   Green card holders sponsor unmarried children under 21 in F2A. How the priority date, the Visa Bulletin, marriage and naturalization shape the wait.
 category: Immigration Law
 lang: en
+translationGroup: f2a-green-card-child-of-permanent-resident
 service: child-green-card
 tags:
   - Immigration

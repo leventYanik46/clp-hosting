@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des litiges de PI se terminent par une transaction, une licence ou un accord de coexistence. Voici comment négociation, médiation, arbitrage et TTAB se comparent au procès.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-dispute-mediation-arbitration-settlement
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

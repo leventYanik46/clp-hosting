@@ -4,6 +4,7 @@ excerpt: >-
   Indemnisation, plafond de responsabilité, assurance, sécurité des données et sortie : ces clauses décident qui paie quand la relation échoue. À vérifier avant de signer.
 category: Corporate & Business Law
 lang: fr
+translationGroup: vendor-contract-clauses-legal-risk
 service: risk-management-and-legal-compliance
 tags:
   - Business law

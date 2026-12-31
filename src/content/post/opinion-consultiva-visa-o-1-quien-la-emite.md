@@ -4,6 +4,7 @@ excerpt: >-
   Toda petición O-1 necesita la consulta de un grupo de pares, un sindicato o un experto. Qué debe decir la carta, quién puede firmarla y qué hacer si no hay grupo.
 category: Business Immigration Law
 lang: es
+translationGroup: o-1-advisory-opinion-who-provides-it
 service: o-1a-visa
 tags:
   - Immigration

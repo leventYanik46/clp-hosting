@@ -4,6 +4,7 @@ excerpt: >-
   F4 tiene una cantidad anual fija de visas, topes por país y muchas más peticiones que visas. Cómo leer el Boletín de Visas en un caso de hermanos y planificar la espera.
 category: Immigration Law
 lang: es
+translationGroup: f4-sibling-priority-date-wait
 service: sibling-green-card
 tags:
   - Immigration

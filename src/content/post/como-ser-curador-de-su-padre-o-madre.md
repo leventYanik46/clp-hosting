@@ -4,6 +4,7 @@ excerpt: >-
   Para ser curador de su padre o madre debe probar la incapacidad, demostrar su idoneidad, constituir una fianza y presentar un inventario. La secuencia y la preparación.
 category: Trusts & Estates
 lang: es
+translationGroup: how-to-become-conservator-for-parent
 service: conservatorship
 tags:
   - Estate Planning

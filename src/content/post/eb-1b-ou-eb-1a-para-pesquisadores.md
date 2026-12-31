@@ -4,6 +4,7 @@ excerpt: >-
   Dois critérios e um empregador, ou três critérios e independência. Como os pesquisadores devem comparar o EB-1B com o EB-1A e por que muitos protocolam os dois.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1b-vs-eb-1a-researchers
 service: eb-1b-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Locate the person with their A-number, request a bond hearing, and make sure they sign nothing. What families should do in the first 48 hours after an ICE arrest.
 category: Immigration Law
 lang: en
+translationGroup: get-someone-out-of-ice-detention
 service: immigration-detention-and-bond
 tags:
   - Immigration

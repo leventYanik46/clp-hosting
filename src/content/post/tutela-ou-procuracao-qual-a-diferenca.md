@@ -4,6 +4,7 @@ excerpt: >-
   A procuração é assinada por quem tem capacidade; a tutela é imposta pelo tribunal. O que cada uma cobre, quanto custa e o que ocorre quando as duas existem.
 category: Trusts & Estates
 lang: pt
+translationGroup: guardianship-vs-power-of-attorney
 service: legal-guardianship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   EB-2 needs an advanced degree or exceptional ability; EB-3 needs less. The Visa Bulletin, not prestige, often decides which is the faster line.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-3-vs-eb-2-which-category
 service: eb-3-green-card
 tags:
   - Immigration

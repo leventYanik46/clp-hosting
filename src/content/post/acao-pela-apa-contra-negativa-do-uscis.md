@@ -4,6 +4,7 @@ excerpt: >-
   A ação pela APA pede a um juiz federal que anule a negativa do USCIS que interpreta mal a lei ou ignora os autos. O tribunal revê o dossiê que o USCIS tinha, nada novo.
 category: Immigration Law
 lang: pt
+translationGroup: apa-lawsuit-uscis-denial
 service: immigration-litigation
 tags:
   - Immigration

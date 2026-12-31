@@ -4,6 +4,7 @@ excerpt: >-
   Se o USCIS, o ICE, a CBP ou o EOIR perde o prazo legal do seu pedido de registros, você pode ir à Justiça Federal. O que uma ação FOIA faz e quanto custa.
 category: Immigration Law
 lang: pt
+translationGroup: foia-lawsuit-immigration-records
 service: foia-requests
 tags:
   - Immigration

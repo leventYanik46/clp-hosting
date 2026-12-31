@@ -4,6 +4,7 @@ excerpt: >-
   E-1 ticareti için asgari bir dolar tutarı yoktur. Memurlar hacmi, sıklığı ve uluslararası ticaretinizin büyük kısmının tek bir antlaşma ülkesiyle yapılıp yapılmadığını tartar.
 category: Business Immigration Law
 lang: tr
+translationGroup: substantial-trade-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

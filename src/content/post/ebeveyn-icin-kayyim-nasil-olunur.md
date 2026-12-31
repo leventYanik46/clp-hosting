@@ -4,6 +4,7 @@ excerpt: >-
   Ebeveyniniz için kayyım olmak; ehliyetsizliği ispatlamayı, uygun kişi olduğunuzu göstermeyi, teminat yatırmayı ve envanter sunmayı gerektirir. Sıralama ve hazırlık.
 category: Trusts & Estates
 lang: tr
+translationGroup: how-to-become-conservator-for-parent
 service: conservatorship
 tags:
   - Estate Planning

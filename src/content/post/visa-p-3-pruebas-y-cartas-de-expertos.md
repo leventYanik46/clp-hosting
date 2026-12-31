@@ -4,6 +4,7 @@ excerpt: >-
   Una petición P-3 se sostiene con declaraciones de expertos y material publicado sobre la forma de arte. Esto es lo que debe decir cada anexo y qué omisiones provocan una RFE.
 category: Business Immigration Law
 lang: es
+translationGroup: p-3-visa-evidence-expert-letters
 service: p-3-visa
 tags:
   - Immigration

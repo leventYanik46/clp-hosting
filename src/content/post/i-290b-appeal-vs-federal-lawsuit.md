@@ -4,6 +4,7 @@ excerpt: >-
   Form I-290B keeps the fight inside USCIS and lets you add evidence. A federal APA suit puts a judge in charge but freezes the record. How to choose.
 category: Immigration Law
 lang: en
+translationGroup: i-290b-appeal-vs-federal-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

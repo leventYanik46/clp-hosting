@@ -4,6 +4,7 @@ excerpt: >-
   La R-1 se concede por hasta 30 meses, se extiende una vez hasta un total de cinco años y luego exige un año en el extranjero antes de volver a usarla. Así corre el reloj.
 category: Business Immigration Law
 lang: es
+translationGroup: r-1-visa-maximum-stay-extensions
 service: r-1-visa
 tags:
   - Immigration

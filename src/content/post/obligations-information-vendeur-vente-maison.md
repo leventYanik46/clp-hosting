@@ -4,6 +4,7 @@ excerpt: >-
   La Virginie laisse le vendeur presque muet ; New York exige une déclaration détaillée. Ce qu'il faut révéler selon la juridiction, et ce qu'aucun formulaire n'écarte.
 category: Real Estate
 lang: fr
+translationGroup: seller-disclosure-requirements-home-sale
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

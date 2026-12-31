@@ -4,6 +4,7 @@ excerpt: >-
   P-2 statüsü, her seferinde en fazla bir yıl olmak üzere değişim angajmanı süresince geçerlidir ve uzatılabilir. Bunun sizin ve aileniz için ne anlama geldiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-2-visa-duration-extensions-family
 service: p-2-visa
 tags:
   - Immigration

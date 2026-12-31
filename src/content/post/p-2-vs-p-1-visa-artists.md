@@ -4,6 +4,7 @@ excerpt: >-
   P-2 needs an exchange agreement; P-1B needs international recognition and a settled group. Here is how to choose the right one for a tour.
 category: Business Immigration Law
 lang: en
+translationGroup: p-2-vs-p-1-visa-artists
 service: p-2-visa
 tags:
   - Immigration

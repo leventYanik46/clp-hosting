@@ -1,7 +1,8 @@
 ---
-title: FIFA Dunya Kupasi 2026 Topluluk Etkinligi
-excerpt: Capitol Law Partners ile FIFA Dunya Kupasi 2026 doneminde mac izleme, networking ve hukuki bilgilendirme etkinligine katilin.
+title: FIFA Dünya Kupası 2026 Topluluk Etkinliği
+excerpt: Capitol Law Partners ile FIFA Dünya Kupası 2026 döneminde maç izleme, networking ve hukuki bilgilendirme etkinliğine katılın.
 lang: tr
+translationGroup: fifa-world-cup-2026-community-event
 image: ~/assets/images/world-cup.jpg
 category: World Cup Event
 tags:
@@ -10,21 +11,21 @@ tags:
 publishDate: 2026-06-01T14:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/events/fifa-dunya-kupasi-2026-topluluk-etkinligi
-  description: FIFA Dunya Kupasi 2026 topluluk etkinligimize katilarak mac izleme, networking ve pratik hukuki bilgilerden yararlanin.
-  title: "FIFA Dunya Kupasi 2026 Topluluk Etkinligi | Capitol Law Partners Etkinligi"
+  description: FIFA Dünya Kupası 2026 topluluk etkinliğimize katılarak maç izleme ve networking fırsatları ile pratik hukuki bilgilerden yararlanın.
+  title: "FIFA Dünya Kupası 2026 Topluluk Etkinliği"
 seo:
-  title: "FIFA Dunya Kupasi 2026 Topluluk Etkinligi | Capitol Law Partners Etkinligi"
-  description: FIFA Dunya Kupasi 2026 topluluk etkinligimize katilarak mac izleme, networking ve pratik hukuki bilgilerden yararlanin.
+  title: "FIFA Dünya Kupası 2026 Topluluk Etkinliği"
+  description: FIFA Dünya Kupası 2026 topluluk etkinliğimize katılarak maç izleme ve networking fırsatları ile pratik hukuki bilgilerden yararlanın.
   canonicalOverride: https://capitollawpartners.com/tr/events/fifa-dunya-kupasi-2026-topluluk-etkinligi
 ---
 
-Capitol Law Partners olarak FIFA Dunya Kupasi 2026 doneminde ozel bir topluluk etkinligi duzenliyoruz.
+Capitol Law Partners olarak FIFA Dünya Kupası 2026 döneminde özel bir topluluk etkinliği düzenliyoruz.
 
-## Etkinlik Icerigi
+## Etkinlik İçeriği
 
-- Hukuk ve is dunyasindan katilimcilarla mac izleme.
-- Avukatlar, profesyoneller ve ailelerle networking firsati.
-- Gocmenlik, is hukuku ve seyahat konularinda kisa soru-cevap bolumu.
+- Hukuk ve iş dünyasından katılımcılarla maç izleme.
+- Avukatlar, profesyoneller ve ailelerle networking fırsatı.
+- Göçmenlik, iş hukuku ve seyahat konularında kısa soru-cevap bölümü.
 
 ## Tarih ve Konum
 
@@ -32,6 +33,6 @@ Capitol Law Partners olarak FIFA Dunya Kupasi 2026 doneminde ozel bir topluluk e
 - Saat: 17:30 - 20:30
 - Konum: Capitol Law Partners, Washington, DC Ofisi
 
-## Kayit
+## Kayıt
 
-Kontenjan sinirlidir. Yerinizi ayirtmak icin ekibimizle iletisime gecin.
+Kontenjan sınırlıdır. Yerinizi ayırtmak için ekibimizle iletişime geçin.

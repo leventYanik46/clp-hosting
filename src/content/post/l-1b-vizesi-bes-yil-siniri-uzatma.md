@@ -4,6 +4,7 @@ excerpt: >-
   L-1B statüsü, H-1B'de geçen süre dahil en fazla beş yıl sürer. İlk onay, uzatmalar, süre geri kazanımı ve yurt dışında bir yıl kuralının birbirine nasıl bağlandığı.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1b-five-year-limit-extensions
 service: l-1b-visa
 tags:
   - Immigration

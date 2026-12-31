@@ -4,6 +4,7 @@ excerpt: >-
   Pour devenir curateur d'un parent, vous devez prouver son incapacité, montrer votre aptitude, constituer une caution et déposer un inventaire. Les étapes et la préparation.
 category: Trusts & Estates
 lang: fr
+translationGroup: how-to-become-conservator-for-parent
 service: conservatorship
 tags:
   - Estate Planning

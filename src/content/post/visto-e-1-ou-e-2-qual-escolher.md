@@ -4,6 +4,7 @@ excerpt: >-
   O E-1 avalia o seu comércio, e o E-2, o seu investimento. A maioria das outras regras é comum aos dois, então a escolha depende de qual histórico é mais forte.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-1-vs-e-2-treaty-visa
 service: e-1-visa
 tags:
   - Immigration

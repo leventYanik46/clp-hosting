@@ -4,6 +4,7 @@ excerpt: >-
   Hukuki risk değerlendirmesi yükümlülüklerinizi haritalar, eksiklikleri olasılık ve maliyete göre sıralar ve çözümleri sorumlulara atar. Süreci ve çıktısını anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: legal-risk-assessment-for-business
 service: risk-management-and-legal-compliance
 tags:
   - Business law

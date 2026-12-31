@@ -4,6 +4,7 @@ excerpt: >-
   A negativa de fiança no mérito vai ao BIA. A recusa em realizar a própria audiência muitas vezes exige habeas corpus na Justiça Federal. Veja como distinguir as duas.
 category: Immigration Law
 lang: pt
+translationGroup: bond-hearing-denied-habeas-corpus
 service: habeas-corpus
 tags:
   - Immigration

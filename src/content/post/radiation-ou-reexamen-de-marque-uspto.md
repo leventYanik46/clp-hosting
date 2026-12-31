@@ -4,6 +4,7 @@ excerpt: >-
   La radiation vise les produits jamais vendus sous une marque enregistrée ; le réexamen, un usage revendiqué à une date où il n'existait pas. Le calendrier décide.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-expungement-vs-reexamination
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

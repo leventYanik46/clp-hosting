@@ -4,6 +4,7 @@ excerpt: >-
   Los periodistas necesitan una visa I, no una B-1 ni el ESTA, para cualquier labor informativa en EE. UU. Los equipos de entretenimiento necesitan visas O o P. Así se distingue cuál aplica.
 category: Business Immigration Law
 lang: es
+translationGroup: i-visa-vs-b1-vs-o1-media
 service: i-visa
 tags:
   - Immigration

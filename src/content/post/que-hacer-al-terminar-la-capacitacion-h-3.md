@@ -4,6 +4,7 @@ excerpt: >-
   Al terminar la capacitación H-3 rigen el tope de dos años, la regla de seis meses fuera antes de un nuevo estatus H o L y un período de gracia breve. Estos son los pasos realistas.
 category: Business Immigration Law
 lang: es
+translationGroup: after-h-3-training-ends-options
 service: h-3-visa
 tags:
   - Immigration

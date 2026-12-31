@@ -4,6 +4,7 @@ excerpt: >-
   Letters cannot replace evidence, but weak ones sink strong cases. Who should write, what to include, and how USCIS reads support letters in talent petitions.
 category: Business Immigration Law
 lang: en
+translationGroup: recommendation-letters-extraordinary-ability
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

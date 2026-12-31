@@ -4,6 +4,7 @@ excerpt: >-
   USCIS denies many L-1A petitions because the job reads as hands-on work. Here is how managerial capacity is defined and how to prove it on paper.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1a-managerial-capacity-requirements
 service: l-1a-visa
 tags:
   - Immigration

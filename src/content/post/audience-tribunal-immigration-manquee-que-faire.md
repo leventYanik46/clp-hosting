@@ -4,6 +4,7 @@ excerpt: >-
   Une audience manquée au tribunal de l'immigration entraîne en général une mesure d'expulsion par défaut. Le fonctionnement de la décision in absentia et les deux moyens de l'annuler.
 category: Immigration Law
 lang: fr
+translationGroup: missed-immigration-court-hearing
 service: removal-defense
 tags:
   - Immigration
@@ -59,7 +60,7 @@ Si vous ne savez pas si une audience a été fixée ou manquée, le système aut
 
 Si le juge fait droit à la requête, la décision est annulée et votre dossier est réinscrit au rôle, généralement lors d'une nouvelle audience préliminaire (master calendar hearing). La procédure reprend alors comme si l'audience manquée n'avait pas eu lieu, y compris toute demande de protection à laquelle vous pouviez prétendre. L'exclusion de dix ans tombe dès que la décision est annulée.
 
-Si le juge rejette la requête, vous pouvez faire appel devant la Commission des recours en matière d'immigration (Board of Immigration Appeals) dans les 30 jours, et cet appel emporte son propre sursis automatique. Notre pratique en [appels et requêtes devant le BIA](/fr/practice-area/key-services/bia-appeals-and-motions) traite ces appels, et notre article sur le [délai de la requête en réouverture et ses exceptions](/fr/delai-requete-reouverture-exceptions) explique comment une requête visant une décision par défaut s'articule avec la règle des 90 jours qui régit les autres réouvertures. Si vous avez été placé en détention après la décision, une demande de caution présentée par notre pratique en [détention et caution d'immigration](/fr/practice-area/key-services/immigration-detention-and-bond) peut être menée en parallèle.
+Si le juge rejette la requête, vous pouvez faire appel devant la Commission des recours en matière d'immigration (Board of Immigration Appeals) dans les 30 jours. Cet appel ne suspend pas l'expulsion à lui seul. Le sursis automatique prend fin lorsque le juge statue ; demandez donc en même temps à la Commission un sursis discrétionnaire (discretionary stay) ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). La règle n'est différente que pour les anciennes procédures d'expulsion (deportation) engagées avant le 1er avril 1997. Notre pratique en [appels et requêtes devant le BIA](/fr/practice-area/key-services/bia-appeals-and-motions) traite ces appels, et notre article sur le [délai de la requête en réouverture et ses exceptions](/fr/delai-requete-reouverture-exceptions) explique comment une requête visant une décision par défaut s'articule avec la règle des 90 jours qui régit les autres réouvertures. Si vous avez été placé en détention après la décision, une demande de caution présentée par notre pratique en [détention et caution d'immigration](/fr/practice-area/key-services/immigration-detention-and-bond) peut être menée en parallèle.
 
 Pour un accompagnement à chaque étape de la procédure devant le tribunal de l'immigration, y compris lors de l'audience préliminaire, consultez notre page sur la [défense contre l'expulsion](/fr/practice-area/key-services/removal-defense).
 

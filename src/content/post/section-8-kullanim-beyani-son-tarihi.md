@@ -4,6 +4,7 @@ excerpt: >-
   İlk Section 8 kullanım beyanı, tescilin beşinci ve altıncı yıl dönümleri arasında verilmelidir. Bu süreyi ve ardından gelen ek süreyi kaçırırsanız tescil iptal edilir.
 category: Intellectual Property
 lang: tr
+translationGroup: section-8-declaration-of-use-deadline
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

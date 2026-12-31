@@ -4,6 +4,7 @@ excerpt: >-
   Le statut P-2 dure le temps de l'engagement d'échange, dans la limite d'un an à la fois, avec possibilité de prolongation. Voici ce que cela implique pour vous et votre famille.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-2-visa-duration-extensions-family
 service: p-2-visa
 tags:
   - Immigration

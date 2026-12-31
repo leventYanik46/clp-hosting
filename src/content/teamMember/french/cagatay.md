@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Cagatay Ersoy
+  title: "Cagatay Ersoy | Capitol Law Partners"
   description: >-
     Cagatay Ersoy, associé chez Capitol Law Partners et diplômé de Columbia Law,
-    offre des stratégies juridiques axées sur les résultats, soutenues par une
-    expérience en contentieux international.
+    offre des stratégies juridiques et une expérience en contentieux
+    international.
 profile:
   id: about
   columns: 2
@@ -149,8 +149,8 @@ seo:
   title: "Cagatay Ersoy | Capitol Law Partners"
   description: >-
     Cagatay Ersoy, associé chez Capitol Law Partners et diplômé de Columbia Law,
-    offre des stratégies juridiques axées sur les résultats, soutenues par une
-    expérience en contentieux international.
+    offre des stratégies juridiques et une expérience en contentieux
+    international.
   schema:
     mode: merge
     includeBreadcrumbs: true

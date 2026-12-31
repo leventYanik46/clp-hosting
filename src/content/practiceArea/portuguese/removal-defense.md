@@ -83,7 +83,7 @@ seo:
       - /pt/cancelamento-de-remocao-quem-tem-direito
       - /pt/green-card-durante-processo-de-deportacao
       - /pt/perdi-audiencia-no-tribunal-de-imigracao
-  title: "Defesa em Processos de Remoção | Servicos Juridicos da Capitol Law Partners"
+  title: "Defesa em Processos de Remoção | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Defesa abrangente para indivíduos em processos de remoção, com foco em
     elegibilidade para alívio e provas.

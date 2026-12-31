@@ -4,6 +4,7 @@ excerpt: >-
   E-3 çalışanlarının eşleri ayrı bir dilekçe olmadan her işveren için çalışabilir. E-3D statüsünü, bunu kanıtlayan belgeyi ve çocukların haklarını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-3-visa-spouse-work-authorization
 service: e-3-visa
 tags:
   - Immigration

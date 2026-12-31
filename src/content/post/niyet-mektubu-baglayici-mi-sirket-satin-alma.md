@@ -4,6 +4,7 @@ excerpt: >-
   Niyet mektubu fiyat ve yapı bakımından genellikle bağlayıcı değildir; ancak münhasırlık, gizlilik ve iyi niyet hükümleri sizi imza gününden itibaren bağlayabilir.
 category: Corporate & Business Law
 lang: tr
+translationGroup: letter-of-intent-business-acquisition
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

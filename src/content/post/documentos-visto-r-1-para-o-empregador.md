@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos RFEs no R-1 vem de lacunas do lado do empregador: a carta de isenção fiscal, a declaração e a prova de remuneração. Veja a lista completa, item por item.
 category: Business Immigration Law
 lang: pt
+translationGroup: r-1-visa-documents-employer-checklist
 service: r-1-visa
 tags:
   - Immigration

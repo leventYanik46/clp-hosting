@@ -4,6 +4,7 @@ excerpt: >-
   Avant le lancement d'un produit, validez le nom, justifiez les allégations marketing, vérifiez la réglementation et mettez à jour vos conditions et votre politique de confidentialité.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: legal-checklist-new-product-launch
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

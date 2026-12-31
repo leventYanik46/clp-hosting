@@ -4,6 +4,7 @@ excerpt: >-
   A re-entry permit must be filed while you are in the United States, with biometrics before you leave. Here is the Form I-131 sequence, validity and limits.
 category: Immigration Law
 lang: en
+translationGroup: re-entry-permit-before-long-trip
 service: travel-and-reentry-permits
 tags:
   - Immigration

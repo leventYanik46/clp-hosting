@@ -4,6 +4,7 @@ excerpt: >-
   A car accident insurance claim runs through coverage, treatment, a demand package, negotiation, and liens. Here is the sequence and what moves the number.
 category: Personal Injury Law
 lang: en
+translationGroup: car-accident-insurance-claim-process
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

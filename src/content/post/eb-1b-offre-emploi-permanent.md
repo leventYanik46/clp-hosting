@@ -4,6 +4,7 @@ excerpt: >-
   L'offre d'emploi fait échouer plus de dossiers EB-1B que le parcours de recherche. Quels postes sont permanents, lesquels ne le sont pas, et comment rédiger la lettre d'offre.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1b-permanent-job-offer
 service: eb-1b-green-card
 tags:
   - Immigration

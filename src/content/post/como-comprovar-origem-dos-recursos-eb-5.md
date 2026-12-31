@@ -4,6 +4,7 @@ excerpt: >-
   O USCIS quer ver onde o seu dinheiro do EB-5 foi ganho e cada passo que ele deu até chegar ao projeto. Veja como montar um histórico que se sustente.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-5-source-of-funds-evidence
 service: eb-5-green-card
 tags:
   - Immigration

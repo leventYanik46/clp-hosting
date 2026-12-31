@@ -4,6 +4,7 @@ excerpt: >-
   Un refus 214(b) n'est pas une interdiction à vie, mais redéposer le même dossier fonctionne rarement. Voici comment diagnostiquer le refus et reconstruire le dossier.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-2-visa-refused-214b-what-next
 service: e-2-visa
 tags:
   - Immigration

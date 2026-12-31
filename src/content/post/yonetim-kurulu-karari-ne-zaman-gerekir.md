@@ -4,6 +4,7 @@ excerpt: >-
   Yönetim kurulu kararı; borçlanma, pay ihracı veya satış gibi yöneticilerin onaylaması gereken bir kararı kayda geçirir. Hangi durumlarda zorunlu olduğunu anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: when-do-you-need-board-resolution
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

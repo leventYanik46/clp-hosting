@@ -4,6 +4,7 @@ excerpt: >-
   Strong EB-1A petitions are built from documents, not descriptions. What to collect under each of the ten criteria and how to show the standing behind each one.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1a-evidence-checklist
 service: eb-1a-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   En Virginie et à DC, la moindre part de responsabilité peut anéantir une réclamation. Le fonctionnement de la règle, ses exceptions et la différence avec New York.
 category: Personal Injury Law
 lang: fr
+translationGroup: contributory-negligence-virginia-dc-explained
 service: personal-injury-law
 tags:
   - Personal Injury

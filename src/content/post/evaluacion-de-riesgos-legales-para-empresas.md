@@ -4,6 +4,7 @@ excerpt: >-
   Una evaluación de riesgos legales mapea sus obligaciones, prioriza las brechas por probabilidad y costo y asigna soluciones. Así funciona el proceso y esto es lo que obtiene.
 category: Corporate & Business Law
 lang: es
+translationGroup: legal-risk-assessment-for-business
 service: risk-management-and-legal-compliance
 tags:
   - Business law

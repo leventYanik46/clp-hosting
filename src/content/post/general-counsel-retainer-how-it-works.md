@@ -4,6 +4,7 @@ excerpt: >-
   A general counsel retainer usually means a fixed monthly fee for a defined scope of ongoing legal work. Here is how pricing, scope, and engagement terms work.
 category: General Counsel & Advisory
 lang: en
+translationGroup: general-counsel-retainer-how-it-works
 service: general-counsel-services
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Mandamus, habeas e FOIA vão ao tribunal distrital; ordens de remoção vão ao tribunal de apelação. Onde ajuizar depende do pedido e de onde você mora.
 category: Immigration Law
 lang: pt
+translationGroup: which-federal-court-hears-immigration-case
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

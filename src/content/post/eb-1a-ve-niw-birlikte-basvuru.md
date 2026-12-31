@@ -4,6 +4,7 @@ excerpt: >-
   İki I-140 dilekçesi yan yana ilerleyebilir ve her biri ayrı değerlendirilir. EB-1A ve NIW çift başvurusu ne zaman mantıklıdır, öncelik tarihleri nasıl işler?
 category: Business Immigration Law
 lang: tr
+translationGroup: file-eb-1a-and-niw-together
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

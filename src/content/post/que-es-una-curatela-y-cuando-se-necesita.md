@@ -4,6 +4,7 @@ excerpt: >-
   Una curatela otorga a una persona, por orden judicial, autoridad sobre las finanzas de otro adulto. Qué abarca, en qué se diferencia de la tutela y quién la necesita.
 category: Trusts & Estates
 lang: es
+translationGroup: what-is-conservatorship-when-needed
 service: conservatorship
 tags:
   - Estate Planning

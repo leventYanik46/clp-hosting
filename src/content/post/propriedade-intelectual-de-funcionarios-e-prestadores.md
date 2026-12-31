@@ -4,6 +4,7 @@ excerpt: >-
   As regras padrão de titularidade mudam entre direitos autorais, invenções e marcas. Veja quem é o titular sem um contrato assinado e como corrigir as lacunas.
 category: Intellectual Property
 lang: pt
+translationGroup: who-owns-ip-employees-contractors
 service: ip-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   En l'état signifie que le vendeur ne réparera rien, et non que l'acheteur renonce à tout recours. Voici ce que fait la clause, ce qu'elle ne peut pas faire et comment la négocier.
 category: Real Estate
 lang: fr
+translationGroup: as-is-clause-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

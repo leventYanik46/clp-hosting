@@ -104,7 +104,7 @@ seo:
       - /pt/processo-por-erro-medico-passo-a-passo
       - /pt/negligencia-medica-ou-resultado-adverso
       - /pt/como-provar-erro-medico
-  title: "Negligência Médica | Servicos Juridicos da Capitol Law Partners"
+  title: "Negligência Médica | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Responsabilizando prestadores por erros médicos evitáveis com construção
     meticulosa de casos.

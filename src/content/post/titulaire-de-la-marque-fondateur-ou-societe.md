@@ -4,6 +4,7 @@ excerpt: >-
   Le déposant auprès de l'USPTO doit être la partie qui contrôle les produits ou services, et un dépôt au mauvais nom est nul. Comment fondateurs et sociétés tranchent.
 category: Intellectual Property
 lang: fr
+translationGroup: who-should-own-trademark-founder-or-company
 service: trademark-law
 tags:
   - Intellectual Property

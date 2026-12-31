@@ -4,6 +4,7 @@ excerpt: >-
   One motion brings new evidence, the other says the decision was wrong. The deadlines, requirements and strategy behind motions to reopen and reconsider.
 category: Immigration Law
 lang: en
+translationGroup: motion-to-reopen-vs-motion-to-reconsider
 service: bia-appeals-and-motions
 tags:
   - Immigration

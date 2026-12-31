@@ -4,6 +4,7 @@ excerpt: >-
   Tras cinco años de uso continuo, una declaración de la Sección 15 convierte su registro en prueba concluyente de validez y titularidad. Esto es lo que no hace.
 category: Intellectual Property
 lang: es
+translationGroup: section-15-incontestability-benefits
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

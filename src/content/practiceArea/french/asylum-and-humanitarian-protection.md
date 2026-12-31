@@ -3,7 +3,8 @@ metadata:
   title: "Avocat en asile et protection humanitaire | Vue d'ensemble"
   description: >-
     Asile, visa U, visa T, VAWA, SIJS, détention, caution et défense contre
-    l'expulsion au sein d'une seule équipe. Bureaux à Washington DC, en Virginie et à New York.
+    l'expulsion : une seule équipe. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -165,7 +166,8 @@ seo:
   title: "Avocat en asile et protection humanitaire | Vue d'ensemble"
   description: >-
     Asile, visa U, visa T, VAWA, SIJS, détention, caution et défense contre
-    l'expulsion au sein d'une seule équipe. Bureaux à Washington DC, en Virginie et à New York.
+    l'expulsion : une seule équipe. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

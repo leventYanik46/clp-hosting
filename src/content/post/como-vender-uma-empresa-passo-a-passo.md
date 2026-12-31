@@ -4,6 +4,7 @@ excerpt: >-
   Vender uma empresa passa por preparação, NDA, carta de intenções, due diligence, contrato de compra, fechamento e termos pós-fechamento. Veja cada etapa.
 category: Corporate & Business Law
 lang: pt
+translationGroup: steps-to-sell-a-business-loi-to-closing
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

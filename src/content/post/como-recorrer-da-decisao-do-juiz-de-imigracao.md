@@ -4,6 +4,7 @@ excerpt: >-
   O Notice of Appeal precisa chegar ao Conselho em 30 dias, e os motivos indicados no Formulário EOIR-26 definem todo o caso. Um guia passo a passo do recurso ao BIA.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-appeal-immigration-judge-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

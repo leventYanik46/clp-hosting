@@ -1,17 +1,12 @@
 ---
 title: Ailemi Amerikaya Nasıl Getirebilirim?
 excerpt: >-
-  ABD göçmenlik sürecinde en önemli unsurlar, doğru formları hazırlamak,
-  eksiksiz bilgi sağlamak ve süreci zamanında başlatmaktır. Correct Forms,
-  müşterilerine bu üç temel alanda profesyonel destek sağlayarak başvuruların
-  hatasız bir şekilde ilerlemesini garanti eder. Eksik veya hatalı belgelerden
-  kaynaklanan uzun bekleme sürelerini en aza indirerek, müşterilerinin
-  Amerika'da yeni bir hayat kurma yolculuğunu güvenilir, hızlı ve stressiz hale
-  getirir. Yazı ayrıca aile temelli Green Card başvurularında sponsorluk,
-  uygunluk ve işlem süreleri açısından hangi adımların öncelikli olduğunu ele
-  alır.
+  Kardeş, ebeveyn ve çocuk başvuruları arasındaki farkları, Form I-130'da
+  ailelere zaman kaybettiren hataları ve mülakattan önce Ulusal Vize Merkezi'nde
+  neler olduğunu açıklıyoruz.
 category: Green Card Başvurusu
 lang: tr
+translationGroup: bringing-your-family-to-the-us-immigration-process
 service: family-based-immigration
 image: /images/how-can-i-bring-my-family-in-usa.jpg
 imageWidth: 6000

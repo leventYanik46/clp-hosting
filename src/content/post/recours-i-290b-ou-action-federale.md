@@ -4,6 +4,7 @@ excerpt: >-
   Le formulaire I-290B maintient le litige au sein de l'USCIS et permet d'ajouter des preuves. Une action APA confie le dossier à un juge mais fige le dossier. Comment choisir.
 category: Immigration Law
 lang: fr
+translationGroup: i-290b-appeal-vs-federal-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

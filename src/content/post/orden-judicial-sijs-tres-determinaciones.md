@@ -4,6 +4,7 @@ excerpt: >-
   USCIS revisa la orden del tribunal de menores en busca de tres determinaciones y de los hechos que las sustentan. Qué debe contener la orden y qué tribunales pueden emitirla.
 category: Immigration Law
 lang: es
+translationGroup: sijs-state-court-order-findings
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

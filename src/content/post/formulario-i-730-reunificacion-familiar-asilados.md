@@ -4,6 +4,7 @@ excerpt: >-
   Los asilados y refugiados tienen dos años desde la concesión para presentar el Formulario I-730 para su cónyuge e hijos solteros menores de 21. Sin número de visa ni I-864, pero con reglas estrictas.
 category: Immigration Law
 lang: es
+translationGroup: i-730-asylee-relative-petition-family
 service: family-reunification
 tags:
   - Immigration

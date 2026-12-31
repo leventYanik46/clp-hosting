@@ -4,6 +4,7 @@ excerpt: >-
   Green card sahipleri 21 yaşından küçük bekâr çocuklarına F2A kategorisinde sponsor olur. Öncelik tarihi, Vize Bülteni, evlilik ve vatandaşlığa geçiş bekleme süresini nasıl etkiler?
 category: Immigration Law
 lang: tr
+translationGroup: f2a-green-card-child-of-permanent-resident
 service: child-green-card
 tags:
   - Immigration

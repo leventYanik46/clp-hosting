@@ -4,6 +4,7 @@ excerpt: >-
   Onaylanmış bir I-130, dilekçe sahibi vefat ettiğinde otomatik olarak iptal edilir; ancak 204(l) maddesi ve humanitarian reinstatement kardeş dosyasını kurtarabilir. Her biri nasıl işler?
 category: Immigration Law
 lang: tr
+translationGroup: sibling-petition-when-petitioner-dies
 service: sibling-green-card
 tags:
   - Immigration

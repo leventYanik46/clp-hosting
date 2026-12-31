@@ -4,6 +4,7 @@ excerpt: >-
   Les titulaires de la green card parrainent leurs enfants non mariés de moins de 21 ans en F2A. Date de priorité, Visa Bulletin, mariage et naturalisation : ce qui fixe l'attente.
 category: Immigration Law
 lang: fr
+translationGroup: f2a-green-card-child-of-permanent-resident
 service: child-green-card
 tags:
   - Immigration

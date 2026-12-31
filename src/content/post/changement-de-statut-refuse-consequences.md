@@ -4,6 +4,7 @@ excerpt: >-
   Le refus d'un changement de statut sur I-539 ou I-129 peut vous faire perdre votre statut le jour même. Ce que déclenche le refus, la requête sous 30 jours et les sorties plus sûres.
 category: Immigration Law
 lang: fr
+translationGroup: change-of-status-denied-what-happens
 service: change-and-extension-of-status
 tags:
   - Immigration

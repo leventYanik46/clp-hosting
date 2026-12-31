@@ -4,6 +4,7 @@ excerpt: >-
   A denial is not the end of an EB-1 case. The reasons USCIS gives most often, and how to choose between a motion, an AAO appeal and a stronger new petition.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1-denial-reasons-next-steps
 service: eb-1-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Los siete días posteriores a un choque deciden la mayoría de las reclamaciones: el informe, la primera consulta médica, el aviso al seguro y las pruebas. Este es el orden correcto.
 category: Personal Injury Law
 lang: es
+translationGroup: first-week-after-car-accident
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

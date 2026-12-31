@@ -4,6 +4,7 @@ excerpt: >-
   A small business compliance program needs an owner, written rules, training, a way to report problems, and follow-through. Here is how to size each piece.
 category: Corporate & Business Law
 lang: en
+translationGroup: small-business-compliance-program-elements
 service: risk-management-and-legal-compliance
 tags:
   - Business law

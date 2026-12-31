@@ -4,6 +4,7 @@ excerpt: >-
   Yes. Retirement accounts, life insurance, and POD accounts pass by the form on file, not by your will. Here are the mistakes that result and how to fix them.
 category: Trusts & Estates
 lang: en
+translationGroup: beneficiary-designations-override-will
 service: estate-planning-asset-protection
 tags:
   - Estate Planning
@@ -11,11 +12,11 @@ tags:
 image: ~/assets/images/practice-areas/filling-out-form.jpg
 publishDate: 2026-09-10T12:53:24.289-04:00
 metadata:
-  title: "Beneficiary Designations vs Your Will: What Controls"
+  title: "Beneficiary vs Will: Which One Controls Your Accounts?"
   description: >-
     Beneficiary designations override your will for retirement accounts, life insurance, and POD accounts. Learn the common mistakes and how to fix them.
 seo:
-  title: "Beneficiary Designations vs Your Will: What Controls"
+  title: "Beneficiary vs Will: Which One Controls Your Accounts?"
   description: >-
     Beneficiary designations override your will for retirement accounts, life insurance, and POD accounts. Learn the common mistakes and how to fix them.
 ---

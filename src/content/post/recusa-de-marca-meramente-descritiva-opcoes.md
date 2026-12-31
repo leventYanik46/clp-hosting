@@ -4,6 +4,7 @@ excerpt: >-
   A recusa de marca meramente descritiva da Seção 2(e)(1) tem três respostas: argumentar que é sugestiva, provar distintividade adquirida ou usar o Supplemental Register.
 category: Intellectual Property
 lang: pt
+translationGroup: merely-descriptive-trademark-refusal-options
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

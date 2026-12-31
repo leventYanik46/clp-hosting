@@ -4,6 +4,7 @@ excerpt: >-
   Un visitante que quiere estudiar debe cambiar a F-1 antes de empezar las clases. Los pasos del I-20, SEVIS e I-539, la regla de no estudiar y cuándo solicitar en el extranjero.
 category: Immigration Law
 lang: es
+translationGroup: b2-to-f1-change-of-status
 service: change-and-extension-of-status
 tags:
   - Immigration

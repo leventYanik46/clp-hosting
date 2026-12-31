@@ -4,6 +4,7 @@ excerpt: >-
   TM, hak iddia ettiğiniz her markanın yanında başvuru yapmadan kullanılabilir. ® sembolü ise USPTO'nun tescil ettiği markalara ayrılmıştır ve erken kullanımı ileride size zarar verebilir.
 category: Intellectual Property
 lang: tr
+translationGroup: tm-vs-registered-trademark-symbol
 service: trademark-law
 tags:
   - Intellectual Property

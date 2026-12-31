@@ -4,6 +4,7 @@ excerpt: >-
   An R-1 visa needs a qualifying religious position, two years of denominational membership, at least 20 hours of work a week, and a nonprofit religious employer.
 category: Business Immigration Law
 lang: en
+translationGroup: r-1-visa-requirements-religious-worker
 service: r-1-visa
 tags:
   - Immigration

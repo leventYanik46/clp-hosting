@@ -4,6 +4,7 @@ excerpt: >-
   Le Delaware se justifie si vos investisseurs l'exigent. Pour la plupart des petites sociétés, se constituer là où elles opèrent évite un second jeu de frais, de dépôts et d'agents.
 category: Corporate & Business Law
 lang: fr
+translationGroup: where-to-incorporate-delaware-or-home-state
 service: business-formation-structuring
 tags:
   - Business law

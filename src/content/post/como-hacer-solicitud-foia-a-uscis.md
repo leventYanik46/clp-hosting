@@ -4,6 +4,7 @@ excerpt: >-
   Una solicitud FOIA a USCIS le permite obtener una copia de su propio expediente migratorio. Qué incluir, cómo presentarla en línea o con el Formulario G-639 y cómo leer la respuesta.
 category: Immigration Law
 lang: es
+translationGroup: how-to-file-uscis-foia-request
 service: foia-requests
 tags:
   - Immigration

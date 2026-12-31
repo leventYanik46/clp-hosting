@@ -4,6 +4,7 @@ excerpt: >-
   Taleplerden biri yeni delil getirir, diğeri kararın yanlış olduğunu ileri sürer. Yeniden açma ve yeniden değerlendirme taleplerinin süreleri, şartları ve stratejisi.
 category: Immigration Law
 lang: tr
+translationGroup: motion-to-reopen-vs-motion-to-reconsider
 service: bia-appeals-and-motions
 tags:
   - Immigration

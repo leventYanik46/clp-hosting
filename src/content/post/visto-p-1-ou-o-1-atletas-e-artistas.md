@@ -4,6 +4,7 @@ excerpt: >-
   Atletas costumam escolher entre o P-1A e o O-1A; bandas, entre um P-1B para o grupo e O-1Bs individuais. O padrão, a estadia e a regra de residência decidem.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-1-vs-o-1-athletes-performers
 service: p-1-visa
 tags:
   - Immigration

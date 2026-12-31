@@ -4,6 +4,7 @@ excerpt: >-
   O atleta P-1 pode ser aprovado por até cinco anos e ficar até dez no total; equipes e grupos recebem um ano. Como funcionam prorrogações, trocas e dispensas.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-1-visa-validity-athlete-trades
 service: p-1-visa
 tags:
   - Immigration

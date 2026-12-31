@@ -4,6 +4,7 @@ excerpt: >-
   After the BIA rules against you, a petition for review in the court of appeals is the last step, and it does not stop removal on its own. Here is how it works.
 category: Immigration Law
 lang: en
+translationGroup: petition-for-review-after-bia-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

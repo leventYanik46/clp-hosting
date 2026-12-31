@@ -4,6 +4,7 @@ excerpt: >-
   The way co-owners take title decides who inherits a share, whether a creditor can reach it, and whether probate is needed. Compare the three main forms.
 category: Real Estate
 lang: en
+translationGroup: joint-tenancy-vs-tenancy-in-common
 service: real-estate
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   El trabajo lo decide: lo agrícola es H-2A y el resto del trabajo estacional es H-2B. En los casos dudosos, el límite, los salarios, la vivienda y los plazos marcan la diferencia.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2a-vs-h-2b-which-visa
 service: h-2a-visa
 tags:
   - Immigration

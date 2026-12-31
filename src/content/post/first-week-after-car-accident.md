@@ -4,6 +4,7 @@ excerpt: >-
   The seven days after a crash decide most claims: the report, the first medical visit, the insurer notice, and the evidence you keep. Here is the right order.
 category: Personal Injury Law
 lang: en
+translationGroup: first-week-after-car-accident
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

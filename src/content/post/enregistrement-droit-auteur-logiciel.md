@@ -4,6 +4,7 @@ excerpt: >-
   Oui. Le code source est une œuvre littéraire, mais les règles de dépôt, les options liées au secret des affaires et la stratégie de versions déterminent la valeur de l'enregistrement.
 category: Intellectual Property
 lang: fr
+translationGroup: copyright-registration-for-software
 service: copyright-registration
 tags:
   - Intellectual Property

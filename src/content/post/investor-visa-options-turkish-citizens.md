@@ -4,6 +4,7 @@ excerpt: >-
   Turkey is an E-2 treaty country, so Turkish investors have more options than most. Here is how the E-2, E-1, EB-5, L-1A, and EB-1C compare.
 category: Business Immigration Law
 lang: en
+translationGroup: investor-visa-options-turkish-citizens
 service: investor-and-treaty-visas
 tags:
   - Immigration

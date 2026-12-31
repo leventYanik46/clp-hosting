@@ -4,6 +4,7 @@ excerpt: >-
   Una visa retenida durante meses en procesamiento administrativo 221(g) puede justificar una demanda federal para exigir una decisión, pero un juez no puede ordenar al consulado que la emita.
 category: Immigration Law
 lang: es
+translationGroup: mandamus-221g-administrative-processing
 service: immigration-mandamus
 tags:
   - Immigration

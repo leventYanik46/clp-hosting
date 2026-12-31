@@ -4,6 +4,7 @@ excerpt: >-
   How to search for a trademark step by step: the USPTO database, sound-alikes and translations, state and common-law sources, and where a self-search stops.
 category: Intellectual Property
 lang: en
+translationGroup: how-to-search-for-a-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   El funcionario lee el plan de negocios E-2 para decidir si su empresa crecerá más allá de mantener a su familia. Esto es lo que el plan tiene que demostrar.
 category: Business Immigration Law
 lang: es
+translationGroup: e-2-visa-business-plan-requirements
 service: e-2-visa
 tags:
   - Immigration

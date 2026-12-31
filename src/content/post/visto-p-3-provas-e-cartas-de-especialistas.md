@@ -4,6 +4,7 @@ excerpt: >-
   A petição P-3 depende de declarações de especialistas e de material publicado sobre a forma de arte. Veja o que cada prova precisa dizer e quais omissões geram um RFE.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-3-visa-evidence-expert-letters
 service: p-3-visa
 tags:
   - Immigration

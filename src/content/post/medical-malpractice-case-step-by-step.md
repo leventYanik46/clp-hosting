@@ -4,6 +4,7 @@ excerpt: >-
   A medical malpractice case moves through records review, expert screening, pre-suit notice, filing, discovery, mediation, and trial. Here is each stage.
 category: Personal Injury Law
 lang: en
+translationGroup: medical-malpractice-case-step-by-step
 service: medical-negligence
 tags:
   - Personal Injury

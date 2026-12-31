@@ -2,13 +2,13 @@
 order: 3
 city: Nueva York, NY
 metadata:
-  title: "Abogado de inmigración en Nueva York, NY | Capitol Law Partners"
+  title: "Abogado de inmigración en Nueva York | Capitol Law Partners"
   description: >-
     Abogados de inmigración y negocios en 14 Wall Street, Manhattan.
     Inversionistas E-2, visas L-1 y O-1, EB-2 NIW, green cards familiares, asilo
     y mandamus.
 seo:
-  title: "Abogado de inmigración en Nueva York, NY | Capitol Law Partners"
+  title: "Abogado de inmigración en Nueva York | Capitol Law Partners"
   description: >-
     Abogados de inmigración y negocios en 14 Wall Street, Manhattan.
     Inversionistas E-2, visas L-1 y O-1, EB-2 NIW, green cards familiares, asilo

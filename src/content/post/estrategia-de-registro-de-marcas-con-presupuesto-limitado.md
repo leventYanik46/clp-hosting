@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las empresas no pueden registrar a la vez cada nombre, logotipo y eslogan. Una estrategia de registro de marcas ordena marcas, clases y países según los ingresos que protegen.
 category: Intellectual Property
 lang: es
+translationGroup: trademark-filing-strategy-budget-priorities
 service: ip-portfolio-management
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Demander le statut E-2 depuis les États-Unis évite un voyage à l'étranger, mais ne vous donne aucun visa. Voici comment mettre ce choix en balance avec une demande consulaire.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-2-change-of-status-vs-consular-processing
 service: e-2-visa
 tags:
   - Immigration

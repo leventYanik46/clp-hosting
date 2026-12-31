@@ -4,6 +4,7 @@ excerpt: >-
   Toute pétition O-1 exige l'avis d'un organisme de pairs, d'un syndicat ou d'un expert. Ce que la lettre doit dire, qui peut la signer et que faire si aucun organisme n'existe.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1-advisory-opinion-who-provides-it
 service: o-1a-visa
 tags:
   - Immigration

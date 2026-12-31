@@ -4,6 +4,7 @@ excerpt: >-
   Hatalı bir yaya geçidi, sinyal veya çukurun yol açtığı kaza için belediyeye dava açabilirsiniz; ancak önce 90 gün ile altı ay arasında değişen bildirim süreleri gelir.
 category: Personal Injury Law
 lang: tr
+translationGroup: sue-the-city-pedestrian-bike-crash
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   ABD içinden E-2 statüsüne geçiş başvurusu yurt dışına gitme ihtiyacını ortadan kaldırır, ancak size vize vermez. Bunu konsolosluk başvurusuyla nasıl tartacağınızı açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-2-change-of-status-vs-consular-processing
 service: e-2-visa
 tags:
   - Immigration

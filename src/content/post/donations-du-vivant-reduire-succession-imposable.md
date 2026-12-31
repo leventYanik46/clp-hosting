@@ -4,6 +4,7 @@ excerpt: >-
   Donations dans la limite de l'exclusion annuelle, paiements directs de scolarité et de soins, donations imputées sur l'exonération à vie : voici comment chacune réduit la succession, et le revers.
 category: Trusts & Estates
 lang: fr
+translationGroup: lifetime-gifting-reduce-taxable-estate
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

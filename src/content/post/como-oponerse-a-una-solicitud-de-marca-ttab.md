@@ -4,6 +4,7 @@ excerpt: >-
   Tiene 30 días desde la publicación en la Gaceta Oficial para oponerse a una solicitud de marca o para ganar tiempo con una prórroga. Así funciona el proceso.
 category: Intellectual Property
 lang: es
+translationGroup: how-to-oppose-trademark-application-ttab
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

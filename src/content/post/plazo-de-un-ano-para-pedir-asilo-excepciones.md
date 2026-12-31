@@ -4,6 +4,7 @@ excerpt: >-
   El plazo de un año para pedir asilo tiene dos excepciones legales: el cambio de circunstancias y las circunstancias extraordinarias. Qué cubre cada una y cómo probarla.
 category: Immigration Law
 lang: es
+translationGroup: one-year-asylum-deadline-exceptions
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

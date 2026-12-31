@@ -4,6 +4,7 @@ excerpt: >-
   How a spouse gets a green card without leaving the United States: the concurrent I-130 and I-485 filing, biometrics, work permit, interview and approval.
 category: Immigration Law
 lang: en
+translationGroup: marriage-based-adjustment-of-status-steps
 service: marriage-based-green-card
 tags:
   - Immigration

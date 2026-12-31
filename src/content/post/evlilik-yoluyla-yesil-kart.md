@@ -12,19 +12,19 @@ publishDate: 2026-10-18T09:00:31.015-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/evlilik-yoluyla-yesil-kart
   description: >-
-    Evlilik bazli green card basvurusunun adim adim sureci, eszamanli dosyalama, mulakat hazirligi ve yaygin RFE'ler.
-  title: "Evlilik Yoluyla Green Card: Basvuru Rehberi"
+    Evlilik bazlı green card başvurusunun adım adım süreci, eşzamanlı dosyalama, mülakat hazırlığı ve yaygın RFE'ler.
+  title: "Evlilik Yoluyla Green Card: Başvuru Rehberi"
 seo:
   description: >-
-    Evlilik bazli green card basvurusunun adim adim sureci, eszamanli dosyalama, mulakat hazirligi ve yaygin RFE'ler.
+    Evlilik bazlı green card başvurusunun adım adım süreci, eşzamanlı dosyalama, mülakat hazırlığı ve yaygın RFE'ler.
   canonicalOverride: https://capitollawpartners.com/tr/evlilik-yoluyla-yesil-kart
-  title: "Evlilik Yoluyla Green Card: Basvuru Rehberi"
+  title: "Evlilik Yoluyla Green Card: Başvuru Rehberi"
 ---
 ## Evlilik Bazlı Green Card Süreci
 
 Bir ABD vatandaşı veya yasal daimi sakinle (LPR) evliyseniz, bu ilişkiye dayalı olarak green card başvurusunda bulunabilirsiniz. Süreç, eşinizin vatandaş mı yoksa LPR mi olduğuna ve ABD'de bulunup bulunmadığınıza göre farklılık gösterir.
 
-ABD vatandaşının ABD'de yasal statüyle bulunan eşleri için en hızlı yol eşzamanlı dosyalamadır: I-130 (dilekçe) ve I-485 (statü değişikliği) formlarını aynı anda göndermek. Bu, I-130 onayını bekleyip sonra I-485 dosyalama gecikmesini ortadan kaldırır.
+ABD vatandaşlarının ABD'de yasal statüyle bulunan eşleri için en hızlı yol eşzamanlı dosyalamadır: I-130 (dilekçe) ve I-485 (statü değişikliği) formlarını aynı anda göndermek. Bu, I-130 onayını bekleyip sonra I-485 dosyalama gecikmesini ortadan kaldırır.
 
 ## Eşzamanlı Dosyalama: I-130 ve I-485 Birlikte
 
@@ -66,7 +66,7 @@ RFE'lere süre içinde yanıt verin (genellikle 87 gün). Geç veya eksik yanıt
 
 ## Koşullu ve Kalıcı Oturma İzni
 
-Green card onaylandığında evliliğiniz iki yıldan kısaysa, iki yıl geçerli koşullu oturma izni alırsınız. İki yıllık süre dolmadan I-751 formu ile koşulların kaldırılması başvurusu yapmanız gerekir. Hala evliyseniz, eşinizle birlikte ortak başvuru yaparsınız. Boşandıysanız, evliliğin iyi niyetle yapıldığını gösteren bir muafiyetle başvurabilirsiniz.
+Green card onaylandığında evliliğiniz iki yıldan kısaysa, iki yıl geçerli koşullu oturma izni alırsınız. İki yıllık süre dolmadan I-751 formu ile koşulların kaldırılması başvurusu yapmanız gerekir. Hâlâ evliyseniz, eşinizle birlikte ortak başvuru yaparsınız. Boşandıysanız, evliliğin iyi niyetle yapıldığını gösteren bir muafiyetle başvurabilirsiniz.
 
 Onay tarihinde evlilik iki yıldan eskiyse, standart 10 yıllık green card alırsınız.
 

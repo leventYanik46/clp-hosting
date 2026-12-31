@@ -4,6 +4,7 @@ excerpt: >-
   Los titulares de green card patrocinan a sus hijos solteros menores de 21 años en F2A. Cómo influyen la fecha de prioridad, el Boletín de Visas, el matrimonio y la naturalización en la espera.
 category: Immigration Law
 lang: es
+translationGroup: f2a-green-card-child-of-permanent-resident
 service: child-green-card
 tags:
   - Immigration

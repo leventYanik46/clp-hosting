@@ -4,6 +4,7 @@ excerpt: >-
   An E-3 worker cannot start with a new employer on the strength of a filing alone. Here is what has to happen first, and what the 60-day grace period covers.
 category: Business Immigration Law
 lang: en
+translationGroup: changing-jobs-on-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

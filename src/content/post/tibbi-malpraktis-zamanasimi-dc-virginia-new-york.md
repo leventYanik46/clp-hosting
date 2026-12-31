@@ -4,6 +4,7 @@ excerpt: >-
   Tıbbi malpraktiste zamanaşımı süresi Virginia'da iki, DC'de üç, New York'ta iki buçuk yıldır; ancak her şeyi değiştiren istisnalar vardır.
 category: Personal Injury Law
 lang: tr
+translationGroup: medical-malpractice-deadlines-dc-va-ny
 service: medical-negligence
 tags:
   - Personal Injury

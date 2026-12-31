@@ -4,6 +4,7 @@ excerpt: >-
   CBP holds your I-94 history, inspection notes, sworn statements and expedited removal records. How to request them and what they decide in your next filing.
 category: Immigration Law
 lang: en
+translationGroup: cbp-foia-entry-exit-records
 service: foia-requests
 tags:
   - Immigration

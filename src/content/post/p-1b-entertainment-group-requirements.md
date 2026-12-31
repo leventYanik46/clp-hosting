@@ -4,6 +4,7 @@ excerpt: >-
   The P-1B is for groups, not solo acts. The group needs international recognition, and 75 percent of members need a year with it. What else USCIS checks.
 category: Business Immigration Law
 lang: en
+translationGroup: p-1b-entertainment-group-requirements
 service: p-1-visa
 tags:
   - Immigration

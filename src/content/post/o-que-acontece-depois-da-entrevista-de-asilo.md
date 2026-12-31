@@ -4,6 +4,7 @@ excerpt: >-
   Depois da entrevista de asilo, o USCIS pode conceder o asilo, encaminhar você ao tribunal de imigração ou emitir uma notificação de intenção de negar. O que cada uma significa.
 category: Immigration Law
 lang: pt
+translationGroup: what-happens-after-asylum-interview
 service: affirmative-asylum-applications
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La probabilidad de confusión es la prueba que usan la USPTO y los tribunales para comparar marcas. Los factores du Pont, los dos que deciden la mayoría de los casos y cómo aplicarlos.
 category: Intellectual Property
 lang: es
+translationGroup: likelihood-of-confusion-trademark-factors
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

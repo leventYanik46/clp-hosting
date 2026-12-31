@@ -4,6 +4,7 @@ excerpt: >-
   LLC, kiralık bir mülke bağlı bir talebe karşı diğer varlıklarınızı koruyabilir, ancak ipotek kredisini ve vergi tablosunu karmaşıklaştırır. Nasıl karar vereceğinizi açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: buying-property-through-an-llc
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

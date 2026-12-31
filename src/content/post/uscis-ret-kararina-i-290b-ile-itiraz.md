@@ -4,6 +4,7 @@ excerpt: >-
   USCIS ret kararına AAO nezdinde itiraz edilebilir veya Form I-290B ile talepte bulunulabilir, ancak yalnızca 30 gün içinde. Hangi seçenek uygun, hangi retler başka yere gider?
 category: Immigration Law
 lang: tr
+translationGroup: how-to-appeal-uscis-denial-form-i-290b
 service: bia-appeals-and-motions
 tags:
   - Immigration

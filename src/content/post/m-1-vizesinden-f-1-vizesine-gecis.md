@@ -4,6 +4,7 @@ excerpt: >-
   M-1 öğrencileri ABD içinde F-1'e geçemez; mesleki eğitim kendilerini nitelikli kılıyorsa H statüsüne de geçemez. Geriye kalan yolları açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: change-m-1-to-f-1-status
 service: m-1-visa
 tags:
   - Immigration

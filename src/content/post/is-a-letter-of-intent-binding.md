@@ -4,6 +4,7 @@ excerpt: >-
   Most LOIs say they are not binding, yet courts have enforced them when the parties acted as if a deal existed. Here is how to keep yours where you want it.
 category: Real Estate
 lang: en
+translationGroup: is-a-letter-of-intent-binding
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

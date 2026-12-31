@@ -4,6 +4,7 @@ excerpt: >-
   Os erros de constituição que mais custam aparecem anos depois, em uma rodada de investimento, em um processo ou em uma auditoria. Veja os mais comuns e como corrigi-los.
 category: Corporate & Business Law
 lang: pt
+translationGroup: business-formation-mistakes-to-avoid
 service: business-formation-structuring
 tags:
   - Business law

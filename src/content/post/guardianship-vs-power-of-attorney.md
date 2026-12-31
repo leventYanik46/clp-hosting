@@ -4,6 +4,7 @@ excerpt: >-
   A power of attorney is signed by a person with capacity; a guardianship is imposed by a court. What each covers, what each costs and when both exist.
 category: Trusts & Estates
 lang: en
+translationGroup: guardianship-vs-power-of-attorney
 service: legal-guardianship
 tags:
   - Estate Planning

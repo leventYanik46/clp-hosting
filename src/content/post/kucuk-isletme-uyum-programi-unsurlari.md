@@ -4,6 +4,7 @@ excerpt: >-
   Küçük işletme uyum programı için bir sorumlu, yazılı kurallar, eğitim, sorun bildirme yolu ve takip gerekir. Her unsuru nasıl boyutlandıracağınızı anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: small-business-compliance-program-elements
 service: risk-management-and-legal-compliance
 tags:
   - Business law

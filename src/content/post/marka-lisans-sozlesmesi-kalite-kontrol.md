@@ -4,6 +4,7 @@ excerpt: >-
   Gerçek bir kalite kontrol içermeyen marka lisans sözleşmesi, markanın terki olarak değerlendirilebilir. Hem lisans vereni hem de lisans alanı koruyan hükümler şunlardır.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-licensing-quality-control-requirements
 service: ip-portfolio-management
 tags:
   - Intellectual Property

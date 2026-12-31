@@ -4,6 +4,7 @@ excerpt: >-
   Vasiyetname yoksa mirasçılarınızı eyaletin vasiyetsiz miras kanunu, tereke yöneticisini mahkeme, çocuklarınızın vasisini bir hâkim seçer. Bunun pratikte nasıl işlediğini anlatıyoruz.
 category: Trusts & Estates
 lang: tr
+translationGroup: what-happens-without-a-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

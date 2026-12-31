@@ -4,6 +4,7 @@ excerpt: >-
   If you immigrated in a preference or employment category, your spouse and unmarried children under 21 can follow to join later with no new petition. The rules.
 category: Immigration Law
 lang: en
+translationGroup: following-to-join-spouse-children
 service: family-reunification
 tags:
   - Immigration

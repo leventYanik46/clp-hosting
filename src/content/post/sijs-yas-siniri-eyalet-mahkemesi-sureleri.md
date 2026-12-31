@@ -4,6 +4,7 @@ excerpt: >-
   Federal hukuk 21 yaşına kadar SIJS başvurusuna izin verir, ancak tespitleri yapan eyalet mahkemesi 18 yaşında yetkisini kaybedebilir. Birçok SIJS davasını zamanlama belirler.
 category: Immigration Law
 lang: tr
+translationGroup: sijs-age-out-deadlines
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

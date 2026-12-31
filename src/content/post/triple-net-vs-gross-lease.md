@@ -4,6 +4,7 @@ excerpt: >-
   Base rent tells you little until you know the lease type. Here is how triple net, gross, and modified gross leases split taxes, insurance, and maintenance.
 category: Real Estate
 lang: en
+translationGroup: triple-net-vs-gross-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   T statüsü, seks veya işgücü amaçlı insan ticareti mağduru olup bu nedenle ABD'de bulunan kişileri korur. Dört şart, travma istisnası ve Form I-914 süreci.
 category: Immigration Law
 lang: tr
+translationGroup: t-visa-application-trafficking-survivors
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un cambio de estatus negado (I-539 o I-129) puede dejarlo fuera de estatus ese mismo día. Qué activa la negación, el plazo de 30 días para mociones y las salidas más seguras.
 category: Immigration Law
 lang: es
+translationGroup: change-of-status-denied-what-happens
 service: change-and-extension-of-status
 tags:
   - Immigration

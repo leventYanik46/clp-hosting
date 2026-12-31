@@ -4,6 +4,7 @@ excerpt: >-
   Le choix entre un achat d'actifs et un achat d'actions détermine qui hérite des passifs, comment l'opération est imposée et quels contrats survivent à la clôture.
 category: Corporate & Business Law
 lang: fr
+translationGroup: asset-purchase-vs-stock-purchase
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

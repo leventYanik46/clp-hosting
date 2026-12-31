@@ -4,6 +4,7 @@ excerpt: >-
   Los proyectos de centro regional permiten contar empleos indirectos; la EB-5 directa le da control, pero exige diez empleos W-2. Así puede comparar ambas estructuras.
 category: Business Immigration Law
 lang: es
+translationGroup: regional-center-vs-direct-eb-5
 service: eb-5-green-card
 tags:
   - Immigration

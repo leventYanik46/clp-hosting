@@ -4,6 +4,7 @@ excerpt: >-
   La vente d'une entreprise passe par la préparation, un NDA, une lettre d'intention, la diligence, le contrat d'acquisition, la clôture et ses suites. Voici chaque étape.
 category: Corporate & Business Law
 lang: fr
+translationGroup: steps-to-sell-a-business-loi-to-closing
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

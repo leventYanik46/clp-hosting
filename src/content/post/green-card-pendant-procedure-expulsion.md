@@ -4,6 +4,7 @@ excerpt: >-
   En procédure d'expulsion, beaucoup peuvent obtenir un ajustement de statut devant le juge. Qui y a droit, comment s'articulent l'I-130 et l'I-485, et ce qu'exige l'audience.
 category: Immigration Law
 lang: fr
+translationGroup: green-card-during-removal-proceedings
 service: removal-defense
 tags:
   - Immigration

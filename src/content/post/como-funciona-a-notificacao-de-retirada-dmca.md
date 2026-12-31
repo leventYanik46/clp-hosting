@@ -4,6 +4,7 @@ excerpt: >-
   Uma notificação de retirada DMCA válida tem seis elementos obrigatórios e abre o prazo da contranotificação. Veja o processo, a análise de uso justo e quando ela não basta.
 category: Intellectual Property
 lang: pt
+translationGroup: dmca-takedown-notice-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

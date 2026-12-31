@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Reunificação Familiar | Traga Sua Família aos EUA"
+  title: "Advogado de Reunificação Familiar | Traga a Família aos EUA"
   description: >-
     Advogados de reunificação familiar para processo consular, follow-to-join,
     I-730 e parole. Escritórios em Washington DC, Virgínia e Nova York.
@@ -182,7 +182,7 @@ faq:
       de fato ser emitido ou o ajuste aprovado. Sua data de prioridade precisa
       alcançar a tabela correspondente para que cada etapa avance.
 seo:
-  title: "Advogado de Reunificação Familiar | Traga Sua Família aos EUA"
+  title: "Advogado de Reunificação Familiar | Traga a Família aos EUA"
   description: >-
     Advogados de reunificação familiar para processo consular, follow-to-join,
     I-730 e parole. Escritórios em Washington DC, Virgínia e Nova York.

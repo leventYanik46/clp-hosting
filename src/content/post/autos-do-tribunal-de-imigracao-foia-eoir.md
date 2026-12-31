@@ -4,6 +4,7 @@ excerpt: >-
   Os autos do processo são tudo o que o tribunal de imigração tem sobre o seu caso, inclusive as gravações das audiências. Como pedi-los ao EOIR e por que importam.
 category: Immigration Law
 lang: pt
+translationGroup: eoir-foia-record-of-proceedings
 service: foia-requests
 tags:
   - Immigration

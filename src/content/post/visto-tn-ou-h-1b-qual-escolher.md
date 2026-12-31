@@ -4,6 +4,7 @@ excerpt: >-
   O TN é mais rápido e não tem loteria, mas não tem dupla intenção. O H-1B é mais lento e tem limite anual, mas combina com um plano de green card. Veja como escolher.
 category: Business Immigration Law
 lang: pt
+translationGroup: tn-visa-vs-h-1b-comparison
 service: tn-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O EB-2 exige pós-graduação ou habilidade excepcional; o EB-3 exige menos. Muitas vezes é o Visa Bulletin, e não o prestígio, que decide qual fila anda mais rápido.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-3-vs-eb-2-which-category
 service: eb-3-green-card
 tags:
   - Immigration

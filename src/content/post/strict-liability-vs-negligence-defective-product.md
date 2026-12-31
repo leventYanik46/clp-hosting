@@ -4,6 +4,7 @@ excerpt: >-
   Strict liability asks whether the product was defective; negligence asks whether the maker was careless. Which one you can use depends on the state you file in.
 category: Personal Injury Law
 lang: en
+translationGroup: strict-liability-vs-negligence-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

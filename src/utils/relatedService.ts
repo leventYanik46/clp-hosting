@@ -1,5 +1,6 @@
 import { getEntry } from 'astro:content';
 import type { Post } from '~/types';
+import type { PageBreadcrumb } from '~/utils/seo/resolveSeo';
 import { cleanSlug } from '~/utils/permalinks';
 import languages from '~/config/language.json';
 import config from '~/config/config.json';
@@ -122,9 +123,9 @@ const SAME_LANGUAGE_FALLBACK: Record<string, string> = {
   'commercial-litigation-dispute-resolution': 'business-corporate-law',
   conservatorship: 'legal-guardianship',
   'contract-drafting-review-negotiation': 'business-corporate-law',
-  'contract-review-and-executive-counsel': 'contract-drafting-review-negotiation',
+  'contract-review-and-executive-counsel': 'general-counsel-services',
   'copyright-registration': 'ip-law',
-  'corporate-governance-and-internal-policies': 'business-corporate-law',
+  'corporate-governance-and-internal-policies': 'general-counsel-services',
   'dangerous-or-defective-products': 'personal-injury-law',
   'e-1-visa': 'e-2-visa',
   'e-2-visa': 'business-employment-immigration-solutions',
@@ -177,7 +178,7 @@ const SAME_LANGUAGE_FALLBACK: Record<string, string> = {
   'r-1-visa': 'business-employment-immigration-solutions',
   'real-estate-contracts-and-negotiations': 'real-estate',
   'removal-defense': 'immigration-law',
-  'risk-management-and-legal-compliance': 'business-corporate-law',
+  'risk-management-and-legal-compliance': 'general-counsel-services',
   'sibling-green-card': 'family-based-immigration',
   'special-immigrant-juvenile-status': 'asylum-and-humanitarian-protection',
   'strategic-legal-guidance-for-businesses': 'general-counsel-services',
@@ -219,6 +220,35 @@ const CONTENT_ID_ALIAS: Record<string, string> = {
   'personal-injury-law': 'personal-injury',
 };
 
+/** Id of the practiceArea content file behind a page, e.g. "english/personal-injury". */
+export const getServiceContentId = (slug: string, folder: string): string =>
+  `${folder}/${CONTENT_ID_ALIAS[slug] ?? slug}`;
+
+/** The reverse: the page slug for a content file, e.g. "personal-injury-law". */
+export const getServiceSlug = (contentId: string): string => {
+  const id = contentId.split('/').pop() ?? contentId;
+  return Object.keys(CONTENT_ID_ALIAS).find((slug) => CONTENT_ID_ALIAS[slug] === id) ?? id;
+};
+
+/** The hub a service page belongs to, found by following the fallbacks above. Hubs have none. */
+export const getHubSlug = (slug: string): string | undefined =>
+  HUB_SLUGS.has(slug) ? undefined : fallbackChain(slug).find((candidate) => HUB_SLUGS.has(candidate));
+
+/** "E-2 Visa Attorney: Treaty Investor Lawyers" -> "E-2 Visa Attorney" */
+export const getShortServiceName = (title: string): string => title.split(/\s*:\s/)[0].trim();
+
+/** Practice Areas > hub > service, always in the page's own language. */
+export const getServiceBreadcrumb = async (slug: string, title: string, lang: string): Promise<PageBreadcrumb> => {
+  const hubSlug = getHubSlug(slug);
+  const folder = LANG_TO_FOLDER[lang];
+  const hub = hubSlug && folder ? await getEntry('practiceArea', getServiceContentId(hubSlug, folder)) : undefined;
+
+  return {
+    title: getShortServiceName(title),
+    parents: hubSlug && hub ? [{ name: hub.data.post.title, path: getServicePath(hubSlug, lang) }] : [],
+  };
+};
+
 /**
  * Resolve the practice-area page a post should point to, always in the post's
  * own language.
@@ -238,7 +268,7 @@ export const resolveRelatedService = async (
   const candidates = fallbackChain(slug);
 
   for (const candidateSlug of candidates) {
-    const entry = await getEntry('practiceArea', `${folder}/${CONTENT_ID_ALIAS[candidateSlug] ?? candidateSlug}`);
+    const entry = await getEntry('practiceArea', getServiceContentId(candidateSlug, folder));
     if (!entry) continue;
     return {
       slug: candidateSlug,

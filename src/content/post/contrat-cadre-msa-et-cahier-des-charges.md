@@ -4,6 +4,7 @@ excerpt: >-
   Le MSA réunit les conditions juridiques qui changent rarement ; chaque SOW fixe le périmètre, le prix et les dates d'un projet. Ce qui va où, et quel document prévaut.
 category: Corporate & Business Law
 lang: fr
+translationGroup: msa-vs-statement-of-work
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   La OPT da a los graduados F-1 hasta 12 meses de autorización de trabajo, pero el plazo de solicitud, la fecha de inicio y el límite de 90 días sin empleo tienen consecuencias reales.
 category: Immigration Law
 lang: es
+translationGroup: f-1-opt-rules-and-timing
 service: f-1-visa
 tags:
   - Immigration

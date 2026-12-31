@@ -4,6 +4,7 @@ excerpt: >-
   Arabuluculuk tarafların kendi anlaşmalarına varmasına yardım eder; tahkim ise kararı itiraz imkânı sınırlı özel bir hakeme bırakır. Nasıl seçeceğinizi anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: mediation-vs-arbitration-business-disputes
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

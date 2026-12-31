@@ -4,6 +4,7 @@ excerpt: >-
   Lorsque l'USCIS n'a pas statué sur une demande de naturalisation dans les 120 jours suivant l'entretien, la loi fédérale permet de porter le N-400 devant le tribunal de district.
 category: Immigration Law
 lang: fr
+translationGroup: n-400-120-day-rule-after-interview
 service: immigration-mandamus
 tags:
   - Immigration

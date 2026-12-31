@@ -4,6 +4,7 @@ excerpt: >-
   A landlord's form lease favors the landlord. These are the clauses that decide what the space really costs and whether you can leave, and how to push back.
 category: Real Estate
 lang: en
+translationGroup: commercial-lease-terms-to-negotiate
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   TM can go next to any mark you claim, with no filing. The ® symbol is reserved for marks the USPTO has registered, and using it early can hurt you later.
 category: Intellectual Property
 lang: en
+translationGroup: tm-vs-registered-trademark-symbol
 service: trademark-law
 tags:
   - Intellectual Property

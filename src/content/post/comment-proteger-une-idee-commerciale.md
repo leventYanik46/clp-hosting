@@ -4,6 +4,7 @@ excerpt: >-
   Le droit américain ne protège pas une idée en elle-même. Il protège l'expression, la marque, le secret et l'invention qui en découlent. Voici comment fonctionne chaque couche.
 category: Intellectual Property
 lang: fr
+translationGroup: how-to-protect-a-business-idea
 service: ip-law
 tags:
   - Intellectual Property

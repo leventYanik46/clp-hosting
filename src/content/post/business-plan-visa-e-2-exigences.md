@@ -4,6 +4,7 @@ excerpt: >-
   L'agent lit le business plan E-2 pour savoir si votre société ira au-delà de la subsistance de votre famille. Voici ce que le plan doit démontrer.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-2-visa-business-plan-requirements
 service: e-2-visa
 tags:
   - Immigration

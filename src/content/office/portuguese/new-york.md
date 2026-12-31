@@ -2,17 +2,17 @@
 order: 3
 city: Nova York, NY
 metadata:
-  title: "Advogado de Imigração em Nova York, NY | Capitol Law Partners"
+  title: "Advogado de Imigração em Nova York | Capitol Law Partners"
   description: >-
     Advogados de imigração e direito empresarial na 14 Wall Street, em
-    Manhattan. Investidores E-2, vistos L-1 e O-1, EB-2 NIW, green card
-    familiar, asilo e mandamus.
+    Manhattan. Investidores E-2, vistos L-1 e O-1, EB-2 NIW, green card familiar
+    e asilo.
 seo:
-  title: "Advogado de Imigração em Nova York, NY | Capitol Law Partners"
+  title: "Advogado de Imigração em Nova York | Capitol Law Partners"
   description: >-
     Advogados de imigração e direito empresarial na 14 Wall Street, em
-    Manhattan. Investidores E-2, vistos L-1 e O-1, EB-2 NIW, green card
-    familiar, asilo e mandamus.
+    Manhattan. Investidores E-2, vistos L-1 e O-1, EB-2 NIW, green card familiar
+    e asilo.
   schema:
     mode: merge
     includeBreadcrumbs: true

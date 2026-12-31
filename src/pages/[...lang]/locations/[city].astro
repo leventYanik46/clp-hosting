@@ -58,8 +58,8 @@ const citySlug = entry.id.split('/').slice(1).join('/');
 
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname, DEFAULT_SEO_LANG);
-const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, true);
-const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, true);
+const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, false);
+const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, false);
 
 const seoOffice: SeoOffice = {
   id: citySlug,
@@ -126,6 +126,7 @@ const proseClass =
   faq={faq}
   languageAlternates={languageAlternates}
   ogLocaleAlternates={ogLocaleAlternates}
+  breadcrumb={{ title: city }}
 >
   <HeroText tagline={hero.tagline} title={hero.title} subtitle={hero.subtitle} />
 

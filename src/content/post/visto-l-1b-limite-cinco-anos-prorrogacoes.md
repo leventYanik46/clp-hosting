@@ -4,6 +4,7 @@ excerpt: >-
   O status L-1B dura no máximo cinco anos, contando o tempo em H-1B. Veja como se combinam aprovação inicial, prorrogações, recaptura e a regra do ano no exterior.
 category: Business Immigration Law
 lang: pt
+translationGroup: l-1b-five-year-limit-extensions
 service: l-1b-visa
 tags:
   - Immigration

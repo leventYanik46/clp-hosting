@@ -4,6 +4,7 @@ excerpt: >-
   Antes das licenças, do financiamento ou da obra, um projeto precisa ter o direito de existir segundo o zoneamento local. Veja os caminhos de aprovação e o que cada um exige.
 category: Real Estate
 lang: pt
+translationGroup: zoning-approvals-for-development-projects
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

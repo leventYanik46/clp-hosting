@@ -4,6 +4,7 @@ excerpt: >-
   Os locadores pedem fiança pessoal a negócios novos porque a LLC não tem histórico. Veja o que você está assinando e os limites que pode negociar.
 category: Real Estate
 lang: pt
+translationGroup: personal-guaranty-commercial-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

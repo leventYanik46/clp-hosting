@@ -4,6 +4,7 @@ excerpt: >-
   Não existe marca mundial. O registro internacional de marca exige escolher, para cada mercado, entre um pedido pelo Protocolo de Madri e um pedido nacional direto.
 category: Intellectual Property
 lang: pt
+translationGroup: madrid-protocol-vs-direct-national-filing
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

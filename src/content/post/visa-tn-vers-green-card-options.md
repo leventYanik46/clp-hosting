@@ -4,6 +4,7 @@ excerpt: >-
   Oui, mais le TN exige une intention temporaire : le calendrier et les voyages comptent. Comment les titulaires du TN passent à la green card sans perdre leur statut à la frontière.
 category: Business Immigration Law
 lang: fr
+translationGroup: tn-visa-to-green-card-options
 service: tn-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Indemnity, liability caps, insurance, data security, and exit terms decide who pays when a vendor relationship fails. Here is what to check before you sign.
 category: Corporate & Business Law
 lang: en
+translationGroup: vendor-contract-clauses-legal-risk
 service: risk-management-and-legal-compliance
 tags:
   - Business law

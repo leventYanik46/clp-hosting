@@ -4,6 +4,7 @@ excerpt: >-
   Copyright exists the moment a work is fixed, but you cannot sue, claim statutory damages, or recover fees without registration. Here is what registering buys.
 category: Intellectual Property
 lang: en
+translationGroup: is-copyright-automatic-why-register
 service: copyright-registration
 tags:
   - Intellectual Property

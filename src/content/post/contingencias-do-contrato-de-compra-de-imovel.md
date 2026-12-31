@@ -4,6 +4,7 @@ excerpt: >-
   Uma contingência é a sua saída com o sinal preservado, mas só até o prazo dela terminar. Veja as principais contingências e a mecânica que as faz funcionar.
 category: Real Estate
 lang: pt
+translationGroup: real-estate-contract-contingencies
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

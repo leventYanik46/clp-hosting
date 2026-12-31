@@ -4,6 +4,7 @@ excerpt: >-
   Una negativa bajo la 214(b) no es un impedimento de por vida, pero volver a presentar el mismo expediente rara vez funciona. Así puede diagnosticarla y reconstruir el caso.
 category: Business Immigration Law
 lang: es
+translationGroup: e-2-visa-refused-214b-what-next
 service: e-2-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Work made for hire şirketi eser sahibi yapar; devir ise hakları eser sahibinden aktarır. Bu fark koruma süresini, fesih hakkını ve neyin imzalanacağını değiştirir.
 category: Intellectual Property
 lang: tr
+translationGroup: work-for-hire-vs-copyright-assignment
 service: copyright-registration
 tags:
   - Intellectual Property

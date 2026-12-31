@@ -4,6 +4,7 @@ excerpt: >-
   Une pétition L-1B doit prouver le lien entre les sociétés, l'année passée à l'étranger et les connaissances spécialisées du salarié. Cette liste indique quoi réunir et pourquoi.
 category: Business Immigration Law
 lang: fr
+translationGroup: l-1b-petition-documents-checklist
 service: l-1b-visa
 tags:
   - Immigration

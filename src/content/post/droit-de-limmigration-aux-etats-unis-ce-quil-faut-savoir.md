@@ -1,12 +1,13 @@
 ---
-title: "Droit de l'immigration aux Etats-Unis : ce qu'il faut savoir"
+title: "Droit de l'immigration aux États-Unis : ce qu'il faut savoir"
 excerpt: >-
-  Le droit de l'immigration americain touche les familles, les entreprises, les
-  etudiants et les professionnels. Entre visas temporaires, Green Card,
+  Le droit de l'immigration américain touche les familles, les entreprises, les
+  étudiants et les professionnels. Entre visas temporaires, Green Card,
   naturalisation et voies humanitaires, il est essentiel de comprendre les
-  categories principales, les delais et les risques proceduraux.
+  catégories principales, les délais et les risques procéduraux.
 category: Immigration
 lang: fr
+translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
 service: immigration-law
 image: /images/immigraiton-law.jpg
 imageWidth: 5760
@@ -16,54 +17,54 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/fr/droit-de-limmigration-aux-etats-unis-ce-quil-faut-savoir
   description: >-
-    Comprenez les bases du droit de l'immigration aux Etats-Unis et les voies
-    les plus courantes pour les visas, la Green Card et la citoyennete.
-  title: "Droit de l'immigration aux Etats-Unis"
+    Comprenez les bases du droit de l'immigration aux États-Unis et les voies
+    les plus courantes pour les visas, la Green Card et la citoyenneté.
+  title: "Droit de l'immigration aux États-Unis"
 seo:
   description: >-
-    Comprenez les bases du droit de l'immigration aux Etats-Unis et les voies
-    les plus courantes pour les visas, la Green Card et la citoyennete.
+    Comprenez les bases du droit de l'immigration aux États-Unis et les voies
+    les plus courantes pour les visas, la Green Card et la citoyenneté.
   canonicalOverride: >-
     https://capitollawpartners.com/fr/droit-de-limmigration-aux-etats-unis-ce-quil-faut-savoir
-  title: "Les bases du droit de l'immigration americain"
+  title: "Les bases du droit de l'immigration américain"
 ---
-### **Droit de l'immigration aux Etats-Unis : ce qu'il faut savoir**
+### **Droit de l'immigration aux États-Unis : ce qu'il faut savoir**
 
-Le droit de l'immigration aux Etats-Unis est l'un des domaines juridiques les
-plus techniques et les plus changeants. Il concerne des decisions majeures :
+Le droit de l'immigration aux États-Unis est l'un des domaines juridiques les
+plus techniques et les plus changeants. Il concerne des décisions majeures :
 rejoindre sa famille, accepter un emploi, investir, demander l'asile ou devenir
-citoyen americain.
+citoyen américain.
 
 #### **Les voies migratoires les plus courantes**
 
 **1. Immigration familiale**  
-Les citoyens americains et les residents permanents peuvent presenter certaines
-petitions pour des membres de leur famille. Les categories, les delais et les
-quotas peuvent toutefois rendre le processus plus complexe qu'il n'y parait.
+Les citoyens américains et les résidents permanents peuvent présenter certaines
+pétitions pour des membres de leur famille. Les catégories, les délais et les
+quotas peuvent toutefois rendre le processus plus complexe qu'il n'y paraît.
 
-**2. Immigration basee sur l'emploi**  
-Les employeurs americains peuvent parrainer des professionnels etrangers au
-moyen de visas temporaires ou de dossiers de residence permanente. Le bon choix
-de categorie reste decisif.
+**2. Immigration basée sur l'emploi**  
+Les employeurs américains peuvent parrainer des professionnels étrangers au
+moyen de visas temporaires ou de dossiers de résidence permanente. Le bon choix
+de catégorie reste décisif.
 
 **3. Voies humanitaires**  
 L'asile, le TPS et d'autres protections humanitaires exigent une documentation
-precise, le respect des delais et une strategie rigoureuse.
+précise, le respect des délais et une stratégie rigoureuse.
 
 **4. Naturalisation**  
-Les residents permanents eligibles peuvent demander la citoyennete, mais le
-respect de la residence continue, de la presence physique et d'autres conditions
+Les résidents permanents éligibles peuvent demander la citoyenneté, mais le
+respect de la résidence continue, de la présence physique et d'autres conditions
 reste essentiel.
 
-##### **Difficultes frequentes**
+##### **Difficultés fréquentes**
 
-* delais de traitement longs ;
-* changements de politique et de reglementation ;
-* dossiers incomplets ou incoherents ;
-* demandes de preuves supplementaires ou refus.
+* délais de traitement longs ;
+* changements de politique et de réglementation ;
+* dossiers incomplets ou incohérents ;
+* demandes de preuves supplémentaires ou refus.
 
 Chez **[Capitol Law Partners](/fr)**, nous aidons
-nos clients a identifier la bonne voie, a preparer un dossier solide et a
-reduire les erreurs qui peuvent ralentir ou compromettre une demande.
+nos clients à identifier la bonne voie, à préparer un dossier solide et à
+réduire les erreurs qui peuvent ralentir ou compromettre une demande.
 
-*Besoin d'aide sur ce sujet ? Consultez notre page [Droit de l’immigration](/fr/practice-area/immigration-law) ou [prenez rendez-vous](/fr/schedule).*
+*Besoin d'aide sur ce sujet ? Consultez notre page [Droit de l’immigration](/fr/practice-area/immigration-law) ou [prenez rendez-vous](/fr/schedule).*

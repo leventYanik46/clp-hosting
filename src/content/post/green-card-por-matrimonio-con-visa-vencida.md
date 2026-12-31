@@ -4,6 +4,7 @@ excerpt: >-
   El cónyuge de un ciudadano estadounidense que se quedó más tiempo del permitido por su visa por lo general puede hacer el ajuste de estatus sin un perdón. Por qué, y cuándo cambia la respuesta.
 category: Immigration Law
 lang: es
+translationGroup: marriage-green-card-after-visa-overstay
 service: marriage-based-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Todo caso de green card para filho exige as mesmas provas básicas: o seu status, o registro de nascimento do filho e o vínculo entre vocês. Veja o checklist por tipo de vínculo.
 category: Immigration Law
 lang: pt
+translationGroup: child-green-card-documents-checklist
 service: child-green-card
 tags:
   - Immigration

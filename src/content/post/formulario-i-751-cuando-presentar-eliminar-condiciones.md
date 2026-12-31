@@ -4,6 +4,7 @@ excerpt: >-
   El Formulario I-751 debe llegar a USCIS en los 90 días previos al vencimiento de la green card condicional. El plazo, las pruebas, las exenciones y el costo de no cumplirlo.
 category: Immigration Law
 lang: es
+translationGroup: form-i-751-removal-of-conditions-timing
 service: marriage-based-green-card
 tags:
   - Immigration

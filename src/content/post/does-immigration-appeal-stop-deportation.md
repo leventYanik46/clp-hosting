@@ -4,6 +4,7 @@ excerpt: >-
   A timely appeal to the Board of Immigration Appeals stops removal automatically. A petition for review, a motion to reopen or a federal lawsuit does not.
 category: Immigration Law
 lang: en
+translationGroup: does-immigration-appeal-stop-deportation
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

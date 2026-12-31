@@ -4,6 +4,7 @@ excerpt: >-
   L'USCIS définit le caractère culturellement unique par rapport à un pays, une ethnie, une religion ou un groupe. Voici comment fonctionne ce critère et où se situent les formes modernes ou de fusion.
 category: Business Immigration Law
 lang: fr
+translationGroup: what-counts-as-culturally-unique-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

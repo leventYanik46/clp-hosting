@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: Cagatay Ersoy
+  title: Cagatay Ersoy | Capitol Law Partners
   description: >-
     Cagatay Ersoy, partner at Capitol Law Partners and Columbia Law graduate,
-    delivers results-driven legal strategies backed by international litigation
-    experience.
+    delivers legal strategies backed by international litigation experience.
 profile:
   id: about
   columns: 2
@@ -146,8 +145,7 @@ seo:
   title: "Cagatay Ersoy | Capitol Law Partners"
   description: >-
     Cagatay Ersoy, partner at Capitol Law Partners and Columbia Law graduate,
-    delivers results-driven legal strategies backed by international litigation
-    experience.
+    delivers legal strategies backed by international litigation experience.
   schema:
     mode: merge
     includeBreadcrumbs: true

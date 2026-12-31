@@ -4,6 +4,7 @@ excerpt: >-
   Most H-1B1 cases skip USCIS entirely: a certified LCA, a DS-160, and a consular interview. Here is the application sequence and where it goes wrong.
 category: Business Immigration Law
 lang: en
+translationGroup: how-to-apply-h-1b1-visa
 service: h-1b1-visa
 tags:
   - Immigration

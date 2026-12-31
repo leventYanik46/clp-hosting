@@ -4,6 +4,7 @@ excerpt: >-
   Evet, ancak TN geçici niyet gerektirdiği için zamanlama ve seyahat önemlidir. TN sahiplerinin sınırda statülerini kaybetmeden green card'a nasıl geçtiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: tn-visa-to-green-card-options
 service: tn-visa
 tags:
   - Immigration

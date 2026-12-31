@@ -592,6 +592,14 @@ const postCollection = defineCollection({
      * When omitted, the post category decides (see src/utils/relatedService.ts).
      */
     service: z.string().optional(),
+    /**
+     * Shared by a post and its translations: the slug of the English post (or of
+     * the Turkish one when there is no English version). Drives the hreflang tags
+     * and the language menu. Leave it out when the post has no translation.
+     * scripts/check-hreflang.mjs fails the build when a group holds two posts in
+     * one language; scripts/validate-seo.mjs warns about a group of one (a typo?).
+     */
+    translationGroup: z.string().nullish(),
     metadata: metadataDefinition({ allowCanonical: false }),
     seo: seoDefinition({ allowCanonicalOverride: false }),
   }),
@@ -613,6 +621,8 @@ const eventCollection = defineCollection({
     tags: z.array(z.string()).optional(),
     author: z.string().optional(),
     lang: z.enum(['en', 'tr', 'es', 'pt', 'fr']).optional().default('en'),
+    /** Same as for posts: the slug of the English event, in the event and all its translations. */
+    translationGroup: z.string().nullish(),
     metadata: metadataDefinition(),
     seo: seoDefinition(),
   }),

@@ -4,6 +4,7 @@ excerpt: >-
   İltica sonrası Form I-485; iltica kararının kanıtını, kimlik kayıtlarını, seyahat geçmişini, I-693 sağlık muayenesini ve mahkeme kayıtlarını gerektirir. Tam liste ve sık görülen eksikler.
 category: Immigration Law
 lang: tr
+translationGroup: asylee-i-485-documents-checklist
 service: green-card-through-asylum
 tags:
   - Immigration

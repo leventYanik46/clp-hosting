@@ -4,6 +4,7 @@ excerpt: >-
   Le TN est plus rapide et sans tirage au sort, mais il n'offre pas la double intention. Le H-1B est plus lent et contingenté, mais compatible avec une green card. Comment choisir.
 category: Business Immigration Law
 lang: fr
+translationGroup: tn-visa-vs-h-1b-comparison
 service: tn-visa
 tags:
   - Immigration

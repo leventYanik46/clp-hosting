@@ -4,6 +4,7 @@ excerpt: >-
   Ninguna petición de visa U está completa sin el Formulario I-918 Suplemento B, firmado por una agencia certificadora en los seis meses previos. Quién lo firma y cómo pedirlo.
 category: Immigration Law
 lang: es
+translationGroup: i-918-supplement-b-certification
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

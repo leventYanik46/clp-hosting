@@ -2,6 +2,7 @@
 title: Capitol Law Partners en la Revista TurkNetwork
 excerpt: Explore la edición de mayo de 2026 de la revista TurkNetwork en la que aparece Capitol Law Partners.
 lang: es
+translationGroup: turknetwork-magazine-feature
 image: ~/assets/images/capitol-law-partners.jpg
 category: Noticias
 tags:

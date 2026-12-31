@@ -4,6 +4,7 @@ excerpt: >-
   Telif, buluş ve markada varsayılan sahiplik kuralları farklıdır. İmzalı sözleşme yoksa neyin kime ait olduğunu ve boşlukları nasıl kapatacağınızı anlatıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: who-owns-ip-employees-contractors
 service: ip-law
 tags:
   - Intellectual Property

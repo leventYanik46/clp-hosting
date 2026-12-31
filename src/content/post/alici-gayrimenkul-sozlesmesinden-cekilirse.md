@@ -4,6 +4,7 @@ excerpt: >-
   Bir koşul maddesinin süresi içinde çekilmenin bedeli yoktur. Süreler geçtikten sonra çekilmek ise kaporaya, hatta daha fazlasına mal olabilir. Sözleşmenin ve hukukun nelere izin verdiğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: buyer-backs-out-of-real-estate-contract
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

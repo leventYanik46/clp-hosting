@@ -4,6 +4,7 @@ excerpt: >-
   O P-1B é para grupos, não para artistas solo. O grupo precisa de reconhecimento internacional, e 75% dos integrantes precisam de um ano nele. O que mais o USCIS verifica.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-1b-entertainment-group-requirements
 service: p-1-visa
 tags:
   - Immigration

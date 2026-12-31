@@ -4,6 +4,7 @@ excerpt: >-
   Los tribunales preguntan qué hizo usted realmente para mantener la información en secreto. Esta es la lista por capas, desde los NDA y el control de acceso hasta las salidas y el marcado.
 category: Intellectual Property
 lang: es
+translationGroup: reasonable-measures-to-protect-trade-secrets
 service: trade-secret-protection
 tags:
   - Intellectual Property

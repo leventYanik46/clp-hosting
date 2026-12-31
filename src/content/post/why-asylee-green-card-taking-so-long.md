@@ -4,6 +4,7 @@ excerpt: >-
   Asylee I-485 delays usually trace to background checks, an asylum file review, or a missing I-693. How to read the signals, when to inquire, and when to sue.
 category: Immigration Law
 lang: en
+translationGroup: why-asylee-green-card-taking-so-long
 service: green-card-through-asylum
 tags:
   - Immigration

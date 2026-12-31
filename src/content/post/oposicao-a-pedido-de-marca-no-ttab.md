@@ -4,6 +4,7 @@ excerpt: >-
   Você tem 30 dias a partir da publicação na Official Gazette para apresentar oposição a um pedido de marca, ou para ganhar tempo com uma prorrogação. Veja como funciona.
 category: Intellectual Property
 lang: pt
+translationGroup: how-to-oppose-trademark-application-ttab
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

@@ -13,6 +13,7 @@ import {
   getOgLocaleForLang,
   stripLangPrefix,
 } from '~/data/seo';
+import { getUiText } from '~/utils/uiText';
 
 export const prerender = true;
 
@@ -25,6 +26,7 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { page, tag, lang } = Astro.props as Props;
 
 const currentPage = page.currentPage ?? 1;
+const uiText = getUiText(Astro.url.pathname);
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname);
 const availableLanguageCodes = await getBlogLanguageCodesForTagPage(tag.slug, currentPage);
@@ -39,7 +41,7 @@ const languageAlternates = buildLanguageAlternatesForLangs(
 const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, alternateLanguageCodes, false);
 
 const metadata = {
-  title: `Posts by tag '${tag.title}'${currentPage > 1 ? ` - Page ${currentPage} ` : ''}`,
+  title: [uiText.tag(tag.title), currentPage > 1 && uiText.page(currentPage)].filter(Boolean).join(' - '),
   robots: {
     index: blogTagRobots?.index,
     follow: blogTagRobots?.follow,
@@ -55,9 +57,15 @@ const seo = {
 };
 ---
 
-<Layout metadata={metadata} seo={seo} languageAlternates={languageAlternates} ogLocaleAlternates={ogLocaleAlternates}>
+<Layout
+  metadata={metadata}
+  seo={seo}
+  languageAlternates={languageAlternates}
+  ogLocaleAlternates={ogLocaleAlternates}
+  breadcrumb={{ title: tag.title }}
+>
   <section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-4xl">
-    <Headline>Tag: {tag.title}</Headline>
+    <Headline>{uiText.tag(tag.title)}</Headline>
     <BlogList posts={page.data} lang={lang} />
     <Pagination prevUrl={page.url.prev} nextUrl={page.url.next} />
   </section>

@@ -4,6 +4,7 @@ excerpt: >-
   A EAJA pode transferir ao governo os seus honorários após uma vitória federal em imigração, mas a ação extinta porque o USCIS enfim decidiu em geral não conta.
 category: Immigration Law
 lang: pt
+translationGroup: eaja-fees-immigration-cases
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

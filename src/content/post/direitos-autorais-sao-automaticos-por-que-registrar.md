@@ -4,6 +4,7 @@ excerpt: >-
   O direito autoral existe desde que a obra é fixada, mas sem registro você não pode processar, pedir indenização legal nem recuperar honorários. Veja o que o registro garante.
 category: Intellectual Property
 lang: pt
+translationGroup: is-copyright-automatic-why-register
 service: copyright-registration
 tags:
   - Intellectual Property

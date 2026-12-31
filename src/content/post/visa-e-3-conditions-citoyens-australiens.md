@@ -4,6 +4,7 @@ excerpt: >-
   Nationalité australienne, offre d'emploi dans une profession spécialisée, LCA certifiée et diplôme adapté : voici comment chaque condition du visa E-3 est appréciée.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-3-visa-requirements-australian-citizens
 service: e-3-visa
 tags:
   - Immigration

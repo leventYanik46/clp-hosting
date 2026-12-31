@@ -4,6 +4,7 @@ excerpt: >-
   O-1B, sanatçılardan alanlarının en tepesinde olmalarını istemez; O-1A'dan daha düşük bir eşik olan seçkinliği arar. Bunun ne anlama geldiğini ve kimleri kapsadığını anlatıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1b-distinction-in-the-arts-standard
 service: o-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   For an executive, the agreement matters most on the way out. The definitions of cause and good reason, severance, equity, and covenants to settle up front.
 category: Corporate & Business Law
 lang: en
+translationGroup: executive-employment-agreement-key-terms
 service: contract-review-and-executive-counsel
 tags:
   - Business law

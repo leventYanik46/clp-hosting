@@ -4,6 +4,7 @@ excerpt: >-
   La primera semana después de un incumplimiento decide la posición que usted conserva. Cómo leer la cláusula de subsanación, notificar bien, preservar pruebas y elegir el remedio.
 category: Corporate & Business Law
 lang: es
+translationGroup: other-party-breached-contract-next-steps
 service: contract-review-and-executive-counsel
 tags:
   - Business law

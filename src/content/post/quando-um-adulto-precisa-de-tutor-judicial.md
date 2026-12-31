@@ -4,6 +4,7 @@ excerpt: >-
   O tribunal só nomeia um tutor para um adulto quando decisões seguras já não são possíveis e nada menos restritivo funciona. O critério e as alternativas.
 category: Trusts & Estates
 lang: pt
+translationGroup: when-adult-needs-court-appointed-guardian
 service: legal-guardianship
 tags:
   - Estate Planning

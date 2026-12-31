@@ -4,6 +4,7 @@ excerpt: >-
   İlk çalışanınızı işe almak EIN, bordro vergi hesapları, Form I-9, yeni işe alım bildirimi, iş kazası sigortası ve net bir teklif mektubu gerektirir. Doğru sıralama şöyle.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: hiring-first-employee-legal-steps
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

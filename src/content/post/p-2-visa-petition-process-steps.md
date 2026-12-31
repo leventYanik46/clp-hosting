@@ -4,6 +4,7 @@ excerpt: >-
   From the union consultation to the consular interview, here is the order of steps in a P-2 petition and where the delays usually come from.
 category: Business Immigration Law
 lang: en
+translationGroup: p-2-visa-petition-process-steps
 service: p-2-visa
 tags:
   - Immigration

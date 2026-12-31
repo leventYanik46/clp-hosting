@@ -2,17 +2,17 @@
 order: 5
 city: Istambul, Turquia
 metadata:
-  title: "Advogado de Imigração Americana em Istambul | Capitol Law Partners"
+  title: "Advogado de Imigração Americana em Istambul"
   description: >-
     Advogados de imigração americana com escritório em Istambul. Visto de
     investidor E-2, EB-2 NIW, EB-1, L-1, F-1, processamento consular e vistos
-    negados na Turquia.
+    negados.
 seo:
-  title: "Advogado de Imigração Americana em Istambul | Capitol Law Partners"
+  title: "Advogado de Imigração Americana em Istambul"
   description: >-
     Advogados de imigração americana com escritório em Istambul. Visto de
     investidor E-2, EB-2 NIW, EB-1, L-1, F-1, processamento consular e vistos
-    negados na Turquia.
+    negados.
   schema:
     mode: merge
     includeBreadcrumbs: true

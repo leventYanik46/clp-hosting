@@ -4,6 +4,7 @@ excerpt: >-
   ¿Casarse aquí con una K-1 o casarse en el extranjero y entrar con una CR-1? Depende de dónde pueden casarse, el trabajo y los viajes al llegar, el costo y el historial del prometido.
 category: Immigration Law
 lang: es
+translationGroup: k-1-vs-cr-1-spousal-visa
 service: k-1-fiance-visa
 tags:
   - Immigration

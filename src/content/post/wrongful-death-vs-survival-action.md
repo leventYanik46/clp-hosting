@@ -4,6 +4,7 @@ excerpt: >-
   A wrongful death claim compensates the family; a survival action compensates the estate for what the deceased suffered. The three states treat them differently.
 category: Personal Injury Law
 lang: en
+translationGroup: wrongful-death-vs-survival-action
 service: wrongful-death
 tags:
   - Personal Injury

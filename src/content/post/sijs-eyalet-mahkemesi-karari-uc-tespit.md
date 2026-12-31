@@ -4,6 +4,7 @@ excerpt: >-
   USCIS, çocuk mahkemesi kararında üç tespiti ve bunların dayandığı olguları inceler. Kararın neleri içermesi gerektiğini ve hangi mahkemelerin bu kararı verebileceğini öğrenin.
 category: Immigration Law
 lang: tr
+translationGroup: sijs-state-court-order-findings
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

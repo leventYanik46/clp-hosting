@@ -4,6 +4,7 @@ excerpt: >-
   Um visto retido em administrative processing 221(g) há meses pode justificar uma ação federal para forçar uma decisão, mas o juiz não pode mandar o consulado emiti-lo.
 category: Immigration Law
 lang: pt
+translationGroup: mandamus-221g-administrative-processing
 service: immigration-mandamus
 tags:
   - Immigration

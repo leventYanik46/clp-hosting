@@ -4,6 +4,7 @@ excerpt: >-
   Se você imigrou em uma categoria de preferência ou de trabalho, seu cônjuge e seus filhos solteiros menores de 21 anos podem segui-lo depois, sem nova petição. As regras.
 category: Immigration Law
 lang: pt
+translationGroup: following-to-join-spouse-children
 service: family-reunification
 tags:
   - Immigration

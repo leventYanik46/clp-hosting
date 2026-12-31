@@ -4,6 +4,7 @@ excerpt: >-
   Negócios residenciais seguem formulários padrão e regras de consumo. Negócios comerciais seguem contratos negociados e due diligence. Veja o que muda e por quê.
 category: Real Estate
 lang: pt
+translationGroup: commercial-vs-residential-real-estate-transactions
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

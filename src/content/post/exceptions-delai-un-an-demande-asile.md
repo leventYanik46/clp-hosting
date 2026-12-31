@@ -4,6 +4,7 @@ excerpt: >-
   Le délai d'un an pour demander l'asile connaît deux exceptions prévues par la loi : le changement de circonstances et les circonstances extraordinaires. Portée et preuve.
 category: Immigration Law
 lang: fr
+translationGroup: one-year-asylum-deadline-exceptions
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

@@ -1,6 +1,6 @@
 ---
 title: ' Felsefe: '
-text: Zoru Kolaylastiriyoruz
+text: Zoru Kolaylaştırıyoruz
 seo:
   title: ' Felsefe: '
 ---

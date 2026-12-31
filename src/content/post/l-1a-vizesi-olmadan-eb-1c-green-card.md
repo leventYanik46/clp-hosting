@@ -4,6 +4,7 @@ excerpt: >-
   Evet. EB-1C önceden L-1A statüsü gerektirmez. Şirket ve iş geçmişi kurallara uyuyorsa yurt dışındaki, H-1B veya E-2 statüsündeki yöneticiler de hak kazanabilir.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1c-without-l-1a-visa
 service: eb-1c-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O retainer de consultoria jurídica costuma ser uma mensalidade fixa para um escopo definido de trabalho jurídico contínuo. Veja como funcionam o preço, o escopo e a contratação.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: general-counsel-retainer-how-it-works
 service: general-counsel-services
 tags:
   - Business law

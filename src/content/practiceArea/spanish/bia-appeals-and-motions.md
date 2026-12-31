@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Abogado de apelaciones ante la BIA | Mociones para reabrir y reconsiderar"
+  title: "Abogado de apelaciones ante la BIA | Mociones para reabrir"
   description: >-
-    Abogados de apelaciones ante la BIA para mociones para reabrir y
-    reconsiderar, apelaciones ante la AAO y peticiones de revisión. Oficinas en
-    Washington DC, Virginia y Nueva York.
+    Abogados de apelaciones ante la BIA y la AAO, mociones para reabrir o
+    reconsiderar y peticiones de revisión. Oficinas en Washington DC, Virginia y
+    Nueva York.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -171,11 +171,11 @@ faq:
       ante el colegio de abogados. Evaluamos la representación anterior y las
       reglas del circuito antes de presentarla.
 seo:
-  title: "Abogado de apelaciones ante la BIA | Mociones para reabrir y reconsiderar"
+  title: "Abogado de apelaciones ante la BIA | Mociones para reabrir"
   description: >-
-    Abogados de apelaciones ante la BIA para mociones para reabrir y
-    reconsiderar, apelaciones ante la AAO y peticiones de revisión. Oficinas en
-    Washington DC, Virginia y Nueva York.
+    Abogados de apelaciones ante la BIA y la AAO, mociones para reabrir o
+    reconsiderar y peticiones de revisión. Oficinas en Washington DC, Virginia y
+    Nueva York.
   schema:
     mode: merge
     includeBreadcrumbs: true

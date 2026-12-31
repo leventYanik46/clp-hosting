@@ -4,6 +4,7 @@ excerpt: >-
   Las declaraciones y garantías describen el negocio al momento de la firma; la indemnización paga cuando resultan falsas. Así funcionan los topes, umbrales y plazos de vigencia.
 category: Corporate & Business Law
 lang: es
+translationGroup: reps-warranties-indemnification-explained
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

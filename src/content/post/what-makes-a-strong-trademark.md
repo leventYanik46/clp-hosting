@@ -4,6 +4,7 @@ excerpt: >-
   A strong trademark is one the USPTO will register and a court will enforce. The five levels of distinctiveness and why descriptive names cost more over time.
 category: Intellectual Property
 lang: en
+translationGroup: what-makes-a-strong-trademark
 service: trademark-law
 tags:
   - Intellectual Property

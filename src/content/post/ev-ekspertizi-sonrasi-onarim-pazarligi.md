@@ -4,6 +4,7 @@ excerpt: >-
   Ekspertiz raporu bir yapılacaklar listesi değil, bir pazarlık belgesidir. Bulguları önceliklendirmeyi, onarım ile indirim arasında seçim yapmayı ve son tarihe uymayı açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: negotiating-repairs-after-home-inspection
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

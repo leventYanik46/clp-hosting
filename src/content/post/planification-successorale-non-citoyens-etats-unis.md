@@ -4,6 +4,7 @@ excerpt: >-
   Titulaires de green card et de visa obéissent à d'autres règles d'impôt sur les successions, de limites entre époux et de questions transfrontalières. Voici ce qui change sans la citoyenneté.
 category: Trusts & Estates
 lang: fr
+translationGroup: estate-planning-for-non-citizens
 service: estate-planning
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   No trabalho sob encomenda, a empresa é a autora; na cessão, os direitos são transferidos pelo autor. A diferença muda o prazo, a rescisão e o que deve ser assinado.
 category: Intellectual Property
 lang: pt
+translationGroup: work-for-hire-vs-copyright-assignment
 service: copyright-registration
 tags:
   - Intellectual Property

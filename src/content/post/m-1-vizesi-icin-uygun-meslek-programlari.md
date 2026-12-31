@@ -4,6 +4,7 @@ excerpt: >-
   M-1 vizesi, SEVP sertifikalı ve tam zamanlı mesleki bir program gerektirir: dönem başına 12 kredi saati veya haftada 18 ila 22 ders saati. Nelerin sayıldığını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: which-programs-qualify-m-1-visa
 service: m-1-visa
 tags:
   - Immigration

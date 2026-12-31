@@ -4,6 +4,7 @@ excerpt: >-
   H-1B1 status runs one year at a time. You can extend through an I-129 with USCIS or renew at a consulate, and the right choice depends on travel and timing.
 category: Business Immigration Law
 lang: en
+translationGroup: h-1b1-visa-extension-renewal
 service: h-1b1-visa
 tags:
   - Immigration

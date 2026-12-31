@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Green Card para Filhos | Visto para Filhos nos EUA"
+  title: "Advogado de Green Card para Filhos | Visto para Filhos"
   description: >-
     Advogados para green card de filhos nas categorias IR-2, F2A e F2B, enteados,
     adoção e casos de CSPA. Escritórios em Washington DC, Virgínia e Nova York.
@@ -181,7 +181,7 @@ faq:
       Verificamos esses caminhos primeiro, porque podem ser mais rápidos e
       dispensar totalmente o processo de green card.
 seo:
-  title: "Advogado de Green Card para Filhos | Visto para Filhos nos EUA"
+  title: "Advogado de Green Card para Filhos | Visto para Filhos"
   description: >-
     Advogados para green card de filhos nas categorias IR-2, F2A e F2B, enteados,
     adoção e casos de CSPA. Escritórios em Washington DC, Virgínia e Nova York.

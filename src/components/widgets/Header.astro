@@ -4,8 +4,10 @@ import Logo from '~/components/Logo.astro';
 import Button from '~/components/ui/Button.astro';
 import ToggleMenu from '~/components/common/ToggleMenu.astro';
 import { trimSlash } from '~/utils/permalinks';
+import { getUiText } from '~/utils/uiText';
 import type { CallToAction } from '~/types';
 import type { PracticeAreaMenu } from '~/data/practiceAreaMenu';
+import type { HreflangAlternate } from '~/data/seo';
 
 const pathSegments = new URL(Astro.url).pathname.split('/').filter(Boolean);
 const lang = pathSegments[0] && pathSegments[0].length === 2 ? pathSegments[0] : '';
@@ -34,6 +36,8 @@ export interface Props {
   isFullWidth?: boolean;
   position?: string;
   megaMenu?: PracticeAreaMenu;
+  /** This page in the other languages; drives the language menu. */
+  translations?: HreflangAlternate[];
 }
 
 const {
@@ -44,6 +48,7 @@ const {
   isFullWidth = false,
   position = 'center',
   megaMenu,
+  translations = [],
 } = Astro.props;
 
 // The mega menu always opens on the "individuals" tab; business visitors switch
@@ -57,15 +62,20 @@ const megaTabClass =
   'flex-1 min-[1230px]:flex-none inline-flex items-center justify-center gap-2 rounded-full px-4 py-2.5 min-[1230px]:px-6 text-sm min-[1230px]:text-base font-semibold leading-tight text-gray-600 transition-all duration-200 hover:bg-white hover:text-primary hover:shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 aria-selected:bg-primary aria-selected:text-white aria-selected:shadow-md aria-selected:hover:bg-primary aria-selected:hover:text-white aria-selected:hover:shadow-md';
 
 const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
+const uiText = getUiText(Astro.url.pathname);
 
 // Rendered in the desktop toolbar and, below 1230px, at the bottom of the mobile menu.
+// Each option opens this page in that language, or that language's home page when there is no translation.
 const languageOptions = [
-  { value: '/tr', label: '🇹🇷 Tr' },
-  { value: '/', label: '🇺🇸 En' },
-  { value: '/es', label: '🇪🇸 Es' },
-  { value: '/pt', label: '🇵🇹 Pt' },
-  { value: '/fr', label: '🇫🇷 Fr' },
-];
+  { code: 'tr', home: '/tr', label: '🇹🇷 Tr' },
+  { code: 'en', home: '/', label: '🇺🇸 En' },
+  { code: 'es', home: '/es', label: '🇪🇸 Es' },
+  { code: 'pt', home: '/pt', label: '🇵🇹 Pt' },
+  { code: 'fr', home: '/fr', label: '🇫🇷 Fr' },
+].map(({ code, home, label }) => {
+  const translation = translations.find(({ hreflang }) => hreflang === code);
+  return { value: translation ? new URL(translation.href).pathname : home, label };
+});
 ---
 
 <header
@@ -202,7 +212,12 @@ const languageOptions = [
                           </div>
                           <div class="mt-6 pt-4 border-t border-gray-100 flex flex-col gap-3 min-[1230px]:flex-row min-[1230px]:items-center min-[1230px]:justify-between">
                             <p class="text-sm text-gray-600">
-                              <span class="font-semibold text-gray-800">{megaMenu.hubsTitle}:</span>{' '}
+                              <a
+                                class="font-semibold text-gray-800 hover:text-link hover:underline"
+                                href={megaMenu.indexHref}
+                              >
+                                {megaMenu.hubsTitle}:
+                              </a>{' '}
                               {tab.hubs.map((hub, hubIndex) => (
                                 <>
                                   {hubIndex > 0 && <span aria-hidden="true"> · </span>}
@@ -295,14 +310,14 @@ const languageOptions = [
           ) : null
         }
         <form class="block">
-          <label class="sr-only" for="language-switcher-mobile"> Switch language </label>
+          <label class="sr-only" for="language-switcher-mobile">{uiText.switchLanguage}</label>
           <select
             id="language-switcher-mobile"
             class="w-full border border-gray-300 rounded-lg px-3 py-3 text-base bg-white"
             onchange="if(this.value) window.location.href=this.value"
-            aria-label="Switch language"
+            aria-label={uiText.switchLanguage}
           >
-            <option disabled selected>Language</option>
+            <option disabled selected>{uiText.language}</option>
             {languageOptions.map((option) => <option value={option.value}>{option.label}</option>)}
           </select>
         </form>
@@ -315,14 +330,14 @@ const languageOptions = [
       ]}
     >
       <form class="block">
-        <label class="sr-only" for="language-switcher"> Switch language </label>
+        <label class="sr-only" for="language-switcher">{uiText.switchLanguage}</label>
         <select
           id="language-switcher"
           class="border rounded px-2 py-1 text-sm bg-white"
           onchange="if(this.value) window.location.href=this.value"
-          aria-label="Switch language"
+          aria-label={uiText.switchLanguage}
         >
-          <option disabled selected>Language</option>
+          <option disabled selected>{uiText.language}</option>
           {languageOptions.map((option) => <option value={option.value}>{option.label}</option>)}
         </select>
       </form>

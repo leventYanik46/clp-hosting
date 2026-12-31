@@ -4,6 +4,7 @@ excerpt: >-
   Vous pouvez poursuivre l'USCIS devant un tribunal fédéral, mais seulement pour certains problèmes : retard, refus entaché d'une erreur de droit, détention ou documents retenus.
 category: Immigration Law
 lang: fr
+translationGroup: can-you-sue-uscis-federal-court
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

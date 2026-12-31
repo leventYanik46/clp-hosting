@@ -4,6 +4,7 @@ excerpt: >-
   A hit-and-run pedestrian can still be paid even if the driver is never found, through uninsured motorist coverage and, in New York, a state-created fund.
 category: Personal Injury Law
 lang: en
+translationGroup: hit-and-run-pedestrian-compensation
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

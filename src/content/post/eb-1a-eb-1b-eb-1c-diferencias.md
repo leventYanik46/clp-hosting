@@ -4,6 +4,7 @@ excerpt: >-
   Las tres evitan la certificación laboral, pero difieren en quién presenta, qué se evalúa y qué tan portátil es el caso. Una guía comparativa para elegir.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1a-vs-eb-1b-vs-eb-1c
 service: eb-1-green-card
 tags:
   - Immigration

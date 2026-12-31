@@ -4,6 +4,7 @@ excerpt: >-
   Every R-1 starts with an employer petition to USCIS, often followed by a site inspection, before the worker can apply for the visa. Here is the full sequence.
 category: Business Immigration Law
 lang: en
+translationGroup: r-1-visa-process-i-129-site-visit
 service: r-1-visa
 tags:
   - Immigration

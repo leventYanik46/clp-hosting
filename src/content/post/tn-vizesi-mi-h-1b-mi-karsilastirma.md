@@ -4,6 +4,7 @@ excerpt: >-
   TN daha hızlıdır ve kurası yoktur, ancak çifte niyete izin vermez. H-1B daha yavaştır ve kotaya tabidir, ancak bir green card planıyla uyumludur. Nasıl seçilir?
 category: Business Immigration Law
 lang: tr
+translationGroup: tn-visa-vs-h-1b-comparison
 service: tn-visa
 tags:
   - Immigration

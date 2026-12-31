@@ -4,6 +4,7 @@ excerpt: >-
   Le H-1B1 échappe à la loterie, mais renonce à la double intention, à la validité de trois ans et au travail du conjoint H-4. Voici la comparaison pour le Chili et Singapour.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-1b1-vs-h-1b-differences
 service: h-1b1-visa
 tags:
   - Immigration

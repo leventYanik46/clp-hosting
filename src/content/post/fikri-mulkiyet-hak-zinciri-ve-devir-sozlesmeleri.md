@@ -4,6 +4,7 @@ excerpt: >-
   Kurucular, yükleniciler ve eski çalışanlar, kâğıt üzerinde çoğu zaman şirketin fikri mülkiyetinin bir kısmına hâlâ sahiptir. Hak zinciri, bu hakların şirkete ait olduğunu kanıtlayan kayıttır.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-ownership-chain-of-title-assignments
 service: ip-portfolio-management
 tags:
   - Intellectual Property

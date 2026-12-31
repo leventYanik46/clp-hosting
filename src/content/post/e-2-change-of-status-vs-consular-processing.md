@@ -4,6 +4,7 @@ excerpt: >-
   Filing for E-2 status inside the U.S. avoids a trip abroad, but it gives you no visa. Here is how to weigh that against a consular application.
 category: Business Immigration Law
 lang: en
+translationGroup: e-2-change-of-status-vs-consular-processing
 service: e-2-visa
 tags:
   - Immigration

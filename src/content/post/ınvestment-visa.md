@@ -3,7 +3,7 @@ title: Investment Visa
 excerpt: >-
   The EB-5 and E-2 visas are two key U.S. immigration options for foreign
   investors. The EB-5 visa offers a direct path to a Green Card through a
-  high-capital investment ($800,000–$1.05 million) that creates at least 10 U.S.
+  high-capital investment ($937,500 or $1,250,000) that creates at least 10 U.S.
   jobs. In contrast, the E-2 visa is a faster, lower-cost option for nationals
   of treaty countries who want to start and run a business in the U.S., though
   it doesn’t lead directly to permanent residency. Choosing between them depends
@@ -33,8 +33,6 @@ seo:
 
 
 
-# Investment Visa (EB-5 / E-2): Pathways to U.S. Residency Through Investment
-
 **KnoHow Blog**
 
 Are you considering moving to the United States through investment? The U.S. offers two key visa pathways designed for foreign investors: the **EB-5 Immigrant Investor Visa** and the **E-2 Treaty Investor Visa**. Both provide opportunities to live and work in the U.S., but they serve different purposes and come with distinct requirements. In this article, we break down everything you need to know about the EB-5 and E-2 visas.
@@ -47,7 +45,7 @@ Are you considering moving to the United States through investment? The U.S. off
 
 
 
-The **EB-5 Immigrant Investor Program** offers a route to U.S. permanent residency (Green Card) through a significant financial investment in a U.S.-based commercial enterprise that creates jobs for American workers. The minimum investment required is $800,000 if directed into a Targeted Employment Area (TEA) or $1.05 million in other locations. Applicants may invest directly in their own business or through a USCIS-designated Regional Center. One of the program's key benefits is that it grants a direct path to lawful permanent residence for the investor, their spouse, and unmarried children under 21. However, EB-5 is not without challenges. It involves a lengthy application process that can take over two years, and the investment is inherently at risk, as it must be committed to an active business that fulfills job creation requirements.
+The **EB-5 Immigrant Investor Program** offers a route to U.S. permanent residency (Green Card) through a significant financial investment in a U.S.-based commercial enterprise that creates jobs for American workers. For petitions filed on or after January 1, 2027, the [minimum investment](https://www.federalregister.gov/d/2026-26241) is $937,500 in a Targeted Employment Area (TEA) or infrastructure project and $1,250,000 in other locations. Applicants may invest directly in their own business or through a USCIS-designated Regional Center. One of the program's key benefits is that it grants a direct path to lawful permanent residence for the investor, their spouse, and unmarried children under 21. However, EB-5 is not without challenges. It involves a lengthy application process that can take over two years, and the investment is inherently at risk, as it must be committed to an active business that fulfills job creation requirements.
 
 
 
@@ -84,7 +82,7 @@ Non-Immigrant Visa
 
 
 Investment Amount
-$800,000 – $1.05 million
+$937,500 or $1,250,000
 Typically $100,000+
 
 
@@ -115,7 +113,7 @@ Every 2 years (can be renewed)
 
 ### Which Visa is Right for You? 
 
-Deciding between the EB-5 and E-2 visa depends on your goals, resources, and timeline. If your primary objective is to obtain a Green Card and you have the financial means to invest over $800,000, the EB-5 visa offers a direct route to permanent residency. On the other hand, if you're from a treaty country and want to quickly establish a business with a lower investment threshold, the E-2 visa can be a highly flexible and renewable option, though it does not guarantee permanent status. In some cases, investors begin with the E-2 visa and later transition to EB-5 or other immigrant visa categories.
+Deciding between the EB-5 and E-2 visa depends on your goals, resources, and timeline. If your primary objective is to obtain a Green Card and you have the financial means to invest at least $937,500, the EB-5 visa offers a direct route to permanent residency. On the other hand, if you're from a treaty country and want to quickly establish a business with a lower investment threshold, the E-2 visa can be a highly flexible and renewable option, though it does not guarantee permanent status. In some cases, investors begin with the E-2 visa and later transition to EB-5 or other immigrant visa categories.
 
 
 

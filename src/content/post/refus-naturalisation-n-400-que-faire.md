@@ -4,6 +4,7 @@ excerpt: >-
   L'USCIS a refusé votre N-400. Ce que signifie l'avis de refus, le délai de 30 jours pour demander une audience et les cas où une nouvelle demande est préférable.
 category: Immigration Law
 lang: fr
+translationGroup: n-400-naturalization-denied-next-steps
 service: citizenship-and-naturalization
 tags:
   - Immigration

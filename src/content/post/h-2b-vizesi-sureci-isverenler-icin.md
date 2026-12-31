@@ -4,6 +4,7 @@ excerpt: >-
   H-2B sabit bir sırayla ilerler: geçerli ücret, DOL başvurusu ve iş ilanı, ABD'de işe alım, Form I-129 ve ardından konsolosluk vizeleri. Her adımı ve süresini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2b-visa-process-employers
 service: h-2b-visa
 tags:
   - Immigration

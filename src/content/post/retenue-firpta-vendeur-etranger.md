@@ -4,6 +4,7 @@ excerpt: >-
   Quand une personne étrangère vend un bien aux États-Unis, l'acheteur doit retenir une partie du prix pour l'IRS. Voici comment fonctionne FIRPTA et comment réduire la retenue.
 category: Real Estate
 lang: fr
+translationGroup: firpta-withholding-foreign-seller
 service: real-estate
 tags:
   - Real Estate

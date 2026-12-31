@@ -4,6 +4,7 @@ excerpt: >-
   Un visa bloqué depuis des mois en traitement administratif 221(g) peut justifier une action fédérale pour obtenir une décision, mais un juge ne peut pas ordonner au consulat de le délivrer.
 category: Immigration Law
 lang: fr
+translationGroup: mandamus-221g-administrative-processing
 service: immigration-mandamus
 tags:
   - Immigration

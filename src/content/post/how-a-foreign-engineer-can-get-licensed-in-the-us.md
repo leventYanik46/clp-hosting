@@ -11,6 +11,7 @@ excerpt: >-
   reciprocity issues, and how licensing strategy can support career mobility.
 category: Immigration & Professional Licensing
 lang: en
+translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: h-1b-visa
 image: /images/engineering.jpg
 imageWidth: 7804
@@ -31,10 +32,6 @@ seo:
     https://capitollawpartners.com/how-a-foreign-engineer-can-get-licensed-in-the-us
   title: "Foreign Engineer License in the U.S.: Steps and Requirements"
 ---
-# How a Foreign Engineer Can Get Licensed in the US | Step by Step
-
-
-
 Engineering is one of the most regulated professions in the United States. For foreign-trained engineers, earning a U.S. engineering license (Professional Engineer – *PE License*) is essential for career advancement, higher earning potential, and the legal authorization to sign and seal engineering documents. This process, however, includes several steps, evaluations, exams, visa procedures, and state board requirements, each of which can be complex.
 
 Capitol Law Partners has extensive experience assisting foreign professionals in navigating U.S. immigration and licensing pathways. This guide explains the full process and highlights how professional legal support can make your journey significantly smoother.
@@ -206,7 +203,7 @@ F-1 students may work under OPT/CPT after graduation, gaining U.S. experience re
 
 
 
-# 7. The Role of Capitol Law Partners in Your Licensing & Visa Process
+## 7. The Role of Capitol Law Partners in Your Licensing & Visa Process
 
 
 
@@ -249,15 +246,15 @@ Even small mistakes, incorrect credential evaluation, poorly structured visa app
 
 A professionally managed process ensures that every step, licensing, employment, and immigration, works together efficiently.
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📧[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
-[](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+
 
 ![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
 

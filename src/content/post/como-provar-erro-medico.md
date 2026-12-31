@@ -4,6 +4,7 @@ excerpt: >-
   Para provar erro médico, você precisa do prontuário completo, de um perito qualificado e de uma tese de nexo causal que resista aos peritos da própria defesa. Veja como.
 category: Personal Injury Law
 lang: pt
+translationGroup: how-to-prove-medical-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

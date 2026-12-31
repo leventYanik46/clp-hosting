@@ -18,7 +18,7 @@ hero:
     olmasını sağlıyoruz.<br /><br />Bireylerden startaplara ve köklü şirketlere
     kadar, hizmetlerimizi her hedefe özel uyarlıyoruz. İster bir yeniliği
     korumak, ister bir mülkü güvenceye almak, ister bir iş kurmak isteyin; size
-    kişisel ilgi, saygı ve en iyi yolu bulmaya adanmış bir cozum ortagi
+    kişisel ilgi, saygı ve en iyi yolu bulmaya adanmış bir çözüm ortağı
     sunuyoruz.
 heroImage:
   src: ~/assets/images/courthouse.jpg

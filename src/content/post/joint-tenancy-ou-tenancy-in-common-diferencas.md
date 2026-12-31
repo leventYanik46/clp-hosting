@@ -4,6 +4,7 @@ excerpt: >-
   A forma como os coproprietários recebem o título define quem herda cada parte, se um credor pode alcançá-la e se haverá inventário. Compare as três formas principais.
 category: Real Estate
 lang: pt
+translationGroup: joint-tenancy-vs-tenancy-in-common
 service: real-estate
 tags:
   - Real Estate

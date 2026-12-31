@@ -4,6 +4,7 @@ excerpt: >-
   The MSA holds the legal terms that rarely change; each SOW holds the scope, price, and dates for one project. Here is what goes where and which controls.
 category: Corporate & Business Law
 lang: en
+translationGroup: msa-vs-statement-of-work
 service: contract-drafting-review-negotiation
 tags:
   - Business law

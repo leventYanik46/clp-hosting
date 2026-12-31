@@ -4,6 +4,7 @@ excerpt: >-
   Une demande fondée sur l'intention d'usage réserve votre date de priorité USPTO avant le lancement. Intention sincère, avis d'admission et délais de la déclaration d'usage.
 category: Intellectual Property
 lang: fr
+translationGroup: intent-to-use-trademark-application-explained
 service: trademark-and-intellectual-property-registration
 tags:
   - Intellectual Property

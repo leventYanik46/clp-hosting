@@ -4,6 +4,7 @@ excerpt: >-
   Küçük şirketler kuruluş belgelerini, iç tüzük veya işletme sözleşmesini, tutanakları, pay defterini ve eyalet bildirimlerini saklamalıdır. Listeyi ve nedenlerini anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: corporate-records-small-company-must-keep
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

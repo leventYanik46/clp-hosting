@@ -4,6 +4,7 @@ excerpt: >-
   La exclusión anual, los pagos directos de matrícula y gastos médicos y las donaciones contra la exención vitalicia reducen el patrimonio. Vea cómo funcionan y su trampa.
 category: Trusts & Estates
 lang: es
+translationGroup: lifetime-gifting-reduce-taxable-estate
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Yetişkin için vesayet dilekçesi; ehliyet değerlendirmesi, dilekçe, akrabalara bildirim ve duruşma gerektirir. Adımlar sırasıyla ve davaların tıkandığı yerler.
 category: Trusts & Estates
 lang: tr
+translationGroup: how-to-file-adult-guardianship-petition
 service: legal-guardianship
 tags:
   - Estate Planning

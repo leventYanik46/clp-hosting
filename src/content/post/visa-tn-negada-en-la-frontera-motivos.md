@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de los rechazos TN se deben a un puesto que no corresponde a una profesión de la lista, una carta del empleador imprecisa o dudas sobre la intención. Así se corrige cada uno.
 category: Business Immigration Law
 lang: es
+translationGroup: tn-visa-denied-at-border-reasons
 service: tn-visa
 tags:
   - Immigration

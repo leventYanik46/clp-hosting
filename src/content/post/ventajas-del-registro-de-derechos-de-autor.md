@@ -4,6 +4,7 @@ excerpt: >-
   Los derechos de autor existen desde que la obra se fija, pero sin registro no puede demandar, reclamar daños legales ni recuperar honorarios. Esto es lo que aporta registrar.
 category: Intellectual Property
 lang: es
+translationGroup: is-copyright-automatic-why-register
 service: copyright-registration
 tags:
   - Intellectual Property

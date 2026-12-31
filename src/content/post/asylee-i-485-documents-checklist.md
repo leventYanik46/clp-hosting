@@ -4,6 +4,7 @@ excerpt: >-
   Filing Form I-485 after asylum needs proof of the grant, identity records, travel history, the I-693 medical, and court records. The full list and common gaps.
 category: Immigration Law
 lang: en
+translationGroup: asylee-i-485-documents-checklist
 service: green-card-through-asylum
 tags:
   - Immigration

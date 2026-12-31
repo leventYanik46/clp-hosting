@@ -28,8 +28,6 @@ seo:
   canonicalOverride: https://capitollawpartners.com/dv-lottery-program-temporarily-suspended
   title: "DV Lottery Program Temporarily Suspended! | Capitol Law Partners Blog"
 ---
-# DV Lottery Program Temporarily Suspended!
-
 ## 
 Is this a permanent cancellation?
 
@@ -66,13 +64,13 @@ Every applicant's situation is different, and there is no single solution for th
 
 [For a shorter and more visual explanation of this topic, please see the informative post we shared on our Instagram account.](https://www.instagram.com/p/DSdNlxCk4BO/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==)[](https://www.instagram.com/p/DSdNlxCk4BO/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==)
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📩 [info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📩 [info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 🔗[Instagram](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)[](https://www.instagram.com/capitollawpartners?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)
 🌐 [capitollawpartners.com](https://capitollawpartners.com/)

@@ -4,6 +4,7 @@ excerpt: >-
   Projetos de centro regional permitem contar empregos indiretos; o EB-5 direto dá controle a você, mas exige dez empregos W-2. Veja como comparar as duas estruturas.
 category: Business Immigration Law
 lang: pt
+translationGroup: regional-center-vs-direct-eb-5
 service: eb-5-green-card
 tags:
   - Immigration

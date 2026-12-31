@@ -4,6 +4,7 @@ excerpt: >-
   Une pétition EB-1A solide se bâtit avec des documents, pas avec des descriptions. Ce qu'il faut réunir pour chacun des dix critères et comment prouver la stature qui les sous-tend.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1a-evidence-checklist
 service: eb-1a-green-card
 tags:
   - Immigration

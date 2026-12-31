@@ -11,6 +11,7 @@ image: /images/understanding-the-h-1b-visa-process.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-08-10T15:21:00.000Z
+translationGroup: understanding-the-h-1b-visa-process
 metadata:
   canonical: https://capitollawpartners.com/understanding-the-h-1b-visa-process
   description: >-

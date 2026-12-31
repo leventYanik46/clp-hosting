@@ -4,6 +4,7 @@ excerpt: >-
   Uninsured motorist coverage pays when the at-fault driver has no insurance; underinsured coverage pays when theirs runs out. Here is how to claim both.
 category: Personal Injury Law
 lang: en
+translationGroup: uninsured-underinsured-motorist-coverage-explained
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

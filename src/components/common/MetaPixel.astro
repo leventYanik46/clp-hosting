@@ -3,6 +3,14 @@ import { ANALYTICS } from 'astrowind:config';
 
 // Meta Pixel (dataset 1667395125103753 in src/config.yaml). Loaded like GA4: on every page, no consent gate.
 // The server half (Conversions API) lives in src/utils/metaCapi.ts and is called from /api/contact.
+// Rendered twice by Layout.astro, like GoogleTagManager.astro: the scripts in <head>, the <noscript> image right
+// after <body> opens. An <img> inside <head> ends the head for readers without scripts, and the canonical and
+// language tags after it would then count as body text.
+export interface Props {
+  part?: 'head' | 'body';
+}
+
+const { part = 'head' } = Astro.props;
 const pixelId = ANALYTICS?.vendors?.metaPixel?.id;
 
 // Meta's standard loader, then one PageView per page: the first load here, every client-side swap below.
@@ -39,19 +47,23 @@ const touchScript = `(function () {
 ---
 
 {
-  pixelId && (
+  pixelId && part === 'head' && (
     <>
       <script is:inline set:html={pixelScript} />
       <script is:inline set:html={touchScript} />
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style="display:none"
-          alt=""
-          src={`https://www.facebook.com/tr?id=${pixelId}&ev=PageView&noscript=1`}
-        />
-      </noscript>
     </>
+  )
+}
+{
+  pixelId && part === 'body' && (
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display:none"
+        alt=""
+        src={`https://www.facebook.com/tr?id=${pixelId}&ev=PageView&noscript=1`}
+      />
+    </noscript>
   )
 }

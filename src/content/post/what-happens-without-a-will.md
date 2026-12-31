@@ -4,6 +4,7 @@ excerpt: >-
   Without a will, state intestacy law picks your heirs, a court picks the administrator, and a judge picks your children's guardian. Here is how that plays out.
 category: Trusts & Estates
 lang: en
+translationGroup: what-happens-without-a-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

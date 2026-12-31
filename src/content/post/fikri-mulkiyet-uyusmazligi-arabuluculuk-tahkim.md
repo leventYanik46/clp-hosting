@@ -4,6 +4,7 @@ excerpt: >-
   Fikri mülkiyet uyuşmazlıklarının çoğu bir sulh, lisans veya birlikte var olma sözleşmesiyle sona erer. Müzakere, arabuluculuk, tahkim ve TTAB'ın dava ile karşılaştırması.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-dispute-mediation-arbitration-settlement
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Cessions des fondateurs non signées, noms de marque non vérifiés, contamination open source et dépôts expirés coûtent cher au pire moment. Voici comment repérer chacune.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-mistakes-early-stage-companies
 service: ip-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Sınır dışı etmenin iptalini yalnızca göçmenlik hâkimi ve yalnızca her şartı karşılayan kişilere verir. Kimlerin uygun olduğu ve mağduriyet testinin ne gerektirdiği.
 category: Immigration Law
 lang: tr
+translationGroup: who-qualifies-cancellation-of-removal
 service: removal-defense
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Expungement removes goods a registered mark was never used for; reexamination targets use claimed on a date it did not exist. Timing decides which one fits.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-expungement-vs-reexamination
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

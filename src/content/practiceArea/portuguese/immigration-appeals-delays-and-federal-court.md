@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Recursos de Imigração e Justiça Federal | Visão Geral"
+  title: "Advogado de Recursos de Imigração e Justiça Federal"
   description: >-
     Mandamus, habeas corpus, recursos ao BIA, ações pela APA e pedidos FOIA com
     uma única equipe de litígio. Escritórios em Washington DC, Virgínia e Nova
@@ -148,7 +148,7 @@ faq:
       Circuito e no Circuito do D.C., e podemos pedir habilitação em outros
       tribunais federais quando um caso exigir.
 seo:
-  title: "Advogado de Recursos de Imigração e Justiça Federal | Visão Geral"
+  title: "Advogado de Recursos de Imigração e Justiça Federal"
   description: >-
     Mandamus, habeas corpus, recursos ao BIA, ações pela APA e pedidos FOIA com
     uma única equipe de litígio. Escritórios em Washington DC, Virgínia e Nova

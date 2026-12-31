@@ -4,6 +4,7 @@ excerpt: >-
   Une condition suspensive vous permet de sortir du contrat avec votre dépôt, mais seulement jusqu'à son échéance. Voici les principales et les mécanismes qui les font fonctionner.
 category: Real Estate
 lang: fr
+translationGroup: real-estate-contract-contingencies
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

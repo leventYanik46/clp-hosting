@@ -4,6 +4,7 @@ excerpt: >-
   O programa H-3 de intercâmbio em educação especial permite 18 meses de treinamento prático na educação de crianças com deficiência, com teto de 50 aprovações por ano.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-3-special-education-exchange-visitor
 service: h-3-visa
 tags:
   - Immigration

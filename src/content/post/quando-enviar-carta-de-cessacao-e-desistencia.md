@@ -4,6 +4,7 @@ excerpt: >-
   A carta de cessação e desistência é barata de enviar e cara de enviar mal. Confirme seus direitos, reúna provas, pese o risco de uma ação declaratória e só então escreva.
 category: Intellectual Property
 lang: pt
+translationGroup: when-to-send-cease-and-desist-letter
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

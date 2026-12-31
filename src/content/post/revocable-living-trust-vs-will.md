@@ -4,6 +4,7 @@ excerpt: >-
   A will goes through probate; a funded living trust avoids it. Here is how the two compare on cost, privacy, incapacity, and control, and who actually needs a trust.
 category: Trusts & Estates
 lang: en
+translationGroup: revocable-living-trust-vs-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

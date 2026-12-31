@@ -4,6 +4,7 @@ excerpt: >-
   An in-house lawyer gives you daily presence; outside general counsel gives you a bench of specialists without a full-time salary. Here is how to choose.
 category: General Counsel & Advisory
 lang: en
+translationGroup: outside-general-counsel-vs-in-house
 service: general-counsel-services
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   After five years of continuous use, a Section 15 declaration makes your registration conclusive evidence of validity and ownership. Here is what it does not do.
 category: Intellectual Property
 lang: en
+translationGroup: section-15-incontestability-benefits
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

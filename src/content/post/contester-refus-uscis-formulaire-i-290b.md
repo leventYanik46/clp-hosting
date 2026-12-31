@@ -4,6 +4,7 @@ excerpt: >-
   Un refus de l'USCIS se conteste devant l'AAO ou par requête sur formulaire I-290B, mais seulement dans les 30 jours. Quelle option choisir et quels refus suivent une autre voie.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-appeal-uscis-denial-form-i-290b
 service: bia-appeals-and-motions
 tags:
   - Immigration

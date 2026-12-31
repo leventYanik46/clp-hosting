@@ -4,6 +4,7 @@ excerpt: >-
   Os oficiais leem o plano de negócios do E-2 para decidir se a sua empresa vai crescer além de sustentar a sua família. Veja o que o plano precisa provar.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-2-visa-business-plan-requirements
 service: e-2-visa
 tags:
   - Immigration

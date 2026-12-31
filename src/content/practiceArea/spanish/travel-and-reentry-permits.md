@@ -1,9 +1,9 @@
 ---
 metadata:
-  title: "Abogado de advance parole y permiso de reingreso | Documentos de viaje"
+  title: "Abogado de advance parole y permiso de reingreso"
   description: >-
-    Abogados para advance parole, permisos de reingreso y documentos de viaje
-    de refugiado con el Formulario I-131. Oficinas en Washington DC, Virginia y
+    Abogados de advance parole, permisos de reingreso y documentos de viaje de
+    refugiado con el Formulario I-131. Oficinas en Washington DC, Virginia y
     Nueva York.
 hero:
   tagline: Contáctenos
@@ -164,10 +164,10 @@ faq:
       y la ceremonia de juramento, así que programe sus viajes según los avisos
       de USCIS y mantenga su dirección actualizada.
 seo:
-  title: "Abogado de advance parole y permiso de reingreso | Documentos de viaje"
+  title: "Abogado de advance parole y permiso de reingreso"
   description: >-
-    Abogados para advance parole, permisos de reingreso y documentos de viaje
-    de refugiado con el Formulario I-131. Oficinas en Washington DC, Virginia y
+    Abogados de advance parole, permisos de reingreso y documentos de viaje de
+    refugiado con el Formulario I-131. Oficinas en Washington DC, Virginia y
     Nueva York.
   schema:
     mode: merge

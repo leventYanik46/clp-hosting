@@ -4,6 +4,7 @@ excerpt: >-
   A particular social group must share an immutable trait, be defined with particularity, and be socially distinct. How the test works and how to frame a group.
 category: Immigration Law
 lang: en
+translationGroup: particular-social-group-asylum-explained
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

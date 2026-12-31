@@ -4,6 +4,7 @@ excerpt: >-
   I vizesi, mülakatta belirtilen yayın kuruluşuna bağlıdır. Yeni bir işveren yeni bir vize, tarihli bir I-94 ise I-539 ile süre uzatımı demektir. Her birinin nasıl işlediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: i-visa-change-employer-or-extension
 service: i-visa
 tags:
   - Immigration

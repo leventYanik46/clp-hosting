@@ -4,6 +4,7 @@ excerpt: >-
   You can sue USCIS in federal court, but only for specific problems: delay, a denial built on legal error, detention, or withheld records. What a judge can do.
 category: Immigration Law
 lang: en
+translationGroup: can-you-sue-uscis-federal-court
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

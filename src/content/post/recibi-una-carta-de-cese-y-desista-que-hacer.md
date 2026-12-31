@@ -4,6 +4,7 @@ excerpt: >-
   No la ignore y no responda con enojo. Anote el plazo, conserve los registros, verifique los derechos del remitente y luego elija una de cuatro respuestas.
 category: Intellectual Property
 lang: es
+translationGroup: received-cease-and-desist-letter-next-steps
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

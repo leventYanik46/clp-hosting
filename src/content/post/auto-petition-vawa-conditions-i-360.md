@@ -4,6 +4,7 @@ excerpt: >-
   Conjoints, enfants et parents maltraités de citoyens ou de résidents permanents américains peuvent déposer leur propre pétition sur le formulaire I-360, à l'insu de l'agresseur et sans son aide.
 category: Immigration Law
 lang: fr
+translationGroup: vawa-self-petition-requirements
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

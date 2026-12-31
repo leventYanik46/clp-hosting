@@ -4,6 +4,7 @@ excerpt: >-
   Une marque forte est une marque que l'USPTO enregistre et qu'un tribunal fait respecter. Les cinq niveaux de caractère distinctif et le coût caché des noms descriptifs.
 category: Intellectual Property
 lang: fr
+translationGroup: what-makes-a-strong-trademark
 service: trademark-law
 tags:
   - Intellectual Property

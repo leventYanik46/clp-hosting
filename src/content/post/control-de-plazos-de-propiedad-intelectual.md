@@ -4,6 +4,7 @@ excerpt: >-
   El control de plazos de PI mantiene vigentes las marcas y otros derechos. La mayoría de los registros perdidos se debe a un plazo sin responsable, no a una derrota legal.
 category: Intellectual Property
 lang: es
+translationGroup: ip-docketing-deadlines-explained
 service: ip-portfolio-management
 tags:
   - Intellectual Property

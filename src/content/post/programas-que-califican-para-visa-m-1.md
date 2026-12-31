@@ -4,6 +4,7 @@ excerpt: >-
   La visa M-1 exige un programa vocacional certificado por el SEVP con un programa de estudios completo: 12 créditos, o de 18 a 22 horas reloj por semana. Esto es lo que cuenta.
 category: Immigration Law
 lang: es
+translationGroup: which-programs-qualify-m-1-visa
 service: m-1-visa
 tags:
   - Immigration

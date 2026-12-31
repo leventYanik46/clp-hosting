@@ -4,6 +4,7 @@ excerpt: >-
   Şirketinizde bir uyum sorunu bulmak bir geri sayım başlatır. Eylemi durdurun, kayıtları koruyun, gizlilik altında soruşturun, ardından bildirim kararını verin.
 category: Corporate & Business Law
 lang: tr
+translationGroup: discovered-compliance-violation-next-steps
 service: risk-management-and-legal-compliance
 tags:
   - Business law

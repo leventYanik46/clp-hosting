@@ -4,6 +4,7 @@ excerpt: >-
   La procédure du visa de fiancé(e) K-1 passe par l'USCIS, le National Visa Center et un consulat, dans un ordre fixe. Chaque étape et les points où les dossiers se bloquent.
 category: Immigration Law
 lang: fr
+translationGroup: k-1-fiance-visa-process-steps
 service: k-1-fiance-visa
 tags:
   - Immigration

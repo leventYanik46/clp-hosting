@@ -4,6 +4,7 @@ excerpt: >-
   Solo un ciudadano estadounidense de 21 años o más puede presentar un I-130 para un hermano. Quién califica, qué pruebas acreditan la relación y qué sigue a la aprobación.
 category: Immigration Law
 lang: es
+translationGroup: how-to-file-i-130-for-sibling
 service: sibling-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   After a defective product injury, the product itself is the case. Keep it, the packaging, and the receipt, photograph everything, and do not send it back.
 category: Personal Injury Law
 lang: en
+translationGroup: defective-product-injury-evidence-to-keep
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

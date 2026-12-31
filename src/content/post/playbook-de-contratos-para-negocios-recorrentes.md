@@ -4,6 +4,7 @@ excerpt: >-
   Se a sua equipe negocia o mesmo contrato todo mês, um playbook de contratos com posições padrão, alternativas e regras de aprovação transforma semanas em dias.
 category: Corporate & Business Law
 lang: pt
+translationGroup: contract-playbook-for-recurring-deals
 service: contract-review-and-executive-counsel
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Delil muhafaza bildirimi, bir dava veya soruşturma makul olarak öngörüldüğü anda, çoğu zaman henüz dava açılmadan gerekir. Tetikleyici, kapsam ve adımlar.
 category: Corporate & Business Law
 lang: tr
+translationGroup: litigation-hold-notice-for-businesses
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

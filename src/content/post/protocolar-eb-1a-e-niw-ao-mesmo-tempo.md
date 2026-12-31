@@ -4,6 +4,7 @@ excerpt: >-
   Duas petições I-140 podem tramitar em paralelo, cada uma julgada por si. Quando o protocolo duplo de EB-1A e NIW faz sentido, como ficam as datas de prioridade e as contrapartidas.
 category: Business Immigration Law
 lang: pt
+translationGroup: file-eb-1a-and-niw-together
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

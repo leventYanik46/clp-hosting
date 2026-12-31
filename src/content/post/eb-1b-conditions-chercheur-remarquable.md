@@ -4,6 +4,7 @@ excerpt: >-
   Trois conditions et deux critères sur six décident d'un dossier EB-1B. Qui est reconnu comme professeur ou chercheur remarquable, et où les pétitions échouent.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1b-outstanding-researcher-requirements
 service: eb-1b-green-card
 tags:
   - Immigration

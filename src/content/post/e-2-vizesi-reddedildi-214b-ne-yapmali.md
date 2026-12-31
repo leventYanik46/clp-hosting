@@ -4,6 +4,7 @@ excerpt: >-
   214(b) reddi ömür boyu süren bir engel değildir, ancak aynı dosyayla yeniden başvurmak nadiren işe yarar. Reddin nedenini teşhis etmeyi ve dosyayı yeniden kurmayı anlatıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-2-visa-refused-214b-what-next
 service: e-2-visa
 tags:
   - Immigration

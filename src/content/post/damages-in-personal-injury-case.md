@@ -4,6 +4,7 @@ excerpt: >-
   Personal injury damages cover medical bills, lost income, pain, and sometimes punishment. Here is what each category requires and how liens shrink the check.
 category: Personal Injury Law
 lang: en
+translationGroup: damages-in-personal-injury-case
 service: personal-injury-law
 tags:
   - Personal Injury

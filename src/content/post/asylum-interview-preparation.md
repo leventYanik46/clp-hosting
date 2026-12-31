@@ -4,6 +4,7 @@ excerpt: >-
   What to expect at your affirmative asylum interview, common questions officers ask, and how to present a credible narrative.
 category: Immigration Law
 lang: en
+translationGroup: asylum-interview-preparation
 tags:
   - Immigration
 image: /images/asylum-interview-preparation.jpg

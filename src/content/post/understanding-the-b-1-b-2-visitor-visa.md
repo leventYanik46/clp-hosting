@@ -10,6 +10,7 @@ image: /images/visa.jpg
 imageWidth: 6186
 imageHeight: 4124
 publishDate: 2025-10-03T16:42:00.000Z
+translationGroup: understanding-the-b-1-b-2-visitor-visa
 metadata:
   canonical: https://capitollawpartners.com/understanding-the-b-1-b-2-visitor-visa
   description: >-

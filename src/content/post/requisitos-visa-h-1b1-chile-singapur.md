@@ -4,6 +4,7 @@ excerpt: >-
   Los ciudadanos de Chile y Singapur pueden ocupar puestos especializados sin pasar por el sorteo H-1B. Esto es lo que la H-1B1 le exige a usted y a su empleador.
 category: Business Immigration Law
 lang: es
+translationGroup: h-1b1-visa-requirements-chile-singapore
 service: h-1b1-visa
 tags:
   - Immigration

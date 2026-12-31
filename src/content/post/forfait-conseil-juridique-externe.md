@@ -4,6 +4,7 @@ excerpt: >-
   Un forfait de conseil juridique externe prévoit en général un montant mensuel fixe pour un périmètre défini de travail juridique courant. Tarifs, périmètre et lettre de mission.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: general-counsel-retainer-how-it-works
 service: general-counsel-services
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   The first week after a bicycle accident with a car decides most of the claim. Get the report, keep the bike as it is, and lock down camera footage fast.
 category: Personal Injury Law
 lang: en
+translationGroup: bicycle-accident-with-car-next-steps
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

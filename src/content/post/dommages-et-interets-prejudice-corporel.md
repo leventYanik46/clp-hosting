@@ -4,6 +4,7 @@ excerpt: >-
   Les dommages et intérêts couvrent les frais médicaux, la perte de revenus, la douleur et parfois une sanction. Ce qu'exige chaque catégorie et comment les privilèges réduisent le chèque.
 category: Personal Injury Law
 lang: fr
+translationGroup: damages-in-personal-injury-case
 service: personal-injury-law
 tags:
   - Personal Injury

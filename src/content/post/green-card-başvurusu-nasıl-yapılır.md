@@ -53,7 +53,7 @@ Green Card Hakkındaki diğer yazılarımız:
 
 Başvurular yalnızca şu adresten yapılır: 
 
-🔗 [**Dvprogram.state.gov** ](https://dvprogram.com.tr/)
+🔗 [**dvprogram.state.gov**](https://dvprogram.state.gov/)
 
 *Başvuru tamamen ücretsizdir.*  
 

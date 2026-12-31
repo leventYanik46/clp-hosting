@@ -4,6 +4,7 @@ excerpt: >-
   Contratar o primeiro funcionário exige EIN, contas de impostos sobre a folha, Form I-9, comunicação de admissão, seguro de acidentes de trabalho e uma carta de oferta clara. Veja a ordem.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: hiring-first-employee-legal-steps
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

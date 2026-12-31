@@ -4,6 +4,7 @@ excerpt: >-
   L'audience de caution est distincte de la procédure d'expulsion. Le juge pose deux questions : cette personne est-elle dangereuse, et se présentera-t-elle ? Comment répondre aux deux.
 category: Immigration Law
 lang: fr
+translationGroup: ice-detention-bond-hearing-explained
 service: immigration-detention-and-bond
 tags:
   - Immigration

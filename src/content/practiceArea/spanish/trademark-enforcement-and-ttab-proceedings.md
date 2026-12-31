@@ -2,7 +2,7 @@
 metadata:
   title: "Abogado de Defensa de Marcas | Oposiciones ante la TTAB"
   description: >-
-    Abogados de defensa de marcas para oposiciones y cancelaciones ante la TTAB,
+    Abogados de defensa de marcas: oposiciones y cancelaciones ante la TTAB,
     UDRP y reclamos bajo la Ley Lanham. Oficinas en Washington DC, Virginia y
     Nueva York.
 hero:
@@ -182,7 +182,7 @@ faq:
 seo:
   title: "Abogado de Defensa de Marcas | Oposiciones ante la TTAB"
   description: >-
-    Abogados de defensa de marcas para oposiciones y cancelaciones ante la TTAB,
+    Abogados de defensa de marcas: oposiciones y cancelaciones ante la TTAB,
     UDRP y reclamos bajo la Ley Lanham. Oficinas en Washington DC, Virginia y
     Nueva York.
   schema:

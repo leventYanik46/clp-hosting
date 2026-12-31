@@ -4,6 +4,7 @@ excerpt: >-
   Le secret professionnel peut protéger une enquête interne ou un audit de conformité, mais seulement si l'avocat la dirige pour donner un conseil juridique et si l'entreprise protège les résultats.
 category: Corporate & Business Law
 lang: fr
+translationGroup: internal-investigation-attorney-client-privilege
 service: risk-management-and-legal-compliance
 tags:
   - Business law

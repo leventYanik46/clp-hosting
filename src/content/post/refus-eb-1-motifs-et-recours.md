@@ -4,6 +4,7 @@ excerpt: >-
   Un refus ne met pas fin à un dossier EB-1. Les motifs que l'USCIS invoque le plus souvent, et comment choisir entre une requête, un appel devant l'AAO et une nouvelle pétition.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1-denial-reasons-next-steps
 service: eb-1-green-card
 tags:
   - Immigration

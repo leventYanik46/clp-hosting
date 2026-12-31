@@ -4,6 +4,7 @@ excerpt: >-
   Meios-irmãos, irmãos por afinidade e irmãos adotivos podem se qualificar para a petição F4, mas cada vínculo tem o próprio critério e o próprio problema de prova.
 category: Immigration Law
 lang: pt
+translationGroup: half-sibling-step-sibling-green-card
 service: sibling-green-card
 tags:
   - Immigration

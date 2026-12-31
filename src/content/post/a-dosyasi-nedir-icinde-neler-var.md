@@ -4,6 +4,7 @@ excerpt: >-
   A dosyası, USCIS'in hakkınızda tuttuğu ana kayıttır: başvurular, kararlar, mülakat notları, yeminli ifadeler ve hâkim kararları. Neleri içerdiği ve nasıl okunacağı.
 category: Immigration Law
 lang: tr
+translationGroup: what-is-in-your-a-file
 service: foia-requests
 tags:
   - Immigration

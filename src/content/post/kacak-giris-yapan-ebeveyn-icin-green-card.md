@@ -4,6 +4,7 @@ excerpt: >-
   Denetimsiz giriş yapan bir ebeveyn statü düzeltmesi yapamaz ve vatandaş çocuk, I-601A için nitelikli akraba sayılmaz. İstisnaları açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: parent-entered-without-inspection-green-card
 service: green-card-for-parents
 tags:
   - Immigration

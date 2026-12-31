@@ -3,8 +3,8 @@ metadata:
   title: "Avocat en naturalisation américaine | Formulaire N-400"
   description: >-
     Avocats en naturalisation pour les demandes N-400, la citoyenneté par un
-    parent, le N-600 et les retards de l'USCIS. Bureaux à Washington DC, en
-    Virginie et à New York.
+    parent et les retards de l'USCIS. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -181,8 +181,8 @@ seo:
   title: "Avocat en naturalisation américaine | Formulaire N-400"
   description: >-
     Avocats en naturalisation pour les demandes N-400, la citoyenneté par un
-    parent, le N-600 et les retards de l'USCIS. Bureaux à Washington DC, en
-    Virginie et à New York.
+    parent et les retards de l'USCIS. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

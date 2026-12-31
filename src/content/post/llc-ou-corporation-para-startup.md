@@ -4,6 +4,7 @@ excerpt: >-
   A LLC atende negócios administrados pelos próprios donos que distribuem lucros. A C corporation atende empresas que pretendem captar venture capital ou conceder stock options.
 category: Corporate & Business Law
 lang: pt
+translationGroup: llc-vs-corporation-for-startup
 service: business-formation-structuring
 tags:
   - Business law

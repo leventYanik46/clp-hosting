@@ -4,6 +4,7 @@ excerpt: >-
   Güçlü EB-1A dilekçeleri tanımlamalarla değil belgelerle kurulur. On kriterin her biri için neler toplanmalı ve her birinin arkasındaki konum nasıl gösterilmeli?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1a-evidence-checklist
 service: eb-1a-green-card
 tags:
   - Immigration

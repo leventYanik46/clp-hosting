@@ -4,6 +4,7 @@ excerpt: >-
   H-1B işinizi kaybettiğinizde süre ertesi gün işlemeye başlar. 60 günlük ek sürenin nasıl işlediğini, bu süre içinde neler dosyalayabileceğinizi ve 61. günde ne olduğunu açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: h-1b-60-day-grace-period-options
 service: change-and-extension-of-status
 tags:
   - Immigration

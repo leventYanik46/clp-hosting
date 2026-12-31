@@ -7,6 +7,7 @@ excerpt: >-
   consular o ajuste de estatus, según la categoría aplicable.
 category: Visas de inmigrante
 lang: es
+translationGroup: what-is-an-eb-2-visa-application-process-and-timeline
 service: business-employment-immigration-solutions
 image: /images/pexels-travis-saylor-271738-951382.jpg
 imageWidth: 6000

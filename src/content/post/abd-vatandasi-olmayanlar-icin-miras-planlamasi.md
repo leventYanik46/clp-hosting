@@ -4,6 +4,7 @@ excerpt: >-
   Green card ve vize sahipleri farklı veraset vergisi kuralları, eşe yönelik sınırlar ve sınır ötesi sorunlarla karşılaşır. Vatandaş değilseniz nelerin değiştiğini anlatıyoruz.
 category: Trusts & Estates
 lang: tr
+translationGroup: estate-planning-for-non-citizens
 service: estate-planning
 tags:
   - Estate Planning

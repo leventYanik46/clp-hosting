@@ -4,6 +4,7 @@ excerpt: >-
   Ubique a la persona con su número A, pida una audiencia de fianza y asegúrese de que no firme nada. Qué deben hacer las familias en las primeras 48 horas tras un arresto de ICE.
 category: Immigration Law
 lang: es
+translationGroup: get-someone-out-of-ice-detention
 service: immigration-detention-and-bond
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A change from J-1 to H-1B inside the United States works only if Section 212(e) does not apply or is waived, and only if the timing lines up with the H-1B cap.
 category: Immigration Law
 lang: en
+translationGroup: change-j-1-to-h-1b-status
 service: j-1-visa
 tags:
   - Immigration

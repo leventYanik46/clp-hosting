@@ -4,6 +4,7 @@ excerpt: >-
   O H-2B segue uma ordem fixa: salário prevalecente, pedido ao DOL e oferta de emprego, recrutamento nos EUA, Formulário I-129 e vistos consulares. Veja cada etapa e a sua janela.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2b-visa-process-employers
 service: h-2b-visa
 tags:
   - Immigration

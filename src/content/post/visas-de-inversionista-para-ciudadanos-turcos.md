@@ -4,6 +4,7 @@ excerpt: >-
   Turquía es un país con tratado E-2, así que los inversionistas turcos tienen más opciones que la mayoría. Así se comparan la E-2, la E-1, la EB-5, la L-1A y la EB-1C.
 category: Business Immigration Law
 lang: es
+translationGroup: investor-visa-options-turkish-citizens
 service: investor-and-treaty-visas
 tags:
   - Immigration

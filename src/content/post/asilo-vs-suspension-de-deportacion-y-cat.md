@@ -4,6 +4,7 @@ excerpt: >-
   El asilo, la suspensión de deportación y la protección bajo la CAT exigen estándares de prueba distintos, tienen impedimentos distintos y conducen a futuros muy diferentes.
 category: Immigration Law
 lang: es
+translationGroup: asylum-vs-withholding-of-removal-cat
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

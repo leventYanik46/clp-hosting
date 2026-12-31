@@ -4,6 +4,7 @@ excerpt: >-
   O asilo pode abranger seu cônjuge e seus filhos solteiros menores de 21 anos, aqui ou no exterior. Quem se qualifica, o prazo de dois anos do I-730 e as armadilhas.
 category: Immigration Law
 lang: pt
+translationGroup: derivative-asylum-spouse-children-i-730
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

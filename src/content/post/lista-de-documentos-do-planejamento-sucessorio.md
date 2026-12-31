@@ -4,6 +4,7 @@ excerpt: >-
   Um planejamento sucessório completo vai além do testamento. Veja os documentos de que a maioria dos adultos precisa, a função de cada um e as lacunas que causam problemas.
 category: Trusts & Estates
 lang: pt
+translationGroup: estate-planning-documents-checklist
 service: estate-planning
 tags:
   - Estate Planning

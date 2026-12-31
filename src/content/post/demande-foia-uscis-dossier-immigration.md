@@ -4,6 +4,7 @@ excerpt: >-
   Une demande FOIA à l'USCIS vous permet d'obtenir une copie de votre propre dossier d'immigration. Que mentionner, comment déposer en ligne ou sur formulaire G-639, et comment lire la réponse.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-file-uscis-foia-request
 service: foia-requests
 tags:
   - Immigration

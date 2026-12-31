@@ -4,6 +4,7 @@ excerpt: >-
   Mezuniyet sonrası OPT, F-1 mezunlarına 12 aya kadar çalışma izni sağlar; ancak başvuru penceresi, başlangıç tarihi ve 90 günlük işsizlik sınırı ciddi sonuçlar doğurabilir.
 category: Immigration Law
 lang: tr
+translationGroup: f-1-opt-rules-and-timing
 service: f-1-visa
 tags:
   - Immigration

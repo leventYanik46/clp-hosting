@@ -4,6 +4,7 @@ excerpt: >-
   Localize a pessoa pelo número A, peça uma audiência de fiança e garanta que ela não assine nada. O que a família deve fazer nas primeiras 48 horas após uma prisão do ICE.
 category: Immigration Law
 lang: pt
+translationGroup: get-someone-out-of-ice-detention
 service: immigration-detention-and-bond
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Seules les professions de la liste de l'ACEUM ouvrent droit au statut TN, chacune avec sa propre exigence de diplôme ou de permis. Voici la liste et les erreurs fréquentes des candidats.
 category: Business Immigration Law
 lang: fr
+translationGroup: tn-visa-eligible-professions-list
 service: tn-visa
 tags:
   - Immigration

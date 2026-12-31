@@ -4,6 +4,7 @@ excerpt: >-
   USCIS, EB-5 paranızın nerede kazanıldığını ve projeye ulaşana kadar attığı her adımı görmek ister. Sağlam bir kaydı nasıl oluşturacağınızı açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-5-source-of-funds-evidence
 service: eb-5-green-card
 tags:
   - Immigration

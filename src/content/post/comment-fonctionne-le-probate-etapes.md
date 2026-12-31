@@ -4,6 +4,7 @@ excerpt: >-
   Le probate suit une séquence prévisible : ouverture de la succession, avis, inventaire, créanciers, impôts et distribution. Voici chaque étape et ce qui la ralentit.
 category: Trusts & Estates
 lang: fr
+translationGroup: how-probate-works-step-by-step
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

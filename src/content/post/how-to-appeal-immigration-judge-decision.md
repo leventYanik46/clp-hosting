@@ -4,6 +4,7 @@ excerpt: >-
   Your Notice of Appeal must reach the Board within 30 days, and the reasons you state on Form EOIR-26 shape the whole case. A step-by-step guide to BIA appeals.
 category: Immigration Law
 lang: en
+translationGroup: how-to-appeal-immigration-judge-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

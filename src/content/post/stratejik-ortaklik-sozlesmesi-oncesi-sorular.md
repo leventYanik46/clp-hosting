@@ -4,6 +4,7 @@ excerpt: >-
   Stratejik ortaklıklar imza sırasında kimsenin sormadığı sorular yüzünden başarısız olur: birlikte üretilenin sahibi kim, kim ayrılabilir ve münhasırlığın bedeli ne.
 category: Corporate & Business Law
 lang: tr
+translationGroup: strategic-partnership-agreement-key-questions
 service: contract-review-and-executive-counsel
 tags:
   - Business law

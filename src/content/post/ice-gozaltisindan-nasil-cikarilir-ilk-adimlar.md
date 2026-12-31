@@ -4,6 +4,7 @@ excerpt: >-
   Kişiyi A-numarasıyla bulun, kefalet duruşması talep edin ve hiçbir şey imzalamamasını sağlayın. ICE gözaltısının ilk 48 saatinde ailelerin yapması gerekenler.
 category: Immigration Law
 lang: tr
+translationGroup: get-someone-out-of-ice-detention
 service: immigration-detention-and-bond
 tags:
   - Immigration

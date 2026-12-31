@@ -4,6 +4,7 @@ excerpt: >-
   Approval of the I-140 is the midpoint, not the finish. What the approval notice means, when you can file the I-485, and what to watch while you wait.
 category: Business Immigration Law
 lang: en
+translationGroup: after-eb-1-i-140-approved
 service: eb-1-green-card
 tags:
   - Immigration

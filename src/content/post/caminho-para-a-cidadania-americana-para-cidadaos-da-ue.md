@@ -1,11 +1,12 @@
 ---
-title: "Caminho para a cidadania americana para cidadaos da UE"
+title: "Caminho para a cidadania americana para cidadãos da UE"
 excerpt: >-
-  A naturalizacao nos Estados Unidos exige idade minima, residencia, ingles,
-  bom carater moral e aprovacao na entrevista e no teste civico. Este guia
-  resume as regras principais para candidatos com trajetoria internacional.
+  A naturalização nos Estados Unidos exige idade mínima, residência, inglês,
+  bom caráter moral e aprovação na entrevista e no teste cívico. Este guia
+  resume as regras principais para candidatos com trajetória internacional.
 category: Cidadania da UE
 lang: pt
+translationGroup: path-to-us-citizenship-requirements-for-eu-citizenship
 service: citizenship-and-naturalization
 image: /images/law.jpg
 imageWidth: 1060
@@ -15,48 +16,48 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/pt/caminho-para-a-cidadania-americana-para-cidadaos-da-ue
   description: >-
-    Conheca os passos centrais da naturalizacao americana e os requisitos mais
-    comuns para candidatos da Uniao Europeia.
-  title: "Cidadania americana para cidadaos da UE"
+    Conheça os passos centrais da naturalização americana e os requisitos mais
+    comuns para candidatos da União Europeia.
+  title: "Cidadania americana para cidadãos da UE"
 seo:
   description: >-
-    Conheca os passos centrais da naturalizacao americana e os requisitos mais
-    comuns para candidatos da Uniao Europeia.
+    Conheça os passos centrais da naturalização americana e os requisitos mais
+    comuns para candidatos da União Europeia.
   canonicalOverride: >-
     https://capitollawpartners.com/pt/caminho-para-a-cidadania-americana-para-cidadaos-da-ue
-  title: "Requisitos de cidadania dos EUA para cidadaos da UE"
+  title: "Requisitos de cidadania dos EUA para cidadãos da UE"
 ---
-## Caminho para a cidadania americana: etapas centrais da naturalizacao
+## Caminho para a cidadania americana: etapas centrais da naturalização
 
-A **naturalizacao** e o processo pelo qual uma pessoa se torna voluntariamente cidada americana. O caso e administrado pelo **USCIS** e exige o cumprimento de requisitos de elegibilidade, a apresentacao do **Formulario N-400**, entrevista e aprovacao em testes.
+A **naturalização** é o processo pelo qual uma pessoa se torna voluntariamente cidadã americana. O caso é administrado pelo **USCIS** e exige o cumprimento de requisitos de elegibilidade, a apresentação do **Formulário N-400**, entrevista e aprovação em testes.
 
-### Requisitos basicos
+### Requisitos básicos
 
 Em regra, o solicitante deve:
 
 * ter **18 anos ou mais**;
-* possuir **bom carater moral**;
-* cumprir tempo minimo de residencia e presenca fisica;
-* demonstrar conhecimento basico de **ingles** e **civica**, salvo excecoes legais.
+* possuir **bom caráter moral**;
+* cumprir tempo mínimo de residência e presença física;
+* demonstrar conhecimento básico de **inglês** e **cívica**, salvo exceções legais.
 
-Normalmente, tambem e necessario enquadrar-se em uma destas situacoes:
+Normalmente, também é necessário enquadrar-se em uma destas situações:
 
 * ser residente permanente por pelo menos **cinco anos**;
-* ser casado com cidadao americano e preencher os requisitos aplicaveis;
+* ser casado com cidadão americano e preencher os requisitos aplicáveis;
 * pertencer a certas categorias militares ou especiais.
 
-### Formulario N-400 e entrevista
+### Formulário N-400 e entrevista
 
-O ponto central do processo e o envio do **N-400** com a documentacao correta. Depois disso, o USCIS agenda biometria e, na maioria dos casos, uma entrevista.
+O ponto central do processo é o envio do **N-400** com a documentação correta. Depois disso, o USCIS agenda biometria e, na maioria dos casos, uma entrevista.
 
-### Teste de naturalizacao
+### Teste de naturalização
 
 Geralmente inclui:
 
-* **teste de civica**, sobre historia e governo dos Estados Unidos;
-* **teste de ingles**, sobre leitura, escrita e compreensao.
+* **teste de cívica**, sobre história e governo dos Estados Unidos;
+* **teste de inglês**, sobre leitura, escrita e compreensão.
 
-Tambem e importante avaliar como viagens longas, historico migratorio e questoes de conformidade podem afetar a elegibilidade.
+Também é importante avaliar como viagens longas, histórico migratório e questões de conformidade podem afetar a elegibilidade.
 
 Na **[Capitol Law Partners](/pt)** ajudamos clientes a revisar elegibilidade, preparar o N-400 e planejar o caso antes da entrevista.
 

@@ -4,6 +4,7 @@ excerpt: >-
   La procédure E-3 va de la LCA de l'employeur à votre entretien consulaire, ou passe par un changement de statut sur formulaire I-129 depuis les États-Unis. Voici chaque étape dans l'ordre.
 category: Business Immigration Law
 lang: fr
+translationGroup: how-to-apply-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

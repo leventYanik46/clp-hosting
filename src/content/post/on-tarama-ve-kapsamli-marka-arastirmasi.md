@@ -4,6 +4,7 @@ excerpt: >-
   Ön tarama, USPTO veri tabanındaki bariz çakışmaları eler. Kapsamlı marka araştırması eyalet, tescilsiz kullanım ve web kaynaklarına uzanır. Hangisi ne zaman uygun?
 category: Intellectual Property
 lang: tr
+translationGroup: knockout-search-vs-comprehensive-trademark-search
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Mektuplar kanıtın yerini tutamaz, ancak zayıf mektuplar güçlü dosyaları batırır. Kim yazmalı, neler yer almalı ve USCIS yetenek dilekçelerindeki mektupları nasıl okur?
 category: Business Immigration Law
 lang: tr
+translationGroup: recommendation-letters-extraordinary-ability
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

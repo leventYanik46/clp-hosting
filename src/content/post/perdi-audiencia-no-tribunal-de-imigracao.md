@@ -4,6 +4,7 @@ excerpt: >-
   Perder a audiência no tribunal de imigração costuma gerar uma ordem de remoção à revelia. Veja como funciona a ordem in absentia e os dois caminhos para anulá-la.
 category: Immigration Law
 lang: pt
+translationGroup: missed-immigration-court-hearing
 service: removal-defense
 tags:
   - Immigration
@@ -59,7 +60,7 @@ Se você não tem certeza se uma audiência chegou a ser marcada ou se foi perdi
 
 Se o juiz conceder a moção, a ordem é anulada e o seu caso volta à pauta, em geral com uma nova audiência preliminar (master calendar hearing). Você então segue como se a audiência perdida não tivesse acontecido, inclusive com qualquer pedido de alívio para o qual tivesse direito. O impedimento de dez anos deixa de existir quando a ordem é anulada.
 
-Se o juiz negar a moção, você pode recorrer ao Conselho de Apelações de Imigração (BIA) em até 30 dias, e o recurso tem a sua própria suspensão automática. Nossa equipe de [recursos e moções perante o BIA](/pt/practice-area/key-services/bia-appeals-and-motions) cuida desses recursos, e nosso guia sobre [prazos e exceções da moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes) explica como a moção contra a ordem in absentia se relaciona com a regra dos 90 dias que rege as demais reaberturas. Se você foi detido depois da ordem, um pedido de fiança por meio da nossa equipe de [detenção migratória e fiança](/pt/practice-area/key-services/immigration-detention-and-bond) pode correr ao mesmo tempo.
+Se o juiz negar a moção, você pode recorrer ao Conselho de Apelações de Imigração (BIA) em até 30 dias. Esse recurso não impede a remoção por si só. A suspensão automática termina quando o juiz decide, por isso peça ao Conselho, ao mesmo tempo, uma suspensão discricionária (discretionary stay) ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). A regra é diferente apenas nos processos antigos de deportação iniciados antes de 1º de abril de 1997. Nossa equipe de [recursos e moções perante o BIA](/pt/practice-area/key-services/bia-appeals-and-motions) cuida desses recursos, e nosso guia sobre [prazos e exceções da moção de reabertura](/pt/prazo-da-mocao-de-reabertura-e-excecoes) explica como a moção contra a ordem in absentia se relaciona com a regra dos 90 dias que rege as demais reaberturas. Se você foi detido depois da ordem, um pedido de fiança por meio da nossa equipe de [detenção migratória e fiança](/pt/practice-area/key-services/immigration-detention-and-bond) pode correr ao mesmo tempo.
 
 Para mais contexto sobre como funcionam os processos de remoção no tribunal de imigração, veja nossa página de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense).
 

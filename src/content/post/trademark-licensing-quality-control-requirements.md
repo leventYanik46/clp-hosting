@@ -4,6 +4,7 @@ excerpt: >-
   A trademark license agreement without real quality control can be treated as abandoning the mark. These are the terms that protect both licensor and licensee.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-licensing-quality-control-requirements
 service: ip-portfolio-management
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   H-3, USCIS dilekçesiyle yürür ve iki yıla izin verir; J-1 trainee ise bir sponsor aracılığıyla yürür ve 18 aya izin verir. Seçim kontrol, maliyet ve sonrasına bağlıdır.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-3-visa-vs-j-1-trainee
 service: h-3-visa
 tags:
   - Immigration

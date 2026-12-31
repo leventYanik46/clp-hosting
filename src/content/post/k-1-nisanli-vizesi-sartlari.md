@@ -4,6 +4,7 @@ excerpt: >-
   K-1 vizesi şartlarını saymak kolay, karşılayamamak da kolaydır: vatandaş dilekçe sahibi, evlenme engelinin bulunmaması, yüz yüze buluşma, evlenme niyeti ve IMBRA.
 category: Immigration Law
 lang: tr
+translationGroup: k-1-visa-requirements-who-qualifies
 service: k-1-fiance-visa
 tags:
   - Immigration

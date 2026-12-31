@@ -4,6 +4,7 @@ excerpt: >-
   USCIS FOIA talebiyle kendi göçmenlik dosyanızın bir kopyasını alırsınız. Talepte neler olmalı, çevrimiçi veya Form G-639 ile nasıl yapılır ve gelen yanıt nasıl okunur?
 category: Immigration Law
 lang: tr
+translationGroup: how-to-file-uscis-foia-request
 service: foia-requests
 tags:
   - Immigration

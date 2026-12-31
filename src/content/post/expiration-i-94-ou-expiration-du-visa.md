@@ -4,6 +4,7 @@ excerpt: >-
   Le visa apposé dans votre passeport et votre I-94 portent des dates différentes, et une seule fixe la durée de votre séjour. Comment lire les deux et ce que coûte un dépassement.
 category: Immigration Law
 lang: fr
+translationGroup: i-94-expiration-vs-visa-expiration
 service: citizenship-status-and-travel
 tags:
   - Immigration

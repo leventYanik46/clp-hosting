@@ -4,6 +4,7 @@ excerpt: >-
   Una empresa comerciante por tratado puede traer personal con visa E-1, pero solo si comparte su nacionalidad y ocupa un cargo ejecutivo, de supervisión o esencial.
 category: Business Immigration Law
 lang: es
+translationGroup: e-1-visa-for-employees
 service: e-1-visa
 tags:
   - Immigration

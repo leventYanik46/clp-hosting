@@ -4,6 +4,7 @@ excerpt: >-
   Las reglas de titularidad por defecto cambian para derechos de autor, invenciones y marcas. Vea a quién pertenece cada activo sin un acuerdo firmado y cómo cerrar las brechas.
 category: Intellectual Property
 lang: es
+translationGroup: who-owns-ip-employees-contractors
 service: ip-law
 tags:
   - Intellectual Property

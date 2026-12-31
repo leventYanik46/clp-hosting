@@ -4,6 +4,7 @@ excerpt: >-
   El litigation hold es obligatorio desde que se prevé razonablemente una demanda o una investigación, a menudo antes de que alguien demande. Qué lo activa, su alcance y los pasos.
 category: Corporate & Business Law
 lang: es
+translationGroup: litigation-hold-notice-for-businesses
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

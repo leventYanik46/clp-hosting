@@ -4,6 +4,7 @@ excerpt: >-
   Une curatelle prend fin par le rétablissement de la capacité, le décès ou la clôture du patrimoine, et un curateur peut être révoqué ou remplacé. Chaque voie et le compte final.
 category: Trusts & Estates
 lang: fr
+translationGroup: when-conservatorship-ends-or-modified
 service: conservatorship
 tags:
   - Estate Planning

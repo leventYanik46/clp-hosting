@@ -3,7 +3,8 @@ metadata:
   title: "Avocat green card pour les parents | Pétition I-130"
   description: >-
     Avocats pour les pétitions I-130 en faveur des parents, l'ajustement de
-    statut, la procédure consulaire et les dérogations I-601A. Bureaux à Washington DC, en Virginie et à New York.
+    statut et la procédure consulaire. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -181,7 +182,8 @@ seo:
   title: "Avocat green card pour les parents | Pétition I-130"
   description: >-
     Avocats pour les pétitions I-130 en faveur des parents, l'ajustement de
-    statut, la procédure consulaire et les dérogations I-601A. Bureaux à Washington DC, en Virginie et à New York.
+    statut et la procédure consulaire. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

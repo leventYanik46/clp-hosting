@@ -4,6 +4,7 @@ excerpt: >-
   Uma recusa por probabilidade de confusão com base na Seção 2(d) se responde com provas, e não com opiniões. Seis formas de responder, dos fatores du Pont aos acordos de consentimento.
 category: Intellectual Property
 lang: pt
+translationGroup: respond-to-likelihood-of-confusion-refusal
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

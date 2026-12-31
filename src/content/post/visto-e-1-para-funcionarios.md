@@ -4,6 +4,7 @@ excerpt: >-
   Uma empresa comerciante de tratado pode trazer funcionários com visto E-1, mas só se eles tiverem a mesma nacionalidade e ocuparem uma função executiva, de supervisão ou essencial.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-1-visa-for-employees
 service: e-1-visa
 tags:
   - Immigration

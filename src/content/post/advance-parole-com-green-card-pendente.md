@@ -4,6 +4,7 @@ excerpt: >-
   Sair do país com um I-485 pendente e sem advance parole significa abandonar o caso. Veja como funciona o Formulário I-131, o que a decisão Arrabally protege e quem deve ficar.
 category: Immigration Law
 lang: pt
+translationGroup: advance-parole-pending-green-card
 service: travel-and-reentry-permits
 tags:
   - Immigration

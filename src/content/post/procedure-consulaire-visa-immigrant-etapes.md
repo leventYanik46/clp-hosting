@@ -4,6 +4,7 @@ excerpt: >-
   Après l'approbation de la pétition par l'USCIS, un proche à l'étranger obtient la green card par la procédure consulaire : étape du NVC, DS-260, I-864 et entretien.
 category: Immigration Law
 lang: fr
+translationGroup: consular-processing-immigrant-visa-steps
 service: family-reunification
 tags:
   - Immigration

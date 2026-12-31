@@ -4,6 +4,7 @@ excerpt: >-
   Beyan ve garantiler işletmeyi imza tarihindeki haliyle tarif eder; tazminat hükümleri ise bu beyanlar yanlış çıktığında ödeme sağlar. Üst sınır, eşik ve süreler nasıl işler?
 category: Corporate & Business Law
 lang: tr
+translationGroup: reps-warranties-indemnification-explained
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

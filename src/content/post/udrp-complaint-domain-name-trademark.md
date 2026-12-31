@@ -4,6 +4,7 @@ excerpt: >-
   A UDRP complaint can transfer a domain that copies your trademark without a lawsuit, if you can prove bad faith and no legitimate interest on the other side.
 category: Intellectual Property
 lang: en
+translationGroup: udrp-complaint-domain-name-trademark
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

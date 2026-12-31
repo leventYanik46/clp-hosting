@@ -4,6 +4,7 @@ excerpt: >-
   Le programme H-3 de visiteur d'échange en éducation spécialisée permet 18 mois de formation pratique à l'éducation d'enfants handicapés, dans la limite de 50 approbations par an.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-3-special-education-exchange-visitor
 service: h-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un visiteur qui souhaite étudier doit passer au statut F-1 avant le début des cours. Les étapes I-20, SEVIS et I-539, l'interdiction d'étudier et quand faire la demande à l'étranger.
 category: Immigration Law
 lang: fr
+translationGroup: b2-to-f1-change-of-status
 service: change-and-extension-of-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Tıbbi ihmal, kötü bir sonuçla aynı şey değildir. Ölçüt, aynı uzmanlık alanındaki makul bir sağlık profesyonelinin farklı bir şey yapıp yapmayacağıdır.
 category: Personal Injury Law
 lang: tr
+translationGroup: medical-negligence-vs-bad-outcome
 service: medical-negligence
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Ao perder um emprego H-1B, a contagem começa no dia seguinte. Veja como funciona o período de tolerância de 60 dias, o que protocolar dentro dele e o que acontece no dia 61.
 category: Immigration Law
 lang: pt
+translationGroup: h-1b-60-day-grace-period-options
 service: change-and-extension-of-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Kusurlu üründen sorumlu olanlar arasında üretici, parça üreticisi, ithalatçı, perakendeci ve bazen montajı yapan firma ya da ev sahibi bulunabilir.
 category: Personal Injury Law
 lang: tr
+translationGroup: who-is-liable-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   L'USCIS veut savoir où votre argent EB-5 a été gagné et chacune des étapes qui l'ont mené jusqu'au projet. Voici comment constituer un dossier qui tienne.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-5-source-of-funds-evidence
 service: eb-5-green-card
 tags:
   - Immigration

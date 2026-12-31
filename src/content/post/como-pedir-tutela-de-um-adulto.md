@@ -4,6 +4,7 @@ excerpt: >-
   Pedir a tutela de um adulto exige avaliação de capacidade, petição, notificação aos parentes e audiência. As etapas em ordem e onde os casos travam.
 category: Trusts & Estates
 lang: pt
+translationGroup: how-to-file-adult-guardianship-petition
 service: legal-guardianship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Le visa M-1 exige une formation professionnelle certifiée SEVP suivie à temps plein : 12 crédits, ou 18 à 22 heures de présence par semaine. Ce qui compte, et ce qui ne compte pas.
 category: Immigration Law
 lang: fr
+translationGroup: which-programs-qualify-m-1-visa
 service: m-1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   F-1 öğrencileri kampüs dışında yalnızca CPT, ekonomik zorluk izni veya birkaç dar kategori kapsamında çalışabilir. Her birinin neye izin verdiğini ve izinsiz çalışmanın bedelini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: f-1-student-work-off-campus
 service: f-1-visa
 tags:
   - Immigration

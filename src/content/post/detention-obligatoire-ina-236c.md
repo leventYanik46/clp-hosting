@@ -4,6 +4,7 @@ excerpt: >-
   L'INA 236(c) impose à l'ICE de détenir certaines personnes sans caution pendant toute la procédure d'expulsion. Les condamnations qui la déclenchent et les deux moyens de la contester.
 category: Immigration Law
 lang: fr
+translationGroup: mandatory-detention-ina-236c
 service: immigration-detention-and-bond
 tags:
   - Immigration

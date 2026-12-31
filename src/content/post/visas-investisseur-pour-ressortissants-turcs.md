@@ -4,6 +4,7 @@ excerpt: >-
   La Turquie est un pays signataire du traité E-2 : les investisseurs turcs disposent donc de plus d'options que la plupart. Voici comment se comparent l'E-2, l'E-1, l'EB-5, le L-1A et l'EB-1C.
 category: Business Immigration Law
 lang: fr
+translationGroup: investor-visa-options-turkish-citizens
 service: investor-and-treaty-visas
 tags:
   - Immigration

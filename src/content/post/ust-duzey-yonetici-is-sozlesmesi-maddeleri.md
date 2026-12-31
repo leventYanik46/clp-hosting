@@ -4,6 +4,7 @@ excerpt: >-
   Bir yönetici için sözleşme en çok ayrılırken önem taşır. Haklı neden ve haklı istifa gerekçesi tanımları, ayrılık tazminatı, hisse ve taahhütler baştan netleşmeli.
 category: Corporate & Business Law
 lang: tr
+translationGroup: executive-employment-agreement-key-terms
 service: contract-review-and-executive-counsel
 tags:
   - Business law

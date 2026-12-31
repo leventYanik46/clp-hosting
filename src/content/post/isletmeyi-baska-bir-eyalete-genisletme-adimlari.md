@@ -4,6 +4,7 @@ excerpt: >-
   İşletmeyi başka bir eyalete genişletmek eyalet dışı şirket kaydı, vergi ve bordro hesapları, yeni istihdam kuralları ve lisanslar gerektirir. Doğru sıralamayı anlatıyoruz.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: expand-business-to-another-state
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

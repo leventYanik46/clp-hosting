@@ -19,6 +19,7 @@ image: /images/us.visa.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-10-18T19:21:00.000Z
+translationGroup: u-s-visas-immigrant-visa-process-a-step-by-step-guide
 metadata:
   canonical: >-
     https://capitollawpartners.com/u-s-visas-immigrant-visa-process-a-step-by-step-guide

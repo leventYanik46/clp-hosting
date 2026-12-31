@@ -4,6 +4,7 @@ excerpt: >-
   Freelance journalists can get an I visa, but only with a contract from a foreign media organization and a press credential. Content creators usually cannot.
 category: Business Immigration Law
 lang: en
+translationGroup: freelance-journalist-i-visa
 service: i-visa
 tags:
   - Immigration

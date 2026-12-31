@@ -4,6 +4,7 @@ excerpt: >-
   Aucune pétition de visa U n'est complète sans le formulaire I-918 Supplément B, signé par une autorité certificatrice dans les six mois précédant le dépôt. Qui signe et comment le demander.
 category: Immigration Law
 lang: fr
+translationGroup: i-918-supplement-b-certification
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

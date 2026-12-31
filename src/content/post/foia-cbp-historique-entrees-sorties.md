@@ -4,6 +4,7 @@ excerpt: >-
   Le CBP détient votre historique I-94, vos notes d'inspection, vos déclarations sous serment et vos dossiers d'expulsion accélérée. Comment les demander et ce qu'ils changent pour votre prochain dépôt.
 category: Immigration Law
 lang: fr
+translationGroup: cbp-foia-entry-exit-records
 service: foia-requests
 tags:
   - Immigration

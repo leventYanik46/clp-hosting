@@ -4,6 +4,7 @@ excerpt: >-
   Una reclamación al seguro por accidente de auto pasa por coberturas, tratamiento, un paquete de reclamación, negociación y gravámenes. Vea la secuencia y qué mueve la cifra.
 category: Personal Injury Law
 lang: es
+translationGroup: car-accident-insurance-claim-process
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

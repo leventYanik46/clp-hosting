@@ -4,6 +4,7 @@ excerpt: >-
   You can sue a city for a pedestrian or bike crash caused by a bad crosswalk, signal, or pothole, but notice deadlines of 90 days to six months come first.
 category: Personal Injury Law
 lang: en
+translationGroup: sue-the-city-pedestrian-bike-crash
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

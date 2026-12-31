@@ -32,8 +32,6 @@ seo:
     https://capitollawpartners.com/removal-asylum-u-s-asylum-process-legal-advice
   title: "I-589 Form & U.S. Asylum Process Explained | Capitol Law Partners Blog"
 ---
-# I-589 Form & U.S. Asylum Process Explained – Expert Immigration Consultation
-
 If you are seeking asylum in the United States, you must file an asylum application. As an applicant, you need to prove that you have been persecuted in your home country, but this should not be confused with a refugee application.
 
 ## Required Form for Asylum Seekers: I-589

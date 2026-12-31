@@ -4,6 +4,7 @@ excerpt: >-
   Her R-1 süreci, çalışan vizeye başvurmadan önce USCIS'e sunulan bir işveren dilekçesiyle başlar ve çoğu zaman bir yerinde denetimle devam eder. Tam sıralamayı açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: r-1-visa-process-i-129-site-visit
 service: r-1-visa
 tags:
   - Immigration

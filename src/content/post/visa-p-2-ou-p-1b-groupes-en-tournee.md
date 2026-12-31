@@ -4,6 +4,7 @@ excerpt: >-
   Le P-2 exige un accord d'échange ; le P-1B, une reconnaissance internationale et un groupe stable. Voici comment choisir le bon visa pour une tournée.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-2-vs-p-1-visa-artists
 service: p-2-visa
 tags:
   - Immigration

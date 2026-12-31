@@ -4,6 +4,7 @@ excerpt: >-
   O empregador H-2B precisa comprovar uma necessidade de ocorrência única, sazonal, de pico ou intermitente. O teste é a necessidade do empregador, não o cargo, e a prova é a folha de pagamento.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2b-temporary-need-types
 service: h-2b-visa
 tags:
   - Immigration

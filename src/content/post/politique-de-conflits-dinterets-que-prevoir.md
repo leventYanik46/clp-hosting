@@ -4,6 +4,7 @@ excerpt: >-
   Une politique de conflits d'intérêts doit définir les personnes visées, ce qu'il faut déclarer, qui décide et comment la décision est consignée. Chaque élément et sa raison d'être.
 category: Corporate & Business Law
 lang: fr
+translationGroup: conflict-of-interest-policy-what-to-include
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

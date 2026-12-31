@@ -4,6 +4,7 @@ excerpt: >-
   Bir antlaşma tüccarı şirket, personelini E-1 vizesiyle getirebilir; ancak yalnızca şirketle aynı vatandaşlığa sahip ve üst düzey yönetici, denetleyici veya kritik bir rol üstlenen çalışanlar için.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-1-visa-for-employees
 service: e-1-visa
 tags:
   - Immigration

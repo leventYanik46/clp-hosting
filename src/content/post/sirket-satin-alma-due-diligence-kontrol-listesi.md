@@ -4,6 +4,7 @@ excerpt: >-
   Şirket satın alırken due diligence, bağlanmadan önce sözleşmeleri, kayıtları ve borçları incelemektir. Neleri talep etmeniz gerektiğini ve bulguların neyi değiştirdiğini anlatıyoruz.
 category: Corporate & Business Law
 lang: tr
+translationGroup: due-diligence-checklist-buying-a-business
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

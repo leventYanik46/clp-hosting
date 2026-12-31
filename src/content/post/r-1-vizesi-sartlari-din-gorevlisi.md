@@ -4,6 +4,7 @@ excerpt: >-
   R-1 vizesi için uygun bir dini pozisyon, iki yıllık mezhep üyeliği, haftada en az 20 saatlik çalışma ve kâr amacı gütmeyen dini bir işveren gerekir.
 category: Business Immigration Law
 lang: tr
+translationGroup: r-1-visa-requirements-religious-worker
 service: r-1-visa
 tags:
   - Immigration

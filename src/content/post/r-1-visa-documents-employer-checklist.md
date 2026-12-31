@@ -4,6 +4,7 @@ excerpt: >-
   Most R-1 RFEs come from employer-side gaps: the tax-exempt letter, the attestation, and proof of compensation. Here is the full document list, item by item.
 category: Business Immigration Law
 lang: en
+translationGroup: r-1-visa-documents-employer-checklist
 service: r-1-visa
 tags:
   - Immigration

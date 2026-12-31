@@ -4,6 +4,7 @@ excerpt: >-
   Sí. Las cuentas de jubilación, los seguros de vida y las cuentas POD pasan según el formulario registrado, no según su testamento. Estos son los errores que causa y cómo corregirlos.
 category: Trusts & Estates
 lang: es
+translationGroup: beneficiary-designations-override-will
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

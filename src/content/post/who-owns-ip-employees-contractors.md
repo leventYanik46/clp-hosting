@@ -4,6 +4,7 @@ excerpt: >-
   Default ownership rules differ for copyrights, inventions, and trademarks. Here is who owns what without a signed agreement, and how to close the gaps.
 category: Intellectual Property
 lang: en
+translationGroup: who-owns-ip-employees-contractors
 service: ip-law
 tags:
   - Intellectual Property

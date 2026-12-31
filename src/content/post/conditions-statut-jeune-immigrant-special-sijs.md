@@ -4,6 +4,7 @@ excerpt: >-
   Le SIJS s'adresse aux moins de 21 ans qui ne peuvent pas retrouver un parent en raison de maltraitance, de négligence ou d'abandon. Les quatre conditions et les pièges.
 category: Immigration Law
 lang: fr
+translationGroup: who-qualifies-for-sijs
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Una carta de intención no suele ser vinculante en cuanto al precio y la estructura, pero la exclusividad, la confidencialidad y la buena fe pueden obligarlo desde la firma.
 category: Corporate & Business Law
 lang: es
+translationGroup: letter-of-intent-business-acquisition
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

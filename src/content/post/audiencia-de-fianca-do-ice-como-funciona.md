@@ -4,6 +4,7 @@ excerpt: >-
   A audiência de fiança é separada do processo de remoção. O juiz faz duas perguntas: a pessoa representa perigo e vai comparecer? Veja como responder a ambas.
 category: Immigration Law
 lang: pt
+translationGroup: ice-detention-bond-hearing-explained
 service: immigration-detention-and-bond
 tags:
   - Immigration

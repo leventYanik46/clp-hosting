@@ -4,6 +4,7 @@ excerpt: >-
   When H-3 training ends you face the two-year cap, a six-month abroad rule before new H or L status, and a short grace period. Here are the realistic next moves.
 category: Business Immigration Law
 lang: en
+translationGroup: after-h-3-training-ends-options
 service: h-3-visa
 tags:
   - Immigration

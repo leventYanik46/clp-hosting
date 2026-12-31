@@ -4,6 +4,7 @@ excerpt: >-
   Three requirements and two of six criteria decide an EB-1B case. Who counts as an outstanding professor or researcher, and where petitions fall short.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1b-outstanding-researcher-requirements
 service: eb-1b-green-card
 tags:
   - Immigration

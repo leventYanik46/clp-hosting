@@ -4,6 +4,7 @@ excerpt: >-
   Asylum, U and T visas, VAWA, and SIJS each protect against a different harm and end in a different status. The questions that decide which route fits your case.
 category: Immigration Law
 lang: en
+translationGroup: asylum-or-u-visa-which-humanitarian-route
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

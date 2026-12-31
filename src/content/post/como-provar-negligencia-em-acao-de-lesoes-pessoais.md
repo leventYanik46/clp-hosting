@@ -4,6 +4,7 @@ excerpt: >-
   Para provar negligência, você precisa demonstrar dever, violação, nexo causal e danos. Veja as provas que sustentam cada elemento e onde os pedidos costumam falhar.
 category: Personal Injury Law
 lang: pt
+translationGroup: how-to-prove-negligence-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

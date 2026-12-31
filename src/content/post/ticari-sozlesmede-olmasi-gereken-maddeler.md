@@ -4,6 +4,7 @@ excerpt: >-
   Bir sözleşme, bir şeyler ters gittiğinde ne olacağını belirleyen maddeleri kadar iyidir. Her ticari sözleşmenin içermesi gereken koşullar ve nedenleri.
 category: Corporate & Business Law
 lang: tr
+translationGroup: essential-business-contract-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

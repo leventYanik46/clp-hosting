@@ -4,6 +4,7 @@ excerpt: >-
   La police du prêteur protège la banque, pas vous. Voici ce que couvre une police d'assurance titre propriétaire, ce qu'elle exclut et quand elle vaut la peine.
 category: Real Estate
 lang: fr
+translationGroup: do-you-need-title-insurance
 service: real-estate
 tags:
   - Real Estate

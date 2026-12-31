@@ -4,6 +4,7 @@ excerpt: >-
   O período de due diligence é a única janela para desistir por qualquer motivo. Veja o que revisar em título, levantamento, zoneamento, meio ambiente, locações e mais.
 category: Real Estate
 lang: pt
+translationGroup: commercial-property-due-diligence-checklist
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

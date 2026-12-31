@@ -4,6 +4,7 @@ excerpt: >-
   Un plan patrimonial completo es más que un testamento. Vea qué documentos necesita la mayoría de los adultos, qué hace cada uno y qué vacíos causan problemas.
 category: Trusts & Estates
 lang: es
+translationGroup: estate-planning-documents-checklist
 service: estate-planning
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Après une blessure causée par un produit défectueux, le produit est le dossier. Gardez-le avec l'emballage et le reçu, photographiez tout et ne le renvoyez pas.
 category: Personal Injury Law
 lang: fr
+translationGroup: defective-product-injury-evidence-to-keep
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

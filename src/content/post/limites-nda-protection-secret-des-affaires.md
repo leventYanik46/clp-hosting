@@ -4,6 +4,7 @@ excerpt: >-
   Un NDA est nécessaire mais rarement suffisant. Clauses de marquage, durées fixes, clauses résiduelles et absence d'avis aux lanceurs d'alerte affaiblissent le secret des affaires.
 category: Intellectual Property
 lang: fr
+translationGroup: nda-trade-secret-protection-limits
 service: trade-secret-protection
 tags:
   - Intellectual Property

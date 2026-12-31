@@ -4,6 +4,7 @@ excerpt: >-
   Le risque de confusion est le critère qu'appliquent l'USPTO et les tribunaux pour comparer des marques. Les facteurs du Pont, les deux qui tranchent et leur application.
 category: Intellectual Property
 lang: fr
+translationGroup: likelihood-of-confusion-trademark-factors
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Les erreurs de création qui coûtent le plus apparaissent des années plus tard, lors d'un financement, d'un procès ou d'un contrôle. Celles que nous voyons et comment les corriger.
 category: Corporate & Business Law
 lang: fr
+translationGroup: business-formation-mistakes-to-avoid
 service: business-formation-structuring
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   In immigration court, VAWA cancellation of removal is a defense decided by the judge, with a three-year presence rule that the Notice to Appear does not stop.
 category: Immigration Law
 lang: en
+translationGroup: vawa-cancellation-of-removal-explained
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

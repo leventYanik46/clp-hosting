@@ -4,6 +4,7 @@ excerpt: >-
   Los casos H-2B fracasan ante el DOL, ante USCIS o en el consulado, casi siempre por la necesidad temporal, fechas inconsistentes, errores en la orden de trabajo o un límite que se llenó antes.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2b-denial-delay-reasons
 service: h-2b-visa
 tags:
   - Immigration

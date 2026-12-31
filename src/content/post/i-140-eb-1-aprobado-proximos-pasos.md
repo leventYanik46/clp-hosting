@@ -4,6 +4,7 @@ excerpt: >-
   La aprobación del I-140 es la mitad del camino, no el final. Qué significa el aviso de aprobación, cuándo puede presentar el I-485 y qué vigilar mientras espera.
 category: Business Immigration Law
 lang: es
+translationGroup: after-eb-1-i-140-approved
 service: eb-1-green-card
 tags:
   - Immigration

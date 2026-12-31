@@ -4,6 +4,7 @@ excerpt: >-
   H-2B employers attest to wage, hours, travel, recruitment, and recordkeeping duties that run all season. Here is what each one requires and how DOL checks.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2b-employer-obligations-workers
 service: h-2b-visa
 tags:
   - Immigration

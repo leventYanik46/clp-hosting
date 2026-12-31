@@ -4,6 +4,7 @@ excerpt: >-
   Un trabajador E-3 no puede empezar con un nuevo empleador solo porque se presentó la solicitud. Esto es lo que debe ocurrir antes y lo que cubre el período de gracia de 60 días.
 category: Business Immigration Law
 lang: es
+translationGroup: changing-jobs-on-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

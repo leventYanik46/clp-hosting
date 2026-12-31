@@ -4,6 +4,7 @@ excerpt: >-
   I-140 onayı sürecin sonu değil ortasıdır. Onay bildiriminin anlamı, I-485'i ne zaman dosyalayabileceğiniz ve beklerken nelere dikkat etmeniz gerektiği.
 category: Business Immigration Law
 lang: tr
+translationGroup: after-eb-1-i-140-approved
 service: eb-1-green-card
 tags:
   - Immigration

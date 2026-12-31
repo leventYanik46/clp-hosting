@@ -4,6 +4,7 @@ excerpt: >-
   Una marca no vigente en la base de datos de la USPTO significa que el expediente ya no está activo, no que el titular dejó de usar el nombre. Qué revisar antes de adoptarla.
 category: Intellectual Property
 lang: es
+translationGroup: can-you-use-a-dead-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

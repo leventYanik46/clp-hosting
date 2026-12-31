@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advance Parole ve Yeniden Giriş İzni Avukatı | Seyahat Belgeleri"
+  title: "Advance Parole ve Yeniden Giriş İzni Avukatı"
   description: >-
     I-131 formuyla advance parole, yeniden giriş izni ve mülteci seyahat
     belgesi için avukatlar. Washington DC, Virginia ve New York ofisleri.
@@ -162,7 +162,7 @@ faq:
       Devletleri'nde bulunmanız gerektiğinden seyahatlerinizi USCIS
       bildirimlerine göre planlayın ve adresinizi güncel tutun.
 seo:
-  title: "Advance Parole ve Yeniden Giriş İzni Avukatı | Seyahat Belgeleri"
+  title: "Advance Parole ve Yeniden Giriş İzni Avukatı"
   description: >-
     I-131 formuyla advance parole, yeniden giriş izni ve mülteci seyahat
     belgesi için avukatlar. Washington DC, Virginia ve New York ofisleri.

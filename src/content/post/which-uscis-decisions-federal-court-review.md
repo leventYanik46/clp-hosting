@@ -4,6 +4,7 @@ excerpt: >-
   Federal courts can review USCIS eligibility denials, but Congress shielded revocations, discretionary decisions and consular refusals. Where the lines fall.
 category: Immigration Law
 lang: en
+translationGroup: which-uscis-decisions-federal-court-review
 service: immigration-litigation
 tags:
   - Immigration

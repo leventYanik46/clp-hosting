@@ -4,6 +4,7 @@ excerpt: >-
   Sí. El código fuente es una obra literaria, pero las reglas de depósito, las opciones para secretos comerciales y la estrategia de versiones deciden cuánto vale el registro.
 category: Intellectual Property
 lang: es
+translationGroup: copyright-registration-for-software
 service: copyright-registration
 tags:
   - Intellectual Property

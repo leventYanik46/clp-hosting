@@ -4,6 +4,7 @@ excerpt: >-
   İltica, sınır dışı etmenin durdurulması ve CAT koruması farklı ispat standartlarına ve farklı engellere tabidir; her biri sizi çok farklı bir geleceğe götürür.
 category: Immigration Law
 lang: tr
+translationGroup: asylum-vs-withholding-of-removal-cat
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

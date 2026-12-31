@@ -4,6 +4,7 @@ excerpt: >-
   EAJA can shift your legal fees to the government after a federal immigration win, but a suit that ends because USCIS finally decided usually does not count.
 category: Immigration Law
 lang: en
+translationGroup: eaja-fees-immigration-cases
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

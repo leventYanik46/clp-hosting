@@ -4,6 +4,7 @@ excerpt: >-
   Vender una empresa pasa por la preparación, un NDA, la carta de intención, la debida diligencia, el contrato de compraventa, el cierre y lo posterior. Así es cada paso.
 category: Corporate & Business Law
 lang: es
+translationGroup: steps-to-sell-a-business-loi-to-closing
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

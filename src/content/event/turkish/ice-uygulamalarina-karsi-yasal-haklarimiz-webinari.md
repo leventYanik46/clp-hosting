@@ -2,6 +2,7 @@
 title: "ICE Uygulamalarına Karşı Yasal Haklarımız | Know Your Rights"
 excerpt: Capitol Law Partners avukatlarından Esra Nur'un sunumuyla ICE uygulamaları karşısındaki yasal haklarımızı ele alacağımız ücretsiz ve canlı Türkçe webinarımıza katılın.
 lang: tr
+translationGroup: know-your-rights-ice-webinar
 image: ~/assets/images/webinar-esra-wide.png
 detailImage: ~/assets/images/webinar-esra-wide.png
 category: Webinar
@@ -13,9 +14,9 @@ publishDate: 2026-08-13T16:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/events/ice-uygulamalarina-karsi-yasal-haklarimiz-webinari
   description: 20 Ağustos 2026'da Avukat Esra Nur'un sunumuyla ICE uygulamaları karşısındaki yasal haklarımızı konuşacağımız ücretsiz Türkçe webinarımıza katılın.
-  title: "ICE Uygulamalarına Karşı Yasal Haklarımız Webinarı | Capitol Law Partners"
+  title: "ICE Uygulamalarına Karşı Yasal Haklarımız Webinarı"
 seo:
-  title: "ICE Uygulamalarına Karşı Yasal Haklarımız Webinarı | Capitol Law Partners"
+  title: "ICE Uygulamalarına Karşı Yasal Haklarımız Webinarı"
   description: 20 Ağustos 2026'da Avukat Esra Nur'un sunumuyla ICE uygulamaları karşısındaki yasal haklarımızı konuşacağımız ücretsiz Türkçe webinarımıza katılın.
   canonicalOverride: https://capitollawpartners.com/tr/events/ice-uygulamalarina-karsi-yasal-haklarimiz-webinari
 ---

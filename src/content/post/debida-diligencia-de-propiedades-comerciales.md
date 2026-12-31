@@ -4,6 +4,7 @@ excerpt: >-
   El período de debida diligencia es el único momento en que puede retirarse por cualquier motivo. Qué revisar en título, levantamiento, zonificación, medio ambiente, arrendamientos y más.
 category: Real Estate
 lang: es
+translationGroup: commercial-property-due-diligence-checklist
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

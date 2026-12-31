@@ -4,6 +4,7 @@ excerpt: >-
   Une lettre d'intention n'engage généralement ni sur le prix ni sur la structure, mais l'exclusivité, la confidentialité et la bonne foi peuvent vous lier dès la signature.
 category: Corporate & Business Law
 lang: fr
+translationGroup: letter-of-intent-business-acquisition
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

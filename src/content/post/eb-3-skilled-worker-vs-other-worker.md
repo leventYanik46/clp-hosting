@@ -4,6 +4,7 @@ excerpt: >-
   The EB-3 has three subcategories, and the job's minimum requirements, not your resume, decide which one applies. Here is how each one works.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-3-skilled-worker-vs-other-worker
 service: eb-3-green-card
 tags:
   - Immigration

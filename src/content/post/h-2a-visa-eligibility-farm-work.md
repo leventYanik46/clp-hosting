@@ -4,6 +4,7 @@ excerpt: >-
   H-2A eligibility turns on two tests: the work must be agricultural, and the employer's need must be seasonal or temporary. Year-round jobs fail the second.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2a-visa-eligibility-farm-work
 service: h-2a-visa
 tags:
   - Immigration

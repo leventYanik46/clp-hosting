@@ -4,6 +4,7 @@ excerpt: >-
   La déclaration d'asile fixe le récit auquel votre entretien sera comparé. Comment la structurer, quel niveau de détail retenir et comment l'étayer par des preuves.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-write-asylum-declaration
 service: affirmative-asylum-applications
 tags:
   - Immigration

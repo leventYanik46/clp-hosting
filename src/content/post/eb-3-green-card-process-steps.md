@@ -4,6 +4,7 @@ excerpt: >-
   An EB-3 case runs through the Department of Labor, then USCIS, then a wait for a visa number. Here is each stage and what decides how long it takes.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-3-green-card-process-steps
 service: eb-3-green-card
 tags:
   - Immigration

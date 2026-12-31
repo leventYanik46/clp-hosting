@@ -4,6 +4,7 @@ excerpt: >-
   Si les parents décèdent, tombent malades ou sont détenus, le tuteur d'un mineur est désigné par testament, tutelle de réserve ou requête. Chaque voie expliquée.
 category: Trusts & Estates
 lang: fr
+translationGroup: guardian-of-minor-when-parents-cannot-act
 service: legal-guardianship
 tags:
   - Estate Planning

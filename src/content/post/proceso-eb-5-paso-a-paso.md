@@ -4,6 +4,7 @@ excerpt: >-
   La EB-5 tiene dos etapas: una petición del inversionista que lleva a una green card condicional y luego una solicitud para eliminar las condiciones. Esta es la primera etapa.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-5-process-step-by-step
 service: eb-5-green-card
 tags:
   - Immigration

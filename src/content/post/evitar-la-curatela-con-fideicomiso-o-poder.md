@@ -4,6 +4,7 @@ excerpt: >-
   Un poder notarial duradero y un fideicomiso revocable financiado, firmados mientras hay capacidad, mantienen a la mayoría de las familias fuera del tribunal. Cómo funciona cada uno.
 category: Trusts & Estates
 lang: es
+translationGroup: avoid-conservatorship-trust-power-of-attorney
 service: conservatorship
 tags:
   - Estate Planning

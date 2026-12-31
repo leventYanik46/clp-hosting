@@ -4,6 +4,7 @@ excerpt: >-
   Mandamus, habeas ve FOIA davaları bölge mahkemesine, sınır dışı etme kararları temyiz mahkemesine gider. Nerede dava açacağınız, talebe ve yaşadığınız yere bağlıdır.
 category: Immigration Law
 lang: tr
+translationGroup: which-federal-court-hears-immigration-case
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

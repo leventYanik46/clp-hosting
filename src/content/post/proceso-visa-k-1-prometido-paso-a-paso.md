@@ -4,6 +4,7 @@ excerpt: >-
   El proceso de la visa de prometido K-1 pasa por USCIS, el Centro Nacional de Visas y un consulado en un orden fijo. Cada etapa y los puntos donde los casos se estancan.
 category: Immigration Law
 lang: es
+translationGroup: k-1-fiance-visa-process-steps
 service: k-1-fiance-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Remplir trois critères n'est que la première étape. La seconde demande si l'ensemble du dossier démontre une reconnaissance durable. Comment l'USCIS applique l'examen Kazarian.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1a-final-merits-determination
 service: eb-1a-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Courtes expressions, idées, objets utilitaires et contenus générés par l'IA sont les motifs habituels d'un refus d'enregistrement. Voici chacun d'eux et la marche à suivre.
 category: Intellectual Property
 lang: fr
+translationGroup: why-copyright-office-refuses-registration
 service: copyright-registration
 tags:
   - Intellectual Property

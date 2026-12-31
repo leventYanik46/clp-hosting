@@ -4,6 +4,7 @@ excerpt: >-
   Görmezden gelmeyin, öfkeyle de cevap vermeyin. Süreyi takvime işleyin, kayıtları koruyun, gönderenin haklarını test edin ve ardından dört cevap seçeneğinden birini seçin.
 category: Intellectual Property
 lang: tr
+translationGroup: received-cease-and-desist-letter-next-steps
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

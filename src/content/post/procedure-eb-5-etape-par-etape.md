@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-5 se déroule en deux temps : une pétition d'investisseur qui mène à une green card conditionnelle, puis une demande de levée des conditions. Voici la première étape.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-5-process-step-by-step
 service: eb-5-green-card
 tags:
   - Immigration

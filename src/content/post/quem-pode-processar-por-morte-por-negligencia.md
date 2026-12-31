@@ -4,6 +4,7 @@ excerpt: >-
   Na Virginia, em DC e em New York, só o representante do espólio pode entrar com a ação por morte por negligência. Veja quem se beneficia e como essa pessoa é escolhida.
 category: Personal Injury Law
 lang: pt
+translationGroup: who-can-file-wrongful-death-claim
 service: wrongful-death
 tags:
   - Personal Injury

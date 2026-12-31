@@ -4,6 +4,7 @@ excerpt: >-
   E-1 ticaretinizi, E-2 ise yatırımınızı sınar. Diğer kuralların çoğu ortak olduğundan seçim, hangi kaydın daha güçlü olduğuna bağlıdır.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-1-vs-e-2-treaty-visa
 service: e-1-visa
 tags:
   - Immigration

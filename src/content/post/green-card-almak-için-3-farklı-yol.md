@@ -27,8 +27,6 @@ seo:
   canonicalOverride: https://capitollawpartners.com/tr/green-card-almak-icin-3-farkli-yol
   title: "Green Card Almak İçin 3 Farklı Yol | Capitol Law Partners Blog"
 ---
-# Green Card Almak İçin 3 Farklı Yol
-
 Green Card (Permanent Resident Card), Amerika Birleşik Devletleri’nde süresiz yaşama ve çalışma hakkı tanıyan resmi oturma iznidir. Green Card sahibi olan kişiler, ABD’de yasal olarak çalışabilir, eğitim alabilir ve uzun vadede vatandaşlık başvurusu yapma hakkı kazanabilir. Green Card almak için birden fazla yol bulunmaktadır. En yaygın kullanılan üç yöntemi aşağıda bulabilirsiniz.
 
 ### 1. Aile Yoluyla Green Card

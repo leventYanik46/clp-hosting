@@ -4,6 +4,7 @@ excerpt: >-
   EB-1 is usually current, until it is not. How first preference visa numbers are allocated, why some countries wait, and how to read the two monthly charts.
 category: Business Immigration Law
 lang: en
+translationGroup: visa-bulletin-eb-1-first-preference
 service: eb-1-green-card
 tags:
   - Immigration

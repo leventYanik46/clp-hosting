@@ -4,6 +4,7 @@ excerpt: >-
   Çoğu Avustralya vatandaşı için E-3, zamanlama ve maliyet açısından H-1B'den üstündür; çifte niyette ise H-1B öne çıkar. İki vizeyi madde madde karşılaştırıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: e-3-vs-h-1b-australian-professionals
 service: e-3-visa
 tags:
   - Immigration

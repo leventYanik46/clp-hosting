@@ -4,6 +4,7 @@ excerpt: >-
   F4 kategorisinin sabit bir yıllık vize arzı, ülke kotaları ve vizeden çok daha fazla dilekçesi vardır. Kardeş dosyasında Vize Bülteni nasıl okunur ve bekleme nasıl planlanır?
 category: Immigration Law
 lang: tr
+translationGroup: f4-sibling-priority-date-wait
 service: sibling-green-card
 tags:
   - Immigration

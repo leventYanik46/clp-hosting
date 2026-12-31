@@ -11,6 +11,7 @@ image: /images/b1-b2visa.jpg
 imageWidth: 1280
 imageHeight: 720
 publishDate: 2025-08-18T14:35:00.000Z
+translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 metadata:
   canonical: >-
     https://capitollawpartners.com/b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do

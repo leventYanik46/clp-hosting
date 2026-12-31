@@ -4,6 +4,7 @@ excerpt: >-
   Para entrar no mercado americano, a empresa estrangeira costuma escolher entre filial e subsidiária e, depois, define o estado, as obrigações fiscais e os vistos da equipe.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: foreign-company-us-market-entry
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

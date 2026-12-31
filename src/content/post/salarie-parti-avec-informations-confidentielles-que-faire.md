@@ -4,6 +4,7 @@ excerpt: >-
   Les premiers jours après le départ d'un salarié avec des fichiers confidentiels décident de l'affaire. Préservez les preuves, réunissez les accords et choisissez vite le recours.
 category: Intellectual Property
 lang: fr
+translationGroup: employee-took-confidential-information-what-to-do
 service: trade-secret-protection
 tags:
   - Intellectual Property

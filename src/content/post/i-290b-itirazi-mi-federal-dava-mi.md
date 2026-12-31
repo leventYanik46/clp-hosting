@@ -4,6 +4,7 @@ excerpt: >-
   Form I-290B mücadeleyi USCIS içinde tutar ve delil eklemenize olanak tanır. Federal APA davası kararı hâkime bırakır ancak kaydı dondurur. Nasıl seçim yapılır?
 category: Immigration Law
 lang: tr
+translationGroup: i-290b-appeal-vs-federal-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La responsabilité d'un produit défectueux peut viser le fabricant, le fabricant d'un composant, l'importateur, le détaillant, voire un installateur ou un bailleur.
 category: Personal Injury Law
 lang: fr
+translationGroup: who-is-liable-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

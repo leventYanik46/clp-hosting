@@ -4,6 +4,7 @@ excerpt: >-
   Un residente varado más de un año en el extranjero necesita otra forma de volver. Cómo funciona la visa SB-1 de residente que regresa, qué exige y qué alternativas hay.
 category: Immigration Law
 lang: es
+translationGroup: sb-1-returning-resident-visa
 service: travel-and-reentry-permits
 tags:
   - Immigration

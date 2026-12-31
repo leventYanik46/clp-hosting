@@ -4,6 +4,7 @@ excerpt: >-
   Localize o detido, reúna os registros da custódia, decida sobre o pedido de fiança e protocole no distrito certo contra a autoridade de custódia certa. Um guia para famílias.
 category: Immigration Law
 lang: pt
+translationGroup: how-to-file-habeas-petition-ice-custody
 service: habeas-corpus
 tags:
   - Immigration

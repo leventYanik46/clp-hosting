@@ -4,6 +4,7 @@ excerpt: >-
   R-1 en fazla 30 ay için verilir, toplam beş yıla kadar bir kez uzatılır ve yeniden kullanılabilmesi için yurt dışında bir yıl geçirilmesi gerekir. Sürenin nasıl işlediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: r-1-visa-maximum-stay-extensions
 service: r-1-visa
 tags:
   - Immigration

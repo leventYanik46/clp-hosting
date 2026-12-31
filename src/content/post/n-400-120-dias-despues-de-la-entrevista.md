@@ -4,6 +4,7 @@ excerpt: >-
   Si USCIS no ha decidido una solicitud de naturalización dentro de los 120 días posteriores a la entrevista, la ley federal le permite llevar el N-400 al tribunal de distrito. Cómo funciona.
 category: Immigration Law
 lang: es
+translationGroup: n-400-120-day-rule-after-interview
 service: immigration-mandamus
 tags:
   - Immigration

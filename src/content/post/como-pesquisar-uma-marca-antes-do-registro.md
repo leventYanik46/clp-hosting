@@ -4,6 +4,7 @@ excerpt: >-
   Como pesquisar uma marca passo a passo: a base do USPTO, nomes com som parecido e traduções, fontes estaduais e de common law, e onde a busca própria para.
 category: Intellectual Property
 lang: pt
+translationGroup: how-to-search-for-a-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

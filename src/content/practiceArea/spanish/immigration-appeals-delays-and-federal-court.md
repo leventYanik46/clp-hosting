@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: "Abogado de apelaciones migratorias y corte federal | Panorama general"
+  title: "Abogado de apelaciones migratorias y corte federal"
   description: >-
     Mandamus, habeas corpus, apelaciones ante la BIA, demandas APA y solicitudes
-    FOIA con un solo equipo de litigio. Oficinas en Washington DC, Virginia y
-    Nueva York.
+    FOIA con un solo equipo. Oficinas en Washington DC, Virginia y Nueva York.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -153,11 +152,10 @@ faq:
       solicitar admisión en otros tribunales federales cuando un caso lo
       requiere.
 seo:
-  title: "Abogado de apelaciones migratorias y corte federal | Panorama general"
+  title: "Abogado de apelaciones migratorias y corte federal"
   description: >-
     Mandamus, habeas corpus, apelaciones ante la BIA, demandas APA y solicitudes
-    FOIA con un solo equipo de litigio. Oficinas en Washington DC, Virginia y
-    Nueva York.
+    FOIA con un solo equipo. Oficinas en Washington DC, Virginia y Nueva York.
   schema:
     mode: merge
     includeBreadcrumbs: true

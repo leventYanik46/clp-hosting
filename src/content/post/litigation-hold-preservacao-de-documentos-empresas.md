@@ -4,6 +4,7 @@ excerpt: >-
   O litigation hold é devido assim que um processo ou uma investigação se torna razoavelmente previsível, muitas vezes antes de qualquer ação. Veja o gatilho, o alcance e as etapas.
 category: Corporate & Business Law
 lang: pt
+translationGroup: litigation-hold-notice-for-businesses
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

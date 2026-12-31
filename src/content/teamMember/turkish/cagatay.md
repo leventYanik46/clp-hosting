@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: Cagatay Ersoy
+  title: "Cagatay Ersoy | Capitol Law Partners"
   description: >-
     Columbia Hukuk Fakültesi mezunu ve Capitol Law Partners ortağı Cagatay
-    Ersoy, uluslararası dava tecrübesiyle desteklenen sonuç odaklı hukuki
-    stratejiler sunmaktadır.
+    Ersoy, uluslararası dava tecrübesiyle desteklenen hukuki stratejiler sunar.
 profile:
   id: about
   columns: 2
@@ -144,8 +143,7 @@ seo:
   title: "Cagatay Ersoy | Capitol Law Partners"
   description: >-
     Columbia Hukuk Fakültesi mezunu ve Capitol Law Partners ortağı Cagatay
-    Ersoy, uluslararası dava tecrübesiyle desteklenen sonuç odaklı hukuki
-    stratejiler sunmaktadır.
+    Ersoy, uluslararası dava tecrübesiyle desteklenen hukuki stratejiler sunar.
   schema:
     mode: merge
     includeBreadcrumbs: true

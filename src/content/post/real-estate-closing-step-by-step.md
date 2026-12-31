@@ -4,6 +4,7 @@ excerpt: >-
   Closing is the last step, but most of the work happens in the weeks before. Here is the sequence from title search to recorded deed, and where deals stall.
 category: Real Estate
 lang: en
+translationGroup: real-estate-closing-step-by-step
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

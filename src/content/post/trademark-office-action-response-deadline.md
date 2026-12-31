@@ -4,6 +4,7 @@ excerpt: >-
   Most USPTO office actions must be answered within three months of the issue date, with one paid extension. What the deadline covers and what a missed one costs.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-office-action-response-deadline
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

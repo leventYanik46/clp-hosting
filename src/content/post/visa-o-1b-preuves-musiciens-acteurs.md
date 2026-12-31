@@ -4,6 +4,7 @@ excerpt: >-
   Les documents qui satisfont à chaque critère O-1B pour musiciens et acteurs, des programmes aux classements et lettres syndicales, et comment prouver la réputation d'une salle.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1b-evidence-checklist-musicians-actors
 service: o-1b-visa
 tags:
   - Immigration

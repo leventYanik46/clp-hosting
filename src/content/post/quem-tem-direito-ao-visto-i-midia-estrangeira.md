@@ -4,6 +4,7 @@ excerpt: >-
   O visto I é para jornalistas e equipes cujo trabalho é informativo e essencial a um veículo de mídia estrangeiro sediado no exterior. Veja como os oficiais aplicam esse teste.
 category: Business Immigration Law
 lang: pt
+translationGroup: who-qualifies-i-visa-foreign-media
 service: i-visa
 tags:
   - Immigration

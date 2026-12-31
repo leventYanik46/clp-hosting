@@ -4,6 +4,7 @@ excerpt: >-
   Le H-1B impose une loterie, une condition de diplôme et une limite de six ans. L'O-1A n'impose rien de tout cela, mais exige la preuve d'une reconnaissance durable. Voici comment choisir.
 category: Business Immigration Law
 lang: fr
+translationGroup: o-1a-vs-h-1b-which-visa-fits
 service: o-1a-visa
 tags:
   - Immigration

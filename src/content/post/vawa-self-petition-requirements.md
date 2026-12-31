@@ -4,6 +4,7 @@ excerpt: >-
   Abused spouses, children and parents of U.S. citizens or permanent residents can petition for themselves on Form I-360 without the abuser's knowledge or help.
 category: Immigration Law
 lang: en
+translationGroup: vawa-self-petition-requirements
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

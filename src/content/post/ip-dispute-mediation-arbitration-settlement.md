@@ -4,6 +4,7 @@ excerpt: >-
   Most IP disputes end in a settlement, a license, or a coexistence agreement. Here is how negotiation, mediation, arbitration, and the TTAB compare with suing.
 category: Intellectual Property
 lang: en
+translationGroup: ip-dispute-mediation-arbitration-settlement
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

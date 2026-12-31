@@ -4,6 +4,7 @@ excerpt: >-
   Aylardır 221(g) idari işlemde bekleyen bir vize, karar verilmesini zorlamak için federal bir davaya dayanak olabilir; ancak hâkim konsolosluğa vizeyi vermesini emredemez.
 category: Immigration Law
 lang: tr
+translationGroup: mandamus-221g-administrative-processing
 service: immigration-mandamus
 tags:
   - Immigration

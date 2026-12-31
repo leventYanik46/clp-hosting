@@ -4,6 +4,7 @@ excerpt: >-
   La responsabilidad objetiva pregunta si el producto era defectuoso; la negligencia, si el fabricante fue descuidado. La vía disponible depende del estado.
 category: Personal Injury Law
 lang: es
+translationGroup: strict-liability-vs-negligence-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

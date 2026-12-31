@@ -4,6 +4,7 @@ excerpt: >-
   La rémunération H-2A va au-delà du taux horaire : plancher de l'AEWR, garantie des trois quarts des heures, remboursement du voyage, repas, outils et transport quotidien gratuit.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2a-wage-requirements-employers
 service: h-2a-visa
 tags:
   - Immigration

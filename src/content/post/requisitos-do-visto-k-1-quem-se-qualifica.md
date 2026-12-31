@@ -4,6 +4,7 @@ excerpt: >-
   Os requisitos do visto K-1 são fáceis de listar e fáceis de descumprir: peticionário cidadão, liberdade para casar, encontro presencial, intenção de casar e a IMBRA.
 category: Immigration Law
 lang: pt
+translationGroup: k-1-visa-requirements-who-qualifies
 service: k-1-fiance-visa
 tags:
   - Immigration

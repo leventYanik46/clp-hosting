@@ -4,6 +4,7 @@ excerpt: >-
   Un rappel de produit ne prouve pas que le produit était défectueux, et un produit jamais rappelé peut l'être. Comment un rappel aide, nuit et pèse sur votre demande.
 category: Personal Injury Law
 lang: fr
+translationGroup: does-product-recall-prove-defect
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Fundadores, prestadores de serviço e ex-funcionários muitas vezes ainda são, no papel, titulares de partes da PI da empresa. A cadeia de titularidade é o registro que prova que ela pertence à empresa.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-ownership-chain-of-title-assignments
 service: ip-portfolio-management
 tags:
   - Intellectual Property

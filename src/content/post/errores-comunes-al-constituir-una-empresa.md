@@ -4,6 +4,7 @@ excerpt: >-
   Los errores de constitución más costosos aparecen años después, en un financiamiento, una demanda o una auditoría. Estos son los que vemos y cómo corregirlos.
 category: Corporate & Business Law
 lang: es
+translationGroup: business-formation-mistakes-to-avoid
 service: business-formation-structuring
 tags:
   - Business law

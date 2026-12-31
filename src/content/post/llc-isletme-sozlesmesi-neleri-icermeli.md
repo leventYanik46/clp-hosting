@@ -4,6 +4,7 @@ excerpt: >-
   LLC işletme sözleşmesi yoksa kâr paylaşımını, oylamayı ve ortaklıktan çıkışı eyaletin varsayılan kuralları belirler. Bir uyuşmazlıktan önce bu belgenin çözmesi gerekenler.
 category: Corporate & Business Law
 lang: tr
+translationGroup: llc-operating-agreement-what-to-include
 service: business-formation-structuring
 tags:
   - Business law

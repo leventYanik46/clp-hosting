@@ -4,6 +4,7 @@ excerpt: >-
   Un visa R-1 exige un poste religieux admissible, deux ans d'appartenance à la confession, au moins 20 heures de travail par semaine et un employeur religieux à but non lucratif.
 category: Business Immigration Law
 lang: fr
+translationGroup: r-1-visa-requirements-religious-worker
 service: r-1-visa
 tags:
   - Immigration

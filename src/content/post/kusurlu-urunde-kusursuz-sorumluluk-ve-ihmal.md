@@ -4,6 +4,7 @@ excerpt: >-
   Kusursuz sorumluluk ürünün kusurlu olup olmadığına, ihmal ise üreticinin dikkatsiz davranıp davranmadığına bakar. Hangisini kullanabileceğiniz eyalete bağlıdır.
 category: Personal Injury Law
 lang: tr
+translationGroup: strict-liability-vs-negligence-defective-product
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Değişim anlaşması, sponsor beyanı, denk becerilerin kanıtı, sendika belgeleri ve sözleşmeler: P-2 delil listesi ve ek delil talebine (RFE) yol açan eksikler.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-2-visa-documents-checklist
 service: p-2-visa
 tags:
   - Immigration

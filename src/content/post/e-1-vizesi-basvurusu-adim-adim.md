@@ -4,6 +4,7 @@ excerpt: >-
   E-1 başvuru sahiplerinin çoğu Form DS-160 ve DS-156E ile bir ABD konsolosluğuna başvurur. Adımların sırasını ve her adımı neyin yavaşlattığını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: how-to-apply-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

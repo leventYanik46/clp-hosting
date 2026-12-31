@@ -4,6 +4,7 @@ excerpt: >-
   H-2B cases fail at DOL, at USCIS, or at the consulate, usually over temporary need, inconsistent dates, job order errors, or a cap that filled first.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2b-denial-delay-reasons
 service: h-2b-visa
 tags:
   - Immigration

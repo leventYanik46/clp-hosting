@@ -4,6 +4,7 @@ excerpt: >-
   A legal risk assessment maps your obligations, ranks the gaps by likelihood and cost, and assigns fixes. Here is how the process runs and what you get.
 category: Corporate & Business Law
 lang: en
+translationGroup: legal-risk-assessment-for-business
 service: risk-management-and-legal-compliance
 tags:
   - Business law

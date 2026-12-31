@@ -4,6 +4,7 @@ excerpt: >-
   Le calendrier H-2A se calcule à rebours depuis votre date de besoin : l'offre d'emploi 60 à 75 jours avant, la demande au DOL 45 jours avant, puis l'USCIS et le consulat.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-2a-visa-process-timeline
 service: h-2a-visa
 tags:
   - Immigration

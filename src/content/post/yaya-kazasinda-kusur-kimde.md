@@ -4,6 +4,7 @@ excerpt: >-
   Yayaya çarpan sürücü her zaman kusurlu değildir. Kusur; geçiş hakkına, tarafların neyi görebildiğine ve tazminatı tamamen engelleyebilen bir eyalet kuralına bağlıdır.
 category: Personal Injury Law
 lang: tr
+translationGroup: who-is-at-fault-car-hits-pedestrian
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

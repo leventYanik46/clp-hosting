@@ -4,6 +4,7 @@ excerpt: >-
   Form I-751, şartlı green card'ın süresi dolmadan önceki 90 gün içinde USCIS'e ulaşmalıdır. Başvuru aralığı, kanıtlar, muafiyetler ve kaçırılan bir tarihin bedeli.
 category: Immigration Law
 lang: tr
+translationGroup: form-i-751-removal-of-conditions-timing
 service: marriage-based-green-card
 tags:
   - Immigration

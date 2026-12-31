@@ -4,6 +4,7 @@ excerpt: >-
   Filing for guardianship of an adult takes a capacity evaluation, a petition, notice to relatives and a hearing. The steps in order and where cases stall.
 category: Trusts & Estates
 lang: en
+translationGroup: how-to-file-adult-guardianship-petition
 service: legal-guardianship
 tags:
   - Estate Planning

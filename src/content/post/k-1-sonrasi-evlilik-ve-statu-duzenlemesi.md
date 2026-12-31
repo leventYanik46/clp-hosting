@@ -4,6 +4,7 @@ excerpt: >-
   K-1 vizesinin işlevi düğünle biter; green card Form I-485 ile gelir. K-1 statü düzeltmesi paketi, dosya beklerken çalışma ve seyahat ve K-1'e özgü kurallar.
 category: Immigration Law
 lang: tr
+translationGroup: k-1-adjustment-of-status-after-marriage
 service: k-1-fiance-visa
 tags:
   - Immigration

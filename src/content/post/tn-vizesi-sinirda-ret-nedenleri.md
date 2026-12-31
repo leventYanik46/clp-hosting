@@ -4,6 +4,7 @@ excerpt: >-
   TN retlerinin çoğu listedeki bir meslekle örtüşmeyen bir işten, belirsiz bir işveren mektubundan veya niyet kaygılarından doğar. Her birinin nasıl düzeltileceği burada.
 category: Business Immigration Law
 lang: tr
+translationGroup: tn-visa-denied-at-border-reasons
 service: tn-visa
 tags:
   - Immigration

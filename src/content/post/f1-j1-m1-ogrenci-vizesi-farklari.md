@@ -4,6 +4,7 @@ excerpt: >-
   F-1, J-1 ve M-1 vizeleri sınırda birbirine benzer, ancak çalışma, okul nakli, ek süre ve iki yıllık ülkeye dönüş kuralında ayrışır. Karar vermeden önce karşılaştırın.
 category: Immigration Law
 lang: tr
+translationGroup: student-visa-comparison-f1-j1-m1
 service: citizenship-status-and-travel
 tags:
   - Immigration

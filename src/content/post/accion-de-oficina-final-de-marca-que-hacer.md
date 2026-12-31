@@ -4,6 +4,7 @@ excerpt: >-
   Una acción de oficina final deja tres caminos: una solicitud de reconsideración, una apelación ante la Junta de Juicios y Apelaciones de Marcas o el abandono. Cómo funciona cada uno.
 category: Intellectual Property
 lang: es
+translationGroup: final-office-action-trademark-next-steps
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

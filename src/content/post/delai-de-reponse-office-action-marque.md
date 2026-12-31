@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des office actions de l'USPTO appellent une réponse dans les trois mois suivant leur émission, avec une prolongation payante. Ce que couvre le délai et ce que coûte un oubli.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-office-action-response-deadline
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

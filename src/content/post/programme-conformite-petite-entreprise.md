@@ -4,6 +4,7 @@ excerpt: >-
   Un programme de conformité de petite entreprise exige un responsable, des règles écrites, des formations, un canal de signalement et un suivi. Voici comment dimensionner chaque élément.
 category: Corporate & Business Law
 lang: fr
+translationGroup: small-business-compliance-program-elements
 service: risk-management-and-legal-compliance
 tags:
   - Business law

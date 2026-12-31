@@ -4,6 +4,7 @@ excerpt: >-
   Onaylanmış bir SIJS dilekçesi green card değildir. Genç, EB-4 vize numarasını bekler, ardından yasa dışı girişi affeden kurallar çerçevesinde Form I-485 dosyalar.
 category: Immigration Law
 lang: tr
+translationGroup: sijs-green-card-adjustment-of-status
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

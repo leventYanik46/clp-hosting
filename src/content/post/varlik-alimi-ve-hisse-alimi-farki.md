@@ -4,6 +4,7 @@ excerpt: >-
   Varlık alımı ile hisse alımı arasındaki tercih, borçları kimin devralacağını, işlemin nasıl vergilendirileceğini ve hangi sözleşmelerin kapanıştan sonra ayakta kalacağını belirler.
 category: Corporate & Business Law
 lang: tr
+translationGroup: asset-purchase-vs-stock-purchase
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

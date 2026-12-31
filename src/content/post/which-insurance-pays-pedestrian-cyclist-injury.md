@@ -4,6 +4,7 @@ excerpt: >-
   Several policies can pay for a pedestrian or cyclist injury: the driver's liability policy, your own auto policy, no-fault in New York, and health insurance.
 category: Personal Injury Law
 lang: en
+translationGroup: which-insurance-pays-pedestrian-cyclist-injury
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

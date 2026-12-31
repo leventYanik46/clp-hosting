@@ -4,6 +4,7 @@ excerpt: >-
   Kayyımlık ehliyetin iadesi, ölüm veya malvarlığı dosyasının kapanmasıyla sona erer; kayyım görevden alınabilir veya değiştirilebilir. Her yol ve nihai hesap raporu.
 category: Trusts & Estates
 lang: tr
+translationGroup: when-conservatorship-ends-or-modified
 service: conservatorship
 tags:
   - Estate Planning

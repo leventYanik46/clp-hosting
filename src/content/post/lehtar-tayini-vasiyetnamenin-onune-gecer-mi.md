@@ -4,6 +4,7 @@ excerpt: >-
   Evet. Emeklilik hesapları, hayat sigortası ve POD hesapları vasiyetnamenize göre değil, kurumdaki forma göre intikal eder. Bunun yol açtığı hatalar ve nasıl düzeltilecekleri.
 category: Trusts & Estates
 lang: tr
+translationGroup: beneficiary-designations-override-will
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

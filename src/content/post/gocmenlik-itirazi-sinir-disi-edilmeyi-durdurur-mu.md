@@ -4,6 +4,7 @@ excerpt: >-
   Göçmenlik İtiraz Kurulu'na süresinde yapılan itiraz, sınır dışı etmeyi otomatik olarak durdurur. Temyiz başvurusu, yeniden açma talebi veya federal dava ise durdurmaz.
 category: Immigration Law
 lang: tr
+translationGroup: does-immigration-appeal-stop-deportation
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

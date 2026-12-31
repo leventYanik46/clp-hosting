@@ -4,6 +4,7 @@ excerpt: >-
   La negligencia médica no es lo mismo que un mal resultado. La prueba es si un proveedor razonable de la misma especialidad habría actuado de otra manera.
 category: Personal Injury Law
 lang: es
+translationGroup: medical-negligence-vs-bad-outcome
 service: medical-negligence
 tags:
   - Personal Injury

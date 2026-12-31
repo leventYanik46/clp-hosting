@@ -4,6 +4,7 @@ excerpt: >-
   La procuration durable couvre l'argent et les biens ; la directive médicale anticipée couvre les décisions médicales. Voici le rôle de chacune et ce qui se passe sans elles.
 category: Trusts & Estates
 lang: fr
+translationGroup: power-of-attorney-vs-health-care-directive
 service: estate-planning
 tags:
   - Estate Planning

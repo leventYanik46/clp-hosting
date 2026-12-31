@@ -4,6 +4,7 @@ excerpt: >-
   O Formulário I-539 é o pedido que visitantes, estudantes e dependentes usam para prorrogar ou mudar de status. Veja quem protocola, quando e as provas que evitam um RFE.
 category: Immigration Law
 lang: pt
+translationGroup: form-i-539-evidence-checklist
 service: change-and-extension-of-status
 tags:
   - Immigration

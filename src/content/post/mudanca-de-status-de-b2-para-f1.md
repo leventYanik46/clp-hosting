@@ -4,6 +4,7 @@ excerpt: >-
   O visitante que quer estudar precisa mudar para o F-1 antes do início das aulas. Veja as etapas do I-20, do SEVIS e do I-539, a regra de não estudar e quando pedir do exterior.
 category: Immigration Law
 lang: pt
+translationGroup: b2-to-f1-change-of-status
 service: change-and-extension-of-status
 tags:
   - Immigration

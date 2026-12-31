@@ -5,14 +5,14 @@ metadata:
   title: "Advogado de Imigração em Herndon, VA | Norte da Virgínia"
   description: >-
     Advogados de imigração e direito empresarial no Norte da Virgínia, em
-    Herndon, perto de Dulles e Reston. H-1B, L-1, EB-2 NIW, green card
-    familiar, asilo e mandamus.
+    Herndon, perto de Dulles e Reston. H-1B, L-1, EB-2 NIW, green card familiar
+    e asilo.
 seo:
   title: "Advogado de Imigração em Herndon, VA | Norte da Virgínia"
   description: >-
     Advogados de imigração e direito empresarial no Norte da Virgínia, em
-    Herndon, perto de Dulles e Reston. H-1B, L-1, EB-2 NIW, green card
-    familiar, asilo e mandamus.
+    Herndon, perto de Dulles e Reston. H-1B, L-1, EB-2 NIW, green card familiar
+    e asilo.
   schema:
     mode: merge
     includeBreadcrumbs: true

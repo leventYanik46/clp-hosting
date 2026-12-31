@@ -4,6 +4,7 @@ excerpt: >-
   EB-1C, PERM aşamasını atlar; süreç şirket incelemesinden I-140'a, ardından I-485'e veya konsolosluk vizesine uzanır. Her adımı ve beklemeyi belirleyen etkenleri açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1c-green-card-process-steps
 service: eb-1c-green-card
 tags:
   - Immigration

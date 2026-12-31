@@ -4,6 +4,7 @@ excerpt: >-
   Equal splits feel fair on day one and cause fights by year two. How to divide founder equity, set vesting with a cliff, and meet the 83(b) deadline.
 category: Corporate & Business Law
 lang: en
+translationGroup: founder-equity-split-and-vesting
 service: business-formation-structuring
 tags:
   - Business law

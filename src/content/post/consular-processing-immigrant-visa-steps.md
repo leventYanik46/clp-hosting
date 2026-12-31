@@ -4,6 +4,7 @@ excerpt: >-
   After USCIS approves the petition, a relative abroad gets a green card through consular processing: the NVC stage, the DS-260, the I-864 and the interview.
 category: Immigration Law
 lang: en
+translationGroup: consular-processing-immigrant-visa-steps
 service: family-reunification
 tags:
   - Immigration

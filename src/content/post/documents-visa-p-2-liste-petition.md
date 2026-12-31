@@ -4,6 +4,7 @@ excerpt: >-
   Accord d'échange, déclaration de l'organisme parrain, preuve de compétences comparables, documents syndicaux et contrats : les preuves P-2 et ce qui déclenche une RFE.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-2-visa-documents-checklist
 service: p-2-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Work made for hire makes the company the author; an assignment transfers rights from the author. The difference changes duration, termination, and what to sign.
 category: Intellectual Property
 lang: en
+translationGroup: work-for-hire-vs-copyright-assignment
 service: copyright-registration
 tags:
   - Intellectual Property

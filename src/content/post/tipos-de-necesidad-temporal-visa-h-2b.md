@@ -4,6 +4,7 @@ excerpt: >-
   Los empleadores H-2B deben probar una necesidad única, estacional, por picos de demanda o intermitente. Se evalúa la necesidad del empleador, no el puesto, y la prueba es la nómina.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2b-temporary-need-types
 service: h-2b-visa
 tags:
   - Immigration

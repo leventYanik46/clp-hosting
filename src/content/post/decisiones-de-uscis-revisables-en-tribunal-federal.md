@@ -4,6 +4,7 @@ excerpt: >-
   Los tribunales federales pueden revisar negaciones de USCIS por elegibilidad, pero el Congreso protegió revocaciones, decisiones discrecionales y negaciones consulares. Dónde está el límite.
 category: Immigration Law
 lang: es
+translationGroup: which-uscis-decisions-federal-court-review
 service: immigration-litigation
 tags:
   - Immigration

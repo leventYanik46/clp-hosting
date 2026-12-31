@@ -4,6 +4,7 @@ excerpt: >-
   Two of six criteria open the door; the quality of the evidence behind them decides the case. What to gather under each EB-1B criterion and why it matters.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1b-criteria-evidence
 service: eb-1b-green-card
 tags:
   - Immigration

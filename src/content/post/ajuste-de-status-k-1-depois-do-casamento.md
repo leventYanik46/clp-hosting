@@ -4,6 +4,7 @@ excerpt: >-
   O visto K-1 termina no casamento; o green card vem do Formulário I-485. Veja o pacote do ajuste K-1, trabalho e viagens durante o processo e as regras exclusivas do K-1.
 category: Immigration Law
 lang: pt
+translationGroup: k-1-adjustment-of-status-after-marriage
 service: k-1-fiance-visa
 tags:
   - Immigration

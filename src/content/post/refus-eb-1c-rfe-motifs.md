@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des refus EB-1C portent sur la nature réellement managériale du poste américain. Les motifs fréquents, la réponse à une RFE et les options après un refus.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1c-denial-reasons-rfe
 service: eb-1c-green-card
 tags:
   - Immigration

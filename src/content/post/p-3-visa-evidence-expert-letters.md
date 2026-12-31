@@ -4,6 +4,7 @@ excerpt: >-
   A P-3 petition lives on expert affidavits and published material about the art form. Here is what each exhibit must say and which omissions draw an RFE.
 category: Business Immigration Law
 lang: en
+translationGroup: p-3-visa-evidence-expert-letters
 service: p-3-visa
 tags:
   - Immigration

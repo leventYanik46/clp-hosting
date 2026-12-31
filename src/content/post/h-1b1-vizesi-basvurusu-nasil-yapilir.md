@@ -4,6 +4,7 @@ excerpt: >-
   H-1B1 dosyalarının çoğu USCIS'e hiç uğramaz: onaylı bir LCA, bir DS-160 ve bir konsolosluk mülakatı. Başvuru sıralamasını ve nerede hata yapıldığını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: how-to-apply-h-1b1-visa
 service: h-1b1-visa
 tags:
   - Immigration

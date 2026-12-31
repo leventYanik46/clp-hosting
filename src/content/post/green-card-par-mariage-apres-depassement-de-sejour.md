@@ -4,6 +4,7 @@ excerpt: >-
   Le conjoint d'un citoyen américain qui a dépassé la durée de son visa peut généralement obtenir l'ajustement de statut sans dérogation. Pourquoi, et dans quels cas la réponse change.
 category: Immigration Law
 lang: fr
+translationGroup: marriage-green-card-after-visa-overstay
 service: marriage-based-green-card
 tags:
   - Immigration

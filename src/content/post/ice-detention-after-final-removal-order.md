@@ -4,6 +4,7 @@ excerpt: >-
   Post-order detention is mandatory for 90 days and presumptively reasonable for six months. After that, Zadvydas v. Davis gives detainees a path to release.
 category: Immigration Law
 lang: en
+translationGroup: ice-detention-after-final-removal-order
 service: habeas-corpus
 tags:
   - Immigration

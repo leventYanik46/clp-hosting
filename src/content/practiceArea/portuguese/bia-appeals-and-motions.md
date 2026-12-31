@@ -1,10 +1,9 @@
 ---
 metadata:
-  title: "Advogado de Recursos ao BIA | Moções de Reabertura e Reconsideração"
+  title: "Advogado de Recursos ao BIA | Moções de Reabertura"
   description: >-
-    Advogados de recursos ao BIA para moções de reabertura e reconsideração,
-    recursos ao AAO e petições de revisão. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    Advogados de recursos ao BIA e ao AAO, moções de reabertura e reconsideração
+    e petições de revisão. Escritórios em Washington DC, Virgínia e Nova York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -170,11 +169,10 @@ faq:
       dos advogados. Avaliamos a atuação anterior e as regras do circuito antes
       de apresentar a moção.
 seo:
-  title: "Advogado de Recursos ao BIA | Moções de Reabertura e Reconsideração"
+  title: "Advogado de Recursos ao BIA | Moções de Reabertura"
   description: >-
-    Advogados de recursos ao BIA para moções de reabertura e reconsideração,
-    recursos ao AAO e petições de revisão. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    Advogados de recursos ao BIA e ao AAO, moções de reabertura e reconsideração
+    e petições de revisão. Escritórios em Washington DC, Virgínia e Nova York.
   schema:
     mode: merge
     includeBreadcrumbs: true

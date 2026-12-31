@@ -4,6 +4,7 @@ excerpt: >-
   Form I-360 ile yapılan SIJS dilekçesi harçsızdır, çocuk 21 yaşına girmeden dosyalanmalıdır ve USCIS muvafakati açısından incelenir. Adım adım rehber.
 category: Immigration Law
 lang: tr
+translationGroup: form-i-360-sijs-petition-process
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

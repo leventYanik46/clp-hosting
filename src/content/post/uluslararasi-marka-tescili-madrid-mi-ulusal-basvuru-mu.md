@@ -4,6 +4,7 @@ excerpt: >-
   Dünya çapında geçerli bir marka yoktur. Uluslararası marka tescili, her pazar için Madrid başvurusu ile doğrudan ulusal başvurular arasında seçim yapmak demektir.
 category: Intellectual Property
 lang: tr
+translationGroup: madrid-protocol-vs-direct-national-filing
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

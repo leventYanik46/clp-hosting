@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import slugify from 'limax';
 import yaml from 'js-yaml';
 
 const rootDir = process.cwd();
@@ -56,6 +57,7 @@ const walkFiles = (dir, accumulator = []) => {
 
 const files = walkFiles(contentDir).sort((a, b) => a.localeCompare(b));
 const errors = [];
+const translationGroups = new Map();
 const SEO_OPTIONAL_PREFIXES = ['src/content/announcement/', 'src/content/note/'];
 
 for (const filePath of files) {
@@ -159,6 +161,11 @@ for (const filePath of files) {
     errors.push(`${relPath}: missing seo object (or legacy metadata during migration)`);
   }
 
+  if (data?.translationGroup && data.draft !== true) {
+    const group = slugify(String(data.translationGroup));
+    translationGroups.set(group, [...(translationGroups.get(group) ?? []), relPath]);
+  }
+
   if (isPost) {
     if (!hasSeo && !hasMetadata) {
       errors.push(`${relPath}: post is missing seo object (or legacy metadata during migration)`);
@@ -188,6 +195,12 @@ if (errors.length > 0) {
   errors.forEach((error) => console.error(`- ${error}`));
   console.error(`\nTotal issues: ${errors.length}`);
   process.exit(1);
+}
+
+for (const [group, members] of translationGroups) {
+  if (members.length > 1) continue;
+  // Only a warning: a translation can go live before the English page it belongs to.
+  console.warn(`Warning: ${members[0]} is the only page with translationGroup "${group}". Is it spelled correctly?`);
 }
 
 console.log(`SEO validation passed for ${files.length} content file(s).`);

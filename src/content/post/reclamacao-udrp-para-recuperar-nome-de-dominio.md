@@ -4,6 +4,7 @@ excerpt: >-
   Uma reclamação UDRP pode transferir para você um domínio que copia a sua marca sem ação judicial, se você provar má-fé e ausência de interesse legítimo do outro lado.
 category: Intellectual Property
 lang: pt
+translationGroup: udrp-complaint-domain-name-trademark
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

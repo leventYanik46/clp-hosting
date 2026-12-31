@@ -4,6 +4,7 @@ excerpt: >-
   Do not ignore it and do not answer in anger. Calendar the deadline, preserve records, test the sender's rights, then pick one of four responses.
 category: Intellectual Property
 lang: en
+translationGroup: received-cease-and-desist-letter-next-steps
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

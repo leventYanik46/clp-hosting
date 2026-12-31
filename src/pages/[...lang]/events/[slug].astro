@@ -6,12 +6,11 @@ import Layout from '~/layouts/PageLayout.astro';
 import SingleEventPost from '~/components/events/SingleEventPost.astro';
 import RelatedPosts from '~/components/blog/RelatedPosts.astro';
 import ToEventsLink from '~/components/events/ToEventsLink.astro';
-import { getStaticPathsEventPost, eventPostRobots } from '~/utils/events';
+import { getStaticPathsEventPost, getEventTranslations, eventPostRobots } from '~/utils/events';
 import { findImage } from '~/utils/images';
 import type { MetaData, SeoData } from '~/types';
 import {
-  buildLanguageAlternatesForLangs,
-  DEFAULT_SEO_LANG,
+  buildLanguageAlternatesFromPaths,
   getAlternateOgLocalesForLangs,
   getOgLocaleForLang,
   sanitizeCanonicalUrl,
@@ -48,14 +47,13 @@ const imageForPost =
     : detailImage;
 const imageSource = typeof image === 'string' ? image : image?.src;
 const imageUrl = imageSource ? new URL(imageSource, siteUrl).toString() : undefined;
-const eventLangValues = Array.isArray(event.lang)
-  ? event.lang
-  : typeof event.lang === 'string'
-    ? [event.lang]
-    : [seoLang];
-const routePath = `/${event.permalink}`;
-const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, eventLangValues, DEFAULT_SEO_LANG, false);
-const ogLocaleAlternates = getAlternateOgLocalesForLangs(seoLang, eventLangValues, false);
+const translations = await getEventTranslations(event);
+const languageAlternates = buildLanguageAlternatesFromPaths(translations, siteUrl);
+const ogLocaleAlternates = getAlternateOgLocalesForLangs(
+  seoLang,
+  translations.map((translation) => translation.lang),
+  false
+);
 
 const sanitizedEventMetadata = event?.metadata
   ? {
@@ -114,6 +112,7 @@ const seo: SeoData = {
   }}
   languageAlternates={languageAlternates}
   ogLocaleAlternates={ogLocaleAlternates}
+  breadcrumb={{ title: event.title }}
 >
   <SingleEventPost post={{ ...event, image: imageForPost }} url={canonical} lang={lang}>
     {event.Content ? <event.Content /> : <Fragment set:html={event.content || ''} />}

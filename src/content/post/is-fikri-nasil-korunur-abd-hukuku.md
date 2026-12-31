@@ -4,6 +4,7 @@ excerpt: >-
   ABD hukuku bir fikri tek başına korumaz. Onun üzerine kurulan ifadeyi, markayı, sırrı ve buluşu korur. Her koruma katmanının nasıl işlediğini açıklıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: how-to-protect-a-business-idea
 service: ip-law
 tags:
   - Intellectual Property

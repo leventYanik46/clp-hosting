@@ -4,6 +4,7 @@ excerpt: >-
   Jornalistas precisam do visto I, e não de B-1 ou ESTA, para qualquer reportagem nos Estados Unidos. Equipes de entretenimento precisam de vistos O ou P. Veja como saber qual se aplica.
 category: Business Immigration Law
 lang: pt
+translationGroup: i-visa-vs-b1-vs-o1-media
 service: i-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La mayoría de las apelaciones migratorias deben presentarse dentro de 30 días, y la Junta cuenta la recepción, no el envío. Estos son todos los plazos que empiezan con una decisión.
 category: Immigration Law
 lang: es
+translationGroup: immigration-appeal-deadlines-explained
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O trust revogável não protege nada contra credores, porque você ainda o controla. O irrevogável pode proteger, ao preço do controle. Veja como pesar essa troca.
 category: Trusts & Estates
 lang: pt
+translationGroup: revocable-vs-irrevocable-trust-asset-protection
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

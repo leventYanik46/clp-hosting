@@ -4,6 +4,7 @@ excerpt: >-
   A court can appoint an emergency guardian within days when an adult faces immediate harm, but the order is narrow and brief. What to show and what comes next.
 category: Trusts & Estates
 lang: en
+translationGroup: emergency-temporary-guardianship-how-fast
 service: legal-guardianship
 tags:
   - Estate Planning

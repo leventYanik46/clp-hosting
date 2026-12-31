@@ -4,6 +4,7 @@ excerpt: >-
   Quem tem E-3 não pode começar com um novo empregador apenas com base em um protocolo. Veja o que precisa acontecer antes e o que o período de tolerância de 60 dias cobre.
 category: Business Immigration Law
 lang: pt
+translationGroup: changing-jobs-on-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

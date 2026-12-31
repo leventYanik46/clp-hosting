@@ -4,6 +4,7 @@ excerpt: >-
   USCIS negó su N-400. Le explicamos qué significa el aviso de negación, el plazo de 30 días para pedir una audiencia y cuándo conviene más volver a presentar la solicitud.
 category: Immigration Law
 lang: es
+translationGroup: n-400-naturalization-denied-next-steps
 service: citizenship-and-naturalization
 tags:
   - Immigration

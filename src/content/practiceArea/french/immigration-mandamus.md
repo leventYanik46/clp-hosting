@@ -3,8 +3,7 @@ metadata:
   title: "Avocat mandamus immigration | Retards de l'USCIS"
   description: >-
     Avocats en mandamus qui poursuivent l'USCIS et le Département d'État pour
-    les retards de carte verte, de visa, d'asile et de citoyenneté. Bureaux à
-    DC, en Virginie et à NY.
+    les retards de carte verte, de visa, d'asile et de citoyenneté.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -143,8 +142,7 @@ seo:
   title: "Avocat mandamus immigration | Retards de l'USCIS"
   description: >-
     Avocats en mandamus qui poursuivent l'USCIS et le Département d'État pour
-    les retards de carte verte, de visa, d'asile et de citoyenneté. Bureaux à
-    DC, en Virginie et à NY.
+    les retards de carte verte, de visa, d'asile et de citoyenneté.
   schema:
     mode: merge
     includeBreadcrumbs: true

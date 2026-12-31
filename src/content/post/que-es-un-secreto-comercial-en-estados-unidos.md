@@ -4,6 +4,7 @@ excerpt: >-
   La información es un secreto comercial cuando tiene valor por ser secreta y usted toma medidas razonables para que siga siéndolo. Esta es la prueba, con ejemplos.
 category: Intellectual Property
 lang: es
+translationGroup: what-qualifies-as-a-trade-secret
 service: trade-secret-protection
 tags:
   - Intellectual Property

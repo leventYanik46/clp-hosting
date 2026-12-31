@@ -4,6 +4,7 @@ excerpt: >-
   Un diagnóstico erróneo es negligencia médica solo cuando un proveedor cuidadoso habría llegado antes a la respuesta correcta y la demora realmente cambió su desenlace.
 category: Personal Injury Law
 lang: es
+translationGroup: misdiagnosis-delayed-diagnosis-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

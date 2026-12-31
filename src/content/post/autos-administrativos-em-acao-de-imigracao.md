@@ -4,6 +4,7 @@ excerpt: >-
   Juízes federais revisam negativas de imigração só com base nos autos administrativos. Sem cartas novas, sem novos especialistas. O dossiê montado antes da negativa é o caso.
 category: Immigration Law
 lang: pt
+translationGroup: administrative-record-immigration-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

@@ -9,6 +9,7 @@ import icon from 'astro-icon';
 import compress from 'astro-compress';
 import type { AstroIntegration } from 'astro';
 import astrowind from './vendor/integration';
+import { getPostLastModified } from './src/utils/sitemapDates';
 import { readingTimeRemarkPlugin, responsiveTablesRehypePlugin, lazyImagesRehypePlugin } from './src/utils/frontmatter';
 import netlify from '@astrojs/netlify';
 import config from "./src/config/config.json";
@@ -23,6 +24,19 @@ const filteredSupportedLang = supportedLang.filter(
 );
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// Pages that should not be offered to search engines.
+const SITEMAP_EXCLUDED = [
+  /\/blog\/\d+$/,
+  /\/(tag|category|archive)(\/|$)/,
+  /^\/terms\//,
+  /^\/(tr|es|pt|fr)\/(terms|privacy)$/,
+  /\/confirmation$/,
+  /\/404$/,
+  /^\/counsel-crm-privacy$/,
+];
+const toPath = (url: string) => new URL(url).pathname.replace(/\/$/, '');
+const postLastModified = getPostLastModified(path.join(__dirname, 'src/content/post'));
 
 const hasExternalScripts = false;
 const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroIntegration)[] = []) =>
@@ -40,18 +54,11 @@ export default defineConfig({
       applyBaseStyles: false,
     }),
     sitemap({
-      filter: (page) => {
-        const isPaginatedBlogPage = /\/blog\/\d+\/?$/.test(page);
-        const isExcludedSection = [
-          '/tag/',
-          '/category',
-          '/archive/',
-          '/terms/',
-          '/counsel-crm-privacy',
-          '/404',
-        ].some((excl) => page.includes(excl));
-        return !isExcludedSection && !isPaginatedBlogPage;
-      }
+      filter: (page) => !SITEMAP_EXCLUDED.some((pattern) => pattern.test(toPath(page))),
+      serialize: (item) => {
+        const lastmod = postLastModified.get(toPath(item.url));
+        return lastmod ? { ...item, lastmod } : item;
+      },
     }),
 
     mdx(),

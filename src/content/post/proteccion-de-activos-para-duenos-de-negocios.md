@@ -4,6 +4,7 @@ excerpt: >-
   La estructura de la empresa, los seguros, los bienes exentos y los fideicomisos bloquean distintos reclamos. Vea cómo combinarlos antes de que aparezca un acreedor.
 category: Trusts & Estates
 lang: es
+translationGroup: asset-protection-for-business-owners
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

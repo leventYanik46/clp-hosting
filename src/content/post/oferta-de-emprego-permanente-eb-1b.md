@@ -4,6 +4,7 @@ excerpt: >-
   A oferta de emprego derruba mais casos de EB-1B do que o histórico de pesquisa. Quais cargos se qualificam como permanentes, quais não, e como redigir a carta de oferta.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1b-permanent-job-offer
 service: eb-1b-green-card
 tags:
   - Immigration

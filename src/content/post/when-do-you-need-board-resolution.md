@@ -4,6 +4,7 @@ excerpt: >-
   A board resolution records a decision the directors or managers must approve, such as borrowing, issuing equity, or a sale. Here is when one is required.
 category: Corporate & Business Law
 lang: en
+translationGroup: when-do-you-need-board-resolution
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   An L-1B petition needs proof of the corporate link, the year abroad, and the employee's specialized knowledge. This checklist shows what to gather and why.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1b-petition-documents-checklist
 service: l-1b-visa
 tags:
   - Immigration

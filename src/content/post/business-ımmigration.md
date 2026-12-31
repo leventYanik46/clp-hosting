@@ -31,8 +31,6 @@ seo:
   canonicalOverride: https://capitollawpartners.com/business-immigration
   title: "Business Immigration | Capitol Law Partners Blog"
 ---
-# Business Immigration 
-
 ### Employment-Based Immigration: What You Need to Know About the Employment-Based Immigration Process in the United States 
 
 For those seeking to immigrate to the US through employment or investment, “employment-based immigration” is a complex process that requires effective and professional guidance. At Capitol Law Partners, developing the right immigration strategy for entrepreneurs, employers, and investors is our area of expertise. In this guide, we have compiled information about the types of employment-based immigration, application processes, and important considerations. 
@@ -47,7 +45,7 @@ Employment-based immigration refers to individuals who immigrate to the United S
 
 \-E-2 Visa: For investors from countries that have signed agreements with the United States 
 
-\-EB-5 Visa: Opportunity to obtain a green card by investing at least $800,000 
+\-EB-5 Visa: Opportunity to obtain a green card by investing at least [$937,500 in a targeted employment area or $1,250,000 elsewhere](https://www.federalregister.gov/d/2026-26241) 
 
 \-H-1B Visa: Temporary work visa for qualified workers 
 

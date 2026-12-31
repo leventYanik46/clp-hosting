@@ -4,6 +4,7 @@ excerpt: >-
   Mediation helps the parties reach their own deal; arbitration hands the decision to a private judge with little room to appeal. Here is how to choose.
 category: Corporate & Business Law
 lang: en
+translationGroup: mediation-vs-arbitration-business-disputes
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

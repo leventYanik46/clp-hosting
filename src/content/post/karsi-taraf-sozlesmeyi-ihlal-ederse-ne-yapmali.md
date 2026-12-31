@@ -4,6 +4,7 @@ excerpt: >-
   İhlalden sonraki ilk hafta, koruyacağınız pozisyonu belirler. Giderme maddesini okumak, usulüne uygun bildirim, delillerin korunması ve doğru çözüm yolunun seçimi.
 category: Corporate & Business Law
 lang: tr
+translationGroup: other-party-breached-contract-next-steps
 service: contract-review-and-executive-counsel
 tags:
   - Business law

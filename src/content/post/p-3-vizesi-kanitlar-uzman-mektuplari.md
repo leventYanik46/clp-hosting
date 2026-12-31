@@ -4,6 +4,7 @@ excerpt: >-
   P-3 dilekçesi, sanat formuna ilişkin uzman beyanları ve yayımlanmış materyallerle ayakta durur. Her delilin ne söylemesi gerektiğini ve hangi eksiklerin RFE'ye yol açtığını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-3-visa-evidence-expert-letters
 service: p-3-visa
 tags:
   - Immigration

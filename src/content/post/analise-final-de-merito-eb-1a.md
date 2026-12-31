@@ -4,6 +4,7 @@ excerpt: >-
   Atender a três critérios é o primeiro passo. O segundo pergunta se o conjunto das provas demonstra reconhecimento contínuo. Como o USCIS aplica a análise final de mérito de Kazarian.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1a-final-merits-determination
 service: eb-1a-green-card
 tags:
   - Immigration

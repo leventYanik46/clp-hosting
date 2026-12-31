@@ -4,6 +4,7 @@ excerpt: >-
   Out of status and unlawful presence are different problems with different penalties. Learn when each starts, the three- and ten-year bars, and the exceptions.
 category: Immigration Law
 lang: en
+translationGroup: unlawful-presence-vs-out-of-status
 service: citizenship-status-and-travel
 tags:
   - Immigration

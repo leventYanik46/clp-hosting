@@ -4,6 +4,7 @@ excerpt: >-
   Her O-1 dilekçesi bir meslektaş grubu, sendika veya uzmandan alınan görüşe ihtiyaç duyar. Mektupta neler yer almalı, kim imzalayabilir ve böyle bir grup yoksa ne yapılmalı?
 category: Business Immigration Law
 lang: tr
+translationGroup: o-1-advisory-opinion-who-provides-it
 service: o-1a-visa
 tags:
   - Immigration

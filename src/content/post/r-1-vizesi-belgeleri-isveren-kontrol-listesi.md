@@ -4,6 +4,7 @@ excerpt: >-
   R-1 RFE'lerinin çoğu işveren tarafındaki eksiklerden kaynaklanır: vergi muafiyeti yazısı, işveren beyanı ve ücret kanıtı. Tam belge listesini madde madde açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: r-1-visa-documents-employer-checklist
 service: r-1-visa
 tags:
   - Immigration

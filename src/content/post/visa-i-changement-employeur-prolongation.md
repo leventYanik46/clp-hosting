@@ -4,6 +4,7 @@ excerpt: >-
   Un visa I est lié au média nommé lors de l'entretien. Un nouvel employeur suppose un nouveau visa, et un I-94 daté suppose une prolongation par I-539. Comment fonctionne chaque cas.
 category: Business Immigration Law
 lang: fr
+translationGroup: i-visa-change-employer-or-extension
 service: i-visa
 tags:
   - Immigration

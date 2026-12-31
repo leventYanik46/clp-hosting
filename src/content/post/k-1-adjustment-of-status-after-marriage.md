@@ -4,6 +4,7 @@ excerpt: >-
   A K-1 visa ends at the wedding; the green card comes from Form I-485. Here is the K-1 adjustment package, work and travel while pending, and the K-1-only rules.
 category: Immigration Law
 lang: en
+translationGroup: k-1-adjustment-of-status-after-marriage
 service: k-1-fiance-visa
 tags:
   - Immigration

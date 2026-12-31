@@ -4,6 +4,7 @@ excerpt: >-
   La Ley de Protección del Estatus del Menor puede mantener a un hijo como menor de 21 en el papel después de cumplirlos. La fórmula varía según la categoría y hay un plazo de un año.
 category: Immigration Law
 lang: es
+translationGroup: cspa-age-out-calculation-explained
 service: child-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Oui. L'EB-1C n'exige pas de statut L-1A préalable. Les gestionnaires à l'étranger, en H-1B ou en E-2 peuvent y prétendre si la société et leur parcours répondent aux règles.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1c-without-l-1a-visa
 service: eb-1c-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Une curatelle donne à une personne, par décision de justice, le pouvoir de gérer les finances d'un autre adulte. Ce qu'elle couvre, ce qui la distingue de la tutelle et qui en a besoin.
 category: Trusts & Estates
 lang: fr
+translationGroup: what-is-conservatorship-when-needed
 service: conservatorship
 tags:
   - Estate Planning

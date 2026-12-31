@@ -4,6 +4,7 @@ excerpt: >-
   A curatela dá a uma pessoa autoridade judicial sobre as finanças de outro adulto. O que ela abrange, como se diferencia da tutela e quem precisa dela.
 category: Trusts & Estates
 lang: pt
+translationGroup: what-is-conservatorship-when-needed
 service: conservatorship
 tags:
   - Estate Planning

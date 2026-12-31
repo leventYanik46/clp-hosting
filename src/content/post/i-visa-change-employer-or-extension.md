@@ -4,6 +4,7 @@ excerpt: >-
   An I visa is tied to the outlet named at the interview. A new employer means a new visa, and a dated I-94 means an I-539 extension. Here is how each works.
 category: Business Immigration Law
 lang: en
+translationGroup: i-visa-change-employer-or-extension
 service: i-visa
 tags:
   - Immigration

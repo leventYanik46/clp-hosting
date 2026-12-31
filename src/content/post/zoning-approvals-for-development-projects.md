@@ -4,6 +4,7 @@ excerpt: >-
   Before permits, financing, or construction, a project needs the right to exist under local zoning. Here are the approval paths and what each one requires.
 category: Real Estate
 lang: en
+translationGroup: zoning-approvals-for-development-projects
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

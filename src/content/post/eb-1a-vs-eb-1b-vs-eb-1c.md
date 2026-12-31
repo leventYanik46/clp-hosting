@@ -4,6 +4,7 @@ excerpt: >-
   All three skip the labor certification, but they differ on who files, what is tested and how portable the case is. A side-by-side guide to choosing.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1a-vs-eb-1b-vs-eb-1c
 service: eb-1-green-card
 tags:
   - Immigration

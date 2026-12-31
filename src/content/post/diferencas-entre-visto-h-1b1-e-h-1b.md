@@ -4,6 +4,7 @@ excerpt: >-
   O H-1B1 dispensa a loteria, mas abre mão da dupla intenção, da validade de três anos e do trabalho do cônjuge H-4. Veja a comparação para nacionais do Chile e de Cingapura.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-1b1-vs-h-1b-differences
 service: h-1b1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A admissão K-1 dura 90 dias e não pode ser prorrogada. Veja o que um casamento atrasado, um noivado desfeito ou a permanência além do prazo significam para o status e o green card.
 category: Immigration Law
 lang: pt
+translationGroup: k-1-visa-90-day-marriage-deadline
 service: k-1-fiance-visa
 tags:
   - Immigration

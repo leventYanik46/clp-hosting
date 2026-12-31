@@ -4,6 +4,7 @@ excerpt: >-
   A visitor who wants to study must change to F-1 before classes begin. Here are the I-20, SEVIS and I-539 steps, the no-study rule and when to apply abroad.
 category: Immigration Law
 lang: en
+translationGroup: b2-to-f1-change-of-status
 service: change-and-extension-of-status
 tags:
   - Immigration

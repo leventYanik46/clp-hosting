@@ -1,11 +1,12 @@
 ---
-title: "Como um engenheiro estrangeiro pode obter licenca nos EUA"
+title: "Como um engenheiro estrangeiro pode obter licença nos EUA"
 excerpt: >-
   Engenheiros formados fora dos Estados Unidos normalmente precisam passar por
-  avaliacao de credenciais, exames, experiencia profissional e requisitos
-  estaduais antes de obter licenca. Este guia resume as principais etapas.
-category: Imigracao e licenciamento profissional
+  avaliação de credenciais, exames, experiência profissional e requisitos
+  estaduais antes de obter licença. Este guia resume as principais etapas.
+category: Imigração e licenciamento profissional
 lang: pt
+translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: business-employment-immigration-solutions
 image: /images/engineering.jpg
 imageWidth: 7804
@@ -15,41 +16,39 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/pt/como-um-engenheiro-estrangeiro-pode-obter-licenca-nos-eua
   description: >-
-    Guia para engenheiros estrangeiros que buscam licenca profissional nos
-    Estados Unidos, com equivalencia, exames e estrategia migratoria.
-  title: "Licenca para engenheiros estrangeiros nos EUA"
+    Guia para engenheiros estrangeiros que buscam licença profissional nos
+    Estados Unidos, com equivalência, exames e estratégia migratória.
+  title: "Licença para engenheiros estrangeiros nos EUA"
 seo:
   description: >-
-    Guia para engenheiros estrangeiros que buscam licenca profissional nos
-    Estados Unidos, com equivalencia, exames e estrategia migratoria.
+    Guia para engenheiros estrangeiros que buscam licença profissional nos
+    Estados Unidos, com equivalência, exames e estratégia migratória.
   canonicalOverride: >-
     https://capitollawpartners.com/pt/como-um-engenheiro-estrangeiro-pode-obter-licenca-nos-eua
-  title: "Como obter licenca de engenharia nos Estados Unidos"
+  title: "Como obter licença de engenharia nos Estados Unidos"
 ---
-# Como um engenheiro estrangeiro pode obter licenca nos EUA
-
-A engenharia e uma profissao regulada nos Estados Unidos. Para muitos profissionais formados no exterior, obter a licenca profissional e essencial para ampliar oportunidades e atuar com maior autonomia.
+A engenharia é uma profissão regulada nos Estados Unidos. Para muitos profissionais formados no exterior, obter a licença profissional é essencial para ampliar oportunidades e atuar com maior autonomia.
 
 ## Etapas gerais
 
-1. avaliacao de credenciais;
+1. avaliação de credenciais;
 2. exame **FE**;
-3. experiencia profissional exigida;
+3. experiência profissional exigida;
 4. exame **PE**;
 5. pedido e registro estadual.
 
-## Avaliacao de credenciais
+## Avaliação de credenciais
 
-O diploma estrangeiro normalmente precisa ser revisado por entidades como **NCEES**, **ECE** ou **WES** para verificar equivalencia com um curso reconhecido nos EUA.
+O diploma estrangeiro normalmente precisa ser revisado por entidades como **NCEES**, **ECE** ou **WES** para verificar equivalência com um curso reconhecido nos EUA.
 
-## Exames e experiencia
+## Exames e experiência
 
-O **FE** costuma ser o primeiro passo formal. Depois, muitos estados exigem experiencia supervisionada antes do **PE Exam**.
+O **FE** costuma ser o primeiro passo formal. Depois, muitos estados exigem experiência supervisionada antes do **PE Exam**.
 
-## Imigracao e licenciamento
+## Imigração e licenciamento
 
-O planejamento da licenca deve caminhar junto com o status imigratorio correto, como **H-1B**, **TN** ou algumas vias de residencia permanente, dependendo do perfil.
+O planejamento da licença deve caminhar junto com o status imigratório correto, como **H-1B**, **TN** ou algumas vias de residência permanente, dependendo do perfil.
 
-Na **Capitol Law Partners** ajudamos profissionais estrangeiros a alinhar o processo de licenciamento com a estrategia migratoria.
+Na **Capitol Law Partners** ajudamos profissionais estrangeiros a alinhar o processo de licenciamento com a estratégia migratória.
 
 *Precisa de ajuda com este tema? Veja nossa página de [Soluções de Imigração Empresarial e de Trabalho](/pt/practice-area/key-services/business-employment-immigration-solutions) ou [agende uma consulta](/pt/schedule).*

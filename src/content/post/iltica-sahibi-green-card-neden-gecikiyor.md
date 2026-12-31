@@ -4,6 +4,7 @@ excerpt: >-
   İltica sahibi I-485 gecikmeleri çoğunlukla güvenlik taramalarından, iltica dosyası incelemesinden veya eksik bir I-693'ten kaynaklanır. İşaretleri okuma, sorgu ve dava zamanlaması.
 category: Immigration Law
 lang: tr
+translationGroup: why-asylee-green-card-taking-so-long
 service: green-card-through-asylum
 tags:
   - Immigration

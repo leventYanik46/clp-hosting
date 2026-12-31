@@ -4,6 +4,7 @@ excerpt: >-
   Tras la aprobación de la petición por USCIS, un familiar en el extranjero obtiene la green card mediante el procesamiento consular: la etapa del NVC, el DS-260, el I-864 y la entrevista.
 category: Immigration Law
 lang: es
+translationGroup: consular-processing-immigrant-visa-steps
 service: family-reunification
 tags:
   - Immigration

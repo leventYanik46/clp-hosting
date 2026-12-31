@@ -4,6 +4,7 @@ excerpt: >-
   Yıllık istisna kapsamındaki bağışlar, doğrudan okul ve sağlık ödemeleri ve ömür boyu muafiyetten düşülen büyük bağışlar terekeyi küçültür. Her birinin işleyişi ve gözden kaçan nokta.
 category: Trusts & Estates
 lang: tr
+translationGroup: lifetime-gifting-reduce-taxable-estate
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

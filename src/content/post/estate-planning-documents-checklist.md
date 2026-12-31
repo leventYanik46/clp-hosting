@@ -4,6 +4,7 @@ excerpt: >-
   A complete estate plan is more than a will. Here is the checklist of documents most adults need, what each one does, and the gaps that cause trouble later.
 category: Trusts & Estates
 lang: en
+translationGroup: estate-planning-documents-checklist
 service: estate-planning
 tags:
   - Estate Planning

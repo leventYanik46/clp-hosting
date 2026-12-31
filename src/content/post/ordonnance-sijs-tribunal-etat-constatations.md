@@ -4,6 +4,7 @@ excerpt: >-
   L'USCIS vérifie que l'ordonnance du tribunal pour mineurs contient trois constatations et les faits qui les fondent. Ce qu'elle doit dire et quels tribunaux peuvent la rendre.
 category: Immigration Law
 lang: fr
+translationGroup: sijs-state-court-order-findings
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Post-completion OPT gives F-1 graduates up to 12 months of work authorization, but the filing window, start date, and 90-day unemployment limit all bite.
 category: Immigration Law
 lang: en
+translationGroup: f-1-opt-rules-and-timing
 service: f-1-visa
 tags:
   - Immigration

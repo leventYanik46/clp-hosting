@@ -4,6 +4,7 @@ excerpt: >-
   L'OPT post-diplôme offre aux diplômés F-1 jusqu'à 12 mois d'autorisation de travail, mais la fenêtre de dépôt, la date de début et la limite de 90 jours sans emploi sont strictes.
 category: Immigration Law
 lang: fr
+translationGroup: f-1-opt-rules-and-timing
 service: f-1-visa
 tags:
   - Immigration

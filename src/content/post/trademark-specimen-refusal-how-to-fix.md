@@ -4,6 +4,7 @@ excerpt: >-
   A trademark specimen refusal means the USPTO does not see your mark in real use. The common causes, what an acceptable specimen looks like, and how to fix it.
 category: Intellectual Property
 lang: en
+translationGroup: trademark-specimen-refusal-how-to-fix
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

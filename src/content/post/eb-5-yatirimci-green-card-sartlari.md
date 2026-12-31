@@ -4,6 +4,7 @@ excerpt: >-
   EB-5, belirli bir sermaye yatırımı, ABD'li çalışanlar için on tam zamanlı iş ve yasal bir kaynağa kadar izlenebilen fonlar ister. Her unsuru tek tek açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-5-green-card-requirements
 service: eb-5-green-card
 tags:
   - Immigration

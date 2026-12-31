@@ -4,6 +4,7 @@ excerpt: >-
   Kira sözleşmesinin türünü bilmeden temel kira size pek bir şey söylemez. Triple net, brüt ve değiştirilmiş brüt kiranın vergileri, sigortayı ve bakımı nasıl paylaştırdığını açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: triple-net-vs-gross-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   Bir yatırım turu veya satış kapanmadan önce karşı tarafın avukatı hak zincirinizi, tescillerinizi, lisanslarınızı ve açık kaynak kullanımınızı inceler. İşte sırasıyla liste.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-due-diligence-checklist-startups
 service: ip-law
 tags:
   - Intellectual Property

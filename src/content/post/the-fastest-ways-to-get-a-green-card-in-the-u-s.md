@@ -15,6 +15,7 @@ image: /images/green-card-capitol-law-partners.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-09-19T17:30:00.000Z
+translationGroup: the-fastest-ways-to-get-a-green-card-in-the-u-s
 metadata:
   canonical: >-
     https://capitollawpartners.com/the-fastest-ways-to-get-a-green-card-in-the-u-s

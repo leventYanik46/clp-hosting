@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des RFE sur les R-1 tiennent à des lacunes côté employeur : lettre d'exonération fiscale, attestation et preuve de rémunération. Voici la liste des documents, pièce par pièce.
 category: Business Immigration Law
 lang: fr
+translationGroup: r-1-visa-documents-employer-checklist
 service: r-1-visa
 tags:
   - Immigration

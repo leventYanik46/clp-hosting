@@ -4,6 +4,7 @@ excerpt: >-
   Si usted inmigró en una categoría de preferencia o de empleo, su cónyuge y sus hijos solteros menores de 21 años pueden reunirse con usted después sin una nueva petición. Las reglas.
 category: Immigration Law
 lang: es
+translationGroup: following-to-join-spouse-children
 service: family-reunification
 tags:
   - Immigration

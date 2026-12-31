@@ -4,6 +4,7 @@ excerpt: >-
   Un poder notarial duradero cubre el dinero y los bienes, y una directiva médica cubre las decisiones de salud. Vea qué hace cada uno y qué pasa si le faltan.
 category: Trusts & Estates
 lang: es
+translationGroup: power-of-attorney-vs-health-care-directive
 service: estate-planning
 tags:
   - Estate Planning

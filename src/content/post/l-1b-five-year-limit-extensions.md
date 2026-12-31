@@ -4,6 +4,7 @@ excerpt: >-
   L-1B status lasts five years at most, counting H-1B time. Here is how initial approvals, extensions, recapture and the one-year-abroad rule fit together.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1b-five-year-limit-extensions
 service: l-1b-visa
 tags:
   - Immigration

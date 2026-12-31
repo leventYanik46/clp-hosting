@@ -4,6 +4,7 @@ excerpt: >-
   Ekibiniz her ay aynı sözleşmeyi müzakere ediyorsa, standart pozisyonlar, alternatifler ve onay kuralları içeren bir sözleşme playbook'u haftaları günlere indirir.
 category: Corporate & Business Law
 lang: tr
+translationGroup: contract-playbook-for-recurring-deals
 service: contract-review-and-executive-counsel
 tags:
   - Business law

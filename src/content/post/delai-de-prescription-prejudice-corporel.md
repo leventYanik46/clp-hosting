@@ -4,6 +4,7 @@ excerpt: >-
   La Virginie accorde deux ans, DC et New York trois, mais les actions contre une administration ou un hôpital suivent des délais plus courts. Vérifiez le vôtre avant de négocier.
 category: Personal Injury Law
 lang: fr
+translationGroup: injury-claim-deadlines-dc-virginia-new-york
 service: personal-injury-law
 tags:
   - Personal Injury

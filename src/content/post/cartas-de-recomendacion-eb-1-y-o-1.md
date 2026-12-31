@@ -4,6 +4,7 @@ excerpt: >-
   Las cartas no reemplazan la evidencia, pero las débiles hunden casos sólidos. Quién debe escribirlas, qué deben incluir y cómo lee USCIS las cartas de apoyo.
 category: Business Immigration Law
 lang: es
+translationGroup: recommendation-letters-extraordinary-ability
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

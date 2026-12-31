@@ -4,6 +4,7 @@ excerpt: >-
   Both let you file without an employer, but they test different things. Here is how the EB-1A and EB-2 NIW differ on standard, evidence and wait.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1a-vs-eb-2-niw-comparison
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

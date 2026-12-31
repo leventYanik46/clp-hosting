@@ -4,6 +4,7 @@ excerpt: >-
   A green card holder stuck abroad over a year needs a new way home. Here is how the SB-1 returning resident visa works, what it takes, and the alternatives.
 category: Immigration Law
 lang: en
+translationGroup: sb-1-returning-resident-visa
 service: travel-and-reentry-permits
 tags:
   - Immigration

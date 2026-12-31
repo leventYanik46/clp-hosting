@@ -4,6 +4,7 @@ excerpt: >-
   Un juriste interne vous offre une présence quotidienne ; un conseil juridique externe vous donne accès à des spécialistes sans salaire à temps plein. Voici comment choisir.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: outside-general-counsel-vs-in-house
 service: general-counsel-services
 tags:
   - Business law

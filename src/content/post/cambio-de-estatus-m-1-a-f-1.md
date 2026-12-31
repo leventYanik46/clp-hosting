@@ -4,6 +4,7 @@ excerpt: >-
   Los estudiantes M-1 no pueden cambiar a F-1 dentro de Estados Unidos, ni a un estatus H si la capacitación vocacional es lo que los califica. Estas son las vías que quedan.
 category: Immigration Law
 lang: es
+translationGroup: change-m-1-to-f-1-status
 service: m-1-visa
 tags:
   - Immigration

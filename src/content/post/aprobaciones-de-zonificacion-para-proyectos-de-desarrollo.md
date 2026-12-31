@@ -4,6 +4,7 @@ excerpt: >-
   Antes de los permisos, el financiamiento o la construcción, un proyecto necesita el derecho a existir según la zonificación local. Estas son las vías de aprobación y lo que exige cada una.
 category: Real Estate
 lang: es
+translationGroup: zoning-approvals-for-development-projects
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

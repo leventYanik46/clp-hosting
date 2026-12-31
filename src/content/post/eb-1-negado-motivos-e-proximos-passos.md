@@ -4,6 +4,7 @@ excerpt: >-
   Uma negativa não é o fim de um caso de EB-1. Os motivos que o USCIS mais apresenta e como escolher entre uma moção, um recurso ao AAO e uma nova petição mais forte.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1-denial-reasons-next-steps
 service: eb-1-green-card
 tags:
   - Immigration

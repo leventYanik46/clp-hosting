@@ -4,6 +4,7 @@ excerpt: >-
   Hayır. LLC kurmak, DBA kaydı yaptırmak veya alan adı almak bir ismi yalnızca dar bir amaç için ayırır. Marka hakkı eyaletten değil, kullanımdan ve USPTO başvurusundan doğar.
 category: Intellectual Property
 lang: tr
+translationGroup: business-name-vs-trademark-protection
 service: trademark-law
 tags:
   - Intellectual Property

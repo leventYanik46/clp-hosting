@@ -6,6 +6,7 @@ excerpt: >-
   correct company structure are crucial for a smooth process.
 category: Corporate & Business Law
 lang: en
+translationGroup: documents-required-to-set-up-a-company-in-america
 service: business-corporate-law
 image: /images/capitol-law-partners.jpg
 imageWidth: 6000
@@ -59,15 +60,15 @@ Although the process of forming a company in the United States is accessible, in
 
 Capitol Law Partners provides professional legal advice to foreign entrepreneurs seeking to establish companies in the United States, assisting with company structure, legal compliance, and planning aligned with immigration goals.
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📧[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
-[](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+
 
 ![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
 

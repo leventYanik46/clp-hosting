@@ -4,6 +4,7 @@ excerpt: >-
   Une erreur de diagnostic n'est une faute médicale que si un praticien prudent aurait trouvé la bonne réponse plus tôt et si le retard a réellement changé l'issue.
 category: Personal Injury Law
 lang: fr
+translationGroup: misdiagnosis-delayed-diagnosis-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

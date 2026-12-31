@@ -4,6 +4,7 @@ excerpt: >-
   A escolha entre compra de ativos e compra de ações define quem herda os passivos, como a operação é tributada e quais contratos sobrevivem ao fechamento.
 category: Corporate & Business Law
 lang: pt
+translationGroup: asset-purchase-vs-stock-purchase
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   USPTO veri tabanındaki geçersiz (dead) bir marka, kaydın artık aktif olmadığını gösterir; sahibinin ismi kullanmayı bıraktığını değil. Benimsemeden önce neleri kontrol etmelisiniz?
 category: Intellectual Property
 lang: tr
+translationGroup: can-you-use-a-dead-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Yes, but the H-1B1 requires intent to depart, so the green card has to be sequenced around renewals and travel. Here are the routes and the timing that works.
 category: Business Immigration Law
 lang: en
+translationGroup: h-1b1-to-green-card-path
 service: h-1b1-visa
 tags:
   - Immigration

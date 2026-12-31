@@ -4,6 +4,7 @@ excerpt: >-
   Göçmenlik mahkemesinde VAWA kapsamında sınır dışı etmenin iptali, hakimin karar verdiği bir savunmadır ve üç yıllık bulunma süresini Mahkemeye Çıkma Bildirimi durdurmaz.
 category: Immigration Law
 lang: tr
+translationGroup: vawa-cancellation-of-removal-explained
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

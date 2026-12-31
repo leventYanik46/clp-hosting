@@ -4,6 +4,7 @@ excerpt: >-
   USCIS dilekçeyi onayladıktan sonra yurt dışındaki akraba green card'ı konsolosluk işlemleriyle alır: NVC aşaması, DS-260, I-864 ve mülakat.
 category: Immigration Law
 lang: tr
+translationGroup: consular-processing-immigrant-visa-steps
 service: family-reunification
 tags:
   - Immigration

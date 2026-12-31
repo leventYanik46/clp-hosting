@@ -4,6 +4,7 @@ excerpt: >-
   Après un rejet par le BIA, la requête en révision devant la cour d'appel est la dernière étape, et elle n'arrête pas à elle seule l'expulsion. Voici comment elle fonctionne.
 category: Immigration Law
 lang: fr
+translationGroup: petition-for-review-after-bia-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

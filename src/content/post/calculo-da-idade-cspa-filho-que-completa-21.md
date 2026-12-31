@@ -4,6 +4,7 @@ excerpt: >-
   A Lei de Proteção ao Status da Criança pode manter o filho com menos de 21 anos no papel depois do aniversário real. A fórmula muda conforme a categoria, e há um prazo de um ano.
 category: Immigration Law
 lang: pt
+translationGroup: cspa-age-out-calculation-explained
 service: child-green-card
 tags:
   - Immigration

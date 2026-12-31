@@ -4,6 +4,7 @@ excerpt: >-
   The formation mistakes that cost the most show up years later, in a financing, a lawsuit, or an audit. Here are the ones we see and how to fix them.
 category: Corporate & Business Law
 lang: en
+translationGroup: business-formation-mistakes-to-avoid
 service: business-formation-structuring
 tags:
   - Business law

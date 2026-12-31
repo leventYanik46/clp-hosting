@@ -4,6 +4,7 @@ excerpt: >-
   The documents that satisfy each O-1B criterion for musicians and actors, from playbills and chart data to union letters, and how to prove a venue's reputation.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1b-evidence-checklist-musicians-actors
 service: o-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   The medical malpractice statute of limitations is two years in Virginia, three in DC, and two and a half in New York, with exceptions that change everything.
 category: Personal Injury Law
 lang: en
+translationGroup: medical-malpractice-deadlines-dc-va-ny
 service: medical-negligence
 tags:
   - Personal Injury

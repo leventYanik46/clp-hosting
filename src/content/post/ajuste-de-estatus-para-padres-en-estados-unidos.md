@@ -4,6 +4,7 @@ excerpt: >-
   Un padre o una madre que entró legalmente puede obtener la green card sin salir del país. Quién califica, la intención al entrar, el paquete de presentación y lo que sigue.
 category: Immigration Law
 lang: es
+translationGroup: adjustment-of-status-for-parents
 service: green-card-for-parents
 tags:
   - Immigration

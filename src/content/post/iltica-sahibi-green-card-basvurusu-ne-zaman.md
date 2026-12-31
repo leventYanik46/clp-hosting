@@ -4,6 +4,7 @@ excerpt: >-
   İltica sahibi, karardan sonra bir yıl fiziksel olarak bulunduktan sonra Form I-485 dosyalayabilir. Süreyi hangi tarih başlatır, seyahat nasıl sayılır, aile ne zaman başvurur.
 category: Immigration Law
 lang: tr
+translationGroup: when-can-asylee-apply-for-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

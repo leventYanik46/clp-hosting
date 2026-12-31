@@ -4,6 +4,7 @@ excerpt: >-
   El comercio E-1 no tiene un mínimo en dólares. Los funcionarios sopesan el volumen, la frecuencia y si la mayor parte de su comercio internacional va a un solo país del tratado.
 category: Business Immigration Law
 lang: es
+translationGroup: substantial-trade-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

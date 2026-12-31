@@ -104,7 +104,7 @@ seo:
       - /pt/estrategia-de-registro-de-marcas-com-orcamento-limitado
       - /pt/licenca-de-marca-controle-de-qualidade
       - /pt/como-fazer-auditoria-de-propriedade-intelectual
-  title: "Gestão de Portfólio de PI | Servicos Juridicos da Capitol Law Partners"
+  title: "Gestão de Portfólio de PI | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Gestão estratégica e econômica de portfólio para alinhar ativos de PI aos
     objetivos do negócio.

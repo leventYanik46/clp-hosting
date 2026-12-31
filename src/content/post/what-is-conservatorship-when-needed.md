@@ -4,6 +4,7 @@ excerpt: >-
   A conservatorship gives one person court-ordered authority over another adult's finances. What it covers, how it differs from guardianship and who needs one.
 category: Trusts & Estates
 lang: en
+translationGroup: what-is-conservatorship-when-needed
 service: conservatorship
 tags:
   - Estate Planning

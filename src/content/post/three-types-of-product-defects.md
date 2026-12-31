@@ -4,6 +4,7 @@ excerpt: >-
   Every product liability claim rests on one of three types of product defects: design, manufacturing, or warning. Which one you plead changes the proof you need.
 category: Personal Injury Law
 lang: en
+translationGroup: three-types-of-product-defects
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

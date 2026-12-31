@@ -4,6 +4,7 @@ excerpt: >-
   Una resolución de la junta directiva documenta una decisión que deben aprobar los directores o gerentes, como un préstamo, una emisión de capital o una venta. Cuándo se exige.
 category: Corporate & Business Law
 lang: es
+translationGroup: when-do-you-need-board-resolution
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

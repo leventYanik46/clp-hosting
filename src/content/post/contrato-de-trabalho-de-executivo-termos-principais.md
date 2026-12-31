@@ -4,6 +4,7 @@ excerpt: >-
   Para o executivo, o contrato importa mais na saída. As definições de justa causa e good reason, a indenização, a participação e as cláusulas restritivas a acertar desde o início.
 category: Corporate & Business Law
 lang: pt
+translationGroup: executive-employment-agreement-key-terms
 service: contract-review-and-executive-counsel
 tags:
   - Business law

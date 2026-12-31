@@ -4,6 +4,7 @@ excerpt: >-
   Geciken tedavi, kayıtlı beyanlar, sosyal medya, erken ibranameler ve kaçırılan süreler, kötü olgulardan daha çok yaralanma talebini batırır. Her birinden nasıl kaçınılır?
 category: Personal Injury Law
 lang: tr
+translationGroup: mistakes-that-weaken-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

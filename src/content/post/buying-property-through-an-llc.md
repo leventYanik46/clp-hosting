@@ -4,6 +4,7 @@ excerpt: >-
   An LLC can shield your other assets from a claim tied to a rental property, but it complicates the mortgage and the tax picture. Here is how to decide.
 category: Real Estate
 lang: en
+translationGroup: buying-property-through-an-llc
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

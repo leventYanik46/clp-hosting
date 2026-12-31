@@ -4,6 +4,7 @@ excerpt: >-
   J-1 iki yıllık ülkeye dönüş kuralının uygulanıp uygulanmadığını finansman, Beceri Listesi ve tıp eğitimi belirler. Nasıl kontrol edeceğinizi ve muafiyet için nelerin gerektiğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: j-1-two-year-home-residency-requirement
 service: j-1-visa
 tags:
   - Immigration

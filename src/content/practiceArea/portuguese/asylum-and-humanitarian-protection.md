@@ -1,9 +1,9 @@
 ---
 metadata:
-  title: "Advogado de Asilo e Proteção Humanitária nos EUA | Visão Geral"
+  title: "Advogado de Asilo e Proteção Humanitária nos EUA"
   description: >-
     Advogados de asilo, visto U, visto T, VAWA, SIJS, detenção, fiança e defesa
-    contra deportação em uma só equipe. Escritórios em Washington DC, Virgínia e Nova York.
+    contra deportação. Escritórios em Washington DC, Virgínia e Nova York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -148,10 +148,10 @@ faq:
       fornecidas pelo agressor ou traficante. Tudo o que você nos conta também
       está protegido pelo sigilo entre advogado e cliente.
 seo:
-  title: "Advogado de Asilo e Proteção Humanitária nos EUA | Visão Geral"
+  title: "Advogado de Asilo e Proteção Humanitária nos EUA"
   description: >-
     Advogados de asilo, visto U, visto T, VAWA, SIJS, detenção, fiança e defesa
-    contra deportação em uma só equipe. Escritórios em Washington DC, Virgínia e Nova York.
+    contra deportação. Escritórios em Washington DC, Virgínia e Nova York.
   schema:
     mode: merge
     includeBreadcrumbs: true

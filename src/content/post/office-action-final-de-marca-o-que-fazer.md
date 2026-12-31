@@ -4,6 +4,7 @@ excerpt: >-
   Uma office action final deixa três caminhos: um pedido de reconsideração, um recurso ao Tribunal de Julgamento e Recursos de Marcas ou o abandono. Como cada um funciona.
 category: Intellectual Property
 lang: pt
+translationGroup: final-office-action-trademark-next-steps
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

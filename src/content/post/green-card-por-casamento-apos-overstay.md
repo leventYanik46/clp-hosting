@@ -4,6 +4,7 @@ excerpt: >-
   O cônjuge de cidadão americano que ficou além do prazo do visto normalmente pode fazer o ajuste de status sem perdão. Veja por quê e os casos em que a resposta muda.
 category: Immigration Law
 lang: pt
+translationGroup: marriage-green-card-after-visa-overstay
 service: marriage-based-green-card
 tags:
   - Immigration

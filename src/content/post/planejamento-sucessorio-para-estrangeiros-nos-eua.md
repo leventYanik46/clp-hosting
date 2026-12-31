@@ -4,6 +4,7 @@ excerpt: >-
   Titulares de green card e de vistos enfrentam regras próprias de imposto sobre heranças, limites para o cônjuge e questões internacionais. Veja o que muda para quem não é cidadão.
 category: Trusts & Estates
 lang: pt
+translationGroup: estate-planning-for-non-citizens
 service: estate-planning
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Sin testamento, la ley estatal elige a sus herederos, un tribunal nombra al administrador y un juez elige al tutor de sus hijos. Vea cómo funciona en la práctica.
 category: Trusts & Estates
 lang: es
+translationGroup: what-happens-without-a-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

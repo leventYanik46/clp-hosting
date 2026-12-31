@@ -4,6 +4,7 @@ excerpt: >-
   Üçü de iş gücü sertifikası gerektirmez, ancak kimin başvurduğu, neyin test edildiği ve dosyanın ne kadar taşınabilir olduğu konusunda ayrışır. Seçim için yan yana bir rehber.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1a-vs-eb-1b-vs-eb-1c
 service: eb-1-green-card
 tags:
   - Immigration

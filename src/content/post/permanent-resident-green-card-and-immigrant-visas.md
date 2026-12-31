@@ -7,6 +7,7 @@ excerpt: >-
   is critical for a successful application.
 category: Green Card
 lang: en
+translationGroup: permanent-resident-green-card-and-immigrant-visas
 service: immigration-law
 image: /images/imig.law.jpg
 imageWidth: 4152
@@ -72,13 +73,13 @@ The Green Card and immigrant visa process involves strict eligibility rules, det
 
 Law firms like Capitol Law Partners assist individuals and families throughout the immigration process, from choosing the right visa category to managing documentation and communicating with U.S. immigration authorities.
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-📞Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+📞Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-📧[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+📧[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 ![](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg)
 

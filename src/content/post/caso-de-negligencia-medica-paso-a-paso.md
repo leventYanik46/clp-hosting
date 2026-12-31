@@ -4,6 +4,7 @@ excerpt: >-
   Un caso de negligencia médica pasa por la revisión del expediente, la evaluación con expertos, el aviso previo, la demanda, el descubrimiento de pruebas, la mediación y el juicio.
 category: Personal Injury Law
 lang: es
+translationGroup: medical-malpractice-case-step-by-step
 service: medical-negligence
 tags:
   - Personal Injury

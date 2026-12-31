@@ -4,6 +4,7 @@ excerpt: >-
   Une LLC peut protéger vos autres biens contre une réclamation liée à un bien locatif, mais elle complique le prêt et la fiscalité. Voici comment trancher.
 category: Real Estate
 lang: fr
+translationGroup: buying-property-through-an-llc
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

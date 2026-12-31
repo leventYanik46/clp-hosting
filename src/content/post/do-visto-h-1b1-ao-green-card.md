@@ -4,6 +4,7 @@ excerpt: >-
   Sim, mas o H-1B1 exige intenção de sair do país, então o green card precisa ser planejado em torno das renovações e das viagens. Veja os caminhos e o cronograma que funciona.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-1b1-to-green-card-path
 service: h-1b1-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Miras planı sessizce eskir. Vasiyetnamenizin, tröstünüzün ve lehtar formlarınızın gözden geçirilmesi gerektiğini gösteren hayat olayları, varlık ve mevzuat değişiklikleri.
 category: Trusts & Estates
 lang: tr
+translationGroup: when-to-update-your-estate-plan
 service: estate-planning
 tags:
   - Estate Planning

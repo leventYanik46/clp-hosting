@@ -4,6 +4,7 @@ excerpt: >-
   A categoria P-3 abrange o ensino e o treinamento de uma forma de arte culturalmente única, e não apenas a apresentação. Veja o que um programa de ensino precisa demonstrar.
 category: Business Immigration Law
 lang: pt
+translationGroup: teach-or-coach-on-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

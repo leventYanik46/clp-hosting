@@ -4,6 +4,7 @@ excerpt: >-
   A revocable trust protects nothing from creditors because you still control it. An irrevocable trust can, at the price of control. Here is how to weigh the trade.
 category: Trusts & Estates
 lang: en
+translationGroup: revocable-vs-irrevocable-trust-asset-protection
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

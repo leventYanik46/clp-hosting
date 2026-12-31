@@ -4,6 +4,7 @@ excerpt: >-
   O calendário do H-2A é contado de trás para frente a partir da data de necessidade: oferta de emprego de 60 a 75 dias antes, pedido ao DOL 45 dias antes, depois USCIS e consulado.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2a-visa-process-timeline
 service: h-2a-visa
 tags:
   - Immigration

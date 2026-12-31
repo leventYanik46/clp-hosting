@@ -4,6 +4,7 @@ excerpt: >-
   Sem um acordo operacional de LLC, as regras supletivas do estado definem divisão de lucros, votação e saídas. Veja o que o documento deve resolver antes de uma disputa.
 category: Corporate & Business Law
 lang: pt
+translationGroup: llc-operating-agreement-what-to-include
 service: business-formation-structuring
 tags:
   - Business law

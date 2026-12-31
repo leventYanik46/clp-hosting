@@ -4,6 +4,7 @@ excerpt: >-
   Cessões de fundadores não assinadas, nomes sem busca de anterioridade, contaminação por open source e registros vencidos custam caro na pior hora. Veja como evitar cada um.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-mistakes-early-stage-companies
 service: ip-law
 tags:
   - Intellectual Property

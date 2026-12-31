@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-5 exige un investissement en capital fixé par la loi, dix emplois à temps plein pour des travailleurs américains et des fonds d'origine licite traçable. Voici chaque élément.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-5-green-card-requirements
 service: eb-5-green-card
 tags:
   - Immigration

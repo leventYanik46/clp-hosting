@@ -4,6 +4,7 @@ excerpt: >-
   Quando os pais morrem, adoecem ou são detidos, o tutor de um menor é indicado em testamento, por designação de reserva ou por petição judicial. Como funciona cada caminho.
 category: Trusts & Estates
 lang: pt
+translationGroup: guardian-of-minor-when-parents-cannot-act
 service: legal-guardianship
 tags:
   - Estate Planning

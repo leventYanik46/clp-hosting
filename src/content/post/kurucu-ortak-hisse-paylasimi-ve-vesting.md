@@ -4,6 +4,7 @@ excerpt: >-
   Eşit paylaşım ilk gün adil görünür, ikinci yılda kavgaya yol açar. Kurucu hisselerinin nasıl bölüneceği, bekleme süreli vesting ve 83(b) süresi.
 category: Corporate & Business Law
 lang: tr
+translationGroup: founder-equity-split-and-vesting
 service: business-formation-structuring
 tags:
   - Business law

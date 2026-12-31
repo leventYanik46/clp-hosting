@@ -4,6 +4,7 @@ excerpt: >-
   EB-1C I-140 dilekçesi dört tür kanıta dayanır: şirketler arası bağ, aktif iş faaliyeti, iki taraftaki yöneticilik görevleri ve ödeme gücü. Toplanması gerekenler burada.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1c-i-140-evidence-checklist
 service: eb-1c-green-card
 tags:
   - Immigration

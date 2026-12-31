@@ -4,6 +4,7 @@ excerpt: >-
   Peu d'entreprises peuvent enregistrer d'un coup chaque nom, logo et slogan. Une stratégie de dépôt de marque classe marques, classes et pays selon le chiffre d'affaires qu'ils protègent.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-filing-strategy-budget-priorities
 service: ip-portfolio-management
 tags:
   - Intellectual Property

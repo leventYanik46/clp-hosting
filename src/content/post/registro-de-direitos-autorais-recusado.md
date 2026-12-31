@@ -4,6 +4,7 @@ excerpt: >-
   Frases curtas, ideias, artigos utilitários e material gerado por IA são os motivos habituais de recusa de um registro de direitos autorais. Veja cada um e o que fazer.
 category: Intellectual Property
 lang: pt
+translationGroup: why-copyright-office-refuses-registration
 service: copyright-registration
 tags:
   - Intellectual Property

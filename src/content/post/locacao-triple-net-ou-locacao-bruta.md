@@ -4,6 +4,7 @@ excerpt: >-
   O aluguel-base diz pouco até você saber o tipo de locação. Veja como as locações triple net, bruta e bruta modificada dividem impostos, seguro e manutenção.
 category: Real Estate
 lang: pt
+translationGroup: triple-net-vs-gross-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

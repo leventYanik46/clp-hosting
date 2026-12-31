@@ -4,6 +4,7 @@ excerpt: >-
   Çocuk Statüsünü Koruma Yasası, gerçek 21. yaş gününden sonra bile çocuğu kâğıt üzerinde 21 yaşından küçük tutabilir. Formül kategoriye göre değişir ve ardından bir yıllık bir süre gelir.
 category: Immigration Law
 lang: tr
+translationGroup: cspa-age-out-calculation-explained
 service: child-green-card
 tags:
   - Immigration

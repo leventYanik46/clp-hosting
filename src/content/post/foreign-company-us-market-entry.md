@@ -4,6 +4,7 @@ excerpt: >-
   A foreign company entering the U.S. usually chooses between a branch and a subsidiary, then picks a state, sets up tax filings, and plans visas for staff.
 category: General Counsel & Advisory
 lang: en
+translationGroup: foreign-company-us-market-entry
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

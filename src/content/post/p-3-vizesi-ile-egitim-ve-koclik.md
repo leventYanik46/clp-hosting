@@ -4,6 +4,7 @@ excerpt: >-
   P-3 kategorisi, kültürel olarak benzersiz bir sanat formunu yalnızca icra etmeyi değil, öğretmeyi ve koçluğunu yapmayı da kapsar. Bir eğitim programının neyi göstermesi gerektiğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: teach-or-coach-on-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

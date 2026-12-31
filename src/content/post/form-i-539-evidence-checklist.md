@@ -4,6 +4,7 @@ excerpt: >-
   Form I-539 is the application visitors, students and dependents use to extend or change status. Here is who files it, when, and the evidence that avoids an RFE.
 category: Immigration Law
 lang: en
+translationGroup: form-i-539-evidence-checklist
 service: change-and-extension-of-status
 tags:
   - Immigration

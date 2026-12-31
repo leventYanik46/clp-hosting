@@ -4,6 +4,7 @@ excerpt: >-
   Your sibling's spouse and unmarried children under 21 ride on the same F4 petition as derivatives. The risks: a child who turns 21 or marries, or a new spouse.
 category: Immigration Law
 lang: en
+translationGroup: sibling-green-card-spouse-children-derivatives
 service: sibling-green-card
 tags:
   - Immigration

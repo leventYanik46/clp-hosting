@@ -4,6 +4,7 @@ excerpt: >-
   Uma LLC pode proteger seus outros bens de uma reclamação ligada a um imóvel alugado, mas complica a hipoteca e os impostos. Veja como decidir.
 category: Real Estate
 lang: pt
+translationGroup: buying-property-through-an-llc
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

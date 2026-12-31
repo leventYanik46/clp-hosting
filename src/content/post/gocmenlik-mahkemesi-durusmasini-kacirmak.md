@@ -4,6 +4,7 @@ excerpt: >-
   Göçmenlik mahkemesi duruşmasını kaçırmak genellikle yokluğunuzda sınır dışı etme kararı verilmesi demektir. Gıyabi kararların işleyişi ve bunları kaldırmanın iki yolu.
 category: Immigration Law
 lang: tr
+translationGroup: missed-immigration-court-hearing
 service: removal-defense
 tags:
   - Immigration
@@ -59,7 +60,7 @@ Bir duruşmanın planlanıp planlanmadığından veya kaçırılıp kaçırılma
 
 Hâkim talebi kabul ederse karar kaldırılır ve dosyanız genellikle yeni bir ön duruşmayla (master calendar hearing) yeniden takvime alınır. Ardından, uygun olduğunuz koruma başvuruları dahil, kaçırılan duruşma hiç yaşanmamış gibi devam edersiniz. Karar kaldırıldığında korumaya ilişkin on yıllık engel de ortadan kalkar.
 
-Hâkim talebi reddederse 30 gün içinde Göçmenlik İtiraz Kurulu'na (BIA) itiraz edebilirsiniz ve itirazın kendi otomatik durdurma etkisi vardır. Bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür; [yeniden açma talebi süreleri ve istisnaları](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) rehberimiz ise gıyabi karar talebinin, diğer yeniden açma taleplerine uygulanan 90 günlük kuralla nasıl bir arada işlediğini açıklar. Karardan sonra gözaltına alındıysanız, [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz aracılığıyla aynı anda kefalet talebinde de bulunulabilir.
+Hâkim talebi reddederse 30 gün içinde Göçmenlik İtiraz Kurulu'na (BIA) itiraz edebilirsiniz. Ancak bu itiraz sınır dışı edilmenizi kendiliğinden durdurmaz. Otomatik durdurma, hâkim karar verdiğinde sona erer; bu nedenle itirazla birlikte Kurul'dan takdire bağlı bir durdurma (discretionary stay) talep edin ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). Kural yalnızca 1 Nisan 1997'den önce başlayan eski sınır dışı etme (deportation) davalarında farklıdır. Bu itirazları [BIA itirazları ve talepleri](/tr/practice-area/key-services/bia-appeals-and-motions) ekibimiz yürütür; [yeniden açma talebi süreleri ve istisnaları](/tr/yeniden-acma-talebi-suresi-ve-istisnalari) rehberimiz ise gıyabi karar talebinin, diğer yeniden açma taleplerine uygulanan 90 günlük kuralla nasıl bir arada işlediğini açıklar. Karardan sonra gözaltına alındıysanız, [göçmenlik gözaltısı ve kefalet](/tr/practice-area/key-services/immigration-detention-and-bond) ekibimiz aracılığıyla aynı anda kefalet talebinde de bulunulabilir.
 
 Duruşmaların normalde nasıl ilerlediği ve ön duruşmanın amacı hakkında bilgi için [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) sayfamıza göz atabilirsiniz.
 

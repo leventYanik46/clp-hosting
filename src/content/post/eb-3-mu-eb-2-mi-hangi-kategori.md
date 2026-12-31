@@ -4,6 +4,7 @@ excerpt: >-
   EB-2 ileri düzey bir derece veya istisnai yetenek gerektirir; EB-3 daha azını ister. Hangi sıranın daha hızlı olduğunu çoğu zaman prestij değil, Vize Bülteni belirler.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-3-vs-eb-2-which-category
 service: eb-3-green-card
 tags:
   - Immigration

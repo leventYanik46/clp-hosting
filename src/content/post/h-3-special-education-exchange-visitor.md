@@ -4,6 +4,7 @@ excerpt: >-
   The H-3 special education exchange visitor program allows 18 months of hands-on training in educating children with disabilities, capped at 50 approvals a year.
 category: Business Immigration Law
 lang: en
+translationGroup: h-3-special-education-exchange-visitor
 service: h-3-visa
 tags:
   - Immigration

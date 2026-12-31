@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Göçmenlik Mandamus Avukatı | USCIS Gecikmelerine Mandamus Davası"
+  title: "Göçmenlik Mandamus Avukatı | USCIS Gecikme Davası"
   description: >-
     Geciken green card, vize, iltica ve vatandaşlık dosyaları için USCIS ve
     Dışişleri Bakanlığı'na mandamus davası açan avukatlar. DC, VA ve NY
@@ -130,7 +130,7 @@ faq:
       Devletleri genelinde ve yurt dışındaki başvuru sahiplerini temsil ederiz.
       Danışma görüşmeleri telefonla ve görüntülü olarak yapılabilir.
 seo:
-  title: "Göçmenlik Mandamus Avukatı | USCIS Gecikmelerine Mandamus Davası"
+  title: "Göçmenlik Mandamus Avukatı | USCIS Gecikme Davası"
   description: >-
     Geciken green card, vize, iltica ve vatandaşlık dosyaları için USCIS ve
     Dışişleri Bakanlığı'na mandamus davası açan avukatlar. DC, VA ve NY

@@ -4,6 +4,7 @@ excerpt: >-
   Si la BIA falla en su contra, la petición de revisión ante la corte de apelaciones es el último paso, y no detiene la deportación por sí sola. Así funciona.
 category: Immigration Law
 lang: es
+translationGroup: petition-for-review-after-bia-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

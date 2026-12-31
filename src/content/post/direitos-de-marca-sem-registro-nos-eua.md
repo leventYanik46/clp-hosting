@@ -4,6 +4,7 @@ excerpt: >-
   Sim. Usar uma marca no comércio gera direitos de common law nos EUA, mas eles param onde a sua reputação para. Veja o que um registro no USPTO acrescenta.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-rights-without-registration
 service: trademark-law
 tags:
   - Intellectual Property

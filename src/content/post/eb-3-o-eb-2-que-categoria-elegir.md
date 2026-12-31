@@ -4,6 +4,7 @@ excerpt: >-
   La EB-2 exige un título avanzado o habilidad excepcional; la EB-3 exige menos. El Boletín de Visas, no el prestigio, suele decidir cuál es la fila más rápida.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-3-vs-eb-2-which-category
 service: eb-3-green-card
 tags:
   - Immigration

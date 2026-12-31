@@ -4,6 +4,7 @@ excerpt: >-
   Un abogado interno le da presencia diaria; un asesor general externo le da un equipo de especialistas sin un salario de tiempo completo. Así puede elegir.
 category: General Counsel & Advisory
 lang: es
+translationGroup: outside-general-counsel-vs-in-house
 service: general-counsel-services
 tags:
   - Business law

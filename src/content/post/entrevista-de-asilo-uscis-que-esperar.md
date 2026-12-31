@@ -4,6 +4,7 @@ excerpt: >-
   La entrevista de asilo no es contenciosa, pero es decisiva. Qué pregunta el oficial, quién puede asistir, la regla del intérprete, qué llevar y cómo se evalúa la credibilidad.
 category: Immigration Law
 lang: es
+translationGroup: asylum-interview-what-to-expect
 service: affirmative-asylum-applications
 tags:
   - Immigration

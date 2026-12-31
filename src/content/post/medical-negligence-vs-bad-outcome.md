@@ -4,6 +4,7 @@ excerpt: >-
   Medical negligence is not the same as a bad result. The test is whether a reasonable provider in the same specialty would have done something different.
 category: Personal Injury Law
 lang: en
+translationGroup: medical-negligence-vs-bad-outcome
 service: medical-negligence
 tags:
   - Personal Injury

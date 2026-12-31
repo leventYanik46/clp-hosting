@@ -4,6 +4,7 @@ excerpt: >-
   Um único pedido pelo USPTO pode alcançar dezenas de países pelo Protocolo de Madri, mas o resultado depende da sua marca nos EUA por cinco anos. Veja as etapas.
 category: Intellectual Property
 lang: pt
+translationGroup: madrid-protocol-international-trademark-process
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

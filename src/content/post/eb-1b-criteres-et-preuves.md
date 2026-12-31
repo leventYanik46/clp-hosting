@@ -4,6 +4,7 @@ excerpt: >-
   Deux critères sur six ouvrent la porte ; la qualité des preuves qui les étayent décide du dossier. Ce qu'il faut réunir pour chaque critère EB-1B, et pourquoi.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1b-criteria-evidence
 service: eb-1b-green-card
 tags:
   - Immigration

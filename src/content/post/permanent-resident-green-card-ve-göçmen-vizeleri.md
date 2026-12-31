@@ -7,6 +7,7 @@ excerpt: >-
   hukuki destek başvurunun başarısı açısından kritik öneme sahiptir.
 category: Green Card
 lang: tr
+translationGroup: permanent-resident-green-card-and-immigrant-visas
 service: immigration-law
 image: /images/pexels-rdne-7997404.jpg
 imageWidth: 6720

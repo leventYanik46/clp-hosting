@@ -6,7 +6,6 @@ import BlogList from '~/components/blog/List.astro';
 import BlogSearch from '~/components/blog/Search.astro';
 import Headline from '~/components/blog/Headline.astro';
 import Pagination from '~/components/blog/Pagination.astro';
-// import PostTags from "~/components/blog/Tags.astro";
 
 import {
   blogListRobots,
@@ -14,6 +13,7 @@ import {
   getStaticPathsBlogList,
 } from '~/utils/blog';
 import { getAsset } from '~/utils/permalinks';
+import { getUiText } from '~/utils/uiText';
 import {
   buildLanguageAlternatesForLangs,
   DEFAULT_SEO_LANG,
@@ -32,7 +32,8 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { page, lang } = Astro.props as Props;
 const currentPage = page.currentPage ?? 1;
-const languageLabel = lang ? lang.toUpperCase() : 'EN';
+const uiText = getUiText(Astro.url.pathname);
+const pageLabel = currentPage > 1 ? uiText.page(currentPage) : '';
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname);
 const availableLanguageCodes = await getBlogLanguageCodesForListPage(currentPage);
@@ -40,6 +41,8 @@ const alternateLanguageCodes = Array.from(new Set([...(lang ? [lang] : []), ...a
 const blogPageCopyByLang = {
   en: {
     metadataTitle: 'Legal Blog',
+    metadataDescription:
+      'Articles from Capitol Law Partners on immigration, business, intellectual property, real estate, estate planning and injury law.',
     seoTitle: 'Immigration and Business Law Blog',
     title: 'The Blog',
     subtitle: 'Explore our latest insights and updates.',
@@ -60,59 +63,65 @@ const blogPageCopyByLang = {
   },
   tr: {
     metadataTitle: 'Hukuk Blogu',
-    seoTitle: 'ABD gocmenlik blogu ve hukuki guncellemeler',
+    metadataDescription:
+      'Capitol Law Partners’ın ABD göçmenlik, şirketler, fikri mülkiyet, gayrimenkul, miras ve kişisel yaralanma hukuku üzerine yazıları.',
+    seoTitle: 'ABD göçmenlik blogu ve hukuki güncellemeler',
     title: 'Blog',
-    subtitle: 'En son icgorulerimizi ve guncellemelerimizi kesfedin.',
+    subtitle: 'En son yazılarımızı ve güncellemelerimizi keşfedin.',
     search: {
-      label: 'Blog yazilarinda ara',
-      placeholder: 'Blog yazilarinda ara',
-      helper: 'Baslik, ozet ve icerikte aramak icin yazmaya baslayin.',
-      loading: 'Blog aramasi yukleniyor...',
-      error: 'Blog aramasi su anda yuklenemedi.',
+      label: 'Blog yazılarında ara',
+      placeholder: 'Blog yazılarında ara',
+      helper: 'Başlık, özet ve içerikte aramak için yazmaya başlayın.',
+      loading: 'Blog araması yükleniyor...',
+      error: 'Blog araması şu anda yüklenemedi.',
       clear: 'Temizle',
-      resultsLabelOne: '1 blog yazisi bulundu',
-      resultsLabelMany: '{count} blog yazisi bulundu',
+      resultsLabelOne: '1 blog yazısı bulundu',
+      resultsLabelMany: '{count} blog yazısı bulundu',
       pageLabel: 'Sayfa {current} / {total}',
-      prevPage: 'Daha yeni sonuclar',
-      nextPage: 'Daha eski sonuclar',
-      noResults: '"{term}" icin eslesen blog yazisi bulunamadi.',
+      prevPage: 'Daha yeni sonuçlar',
+      nextPage: 'Daha eski sonuçlar',
+      noResults: '"{term}" için eşleşen blog yazısı bulunamadı.',
     },
   },
   es: {
     metadataTitle: 'Blog Legal',
-    seoTitle: 'Blog de inmigracion y derecho empresarial',
+    metadataDescription:
+      'Artículos de Capitol Law Partners sobre inmigración, empresas, propiedad intelectual, bienes raíces, sucesiones y lesiones personales.',
+    seoTitle: 'Blog de inmigración y derecho empresarial',
     title: 'El Blog',
-    subtitle: 'Explora nuestros ultimos analisis y actualizaciones.',
+    subtitle: 'Explore nuestros últimos análisis y actualizaciones.',
     search: {
       label: 'Buscar en el blog',
-      placeholder: 'Buscar en articulos del blog',
-      helper: 'Empieza a escribir para buscar en titulos, resumenes y contenido.',
-      loading: 'Cargando la busqueda del blog...',
-      error: 'No pudimos cargar la busqueda del blog en este momento.',
+      placeholder: 'Buscar en artículos del blog',
+      helper: 'Empiece a escribir para buscar en títulos, resúmenes y contenido.',
+      loading: 'Cargando la búsqueda del blog...',
+      error: 'No pudimos cargar la búsqueda del blog en este momento.',
       clear: 'Borrar',
       resultsLabelOne: '1 entrada del blog encontrada',
       resultsLabelMany: '{count} entradas del blog encontradas',
-      pageLabel: 'Pagina {current} de {total}',
-      prevPage: 'Resultados mas nuevos',
-      nextPage: 'Resultados mas antiguos',
+      pageLabel: 'Página {current} de {total}',
+      prevPage: 'Resultados más nuevos',
+      nextPage: 'Resultados más antiguos',
       noResults: 'No se encontraron entradas del blog para "{term}".',
     },
   },
   pt: {
-    metadataTitle: 'Blog Juridico',
-    seoTitle: 'Blog de imigracao e direito empresarial',
+    metadataTitle: 'Blog Jurídico',
+    metadataDescription:
+      'Artigos da Capitol Law Partners sobre imigração, empresas, propriedade intelectual, imóveis, sucessões e lesões pessoais nos EUA.',
+    seoTitle: 'Blog de imigração e direito empresarial',
     title: 'O Blog',
-    subtitle: 'Explore nossos ultimos insights e atualizacoes.',
+    subtitle: 'Explore nossos artigos e atualizações mais recentes.',
     search: {
       label: 'Pesquisar no blog',
       placeholder: 'Pesquisar posts do blog',
-      helper: 'Comece a digitar para buscar em titulos, resumos e conteudo.',
+      helper: 'Comece a digitar para buscar em títulos, resumos e conteúdo.',
       loading: 'Carregando a busca do blog...',
-      error: 'Nao foi possivel carregar a busca do blog agora.',
+      error: 'Não foi possível carregar a busca do blog agora.',
       clear: 'Limpar',
       resultsLabelOne: '1 post do blog encontrado',
       resultsLabelMany: '{count} posts do blog encontrados',
-      pageLabel: 'Pagina {current} de {total}',
+      pageLabel: 'Página {current} de {total}',
       prevPage: 'Resultados mais recentes',
       nextPage: 'Resultados mais antigos',
       noResults: 'Nenhum post do blog corresponde a "{term}".',
@@ -120,22 +129,24 @@ const blogPageCopyByLang = {
   },
   fr: {
     metadataTitle: 'Blog Juridique',
+    metadataDescription:
+      'Articles de Capitol Law Partners sur l’immigration, les affaires, la propriété intellectuelle, l’immobilier et les successions aux États-Unis.',
     seoTitle: 'Blog immigration et droit des affaires',
     title: 'Le Blog',
-    subtitle: 'Decouvrez nos dernieres analyses et mises a jour.',
+    subtitle: 'Découvrez nos dernières analyses et mises à jour.',
     search: {
       label: 'Rechercher dans le blog',
       placeholder: 'Rechercher dans les articles du blog',
-      helper: 'Commencez a taper pour rechercher dans les titres, resumes et le contenu.',
+      helper: 'Commencez à taper pour rechercher dans les titres, les résumés et le contenu.',
       loading: 'Chargement de la recherche du blog...',
       error: 'Impossible de charger la recherche du blog pour le moment.',
       clear: 'Effacer',
-      resultsLabelOne: '1 article de blog trouve',
-      resultsLabelMany: '{count} articles de blog trouves',
+      resultsLabelOne: '1 article de blog trouvé',
+      resultsLabelMany: '{count} articles de blog trouvés',
       pageLabel: 'Page {current} sur {total}',
-      prevPage: 'Resultats plus recents',
-      nextPage: 'Resultats plus anciens',
-      noResults: 'Aucun article de blog ne correspond a "{term}".',
+      prevPage: 'Résultats plus récents',
+      nextPage: 'Résultats plus anciens',
+      noResults: 'Aucun article de blog ne correspond à « {term} ».',
     },
   },
 } as const;
@@ -150,12 +161,10 @@ const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, alternateLanguage
 const blogPageCopy = blogPageCopyByLang[(lang as keyof typeof blogPageCopyByLang) ?? 'en'] ?? blogPageCopyByLang.en;
 const blogSearchIndexUrl = getAsset('blog-search.json');
 
-// const allCategories = await findCategories();
-// const allTags = await findTags();
 
 const metadata = {
-  title: `${blogPageCopy.metadataTitle}${currentPage > 1 ? ` - Page ${currentPage}` : ''}`,
-  description: `Latest legal insights from the Capitol Law Partners blog (${languageLabel})${currentPage > 1 ? `, page ${currentPage}` : ''}.`,
+  title: [blogPageCopy.metadataTitle, pageLabel].filter(Boolean).join(' - '),
+  description: [blogPageCopy.metadataDescription, pageLabel && `${pageLabel}.`].filter(Boolean).join(' '),
   robots: {
     index: blogListRobots?.index && currentPage === 1,
     follow: blogListRobots?.follow,
@@ -189,9 +198,5 @@ const seo = {
     <div id="blog-pagination">
       <Pagination prevUrl={page.url.prev} nextUrl={page.url.next} />
     </div>
-    <!--
-      <PostTags tags={allCategories} class="mb-2" title="Search by Categories:" isCategory />
-      <PostTags tags={allTags}  title="Search by Tags:" />
-    -->
   </section>
 </Layout>

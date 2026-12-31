@@ -4,6 +4,7 @@ excerpt: >-
   Un hijastro califica para la green card solo si usted se casó con su padre o madre antes de que cumpliera 18 años. Qué pruebas pide USCIS y qué cambia con un divorcio.
 category: Immigration Law
 lang: es
+translationGroup: stepchild-green-card-requirements
 service: child-green-card
 tags:
   - Immigration

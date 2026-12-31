@@ -4,6 +4,7 @@ excerpt: >-
   Le loyer de base ne dit pas grand-chose tant que vous ignorez le type de bail. Voici comment les baux triple net, brut et brut modifié répartissent impôts, assurance et entretien.
 category: Real Estate
 lang: fr
+translationGroup: triple-net-vs-gross-lease
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

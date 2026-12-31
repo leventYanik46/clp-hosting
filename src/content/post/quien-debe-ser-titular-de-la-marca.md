@@ -4,6 +4,7 @@ excerpt: >-
   El solicitante ante la USPTO debe ser quien controla los productos o servicios, y una solicitud a nombre equivocado es nula. Cómo deciden los fundadores y las empresas.
 category: Intellectual Property
 lang: es
+translationGroup: who-should-own-trademark-founder-or-company
 service: trademark-law
 tags:
   - Intellectual Property

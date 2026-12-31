@@ -4,6 +4,7 @@ excerpt: >-
   Un plan patrimonial pierde vigencia en silencio. Estos cambios familiares, patrimoniales y legales indican que su testamento, fideicomiso y beneficiarios necesitan revisión.
 category: Trusts & Estates
 lang: es
+translationGroup: when-to-update-your-estate-plan
 service: estate-planning
 tags:
   - Estate Planning

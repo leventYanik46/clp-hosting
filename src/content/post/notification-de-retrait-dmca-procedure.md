@@ -4,6 +4,7 @@ excerpt: >-
   Une notification de retrait DMCA valable comporte six mentions obligatoires et déclenche le délai de contre-notification. Voici la procédure, le contrôle du fair use et ses limites.
 category: Intellectual Property
 lang: fr
+translationGroup: dmca-takedown-notice-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

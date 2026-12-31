@@ -4,7 +4,7 @@ excerpt: >-
   Getting a U.S. visa denial doesn’t have to be the end of your immigration
   journey. Learn what steps to take after your application is refused and how
   the experienced attorneys at Capitol Law Partners in Washington, D.C. and
-  Chicago can guide you through reapplication or appeal for a stronger case.
+  New York can guide you through reapplication or appeal for a stronger case.
   The article also explains refusal grounds, document review, and how to build
   a more persuasive visa strategy after denial.
 category: US Visa Denials, Refusals & Rejections
@@ -16,6 +16,7 @@ image: /images/pexels-steve-845246.jpg
 imageWidth: 4379
 imageHeight: 2919
 publishDate: 2025-11-06T09:28:00.000Z
+translationGroup: my-visa-application-was-denied-what-should-i-do
 metadata:
   canonical: >-
     https://capitollawpartners.com/my-visa-application-was-denied-what-should-i-do
@@ -55,7 +56,7 @@ If you plan to reapply, make sure to address the previous reasons for refusal. T
 
 #### ***4. Seek Legal Advice Early*** 
 
-Working with a qualified immigration lawyer ensures that your case is reviewed from a legal perspective. At **Capitol Law Partners**, our attorneys in **Washington, D.C.** and **Chicago** help clients understand complex immigration regulations, prepare stronger applications, and guide them through appeals when necessary. 
+Working with a qualified immigration lawyer ensures that your case is reviewed from a legal perspective. At **Capitol Law Partners**, our attorneys in **Washington, D.C.** and **New York** help clients understand complex immigration regulations, prepare stronger applications, and guide them through appeals when necessary. 
 
  
 
@@ -69,20 +70,20 @@ Immigration processes can be slow, but persistence pays off. Stay updated on you
 
  If your visa application has been denied, don’t navigate the process alone. The team at **Capitol Law Partners** is here to help you evaluate your case and find the best path forward. 
 
-📍 Offices in **Washington, D.C., Chicago and Virginia**  
+📍 Offices in **Washington, D.C., New York and Virginia**  
 
 📞 **Contact us.** 
 
-[🔗Instagram](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[🔗Instagram](https://www.instagram.com/capitollawpartners/) 
 
 More: 
 
-[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[Contact Us Now.](/contact) 
 
-Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272) 
 
-Phone [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+Phone [+1 (202) 440-2272](tel:+12024402272) 
 
-[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 
 *Need help with this topic? See our [Immigration Litigation](/practice-area/key-services/immigration-litigation) page or [schedule a consultation](/schedule).*

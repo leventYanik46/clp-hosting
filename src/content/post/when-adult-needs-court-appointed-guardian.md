@@ -4,6 +4,7 @@ excerpt: >-
   Courts appoint a guardian for an adult only when safe decisions are no longer possible and nothing less restrictive works. The test and the alternatives.
 category: Trusts & Estates
 lang: en
+translationGroup: when-adult-needs-court-appointed-guardian
 service: legal-guardianship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   NDA gereklidir ama nadiren yeterlidir. İşaretleme hükümleri, sabit süreler, residuals hükümleri ve eksik bir muhbir bildirimi ticari sır taleplerini sessizce zayıflatabilir.
 category: Intellectual Property
 lang: tr
+translationGroup: nda-trade-secret-protection-limits
 service: trade-secret-protection
 tags:
   - Intellectual Property

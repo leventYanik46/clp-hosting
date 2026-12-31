@@ -4,6 +4,7 @@ excerpt: >-
   F-1 students may work off campus only through CPT, economic hardship, or a few narrow categories. Here is what each allows and what unauthorized work costs.
 category: Immigration Law
 lang: en
+translationGroup: f-1-student-work-off-campus
 service: f-1-visa
 tags:
   - Immigration

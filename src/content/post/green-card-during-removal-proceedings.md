@@ -4,6 +4,7 @@ excerpt: >-
   Many people in removal proceedings can adjust status before the judge. Who qualifies, how the I-130 and I-485 fit together, and what the hearing demands.
 category: Immigration Law
 lang: en
+translationGroup: green-card-during-removal-proceedings
 service: removal-defense
 tags:
   - Immigration

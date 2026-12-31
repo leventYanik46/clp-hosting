@@ -4,6 +4,7 @@ excerpt: >-
   La ley federal permite presentar SIJS hasta los 21 años, pero el tribunal estatal que emite las determinaciones puede perder competencia a los 18. Los plazos deciden muchos casos.
 category: Immigration Law
 lang: es
+translationGroup: sijs-age-out-deadlines
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

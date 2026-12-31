@@ -4,6 +4,7 @@ excerpt: >-
   Los jueces federales revisan las negaciones migratorias solo con el expediente administrativo. Sin cartas nuevas ni expertos nuevos. El expediente que arma antes de la negación es el caso.
 category: Immigration Law
 lang: es
+translationGroup: administrative-record-immigration-lawsuit
 service: immigration-litigation
 tags:
   - Immigration

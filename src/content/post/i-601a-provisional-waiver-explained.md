@@ -4,6 +4,7 @@ excerpt: >-
   The I-601A forgives unlawful presence before you leave for a consular interview. Here is who qualifies, what extreme hardship means and where cases fail.
 category: Immigration Law
 lang: en
+translationGroup: i-601a-provisional-waiver-explained
 service: family-based-immigration
 tags:
   - Immigration

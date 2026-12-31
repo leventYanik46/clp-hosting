@@ -4,6 +4,7 @@ excerpt: >-
   Your first Section 8 declaration of use is due between the fifth and sixth anniversaries of registration. Miss it and the grace period and it is cancelled.
 category: Intellectual Property
 lang: en
+translationGroup: section-8-declaration-of-use-deadline
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

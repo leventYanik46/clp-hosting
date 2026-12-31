@@ -4,6 +4,7 @@ excerpt: >-
   Araçla bisiklet kazasından sonraki ilk hafta, talebin büyük bölümünü belirler. Raporu alın, bisikleti olduğu gibi saklayın ve kamera görüntülerini hızla güvenceye alın.
 category: Personal Injury Law
 lang: tr
+translationGroup: bicycle-accident-with-car-next-steps
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

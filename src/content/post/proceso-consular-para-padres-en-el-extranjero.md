@@ -4,6 +4,7 @@ excerpt: >-
   Cuando su padre o su madre vive en el extranjero, la green card se emite como visa de inmigrante. La secuencia del I-130, el Centro Nacional de Visas y la entrevista consular, en orden.
 category: Immigration Law
 lang: es
+translationGroup: consular-processing-for-parents-abroad
 service: green-card-for-parents
 tags:
   - Immigration

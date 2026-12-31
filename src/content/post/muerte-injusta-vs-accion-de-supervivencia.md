@@ -4,6 +4,7 @@ excerpt: >-
   Una demanda por muerte injusta compensa a la familia; una acción de supervivencia compensa al patrimonio por lo que sufrió el fallecido. Las tres jurisdicciones las tratan distinto.
 category: Personal Injury Law
 lang: es
+translationGroup: wrongful-death-vs-survival-action
 service: wrongful-death
 tags:
   - Personal Injury

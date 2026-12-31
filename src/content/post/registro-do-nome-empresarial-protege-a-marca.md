@@ -4,6 +4,7 @@ excerpt: >-
   Não. Abrir uma LLC, registrar um DBA ou comprar um domínio reserva o nome para um fim restrito. Direitos de marca vêm do uso e do USPTO, não do estado.
 category: Intellectual Property
 lang: pt
+translationGroup: business-name-vs-trademark-protection
 service: trademark-law
 tags:
   - Intellectual Property

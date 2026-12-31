@@ -4,6 +4,7 @@ excerpt: >-
   Locate the detainee, gather the custody record, decide on a bond request, then file in the right district against the right custodian. A guide for families.
 category: Immigration Law
 lang: en
+translationGroup: how-to-file-habeas-petition-ice-custody
 service: habeas-corpus
 tags:
   - Immigration

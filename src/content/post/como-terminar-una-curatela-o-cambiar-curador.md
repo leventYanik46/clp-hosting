@@ -4,6 +4,7 @@ excerpt: >-
   Una curatela termina por restitución de la capacidad, por muerte o por cierre del patrimonio, y el curador puede ser removido o reemplazado. Cada vía y la cuenta final.
 category: Trusts & Estates
 lang: es
+translationGroup: when-conservatorship-ends-or-modified
 service: conservatorship
 tags:
   - Estate Planning

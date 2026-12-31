@@ -4,6 +4,7 @@ excerpt: >-
   A petição de SIJS aprovada não é um green card. O jovem espera um número de visto EB-4 e depois protocola o Formulário I-485 sob regras que perdoam a entrada irregular.
 category: Immigration Law
 lang: pt
+translationGroup: sijs-green-card-adjustment-of-status
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

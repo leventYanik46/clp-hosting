@@ -4,6 +4,7 @@ excerpt: >-
   Los daños por muerte injusta cubren ingresos y servicios perdidos, gastos funerarios y, en Virginia, el duelo de la familia. Vea qué permite cada jurisdicción y cómo se prueba.
 category: Personal Injury Law
 lang: es
+translationGroup: wrongful-death-damages-explained
 service: wrongful-death
 tags:
   - Personal Injury

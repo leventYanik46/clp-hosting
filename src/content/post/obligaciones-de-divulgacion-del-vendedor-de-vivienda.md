@@ -4,6 +4,7 @@ excerpt: >-
   Virginia permite al vendedor decir casi nada; New York exige una declaración detallada. Qué debe divulgar el vendedor en cada jurisdicción y qué no exime ningún formulario.
 category: Real Estate
 lang: es
+translationGroup: seller-disclosure-requirements-home-sale
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

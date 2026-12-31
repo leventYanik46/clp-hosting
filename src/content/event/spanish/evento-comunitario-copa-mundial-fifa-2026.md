@@ -1,7 +1,8 @@
 ---
 title: Evento Comunitario Copa Mundial FIFA 2026
-excerpt: Acompanenos en Capitol Law Partners para un evento comunitario de la Copa Mundial FIFA 2026 con partido, networking y orientacion legal.
+excerpt: Acompáñenos en Capitol Law Partners para un evento comunitario de la Copa Mundial FIFA 2026 con partido, networking y orientación legal.
 lang: es
+translationGroup: fifa-world-cup-2026-community-event
 image: ~/assets/images/world-cup.jpg
 category: World Cup Event
 tags:
@@ -10,21 +11,21 @@ tags:
 publishDate: 2026-06-01T14:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/es/events/evento-comunitario-copa-mundial-fifa-2026
-  description: Participe en nuestro evento comunitario de la Copa Mundial FIFA 2026 con partido en vivo, networking y consejos legales practicos.
-  title: "Evento Comunitario Copa Mundial FIFA 2026 | Evento de Capitol Law Partners"
+  description: Participe en nuestro evento comunitario de la Copa Mundial FIFA 2026 con partido en vivo, networking y consejos legales prácticos.
+  title: "Evento Comunitario Copa Mundial FIFA 2026"
 seo:
-  title: "Evento Comunitario Copa Mundial FIFA 2026 | Evento de Capitol Law Partners"
-  description: Participe en nuestro evento comunitario de la Copa Mundial FIFA 2026 con partido en vivo, networking y consejos legales practicos.
+  title: "Evento Comunitario Copa Mundial FIFA 2026"
+  description: Participe en nuestro evento comunitario de la Copa Mundial FIFA 2026 con partido en vivo, networking y consejos legales prácticos.
   canonicalOverride: https://capitollawpartners.com/es/events/evento-comunitario-copa-mundial-fifa-2026
 ---
 
-Capitol Law Partners organizara un evento comunitario especial durante la Copa Mundial FIFA 2026.
+Capitol Law Partners organizará un evento comunitario especial durante la Copa Mundial FIFA 2026.
 
 ## Aspectos Destacados
 
-- Transmision del partido con nuestra comunidad legal y empresarial.
+- Transmisión del partido con nuestra comunidad legal y empresarial.
 - Networking con abogados, profesionales y familias locales.
-- Breve sesion de preguntas y respuestas sobre inmigracion, negocios y viajes.
+- Breve sesión de preguntas y respuestas sobre inmigración, negocios y viajes.
 
 ## Fecha y Lugar
 

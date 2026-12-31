@@ -4,6 +4,7 @@ excerpt: >-
   Dos peticiones I-140 pueden avanzar en paralelo, cada una evaluada por separado. Cuándo conviene una doble presentación EB-1A y NIW, cómo funcionan las fechas de prioridad y qué implica.
 category: Business Immigration Law
 lang: es
+translationGroup: file-eb-1a-and-niw-together
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

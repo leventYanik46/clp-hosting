@@ -4,6 +4,7 @@ excerpt: >-
   Antes de fechar um investimento ou uma aquisição, o advogado do comprador testa sua cadeia de titularidade, registros, licenças e uso de open source. Veja a lista, em ordem.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-due-diligence-checklist-startups
 service: ip-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Seul un citoyen américain ou un résident permanent peut verser la caution, en ligne via CeBONDS ou en personne. Ce à quoi s'engage le garant et comment récupérer l'argent.
 category: Immigration Law
 lang: fr
+translationGroup: how-to-pay-immigration-bond
 service: immigration-detention-and-bond
 tags:
   - Immigration

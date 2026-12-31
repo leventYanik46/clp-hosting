@@ -4,6 +4,7 @@ excerpt: >-
   Las compras residenciales usan formularios estándar y normas de protección al consumidor; las comerciales, contratos negociados y debida diligencia. Qué cambia y por qué.
 category: Real Estate
 lang: es
+translationGroup: commercial-vs-residential-real-estate-transactions
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

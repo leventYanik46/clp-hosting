@@ -4,6 +4,7 @@ excerpt: >-
   İzinlerden, finansmandan veya inşaattan önce bir projenin yerel imar mevzuatı kapsamında var olma hakkına sahip olması gerekir. Onay yollarını ve her birinin neler gerektirdiğini açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: zoning-approvals-for-development-projects
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   Vekaletnameyi ehliyetli kişi kendisi imzalar; vesayete ise mahkeme karar verir. Her birinin neyi kapsadığı, maliyeti ve ikisinin bir arada bulunduğu durumlar.
 category: Trusts & Estates
 lang: tr
+translationGroup: guardianship-vs-power-of-attorney
 service: legal-guardianship
 tags:
   - Estate Planning

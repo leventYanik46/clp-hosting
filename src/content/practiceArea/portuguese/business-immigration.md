@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Advogado de Imigração Empresarial | Empregadores e Investidores"
+  title: "Advogado de Imigração Empresarial | Empresas e Investidores"
   description: >-
     Advogados de imigração empresarial para empregadores e investidores: vistos
-    de trabalho, vistos de tratado e green cards. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    de trabalho e green cards. Escritórios em Washington DC, Virgínia e Nova
+    York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -183,11 +183,11 @@ faq:
       continuam mudando, confirmamos na consulta as regras e os custos que se
       aplicam ao seu protocolo específico, em vez de confiar em resumos gerais.
 seo:
-  title: "Advogado de Imigração Empresarial | Empregadores e Investidores"
+  title: "Advogado de Imigração Empresarial | Empresas e Investidores"
   description: >-
     Advogados de imigração empresarial para empregadores e investidores: vistos
-    de trabalho, vistos de tratado e green cards. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    de trabalho e green cards. Escritórios em Washington DC, Virgínia e Nova
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

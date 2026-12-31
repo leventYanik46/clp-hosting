@@ -4,6 +4,7 @@ excerpt: >-
   Da petição inicial aos pedidos de liminar, produção de provas, laudos periciais e julgamento, uma ação por infração de PI segue um caminho previsível. Veja cada fase.
 category: Intellectual Property
 lang: pt
+translationGroup: ip-infringement-lawsuit-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

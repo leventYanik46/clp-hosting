@@ -4,6 +4,7 @@ excerpt: >-
   The first week after a breach decides the position you keep. How to read the cure clause, give proper notice, preserve evidence, and choose your remedy.
 category: Corporate & Business Law
 lang: en
+translationGroup: other-party-breached-contract-next-steps
 service: contract-review-and-executive-counsel
 tags:
   - Business law

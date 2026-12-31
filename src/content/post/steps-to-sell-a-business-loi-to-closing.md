@@ -4,6 +4,7 @@ excerpt: >-
   Selling a business runs through preparation, an NDA, a letter of intent, diligence, a purchase agreement, closing, and post-closing terms. Here is each step.
 category: Corporate & Business Law
 lang: en
+translationGroup: steps-to-sell-a-business-loi-to-closing
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

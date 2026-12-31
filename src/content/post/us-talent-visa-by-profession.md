@@ -4,6 +4,7 @@ excerpt: >-
   Researchers, founders, physicians, artists and athletes build different records. Here is which talent visa or green card each profile usually fits and why.
 category: Business Immigration Law
 lang: en
+translationGroup: us-talent-visa-by-profession
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

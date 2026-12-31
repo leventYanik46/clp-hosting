@@ -4,6 +4,7 @@ excerpt: >-
   La période de due diligence est la seule fenêtre pour vous retirer sans motif. Voici ce qu'il faut examiner : titre, relevé de géomètre, zonage, environnement, baux et plus encore.
 category: Real Estate
 lang: fr
+translationGroup: commercial-property-due-diligence-checklist
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

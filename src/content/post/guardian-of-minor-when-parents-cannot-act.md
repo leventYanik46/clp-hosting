@@ -4,6 +4,7 @@ excerpt: >-
   When parents die, fall ill or are detained, a guardian of a minor is named by will, standby designation or court petition. How each route works.
 category: Trusts & Estates
 lang: en
+translationGroup: guardian-of-minor-when-parents-cannot-act
 service: legal-guardianship
 tags:
   - Estate Planning

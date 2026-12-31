@@ -4,6 +4,7 @@ excerpt: >-
   Una RFE es un anticipo de la negación y una segunda oportunidad. Cómo leer una Solicitud de Evidencia EB-1A, qué agregar y qué errores la convierten en una negación.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1a-rfe-response
 service: eb-1a-green-card
 tags:
   - Immigration

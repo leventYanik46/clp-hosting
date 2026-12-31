@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Advogado de Renovação de Marcas e Protocolo de Madri | Manutenção"
+  title: "Advogado de Renovação de Marcas e Protocolo de Madri"
   description: >-
     Advogados de renovação de marcas: declarações das Seções 8 e 15, auditorias
-    do USPTO e pedidos pelo Protocolo de Madri. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    do USPTO e Protocolo de Madri. Escritórios em Washington DC, Virgínia e Nova
+    York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -162,11 +162,11 @@ faq:
       Uma declaração da Seção 8 apresentada pelo titular errado é nula e, se o
       prazo já tiver passado quando o erro for descoberto, o registro é perdido.
 seo:
-  title: "Advogado de Renovação de Marcas e Protocolo de Madri | Manutenção"
+  title: "Advogado de Renovação de Marcas e Protocolo de Madri"
   description: >-
     Advogados de renovação de marcas: declarações das Seções 8 e 15, auditorias
-    do USPTO e pedidos pelo Protocolo de Madri. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    do USPTO e Protocolo de Madri. Escritórios em Washington DC, Virgínia e Nova
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

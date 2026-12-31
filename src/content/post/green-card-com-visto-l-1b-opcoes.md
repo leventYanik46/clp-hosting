@@ -4,6 +4,7 @@ excerpt: >-
   Titulares de L-1B não podem usar o EB-1C para gerentes, então a maioria segue pelo PERM ou pela NIW. Veja como cada caminho funciona com o prazo do L-1B.
 category: Business Immigration Law
 lang: pt
+translationGroup: l-1b-to-green-card-options
 service: l-1b-visa
 tags:
   - Immigration

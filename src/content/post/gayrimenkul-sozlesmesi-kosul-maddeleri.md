@@ -4,6 +4,7 @@ excerpt: >-
   Koşul maddesi, kaporanızı kaybetmeden sözleşmeden çıkış yolunuzdur, ancak yalnızca son tarihi geçene kadar. Başlıca koşul maddelerini ve bunları işler kılan mekanizmaları açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: real-estate-contract-contingencies
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

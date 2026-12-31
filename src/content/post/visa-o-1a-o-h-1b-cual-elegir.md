@@ -4,6 +4,7 @@ excerpt: >-
   La H-1B tiene sorteo, exige un título y un límite de seis años. La O-1A no tiene nada de eso, pero exige probar un reconocimiento sostenido. Así puede elegir.
 category: Business Immigration Law
 lang: es
+translationGroup: o-1a-vs-h-1b-which-visa-fits
 service: o-1a-visa
 tags:
   - Immigration

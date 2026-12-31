@@ -4,6 +4,7 @@ excerpt: >-
   Ningún número fijo de meses vuelve irrazonable una demora de USCIS. Los tribunales ponderan seis factores TRAC, y las pruebas que usted aporte para cada uno deciden el caso.
 category: Immigration Law
 lang: es
+translationGroup: how-courts-decide-uscis-delay-unreasonable
 service: immigration-mandamus
 tags:
   - Immigration

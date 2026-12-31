@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Omar Bississo
+  title: "Omar Bississo | Capitol Law Partners"
   description: >-
-    Omar Bississo, principal et fondateur de Bississo Law, P.C., assure la
-    défense pénale en Virginie et à Washington, D.C., avec une solide expérience
-    des procès et des appels.
+    Omar Bississo, fondateur de Bississo Law, P.C., assure la défense pénale en
+    Virginie et à Washington, D.C., avec une expérience des procès et des
+    appels.
 profile:
   id: about
   columns: 2
@@ -124,9 +124,9 @@ blog:
 seo:
   title: "Omar Bississo | Capitol Law Partners"
   description: >-
-    Omar Bississo, principal et fondateur de Bississo Law, P.C., assure la
-    défense pénale en Virginie et à Washington, D.C., avec une solide expérience
-    des procès et des appels.
+    Omar Bississo, fondateur de Bississo Law, P.C., assure la défense pénale en
+    Virginie et à Washington, D.C., avec une expérience des procès et des
+    appels.
   schema:
     mode: merge
     includeBreadcrumbs: true

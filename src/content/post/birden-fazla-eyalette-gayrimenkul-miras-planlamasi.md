@@ -4,6 +4,7 @@ excerpt: >-
   İkinci bir eyaletteki mülk, önceden plan yapılmazsa ikinci bir miras tasfiyesi demektir. Tröstlerden TOD tapularına kadar araçlar ve yurt dışındaki mülkler için ek kurallar.
 category: Trusts & Estates
 lang: tr
+translationGroup: real-estate-in-multiple-states-estate-plan
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

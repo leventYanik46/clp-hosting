@@ -4,6 +4,7 @@ excerpt: >-
   La culpa en un accidente de motocicleta depende del derecho de paso, la visibilidad, la velocidad y el casco, y el motociclista enfrenta prejuicios desde el inicio. Así funciona la prueba.
 category: Personal Injury Law
 lang: es
+translationGroup: motorcycle-accident-claim-fault-helmet
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

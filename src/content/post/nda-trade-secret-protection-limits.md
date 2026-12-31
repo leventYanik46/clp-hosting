@@ -4,6 +4,7 @@ excerpt: >-
   An NDA is necessary but rarely sufficient. Marking clauses, fixed terms, residuals, and a missing whistleblower notice can quietly weaken trade secret claims.
 category: Intellectual Property
 lang: en
+translationGroup: nda-trade-secret-protection-limits
 service: trade-secret-protection
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   O asilado pode viajar com o documento de viagem de refugiado, mas uma ida ao país de origem ou um passaporte renovado pode pôr o asilo em risco. O que levar, aonde não ir e a contagem.
 category: Immigration Law
 lang: pt
+translationGroup: asylee-travel-before-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

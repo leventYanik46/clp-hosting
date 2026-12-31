@@ -4,6 +4,7 @@ excerpt: >-
   A primeira semana após uma quebra de contrato decide a posição que você mantém. Como ler a cláusula de saneamento, notificar corretamente, preservar provas e escolher o remédio.
 category: Corporate & Business Law
 lang: pt
+translationGroup: other-party-breached-contract-next-steps
 service: contract-review-and-executive-counsel
 tags:
   - Business law

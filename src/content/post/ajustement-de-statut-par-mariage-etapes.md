@@ -4,6 +4,7 @@ excerpt: >-
   Comment un conjoint obtient une green card sans quitter les États-Unis : dépôt simultané de l'I-130 et de l'I-485, biométrie, permis de travail, entretien et approbation.
 category: Immigration Law
 lang: fr
+translationGroup: marriage-based-adjustment-of-status-steps
 service: marriage-based-green-card
 tags:
   - Immigration

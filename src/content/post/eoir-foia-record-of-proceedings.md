@@ -4,6 +4,7 @@ excerpt: >-
   The record of proceedings is everything the immigration court has on your case, including hearing recordings. How to request it from EOIR and why it matters.
 category: Immigration Law
 lang: en
+translationGroup: eoir-foia-record-of-proceedings
 service: foia-requests
 tags:
   - Immigration

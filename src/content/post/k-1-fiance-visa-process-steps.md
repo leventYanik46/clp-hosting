@@ -4,6 +4,7 @@ excerpt: >-
   The K-1 fiancé visa process runs through USCIS, the National Visa Center and a consulate in fixed order. Here is each stage and where cases stall.
 category: Immigration Law
 lang: en
+translationGroup: k-1-fiance-visa-process-steps
 service: k-1-fiance-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Vize süresini aşmış bir ABD vatandaşı eşi, genellikle af başvurusu gerekmeden statü düzeltmesi yapabilir. Nedeni ve cevabın değiştiği durumlar.
 category: Immigration Law
 lang: tr
+translationGroup: marriage-green-card-after-visa-overstay
 service: marriage-based-green-card
 tags:
   - Immigration

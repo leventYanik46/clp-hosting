@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: Omar Bississo
+  title: "Omar Bississo | Capitol Law Partners"
   description: >-
     Omar Bississo, Bississo Law, P.C.'nin kurucusu ve yöneticisi olarak Virginia
-    ve Washington, D.C.'de ceza savunması yürütür; duruşma ve istinaf deneyimine
-    sahiptir.
+    ve Washington DC'de ceza savunması yürütür; duruşma ve istinaf deneyimi
+    vardır.
 profile:
   id: about
   columns: 2
@@ -125,8 +125,8 @@ seo:
   title: "Omar Bississo | Capitol Law Partners"
   description: >-
     Omar Bississo, Bississo Law, P.C.'nin kurucusu ve yöneticisi olarak Virginia
-    ve Washington, D.C.'de ceza savunması yürütür; duruşma ve istinaf deneyimine
-    sahiptir.
+    ve Washington DC'de ceza savunması yürütür; duruşma ve istinaf deneyimi
+    vardır.
   schema:
     mode: merge
     includeBreadcrumbs: true

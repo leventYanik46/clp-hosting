@@ -4,6 +4,7 @@ excerpt: >-
   Bir eşin ABD'den ayrılmadan green card alması: I-130 ve I-485'in birlikte sunulması, biyometrik randevu, çalışma izni, mülakat ve onay.
 category: Immigration Law
 lang: tr
+translationGroup: marriage-based-adjustment-of-status-steps
 service: marriage-based-green-card
 tags:
   - Immigration

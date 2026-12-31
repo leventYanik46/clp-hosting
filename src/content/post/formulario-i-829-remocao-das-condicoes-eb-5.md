@@ -4,6 +4,7 @@ excerpt: >-
   Dois anos depois do green card condicional do EB-5, o Formulário I-829 precisa provar que o investimento se manteve e que os empregos existem. Veja o que esse pedido exige.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-5-removal-of-conditions-i-829
 service: eb-5-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Two equal owners who cannot agree can freeze a company. Deadlock clauses, buy-sell triggers, mediation, and judicial dissolution are the ways out.
 category: Corporate & Business Law
 lang: en
+translationGroup: breaking-50-50-owner-deadlock
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Le délai de prescription pour faute médicale est de deux ans en Virginie, trois ans à DC et deux ans et demi à New York, avec des exceptions qui changent tout.
 category: Personal Injury Law
 lang: fr
+translationGroup: medical-malpractice-deadlines-dc-va-ny
 service: medical-negligence
 tags:
   - Personal Injury

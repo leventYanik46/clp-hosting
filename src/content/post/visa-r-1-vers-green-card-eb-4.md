@@ -4,6 +4,7 @@ excerpt: >-
   La catégorie EB-4 des travailleurs religieux immigrants spéciaux est la voie habituelle vers la green card après un R-1. Voici la règle des deux ans, l'I-360 et les pièges de calendrier.
 category: Business Immigration Law
 lang: fr
+translationGroup: r-1-visa-to-green-card-eb-4
 service: r-1-visa
 tags:
   - Immigration

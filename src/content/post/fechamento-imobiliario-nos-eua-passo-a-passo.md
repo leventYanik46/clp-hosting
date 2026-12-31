@@ -4,6 +4,7 @@ excerpt: >-
   O fechamento é a última etapa, mas a maior parte do trabalho acontece nas semanas anteriores. Veja a sequência da pesquisa de título à escritura registrada.
 category: Real Estate
 lang: pt
+translationGroup: real-estate-closing-step-by-step
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

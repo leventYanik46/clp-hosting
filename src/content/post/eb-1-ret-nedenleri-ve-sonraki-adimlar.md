@@ -4,6 +4,7 @@ excerpt: >-
   Ret kararı bir EB-1 dosyasının sonu değildir. USCIS'in en sık gösterdiği gerekçeler ve talep, AAO itirazı ile daha güçlü yeni bir dilekçe arasında nasıl seçim yapılacağı.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1-denial-reasons-next-steps
 service: eb-1-green-card
 tags:
   - Immigration

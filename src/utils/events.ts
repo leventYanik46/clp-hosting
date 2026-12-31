@@ -1,7 +1,10 @@
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import type { Post } from '~/types';
+import { getCategoryName } from '~/data/categoryNames';
+import { buildPathForLang, type SeoLang } from '~/data/seo';
 import { cleanSlug } from './permalinks';
+import { groupTranslations, withTranslations } from './translations';
 import config from '~/config/config.json';
 
 const EVENTS_BASE = 'events';
@@ -21,6 +24,7 @@ const getNormalizedEvent = async (event: CollectionEntry<'event'>): Promise<Post
     tags: rawTags = [],
     category: rawCategory,
     author,
+    translationGroup,
     draft = false,
     lang: rawLang = undefined,
     metadata = {},
@@ -31,12 +35,11 @@ const getNormalizedEvent = async (event: CollectionEntry<'event'>): Promise<Post
   const publishDate = new Date(rawPublishDate);
   const updateDate = rawUpdateDate ? new Date(rawUpdateDate) : undefined;
 
-  const category = rawCategory
-    ? {
-        slug: cleanSlug(rawCategory),
-        title: rawCategory,
-      }
-    : undefined;
+  const categorySlug = rawCategory ? cleanSlug(rawCategory) : '';
+  const category =
+    rawCategory && categorySlug
+      ? { slug: categorySlug, title: getCategoryName(categorySlug, rawCategory, rawLang) }
+      : undefined;
 
   const tags = rawTags.map((tag: string) => ({
     slug: cleanSlug(tag),
@@ -56,6 +59,7 @@ const getNormalizedEvent = async (event: CollectionEntry<'event'>): Promise<Post
     category,
     tags,
     author,
+    translationGroup: translationGroup ? cleanSlug(translationGroup) : undefined,
     draft,
     metadata,
     seo,
@@ -94,6 +98,16 @@ export const getEventLanguageCodes = (event: Post): string[] => {
   if (Array.isArray(eventLang) && eventLang.length > 0) return eventLang;
   if (typeof eventLang === 'string' && eventLang.length > 0) return [eventLang];
   return [defaultEventLanguage];
+};
+
+let _eventTranslations: Map<string, Post[]> | undefined;
+
+/** An event and its translations, one address per language, the event itself first. */
+export const getEventTranslations = async (event: Post): Promise<Array<{ lang: string; path: string }>> => {
+  _eventTranslations ??= groupTranslations(await fetchEvents());
+  return withTranslations(event, _eventTranslations).flatMap((item) =>
+    getEventLanguageCodes(item).map((lang) => ({ lang, path: buildPathForLang(`/${item.permalink}`, lang as SeoLang) }))
+  );
 };
 
 export const getEventsForLanguage = async (lang: string): Promise<Post[]> => {

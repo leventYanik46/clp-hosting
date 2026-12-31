@@ -4,6 +4,7 @@ excerpt: >-
   Un étudiant M-1 ne peut changer d'école que pendant les six premiers mois et prolonger son séjour que dans la limite de trois ans. Les deux exigent un I-539 et un I-20 visé par le DSO.
 category: Immigration Law
 lang: fr
+translationGroup: m-1-transfer-and-extension-rules
 service: m-1-visa
 tags:
   - Immigration

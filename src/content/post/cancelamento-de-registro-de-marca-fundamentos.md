@@ -4,6 +4,7 @@ excerpt: >-
   Um pedido de cancelamento de registro de marca pode se basear em quase qualquer fundamento nos primeiros cinco anos. Depois disso, a lista de fundamentos encolhe muito.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-cancellation-proceeding-grounds
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

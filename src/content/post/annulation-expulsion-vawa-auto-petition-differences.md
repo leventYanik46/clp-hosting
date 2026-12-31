@@ -4,6 +4,7 @@ excerpt: >-
   Devant le tribunal de l'immigration, l'annulation d'expulsion VAWA est un moyen de défense tranché par le juge, avec une règle de trois ans de présence que l'avis de comparution n'interrompt pas.
 category: Immigration Law
 lang: fr
+translationGroup: vawa-cancellation-of-removal-explained
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

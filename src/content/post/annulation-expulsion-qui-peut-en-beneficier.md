@@ -4,6 +4,7 @@ excerpt: >-
   L'annulation d'expulsion n'est accordée que par un juge de l'immigration, à ceux qui remplissent chaque condition. Qui y a droit et ce qu'exige le critère des difficultés.
 category: Immigration Law
 lang: fr
+translationGroup: who-qualifies-cancellation-of-removal
 service: removal-defense
 tags:
   - Immigration

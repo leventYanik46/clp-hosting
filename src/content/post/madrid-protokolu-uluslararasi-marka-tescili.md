@@ -4,6 +4,7 @@ excerpt: >-
   Madrid Protokolü kapsamında USPTO üzerinden yapılan tek bir başvuru onlarca ülkeye ulaşabilir, ancak sonuç beş yıl boyunca ABD markanıza bağlı kalır. Adımlar şöyle.
 category: Intellectual Property
 lang: tr
+translationGroup: madrid-protocol-international-trademark-process
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

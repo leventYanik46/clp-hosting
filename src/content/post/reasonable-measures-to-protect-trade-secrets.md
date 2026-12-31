@@ -4,6 +4,7 @@ excerpt: >-
   Courts ask what you actually did to keep the information secret. Here is the layered checklist, from NDAs and access controls to exit interviews and marking.
 category: Intellectual Property
 lang: en
+translationGroup: reasonable-measures-to-protect-trade-secrets
 service: trade-secret-protection
 tags:
   - Intellectual Property

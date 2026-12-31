@@ -4,6 +4,7 @@ excerpt: >-
   Un plan successoral vieillit sans bruit. Ces événements de vie, changements de patrimoine et réformes législatives signalent que testament, fiducie et bénéficiaires sont à revoir.
 category: Trusts & Estates
 lang: fr
+translationGroup: when-to-update-your-estate-plan
 service: estate-planning
 tags:
   - Estate Planning

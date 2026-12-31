@@ -4,6 +4,7 @@ excerpt: >-
   İltica ve mülteci statüsü sahiplerinin eşleri ve 21 yaşından küçük bekâr çocukları için Form I-730 sunmak üzere iki yılı vardır. Vize numarası ve I-864 yoktur, ancak kurallar katıdır.
 category: Immigration Law
 lang: tr
+translationGroup: i-730-asylee-relative-petition-family
 service: family-reunification
 tags:
   - Immigration

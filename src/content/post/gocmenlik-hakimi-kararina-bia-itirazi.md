@@ -4,6 +4,7 @@ excerpt: >-
   İtiraz bildiriminiz 30 gün içinde Kurul'a ulaşmalıdır ve Form EOIR-26'da belirttiğiniz gerekçeler tüm davayı şekillendirir. BIA itirazları için adım adım rehber.
 category: Immigration Law
 lang: tr
+translationGroup: how-to-appeal-immigration-judge-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

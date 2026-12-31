@@ -4,6 +4,7 @@ excerpt: >-
   Kapanış son adımdır, ancak işin büyük kısmı önceki haftalarda yapılır. Tapu araştırmasından devir senedinin tescile kadar süreci ve işlemlerin en çok nerede takıldığını açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: real-estate-closing-step-by-step
 service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   Virginia, DC y New York dan dos años desde la fecha del fallecimiento para presentar una demanda por muerte injusta, pero los avisos y los trámites sucesorios pueden acortarlo.
 category: Personal Injury Law
 lang: es
+translationGroup: wrongful-death-filing-deadline
 service: wrongful-death
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Evet. Kaynak kod bir yazı eseridir; ancak tescilin ne kadar değerli olacağını depozito kuralları, ticari sır seçenekleri ve versiyon stratejisi belirler. Nasıl olduğunu anlatıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: copyright-registration-for-software
 service: copyright-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Para probar la negligencia debe demostrar deber, incumplimiento, causalidad y daños. Vea qué pruebas sostienen cada elemento y dónde suelen fallar las reclamaciones.
 category: Personal Injury Law
 lang: es
+translationGroup: how-to-prove-negligence-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

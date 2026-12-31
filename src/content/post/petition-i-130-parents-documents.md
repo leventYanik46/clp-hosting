@@ -4,6 +4,7 @@ excerpt: >-
   Une pétition I-130 pour un parent se décide sur dossier. Les preuves à réunir pour une mère, un père absent de l'acte de naissance, un beau-parent et un parent adoptif.
 category: Immigration Law
 lang: fr
+translationGroup: i-130-petition-for-parents-documents
 service: green-card-for-parents
 tags:
   - Immigration

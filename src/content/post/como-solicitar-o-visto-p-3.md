@@ -4,6 +4,7 @@ excerpt: >-
   A petição P-3 passa por um peticionário americano, um sindicato, o USCIS e um consulado. Veja a ordem das etapas e onde o tempo realmente é gasto.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-3-visa-application-steps
 service: p-3-visa
 tags:
   - Immigration

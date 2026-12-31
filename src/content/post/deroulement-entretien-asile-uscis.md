@@ -4,6 +4,7 @@ excerpt: >-
   L'entretien d'asile n'est pas contradictoire, mais il est décisif. Questions de l'agent, accompagnants, règle de l'interprète, pièces à apporter et évaluation de la crédibilité.
 category: Immigration Law
 lang: fr
+translationGroup: asylum-interview-what-to-expect
 service: affirmative-asylum-applications
 tags:
   - Immigration

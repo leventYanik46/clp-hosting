@@ -4,6 +4,7 @@ excerpt: >-
   Bekleyen bir I-485 varken advance parole olmadan ayrılmak dosyayı terk etmek demektir. Form I-131'i, Arrabally kararının neyi koruduğunu ve kimin evde kalması gerektiğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: advance-parole-pending-green-card
 service: travel-and-reentry-permits
 tags:
   - Immigration

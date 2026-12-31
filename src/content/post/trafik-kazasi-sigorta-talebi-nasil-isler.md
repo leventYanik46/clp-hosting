@@ -4,6 +4,7 @@ excerpt: >-
   Trafik kazası sigorta talebi teminat, tedavi, talep dosyası, pazarlık ve rehin hakları aşamalarından geçer. Sıralamayı ve tutarı neyin değiştirdiğini anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: car-accident-insurance-claim-process
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

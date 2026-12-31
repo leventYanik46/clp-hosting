@@ -4,6 +4,7 @@ excerpt: >-
   Structure juridique, assurance, biens insaisissables et fiducies bloquent chacun un type de réclamation différent. Voici comment un chef d'entreprise les superpose avant l'arrivée d'un créancier.
 category: Trusts & Estates
 lang: fr
+translationGroup: asset-protection-for-business-owners
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

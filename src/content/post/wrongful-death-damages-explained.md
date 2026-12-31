@@ -4,6 +4,7 @@ excerpt: >-
   Wrongful death damages cover lost income, lost services, funeral costs, and in Virginia the family's grief. Here is what each state allows and how it is proved.
 category: Personal Injury Law
 lang: en
+translationGroup: wrongful-death-damages-explained
 service: wrongful-death
 tags:
   - Personal Injury

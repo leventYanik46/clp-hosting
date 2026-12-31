@@ -4,6 +4,7 @@ excerpt: >-
   Cumplir tres criterios es el primer paso. El segundo pregunta si todo el expediente demuestra un reconocimiento sostenido. Cómo aplica USCIS la revisión final de méritos de Kazarian.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1a-final-merits-determination
 service: eb-1a-green-card
 tags:
   - Immigration

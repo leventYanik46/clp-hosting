@@ -1,12 +1,13 @@
 ---
-title: "Como los profesionales de la salud pueden trabajar en Estados Unidos"
+title: "Cómo los profesionales de la salud pueden trabajar en Estados Unidos"
 excerpt: >-
-  Medicos, enfermeros y otros profesionales de la salud necesitan validar sus
-  credenciales, cumplir examenes y obtener la visa adecuada para trabajar en
-  Estados Unidos. Esta guia resume equivalencias, licencias estatales y opciones
+  Médicos, enfermeros y otros profesionales de la salud necesitan validar sus
+  credenciales, cumplir exámenes y obtener la visa adecuada para trabajar en
+  Estados Unidos. Esta guía resume equivalencias, licencias estatales y opciones
   migratorias frecuentes.
-category: Inmigracion
+category: Inmigración
 lang: es
+translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law
 image: /images/pexels-pixabay-40568.jpg
 imageWidth: 3000
@@ -16,55 +17,55 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/es/como-los-profesionales-de-la-salud-pueden-trabajar-en-estados-unidos
   description: >-
-    Guia para profesionales de la salud que buscan trabajar en Estados Unidos
+    Guía para profesionales de la salud que buscan trabajar en Estados Unidos
     con visa, equivalencia y licencia profesional.
   title: "Visas para profesionales de la salud"
 seo:
   description: >-
-    Guia para profesionales de la salud que buscan trabajar en Estados Unidos
+    Guía para profesionales de la salud que buscan trabajar en Estados Unidos
     con visa, equivalencia y licencia profesional.
   canonicalOverride: >-
     https://capitollawpartners.com/es/como-los-profesionales-de-la-salud-pueden-trabajar-en-estados-unidos
-  title: "Como trabajar en EE. UU. como profesional de la salud"
+  title: "Cómo trabajar en EE. UU. como profesional de la salud"
 ---
-## Como los profesionales de la salud pueden trabajar en Estados Unidos
+## Cómo los profesionales de la salud pueden trabajar en Estados Unidos
 
-Estados Unidos mantiene una demanda constante de personal medico y sanitario calificado. Para medicos, enfermeros y otros especialistas formados en el extranjero, trabajar en este mercado exige mucho mas que una oferta laboral: tambien requiere equivalencias academicas, examenes, licencias estatales y la visa correcta.
+Estados Unidos mantiene una demanda constante de personal médico y sanitario calificado. Para médicos, enfermeros y otros especialistas formados en el extranjero, trabajar en este mercado exige mucho más que una oferta laboral: también requiere equivalencias académicas, exámenes, licencias estatales y la visa correcta.
 
-### **Paso 1: equivalencia y verificacion de credenciales**
+### **Paso 1: equivalencia y verificación de credenciales**
 
-Los profesionales de la salud deben validar su formacion:
+Los profesionales de la salud deben validar su formación:
 
-* **Medicos:** normalmente presentan **USMLE** y obtienen certificacion de **ECFMG**.
-* **Enfermeros:** suelen pasar por evaluacion de **CGFNS** y luego presentan **NCLEX-RN**.
-* **Farmaceuticos, dentistas y fisioterapeutas:** pueden necesitar cursos o examenes adicionales segun el estado.
+* **Médicos:** normalmente presentan **USMLE** y obtienen certificación de **ECFMG**.
+* **Enfermeros:** suelen pasar por evaluación de **CGFNS** y luego presentan **NCLEX-RN**.
+* **Farmacéuticos, dentistas y fisioterapeutas:** pueden necesitar cursos o exámenes adicionales según el estado.
 
 ### **Paso 2: elegir la visa adecuada**
 
-Entre las categorias mas utilizadas se encuentran:
+Entre las categorías más utilizadas se encuentran:
 
-* **H-1B:** para puestos especializados que cumplen con los requisitos de la categoria.
+* **H-1B:** para puestos especializados que cumplen con los requisitos de la categoría.
 * **EB-3:** muy utilizada para enfermeros patrocinados por hospitales o centros de salud.
-* **J-1:** frecuente en residencias medicas y programas de formacion.
-* **Otras vias de empleo:** dependen de la especialidad, el empleador y la experiencia del candidato.
+* **J-1:** frecuente en residencias médicas y programas de formación.
+* **Otras vías de empleo:** dependen de la especialidad, el empleador y la experiencia del candidato.
 
 ### **Paso 3: licencia estatal**
 
-Cada estado regula la practica sanitaria de manera independiente. Por ello, despues de aprobar los examenes nacionales, el profesional debe:
+Cada estado regula la práctica sanitaria de manera independiente. Por ello, después de aprobar los exámenes nacionales, el profesional debe:
 
 * solicitar licencia estatal;
-* cumplir requisitos locales de experiencia o formacion continua;
+* cumplir requisitos locales de experiencia o formación continua;
 * mantener el cumplimiento normativo para no afectar su estatus.
 
-### **Paso 4: oportunidades y desafios**
+### **Paso 4: oportunidades y desafíos**
 
-Trabajar en salud en Estados Unidos puede ofrecer salarios competitivos y gran proyeccion profesional, pero tambien implica:
+Trabajar en salud en Estados Unidos puede ofrecer salarios competitivos y gran proyección profesional, pero también implica:
 
-* preparacion larga de examenes;
+* preparación larga de exámenes;
 * tiempos de espera migratorios;
 * costos de equivalencia y licencia;
-* adaptacion al sistema sanitario y laboral estadounidense.
+* adaptación al sistema sanitario y laboral estadounidense.
 
-En **[Capitol Law Partners](/es)** ayudamos a los profesionales de la salud a estructurar el componente migratorio del proceso, desde la visa hasta la coordinacion con los requisitos de licencia.
+En **[Capitol Law Partners](/es)** ayudamos a los profesionales de la salud a estructurar el componente migratorio del proceso, desde la visa hasta la coordinación con los requisitos de licencia.
 
 *¿Necesita ayuda con este tema? Consulte nuestra página de [Derecho Migratorio](/es/practice-area/immigration-law) o [programe una consulta](/es/schedule).*

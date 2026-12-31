@@ -4,6 +4,7 @@ excerpt: >-
   L'une apporte des preuves nouvelles, l'autre soutient que la décision est erronée. Délais, conditions et stratégie des requêtes en réouverture et en réexamen.
 category: Immigration Law
 lang: fr
+translationGroup: motion-to-reopen-vs-motion-to-reconsider
 service: bia-appeals-and-motions
 tags:
   - Immigration

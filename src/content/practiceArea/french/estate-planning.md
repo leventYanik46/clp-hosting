@@ -39,10 +39,10 @@ post:
   image: ~/assets/images/estate-img.jpg
   content: >
     <ul>
-      <li>Planification successorale et protection du patrimoine</li>
-      <li>Testaments, trusts et gestion d’inventaire</li>
-      <li>Tutelle légale</li>
-      <li>Curatelle</li>
+      <li><a href="/fr/practice-area/key-services/estate-planning-asset-protection">Planification successorale et protection du patrimoine</a></li>
+      <li><a href="/fr/practice-area/key-services/wills-trusts-probate-administration">Testaments, trusts et gestion d’inventaire</a></li>
+      <li><a href="/fr/practice-area/key-services/legal-guardianship">Tutelle légale</a></li>
+      <li><a href="/fr/practice-area/key-services/conservatorship">Curatelle</a></li>
     </ul>
 
 

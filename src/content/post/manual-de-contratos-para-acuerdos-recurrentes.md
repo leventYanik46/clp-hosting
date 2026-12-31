@@ -4,6 +4,7 @@ excerpt: >-
   Si su equipo negocia el mismo acuerdo cada mes, un manual de contratos con posiciones estándar, alternativas y reglas de aprobación convierte semanas en días.
 category: Corporate & Business Law
 lang: es
+translationGroup: contract-playbook-for-recurring-deals
 service: contract-review-and-executive-counsel
 tags:
   - Business law

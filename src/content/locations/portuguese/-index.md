@@ -70,12 +70,12 @@ metadata:
   title: Nossos Escritórios | Capitol Law Partners
   description: >-
     Encontre nossos escritórios de imigração, direito empresarial e marcas perto
-    de você. Veja endereços, horários e direções para agendar uma consulta
+    de você. Veja endereços e como chegar para agendar uma consulta
     presencial.
 seo:
   title: Nossos Escritórios | Capitol Law Partners
   description: >-
     Encontre nossos escritórios de imigração, direito empresarial e marcas perto
-    de você. Veja endereços, horários e direções para agendar uma consulta
+    de você. Veja endereços e como chegar para agendar uma consulta
     presencial.
 ---

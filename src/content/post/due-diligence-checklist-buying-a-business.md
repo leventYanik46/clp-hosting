@@ -4,6 +4,7 @@ excerpt: >-
   Due diligence when buying a business means reading contracts, records, and liabilities before you commit. Here is what to request and what the findings change.
 category: Corporate & Business Law
 lang: en
+translationGroup: due-diligence-checklist-buying-a-business
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

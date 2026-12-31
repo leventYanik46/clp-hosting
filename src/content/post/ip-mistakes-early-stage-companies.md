@@ -4,6 +4,7 @@ excerpt: >-
   Unsigned founder assignments, uncleared brand names, open-source contamination, and lapsed filings cost startups at the worst time. Here is how to catch each.
 category: Intellectual Property
 lang: en
+translationGroup: ip-mistakes-early-stage-companies
 service: ip-law
 tags:
   - Intellectual Property

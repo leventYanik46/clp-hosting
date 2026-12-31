@@ -4,6 +4,7 @@ excerpt: >-
   La plupart des RFE et des refus L-1B tiennent à quelques problèmes, au premier rang desquels une preuve insuffisante des connaissances spécialisées. Ce qui échoue et comment y répondre.
 category: Business Immigration Law
 lang: fr
+translationGroup: l-1b-rfe-denial-reasons
 service: l-1b-visa
 tags:
   - Immigration

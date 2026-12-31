@@ -4,6 +4,7 @@ excerpt: >-
   El I-601A perdona la presencia ilegal antes de que usted viaje a su entrevista consular. Quién califica, qué es la dificultad extrema y dónde fallan los casos.
 category: Immigration Law
 lang: es
+translationGroup: i-601a-provisional-waiver-explained
 service: family-based-immigration
 tags:
   - Immigration

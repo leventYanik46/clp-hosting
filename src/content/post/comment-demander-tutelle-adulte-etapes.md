@@ -4,6 +4,7 @@ excerpt: >-
   Demander la tutelle d'un adulte exige une évaluation de capacité, une requête, la notification aux proches et une audience. Les étapes dans l'ordre et les points de blocage.
 category: Trusts & Estates
 lang: fr
+translationGroup: how-to-file-adult-guardianship-petition
 service: legal-guardianship
 tags:
   - Estate Planning

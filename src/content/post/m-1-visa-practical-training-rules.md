@@ -4,6 +4,7 @@ excerpt: >-
   M-1 students cannot work during their program. Practical training comes only after completion, one month per four months of study, up to six months total.
 category: Immigration Law
 lang: en
+translationGroup: m-1-visa-practical-training-rules
 service: m-1-visa
 tags:
   - Immigration

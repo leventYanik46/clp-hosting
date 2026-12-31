@@ -4,6 +4,7 @@ excerpt: >-
   To become a conservator for a parent you must prove incapacity, show you are suitable, post a bond and file an inventory. The sequence and the prep work.
 category: Trusts & Estates
 lang: en
+translationGroup: how-to-become-conservator-for-parent
 service: conservatorship
 tags:
   - Estate Planning

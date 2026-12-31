@@ -5,14 +5,14 @@ metadata:
   title: "Avocat en immigration à New York, NY | Capitol Law Partners"
   description: >-
     Avocats en immigration et en droit des affaires au 14 Wall Street, à
-    Manhattan. Investisseurs E-2, visas L-1 et O-1, EB-2 NIW, cartes vertes
-    familiales, asile et mandamus.
+    Manhattan. Visas E-2, L-1 et O-1, EB-2 NIW, cartes vertes familiales, asile
+    et mandamus.
 seo:
   title: "Avocat en immigration à New York, NY | Capitol Law Partners"
   description: >-
     Avocats en immigration et en droit des affaires au 14 Wall Street, à
-    Manhattan. Investisseurs E-2, visas L-1 et O-1, EB-2 NIW, cartes vertes
-    familiales, asile et mandamus.
+    Manhattan. Visas E-2, L-1 et O-1, EB-2 NIW, cartes vertes familiales, asile
+    et mandamus.
   schema:
     mode: merge
     includeBreadcrumbs: true

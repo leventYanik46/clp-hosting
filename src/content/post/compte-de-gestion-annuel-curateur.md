@@ -4,6 +4,7 @@ excerpt: >-
   Le compte de gestion annuel d'un curateur doit retracer chaque dollar entré et sorti, pièces à l'appui, à partir de l'inventaire. Son contenu et qui l'examine.
 category: Trusts & Estates
 lang: fr
+translationGroup: conservator-annual-accounting-requirements
 service: conservatorship
 tags:
   - Estate Planning

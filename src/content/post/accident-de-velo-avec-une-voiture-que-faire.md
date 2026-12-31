@@ -4,6 +4,7 @@ excerpt: >-
   La première semaine après un accident de vélo avec une voiture décide de l'essentiel du dossier. Obtenez le rapport, gardez le vélo en l'état et sécurisez vite les vidéos.
 category: Personal Injury Law
 lang: fr
+translationGroup: bicycle-accident-with-car-next-steps
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

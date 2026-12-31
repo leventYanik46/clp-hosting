@@ -3,8 +3,8 @@ metadata:
   title: "Advogado de Visto de Investidor | E-1, E-2, EB-5 e EB-1C"
   description: >-
     Advogados de visto de investidor para casos E-1, E-2, EB-5 e EB-1C,
-    inclusive investidores turcos de tratado. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    inclusive de investidores turcos. Escritórios em Washington DC, Virgínia e
+    Nova York.
 hero:
   tagline: Fale Conosco
   title: Vamos conversar!
@@ -167,8 +167,8 @@ seo:
   title: "Advogado de Visto de Investidor | E-1, E-2, EB-5 e EB-1C"
   description: >-
     Advogados de visto de investidor para casos E-1, E-2, EB-5 e EB-1C,
-    inclusive investidores turcos de tratado. Escritórios em Washington DC,
-    Virgínia e Nova York.
+    inclusive de investidores turcos. Escritórios em Washington DC, Virgínia e
+    Nova York.
   schema:
     mode: merge
     includeBreadcrumbs: true

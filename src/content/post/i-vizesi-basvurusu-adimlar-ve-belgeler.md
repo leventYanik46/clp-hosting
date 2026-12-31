@@ -4,6 +4,7 @@ excerpt: >-
   I vizesi için USCIS'e dilekçe sunulmaz. DS-160, işveren mektubu ve basın kartıyla doğrudan konsolosluğa başvurursunuz. Süreci sırasıyla açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: i-visa-application-steps-documents
 service: i-visa
 tags:
   - Immigration

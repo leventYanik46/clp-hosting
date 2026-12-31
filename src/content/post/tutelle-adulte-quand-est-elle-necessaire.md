@@ -4,6 +4,7 @@ excerpt: >-
   Le tribunal ne nomme un tuteur pour un adulte que si celui-ci ne peut plus décider en sécurité et qu'aucune mesure moins restrictive ne suffit. Le critère et les alternatives.
 category: Trusts & Estates
 lang: fr
+translationGroup: when-adult-needs-court-appointed-guardian
 service: legal-guardianship
 tags:
   - Estate Planning

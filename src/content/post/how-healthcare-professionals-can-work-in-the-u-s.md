@@ -3,6 +3,7 @@ title: Apply for a US Visa As a Healthcare Professionals
 excerpt: ' Foreign doctors, nurses, and healthcare professionals can work in the U.S. through visa sponsorship, credential verification, and state licensing. Capitol Law Partners offers legal guidance throughout this process.'
 category: 'Immigration '
 lang: en
+translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law
 image: /images/pexels-pixabay-40568.jpg
 imageWidth: 3000

@@ -4,6 +4,7 @@ excerpt: >-
   En Virginie, à DC et à New York, seul le représentant successoral peut intenter une action pour décès injustifié. Qui en bénéficie et comment ce représentant est désigné.
 category: Personal Injury Law
 lang: fr
+translationGroup: who-can-file-wrongful-death-claim
 service: wrongful-death
 tags:
   - Personal Injury

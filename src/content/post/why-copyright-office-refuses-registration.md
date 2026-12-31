@@ -4,6 +4,7 @@ excerpt: >-
   Short phrases, ideas, useful articles, and AI-generated material are the usual reasons a copyright registration is refused. Here is each and what to do next.
 category: Intellectual Property
 lang: en
+translationGroup: why-copyright-office-refuses-registration
 service: copyright-registration
 tags:
   - Intellectual Property

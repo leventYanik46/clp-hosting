@@ -4,6 +4,7 @@ excerpt: >-
   Le visa I s'adresse aux journalistes et aux équipes dont le travail est informatif et essentiel à un média étranger basé hors des États-Unis. Comment les agents appliquent ce critère.
 category: Business Immigration Law
 lang: fr
+translationGroup: who-qualifies-i-visa-foreign-media
 service: i-visa
 tags:
   - Immigration

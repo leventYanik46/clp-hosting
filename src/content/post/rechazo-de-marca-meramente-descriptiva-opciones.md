@@ -4,6 +4,7 @@ excerpt: >-
   Un rechazo por marca meramente descriptiva bajo la Sección 2(e)(1) tiene tres respuestas: alegar que es sugestiva, probar distintividad adquirida o usar el Registro Suplementario.
 category: Intellectual Property
 lang: es
+translationGroup: merely-descriptive-trademark-refusal-options
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

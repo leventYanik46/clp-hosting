@@ -1,10 +1,10 @@
 ---
 metadata:
-  title: "Abogado de mandamus migratorio | Writ of mandamus por demoras de USCIS"
+  title: "Abogado de mandamus migratorio | Writ of mandamus USCIS"
   description: >-
     Abogados de writ of mandamus que demandan a USCIS y al Departamento de
-    Estado por demoras en casos de green card, visa, asilo y ciudadanía.
-    Oficinas en DC, VA y NY.
+    Estado por demoras en green cards, visas, asilo y ciudadanía. Oficinas en
+    DC, VA y NY.
 hero:
   tagline: Contáctenos
   title: ¡Conectemos!
@@ -136,11 +136,11 @@ faq:
       representamos a solicitantes en todo Estados Unidos y en el extranjero.
       Ofrecemos consultas por teléfono y por video.
 seo:
-  title: "Abogado de mandamus migratorio | Writ of mandamus por demoras de USCIS"
+  title: "Abogado de mandamus migratorio | Writ of mandamus USCIS"
   description: >-
     Abogados de writ of mandamus que demandan a USCIS y al Departamento de
-    Estado por demoras en casos de green card, visa, asilo y ciudadanía.
-    Oficinas en DC, VA y NY.
+    Estado por demoras en green cards, visas, asilo y ciudadanía. Oficinas en
+    DC, VA y NY.
   schema:
     mode: merge
     includeBreadcrumbs: true

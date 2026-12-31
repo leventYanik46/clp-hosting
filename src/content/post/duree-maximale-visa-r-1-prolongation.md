@@ -4,6 +4,7 @@ excerpt: >-
   Un R-1 est accordé pour 30 mois au plus, prolongeable une fois jusqu'à cinq ans au total, puis exige un an à l'étranger avant toute réutilisation. Voici comment le compteur tourne.
 category: Business Immigration Law
 lang: fr
+translationGroup: r-1-visa-maximum-stay-extensions
 service: r-1-visa
 tags:
   - Immigration

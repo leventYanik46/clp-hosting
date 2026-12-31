@@ -13,6 +13,7 @@ import {
   getOgLocaleForLang,
   stripLangPrefix,
 } from '~/data/seo';
+import { getUiText } from '~/utils/uiText';
 
 export const prerender = true;
 
@@ -26,7 +27,8 @@ const { page, category, lang } = Astro.props as Props;
 
 const currentPage = page.currentPage ?? 1;
 const categoryTitle = category.title.trim();
-const languageLabel = lang ? lang.toUpperCase() : 'EN';
+const uiText = getUiText(Astro.url.pathname);
+const pageLabel = currentPage > 1 ? uiText.page(currentPage) : '';
 const siteUrl = String(Astro.site ?? 'https://capitollawpartners.com');
 const { routePath } = stripLangPrefix(Astro.url.pathname);
 const availableLanguageCodes = await getBlogLanguageCodesForCategoryPage(category.slug, currentPage);
@@ -41,8 +43,8 @@ const languageAlternates = buildLanguageAlternatesForLangs(
 const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, alternateLanguageCodes, false);
 
 const metadata = {
-  title: `Category '${categoryTitle}' ${currentPage > 1 ? ` - Page ${currentPage}` : ''}`,
-  description: `Browse ${categoryTitle} articles from Capitol Law Partners (${languageLabel})${currentPage > 1 ? `, page ${currentPage}` : ''}.`,
+  title: [uiText.articlesTitle(categoryTitle), pageLabel].filter(Boolean).join(' - '),
+  description: [uiText.articlesDescription(categoryTitle), pageLabel && `${pageLabel}.`].filter(Boolean).join(' '),
   robots: {
     index: blogCategoryRobots?.index,
     follow: blogCategoryRobots?.follow,
@@ -59,7 +61,13 @@ const seo = {
 };
 ---
 
-<Layout metadata={metadata} seo={seo} languageAlternates={languageAlternates} ogLocaleAlternates={ogLocaleAlternates}>
+<Layout
+  metadata={metadata}
+  seo={seo}
+  languageAlternates={languageAlternates}
+  ogLocaleAlternates={ogLocaleAlternates}
+  breadcrumb={{ title: categoryTitle }}
+>
   <section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-4xl">
     <Headline>{categoryTitle}</Headline>
     <BlogList posts={page.data} lang={lang} />

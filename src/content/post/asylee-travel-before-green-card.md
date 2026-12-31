@@ -4,6 +4,7 @@ excerpt: >-
   Asylees can travel on a refugee travel document, but a trip home or a renewed passport can put asylum at risk. What to carry, where not to go, and the clock.
 category: Immigration Law
 lang: en
+translationGroup: asylee-travel-before-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

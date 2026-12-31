@@ -4,6 +4,7 @@ excerpt: >-
   Antes de levantar capital, ordene la tabla de capitalización, las cesiones de PI, los registros corporativos y el cumplimiento en valores. Los inversionistas revisarán cada punto.
 category: General Counsel & Advisory
 lang: es
+translationGroup: legal-prep-before-raising-capital
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

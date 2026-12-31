@@ -4,6 +4,7 @@ excerpt: >-
   O prazo de um ano do asilo tem duas exceções previstas em lei: mudança de circunstâncias e circunstâncias extraordinárias. O que cada uma cobre e como prová-la.
 category: Immigration Law
 lang: pt
+translationGroup: one-year-asylum-deadline-exceptions
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

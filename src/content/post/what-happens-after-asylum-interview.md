@@ -4,6 +4,7 @@ excerpt: >-
   After the asylum interview, USCIS can grant asylum, refer you to immigration court, or issue a notice of intent to deny. What each means and what comes next.
 category: Immigration Law
 lang: en
+translationGroup: what-happens-after-asylum-interview
 service: affirmative-asylum-applications
 tags:
   - Immigration

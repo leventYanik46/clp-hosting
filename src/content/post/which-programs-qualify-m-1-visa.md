@@ -4,6 +4,7 @@ excerpt: >-
   An M-1 visa requires an SEVP-certified vocational program with a full course of study: 12 credit hours, or 18 to 22 clock hours a week. Here is what counts.
 category: Immigration Law
 lang: en
+translationGroup: which-programs-qualify-m-1-visa
 service: m-1-visa
 tags:
   - Immigration

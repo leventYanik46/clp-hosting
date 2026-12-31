@@ -4,6 +4,7 @@ excerpt: >-
   Não ignore a carta e não responda com raiva. Anote o prazo, preserve os registros, verifique os direitos de quem enviou e escolha uma das quatro respostas possíveis.
 category: Intellectual Property
 lang: pt
+translationGroup: received-cease-and-desist-letter-next-steps
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

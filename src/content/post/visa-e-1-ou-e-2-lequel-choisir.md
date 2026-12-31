@@ -4,6 +4,7 @@ excerpt: >-
   L'E-1 évalue votre commerce, l'E-2 votre investissement. Presque toutes les autres règles sont communes : le choix dépend donc du dossier le plus solide.
 category: Business Immigration Law
 lang: fr
+translationGroup: e-1-vs-e-2-treaty-visa
 service: e-1-visa
 tags:
   - Immigration

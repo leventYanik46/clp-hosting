@@ -4,6 +4,7 @@ excerpt: >-
   Haksız ölüm davası tereke sürecinden geçer: terekenin açılması, bir temsilcinin atanması, her sulhün mahkemece onaylanması ve paranın aileye dağıtılması.
 category: Personal Injury Law
 lang: tr
+translationGroup: wrongful-death-claim-and-probate
 service: wrongful-death
 tags:
   - Personal Injury

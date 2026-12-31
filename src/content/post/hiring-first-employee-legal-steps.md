@@ -4,6 +4,7 @@ excerpt: >-
   Hiring your first employee means an EIN, payroll tax accounts, Form I-9, new-hire reporting, workers' comp, and a clear offer letter. Here is the order.
 category: General Counsel & Advisory
 lang: en
+translationGroup: hiring-first-employee-legal-steps
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

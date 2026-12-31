@@ -4,6 +4,7 @@ excerpt: >-
   In Virginia and DC, any share of fault can erase an injury claim. Learn how the rule works, the exceptions, and how New York's comparative rule differs.
 category: Personal Injury Law
 lang: en
+translationGroup: contributory-negligence-virginia-dc-explained
 service: personal-injury-law
 tags:
   - Personal Injury

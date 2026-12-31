@@ -4,6 +4,7 @@ excerpt: >-
   Bölgesel merkez projelerinde dolaylı istihdam da sayılır; doğrudan EB-5 size kontrol verir ancak on W-2 istihdamı gerektirir. İki yapıyı nasıl tartacağınızı açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: regional-center-vs-direct-eb-5
 service: eb-5-green-card
 tags:
   - Immigration

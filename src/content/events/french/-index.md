@@ -1,10 +1,10 @@
 ---
-title: Evenements
-subtitle: Decouvrez nos prochains evenements et annonces.
+title: Événements
+subtitle: Découvrez nos prochains événements et annonces.
 metadata:
-  title: Evenements | Capitol Law Partners
-  description: Decouvrez les prochains evenements, annonces et programmes speciaux de Capitol Law Partners.
+  title: Événements | Capitol Law Partners
+  description: Découvrez les prochains événements, annonces et programmes spéciaux de Capitol Law Partners.
 seo:
-  title: Evenements | Capitol Law Partners
-  description: Decouvrez les prochains evenements, annonces et programmes speciaux de Capitol Law Partners.
+  title: Événements | Capitol Law Partners
+  description: Découvrez les prochains événements, annonces et programmes spéciaux de Capitol Law Partners.
 ---

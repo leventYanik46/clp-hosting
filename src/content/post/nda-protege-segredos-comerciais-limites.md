@@ -4,6 +4,7 @@ excerpt: >-
   O NDA é necessário, mas raramente suficiente. Cláusulas de marcação, prazos fixos, cláusulas de resíduos e a falta do aviso ao denunciante podem enfraquecer a proteção.
 category: Intellectual Property
 lang: pt
+translationGroup: nda-trade-secret-protection-limits
 service: trade-secret-protection
 tags:
   - Intellectual Property

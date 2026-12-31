@@ -4,6 +4,7 @@ excerpt: >-
   Telif Hakkı Ofisi'nin eCO sistemi bir başvuru formu, bir depozito nüshası ve bir harç ister. Her adımı, önemli seçimleri ve yürürlük tarihini neyin belirlediğini anlatıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: how-to-register-a-copyright-online
 service: copyright-registration
 tags:
   - Intellectual Property

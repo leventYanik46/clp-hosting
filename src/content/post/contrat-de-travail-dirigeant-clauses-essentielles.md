@@ -4,6 +4,7 @@ excerpt: >-
   Pour un dirigeant, le contrat compte surtout au moment de la sortie. Juste motif, motif légitime, indemnité de départ, capital et clauses restrictives à régler d'emblée.
 category: Corporate & Business Law
 lang: fr
+translationGroup: executive-employment-agreement-key-terms
 service: contract-review-and-executive-counsel
 tags:
   - Business law

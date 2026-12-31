@@ -4,6 +4,7 @@ excerpt: >-
   Un litige entre associés se termine en général par un rachat, une sortie négociée ou un procès. Votre accord d'exploitation et les devoirs fiduciaires dictent la voie réaliste.
 category: Corporate & Business Law
 lang: fr
+translationGroup: business-partner-dispute-options
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

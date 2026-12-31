@@ -4,6 +4,7 @@ excerpt: >-
   Una disputa entre socios suele terminar en una compra de participación, una salida negociada o un juicio. Su acuerdo operativo y los deberes fiduciarios definen qué es realista.
 category: Corporate & Business Law
 lang: es
+translationGroup: business-partner-dispute-options
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

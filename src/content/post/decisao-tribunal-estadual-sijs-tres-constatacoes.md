@@ -4,6 +4,7 @@ excerpt: >-
   O USCIS examina a decisão do tribunal da infância e juventude em busca de três constatações e dos fatos por trás delas. Veja o que ela deve conter e quais tribunais podem emiti-la.
 category: Immigration Law
 lang: pt
+translationGroup: sijs-state-court-order-findings
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   USCIS bir vatandaşlık başvurusunu mülakattan sonraki 120 gün içinde karara bağlamazsa, federal kanun N-400 başvurunuzu bölge mahkemesine taşımanıza olanak tanır. İşleyişi.
 category: Immigration Law
 lang: tr
+translationGroup: n-400-120-day-rule-after-interview
 service: immigration-mandamus
 tags:
   - Immigration

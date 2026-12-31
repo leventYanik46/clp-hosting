@@ -3,7 +3,8 @@ metadata:
   title: "Avocat green card par l'asile | Formulaire I-485 pour asilés"
   description: >-
     Avocats pour la green card des bénéficiaires de l'asile : I-485 un an après
-    l'asile, dérogations, voyages et famille. Bureaux à Washington DC, en Virginie et à New York.
+    l'asile, dérogations et famille. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -177,7 +178,8 @@ seo:
   title: "Avocat green card par l'asile | Formulaire I-485 pour asilés"
   description: >-
     Avocats pour la green card des bénéficiaires de l'asile : I-485 un an après
-    l'asile, dérogations, voyages et famille. Bureaux à Washington DC, en Virginie et à New York.
+    l'asile, dérogations et famille. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

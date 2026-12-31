@@ -4,6 +4,7 @@ excerpt: >-
   A bond denial on the merits goes to the BIA. A refusal to hold the hearing at all often calls for habeas corpus in federal court. How to tell them apart.
 category: Immigration Law
 lang: en
+translationGroup: bond-hearing-denied-habeas-corpus
 service: habeas-corpus
 tags:
   - Immigration

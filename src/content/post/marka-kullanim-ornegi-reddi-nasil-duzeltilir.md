@@ -4,6 +4,7 @@ excerpt: >-
   Marka kullanım örneği reddi, USPTO'nun markanızı gerçek bir kullanımda görmediği anlamına gelir. Yaygın nedenler, kabul edilebilir bir örnek ve sorunun çözümü.
 category: Intellectual Property
 lang: tr
+translationGroup: trademark-specimen-refusal-how-to-fix
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

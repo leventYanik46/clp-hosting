@@ -4,7 +4,8 @@ excerpt: >-
   Comparing the three main tools for pushing a stuck immigration case: mandamus, congressional inquiries, and the USCIS ombudsman.
 category: Immigration Law
 lang: en
-author: "Attorney Sena Sahin"
+translationGroup: mandamus-vs-congressional-inquiry
+author: Sena Sahin
 tags:
   - Immigration
 image: /images/mandamus-vs-congressional-inquiry.jpg

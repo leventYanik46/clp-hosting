@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado para Office Action de Marca | Respostas a Recusas do USPTO"
+  title: "Advogado para Office Action de Marca | Respostas ao USPTO"
   description: >-
     Advogados que respondem a office actions de marcas: recusas do USPTO,
     decisões finais e recursos. Escritórios em Washington DC, Virgínia e Nova York.
@@ -179,7 +179,7 @@ faq:
       ser superada agora e você quer proteção registrada enquanto a
       distintividade se constrói pelo uso.
 seo:
-  title: "Advogado para Office Action de Marca | Respostas a Recusas do USPTO"
+  title: "Advogado para Office Action de Marca | Respostas ao USPTO"
   description: >-
     Advogados que respondem a office actions de marcas: recusas do USPTO,
     decisões finais e recursos. Escritórios em Washington DC, Virgínia e Nova York.

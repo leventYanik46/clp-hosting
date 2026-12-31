@@ -4,6 +4,7 @@ excerpt: >-
   Après l'asile, on peut voyager avec un titre de voyage de réfugié, mais un retour au pays ou un passeport renouvelé peut compromettre l'asile. Document, destinations, délai.
 category: Immigration Law
 lang: fr
+translationGroup: asylee-travel-before-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

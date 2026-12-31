@@ -71,12 +71,12 @@ metadata:
   title: Nuestras Oficinas | Capitol Law Partners
   description: >-
     Encuentre nuestras oficinas de derecho migratorio, comercial y de marcas
-    cerca de usted. Revise direcciones, horarios e indicaciones para programar
-    una consulta presencial.
+    cerca de usted. Revise direcciones e indicaciones para llegar y programe una
+    consulta.
 seo:
   title: Nuestras Oficinas | Capitol Law Partners
   description: >-
     Encuentre nuestras oficinas de derecho migratorio, comercial y de marcas
-    cerca de usted. Revise direcciones, horarios e indicaciones para programar
-    una consulta presencial.
+    cerca de usted. Revise direcciones e indicaciones para llegar y programe una
+    consulta.
 ---

@@ -4,6 +4,7 @@ excerpt: >-
   O genitor que entrou legalmente pode obter o green card sem sair do país. Veja quem se qualifica, a questão da intenção na entrada, o pacote do protocolo e o que vem depois.
 category: Immigration Law
 lang: pt
+translationGroup: adjustment-of-status-for-parents
 service: green-card-for-parents
 tags:
   - Immigration

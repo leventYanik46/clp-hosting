@@ -4,6 +4,7 @@ excerpt: >-
   H-3 eğitim planı hedefleri, takvimi, gözetimi, sınıf içi ve iş başında eğitim saatlerini ve üretken işin payını belirtmelidir. Belirsiz planlar reddedilir.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-3-training-plan-requirements
 service: h-3-visa
 tags:
   - Immigration

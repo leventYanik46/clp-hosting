@@ -4,6 +4,7 @@ excerpt: >-
   Plusieurs polices peuvent couvrir un piéton ou un cycliste blessé : la responsabilité civile du conducteur, votre propre assurance auto, le no-fault à New York et l'assurance santé.
 category: Personal Injury Law
 lang: fr
+translationGroup: which-insurance-pays-pedestrian-cyclist-injury
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

@@ -104,7 +104,7 @@ seo:
       - /pt/registro-de-direitos-autorais-de-software
       - /pt/direitos-autorais-sao-automaticos-por-que-registrar
       - /pt/como-registrar-direitos-autorais-online-nos-eua
-  title: "Registro de Direitos Autorais | Servicos Juridicos da Capitol Law Partners"
+  title: "Registro de Direitos Autorais | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Registre obras criativas para garantir titularidade, evitar infrações e
     maximizar opções de defesa.

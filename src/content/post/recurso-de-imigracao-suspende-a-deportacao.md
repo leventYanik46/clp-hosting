@@ -4,6 +4,7 @@ excerpt: >-
   O recurso tempestivo ao Conselho de Apelações de Imigração suspende a remoção automaticamente. A petição de revisão, a moção de reabertura e a ação federal, não.
 category: Immigration Law
 lang: pt
+translationGroup: does-immigration-appeal-stop-deportation
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

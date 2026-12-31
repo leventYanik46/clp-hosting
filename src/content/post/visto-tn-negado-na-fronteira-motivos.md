@@ -4,6 +4,7 @@ excerpt: >-
   A maioria das recusas de TN vem de um cargo que não corresponde à profissão listada, de uma carta vaga do empregador ou de dúvidas sobre a intenção. Veja como corrigir cada uma.
 category: Business Immigration Law
 lang: pt
+translationGroup: tn-visa-denied-at-border-reasons
 service: tn-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   İhmali kanıtlamak için özen yükümlülüğünü, ihlali, illiyet bağını ve zararı göstermeniz gerekir. Her unsuru taşıyan deliller ve taleplerin genellikle zayıf düştüğü noktalar.
 category: Personal Injury Law
 lang: tr
+translationGroup: how-to-prove-negligence-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

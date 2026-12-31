@@ -4,6 +4,7 @@ excerpt: >-
   A busca preliminar filtra conflitos óbvios na base do USPTO. A busca completa de marca alcança fontes estaduais, de common law e da web. Quando usar cada uma.
 category: Intellectual Property
 lang: pt
+translationGroup: knockout-search-vs-comprehensive-trademark-search
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

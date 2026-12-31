@@ -4,6 +4,7 @@ excerpt: >-
   Belirli bir sosyal grup değişmez bir özelliği paylaşmalı, belirgin biçimde tanımlanmalı ve toplumda ayırt edilebilir olmalıdır. Testin işleyişi ve grubun nasıl tanımlanacağı.
 category: Immigration Law
 lang: tr
+translationGroup: particular-social-group-asylum-explained
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

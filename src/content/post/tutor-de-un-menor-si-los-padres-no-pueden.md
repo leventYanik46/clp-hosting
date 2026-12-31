@@ -4,6 +4,7 @@ excerpt: >-
   Cuando los padres mueren, enferman o son detenidos, el tutor de un menor se designa por testamento, por tutela de reserva o por petición judicial. Cómo funciona cada vía.
 category: Trusts & Estates
 lang: es
+translationGroup: guardian-of-minor-when-parents-cannot-act
 service: legal-guardianship
 tags:
   - Estate Planning

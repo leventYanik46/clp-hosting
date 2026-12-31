@@ -4,6 +4,7 @@ excerpt: >-
   Green card sahipleri bir rakam sorar; dürüst cevap ise iki rakam ve bir niyet testidir. Yurt dışında 180 gün ve bir yıl geçirmenin statünüz için ne anlama geldiğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: how-long-green-card-holder-stay-abroad
 service: travel-and-reentry-permits
 tags:
   - Immigration

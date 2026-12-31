@@ -2,6 +2,7 @@ import type { PaginateFunction } from 'astro';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import type { Post } from '~/types';
+import { getCategoryName } from '~/data/categoryNames';
 import { APP_BLOG } from 'astrowind:config';
 import {
   cleanSlug,
@@ -13,6 +14,7 @@ import {
   getPermalink,
 } from './permalinks';
 import { shouldGenerateBlogCategoryRoute } from './archiveRoutes';
+import { groupTranslations, withTranslations } from './translations';
 import { supportedLang } from '~/utils/lib/languageParser';
 import config from '~/config/config.json';
 
@@ -81,6 +83,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
     category: rawCategory,
     author,
     service,
+    translationGroup,
     draft = false,
     // allow editors to set a language or array of languages on the post frontmatter
     lang: rawLang = undefined,
@@ -92,12 +95,11 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
   const publishDate = new Date(rawPublishDate);
   const updateDate = rawUpdateDate ? new Date(rawUpdateDate) : undefined;
 
-  const category = rawCategory
-    ? {
-        slug: cleanSlug(rawCategory),
-        title: rawCategory,
-      }
-    : undefined;
+  const categorySlug = rawCategory ? cleanSlug(rawCategory) : '';
+  const category =
+    rawCategory && categorySlug
+      ? { slug: categorySlug, title: getCategoryName(categorySlug, rawCategory, rawLang) }
+      : undefined;
 
   const tags = rawTags.map((tag: string) => ({
     slug: cleanSlug(tag),
@@ -120,6 +122,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
     tags: tags,
     author: author,
     service: service,
+    translationGroup: translationGroup ? cleanSlug(translationGroup) : undefined,
 
     draft: draft,
 
@@ -274,6 +277,24 @@ const getPostLanguageCodes = (post: Post): string[] => {
   return [defaultBlogLanguage];
 };
 
+/** Where a post is published: one address per language it covers. */
+export const getPostHrefsByLanguage = (post: Post): Array<{ lang: string; href: string }> =>
+  getPostLanguageCodes(post).map((languageCode) => {
+    const prefix = getLanguagePrefix(languageCode);
+    const permalinkPath = prefix ? `${prefix}/${post.permalink}` : post.permalink;
+    return { lang: languageCode, href: getPermalink(permalinkPath, 'post') };
+  });
+
+let _postTranslations: Map<string, Post[]> | undefined;
+
+/** A post and its translations, one address per language, the post itself first. */
+export const getPostTranslations = async (post: Post): Promise<Array<{ lang: string; path: string }>> => {
+  _postTranslations ??= groupTranslations(await fetchPosts());
+  return withTranslations(post, _postTranslations)
+    .flatMap(getPostHrefsByLanguage)
+    .map(({ lang, href }) => ({ lang, path: href }));
+};
+
 export const getBlogSearchIndex = async (): Promise<BlogSearchEntry[]> => {
   const posts = await fetchPosts();
 
@@ -282,25 +303,20 @@ export const getBlogSearchIndex = async (): Promise<BlogSearchEntry[]> => {
     const titleSearchText = normalizeTextForSearch(post.title);
     const searchText = buildBlogSearchText(post);
 
-    return getPostLanguageCodes(post).map((languageCode) => {
-      const prefix = getLanguagePrefix(languageCode);
-      const permalinkPath = prefix ? `${prefix}/${post.permalink}` : post.permalink;
-
-      return {
-        id: post.id,
-        lang: languageCode,
-        href: getPermalink(permalinkPath, 'post'),
-        slug: post.slug,
-        title: post.title,
-        titleSearchText,
-        searchText,
-        excerpt: post.excerpt,
-        category: post.category?.title,
-        tags,
-        publishDate: post.publishDate.toISOString(),
-        image: typeof post.image === 'string' ? post.image : undefined,
-      };
-    });
+    return getPostHrefsByLanguage(post).map(({ lang, href }) => ({
+      id: post.id,
+      lang,
+      href,
+      slug: post.slug,
+      title: post.title,
+      titleSearchText,
+      searchText,
+      excerpt: post.excerpt,
+      category: post.category?.title,
+      tags,
+      publishDate: post.publishDate.toISOString(),
+      image: typeof post.image === 'string' ? post.image : undefined,
+    }));
   });
 };
 
@@ -386,7 +402,8 @@ export const getStaticPathsBlogCategory = async ({ paginate }: { paginate: Pagin
           blog: CATEGORY_BASE ? (prefix ? `${prefix}/${CATEGORY_BASE}` : `${CATEGORY_BASE}`) : undefined,
         },
         pageSize: blogPostsPerPage,
-        props: { category: categories[categorySlug], lang: code },
+        // The name comes from a post in this language: categories share their slug, not their name.
+        props: { category: filtered[0].category ?? categories[categorySlug], lang: code },
       });
     });
   });
@@ -419,7 +436,7 @@ export const getStaticPathsBlogTag = async ({ paginate }: { paginate: PaginateFu
       return paginate(filtered, {
         params: { tag: tagSlug, blog: TAG_BASE ? (prefix ? `${prefix}/${TAG_BASE}` : `${TAG_BASE}`) : undefined },
         pageSize: blogPostsPerPage,
-        props: { tag: tags[tagSlug], lang: code },
+        props: { tag: filtered[0].tags?.find((tag) => tag.slug === tagSlug) ?? tags[tagSlug], lang: code },
       });
     });
   });

@@ -4,6 +4,7 @@ excerpt: >-
   No U visa petition is complete without Form I-918 Supplement B signed by a certifying agency within six months of filing. Who signs it and how to ask.
 category: Immigration Law
 lang: en
+translationGroup: i-918-supplement-b-certification
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   H-3 eğitimi bittiğinde iki yıllık sınır, yeni H veya L statüsünden önce altı ay yurt dışında kalma kuralı ve kısa bir ek süreyle karşılaşırsınız. Gerçekçi sonraki adımları açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: after-h-3-training-ends-options
 service: h-3-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Dilekçeden ihtiyati tedbire, delil keşfinden bilirkişi raporlarına ve duruşmaya kadar fikri mülkiyet ihlali davası öngörülebilir bir yol izler. Her aşamayı anlatıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-infringement-lawsuit-process
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

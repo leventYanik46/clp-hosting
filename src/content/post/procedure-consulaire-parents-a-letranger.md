@@ -4,6 +4,7 @@ excerpt: >-
   Lorsqu'un parent vit à l'étranger, la green card est délivrée sous forme de visa d'immigrant. L'I-130, le National Visa Center et l'entretien consulaire, dans l'ordre.
 category: Immigration Law
 lang: fr
+translationGroup: consular-processing-for-parents-abroad
 service: green-card-for-parents
 tags:
   - Immigration

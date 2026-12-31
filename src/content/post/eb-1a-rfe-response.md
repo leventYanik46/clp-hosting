@@ -4,6 +4,7 @@ excerpt: >-
   An RFE is a preview of the denial, and a second chance. How to read an EB-1A request for evidence, what to add, and the mistakes that turn it into a denial.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1a-rfe-response
 service: eb-1a-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Only a U.S. citizen aged 21 or older can file an I-130 for a sibling. Who qualifies, what evidence proves the relationship, and what follows approval.
 category: Immigration Law
 lang: en
+translationGroup: how-to-file-i-130-for-sibling
 service: sibling-green-card
 tags:
   - Immigration

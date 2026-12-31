@@ -4,6 +4,7 @@ excerpt: >-
   La pétition SIJS sur formulaire I-360 est gratuite, doit être déposée avant les 21 ans et passe par l'examen du consentement de l'USCIS. Les étapes une à une.
 category: Immigration Law
 lang: fr
+translationGroup: form-i-360-sijs-petition-process
 service: special-immigrant-juvenile-status
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A patent gives twenty years of exclusivity in exchange for disclosure. A trade secret can last forever but dies on reverse engineering. Here is how to choose.
 category: Intellectual Property
 lang: en
+translationGroup: trade-secret-vs-patent-protection
 service: trade-secret-protection
 tags:
   - Intellectual Property

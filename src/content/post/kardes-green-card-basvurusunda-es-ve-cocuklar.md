@@ -4,6 +4,7 @@ excerpt: >-
   Kardeşinizin eşi ve 21 yaşından küçük bekâr çocukları aynı F4 dilekçesinden türev lehtar olarak yararlanır. Riskler: 21 yaşına giren veya evlenen bir çocuk ya da yeni bir eş.
 category: Immigration Law
 lang: tr
+translationGroup: sibling-green-card-spouse-children-derivatives
 service: sibling-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un peatón víctima de un atropello y fuga puede cobrar aunque nunca se encuentre al conductor, mediante la cobertura de conductor sin seguro y, en New York, un fondo estatal.
 category: Personal Injury Law
 lang: es
+translationGroup: hit-and-run-pedestrian-compensation
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

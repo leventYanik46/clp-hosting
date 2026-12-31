@@ -4,6 +4,7 @@ excerpt: >-
   La H-2B sigue un orden fijo: salario prevaleciente, solicitud al DOL y orden de trabajo, reclutamiento local, Formulario I-129 y visas consulares. Estos son los pasos y sus plazos.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2b-visa-process-employers
 service: h-2b-visa
 tags:
   - Immigration

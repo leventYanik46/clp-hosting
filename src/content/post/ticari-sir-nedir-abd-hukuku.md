@@ -4,6 +4,7 @@ excerpt: >-
   Bir bilgi, gizli olduğu için değer taşıyorsa ve onu gizli tutmak için makul adımlar atıyorsanız ticari sır sayılır. Testi ve örnekleri açıklıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: what-qualifies-as-a-trade-secret
 service: trade-secret-protection
 tags:
   - Intellectual Property

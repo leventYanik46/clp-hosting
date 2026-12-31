@@ -4,6 +4,7 @@ excerpt: >-
   Cônjuges, filhos e pais de cidadãos americanos ou residentes permanentes que sofreram abuso podem fazer a petição por si mesmos no Formulário I-360, sem o conhecimento nem a ajuda do agressor.
 category: Immigration Law
 lang: pt
+translationGroup: vawa-self-petition-requirements
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

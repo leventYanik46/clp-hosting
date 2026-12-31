@@ -12,6 +12,7 @@ image: /images/immigraiton-law.jpg
 imageWidth: 5760
 imageHeight: 3840
 publishDate: 2025-08-12T02:21:00.000Z
+translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
 metadata:
   canonical: >-
     https://capitollawpartners.com/immigration-law-in-the-u-s-what-you-need-to-know

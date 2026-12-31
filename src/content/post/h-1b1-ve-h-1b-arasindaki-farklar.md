@@ -4,6 +4,7 @@ excerpt: >-
   H-1B1 kurayı atlar; karşılığında çifte niyetten, üç yıllık geçerlilikten ve H-4 eşin çalışma hakkından vazgeçer. Şili ve Singapur vatandaşları için yan yana karşılaştırma.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-1b1-vs-h-1b-differences
 service: h-1b1-visa
 tags:
   - Immigration

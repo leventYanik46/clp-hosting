@@ -4,6 +4,7 @@ excerpt: >-
   M-1 öğrencileri yalnızca ilk altı ay içinde okul değiştirebilir ve kalış sürelerini toplam üç yıla kadar uzatabilir. Her ikisi de Form I-539 ve DSO onaylı bir I-20 gerektirir.
 category: Immigration Law
 lang: tr
+translationGroup: m-1-transfer-and-extension-rules
 service: m-1-visa
 tags:
   - Immigration

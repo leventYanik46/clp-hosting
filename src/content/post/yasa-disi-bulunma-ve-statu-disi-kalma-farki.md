@@ -4,6 +4,7 @@ excerpt: >-
   Statü dışı kalmak ile yasa dışı bulunma, farklı cezaları olan iki ayrı sorundur. Her birinin ne zaman başladığını, üç ve on yıllık yasakları ve istisnaları öğrenin.
 category: Immigration Law
 lang: tr
+translationGroup: unlawful-presence-vs-out-of-status
 service: citizenship-status-and-travel
 tags:
   - Immigration

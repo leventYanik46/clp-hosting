@@ -4,6 +4,7 @@ excerpt: >-
   Kiraya verenin standart kira sözleşmesi kiraya vereni kollar. Mekânın size gerçekte neye mal olacağını ve çıkıp çıkamayacağınızı belirleyen maddeleri ve nasıl itiraz edeceğinizi açıklıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: commercial-lease-terms-to-negotiate
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

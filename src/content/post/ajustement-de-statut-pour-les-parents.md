@@ -4,6 +4,7 @@ excerpt: >-
   Un parent entré légalement peut obtenir une green card sans quitter le pays. Qui est admissible, la question de l'intention à l'entrée, le dossier de dépôt et la suite.
 category: Immigration Law
 lang: fr
+translationGroup: adjustment-of-status-for-parents
 service: green-card-for-parents
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Una empresa extranjera que entra a EE. UU. suele elegir entre una sucursal y una subsidiaria; después elige un estado, organiza sus obligaciones fiscales y planifica las visas de su personal.
 category: General Counsel & Advisory
 lang: es
+translationGroup: foreign-company-us-market-entry
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

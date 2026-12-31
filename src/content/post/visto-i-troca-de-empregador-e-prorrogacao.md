@@ -4,6 +4,7 @@ excerpt: >-
   O visto I está vinculado ao veículo indicado na entrevista. Um novo empregador exige um novo visto, e um I-94 com data exige uma prorrogação pelo I-539. Veja como cada um funciona.
 category: Business Immigration Law
 lang: pt
+translationGroup: i-visa-change-employer-or-extension
 service: i-visa
 tags:
   - Immigration

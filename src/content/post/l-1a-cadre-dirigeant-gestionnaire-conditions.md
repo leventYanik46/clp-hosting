@@ -4,6 +4,7 @@ excerpt: >-
   L'USCIS refuse de nombreuses pétitions L-1A parce que le poste décrit relève du travail opérationnel. Voici comment se définissent les fonctions de gestionnaire et comment les prouver.
 category: Business Immigration Law
 lang: fr
+translationGroup: l-1a-managerial-capacity-requirements
 service: l-1a-visa
 tags:
   - Immigration

@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Anne-Baba İçin Green Card Avukatı | Ebeveyn Dilekçesi Avukatları"
+  title: "Anne-Baba İçin Green Card Avukatı | Ebeveyn Dilekçesi"
   description: >-
     I-130 ebeveyn dilekçeleri, statü düzeltme, konsolosluk dosyaları ve I-601A
     feragatleri için avukatlar. Washington DC, Virginia ve New York.
@@ -172,7 +172,7 @@ faq:
       önler. İlk görüşmede yayımlanan sürelere dayanarak size gerçekçi bir
       tahmin veririz.
 seo:
-  title: "Anne-Baba İçin Green Card Avukatı | Ebeveyn Dilekçesi Avukatları"
+  title: "Anne-Baba İçin Green Card Avukatı | Ebeveyn Dilekçesi"
   description: >-
     I-130 ebeveyn dilekçeleri, statü düzeltme, konsolosluk dosyaları ve I-601A
     feragatleri için avukatlar. Washington DC, Virginia ve New York.

@@ -4,6 +4,7 @@ excerpt: >-
   Ebeveyn yurt dışında yaşıyorsa green card bir göçmen vizesi olarak düzenlenir. I-130, Ulusal Vize Merkezi ve konsolosluk mülakatı aşamalarını sırasıyla anlatıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: consular-processing-for-parents-abroad
 service: green-card-for-parents
 tags:
   - Immigration

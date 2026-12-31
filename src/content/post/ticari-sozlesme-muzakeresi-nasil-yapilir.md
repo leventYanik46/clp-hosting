@@ -4,6 +4,7 @@ excerpt: >-
   İyi bir sözleşme müzakeresi poz vermek değil, hazırlıktır. Önceliklerinizi sıralayın, düzeltmeleri gerekçelendirin, taviz yerine takas yapın ve anlaşmayı ilerletin.
 category: Corporate & Business Law
 lang: tr
+translationGroup: how-to-negotiate-business-contract
 service: contract-drafting-review-negotiation
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Un plan de formation H-3 doit préciser objectifs, calendrier, encadrement, heures en classe et en entreprise, et la part de travail productif. Les plans vagues sont refusés.
 category: Business Immigration Law
 lang: fr
+translationGroup: h-3-training-plan-requirements
 service: h-3-visa
 tags:
   - Immigration

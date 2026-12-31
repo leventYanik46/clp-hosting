@@ -4,6 +4,7 @@ excerpt: >-
   Le suivi des échéances maintient vos marques et autres droits en vigueur. La plupart des enregistrements perdus le sont par une échéance sans responsable, non par une défaite juridique.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-docketing-deadlines-explained
 service: ip-portfolio-management
 tags:
   - Intellectual Property

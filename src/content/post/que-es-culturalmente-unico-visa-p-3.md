@@ -4,6 +4,7 @@ excerpt: >-
   USCIS define lo culturalmente único en relación con un país, una etnia, una religión o un grupo. Así funciona ese criterio y dónde quedan las formas de fusión y las modernas.
 category: Business Immigration Law
 lang: es
+translationGroup: what-counts-as-culturally-unique-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

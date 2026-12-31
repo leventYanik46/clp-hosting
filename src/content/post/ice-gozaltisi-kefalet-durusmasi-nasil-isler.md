@@ -4,6 +4,7 @@ excerpt: >-
   Kefalet duruşması sınır dışı etme davasından ayrıdır. Hakim iki soru sorar: Bu kişi tehlikeli mi ve duruşmalara gelecek mi? İkisinin nasıl yanıtlanacağını anlatıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: ice-detention-bond-hearing-explained
 service: immigration-detention-and-bond
 tags:
   - Immigration

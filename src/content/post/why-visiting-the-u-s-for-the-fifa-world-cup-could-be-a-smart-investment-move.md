@@ -33,7 +33,7 @@ Our team at Capitol Law Partners will also be attending selected matches, whil
 If you are already planning to attend the World Cup, this trip could become more than just a sports experience. It could be your first real step toward building a future in the United States.
 
 📞 Phone / WhatsApp: +1 (202) 440-2272
-📧 Email: [info@capitollawpartners.com](<>)
+📧 Email: [info@capitollawpartners.com](mailto:info@capitollawpartners.com)
 🌐 Website: [https://www.capitollawpartners.com](<>)
 
 *Need help with this topic? See our [Investor & Treaty Visas Overview](/practice-area/key-services/investor-and-treaty-visas) page or [schedule a consultation](/schedule).*

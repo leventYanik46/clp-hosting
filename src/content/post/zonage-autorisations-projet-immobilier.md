@@ -4,6 +4,7 @@ excerpt: >-
   Avant les permis, le financement ou la construction, un projet doit avoir le droit d'exister au regard du zonage local. Voici les voies d'autorisation et ce que chacune exige.
 category: Real Estate
 lang: fr
+translationGroup: zoning-approvals-for-development-projects
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

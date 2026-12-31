@@ -4,6 +4,7 @@ excerpt: >-
   Os dois vistos podem levar pessoal a um novo escritório nos EUA. O E-2 depende da nacionalidade do tratado e do investimento; o L-1A, de uma empresa relacionada no exterior.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-2-vs-l-1a-business-expansion
 service: investor-and-treaty-visas
 tags:
   - Immigration

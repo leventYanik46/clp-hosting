@@ -4,6 +4,7 @@ excerpt: >-
   Partir avec un I-485 en cours et sans advance parole vaut abandon du dossier. Comment fonctionne le formulaire I-131, ce que protège l'arrêt Arrabally et qui ne doit pas voyager.
 category: Immigration Law
 lang: fr
+translationGroup: advance-parole-pending-green-card
 service: travel-and-reentry-permits
 tags:
   - Immigration

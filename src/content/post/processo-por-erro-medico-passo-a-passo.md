@@ -4,6 +4,7 @@ excerpt: >-
   Um processo por erro médico passa por análise de prontuários, triagem com peritos, notificação prévia, propositura, produção de provas, mediação e julgamento. Veja cada etapa.
 category: Personal Injury Law
 lang: pt
+translationGroup: medical-malpractice-case-step-by-step
 service: medical-negligence
 tags:
   - Personal Injury

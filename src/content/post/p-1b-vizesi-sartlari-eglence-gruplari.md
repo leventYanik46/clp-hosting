@@ -4,6 +4,7 @@ excerpt: >-
   P-1B solo sanatçılara değil gruplara yöneliktir: grup uluslararası tanınırlığa sahip olmalı, üyelerin yüzde 75'i de en az bir yıldır grupta olmalıdır. USCIS başka neleri inceler?
 category: Business Immigration Law
 lang: tr
+translationGroup: p-1b-entertainment-group-requirements
 service: p-1-visa
 tags:
   - Immigration

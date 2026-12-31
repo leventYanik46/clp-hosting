@@ -4,6 +4,7 @@ excerpt: >-
   Un dossier P-1 va du choix du pétitionnaire et de la consultation syndicale au formulaire I-129, au traitement accéléré et à l'entretien consulaire.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-1-visa-petition-process-steps
 service: p-1-visa
 tags:
   - Immigration

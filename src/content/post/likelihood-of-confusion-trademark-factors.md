@@ -4,6 +4,7 @@ excerpt: >-
   Likelihood of confusion is the test the USPTO and courts use to compare trademarks. The du Pont factors, the two that decide most cases, and how to apply them.
 category: Intellectual Property
 lang: en
+translationGroup: likelihood-of-confusion-trademark-factors
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

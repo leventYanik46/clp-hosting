@@ -4,6 +4,7 @@ excerpt: >-
   Kural, kesinleşmiş karardan itibaren 90 gün içinde tek bir yeniden açma talebidir; ancak beş istisna gıyabi kararlar, değişen koşullar ve diğer durumlarda kapıyı açık tutar.
 category: Immigration Law
 lang: tr
+translationGroup: motion-to-reopen-deadline-exceptions
 service: bia-appeals-and-motions
 tags:
   - Immigration

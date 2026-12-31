@@ -1,8 +1,7 @@
 import { getRssString } from '@astrojs/rss';
 
 import { SITE, METADATA, APP_BLOG } from 'astrowind:config';
-import { fetchPosts } from '~/utils/blog';
-import { getPermalink } from '~/utils/permalinks';
+import { fetchPosts, getPostHrefsByLanguage } from '~/utils/blog';
 
 export const GET = async () => {
   if (!APP_BLOG.isEnabled) {
@@ -19,12 +18,15 @@ export const GET = async () => {
     description: METADATA?.description || '',
     site: import.meta.env.SITE,
 
-    items: posts.map((post) => ({
-      link: getPermalink(post.permalink, 'post'),
-      title: post.title,
-      description: post.excerpt,
-      pubDate: post.publishDate,
-    })),
+    // Each post links to the page that exists: /tr/..., /es/... for translations.
+    items: posts.flatMap((post) =>
+      getPostHrefsByLanguage(post).map(({ href }) => ({
+        link: href,
+        title: post.title,
+        description: post.excerpt,
+        pubDate: post.publishDate,
+      }))
+    ),
 
     trailingSlash: SITE.trailingSlash,
   });

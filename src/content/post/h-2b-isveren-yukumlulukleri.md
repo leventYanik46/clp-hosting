@@ -4,6 +4,7 @@ excerpt: >-
   H-2B işverenleri sezon boyunca süren ücret, çalışma saati, yol masrafı, işe alım ve kayıt yükümlülüklerini taahhüt eder. Her birinin gereklerini ve DOL denetimini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2b-employer-obligations-workers
 service: h-2b-visa
 tags:
   - Immigration

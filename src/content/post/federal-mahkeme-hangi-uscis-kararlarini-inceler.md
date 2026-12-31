@@ -4,6 +4,7 @@ excerpt: >-
   Federal mahkemeler USCIS uygunluk retlerini inceleyebilir; ancak Kongre geri almaları, takdire dayalı kararları ve konsolosluk retlerini korumuştur. Sınırlar nerede?
 category: Immigration Law
 lang: tr
+translationGroup: which-uscis-decisions-federal-court-review
 service: immigration-litigation
 tags:
   - Immigration

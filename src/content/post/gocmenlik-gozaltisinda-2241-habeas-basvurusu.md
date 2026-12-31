@@ -4,6 +4,7 @@ excerpt: >-
   28 U.S.C. 2241 kapsamındaki başvuru, ICE'ın sizi hukuka uygun olarak tutup tutmadığını bir federal hâkime sorar. Neler emredebileceği, nereye sunulduğu ve kefaletten farkı.
 category: Immigration Law
 lang: tr
+translationGroup: what-is-2241-habeas-petition-immigration
 service: habeas-corpus
 tags:
   - Immigration

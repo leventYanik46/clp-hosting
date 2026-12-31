@@ -4,6 +4,7 @@ excerpt: >-
   Si pierde un empleo H-1B, el reloj empieza a correr al día siguiente. Cómo funciona el período de gracia de 60 días, qué puede presentar dentro de él y qué pasa el día 61.
 category: Immigration Law
 lang: es
+translationGroup: h-1b-60-day-grace-period-options
 service: change-and-extension-of-status
 tags:
   - Immigration

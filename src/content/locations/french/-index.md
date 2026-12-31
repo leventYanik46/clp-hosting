@@ -71,12 +71,12 @@ metadata:
   title: Nos Bureaux | Capitol Law Partners
   description: >-
     Trouvez nos bureaux en immigration, droit des affaires et marques près de
-    chez vous. Consultez les adresses, horaires et itinéraire pour planifier un
-    rendez-vous en personne.
+    chez vous. Consultez les adresses et itinéraires pour un rendez-vous en
+    personne.
 seo:
   title: Nos Bureaux | Capitol Law Partners
   description: >-
     Trouvez nos bureaux en immigration, droit des affaires et marques près de
-    chez vous. Consultez les adresses, horaires et itinéraire pour planifier un
-    rendez-vous en personne.
+    chez vous. Consultez les adresses et itinéraires pour un rendez-vous en
+    personne.
 ---

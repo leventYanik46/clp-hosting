@@ -4,6 +4,7 @@ excerpt: >-
   Her ürün sorumluluğu talebi üç ürün kusuru türünden birine dayanır: tasarım, üretim veya uyarı. Hangisini ileri sürdüğünüz, gereken ispatı değiştirir.
 category: Personal Injury Law
 lang: tr
+translationGroup: three-types-of-product-defects
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

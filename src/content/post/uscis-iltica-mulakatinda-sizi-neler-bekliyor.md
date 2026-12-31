@@ -4,6 +4,7 @@ excerpt: >-
   İltica mülakatı çekişmeli değildir ama belirleyicidir. Memurun ne sorduğu, kimlerin katılabileceği, tercüman kuralı, yanınızda ne getireceğiniz ve inandırıcılığın nasıl değerlendirildiği.
 category: Immigration Law
 lang: tr
+translationGroup: asylum-interview-what-to-expect
 service: affirmative-asylum-applications
 tags:
   - Immigration

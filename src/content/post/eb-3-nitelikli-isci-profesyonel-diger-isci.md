@@ -4,6 +4,7 @@ excerpt: >-
   EB-3'ün üç alt kategorisi vardır ve hangisinin uygulanacağını özgeçmişiniz değil, işin asgari şartları belirler. Her birinin nasıl işlediğini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-3-skilled-worker-vs-other-worker
 service: eb-3-green-card
 tags:
   - Immigration

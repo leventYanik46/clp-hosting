@@ -4,6 +4,7 @@ excerpt: >-
   Descobrir um problema de compliance dentro da empresa dispara um relógio. Interrompa a conduta, preserve os registros, investigue sob sigilo e só então decida sobre a divulgação.
 category: Corporate & Business Law
 lang: pt
+translationGroup: discovered-compliance-violation-next-steps
 service: risk-management-and-legal-compliance
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   O tribunal pode nomear um tutor de emergência em poucos dias quando um adulto corre risco imediato, mas a ordem é restrita e breve. O que provar e o que vem depois.
 category: Trusts & Estates
 lang: pt
+translationGroup: emergency-temporary-guardianship-how-fast
 service: legal-guardianship
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Eksiksiz bir miras planı vasiyetnameden ibaret değildir. Çoğu yetişkinin ihtiyaç duyduğu belgelerin kontrol listesi, her birinin işlevi ve ileride sorun çıkaran eksikler.
 category: Trusts & Estates
 lang: tr
+translationGroup: estate-planning-documents-checklist
 service: estate-planning
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   Doações dentro da exclusão anual, pagamentos diretos de mensalidades e despesas médicas e doações maiores contra a isenção vitalícia reduzem o espólio. Veja como cada uma funciona e a ressalva.
 category: Trusts & Estates
 lang: pt
+translationGroup: lifetime-gifting-reduce-taxable-estate
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

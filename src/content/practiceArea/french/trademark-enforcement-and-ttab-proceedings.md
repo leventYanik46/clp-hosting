@@ -3,7 +3,8 @@ metadata:
   title: "Avocat défense des marques | Oppositions devant le TTAB"
   description: >-
     Avocats en défense des marques : oppositions et annulations devant le TTAB,
-    UDRP et actions fondées sur le Lanham Act. Bureaux à Washington DC, en Virginie et à New York.
+    UDRP et actions en contrefaçon. Bureaux à Washington DC, en Virginie et à
+    New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -185,7 +186,8 @@ seo:
   title: "Avocat défense des marques | Oppositions devant le TTAB"
   description: >-
     Avocats en défense des marques : oppositions et annulations devant le TTAB,
-    UDRP et actions fondées sur le Lanham Act. Bureaux à Washington DC, en Virginie et à New York.
+    UDRP et actions en contrefaçon. Bureaux à Washington DC, en Virginie et à
+    New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

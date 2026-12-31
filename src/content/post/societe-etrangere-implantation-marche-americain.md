@@ -4,6 +4,7 @@ excerpt: >-
   Une société étrangère qui s'implante aux États-Unis choisit en général entre succursale et filiale, puis un État, ses obligations fiscales et les visas de son personnel.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: foreign-company-us-market-entry
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

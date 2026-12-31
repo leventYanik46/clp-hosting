@@ -4,6 +4,7 @@ excerpt: >-
   Une I-140 EB-1C repose sur quatre types de preuves : le lien entre les sociétés, l'activité réelle, les fonctions de gestion des deux côtés et la capacité de payer. Voici quoi réunir.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1c-i-140-evidence-checklist
 service: eb-1c-green-card
 tags:
   - Immigration

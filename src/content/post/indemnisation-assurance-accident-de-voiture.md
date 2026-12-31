@@ -4,6 +4,7 @@ excerpt: >-
   Une réclamation d'assurance auto passe par les garanties, les soins, le dossier de réclamation, la négociation et les privilèges. Les étapes et ce qui influe sur le montant.
 category: Personal Injury Law
 lang: fr
+translationGroup: car-accident-insurance-claim-process
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

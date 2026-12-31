@@ -4,6 +4,7 @@ excerpt: >-
   Pedir o status E-2 dentro dos EUA evita uma viagem ao exterior, mas não dá a você um visto. Veja como comparar essa via com o pedido consular.
 category: Business Immigration Law
 lang: pt
+translationGroup: e-2-change-of-status-vs-consular-processing
 service: e-2-visa
 tags:
   - Immigration

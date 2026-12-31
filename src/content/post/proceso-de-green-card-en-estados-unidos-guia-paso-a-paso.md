@@ -7,6 +7,7 @@ excerpt: >-
   errores, demoras y decisiones migratorias incorrectas.
 category: Proceso de Green Card
 lang: es
+translationGroup: understanding-the-u-s-green-card-process-a-step-by-step-guide
 service: immigration-law
 image: /images/img_1324.jpeg
 imageWidth: 4040

@@ -4,6 +4,7 @@ excerpt: >-
   Soins tardifs, déclarations enregistrées, réseaux sociaux, décharges signées trop tôt et délais manqués coulent plus de réclamations que des faits défavorables. Comment les éviter.
 category: Personal Injury Law
 lang: fr
+translationGroup: mistakes-that-weaken-injury-claim
 service: personal-injury-law
 tags:
   - Personal Injury

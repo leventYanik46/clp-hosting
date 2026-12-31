@@ -4,6 +4,7 @@ excerpt: >-
   H-2A uygunluğu iki teste dayanır: iş tarımsal olmalı ve işverenin ihtiyacı mevsimsel veya geçici olmalıdır. Yıl boyu süren işler ikinci testi geçemez.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2a-visa-eligibility-farm-work
 service: h-2a-visa
 tags:
   - Immigration

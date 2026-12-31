@@ -4,6 +4,7 @@ excerpt: >-
   Una apelación oportuna ante la Junta de Apelaciones de Inmigración detiene la deportación automáticamente. Una petición de revisión, una moción para reabrir o una demanda federal no.
 category: Immigration Law
 lang: es
+translationGroup: does-immigration-appeal-stop-deportation
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

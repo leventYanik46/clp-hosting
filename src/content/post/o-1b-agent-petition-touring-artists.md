@@ -4,6 +4,7 @@ excerpt: >-
   Artists with many U.S. bookings usually need an agent to petition. Who can act as agent, what the itinerary must show, and how to add dates after approval.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1b-agent-petition-touring-artists
 service: o-1b-visa
 tags:
   - Immigration

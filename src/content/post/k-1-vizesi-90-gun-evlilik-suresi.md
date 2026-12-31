@@ -4,6 +4,7 @@ excerpt: >-
   K-1 kabulü 90 gün sürer ve uzatılamaz. Geciken bir düğünün, bozulan bir nişanın veya süre aşımının statü ve green card açısından ne anlama geldiğini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: k-1-visa-90-day-marriage-deadline
 service: k-1-fiance-visa
 tags:
   - Immigration

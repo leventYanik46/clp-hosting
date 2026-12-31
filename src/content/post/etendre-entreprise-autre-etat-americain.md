@@ -4,6 +4,7 @@ excerpt: >-
   Étendre une entreprise à un autre État implique un enregistrement, des comptes fiscaux et de paie, de nouvelles règles de droit du travail et des licences. Voici l'ordre à suivre.
 category: General Counsel & Advisory
 lang: fr
+translationGroup: expand-business-to-another-state
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

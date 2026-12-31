@@ -4,6 +4,7 @@ excerpt: >-
   Tercih veya istihdam kategorisinde göç ettiyseniz, eşiniz ve 21 yaşından küçük bekâr çocuklarınız yeni bir dilekçe olmadan sonradan katılabilir. İşte kurallar.
 category: Immigration Law
 lang: tr
+translationGroup: following-to-join-spouse-children
 service: family-reunification
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un refus de spécimen de marque signifie que l'USPTO ne voit pas votre marque en usage réel. Les causes fréquentes, ce qu'est un spécimen acceptable et comment corriger le problème.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-specimen-refusal-how-to-fix
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

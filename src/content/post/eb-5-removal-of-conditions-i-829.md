@@ -4,6 +4,7 @@ excerpt: >-
   Two years after your EB-5 conditional green card, Form I-829 must prove the investment held and the jobs exist. Here is what that filing needs.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-5-removal-of-conditions-i-829
 service: eb-5-green-card
 tags:
   - Immigration

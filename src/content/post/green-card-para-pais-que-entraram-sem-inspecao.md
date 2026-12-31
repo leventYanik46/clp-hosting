@@ -4,6 +4,7 @@ excerpt: >-
   O genitor que entrou sem inspeção não pode fazer o ajuste de status, e o filho cidadão não é parente qualificado para o I-601A. Veja as exceções que ainda abrem um caminho.
 category: Immigration Law
 lang: pt
+translationGroup: parent-entered-without-inspection-green-card
 service: green-card-for-parents
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Una contingencia es su salida con el depósito intacto, pero solo hasta que vence su plazo. Estas son las principales y la mecánica que las hace funcionar.
 category: Real Estate
 lang: es
+translationGroup: real-estate-contract-contingencies
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

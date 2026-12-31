@@ -4,6 +4,7 @@ excerpt: >-
   Una demanda bajo la APA pide a un juez federal que anule una negación de USCIS que interpreta mal la ley o ignora el expediente. El tribunal revisa lo que USCIS tenía, nada nuevo.
 category: Immigration Law
 lang: es
+translationGroup: apa-lawsuit-uscis-denial
 service: immigration-litigation
 tags:
   - Immigration

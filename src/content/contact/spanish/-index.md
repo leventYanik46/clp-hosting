@@ -72,13 +72,13 @@ locations:
 metadata:
   title: Contacto | Capitol Law Partners
   description: >-
-    Comuníquese con nuestros expertos en inmigración y derecho empresarial para
-    recibir asesoría a la medida. Llame, escriba o complete el formulario en
-    línea para una consulta personalizada.
+    Comuníquese con nuestros abogados de inmigración y derecho empresarial.
+    Llame, escriba o complete el formulario en línea para una consulta
+    personalizada.
 seo:
   title: Contacto | Capitol Law Partners
   description: >-
-    Comuníquese con nuestros expertos en inmigración y derecho empresarial para
-    recibir asesoría a la medida. Llame, escriba o complete el formulario en
-    línea para una consulta personalizada.
+    Comuníquese con nuestros abogados de inmigración y derecho empresarial.
+    Llame, escriba o complete el formulario en línea para una consulta
+    personalizada.
 ---

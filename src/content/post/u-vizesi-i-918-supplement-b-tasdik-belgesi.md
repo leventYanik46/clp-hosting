@@ -4,6 +4,7 @@ excerpt: >-
   Tasdik eden bir kurumun dosyalamadan önceki altı ay içinde imzaladığı Form I-918 Supplement B olmadan hiçbir U vizesi dilekçesi eksiksiz sayılmaz. Kim imzalar, nasıl istenir?
 category: Immigration Law
 lang: tr
+translationGroup: i-918-supplement-b-certification
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   The E-2 never converts into a green card by itself. Here are the routes E-2 investors actually use, and how to time the filing and the travel.
 category: Business Immigration Law
 lang: en
+translationGroup: e-2-visa-to-green-card-paths
 service: investor-and-treaty-visas
 tags:
   - Immigration

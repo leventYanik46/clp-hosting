@@ -4,6 +4,7 @@ excerpt: >-
   O EB-1C dispensa o PERM, então o processo vai da análise societária ao I-140 e depois ao I-485 ou ao visto consular. Veja cada etapa e o que define a espera.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1c-green-card-process-steps
 service: eb-1c-green-card
 tags:
   - Immigration

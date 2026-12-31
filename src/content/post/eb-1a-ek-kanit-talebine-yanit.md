@@ -4,6 +4,7 @@ excerpt: >-
   RFE, ret kararının bir ön izlemesi ve ikinci bir şanstır. EB-1A ek delil talebi nasıl okunur, neler eklenir ve hangi hatalar onu ret kararına dönüştürür?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1a-rfe-response
 service: eb-1a-green-card
 tags:
   - Immigration

@@ -12,13 +12,13 @@ publishDate: 2026-10-20T09:01:05.323-04:00
 metadata:
   canonical: https://capitollawpartners.com/tr/yesil-kart-bekleme-listesi
   description: >-
-    Ulke basina kotalarin, vize bulteninin ve geri cekilmenin green card bekleme surelerini nasil uzattigini ve neler yapabileceginizi ogrenin.
-  title: "Green Card Bekleme Listesi: Neden Bazi Basvurular Yillarca Surer"
+    Ülke başına kotaların, vize bülteninin ve geri çekilmenin green card bekleme sürelerini nasıl uzattığını ve neler yapabileceğinizi öğrenin.
+  title: "Green Card Bekleme Listesi: Bazı Başvurular Yıllarca Sürer"
 seo:
   description: >-
-    Ulke basina kotalarin, vize bulteninin ve geri cekilmenin green card bekleme surelerini nasil uzattigini ve neler yapabileceginizi ogrenin.
+    Ülke başına kotaların, vize bülteninin ve geri çekilmenin green card bekleme sürelerini nasıl uzattığını ve neler yapabileceğinizi öğrenin.
   canonicalOverride: https://capitollawpartners.com/tr/yesil-kart-bekleme-listesi
-  title: "Green Card Bekleme Listesi: Neden Bazi Basvurular Yillarca Surer"
+  title: "Green Card Bekleme Listesi: Bazı Başvurular Yıllarca Sürer"
 ---
 ## Green Card Süreci Neden Bu Kadar Uzun Sürüyor
 
@@ -52,7 +52,7 @@ Aradaki fark önemlidir. Başvuru Tarihleri tablosunu kullanmak I-485'inizi daha
 
 Sistemin en sinir bozucu yönlerinden biri geri çekilmedir. Bu, Dışişleri Bakanlığı yıllık arza göre çok fazla vize numarası sunduğunu fark ettiğinde gerçekleşir. Düzeltme için kesme tarihlerini geri taşır, bazen aylar veya yıllar kadar.
 
-Geçen ay başvurmaya uygunsanız ancak bu ay tarih geriye gittiyse, artık uygun olmayabilirsiniz. I-485'ini zaten dosyalayan başvuru sahipleri için geri çekilme genellikle bekleyen başvuruyu etkilemez, ancak nihai green card, tarih tekrar güncel olana kadar verilemez.
+Geçen ay başvurmaya uygunduysanız ancak bu ay tarih geriye gittiyse, artık uygun olmayabilirsiniz. I-485'ini zaten dosyalayan başvuru sahipleri için geri çekilme genellikle bekleyen başvuruyu etkilemez, ancak nihai green card, tarih tekrar güncel olana kadar verilemez.
 
 Geri çekilme en çok mali yıl sonunda (Eylül/Ekim) yaygındır ve istihdam kategorilerindeki Hintli ve Çinli vatandaşları orantısız şekilde etkiler.
 
@@ -60,7 +60,7 @@ Geri çekilme en çok mali yıl sonunda (Eylül/Ekim) yaygındır ve istihdam ka
 
 Sırayı atlamanın bir yolu yoktur, ancak yardımcı olabilecek stratejik kararlar vardır.
 
-EB-3 kategorisindeyseniz, ileri bir dereceniz varsa işvereniniz EB-2 kategorisi için yeni bir PERM dosyalamaya istekli olabilir. EB-1 kategorisine (olağanüstü yetenek, seçkin araştırmacı veya çok uluslu yönetici) uygunsuz, bu kategori genellikle günceldir veya çok daha kısa bir birikime sahiptir.
+EB-3 kategorisindeyseniz, ileri bir dereceniz varsa işvereniniz EB-2 kategorisi için yeni bir PERM dosyalamaya istekli olabilir. EB-1 kategorisine (olağanüstü yetenek, seçkin araştırmacı veya çok uluslu yönetici) uygunsanız, bu kategori genellikle günceldir veya çok daha kısa bir birikime sahiptir.
 
 EB-2 Ulusal Çıkar Muafiyeti (NIW) kendi başvurusu yapılır ve işveren sponsorluğu veya PERM gerektirmez, ancak normal EB-2 ile aynı ülke başına sırayı paylaşır.
 

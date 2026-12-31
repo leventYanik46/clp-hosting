@@ -4,6 +4,7 @@ excerpt: >-
   Faltar a una audiencia en la corte de inmigración suele implicar una orden de deportación dictada en su ausencia. Vea cómo funciona y las dos vías para anularla.
 category: Immigration Law
 lang: es
+translationGroup: missed-immigration-court-hearing
 service: removal-defense
 tags:
   - Immigration
@@ -59,7 +60,7 @@ Si no está seguro de si alguna vez se programó o se perdió una audiencia, el 
 
 Si el juez concede la moción, la orden queda anulada y su caso vuelve al calendario, por lo general con una nueva audiencia preliminar (master calendar hearing). A partir de ahí, el caso continúa como si la audiencia perdida no hubiera ocurrido, incluida cualquier solicitud de alivio para la que usted fuera elegible. La prohibición de diez años sobre el alivio desaparece una vez anulada la orden.
 
-Si el juez niega la moción, puede apelar ante la Junta de Apelaciones de Inmigración dentro de los 30 días siguientes, y la apelación conlleva su propia suspensión automática. Nuestra [práctica de apelaciones y mociones ante la BIA](/es/practice-area/key-services/bia-appeals-and-motions) se encarga de estas apelaciones, y nuestra guía sobre [los plazos de la moción para reabrir y sus excepciones](/es/plazo-mocion-para-reabrir-y-excepciones) explica cómo encaja una moción contra una orden in absentia junto a la regla de 90 días que rige las demás reaperturas. Si fue detenido después de la orden, una solicitud de fianza a través de nuestra práctica de [detención migratoria y fianza](/es/practice-area/key-services/immigration-detention-and-bond) puede tramitarse al mismo tiempo.
+Si el juez niega la moción, puede apelar ante la Junta de Apelaciones de Inmigración dentro de los 30 días siguientes. Esa apelación no detiene por sí sola la deportación. La suspensión automática termina cuando el juez decide, así que pida al mismo tiempo a la Junta una suspensión discrecional (discretionary stay) ([8 CFR 1003.6(b)](https://www.law.cornell.edu/cfr/text/8/1003.6)). La regla es distinta solo en los casos antiguos de deportación iniciados antes del 1 de abril de 1997. Nuestra [práctica de apelaciones y mociones ante la BIA](/es/practice-area/key-services/bia-appeals-and-motions) se encarga de estas apelaciones, y nuestra guía sobre [los plazos de la moción para reabrir y sus excepciones](/es/plazo-mocion-para-reabrir-y-excepciones) explica cómo encaja una moción contra una orden in absentia junto a la regla de 90 días que rige las demás reaperturas. Si fue detenido después de la orden, una solicitud de fianza a través de nuestra práctica de [detención migratoria y fianza](/es/practice-area/key-services/immigration-detention-and-bond) puede tramitarse al mismo tiempo.
 
 Para entender cómo se desarrollan normalmente las audiencias y para qué sirve la audiencia preliminar, consulte nuestra página de [defensa en procesos de deportación](/es/practice-area/key-services/removal-defense).
 

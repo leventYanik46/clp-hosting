@@ -4,6 +4,7 @@ excerpt: >-
   Après cinq ans d'usage continu, une déclaration de la section 15 fait de votre enregistrement une preuve irréfragable de validité et de titularité. Voici ses limites.
 category: Intellectual Property
 lang: fr
+translationGroup: section-15-incontestability-benefits
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

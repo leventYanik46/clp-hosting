@@ -6,9 +6,9 @@ import Announcement from '~/components/widgets/Announcement.astro';
 import Chatbox from '~/components/widgets/Chatbox.astro'; // Import Chatbox
 import { headerData, headerDataTr, headerDataEs, headerDataPt, headerDataFr, footerData, footerDataTr, footerDataSpanish, footerDataPt, footerDataFr } from '~/navigation';
 import type { MetaData, SeoData, FaqItem } from '~/types';
-import type { HreflangAlternate } from '~/data/seo';
+import { buildLanguageAlternates, type HreflangAlternate } from '~/data/seo';
 import type { Props as HeaderProps } from '~/components/widgets/Header.astro';
-import type { SeoPageType, SeoArticleData } from '~/utils/seo/resolveSeo';
+import type { SeoPageType, SeoArticleData, PageBreadcrumb } from '~/utils/seo/resolveSeo';
 import { getPracticeAreaMenu } from '~/data/practiceAreaMenu';
 export interface Props {
   metadata?: MetaData;
@@ -18,9 +18,10 @@ export interface Props {
   languageAlternates?: HreflangAlternate[];
   ogLocaleAlternates?: string[];
   faq?: FaqItem[];
+  breadcrumb?: PageBreadcrumb;
 }
 
-const { metadata, seo, pageType, article, languageAlternates, ogLocaleAlternates, faq } = Astro.props;
+const { metadata, seo, pageType, article, languageAlternates, ogLocaleAlternates, faq, breadcrumb } = Astro.props;
 // Extract language from URL path
 const pathSegments = new URL(Astro.url).pathname.split('/').filter(Boolean);
 const lang = pathSegments[0] && ['en','tr','es','pt','fr'].includes(pathSegments[0]) ? pathSegments[0] : 'en';
@@ -30,6 +31,9 @@ const header = headerlangdata[lang] || headerlangdata['en'];
 const footerlanguageData = { 'en': footerData, 'tr': footerDataTr, 'es': footerDataSpanish, 'pt': footerDataPt, 'fr': footerDataFr };
 const footer = footerlanguageData[lang] || footerlanguageData['en'];
 const megaMenu = await getPracticeAreaMenu(lang);
+// The language menu opens this same page in the chosen language when a translation exists.
+const pageTranslations =
+  languageAlternates ?? buildLanguageAlternates(Astro.url.pathname, String(Astro.site ?? 'https://capitollawpartners.com'));
 ---
 
 <Layout
@@ -40,6 +44,7 @@ const megaMenu = await getPracticeAreaMenu(lang);
   languageAlternates={languageAlternates}
   ogLocaleAlternates={ogLocaleAlternates}
   faq={faq}
+  breadcrumb={breadcrumb}
 >
   <slot name="schema" slot="schema" />
   <slot name="announcement">
@@ -47,7 +52,7 @@ const megaMenu = await getPracticeAreaMenu(lang);
   </slot>
   <slot name="header">
     {/* Select headerData based on detected language */}
-    <Header {...(header as HeaderProps)} megaMenu={megaMenu} isSticky />
+    <Header {...(header as HeaderProps)} megaMenu={megaMenu} translations={pageTranslations} isSticky />
   </slot>
   <main>
     <slot />

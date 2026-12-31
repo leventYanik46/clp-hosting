@@ -4,6 +4,7 @@ excerpt: >-
   O atleta P-1A precisa de um contrato nos EUA e de prova de reconhecimento internacional por pelo menos dois de sete critérios. Veja o que cada um exige.
 category: Business Immigration Law
 lang: pt
+translationGroup: p-1a-visa-requirements-athletes
 service: p-1-visa
 tags:
   - Immigration

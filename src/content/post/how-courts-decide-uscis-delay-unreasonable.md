@@ -4,6 +4,7 @@ excerpt: >-
   No fixed number of months makes a USCIS delay unreasonable. Courts weigh six TRAC factors, and the evidence you bring to each one decides the case.
 category: Immigration Law
 lang: en
+translationGroup: how-courts-decide-uscis-delay-unreasonable
 service: immigration-mandamus
 tags:
   - Immigration

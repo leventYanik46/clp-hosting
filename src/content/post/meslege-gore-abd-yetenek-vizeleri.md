@@ -4,6 +4,7 @@ excerpt: >-
   Araştırmacılar, şirket kurucuları, hekimler, sanatçılar ve sporcular farklı siciller oluşturur. Her profilin genellikle hangi yetenek vizesine veya green card'a uyduğunu ve nedenini açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: us-talent-visa-by-profession
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Every O-1 petition needs a consultation from a peer group, union or expert. What the letter must say, who can sign it, and what to do if no group exists.
 category: Business Immigration Law
 lang: en
+translationGroup: o-1-advisory-opinion-who-provides-it
 service: o-1a-visa
 tags:
   - Immigration

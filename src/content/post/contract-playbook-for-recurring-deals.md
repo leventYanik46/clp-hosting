@@ -4,6 +4,7 @@ excerpt: >-
   If your team negotiates the same agreement every month, a contract playbook with standard positions, fallbacks, and approval rules turns weeks into days.
 category: Corporate & Business Law
 lang: en
+translationGroup: contract-playbook-for-recurring-deals
 service: contract-review-and-executive-counsel
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   Without an LLC operating agreement, state default rules decide profit splits, voting, and exits. Here is what the document should settle before a dispute.
 category: Corporate & Business Law
 lang: en
+translationGroup: llc-operating-agreement-what-to-include
 service: business-formation-structuring
 tags:
   - Business law

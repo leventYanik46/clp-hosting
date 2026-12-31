@@ -4,6 +4,7 @@ excerpt: >-
   The choice between an asset purchase and a stock purchase decides who inherits the liabilities, how the deal is taxed, and which contracts survive closing.
 category: Corporate & Business Law
 lang: en
+translationGroup: asset-purchase-vs-stock-purchase
 service: mergers-acquisitions-business-transactions
 tags:
   - Business law

@@ -4,6 +4,7 @@ excerpt: >-
   O I-130 aprovado é revogado automaticamente com a morte do peticionário, mas a seção 204(l) e o restabelecimento humanitário podem salvar o caso de um irmão. Veja como cada um funciona.
 category: Immigration Law
 lang: pt
+translationGroup: sibling-petition-when-petitioner-dies
 service: sibling-green-card
 tags:
   - Immigration

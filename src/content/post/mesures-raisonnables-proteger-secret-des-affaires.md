@@ -4,6 +4,7 @@ excerpt: >-
   Les tribunaux examinent ce que vous avez réellement fait pour garder l'information secrète. Voici la checklist par couches, des NDA et contrôles d'accès aux entretiens de départ.
 category: Intellectual Property
 lang: fr
+translationGroup: reasonable-measures-to-protect-trade-secrets
 service: trade-secret-protection
 tags:
   - Intellectual Property

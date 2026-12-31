@@ -4,6 +4,7 @@ excerpt: >-
   The inspection report is a negotiating document, not a to-do list. Here is how to prioritize findings, choose repairs or credits, and meet the deadline.
 category: Real Estate
 lang: en
+translationGroup: negotiating-repairs-after-home-inspection
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

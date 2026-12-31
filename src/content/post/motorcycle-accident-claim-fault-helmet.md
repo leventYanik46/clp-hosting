@@ -4,6 +4,7 @@ excerpt: >-
   Fault in a motorcycle accident claim turns on right of way, visibility, speed, and helmet use, and riders face bias from the start. Here is how the proof works.
 category: Personal Injury Law
 lang: en
+translationGroup: motorcycle-accident-claim-fault-helmet
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

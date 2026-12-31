@@ -4,6 +4,7 @@ excerpt: >-
   Tazmin, sorumluluk sınırı, sigorta, veri güvenliği ve çıkış koşulları, tedarikçi ilişkisi bozulduğunda bedeli kimin ödeyeceğini belirler. İmzadan önce kontrol edilecekler.
 category: Corporate & Business Law
 lang: tr
+translationGroup: vendor-contract-clauses-legal-risk
 service: risk-management-and-legal-compliance
 tags:
   - Business law

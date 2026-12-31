@@ -4,6 +4,7 @@ excerpt: >-
   La oferta de trabajo hunde más casos EB-1B que el historial de investigación. Qué puestos califican como permanentes, cuáles no y cómo redactar la carta de oferta.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1b-permanent-job-offer
 service: eb-1b-green-card
 tags:
   - Immigration

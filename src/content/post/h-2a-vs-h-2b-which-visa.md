@@ -4,6 +4,7 @@ excerpt: >-
   The work decides it: farm labor is H-2A, other seasonal work is H-2B. Where the line blurs, the cap, wage rules, housing, and filing dates set them apart.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2a-vs-h-2b-which-visa
 service: h-2a-visa
 tags:
   - Immigration

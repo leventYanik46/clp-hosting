@@ -4,7 +4,8 @@ excerpt: >-
   A guide to family green card categories, who qualifies under each preference, and realistic processing timelines.
 category: Immigration Law
 lang: en
-author: "Attorney Sena Sahin"
+translationGroup: family-based-green-cards
+author: Sena Sahin
 tags:
   - Immigration
   - Green Card

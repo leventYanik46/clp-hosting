@@ -4,6 +4,7 @@ excerpt: >-
   Se marier aux États-Unis avec un K-1, ou à l'étranger puis entrer avec un CR-1 ? Tout dépend du lieu du mariage, du travail et des voyages après l'arrivée, du coût et du passé du fiancé.
 category: Immigration Law
 lang: fr
+translationGroup: k-1-vs-cr-1-spousal-visa
 service: k-1-fiance-visa
 tags:
   - Immigration

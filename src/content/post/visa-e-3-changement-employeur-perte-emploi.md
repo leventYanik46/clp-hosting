@@ -4,6 +4,7 @@ excerpt: >-
   Un travailleur E-3 ne peut pas commencer chez un nouvel employeur sur la seule base d'un dépôt. Voici ce qui doit se passer d'abord, et ce que couvre le délai de grâce de 60 jours.
 category: Business Immigration Law
 lang: fr
+translationGroup: changing-jobs-on-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

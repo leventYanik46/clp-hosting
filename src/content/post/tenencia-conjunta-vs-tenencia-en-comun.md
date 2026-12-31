@@ -4,6 +4,7 @@ excerpt: >-
   La forma de titular entre copropietarios decide quién hereda una parte, si un acreedor puede alcanzarla y si hace falta un proceso sucesorio. Compare las tres formas.
 category: Real Estate
 lang: es
+translationGroup: joint-tenancy-vs-tenancy-in-common
 service: real-estate
 tags:
   - Real Estate

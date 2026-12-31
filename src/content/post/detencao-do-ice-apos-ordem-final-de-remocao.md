@@ -4,6 +4,7 @@ excerpt: >-
   A detenção após a ordem é obrigatória por 90 dias e presumidamente razoável por seis meses. Depois disso, Zadvydas v. Davis abre ao detido um caminho para a soltura.
 category: Immigration Law
 lang: pt
+translationGroup: ice-detention-after-final-removal-order
 service: habeas-corpus
 tags:
   - Immigration

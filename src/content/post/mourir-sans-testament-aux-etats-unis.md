@@ -4,6 +4,7 @@ excerpt: >-
   Sans testament, la loi de l'État choisit vos héritiers, un tribunal choisit l'administrateur et un juge choisit le tuteur de vos enfants. Voici comment cela se déroule.
 category: Trusts & Estates
 lang: fr
+translationGroup: what-happens-without-a-will
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

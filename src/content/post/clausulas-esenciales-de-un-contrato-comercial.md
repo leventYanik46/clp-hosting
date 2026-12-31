@@ -4,6 +4,7 @@ excerpt: >-
   Un contrato vale lo que valen las cláusulas que deciden qué pasa cuando algo sale mal. Los términos que todo acuerdo comercial debe contener, y por qué.
 category: Corporate & Business Law
 lang: es
+translationGroup: essential-business-contract-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

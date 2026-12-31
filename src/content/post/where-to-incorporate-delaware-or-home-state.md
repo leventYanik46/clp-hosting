@@ -4,6 +4,7 @@ excerpt: >-
   Delaware makes sense if investors will demand it. For most small companies, forming where you operate avoids a second set of fees, filings, and agents.
 category: Corporate & Business Law
 lang: en
+translationGroup: where-to-incorporate-delaware-or-home-state
 service: business-formation-structuring
 tags:
   - Business law

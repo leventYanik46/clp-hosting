@@ -4,6 +4,7 @@ excerpt: >-
   Una demanda por muerte injusta pasa por el proceso sucesorio: abrir la sucesión, nombrar a un representante, obtener la aprobación judicial del acuerdo y repartir los fondos a la familia.
 category: Personal Injury Law
 lang: es
+translationGroup: wrongful-death-claim-and-probate
 service: wrongful-death
 tags:
   - Personal Injury

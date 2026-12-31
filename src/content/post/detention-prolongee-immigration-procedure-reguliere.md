@@ -4,6 +4,7 @@ excerpt: >-
   Aucune loi ne plafonne la détention pendant une procédure d'expulsion : les tribunaux examinent donc la détention prolongée au regard de la procédure régulière. Critères et recours.
 category: Immigration Law
 lang: fr
+translationGroup: prolonged-immigration-detention-due-process
 service: habeas-corpus
 tags:
   - Immigration

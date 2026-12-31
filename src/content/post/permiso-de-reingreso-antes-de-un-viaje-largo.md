@@ -4,6 +4,7 @@ excerpt: >-
   El permiso de reingreso debe solicitarse mientras usted está en Estados Unidos, con la biometría antes de salir. La secuencia del Formulario I-131, su vigencia y sus límites.
 category: Immigration Law
 lang: es
+translationGroup: re-entry-permit-before-long-trip
 service: travel-and-reentry-permits
 tags:
   - Immigration

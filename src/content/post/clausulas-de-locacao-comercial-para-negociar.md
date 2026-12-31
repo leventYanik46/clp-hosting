@@ -4,6 +4,7 @@ excerpt: >-
   O contrato padrão do locador favorece o locador. Estas são as cláusulas que definem quanto o espaço realmente custa e se você pode sair, e como contestá-las.
 category: Real Estate
 lang: pt
+translationGroup: commercial-lease-terms-to-negotiate
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

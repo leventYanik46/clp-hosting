@@ -4,6 +4,7 @@ excerpt: >-
   Quem tem green card quer um número, e a resposta honesta são dois números e um teste de intenção. Veja o que 180 dias e um ano no exterior significam para o seu status.
 category: Immigration Law
 lang: pt
+translationGroup: how-long-green-card-holder-stay-abroad
 service: travel-and-reentry-permits
 tags:
   - Immigration

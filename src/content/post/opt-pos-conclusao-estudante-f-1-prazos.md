@@ -4,6 +4,7 @@ excerpt: >-
   O OPT pós-conclusão dá ao formado F-1 até 12 meses de autorização de trabalho, mas a janela de pedido, a data de início e o limite de 90 dias sem emprego pesam.
 category: Immigration Law
 lang: pt
+translationGroup: f-1-opt-rules-and-timing
 service: f-1-visa
 tags:
   - Immigration

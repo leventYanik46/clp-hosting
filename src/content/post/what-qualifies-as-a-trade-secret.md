@@ -4,6 +4,7 @@ excerpt: >-
   Information qualifies as a trade secret when it has value because it is secret and you take reasonable steps to keep it that way. Here is the test and examples.
 category: Intellectual Property
 lang: en
+translationGroup: what-qualifies-as-a-trade-secret
 service: trade-secret-protection
 tags:
   - Intellectual Property

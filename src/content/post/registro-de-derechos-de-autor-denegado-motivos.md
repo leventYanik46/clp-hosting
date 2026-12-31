@@ -4,6 +4,7 @@ excerpt: >-
   Frases cortas, ideas, artículos útiles y material generado por IA son los motivos habituales por los que se deniega un registro de derechos de autor. Vea cada uno y qué hacer.
 category: Intellectual Property
 lang: es
+translationGroup: why-copyright-office-refuses-registration
 service: copyright-registration
 tags:
   - Intellectual Property

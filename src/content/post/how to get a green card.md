@@ -7,7 +7,7 @@ excerpt: >-
   I-485 application.
 category: Green Card
 service: immigration-law
-image: /images/pexels-travis-saylor-271738-951382-kopyası.jpg
+image: /images/pexels-travis-saylor-271738-951382.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-09-26T10:42:00.000Z

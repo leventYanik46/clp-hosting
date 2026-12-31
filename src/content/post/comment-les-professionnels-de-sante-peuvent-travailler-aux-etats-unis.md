@@ -1,12 +1,13 @@
 ---
-title: "Comment les professionnels de sante peuvent travailler aux Etats-Unis"
+title: "Comment les professionnels de santé peuvent travailler aux États-Unis"
 excerpt: >-
-  Les medecins, infirmiers et autres professionnels de sante formes a
-  l'etranger doivent souvent combiner equivalence de diplome, licence
-  professionnelle, parrainage d'employeur et bon visa americain. Ce guide
-  presente les principales etapes a anticiper.
+  Les médecins, infirmiers et autres professionnels de santé formés à
+  l'étranger doivent souvent combiner équivalence de diplôme, licence
+  professionnelle, parrainage d'employeur et bon visa américain. Ce guide
+  présente les principales étapes à anticiper.
 category: Immigration
 lang: fr
+translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law
 image: /images/pexels-pixabay-40568.jpg
 imageWidth: 6123
@@ -16,64 +17,62 @@ metadata:
   canonical: >-
     https://capitollawpartners.com/fr/comment-les-professionnels-de-sante-peuvent-travailler-aux-etats-unis
   description: >-
-    Guide sur les visas, l'equivalence des diplomes et les licences pour les
-    professionnels de sante qui souhaitent exercer aux Etats-Unis.
-  title: "Visa americain pour les professionnels de sante"
+    Guide sur les visas, l'équivalence des diplômes et les licences pour les
+    professionnels de santé qui souhaitent exercer aux États-Unis.
+  title: "Visa américain pour les professionnels de santé"
 seo:
   description: >-
-    Guide sur les visas, l'equivalence des diplomes et les licences pour les
-    professionnels de sante qui souhaitent exercer aux Etats-Unis.
+    Guide sur les visas, l'équivalence des diplômes et les licences pour les
+    professionnels de santé qui souhaitent exercer aux États-Unis.
   canonicalOverride: >-
     https://capitollawpartners.com/fr/comment-les-professionnels-de-sante-peuvent-travailler-aux-etats-unis
-  title: "Travailler dans la sante aux Etats-Unis : visas et licences"
+  title: "Travailler dans la santé aux États-Unis : visas et licences"
 ---
-# Comment les professionnels de sante peuvent travailler aux Etats-Unis
+Les États-Unis continuent d'attirer des médecins, infirmiers, pharmaciens,
+thérapeutes et autres professionnels de santé formés à l'étranger. Cependant,
+exercer légalement dans le pays exige plus qu'une simple offre d'emploi. Il
+faut souvent combiner **reconnaissance académique**, **licence
+professionnelle** et **stratégie migratoire adaptée**.
 
-Les Etats-Unis continuent d'attirer des medecins, infirmiers, pharmaciens,
-therapeutes et autres professionnels de sante formes a l'etranger. Cependant,
-exercer legalement dans le pays exige plus qu'une simple offre d'emploi. Il
-faut souvent combiner **reconnaissance academique**, **licence
-professionnelle** et **strategie migratoire adaptee**.
+## 1. Vérification des diplômes et équivalences
 
-## 1. Verification des diplomes et equivalences
-
-Dans de nombreuses professions de sante, les diplomes etrangers doivent etre
-evalues avant toute demande de licence. Selon la profession, cela peut inclure
-des organismes d'equivalence, des examens nationaux et parfois des formations
-complementaires.
+Dans de nombreuses professions de santé, les diplômes étrangers doivent être
+évalués avant toute demande de licence. Selon la profession, cela peut inclure
+des organismes d'équivalence, des examens nationaux et parfois des formations
+complémentaires.
 
 ## 2. Exigences de licence professionnelle
 
-Les licences sont souvent gerees par les Etats. Cela signifie que les regles
-peuvent varier pour :
+Les licences sont souvent gérées par les États. Cela signifie que les règles
+peuvent varier pour :
 
-* les infirmiers ;
-* les medecins ;
-* les dentistes ;
-* les pharmaciens ;
-* les autres professions de sante reglementees.
+* les infirmiers ;
+* les médecins ;
+* les dentistes ;
+* les pharmaciens ;
+* les autres professions de santé réglementées.
 
-Une personne peut etre qualifiee dans son pays d'origine tout en devant remplir
-des conditions supplementaires aux Etats-Unis.
+Une personne peut être qualifiée dans son pays d'origine tout en devant remplir
+des conditions supplémentaires aux États-Unis.
 
-## 3. Options de visa frequentes
+## 3. Options de visa fréquentes
 
-Selon le poste, l'employeur et le profil du candidat, plusieurs categories
-peuvent etre envisagees :
+Selon le poste, l'employeur et le profil du candidat, plusieurs catégories
+peuvent être envisagées :
 
-* **H-1B** pour certains postes hautement qualifies ;
-* **TN** pour certaines professions et certaines nationalites admissibles ;
-* **EB-2** ou autres categories basees sur l'emploi pour les personnes qui
-  visent la residence permanente.
+* **H-1B** pour certains postes hautement qualifiés ;
+* **TN** pour certaines professions et certaines nationalités admissibles ;
+* **EB-2** ou autres catégories basées sur l'emploi pour les personnes qui
+  visent la résidence permanente.
 
 ## 4. Pourquoi la planification compte
 
-Dans le secteur de la sante, l'ordre des etapes est essentiel. Demander un visa
-trop tot, ne pas verifier les conditions de licence, ou accepter un poste sans
-strategie claire peut retarder l'installation professionnelle.
+Dans le secteur de la santé, l'ordre des étapes est essentiel. Demander un visa
+trop tôt, ne pas vérifier les conditions de licence, ou accepter un poste sans
+stratégie claire peut retarder l'installation professionnelle.
 
-Chez **Capitol Law Partners**, nous aidons les professionnels de sante a
-coordonner equivalence, licence et immigration afin de construire un dossier
-coherent et conforme.
+Chez **Capitol Law Partners**, nous aidons les professionnels de santé à
+coordonner équivalence, licence et immigration afin de construire un dossier
+cohérent et conforme.
 
-*Besoin d'aide sur ce sujet ? Consultez notre page [Droit de l’immigration](/fr/practice-area/immigration-law) ou [prenez rendez-vous](/fr/schedule).*
+*Besoin d'aide sur ce sujet ? Consultez notre page [Droit de l’immigration](/fr/practice-area/immigration-law) ou [prenez rendez-vous](/fr/schedule).*

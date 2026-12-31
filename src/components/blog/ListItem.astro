@@ -86,7 +86,7 @@ const categoryLink = categoryPath ? getPermalink(categoryPath, 'page') : undefin
       <div class="mb-1">
         <span class="text-sm">
           <Icon name="tabler:clock" class="w-3.5 h-3.5 inline-block -mt-0.5" />
-          <time datetime={String(post.publishDate)} class="inline-block">{getFormattedDate(post.publishDate)}</time>
+          <time datetime={post.publishDate.toISOString()} class="inline-block">{getFormattedDate(post.publishDate, resolvedLang)}</time>
           {
             post.author && (
               <>

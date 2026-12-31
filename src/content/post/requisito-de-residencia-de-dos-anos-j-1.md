@@ -4,6 +4,7 @@ excerpt: >-
   El financiamiento, la Lista de Habilidades y la formación médica deciden si le aplica la regla de dos años de la J-1. Cómo verificarlo y qué exige una exención.
 category: Immigration Law
 lang: es
+translationGroup: j-1-two-year-home-residency-requirement
 service: j-1-visa
 tags:
   - Immigration

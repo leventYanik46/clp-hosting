@@ -4,6 +4,7 @@ excerpt: >-
   Un plan de capacitación H-3 debe indicar objetivos, calendario, supervisión, horas en aula y en el puesto, y la proporción de trabajo productivo. Los planes vagos se niegan.
 category: Business Immigration Law
 lang: es
+translationGroup: h-3-training-plan-requirements
 service: h-3-visa
 tags:
   - Immigration

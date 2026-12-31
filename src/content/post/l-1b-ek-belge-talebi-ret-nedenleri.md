@@ -4,6 +4,7 @@ excerpt: >-
   L-1B ek delil taleplerinin ve retlerinin çoğu, başta zayıf özel bilgi kanıtı olmak üzere birkaç soruna dayanır. Neyin yanlış gittiğini ve nasıl yanıt verileceğini anlatıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1b-rfe-denial-reasons
 service: l-1b-visa
 tags:
   - Immigration

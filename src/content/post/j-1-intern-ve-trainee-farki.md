@@ -4,6 +4,7 @@ excerpt: >-
   J-1 intern ve trainee kategorileri uygunluk, süre ve eğitim planı bakımından farklıdır. Yanlış kategoriyi seçerseniz sponsor kuruluş DS-7002 planını reddeder.
 category: Immigration Law
 lang: tr
+translationGroup: j-1-intern-vs-trainee-category
 service: j-1-visa
 tags:
   - Immigration

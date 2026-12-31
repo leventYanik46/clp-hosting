@@ -4,6 +4,7 @@ excerpt: >-
   Fikri mülkiyet süre takibi, markaları ve diğer hakları ayakta tutan takvimdir. Kaybedilen tescillerin çoğu hukuki bir yenilgiden değil, sorumlusu olmayan bir süreden kaynaklanır.
 category: Intellectual Property
 lang: tr
+translationGroup: ip-docketing-deadlines-explained
 service: ip-portfolio-management
 tags:
   - Intellectual Property

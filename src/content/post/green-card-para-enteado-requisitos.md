@@ -4,6 +4,7 @@ excerpt: >-
   O enteado só se qualifica para o green card se você se casou com o pai ou a mãe dele antes de ele completar 18 anos. Veja as provas que o USCIS pede e o que muda com o divórcio.
 category: Immigration Law
 lang: pt
+translationGroup: stepchild-green-card-requirements
 service: child-green-card
 tags:
   - Immigration

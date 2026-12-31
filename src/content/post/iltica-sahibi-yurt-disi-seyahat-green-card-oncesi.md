@@ -4,6 +4,7 @@ excerpt: >-
   İltica sahipleri mülteci seyahat belgesiyle seyahat edebilir, ancak ülkeye dönüş veya yenilenen bir pasaport ilticayı riske atabilir. Yanınızda ne taşıyacağınız, nereye gitmeyeceğiniz ve süre.
 category: Immigration Law
 lang: tr
+translationGroup: asylee-travel-before-green-card
 service: green-card-through-asylum
 tags:
   - Immigration

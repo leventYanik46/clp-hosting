@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de Acciones de Oficina de Marcas | Rechazos de la USPTO"
+  title: "Abogado de Acciones de Oficina de Marcas | Rechazos USPTO"
   description: >-
     Abogados que responden acciones de oficina de marcas: rechazos de la USPTO,
     acciones finales y apelaciones. Oficinas en Washington DC, Virginia y Nueva
@@ -182,7 +182,7 @@ faq:
       ahora y usted quiere protección en el registro mientras la distintividad
       se construye con el uso.
 seo:
-  title: "Abogado de Acciones de Oficina de Marcas | Rechazos de la USPTO"
+  title: "Abogado de Acciones de Oficina de Marcas | Rechazos USPTO"
   description: >-
     Abogados que responden acciones de oficina de marcas: rechazos de la USPTO,
     acciones finales y apelaciones. Oficinas en Washington DC, Virginia y Nueva

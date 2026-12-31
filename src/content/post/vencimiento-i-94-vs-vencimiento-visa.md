@@ -4,6 +4,7 @@ excerpt: >-
   El sello de su visa y su registro I-94 tienen fechas distintas, y solo una determina cuánto tiempo puede quedarse. Cómo leer ambos y qué cuesta excederse.
 category: Immigration Law
 lang: es
+translationGroup: i-94-expiration-vs-visa-expiration
 service: citizenship-status-and-travel
 tags:
   - Immigration

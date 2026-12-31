@@ -4,6 +4,7 @@ excerpt: >-
   Şirket yapısı, sigorta, muaf varlıklar ve tröstlerin her biri farklı bir talebi engeller. Bir işletme sahibinin bunları bir alacaklı ortaya çıkmadan nasıl katmanlandırdığını anlatıyoruz.
 category: Trusts & Estates
 lang: tr
+translationGroup: asset-protection-for-business-owners
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

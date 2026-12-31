@@ -4,6 +4,7 @@ excerpt: >-
   Evlilik belgesi evlendiğinizi kanıtlar, neden evlendiğinizi değil. USCIS'in en çok önem verdiği gerçek evlilik kanıtları, az katkı sağlayanlar ve eksiklerin nasıl giderileceği.
 category: Immigration Law
 lang: tr
+translationGroup: bona-fide-marriage-evidence-uscis
 service: marriage-based-green-card
 tags:
   - Immigration

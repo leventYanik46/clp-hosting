@@ -4,6 +4,7 @@ excerpt: >-
   Many children of naturalized parents are already U.S. citizens without knowing it. Here is who qualifies under INA 320 and 301, and how Form N-600 proves it.
 category: Immigration Law
 lang: en
+translationGroup: n-600-certificate-of-citizenship-eligibility
 service: citizenship-and-naturalization
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Reading a contract is not the same as reviewing it. A method for finding the obligations, deadlines, and risk clauses that matter before you sign.
 category: Corporate & Business Law
 lang: en
+translationGroup: how-to-review-contract-before-signing
 service: contract-review-and-executive-counsel
 tags:
   - Business law

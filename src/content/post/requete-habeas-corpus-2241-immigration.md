@@ -4,6 +4,7 @@ excerpt: >-
   Une requête fondée sur le 28 U.S.C. 2241 demande à un juge fédéral si l'ICE vous détient légalement. Ce qu'elle permet d'obtenir, où la déposer et en quoi elle diffère de la caution.
 category: Immigration Law
 lang: fr
+translationGroup: what-is-2241-habeas-petition-immigration
 service: habeas-corpus
 tags:
   - Immigration

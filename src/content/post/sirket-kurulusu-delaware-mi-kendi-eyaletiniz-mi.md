@@ -4,6 +4,7 @@ excerpt: >-
   Yatırımcılar talep edecekse Delaware mantıklıdır. Çoğu küçük şirket için faaliyet gösterdiğiniz eyalette kuruluş, ikinci bir ücret, başvuru ve temsilci yükünü önler.
 category: Corporate & Business Law
 lang: tr
+translationGroup: where-to-incorporate-delaware-or-home-state
 service: business-formation-structuring
 tags:
   - Business law

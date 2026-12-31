@@ -4,6 +4,7 @@ excerpt: >-
   Chercheurs, fondateurs, médecins, artistes et sportifs ne bâtissent pas le même dossier. Quel visa talent ou quelle green card convient à chaque profil, et pourquoi.
 category: Business Immigration Law
 lang: fr
+translationGroup: us-talent-visa-by-profession
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   To prove medical malpractice you need the complete record, a qualified expert, and a causation theory that survives the defense's own experts. Here is how.
 category: Personal Injury Law
 lang: en
+translationGroup: how-to-prove-medical-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Un audit de propriété intellectuelle recense vos actifs, confirme qui en détient le titre et repère échéances et lacunes avant un investisseur, un acquéreur ou un contrefacteur.
 category: Intellectual Property
 lang: fr
+translationGroup: how-to-conduct-ip-audit
 service: ip-portfolio-management
 tags:
   - Intellectual Property

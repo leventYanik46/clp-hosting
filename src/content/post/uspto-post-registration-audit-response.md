@@ -4,6 +4,7 @@ excerpt: >-
   A USPTO post-registration audit asks you to prove use for extra goods in your Section 8 declaration. Fail to respond and the whole registration is cancelled.
 category: Intellectual Property
 lang: en
+translationGroup: uspto-post-registration-audit-response
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

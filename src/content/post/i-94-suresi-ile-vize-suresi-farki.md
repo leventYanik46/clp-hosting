@@ -4,6 +4,7 @@ excerpt: >-
   Vize damganız ve I-94 kaydınız farklı tarihler taşır ve kalış sürenizi bunlardan yalnızca biri belirler. İkisini nasıl okuyacağınızı ve süreyi aşmanın bedelini açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: i-94-expiration-vs-visa-expiration
 service: citizenship-status-and-travel
 tags:
   - Immigration

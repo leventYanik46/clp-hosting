@@ -4,6 +4,7 @@ excerpt: >-
   The P-3 petition runs through a U.S. petitioner, a labor union, USCIS, and a consulate. Here is the order of steps and where the time actually goes.
 category: Business Immigration Law
 lang: en
+translationGroup: p-3-visa-application-steps
 service: p-3-visa
 tags:
   - Immigration

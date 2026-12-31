@@ -4,6 +4,7 @@ excerpt: >-
   La catégorie P-3 couvre l'enseignement et la formation d'une forme artistique culturellement unique, pas seulement sa représentation. Voici ce qu'un programme pédagogique doit démontrer.
 category: Business Immigration Law
 lang: fr
+translationGroup: teach-or-coach-on-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

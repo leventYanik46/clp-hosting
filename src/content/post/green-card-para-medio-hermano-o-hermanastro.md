@@ -4,6 +4,7 @@ excerpt: >-
   Los medios hermanos, los hermanastros y los hermanos adoptivos pueden calificar para una petición F4, pero cada relación tiene su propio requisito y su propio problema de prueba.
 category: Immigration Law
 lang: es
+translationGroup: half-sibling-step-sibling-green-card
 service: sibling-green-card
 tags:
   - Immigration

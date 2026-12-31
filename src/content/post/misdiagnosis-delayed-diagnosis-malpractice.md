@@ -4,6 +4,7 @@ excerpt: >-
   A misdiagnosis is medical malpractice only when a careful provider would have reached the right answer sooner and the delay actually changed your outcome.
 category: Personal Injury Law
 lang: en
+translationGroup: misdiagnosis-delayed-diagnosis-malpractice
 service: medical-negligence
 tags:
   - Personal Injury

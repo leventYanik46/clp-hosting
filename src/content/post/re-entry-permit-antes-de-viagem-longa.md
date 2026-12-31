@@ -4,6 +4,7 @@ excerpt: >-
   O re-entry permit precisa ser pedido enquanto você está nos Estados Unidos, com a biometria feita antes da partida. Veja a sequência do Formulário I-131, a validade e os limites.
 category: Immigration Law
 lang: pt
+translationGroup: re-entry-permit-before-long-trip
 service: travel-and-reentry-permits
 tags:
   - Immigration

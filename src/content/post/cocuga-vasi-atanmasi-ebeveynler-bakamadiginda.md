@@ -4,6 +4,7 @@ excerpt: >-
   Ebeveynler vefat ettiğinde, hastalandığında veya gözaltına alındığında çocuğa vasi; vasiyetname, yedek vasi tayini veya mahkeme dilekçesiyle belirlenir. Her yol nasıl işler.
 category: Trusts & Estates
 lang: tr
+translationGroup: guardian-of-minor-when-parents-cannot-act
 service: legal-guardianship
 tags:
   - Estate Planning

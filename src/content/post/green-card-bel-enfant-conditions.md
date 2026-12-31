@@ -4,6 +4,7 @@ excerpt: >-
   Un bel-enfant n'est admissible à la green card que si vous avez épousé son parent avant ses 18 ans. Les preuves attendues par l'USCIS et ce que change un divorce.
 category: Immigration Law
 lang: fr
+translationGroup: stepchild-green-card-requirements
 service: child-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Un asesor general externo revisa contratos, responde consultas laborales y de cumplimiento, mantiene al día los registros corporativos y detecta problemas a tiempo.
 category: General Counsel & Advisory
 lang: es
+translationGroup: what-outside-general-counsel-does
 service: general-counsel-services
 tags:
   - Business law

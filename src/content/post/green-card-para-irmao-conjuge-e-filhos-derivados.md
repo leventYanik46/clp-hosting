@@ -4,6 +4,7 @@ excerpt: >-
   O cônjuge e os filhos solteiros menores de 21 anos do seu irmão entram na mesma petição F4 como derivados. Os riscos: o filho que faz 21 anos ou se casa e um novo cônjuge.
 category: Immigration Law
 lang: pt
+translationGroup: sibling-green-card-spouse-children-derivatives
 service: sibling-green-card
 tags:
   - Immigration

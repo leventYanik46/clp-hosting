@@ -4,6 +4,7 @@ excerpt: >-
   O advogado interno oferece presença diária; o consultor jurídico externo oferece uma equipe de especialistas sem o custo de um salário integral. Veja como escolher.
 category: General Counsel & Advisory
 lang: pt
+translationGroup: outside-general-counsel-vs-in-house
 service: general-counsel-services
 tags:
   - Business law

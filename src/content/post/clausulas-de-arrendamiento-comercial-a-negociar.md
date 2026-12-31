@@ -4,6 +4,7 @@ excerpt: >-
   El modelo de arrendamiento del arrendador lo favorece a él. Estas son las cláusulas que deciden cuánto cuesta realmente el local y si puede irse, y cómo negociarlas.
 category: Real Estate
 lang: es
+translationGroup: commercial-lease-terms-to-negotiate
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate

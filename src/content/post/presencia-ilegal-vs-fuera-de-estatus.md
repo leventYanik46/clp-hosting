@@ -4,6 +4,7 @@ excerpt: >-
   Estar fuera de estatus y acumular presencia ilegal son problemas distintos con sanciones distintas. Cuándo empieza cada uno, los castigos de tres y diez años y las excepciones.
 category: Immigration Law
 lang: es
+translationGroup: unlawful-presence-vs-out-of-status
 service: citizenship-status-and-travel
 tags:
   - Immigration

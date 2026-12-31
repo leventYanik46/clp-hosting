@@ -4,6 +4,7 @@ excerpt: >-
   La póliza de título del prestamista protege al banco, no a usted. Qué cubre una póliza de seguro de título del propietario, qué excluye y cuándo conviene comprarla.
 category: Real Estate
 lang: es
+translationGroup: do-you-need-title-insurance
 service: real-estate
 tags:
   - Real Estate

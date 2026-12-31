@@ -4,6 +4,7 @@ excerpt: >-
   A cease and desist letter is cheap to send and expensive to send badly. Confirm your rights, gather evidence, weigh the declaratory judgment risk, then write.
 category: Intellectual Property
 lang: en
+translationGroup: when-to-send-cease-and-desist-letter
 service: ip-litigation-and-dispute-resolution
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   La primera semana tras un accidente de bicicleta con un auto decide casi toda la reclamación. Obtenga el informe, no repare la bicicleta y asegure pronto las grabaciones.
 category: Personal Injury Law
 lang: es
+translationGroup: bicycle-accident-with-car-next-steps
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

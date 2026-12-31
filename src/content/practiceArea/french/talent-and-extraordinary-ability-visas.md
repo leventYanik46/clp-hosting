@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Avocat visas talents et capacités extraordinaires | Vue d’ensemble"
+  title: "Avocat visas talents et capacités extraordinaires"
   description: >-
     Avocats pour les dossiers EB-1, EB-2 NIW et visa O-1 des chercheurs,
     fondateurs, artistes et sportifs. Bureaux à Washington DC, en Virginie et à New York.
@@ -160,7 +160,7 @@ faq:
       établissement vous parraine. À partir de ces éléments, nous identifions les
       catégories réalistes et l’ordre de dépôt que nous recommandons.
 seo:
-  title: "Avocat visas talents et capacités extraordinaires | Vue d’ensemble"
+  title: "Avocat visas talents et capacités extraordinaires"
   description: >-
     Avocats pour les dossiers EB-1, EB-2 NIW et visa O-1 des chercheurs,
     fondateurs, artistes et sportifs. Bureaux à Washington DC, en Virginie et à New York.

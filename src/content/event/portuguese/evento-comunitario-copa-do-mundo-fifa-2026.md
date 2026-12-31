@@ -1,7 +1,8 @@
 ---
-title: Evento Comunitario Copa do Mundo FIFA 2026
-excerpt: Junte-se a Capitol Law Partners para um evento comunitario da Copa do Mundo FIFA 2026 com jogo, networking e orientacao juridica.
+title: Evento Comunitário Copa do Mundo FIFA 2026
+excerpt: Junte-se à Capitol Law Partners para um evento comunitário da Copa do Mundo FIFA 2026 com jogo, networking e orientação jurídica.
 lang: pt
+translationGroup: fifa-world-cup-2026-community-event
 image: ~/assets/images/world-cup.jpg
 category: World Cup Event
 tags:
@@ -10,28 +11,28 @@ tags:
 publishDate: 2026-06-01T14:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/pt/events/evento-comunitario-copa-do-mundo-fifa-2026
-  description: Participe do nosso evento comunitario da Copa do Mundo FIFA 2026 com transmissao do jogo, networking e orientacoes juridicas praticas.
-  title: "Evento Comunitario Copa do Mundo FIFA 2026 | Evento da Capitol Law Partners"
+  description: Participe do nosso evento comunitário da Copa do Mundo FIFA 2026 com transmissão do jogo, networking e orientações jurídicas práticas.
+  title: "Evento Comunitário da Copa do Mundo FIFA 2026"
 seo:
-  title: "Evento Comunitario Copa do Mundo FIFA 2026 | Evento da Capitol Law Partners"
-  description: Participe do nosso evento comunitario da Copa do Mundo FIFA 2026 com transmissao do jogo, networking e orientacoes juridicas praticas.
+  title: "Evento Comunitário da Copa do Mundo FIFA 2026"
+  description: Participe do nosso evento comunitário da Copa do Mundo FIFA 2026 com transmissão do jogo, networking e orientações jurídicas práticas.
   canonicalOverride: https://capitollawpartners.com/pt/events/evento-comunitario-copa-do-mundo-fifa-2026
 ---
 
-A Capitol Law Partners realizara um evento comunitario especial durante a Copa do Mundo FIFA 2026.
+A Capitol Law Partners realizará um evento comunitário especial durante a Copa do Mundo FIFA 2026.
 
 ## Destaques do Evento
 
-- Transmissao do jogo com nossa comunidade juridica e empresarial.
-- Networking com advogados, profissionais e familias locais.
-- Breve sessao de perguntas e respostas sobre imigracao, negocios e viagens.
+- Transmissão do jogo com nossa comunidade jurídica e empresarial.
+- Networking com advogados, profissionais e famílias locais.
+- Breve sessão de perguntas e respostas sobre imigração, negócios e viagens.
 
 ## Data e Local
 
 - Data: 20 de junho de 2026
-- Horario: 17h30 as 20h30
-- Local: Capitol Law Partners, escritorio de Washington, DC
+- Horário: 17h30 às 20h30
+- Local: Capitol Law Partners, escritório de Washington, DC
 
-## Inscricao
+## Inscrição
 
-As vagas sao limitadas. Entre em contato com nossa equipe para reservar seu lugar.
+As vagas são limitadas. Entre em contato com nossa equipe para reservar seu lugar.

@@ -4,6 +4,7 @@ excerpt: >-
   EB-5 iki aşamada ilerler: şartlı green card'a götüren bir yatırımcı dilekçesi ve ardından şartların kaldırılması için yapılan başvuru. Bu yazı birinci aşamayı ele alıyor.
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-5-process-step-by-step
 service: eb-5-green-card
 tags:
   - Immigration

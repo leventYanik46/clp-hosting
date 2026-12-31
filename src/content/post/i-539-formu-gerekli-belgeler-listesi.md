@@ -4,6 +4,7 @@ excerpt: >-
   Form I-539, ziyaretçilerin, öğrencilerin ve bağımlı aile üyelerinin statü uzatma veya değiştirme başvurusudur. Kimin, ne zaman başvurduğunu ve RFE almamak için gereken kanıtları açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: form-i-539-evidence-checklist
 service: change-and-extension-of-status
 tags:
   - Immigration

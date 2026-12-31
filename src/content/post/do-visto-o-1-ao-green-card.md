@@ -4,6 +4,7 @@ excerpt: >-
   O O-1 não tem limite anual nem caminho fixo para a residência, mas constrói o histórico que um EB-1A ou um NIW exige. Veja como funciona a transição do O-1 ao green card.
 category: Business Immigration Law
 lang: pt
+translationGroup: o-1-visa-to-green-card
 service: talent-and-extraordinary-ability-visas
 tags:
   - Immigration

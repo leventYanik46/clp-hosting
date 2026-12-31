@@ -4,6 +4,7 @@ excerpt: >-
   Sınır dışı etme sürecindeki pek çok kişi statüsünü hâkim önünde düzeltebilir. Kimlerin uygun olduğu, I-130 ile I-485'in nasıl birleştiği ve duruşmanın ne gerektirdiği.
 category: Immigration Law
 lang: tr
+translationGroup: green-card-during-removal-proceedings
 service: removal-defense
 tags:
   - Immigration

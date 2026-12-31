@@ -4,6 +4,7 @@ excerpt: >-
   Muitas pessoas em processo de remoção podem fazer o ajuste de status perante o juiz. Quem se qualifica, como o I-130 e o I-485 se encaixam e o que a audiência exige.
 category: Immigration Law
 lang: pt
+translationGroup: green-card-during-removal-proceedings
 service: removal-defense
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   A cobertura para motorista sem seguro paga quando o culpado não tem seguro; a de seguro insuficiente paga quando o dele acaba. Veja como acionar as duas.
 category: Personal Injury Law
 lang: pt
+translationGroup: uninsured-underinsured-motorist-coverage-explained
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

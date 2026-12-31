@@ -4,6 +4,7 @@ excerpt: >-
   O I-140 do EB-1C se apoia em quatro tipos de prova: vínculo societário, atividade comercial, funções gerenciais nos dois lados e capacidade de pagamento. Veja o que reunir.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1c-i-140-evidence-checklist
 service: eb-1c-green-card
 tags:
   - Immigration

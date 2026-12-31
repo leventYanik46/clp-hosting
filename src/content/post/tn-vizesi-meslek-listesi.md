@@ -4,6 +4,7 @@ excerpt: >-
   TN statüsüne yalnızca USMCA listesindeki meslekler uygundur ve her birinin kendi diploma veya lisans kuralı vardır. Liste ve başvuru sahiplerinin sık yaptığı hatalar.
 category: Business Immigration Law
 lang: tr
+translationGroup: tn-visa-eligible-professions-list
 service: tn-visa
 tags:
   - Immigration

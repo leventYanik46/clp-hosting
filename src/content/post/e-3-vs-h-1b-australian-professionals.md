@@ -4,6 +4,7 @@ excerpt: >-
   For most Australian citizens the E-3 beats the H-1B on timing and cost, but the H-1B wins on dual intent. Here is how the two compare point by point.
 category: Business Immigration Law
 lang: en
+translationGroup: e-3-vs-h-1b-australian-professionals
 service: e-3-visa
 tags:
   - Immigration

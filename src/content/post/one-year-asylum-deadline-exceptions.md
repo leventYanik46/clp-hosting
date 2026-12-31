@@ -4,6 +4,7 @@ excerpt: >-
   The one-year asylum deadline has two statutory exceptions, changed circumstances and extraordinary circumstances. What each covers and how to prove it.
 category: Immigration Law
 lang: en
+translationGroup: one-year-asylum-deadline-exceptions
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

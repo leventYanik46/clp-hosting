@@ -4,6 +4,7 @@ excerpt: >-
   Los estatutos y los acuerdos operativos quedan desactualizados cuando cambian la propiedad, la administración o el financiamiento. Qué eventos exigen una revisión y qué corregir.
 category: Corporate & Business Law
 lang: es
+translationGroup: when-to-update-bylaws-operating-agreement
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

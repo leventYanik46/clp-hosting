@@ -4,6 +4,7 @@ excerpt: >-
   O laudo de inspeção é um documento de negociação, não uma lista de tarefas. Veja como priorizar as constatações, escolher entre reparos e créditos e cumprir o prazo.
 category: Real Estate
 lang: pt
+translationGroup: negotiating-repairs-after-home-inspection
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   Every child green card case needs the same core proof: your status, the child's birth record and the link between you. The checklist by relationship type.
 category: Immigration Law
 lang: en
+translationGroup: child-green-card-documents-checklist
 service: child-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   La L-1A de nueva oficina permite a una empresa extranjera enviar a un ejecutivo o gerente a abrir su primera operación en EE. UU. Esto es lo que USCIS espera antes y después del primer año.
 category: Business Immigration Law
 lang: es
+translationGroup: new-office-l-1a-petition-requirements
 service: l-1a-visa
 tags:
   - Immigration

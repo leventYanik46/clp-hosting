@@ -4,6 +4,7 @@ excerpt: >-
   Fondateurs, prestataires et anciens salariés détiennent souvent encore, sur le papier, une partie de la PI d'une entreprise. La chaîne des titres prouve que la société en est titulaire.
 category: Intellectual Property
 lang: fr
+translationGroup: ip-ownership-chain-of-title-assignments
 service: ip-portfolio-management
 tags:
   - Intellectual Property

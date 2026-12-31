@@ -136,7 +136,7 @@ seo:
       - /pt/lista-de-documentos-do-planejamento-sucessorio
       - /pt/planejamento-sucessorio-para-estrangeiros-nos-eua
       - /pt/quando-atualizar-seu-plano-sucessorio
-  title: "Trusts e Sucessões | Servicos Juridicos da Capitol Law Partners"
+  title: "Trusts e Sucessões | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Planejamento sucessório completo, proteção de patrimônio, testamentos,
     trusts, inventário, tutela e curatela para resguardar seu legado e quem você

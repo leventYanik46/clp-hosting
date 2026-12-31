@@ -4,6 +4,7 @@ excerpt: >-
   Le plafond, l'exclusion des dommages consécutifs et l'indemnisation décident de qui paie quand une opération échoue. Leur fonctionnement et les exceptions à négocier.
 category: Corporate & Business Law
 lang: fr
+translationGroup: limitation-of-liability-indemnification-clauses
 service: contract-drafting-review-negotiation
 tags:
   - Business law

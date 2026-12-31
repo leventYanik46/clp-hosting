@@ -4,6 +4,7 @@ excerpt: >-
   O plano de treinamento H-3 precisa indicar objetivos, cronograma, supervisão, horas em sala e na prática e a parcela de trabalho produtivo. Planos vagos são negados.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-3-training-plan-requirements
 service: h-3-visa
 tags:
   - Immigration

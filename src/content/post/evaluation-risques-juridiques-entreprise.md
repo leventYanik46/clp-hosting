@@ -4,6 +4,7 @@ excerpt: >-
   Une évaluation des risques juridiques recense vos obligations, classe les écarts selon leur probabilité et leur coût, puis attribue les corrections. Voici son déroulement.
 category: Corporate & Business Law
 lang: fr
+translationGroup: legal-risk-assessment-for-business
 service: risk-management-and-legal-compliance
 tags:
   - Business law

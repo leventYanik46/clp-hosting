@@ -4,6 +4,7 @@ excerpt: >-
   A prestação de contas anual do curador precisa rastrear cada dólar que entra e sai, com comprovantes, a partir do inventário. O que ela contém e quem a revisa.
 category: Trusts & Estates
 lang: pt
+translationGroup: conservator-annual-accounting-requirements
 service: conservatorship
 tags:
   - Estate Planning

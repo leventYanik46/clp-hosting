@@ -4,6 +4,7 @@ excerpt: >-
   Adım adım marka araştırması: USPTO veri tabanı, ses benzerlikleri ve çeviriler, eyalet ve tescilsiz kullanım kaynakları ve kendi aramanızın nerede durduğu.
 category: Intellectual Property
 lang: tr
+translationGroup: how-to-search-for-a-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

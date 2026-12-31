@@ -4,6 +4,7 @@ excerpt: >-
   The U visa covers victims of more than two dozen listed crimes who suffered substantial harm and helped law enforcement. What the list includes and who counts.
 category: Immigration Law
 lang: en
+translationGroup: u-visa-qualifying-crimes-list
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

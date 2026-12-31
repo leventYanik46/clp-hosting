@@ -4,6 +4,7 @@ excerpt: >-
   Su Notificación de Apelación debe llegar a la Junta dentro de 30 días, y los motivos que indique en el Formulario EOIR-26 definen todo el caso. Guía paso a paso.
 category: Immigration Law
 lang: es
+translationGroup: how-to-appeal-immigration-judge-decision
 service: bia-appeals-and-motions
 tags:
   - Immigration

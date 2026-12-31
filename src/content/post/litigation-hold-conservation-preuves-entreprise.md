@@ -4,6 +4,7 @@ excerpt: >-
   Un litigation hold s'impose dès qu'un procès ou une enquête est raisonnablement prévisible, souvent avant toute action. Voici l'élément déclencheur, la portée et les étapes.
 category: Corporate & Business Law
 lang: fr
+translationGroup: litigation-hold-notice-for-businesses
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

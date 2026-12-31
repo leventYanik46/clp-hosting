@@ -94,7 +94,7 @@ post:
     <p>O planejamento antecipado dá tempo para identificar lacunas documentais, preparar provas mais persuasivas e organizar o caso de forma consistente. Clientes que comparam serviços de Green Card EB-2 NIW normalmente procuram orientação clara, expectativas realistas e um time jurídico capaz de transformar um processo complexo em um plano estruturado.</p>
 
 seo:
-  title: "Green Card EB-2 NIW | Servicos Juridicos da Capitol Law Partners"
+  title: "Green Card EB-2 NIW | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Petições de Dispensa por Interesse Nacional (NIW) para profissionais com
     pós-graduação e pessoas de habilidade excepcional.

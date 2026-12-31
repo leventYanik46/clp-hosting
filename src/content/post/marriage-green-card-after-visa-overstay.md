@@ -4,6 +4,7 @@ excerpt: >-
   The spouse of a U.S. citizen who overstayed a visa can usually adjust status without a waiver. Here is why, and the cases where the answer changes.
 category: Immigration Law
 lang: en
+translationGroup: marriage-green-card-after-visa-overstay
 service: marriage-based-green-card
 tags:
   - Immigration

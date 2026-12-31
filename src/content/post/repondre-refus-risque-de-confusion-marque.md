@@ -4,6 +4,7 @@ excerpt: >-
   Un refus pour risque de confusion fondé sur la section 2(d) se combat avec des preuves, pas des opinions. Six façons de répondre, des arguments du Pont aux accords de consentement.
 category: Intellectual Property
 lang: fr
+translationGroup: respond-to-likelihood-of-confusion-refusal
 service: trademark-office-action-responses
 tags:
   - Intellectual Property

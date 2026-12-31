@@ -4,6 +4,7 @@ excerpt: >-
   Con el trabajo por encargo la empresa es la autora; con una cesión, el autor le transfiere los derechos. La diferencia cambia la duración, la terminación y qué se debe firmar.
 category: Intellectual Property
 lang: es
+translationGroup: work-for-hire-vs-copyright-assignment
 service: copyright-registration
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   P-2 vizesi, bir ABD kuruluşu ile yabancı bir kuruluş arasında gerçek bir değişim anlaşması ve her iki yönde hareket eden denk sanatçılar gerektirir. Kimlerin uygun olduğunu açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: p-2-visa-reciprocal-exchange-requirements
 service: p-2-visa
 tags:
   - Immigration

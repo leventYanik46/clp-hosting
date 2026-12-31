@@ -4,6 +4,7 @@ excerpt: >-
   A durable power of attorney and a funded revocable trust, signed while capacity remains, keep most families out of conservatorship court. How each works.
 category: Trusts & Estates
 lang: en
+translationGroup: avoid-conservatorship-trust-power-of-attorney
 service: conservatorship
 tags:
   - Estate Planning

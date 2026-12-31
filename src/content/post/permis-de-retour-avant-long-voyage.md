@@ -4,6 +4,7 @@ excerpt: >-
   Le permis de retour se demande depuis les États-Unis, avec une biométrie effectuée avant le départ. Les étapes du formulaire I-131, la durée de validité et les limites du permis.
 category: Immigration Law
 lang: fr
+translationGroup: re-entry-permit-before-long-trip
 service: travel-and-reentry-permits
 tags:
   - Immigration

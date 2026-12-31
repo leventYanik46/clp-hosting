@@ -4,6 +4,7 @@ excerpt: >-
   ABD vatandaşının 21 yaşından küçük ve bekâr çocuğu yakın akraba sayılır: vize kuyruğu yoktur, her çocuk için ayrı bir I-130 gerekir ve I-485 çoğu zaman aynı gün sunulabilir.
 category: Immigration Law
 lang: tr
+translationGroup: green-card-for-child-of-us-citizen
 service: child-green-card
 tags:
   - Immigration

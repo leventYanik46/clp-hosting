@@ -4,6 +4,7 @@ excerpt: >-
   USPTO başvurusunu yapan taraf, mal veya hizmetleri kontrol eden taraf olmalıdır; yanlış adla yapılan başvuru geçersizdir. Kurucular ve şirketler bu kararı nasıl verir?
 category: Intellectual Property
 lang: tr
+translationGroup: who-should-own-trademark-founder-or-company
 service: trademark-law
 tags:
   - Intellectual Property

@@ -4,6 +4,7 @@ excerpt: >-
   Kararı iş belirler: tarım işi H-2A, diğer mevsimlik işler H-2B kapsamındadır. Sınırın bulanıklaştığı yerde kota, ücret kuralları, konaklama ve başvuru tarihleri iki vizeyi ayırır.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2a-vs-h-2b-which-visa
 service: h-2a-visa
 tags:
   - Immigration

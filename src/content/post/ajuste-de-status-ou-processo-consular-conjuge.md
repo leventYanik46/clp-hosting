@@ -4,6 +4,7 @@ excerpt: >-
   Alguns casais podem escolher entre o ajuste do cônjuge nos Estados Unidos e a conclusão do caso em um consulado. Veja como funciona cada caminho e o que decide.
 category: Immigration Law
 lang: pt
+translationGroup: spouse-adjustment-vs-consular-processing
 service: marriage-based-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Peu coûteuse et souvent efficace, une mise en demeure pour contrefaçon de marque peut aussi provoquer une action en jugement déclaratoire ou une attaque contre votre enregistrement.
 category: Intellectual Property
 lang: fr
+translationGroup: trademark-cease-and-desist-letter-risks
 service: trademark-enforcement-and-ttab-proceedings
 tags:
   - Intellectual Property

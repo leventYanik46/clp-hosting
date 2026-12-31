@@ -4,6 +4,7 @@ excerpt: >-
   O prazo para processar por erro médico é de dois anos na Virginia, três em DC e dois anos e meio em New York, com exceções que mudam tudo.
 category: Personal Injury Law
 lang: pt
+translationGroup: medical-malpractice-deadlines-dc-va-ny
 service: medical-negligence
 tags:
   - Personal Injury

@@ -4,6 +4,7 @@ excerpt: >-
   Un titulaire de green card bloqué à l'étranger depuis plus d'un an a besoin d'un autre moyen de rentrer. Comment fonctionne le visa SB-1 de résident de retour, ce qu'il exige et les alternatives.
 category: Immigration Law
 lang: fr
+translationGroup: sb-1-returning-resident-visa
 service: travel-and-reentry-permits
 tags:
   - Immigration

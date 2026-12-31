@@ -4,6 +4,7 @@ excerpt: >-
   Muchos hijos de padres naturalizados ya son ciudadanos estadounidenses sin saberlo. Quién califica según las secciones 320 y 301 de la INA y cómo lo prueba el Formulario N-600.
 category: Immigration Law
 lang: es
+translationGroup: n-600-certificate-of-citizenship-eligibility
 service: citizenship-and-naturalization
 tags:
   - Immigration

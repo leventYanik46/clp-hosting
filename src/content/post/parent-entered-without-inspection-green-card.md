@@ -4,6 +4,7 @@ excerpt: >-
   A parent who entered without inspection cannot adjust status, and a citizen child is not a qualifying relative for the I-601A. Here are the exceptions.
 category: Immigration Law
 lang: en
+translationGroup: parent-entered-without-inspection-green-card
 service: green-card-for-parents
 tags:
   - Immigration

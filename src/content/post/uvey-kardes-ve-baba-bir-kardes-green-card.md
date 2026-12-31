@@ -4,6 +4,7 @@ excerpt: >-
   Anne bir veya baba bir kardeşler, üvey kardeşler ve evlat edinilmiş kardeşler F4 dilekçesine hak kazanabilir, ancak her ilişkinin kendi testi ve kendi delil sorunu vardır.
 category: Immigration Law
 lang: tr
+translationGroup: half-sibling-step-sibling-green-card
 service: sibling-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   İmzalanmış bir belge her zaman bağlayıcı değildir. Eksik yetkiden belirsiz koşullara kadar bir sözleşmeyi uygulanamaz kılan kusurlar ve bunlardan nasıl kaçınılacağı.
 category: Corporate & Business Law
 lang: tr
+translationGroup: what-makes-contract-unenforceable
 service: contract-drafting-review-negotiation
 tags:
   - Business law

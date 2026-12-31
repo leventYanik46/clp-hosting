@@ -4,6 +4,7 @@ excerpt: >-
   Entering on ESTA closes most doors to changing status inside the United States. Here are the exceptions, satisfactory departure, and the other barred groups.
 category: Immigration Law
 lang: en
+translationGroup: change-status-after-visa-waiver-entry
 service: change-and-extension-of-status
 tags:
   - Immigration

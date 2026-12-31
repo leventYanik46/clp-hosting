@@ -4,6 +4,7 @@ excerpt: >-
   El asilo puede cubrir a su cónyuge y a sus hijos solteros menores de 21 años, aquí o en el extranjero. Quién califica como derivado, el plazo de dos años del I-730 y las trampas.
 category: Immigration Law
 lang: es
+translationGroup: derivative-asylum-spouse-children-i-730
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

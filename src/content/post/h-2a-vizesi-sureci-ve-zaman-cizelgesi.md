@@ -4,6 +4,7 @@ excerpt: >-
   H-2A takvimi ihtiyaç tarihinizden geriye doğru işler: iş ilanı 60 ila 75 gün önce, DOL başvurusu 45 gün önce, ardından USCIS ve konsolosluk.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2a-visa-process-timeline
 service: h-2a-visa
 tags:
   - Immigration

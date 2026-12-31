@@ -4,6 +4,7 @@ excerpt: >-
   Le rapport d'inspection est un outil de négociation, pas une liste de tâches. Voici comment hiérarchiser les constats, choisir entre réparations et crédits, et respecter le délai.
 category: Real Estate
 lang: fr
+translationGroup: negotiating-repairs-after-home-inspection
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

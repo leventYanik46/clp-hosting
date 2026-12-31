@@ -4,6 +4,7 @@ excerpt: >-
   Quando um estrangeiro vende um imóvel nos EUA, o comprador deve reter parte do preço e enviá-la ao IRS. Veja como funciona a retenção do FIRPTA e como reduzi-la.
 category: Real Estate
 lang: pt
+translationGroup: firpta-withholding-foreign-seller
 service: real-estate
 tags:
   - Real Estate

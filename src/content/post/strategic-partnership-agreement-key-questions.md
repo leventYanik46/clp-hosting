@@ -4,6 +4,7 @@ excerpt: >-
   A strategic partnership fails on the questions nobody asked at signing: who owns what is built together, who can walk away, and what exclusivity costs.
 category: Corporate & Business Law
 lang: en
+translationGroup: strategic-partnership-agreement-key-questions
 service: contract-review-and-executive-counsel
 tags:
   - Business law

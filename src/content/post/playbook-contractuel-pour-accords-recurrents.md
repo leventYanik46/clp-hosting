@@ -4,6 +4,7 @@ excerpt: >-
   Si votre équipe négocie le même contrat chaque mois, un playbook contractuel avec positions types, replis et règles d'approbation ramène des semaines à quelques jours.
 category: Corporate & Business Law
 lang: fr
+translationGroup: contract-playbook-for-recurring-deals
 service: contract-review-and-executive-counsel
 tags:
   - Business law

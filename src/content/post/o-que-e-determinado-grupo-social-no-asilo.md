@@ -4,6 +4,7 @@ excerpt: >-
   Um determinado grupo social precisa ter uma característica imutável, ser definido com precisão e ser socialmente distinto. Como o teste funciona e como definir o grupo.
 category: Immigration Law
 lang: pt
+translationGroup: particular-social-group-asylum-explained
 service: asylum-and-humanitarian-protection
 tags:
   - Immigration

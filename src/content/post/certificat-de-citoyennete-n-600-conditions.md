@@ -4,6 +4,7 @@ excerpt: >-
   Beaucoup d'enfants de parents naturalisés sont déjà citoyens américains sans le savoir. Qui remplit les conditions des articles 320 et 301 de l'INA, et comment le N-600 le prouve.
 category: Immigration Law
 lang: fr
+translationGroup: n-600-certificate-of-citizenship-eligibility
 service: citizenship-and-naturalization
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   The P-3 category covers teaching and coaching a culturally unique art form, not just performing it. Here is what an instructional program must show.
 category: Business Immigration Law
 lang: en
+translationGroup: teach-or-coach-on-p-3-visa
 service: p-3-visa
 tags:
   - Immigration

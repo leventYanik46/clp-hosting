@@ -4,6 +4,7 @@ excerpt: >-
   A product recall does not prove the product was defective, and a product with no recall can still be. How recalls help, hurt, and interact with your claim.
 category: Personal Injury Law
 lang: en
+translationGroup: does-product-recall-prove-defect
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

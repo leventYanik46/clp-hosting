@@ -4,6 +4,7 @@ excerpt: >-
   L'EB-1C dispense de la procédure PERM : le dossier va de l'examen des sociétés à l'I-140, puis à l'I-485 ou au visa consulaire. Voici chaque étape et ce qui détermine l'attente.
 category: Business Immigration Law
 lang: fr
+translationGroup: eb-1c-green-card-process-steps
 service: eb-1c-green-card
 tags:
   - Immigration

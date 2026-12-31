@@ -4,6 +4,7 @@ excerpt: >-
   Altı kriterden ikisi kapıyı açar; dosyayı ise arkalarındaki kanıtların kalitesi belirler. Her EB-1B kriteri için neler toplanmalı ve bu neden önemlidir?
 category: Business Immigration Law
 lang: tr
+translationGroup: eb-1b-criteria-evidence
 service: eb-1b-green-card
 tags:
   - Immigration

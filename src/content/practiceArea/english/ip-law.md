@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: Intellectual Property Legal Services
+  title: "Trademark and Copyright Attorneys"
   description: >-
     Trademark, copyright, trade secret protection, IP portfolio management, and
     litigation services to safeguard your brand and innovations.
@@ -155,7 +155,7 @@ seo:
       - /who-owns-ip-employees-contractors
       - /how-to-protect-a-business-idea
       - /ip-due-diligence-checklist-startups
-  title: Intellectual Property Legal Services
+  title: "Trademark and Copyright Attorneys"
   description: >-
     Trademark, copyright, trade secret protection, IP portfolio management, and
     litigation services to safeguard your brand and innovations.

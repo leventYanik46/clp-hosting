@@ -4,6 +4,7 @@ excerpt: >-
   İltica mülakatından sonra USCIS ilticayı onaylayabilir, sizi göçmenlik mahkemesine sevk edebilir veya ret niyeti bildirimi gönderebilir. Her birinin anlamı ve sonrası.
 category: Immigration Law
 lang: tr
+translationGroup: what-happens-after-asylum-interview
 service: affirmative-asylum-applications
 tags:
   - Immigration

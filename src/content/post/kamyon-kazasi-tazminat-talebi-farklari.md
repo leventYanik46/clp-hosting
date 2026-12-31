@@ -4,6 +4,7 @@ excerpt: >-
   Kamyon kazası talepleri federal güvenlik kurallarını, birden çok davalıyı ve aylar içinde kaybolan elektronik delilleri içerir. Nelerin değiştiğini ve nedenini anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: truck-accident-claims-differences
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

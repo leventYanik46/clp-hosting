@@ -4,6 +4,7 @@ excerpt: >-
   H-2B işverenleri tek seferlik, mevsimsel, yoğun dönem veya aralıklı bir ihtiyacı kanıtlamalıdır. Ölçüt iş değil işverenin ihtiyacıdır ve kanıt bordrodur.
 category: Business Immigration Law
 lang: tr
+translationGroup: h-2b-temporary-need-types
 service: h-2b-visa
 tags:
   - Immigration

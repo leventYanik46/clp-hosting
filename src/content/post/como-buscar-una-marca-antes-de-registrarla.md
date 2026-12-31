@@ -4,6 +4,7 @@ excerpt: >-
   Cómo buscar una marca paso a paso: la base de datos de la USPTO, variantes fonéticas y traducciones, fuentes estatales y de derecho consuetudinario, y dónde termina una búsqueda propia.
 category: Intellectual Property
 lang: es
+translationGroup: how-to-search-for-a-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

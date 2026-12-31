@@ -1,5 +1,6 @@
 ---
 import { Icon } from 'astro-icon/components';
+import { getUiText } from '~/utils/uiText';
 
 export interface Props {
   text: string;
@@ -8,24 +9,29 @@ export interface Props {
 }
 
 const { text, url, class: className = 'inline-block' } = Astro.props;
+const uiText = getUiText(Astro.url.pathname);
 ---
 
 <div class={className}>
-  <span class="align-super font-bold text-slate-500">Share:</span>
+  <span class="align-super font-bold text-slate-500">{uiText.share}</span>
   <button
     class="ml-2 rtl:ml-0 rtl:mr-2"
-    title="Twitter Share"
+    title={uiText.shareOn('X')}
     data-aw-social-share="twitter"
     data-aw-url={url}
     data-aw-text={text}
     ><Icon name="tabler:brand-x" class="w-6 h-6 text-gray-400 hover:text-black" />
   </button>
-  <button class="ml-2 rtl:ml-0 rtl:mr-2" title="Facebook Share" data-aw-social-share="facebook" data-aw-url={url}
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2"
+    title={uiText.shareOn('Facebook')}
+    data-aw-social-share="facebook"
+    data-aw-url={url}
     ><Icon name="tabler:brand-facebook" class="w-6 h-6 text-gray-400 hover:text-black" />
   </button>
   <button
     class="ml-2 rtl:ml-0 rtl:mr-2"
-    title="Linkedin Share"
+    title={uiText.shareOn('LinkedIn')}
     data-aw-social-share="linkedin"
     data-aw-url={url}
     data-aw-text={text}
@@ -33,7 +39,7 @@ const { text, url, class: className = 'inline-block' } = Astro.props;
   </button>
   <button
     class="ml-2 rtl:ml-0 rtl:mr-2"
-    title="Whatsapp Share"
+    title={uiText.shareOn('WhatsApp')}
     data-aw-social-share="whatsapp"
     data-aw-url={url}
     data-aw-text={text}
@@ -41,7 +47,7 @@ const { text, url, class: className = 'inline-block' } = Astro.props;
   </button>
   <button
     class="ml-2 rtl:ml-0 rtl:mr-2"
-    title="Email Share"
+    title={uiText.shareByEmail}
     data-aw-social-share="mail"
     data-aw-url={url}
     data-aw-text={text}

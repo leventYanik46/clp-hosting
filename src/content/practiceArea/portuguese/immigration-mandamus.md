@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Advogado de Mandamus Imigratório | Writ of Mandamus contra Atrasos do USCIS"
+  title: "Advogado de Mandamus Imigratório | Atrasos do USCIS"
   description: >-
     Advogados de writ of mandamus que processam o USCIS e o Departamento de
     Estado por atrasos em green card, visto, asilo e cidadania. Escritórios em
@@ -132,7 +132,7 @@ faq:
       representamos requerentes em todos os Estados Unidos e no exterior. As
       consultas podem ser feitas por telefone e por vídeo.
 seo:
-  title: "Advogado de Mandamus Imigratório | Writ of Mandamus contra Atrasos do USCIS"
+  title: "Advogado de Mandamus Imigratório | Atrasos do USCIS"
   description: >-
     Advogados de writ of mandamus que processam o USCIS e o Departamento de
     Estado por atrasos em green card, visto, asilo e cidadania. Escritórios em

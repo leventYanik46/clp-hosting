@@ -4,6 +4,7 @@ excerpt: >-
   A dead trademark in the USPTO database means the record is no longer active, not that the owner stopped using the name. What to check before you adopt it.
 category: Intellectual Property
 lang: en
+translationGroup: can-you-use-a-dead-trademark
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

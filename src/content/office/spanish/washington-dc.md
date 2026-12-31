@@ -2,17 +2,17 @@
 order: 1
 city: Washington, DC
 metadata:
-  title: "Abogado de inmigración en Washington, DC | Capitol Law Partners"
+  title: "Abogado de inmigración en Washington, DC"
   description: >-
     Abogados de inmigración, negocios y planificación patrimonial en 1200 G
-    Street NW, en el centro de Washington, DC. EB-2 NIW, H-1B, green cards
-    familiares, asilo y mandamus.
+    Street NW, Washington, DC. EB-2 NIW, H-1B, green cards familiares, asilo y
+    mandamus.
 seo:
-  title: "Abogado de inmigración en Washington, DC | Capitol Law Partners"
+  title: "Abogado de inmigración en Washington, DC"
   description: >-
     Abogados de inmigración, negocios y planificación patrimonial en 1200 G
-    Street NW, en el centro de Washington, DC. EB-2 NIW, H-1B, green cards
-    familiares, asilo y mandamus.
+    Street NW, Washington, DC. EB-2 NIW, H-1B, green cards familiares, asilo y
+    mandamus.
   schema:
     mode: merge
     includeBreadcrumbs: true

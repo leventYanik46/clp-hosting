@@ -4,6 +4,7 @@ excerpt: >-
   Çoğu niyet mektubu bağlayıcı olmadığını belirtir, ancak taraflar anlaşma varmış gibi davrandığında mahkemeler bunları uygulamıştır. Mektubunuzu istediğiniz sınırda tutmanın yolu.
 category: Real Estate
 lang: tr
+translationGroup: is-a-letter-of-intent-binding
 service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate

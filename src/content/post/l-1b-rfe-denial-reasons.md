@@ -4,6 +4,7 @@ excerpt: >-
   Most L-1B RFEs and denials trace back to a handful of issues, led by weak proof of specialized knowledge. Here is what goes wrong and how to respond.
 category: Business Immigration Law
 lang: en
+translationGroup: l-1b-rfe-denial-reasons
 service: l-1b-visa
 tags:
   - Immigration

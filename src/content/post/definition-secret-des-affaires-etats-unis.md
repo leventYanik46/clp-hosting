@@ -4,6 +4,7 @@ excerpt: >-
   Une information est un secret des affaires si elle tire sa valeur de son caractère secret et si vous prenez des mesures raisonnables pour la protéger. Voici le critère et des exemples.
 category: Intellectual Property
 lang: fr
+translationGroup: what-qualifies-as-a-trade-secret
 service: trade-secret-protection
 tags:
   - Intellectual Property

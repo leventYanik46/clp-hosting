@@ -4,6 +4,7 @@ excerpt: >-
   Yatırım almadan önce sermaye tablosunu, fikri mülkiyet devirlerini, kurumsal kayıtları ve menkul kıymet mevzuatına uyumu düzene sokun. Yatırımcılar her birini inceleyecek.
 category: General Counsel & Advisory
 lang: tr
+translationGroup: legal-prep-before-raising-capital
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

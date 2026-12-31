@@ -4,6 +4,7 @@ excerpt: >-
   O estudante F-1 só pode trabalhar fora do campus por CPT, dificuldade econômica ou poucas categorias restritas. Veja o que cada uma permite e o custo do trabalho irregular.
 category: Immigration Law
 lang: pt
+translationGroup: f-1-student-work-off-campus
 service: f-1-visa
 tags:
   - Immigration

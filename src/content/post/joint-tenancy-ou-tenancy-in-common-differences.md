@@ -4,6 +4,7 @@ excerpt: >-
   La manière dont les copropriétaires détiennent le titre décide qui hérite d'une part, si un créancier peut la saisir et si un probate est nécessaire. Comparez les trois formes.
 category: Real Estate
 lang: fr
+translationGroup: joint-tenancy-vs-tenancy-in-common
 service: real-estate
 tags:
   - Real Estate

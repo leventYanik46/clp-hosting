@@ -4,6 +4,7 @@ excerpt: >-
   Fundadores, contratistas y exempleados a menudo siguen siendo, en el papel, titulares de partes de la propiedad intelectual de una empresa. La cadena de titularidad prueba que la empresa la posee.
 category: Intellectual Property
 lang: es
+translationGroup: ip-ownership-chain-of-title-assignments
 service: ip-portfolio-management
 tags:
   - Intellectual Property

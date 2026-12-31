@@ -4,6 +4,7 @@ excerpt: >-
   Ortak maliklerin mülkiyeti edinme biçimi, payı kimin miras alacağını, alacaklının paya ulaşıp ulaşamayacağını ve tereke yargılaması gerekip gerekmediğini belirler. Üç temel biçimi karşılaştırıyoruz.
 category: Real Estate
 lang: tr
+translationGroup: joint-tenancy-vs-tenancy-in-common
 service: real-estate
 tags:
   - Real Estate

@@ -4,6 +4,7 @@ excerpt: >-
   A signed document is not always a binding one. The defects that make a contract unenforceable, from missing authority to vague terms, and how to avoid them.
 category: Corporate & Business Law
 lang: en
+translationGroup: what-makes-contract-unenforceable
 service: contract-drafting-review-negotiation
 tags:
   - Business law

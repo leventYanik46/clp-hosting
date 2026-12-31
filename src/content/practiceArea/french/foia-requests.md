@@ -2,9 +2,9 @@
 metadata:
   title: "Avocat FOIA immigration | Dossiers USCIS, ICE et EOIR"
   description: >-
-    Avocats FOIA en immigration pour les dossiers A de l'USCIS, les dossiers
-    de l'EOIR, du CBP et de l'ICE, et les actions FOIA. Bureaux à Washington
-    DC, en Virginie et à New York.
+    Avocats FOIA en immigration pour les dossiers A de l'USCIS et les dossiers
+    de l'EOIR, du CBP et de l'ICE. Bureaux à Washington DC, en Virginie et à New
+    York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -162,9 +162,9 @@ faq:
 seo:
   title: "Avocat FOIA immigration | Dossiers USCIS, ICE et EOIR"
   description: >-
-    Avocats FOIA en immigration pour les dossiers A de l'USCIS, les dossiers
-    de l'EOIR, du CBP et de l'ICE, et les actions FOIA. Bureaux à Washington
-    DC, en Virginie et à New York.
+    Avocats FOIA en immigration pour les dossiers A de l'USCIS et les dossiers
+    de l'EOIR, du CBP et de l'ICE. Bureaux à Washington DC, en Virginie et à New
+    York.
   schema:
     mode: merge
     includeBreadcrumbs: true

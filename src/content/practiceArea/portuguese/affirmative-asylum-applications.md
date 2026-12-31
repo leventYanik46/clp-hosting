@@ -102,7 +102,7 @@ seo:
       - /pt/como-escrever-a-declaracao-de-asilo
       - /pt/o-que-acontece-depois-da-entrevista-de-asilo
       - /pt/entrevista-de-asilo-no-uscis-o-que-esperar
-  title: "Pedidos de Asilo Afirmativo | Servicos Juridicos da Capitol Law Partners"
+  title: "Pedidos de Asilo Afirmativo | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Pedidos de asilo preparados minuciosamente, com provas corroborativas e
     preparação para entrevista.

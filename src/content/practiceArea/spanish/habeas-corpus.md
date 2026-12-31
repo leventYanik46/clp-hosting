@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Abogado de habeas corpus | Demandas contra la detención migratoria"
+  title: "Abogado de habeas corpus contra la detención migratoria"
   description: >-
     Abogados de habeas corpus que impugnan ante tribunales federales la
     detención ilegal o prolongada por ICE. Oficinas en Washington DC, Virginia y
@@ -181,7 +181,7 @@ faq:
       apelaciones. Evaluamos todas las suspensiones disponibles mientras
       preparamos la petición.
 seo:
-  title: "Abogado de habeas corpus | Demandas contra la detención migratoria"
+  title: "Abogado de habeas corpus contra la detención migratoria"
   description: >-
     Abogados de habeas corpus que impugnan ante tribunales federales la
     detención ilegal o prolongada por ICE. Oficinas en Washington DC, Virginia y

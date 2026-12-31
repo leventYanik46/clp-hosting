@@ -4,6 +4,7 @@ excerpt: >-
   El cónyuge y los hijos solteros menores de 21 años de su hermano viajan en la misma petición F4 como derivados. Los riesgos: un hijo que cumple 21 o se casa, o un nuevo cónyuge.
 category: Immigration Law
 lang: es
+translationGroup: sibling-green-card-spouse-children-derivatives
 service: sibling-green-card
 tags:
   - Immigration

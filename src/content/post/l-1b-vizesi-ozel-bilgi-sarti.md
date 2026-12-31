@@ -4,6 +4,7 @@ excerpt: >-
   L-1B özel bilgi, şirketinizin ürünleri veya süreçleri hakkında sektördeki başkalarında bulunmayan bilgidir. USCIS'in bu bilgiyi nasıl sınadığını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: l-1b-specialized-knowledge-explained
 service: l-1b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Toute action en responsabilité du fait des produits repose sur l'un des trois types de défauts de produit : conception, fabrication ou avertissement. Ce choix change la preuve à apporter.
 category: Personal Injury Law
 lang: fr
+translationGroup: three-types-of-product-defects
 service: dangerous-or-defective-products
 tags:
   - Personal Injury

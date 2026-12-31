@@ -4,6 +4,7 @@ excerpt: >-
   O pedestre vítima de atropelamento com fuga pode ser indenizado mesmo que o motorista nunca seja encontrado, pela cobertura para motorista sem seguro e, em New York, por um fundo estadual.
 category: Personal Injury Law
 lang: pt
+translationGroup: hit-and-run-pedestrian-compensation
 service: pedestrian-and-bicycle-accidents
 tags:
   - Personal Injury

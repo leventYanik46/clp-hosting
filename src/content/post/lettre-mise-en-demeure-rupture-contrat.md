@@ -4,6 +4,7 @@ excerpt: >-
   Une mise en demeure pour rupture de contrat doit citer la clause, chiffrer le préjudice, fixer un délai et protéger vos droits sans vous enfermer. Voici la structure à suivre.
 category: Corporate & Business Law
 lang: fr
+translationGroup: breach-of-contract-demand-letter
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

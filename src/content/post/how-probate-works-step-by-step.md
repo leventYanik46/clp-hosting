@@ -4,6 +4,7 @@ excerpt: >-
   Probate moves through a predictable sequence: opening the estate, notice, inventory, creditors, taxes, and distribution. Here is each step and what slows it down.
 category: Trusts & Estates
 lang: en
+translationGroup: how-probate-works-step-by-step
 service: wills-trusts-probate-administration
 tags:
   - Estate Planning

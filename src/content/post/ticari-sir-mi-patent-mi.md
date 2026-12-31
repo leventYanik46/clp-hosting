@@ -4,6 +4,7 @@ excerpt: >-
   Patent, ifşa karşılığında yirmi yıllık münhasırlık sağlar. Ticari sır sonsuza kadar sürebilir ama tersine mühendislikle sona erer. Nasıl seçim yapacağınızı anlatıyoruz.
 category: Intellectual Property
 lang: tr
+translationGroup: trade-secret-vs-patent-protection
 service: trade-secret-protection
 tags:
   - Intellectual Property

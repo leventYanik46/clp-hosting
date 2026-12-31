@@ -4,6 +4,7 @@ excerpt: >-
   LLC, kârını ortaklarına dağıtan ve sahiplerince yönetilen işletmelere uyar. Girişim sermayesi toplayacak veya hisse opsiyonu verecek şirketlere ise C corporation uyar.
 category: Corporate & Business Law
 lang: tr
+translationGroup: llc-vs-corporation-for-startup
 service: business-formation-structuring
 tags:
   - Business law

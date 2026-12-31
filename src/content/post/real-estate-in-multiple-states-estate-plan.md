@@ -4,6 +4,7 @@ excerpt: >-
   Property in a second state means a second probate unless you plan around it. Here are the tools, from trusts to TOD deeds, and the extra rules for property abroad.
 category: Trusts & Estates
 lang: en
+translationGroup: real-estate-in-multiple-states-estate-plan
 service: estate-planning-asset-protection
 tags:
   - Estate Planning

@@ -4,6 +4,7 @@ excerpt: >-
   De la consultation syndicale à l'entretien consulaire, voici l'ordre des étapes d'une pétition P-2 et l'origine habituelle des retards.
 category: Business Immigration Law
 lang: fr
+translationGroup: p-2-visa-petition-process-steps
 service: p-2-visa
 tags:
   - Immigration

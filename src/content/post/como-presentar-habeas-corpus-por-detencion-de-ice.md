@@ -4,6 +4,7 @@ excerpt: >-
   Ubique a la persona detenida, reúna el expediente de custodia, decida sobre la fianza y presente la petición en el distrito correcto contra el custodio correcto. Guía para familias.
 category: Immigration Law
 lang: es
+translationGroup: how-to-file-habeas-petition-ice-custody
 service: habeas-corpus
 tags:
   - Immigration

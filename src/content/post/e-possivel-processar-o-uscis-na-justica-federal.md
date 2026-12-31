@@ -4,6 +4,7 @@ excerpt: >-
   Você pode processar o USCIS na Justiça Federal, mas só por problemas específicos: atraso, negativa com erro jurídico, detenção ou registros retidos. O que um juiz pode fazer.
 category: Immigration Law
 lang: pt
+translationGroup: can-you-sue-uscis-federal-court
 service: immigration-appeals-delays-and-federal-court
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Sözleşme ihlali ihtarnamesi ilgili maddeye atıf yapmalı, zararı göstermeli, bir süre vermeli ve sizi kısıtlamadan haklarınızı korumalıdır. İşte izlenecek yapı.
 category: Corporate & Business Law
 lang: tr
+translationGroup: breach-of-contract-demand-letter
 service: commercial-litigation-dispute-resolution
 tags:
   - Business law

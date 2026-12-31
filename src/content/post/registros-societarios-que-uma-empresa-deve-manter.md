@@ -4,6 +4,7 @@ excerpt: >-
   Pequenas empresas devem manter os atos de constituição, o estatuto ou acordo operacional, as atas, o registro de titularidade e as declarações estaduais. Veja a lista e o porquê.
 category: Corporate & Business Law
 lang: pt
+translationGroup: corporate-records-small-company-must-keep
 service: corporate-governance-and-internal-policies
 tags:
   - Business law

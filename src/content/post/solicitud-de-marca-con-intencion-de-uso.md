@@ -4,6 +4,7 @@ excerpt: >-
   Una solicitud con intención de uso reserva su fecha de prioridad ante la USPTO antes del lanzamiento. La intención de buena fe, el aviso de aceptación y los plazos de la Declaración de Uso.
 category: Intellectual Property
 lang: es
+translationGroup: intent-to-use-trademark-application-explained
 service: trademark-and-intellectual-property-registration
 tags:
   - Intellectual Property

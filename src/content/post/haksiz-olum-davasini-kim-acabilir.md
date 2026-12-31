@@ -4,6 +4,7 @@ excerpt: >-
   Virginia, DC ve New York'ta haksız ölüm davasını yalnızca tereke temsilcisi açabilir. Tazminattan kimlerin yararlandığını ve bu kişinin nasıl belirlendiğini anlatıyoruz.
 category: Personal Injury Law
 lang: tr
+translationGroup: who-can-file-wrongful-death-claim
 service: wrongful-death
 tags:
   - Personal Injury

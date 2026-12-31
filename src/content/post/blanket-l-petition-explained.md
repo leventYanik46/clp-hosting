@@ -4,6 +4,7 @@ excerpt: >-
   A blanket L petition lets large multinational groups send managers and specialists to the U.S. through the consulate, without a new USCIS petition each time.
 category: Business Immigration Law
 lang: en
+translationGroup: blanket-l-petition-explained
 service: l-1a-visa
 tags:
   - Immigration

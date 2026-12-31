@@ -4,6 +4,7 @@ excerpt: >-
   La EB-1 suele estar vigente, hasta que deja de estarlo. Cómo se asignan los números de primera preferencia, por qué algunos países esperan y cómo leer las dos tablas mensuales.
 category: Business Immigration Law
 lang: es
+translationGroup: visa-bulletin-eb-1-first-preference
 service: eb-1-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O parecer de disponibilidade de marca transforma um relatório de busca em juízo jurídico: quais marcas importam, o risco de cada uma e o que fazer antes do pedido.
 category: Intellectual Property
 lang: pt
+translationGroup: trademark-availability-opinion-explained
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

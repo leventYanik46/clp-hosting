@@ -4,6 +4,7 @@ excerpt: >-
   Asylees adjust under INA 209, so some inadmissibility grounds do not apply and most can be waived on Form I-602. Which grounds fall where and what USCIS weighs.
 category: Immigration Law
 lang: en
+translationGroup: asylee-inadmissibility-waiver-i-602
 service: green-card-through-asylum
 tags:
   - Immigration

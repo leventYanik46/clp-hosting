@@ -4,6 +4,7 @@ excerpt: >-
   Mahkemeler, bilgiyi gizli tutmak için fiilen ne yaptığınızı sorar. NDA'lardan ve erişim kontrollerinden çıkış görüşmelerine ve işaretlemeye kadar katmanlı kontrol listesi.
 category: Intellectual Property
 lang: tr
+translationGroup: reasonable-measures-to-protect-trade-secrets
 service: trade-secret-protection
 tags:
   - Intellectual Property

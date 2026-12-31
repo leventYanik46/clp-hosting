@@ -4,6 +4,7 @@ excerpt: >-
   An outside general counsel reviews contracts, answers employment and compliance questions, keeps corporate records current, and spots problems early.
 category: General Counsel & Advisory
 lang: en
+translationGroup: what-outside-general-counsel-does
 service: general-counsel-services
 tags:
   - Business law

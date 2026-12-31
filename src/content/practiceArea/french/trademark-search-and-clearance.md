@@ -1,6 +1,6 @@
 ---
 metadata:
-  title: "Avocat recherche d’antériorités de marque | Avis de disponibilité"
+  title: "Avocat recherche d’antériorités de marque | Disponibilité"
   description: >-
     Avocats en recherche d’antériorités de marque : recherches complètes et avis
     écrits de disponibilité. Bureaux à Washington DC, en Virginie et à New York.
@@ -185,7 +185,7 @@ faq:
       de classes concernés. Des délais plus courts sont possibles lorsqu’une
       date de lancement est fixée.
 seo:
-  title: "Avocat recherche d’antériorités de marque | Avis de disponibilité"
+  title: "Avocat recherche d’antériorités de marque | Disponibilité"
   description: >-
     Avocats en recherche d’antériorités de marque : recherches complètes et avis
     écrits de disponibilité. Bureaux à Washington DC, en Virginie et à New York.

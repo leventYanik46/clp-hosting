@@ -4,6 +4,7 @@ excerpt: >-
   Um pedido ao seguro após um acidente de carro passa por coberturas, tratamento, pacote de demanda, negociação e gravames. Veja a sequência e o que altera o valor.
 category: Personal Injury Law
 lang: pt
+translationGroup: car-accident-insurance-claim-process
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

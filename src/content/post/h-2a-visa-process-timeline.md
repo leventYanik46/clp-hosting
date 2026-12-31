@@ -4,6 +4,7 @@ excerpt: >-
   The H-2A calendar runs backward from your date of need: job order 60 to 75 days out, the DOL application 45 days out, then USCIS and the consulate.
 category: Business Immigration Law
 lang: en
+translationGroup: h-2a-visa-process-timeline
 service: h-2a-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   O status T protege sobreviventes de tráfico sexual e de trabalho que estão nos EUA por causa disso. Os quatro requisitos, a exceção por trauma e como funciona o Formulário I-914.
 category: Immigration Law
 lang: pt
+translationGroup: t-visa-application-trafficking-survivors
 service: u-visa-vawa-humanitarian-protection
 tags:
   - Immigration

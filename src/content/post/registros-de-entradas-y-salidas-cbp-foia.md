@@ -4,6 +4,7 @@ excerpt: >-
   CBP guarda su historial de I-94, notas de inspección, declaraciones juradas y registros de deportación expedita. Cómo pedirlos y qué deciden en su próxima solicitud.
 category: Immigration Law
 lang: es
+translationGroup: cbp-foia-entry-exit-records
 service: foia-requests
 tags:
   - Immigration

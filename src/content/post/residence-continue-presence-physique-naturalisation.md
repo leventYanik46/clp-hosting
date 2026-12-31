@@ -4,6 +4,7 @@ excerpt: >-
   Les voyages peuvent vous coûter des années sur le chemin de la citoyenneté. Comment l'USCIS calcule la résidence continue et la présence physique, et quels voyages remettent le compteur à zéro.
 category: Immigration Law
 lang: fr
+translationGroup: continuous-residence-vs-physical-presence
 service: citizenship-status-and-travel
 tags:
   - Immigration

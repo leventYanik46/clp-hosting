@@ -4,6 +4,7 @@ excerpt: >-
   Un parent entré sans inspection ne peut pas obtenir l'ajustement de statut, et un enfant citoyen n'est pas un proche qualifiant pour l'I-601A. Voici les exceptions.
 category: Immigration Law
 lang: fr
+translationGroup: parent-entered-without-inspection-green-card
 service: green-card-for-parents
 tags:
   - Immigration

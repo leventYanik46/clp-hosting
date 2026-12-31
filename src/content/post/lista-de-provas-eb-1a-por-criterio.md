@@ -4,6 +4,7 @@ excerpt: >-
   Petições EB-1A fortes são construídas com documentos, e não com descrições. O que reunir em cada um dos dez critérios e como demonstrar a posição por trás de cada um.
 category: Business Immigration Law
 lang: pt
+translationGroup: eb-1a-evidence-checklist
 service: eb-1a-green-card
 tags:
   - Immigration

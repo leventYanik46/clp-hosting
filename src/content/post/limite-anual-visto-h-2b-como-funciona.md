@@ -4,6 +4,7 @@ excerpt: >-
   O limite anual do H-2B é de 66.000 trabalhadores, em duas metades de 33.000. Veja como o USCIS faz a contagem, quem é isento e o que os empregadores podem fazer quando ele se esgota.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2b-visa-cap-explained
 service: h-2b-visa
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Una fianza negada en el fondo se apela ante la BIA. La negativa a celebrar la audiencia suele exigir un habeas corpus en la corte federal. Cómo distinguir ambos casos.
 category: Immigration Law
 lang: es
+translationGroup: bond-hearing-denied-habeas-corpus
 service: habeas-corpus
 tags:
   - Immigration

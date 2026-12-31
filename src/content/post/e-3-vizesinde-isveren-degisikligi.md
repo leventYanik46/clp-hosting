@@ -4,6 +4,7 @@ excerpt: >-
   Bir E-3 çalışanı, yalnızca başvurunun sunulmuş olmasına dayanarak yeni bir işverenle çalışmaya başlayamaz. Önce neler olması gerektiğini ve 60 günlük ek sürenin kapsamını açıklıyoruz.
 category: Business Immigration Law
 lang: tr
+translationGroup: changing-jobs-on-e-3-visa
 service: e-3-visa
 tags:
   - Immigration

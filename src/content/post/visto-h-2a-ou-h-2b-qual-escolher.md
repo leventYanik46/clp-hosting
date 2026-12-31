@@ -4,6 +4,7 @@ excerpt: >-
   O trabalho decide: trabalho agrícola é H-2A, outro trabalho sazonal é H-2B. Onde a linha fica turva, o limite anual, os salários, a moradia e os prazos de protocolo fazem a diferença.
 category: Business Immigration Law
 lang: pt
+translationGroup: h-2a-vs-h-2b-which-visa
 service: h-2a-visa
 tags:
   - Immigration

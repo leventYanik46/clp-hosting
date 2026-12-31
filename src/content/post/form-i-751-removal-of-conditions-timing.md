@@ -4,6 +4,7 @@ excerpt: >-
   Form I-751 must reach USCIS in the 90 days before a conditional green card expires. Here is the window, the evidence, the waivers and what a missed date costs.
 category: Immigration Law
 lang: en
+translationGroup: form-i-751-removal-of-conditions-timing
 service: marriage-based-green-card
 tags:
   - Immigration

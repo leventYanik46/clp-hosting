@@ -4,6 +4,7 @@ excerpt: >-
   Un acte de mariage prouve que vous êtes mariés, pas pourquoi. Les preuves d'un mariage sincère qui pèsent le plus pour l'USCIS, celles qui comptent peu, et comment combler les lacunes.
 category: Immigration Law
 lang: fr
+translationGroup: bona-fide-marriage-evidence-uscis
 service: marriage-based-green-card
 tags:
   - Immigration

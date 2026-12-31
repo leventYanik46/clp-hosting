@@ -4,6 +4,7 @@ excerpt: >-
   Most EB-3 I-140 problems trace to two showings: the employer's ability to pay and the worker's qualifying experience. Here is how each goes wrong.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-3-i-140-rfe-ability-to-pay
 service: eb-3-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Vatandaşlığa geçmiş ebeveynlerin birçok çocuğu, farkında olmadan zaten ABD vatandaşıdır. INA 320 ve 301 kapsamında kimin hak kazandığını ve Form N-600 ile bunun nasıl kanıtlandığını açıklıyoruz.
 category: Immigration Law
 lang: tr
+translationGroup: n-600-certificate-of-citizenship-eligibility
 service: citizenship-and-naturalization
 tags:
   - Immigration

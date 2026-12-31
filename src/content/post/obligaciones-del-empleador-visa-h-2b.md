@@ -4,6 +4,7 @@ excerpt: >-
   Los empleadores H-2B declaran obligaciones de salario, horas, viajes, reclutamiento y registros que rigen toda la temporada. Esto exige cada una y así las verifica el DOL.
 category: Business Immigration Law
 lang: es
+translationGroup: h-2b-employer-obligations-workers
 service: h-2b-visa
 tags:
   - Immigration

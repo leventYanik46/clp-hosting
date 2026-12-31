@@ -4,6 +4,7 @@ excerpt: >-
   Un I-130 approuvé est automatiquement révoqué au décès du pétitionnaire, mais l'article 204(l) et le rétablissement humanitaire peuvent sauver un dossier de frère ou sœur.
 category: Immigration Law
 lang: fr
+translationGroup: sibling-petition-when-petitioner-dies
 service: sibling-green-card
 tags:
   - Immigration

@@ -3,7 +3,7 @@ metadata:
   title: "Avocat visa de fiancé(e) K-1 | Pétition I-129F"
   description: >-
     Avocats en visa de fiancé(e) K-1 : pétitions I-129F, entretiens consulaires
-    et ajustement de statut après le mariage. Bureaux à Washington DC, en Virginie et à New York.
+    et ajustement de statut. Bureaux à Washington DC, en Virginie et à New York.
 hero:
   tagline: Contactez-nous
   title: Entrons en contact !
@@ -179,7 +179,7 @@ seo:
   title: "Avocat visa de fiancé(e) K-1 | Pétition I-129F"
   description: >-
     Avocats en visa de fiancé(e) K-1 : pétitions I-129F, entretiens consulaires
-    et ajustement de statut après le mariage. Bureaux à Washington DC, en Virginie et à New York.
+    et ajustement de statut. Bureaux à Washington DC, en Virginie et à New York.
   schema:
     mode: merge
     includeBreadcrumbs: true

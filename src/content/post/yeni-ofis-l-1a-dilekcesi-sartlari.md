@@ -4,6 +4,7 @@ excerpt: >-
   Yeni ofis L-1A dilekçesi, yabancı bir şirketin ilk ABD faaliyetini kurmak için bir yöneticisini göndermesini sağlar. USCIS'in ilk yıl öncesi ve sonrası beklentileri.
 category: Business Immigration Law
 lang: tr
+translationGroup: new-office-l-1a-petition-requirements
 service: l-1a-visa
 tags:
   - Immigration

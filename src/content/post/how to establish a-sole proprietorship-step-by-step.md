@@ -196,7 +196,7 @@ Annual State Report $60–70 USD 
 
 Starting a company, preparing documents, tax processes, and annual obligations in the United States can be complicated, especially for entrepreneurs applying from abroad. Expert support is crucial to ensure that procedures are carried out correctly, tax numbers are obtained without any issues, and to avoid penalties in the future. 
 
-Capitol Law Partners provides comprehensive legal consulting to entrepreneurs in Washington D.C., Chicago, and other states, helping you professionally manage: 
+Capitol Law Partners provides comprehensive legal consulting to entrepreneurs in Washington D.C., Virginia, and New York, helping you professionally manage: 
 
 • Company formation processes 
 
@@ -214,13 +214,13 @@ To make a secure, accurate, and solid start in the U.S., you can con
 
 📞 **Contact us today** to schedule a consultation with an experienced **immigration lawyer**. 
 
-[+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[+1 (202) 440-2272](tel:+12024402272) 
 
-[info@capitollawpartners.com](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2) 
+[info@capitollawpartners.com](mailto:info@capitollawpartners.com) 
 
-💬[Contact Us Now.](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)  
+💬[Contact Us Now.](/contact)  
 
-🟢Whatsapp [+1 (202) 440-2272](https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2)  
+🟢Whatsapp [+1 (202) 440-2272](https://wa.me/12024402272)  
 
 ![Capitol Law Partners](/images/43ff11f8-bfc3-40f3-a65e-da5d9e294acf.jpeg "Capitol Law Partners")
 

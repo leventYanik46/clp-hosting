@@ -4,6 +4,7 @@ excerpt: >-
   Before a product launch, clear the name, back up the marketing claims, check regulatory rules, and update your terms and privacy policy. Here is the checklist.
 category: General Counsel & Advisory
 lang: en
+translationGroup: legal-checklist-new-product-launch
 service: strategic-legal-guidance-for-businesses
 tags:
   - Business law

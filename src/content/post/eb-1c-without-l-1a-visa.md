@@ -4,6 +4,7 @@ excerpt: >-
   Yes. The EB-1C does not require prior L-1A status. Managers abroad, on H-1B, or on E-2 can qualify if the company and the job history fit the rules.
 category: Business Immigration Law
 lang: en
+translationGroup: eb-1c-without-l-1a-visa
 service: eb-1c-green-card
 tags:
   - Immigration

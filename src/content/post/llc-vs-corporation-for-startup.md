@@ -4,6 +4,7 @@ excerpt: >-
   An LLC suits owner-operated businesses that distribute profits. A C corporation suits companies that plan to raise venture money or grant stock options.
 category: Corporate & Business Law
 lang: en
+translationGroup: llc-vs-corporation-for-startup
 service: business-formation-structuring
 tags:
   - Business law

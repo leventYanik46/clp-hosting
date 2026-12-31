@@ -99,7 +99,7 @@ seo:
       - /pt/como-responder-a-rfe-do-eb-1a
       - /pt/lista-de-provas-eb-1a-por-criterio
       - /pt/analise-final-de-merito-eb-1a
-  title: "Green Card EB-1A | Servicos Juridicos da Capitol Law Partners"
+  title: "Green Card EB-1A | Serviços Jurídicos da Capitol Law Partners"
   description: >-
     Petições de green card por habilidade extraordinária com reconhecimento
     nacional ou internacional contínuo.

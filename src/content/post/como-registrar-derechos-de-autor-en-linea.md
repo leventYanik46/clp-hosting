@@ -4,6 +4,7 @@ excerpt: >-
   El sistema eCO de la Oficina de Derechos de Autor requiere una solicitud, una copia de depósito y una tarifa. Vea cada paso, las decisiones clave y qué fija la fecha de efecto.
 category: Intellectual Property
 lang: es
+translationGroup: how-to-register-a-copyright-online
 service: copyright-registration
 tags:
   - Intellectual Property

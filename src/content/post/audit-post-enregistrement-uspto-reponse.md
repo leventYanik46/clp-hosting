@@ -4,6 +4,7 @@ excerpt: >-
   Un audit post-enregistrement de l'USPTO exige la preuve de l'usage pour d'autres produits de votre déclaration de la section 8. Sans réponse, tout l'enregistrement est annulé.
 category: Intellectual Property
 lang: fr
+translationGroup: uspto-post-registration-audit-response
 service: trademark-renewal-and-international-registration
 tags:
   - Intellectual Property

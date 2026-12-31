@@ -4,6 +4,7 @@ excerpt: >-
   Sigortasız sürücü teminatı kusurlu sürücünün sigortası olmadığında, yetersiz sigortalı sürücü teminatı ise onun sigortası tükendiğinde ödeme yapar. İkisini nasıl talep edersiniz?
 category: Personal Injury Law
 lang: tr
+translationGroup: uninsured-underinsured-motorist-coverage-explained
 service: car-truck-and-motorcycle-accidents
 tags:
   - Personal Injury

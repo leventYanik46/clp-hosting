@@ -4,6 +4,7 @@ excerpt: >-
   Karıştırılma ihtimali, USPTO'nun ve mahkemelerin markaları karşılaştırırken kullandığı testtir. du Pont faktörleri, davaların çoğunu belirleyen iki faktör ve uygulanışı.
 category: Intellectual Property
 lang: tr
+translationGroup: likelihood-of-confusion-trademark-factors
 service: trademark-search-and-clearance
 tags:
   - Intellectual Property

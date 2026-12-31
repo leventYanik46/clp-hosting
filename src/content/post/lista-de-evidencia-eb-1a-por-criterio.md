@@ -4,6 +4,7 @@ excerpt: >-
   Las peticiones EB-1A sólidas se construyen con documentos, no con descripciones. Qué reunir para cada uno de los diez criterios y cómo demostrar el prestigio que respalda a cada uno.
 category: Business Immigration Law
 lang: es
+translationGroup: eb-1a-evidence-checklist
 service: eb-1a-green-card
 tags:
   - Immigration

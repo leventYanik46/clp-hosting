@@ -4,6 +4,7 @@ excerpt: >-
   Los periodistas independientes pueden obtener una visa I, pero solo con un contrato de un medio extranjero y una credencial de prensa. Los creadores de contenido, por lo general, no.
 category: Business Immigration Law
 lang: es
+translationGroup: freelance-journalist-i-visa
 service: i-visa
 tags:
   - Immigration

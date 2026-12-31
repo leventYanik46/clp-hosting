@@ -4,6 +4,7 @@ excerpt: >-
   Las categorías J-1 intern y trainee difieren en elegibilidad, duración y plan de capacitación. Si elige la equivocada, el patrocinador rechaza el DS-7002.
 category: Immigration Law
 lang: es
+translationGroup: j-1-intern-vs-trainee-category
 service: j-1-visa
 tags:
   - Immigration

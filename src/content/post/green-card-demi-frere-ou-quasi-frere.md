@@ -4,6 +4,7 @@ excerpt: >-
   Demi-frères, quasi-frères et frères et sœurs adoptifs peuvent tous bénéficier d'une pétition F4, mais chaque lien obéit à son propre critère et pose son propre problème de preuve.
 category: Immigration Law
 lang: fr
+translationGroup: half-sibling-step-sibling-green-card
 service: sibling-green-card
 tags:
   - Immigration

@@ -4,6 +4,7 @@ excerpt: >-
   Le formulaire I-539 permet aux visiteurs, étudiants et personnes à charge de prolonger ou de changer leur statut. Qui le dépose, quand, et les preuves qui évitent une RFE.
 category: Immigration Law
 lang: fr
+translationGroup: form-i-539-evidence-checklist
 service: change-and-extension-of-status
 tags:
   - Immigration

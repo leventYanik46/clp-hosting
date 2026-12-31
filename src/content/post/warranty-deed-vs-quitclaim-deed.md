@@ -4,6 +4,7 @@ excerpt: >-
   A warranty deed guarantees title; a quitclaim deed transfers whatever the grantor has, with no promises. Here is how to tell which deed your deal calls for.
 category: Real Estate
 lang: en
+translationGroup: warranty-deed-vs-quitclaim-deed
 service: real-estate
 tags:
   - Real Estate
@@ -11,11 +12,11 @@ tags:
 image: ~/assets/images/practice-areas/real-estate-contract-signing.jpg
 publishDate: 2026-09-09T12:49:18.170-04:00
 metadata:
-  title: "Warranty Deed vs Quitclaim Deed Explained"
+  title: "Quitclaim Deed vs Warranty Deed: Which Do You Need?"
   description: >-
     A warranty deed vs quitclaim deed comparison: what each deed promises about title, when a special warranty deed is used, and why the choice matters at closing.
 seo:
-  title: "Warranty Deed vs Quitclaim Deed Explained"
+  title: "Quitclaim Deed vs Warranty Deed: Which Do You Need?"
   description: >-
     A warranty deed vs quitclaim deed comparison: what each deed promises about title, when a special warranty deed is used, and why the choice matters at closing.
 ---

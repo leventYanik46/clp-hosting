@@ -7,6 +7,7 @@ excerpt: >-
   clave conocer sus límites antes de viajar.
 category: Visa y Green Card
 lang: es
+translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 service: immigration-law
 image: /images/b1-b2visa.jpg
 imageWidth: 1280

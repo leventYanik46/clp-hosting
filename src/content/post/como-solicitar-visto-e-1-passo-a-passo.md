@@ -4,6 +4,7 @@ excerpt: >-
   A maioria dos requerentes do E-1 faz o pedido em um consulado dos EUA com os Formulários DS-160 e DS-156E. Veja a ordem das etapas e o que atrasa cada uma.
 category: Business Immigration Law
 lang: pt
+translationGroup: how-to-apply-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

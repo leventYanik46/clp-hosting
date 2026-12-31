@@ -4,6 +4,7 @@ excerpt: >-
   Le commerce E-1 n'est soumis à aucun minimum en dollars. Les agents évaluent le volume, la fréquence et la part de votre commerce international menée avec un seul pays signataire.
 category: Business Immigration Law
 lang: fr
+translationGroup: substantial-trade-e-1-visa
 service: e-1-visa
 tags:
   - Immigration

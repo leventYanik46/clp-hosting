@@ -4,6 +4,7 @@ excerpt: >-
   Your due diligence period is the only window to walk away for any reason. Here is what to review in title, survey, zoning, environmental, leases, and more.
 category: Real Estate
 lang: en
+translationGroup: commercial-property-due-diligence-checklist
 service: property-acquisitions-leasing-development
 tags:
   - Real Estate
