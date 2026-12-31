@@ -182,15 +182,19 @@ faq:
       peut parfois être surmonté grâce à un nouveau dépôt bien documenté.
   - question: "De nouveaux frais ou de nouvelles restrictions H-1B ont-ils été annoncés en 2025 ou en 2026 ?"
     answer: >-
-      Oui. La mesure principale est un paiement de 100 000 $ qu’une proclamation
-      de septembre 2025, renouvelée en septembre 2026, prévoit pour certaines
-      pétitions, surtout pour des salariés qui se trouvent à l’étranger sans
-      visa H-1B valide. Des décisions de justice en bloquent pour l’instant le
-      recouvrement, mais le DHS prévoit toujours de le percevoir si elles sont
-      levées. La sélection au titre du plafond est désormais pondérée selon le
-      niveau de salaire, et le DHS a proposé de nouveaux frais pour les
-      pétitions soumises au plafond. Nous vérifions les règles en vigueur avant
-      chaque dépôt.
+      Oui. La mesure principale est un paiement de 100 000 $ qu’une
+      proclamation de septembre 2025, renouvelée en septembre 2026, prévoit
+      pour certaines pétitions, surtout pour des salariés qui se trouvent à
+      l’étranger sans visa H-1B valide. Des décisions de justice en bloquent
+      pour l’instant le recouvrement, mais le DHS prévoit toujours de le
+      percevoir si elles sont levées. La sélection au titre du plafond est
+      désormais pondérée selon le niveau de salaire, et le DHS a proposé de
+      nouveaux frais pour les pétitions soumises au plafond. En outre, un
+      décret présidentiel (executive order) de septembre 2026 demande aux
+      administrations de tenir compte des licenciements de travailleurs
+      américains occupant des postes similaires que l’employeur a effectués au
+      cours de l’année écoulée ou qu’il prévoit. Nous vérifions les règles en
+      vigueur avant chaque dépôt.
 seo:
   title: "Avocat visa H-1B pour professions spécialisées | États-Unis"
   description: >-

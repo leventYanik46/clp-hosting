@@ -168,11 +168,14 @@ faq:
   - question: Were new H-1B fees or restrictions announced in 2025 or 2026?
     answer: >-
       Yes. The main one is a $100,000 payment that a September 2025
-      proclamation, renewed in September 2026, ties to certain petitions, mainly
-      for workers abroad without a valid H-1B visa. Court orders block its
-      collection for now, but DHS still plans to collect it if they are lifted.
-      Cap selection is now weighted by wage level, and DHS has proposed a new fee
-      on cap petitions. We check the rules in force before each filing.
+      proclamation, renewed in September 2026, ties to certain petitions,
+      mainly for workers abroad without a valid H-1B visa. Court orders block
+      its collection for now, but DHS still plans to collect it if they are
+      lifted. Cap selection is now weighted by wage level, and DHS has
+      proposed a new fee on cap petitions. A September 2026 executive order
+      also tells the agencies to weigh whether the employer laid off U.S.
+      workers in similar jobs in the past year, or plans to. We check the
+      rules in force before each filing.
 seo:
   title: "H-1B Visa Attorney | Specialty Occupation Lawyers"
   description: >-

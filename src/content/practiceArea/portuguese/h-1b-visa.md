@@ -178,13 +178,16 @@ faq:
   - question: Foram anunciadas novas taxas ou restrições para o H-1B em 2025 ou 2026?
     answer: >-
       Sim. A principal é um pagamento de US$ 100.000 que uma proclamação de
-      setembro de 2025, renovada em setembro de 2026, vincula a certas petições,
-      principalmente para trabalhadores no exterior sem um visto H-1B válido.
-      Decisões judiciais bloqueiam a cobrança por enquanto, mas o DHS ainda
-      planeja cobrar esse valor se elas deixarem de valer. A seleção para o
-      limite anual agora é ponderada pelo nível salarial, e o DHS propôs uma
-      nova taxa para as petições sujeitas ao limite anual. Conferimos as regras
-      em vigor antes de cada protocolo.
+      setembro de 2025, renovada em setembro de 2026, vincula a certas
+      petições, principalmente para trabalhadores no exterior sem um visto
+      H-1B válido. Decisões judiciais bloqueiam a cobrança por enquanto, mas o
+      DHS ainda planeja cobrar esse valor se elas deixarem de valer. A seleção
+      para o limite anual agora é ponderada pelo nível salarial, e o DHS
+      propôs uma nova taxa para as petições sujeitas ao limite anual. Além
+      disso, uma ordem executiva de setembro de 2026 manda os órgãos levarem
+      em conta se o empregador demitiu, no último ano, trabalhadores
+      americanos em funções semelhantes, ou se planeja fazer isso. Conferimos
+      as regras em vigor antes de cada protocolo.
 seo:
   title: "Advogado de Visto H-1B para Ocupações Especializadas"
   description: >-

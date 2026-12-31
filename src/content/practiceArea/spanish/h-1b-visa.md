@@ -176,14 +176,17 @@ faq:
       subsanarse con una nueva presentación bien documentada.
   - question: ¿Se anunciaron nuevas tarifas o restricciones para la H-1B en 2025 o 2026?
     answer: >-
-      Sí. La principal es un pago de $100,000 que una proclamación de septiembre
-      de 2025, renovada en septiembre de 2026, impone a ciertas peticiones,
-      sobre todo las presentadas para trabajadores en el extranjero sin una visa
-      H-1B válida. Por ahora, órdenes judiciales impiden su cobro, pero el DHS
-      todavía planea cobrarlo si se levantan esas órdenes. La selección del tope
-      ahora está ponderada por nivel salarial, y el DHS ha propuesto una nueva
-      tarifa para las peticiones sujetas al tope. Antes de cada presentación
-      verificamos las reglas vigentes.
+      Sí. La principal es un pago de $100,000 que una proclamación de
+      septiembre de 2025, renovada en septiembre de 2026, impone a ciertas
+      peticiones, sobre todo las presentadas para trabajadores en el
+      extranjero sin una visa H-1B válida. Por ahora, órdenes judiciales
+      impiden su cobro, pero el DHS todavía planea cobrarlo si se levantan
+      esas órdenes. La selección del tope ahora está ponderada por nivel
+      salarial, y el DHS ha propuesto una nueva tarifa para las peticiones
+      sujetas al tope. Además, una orden ejecutiva de septiembre de 2026 pide
+      a las agencias que tengan en cuenta si el empleador despidió en el
+      último año, o planea despedir, a trabajadores estadounidenses en puestos
+      similares. Antes de cada presentación verificamos las reglas vigentes.
 seo:
   title: "Abogado de Visa H-1B para Ocupaciones Especializadas"
   description: >-

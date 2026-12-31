@@ -180,9 +180,12 @@ faq:
       çalışanlar için sunulan dilekçelerdir. Mahkeme kararları bu ödemenin
       tahsilini şimdilik engellemektedir; ancak DHS, bu kararlar kaldırılırsa
       ödemeyi tahsil etmeyi hâlâ planlamaktadır. Kota seçimi artık ücret
-      düzeyine göre ağırlıklandırılmaktadır ve DHS, kotaya tabi dilekçeler için
-      yeni bir harç önermiştir. Her başvurudan önce yürürlükteki kuralları
-      kontrol ederiz.
+      düzeyine göre ağırlıklandırılmaktadır ve DHS, kotaya tabi dilekçeler
+      için yeni bir harç önermiştir. Ayrıca Eylül 2026 tarihli bir Başkanlık
+      kararnamesi (executive order), işverenin son bir yıl içinde benzer
+      işlerdeki ABD'li çalışanları işten çıkarıp çıkarmadığının veya çıkarmayı
+      planlayıp planlamadığının dikkate alınmasını kurumlardan istemektedir.
+      Her başvurudan önce yürürlükteki kuralları kontrol ederiz.
 seo:
   title: "H-1B Vizesi Avukatı | Amerika Çalışma Vizesi Başvurusu"
   description: >-
