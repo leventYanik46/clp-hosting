@@ -55,31 +55,31 @@ post:
 
     <h2>The PERM labor certification process</h2>
     <h3>Prevailing wage determination</h3>
-    <p>The employer first requests a prevailing wage determination from the Department of Labor for the position, its minimum requirements and the worksite. The employer must offer at least that wage once the green card is approved, so the job description is drafted carefully first.</p>
+    <p>The employer first requests a prevailing wage determination from the Department of Labor for the position, its minimum requirements and the worksite. The employer must offer at least that wage and must pay at least the prevailing wage that applies when the permanent job begins, so the job description is drafted carefully beforehand. A <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm">December 2026 rule</a> raises the prevailing wage levels for requests submitted on or after February 9, 2027.</p>
     <h3>Recruitment</h3>
-    <p>The employer then tests the U.S. labor market. For professional positions this means a job order with the state workforce agency, two Sunday newspaper advertisements and three additional steps from a regulatory list. Every U.S. applicant must be reviewed and may be rejected only for lawful, job-related reasons recorded in a recruitment report. Recruitment must fall within a set window before filing, followed by a waiting period.</p>
+    <p>The employer then tests the U.S. labor market. For professional positions this currently means a job order with the state workforce agency, two Sunday newspaper advertisements and three additional steps from <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol3/pdf/CFR-2025-title20-vol3-sec656-17.pdf">a regulatory list</a>. Every U.S. applicant must be reviewed and may be rejected only for lawful, job-related reasons recorded in a recruitment report. Recruitment must fall within a set window before filing, followed by a waiting period.</p>
     <h3>The ETA-9089 filing</h3>
     <p>Once recruitment ends without a qualified, willing and available U.S. worker, the employer files Form ETA-9089 with the Department of Labor and must pay the costs of the labor certification, including attorney fees and advertising. The filing date becomes the employee's priority date.</p>
     <h3>Audits and supervised recruitment</h3>
     <p>The Department of Labor may audit a case and request the recruitment file, or order supervised recruitment under its direction. Both are manageable when the file was built correctly, which is why we keep every advertisement, resume and rejection note organized.</p>
 
     <h2>The I-140 petition in EB-2 and EB-3</h2>
-    <p>With the certified labor certification, the employer files Form I-140 with USCIS within its validity period. EB-2 covers positions requiring an advanced degree, or a bachelor's degree plus five years of progressive experience, and workers of exceptional ability. EB-3 covers skilled workers with at least two years of training or experience, professionals with a bachelor's degree, and other workers. The category follows the job requirements in the PERM, not the employee's credentials alone. Employees whose work has national importance can instead self-petition through the EB-2 NIW without an employer or labor certification.</p>
+    <p>With the certified labor certification, the employer files Form I-140 with USCIS within its validity period. EB-2 covers positions requiring an advanced degree, or a bachelor's degree plus five years of progressive experience, and workers of exceptional ability. EB-3 covers skilled workers with at least two years of training or experience, professionals with a bachelor's degree, and other workers. The category follows the job requirements in the PERM, not the employee's credentials alone. Employees who qualify for EB-2 and whose work has national importance may instead self-petition through the EB-2 NIW without an employer or labor certification.</p>
 
     <h2>Priority dates and the Visa Bulletin</h2>
-    <p>Immigrant visas are limited each year by category and country of birth. The State Department's monthly Visa Bulletin publishes cutoff dates, and an employee can file the final step only when their priority date is earlier than the published date for their category and country. Applicants born in India and China face the longest waits. An approved I-140 generally preserves the priority date for a future petition unless revoked for fraud, misrepresentation or material error.</p>
+    <p>Immigrant visas are limited each year by category and country of birth. The State Department's monthly Visa Bulletin publishes cutoff dates, and an employee can file the final step only when the category is current or their priority date is earlier than the <a href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin">date that applies that month</a> to their category and country. Applicants born in India and China generally face the longest waits. An approved I-140 generally preserves the priority date for a future petition unless revoked for fraud, misrepresentation, material error or an invalidated labor certification.</p>
 
     <h2>Adjustment of status and AC21 portability</h2>
-    <p>When the priority date is current, an employee in the United States files Form I-485, with an employment authorization document and advance parole, together with the I-140 or afterward; employees abroad complete consular processing. Under the American Competitiveness in the Twenty-first Century Act, an employee whose I-485 has been pending for at least 180 days may change employers or positions in the same or a similar occupational classification, confirmed on Form I-485 Supplement J. AC21 also allows H-1B extensions beyond the sixth year while the PERM or I-140 is pending or approved.</p>
+    <p>When the priority date is current, an eligible employee in the United States may file Form I-485 together with the I-140 or afterward, and request an employment authorization document and advance parole. Employees abroad complete consular processing, though many immigrant visa interviews have been delayed since August 2026 and a <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">presidential proclamation</a> now bars most immigrants from certain countries. Adjustment is discretionary, and a <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">May 2026 USCIS memo</a> calls it extraordinary relief, so compare both routes early. Under the American Competitiveness in the Twenty-first Century Act, an employee with an approved I-140 whose I-485 has been pending for at least 180 days may change employers or positions in the same or a similar occupational classification, confirmed on Form I-485 Supplement J. AC21 also allows certain H-1B extensions beyond the sixth year.</p>
 
     <h2>Employer obligations and ability to pay</h2>
-    <p>The sponsoring employer must make a bona fide, full-time, permanent job offer, pay the labor certification costs, retain the recruitment file for five years and intend to employ the worker in the certified position once permanent residence is granted. It must also show its ability to pay the offered wage from the priority date onward, through tax returns, annual reports or audited financial statements, or by showing it already pays that wage. After a merger or acquisition, we evaluate whether the certification survives under the successor-in-interest rules.</p>
+    <p>The sponsoring employer must make a bona fide, full-time, permanent job offer, pay the labor certification costs, retain the recruitment file for five years and intend to employ the worker in the certified position once permanent residence is granted. It must also show its <a href="https://www.uscis.gov/policy-manual/volume-6-part-e-chapter-4">ability to pay the offered wage</a> from the priority date onward, through tax returns, annual reports or audited financial statements, which are normally required even when it already pays that wage. After a merger or acquisition, we evaluate whether the certification survives under the successor-in-interest rules.</p>
 
     <h2>Process overview and what to bring</h2>
     <ol>
       <li><strong>Planning.</strong> We confirm the category, the job requirements and the timeline against the employee's status and the Visa Bulletin.</li>
       <li><strong>Prevailing wage and recruitment.</strong> Timing depends on Department of Labor processing and the recruitment steps required.</li>
-      <li><strong>ETA-9089 and I-140.</strong> Filing with the Department of Labor, then USCIS, with premium processing available for most I-140 categories.</li>
+      <li><strong>ETA-9089 and I-140.</strong> Filing with the Department of Labor, then USCIS, with premium processing available for every I-140 category.</li>
       <li><strong>Green card stage.</strong> Form I-485 or consular processing when the priority date is current.</li>
     </ol>
     <p>Employers bring the job description, minimum requirements, organizational chart, formation documents and latest tax return or financial statements; employees bring degrees, transcripts, credential evaluations, experience letters, passport, I-94 record and prior approval notices.</p>
@@ -89,8 +89,8 @@ post:
 
     <h2>Learn more about employer sponsorship</h2>
     <ul>
-      <li><a href="/perm-labor-certification-process">PERM labor certification: the full process, step by step</a></li>
-      <li><a href="/how-to-sponsor-employee-green-card">How to sponsor an employee for a green card</a></li>
+      <li><a href="/how-long-does-perm-take-2026">How long does PERM take?</a></li>
+      <li><a href="/how-much-does-perm-cost">How much does PERM labor certification cost, and who pays?</a></li>
       <li><a href="/employment-based-green-cards-guide">Employment-based green cards: a guide for employers and workers</a></li>
     </ul>
 
@@ -112,16 +112,17 @@ faq:
       publishes its current processing times. The I-140 can be expedited with
       premium processing. The final stage depends on the Visa Bulletin: it can
       follow quickly for employees whose priority date is current, or take years
-      for nationals of heavily backlogged countries. We give a realistic estimate
-      at consultation.
+      for people born in heavily backlogged countries. We give a realistic
+      estimate at consultation.
   - question: Who pays for the PERM and green card process?
     answer: >-
-      Department of Labor regulations require the employer to pay all costs of
-      the labor certification, including attorney fees and recruitment expenses,
-      and prohibit shifting those costs to the employee. The I-140 and I-485
-      stages are not covered by that rule, so employers and employees may agree
-      on who pays for them, subject to any state law or company policy. We set
-      out the allocation clearly in the engagement letter.
+      Department of Labor regulations require the employer to pay its own costs
+      for the labor certification, including attorney fees and recruitment
+      expenses, and prohibit shifting them to the employee, who may pay only their
+      own costs, such as a separate lawyer. The I-140 and I-485 stages are not
+      covered by that rule, so employers and employees may generally agree on who
+      pays for them, subject to any state law or company policy. We set out the
+      allocation clearly in the engagement letter.
   - question: What is the difference between EB-2 and EB-3?
     answer: >-
       EB-2 covers positions that require an advanced degree, or a bachelor's
@@ -136,35 +137,36 @@ faq:
       Before the I-485 has been pending for 180 days, a job change generally
       means starting the PERM again with the new employer, although the priority
       date from an approved I-140 can usually be kept. Once the I-485 has been
-      pending for 180 days or more, AC21 allows the employee to move to a new
-      employer or position in the same or a similar occupation, confirmed on
-      Form I-485 Supplement J, without losing the pending application.
+      pending for 180 days or more and the I-140 is approved, AC21 allows the
+      employee to move to a new employer or position in the same or a similar
+      occupation, confirmed on Form I-485 Supplement J, without losing the pending
+      application.
   - question: What does ability to pay mean for the sponsoring employer?
     answer: >-
       USCIS requires the employer to show that it could pay the offered wage
       from the priority date until the employee becomes a permanent resident.
-      The standard evidence is federal tax returns, annual reports or audited
-      financial statements showing net income or net current assets at least
-      equal to the wage, or payroll records showing the employee is already paid
-      that wage. Companies with many sponsored employees must show they can pay
-      all of them.
+      The petition must normally include federal tax returns, annual reports or
+      audited financial statements. Net income or net current assets at least
+      equal to the wage usually meets the test, and so can payroll records showing
+      the employee is already paid that wage. Companies with many sponsored
+      employees must show they can pay all of them.
   - question: Can an employee stay on H-1B beyond six years while waiting?
     answer: >-
-      Yes. Under AC21, an H-1B worker may extend in one-year increments if a
-      PERM application or I-140 petition was filed at least 365 days before the
-      six-year limit is reached and remains pending or approved, and in
-      three-year increments if an I-140 is approved but the priority date is not
-      current. These extensions let employees from backlogged countries keep
-      working lawfully while they wait for a visa number.
+      Yes. Under AC21, an H-1B worker may extend in increments of up to one year
+      if a PERM application or I-140 petition was filed at least 365 days before
+      the extension begins and remains pending or approved, and of up to three
+      years if an I-140 is approved but the priority date is not current. These
+      extensions let employees from backlogged countries keep working lawfully
+      while they wait for a visa number.
   - question: Do H-2A and H-2B workers need PERM labor certification?
     answer: >-
       No. PERM applies to permanent positions. Seasonal and temporary needs are
       handled through a separate temporary labor certification from the
-      Department of Labor, followed by a Form I-129 petition with USCIS. H-2A
-      covers agricultural work and carries housing and transportation
-      obligations; H-2B covers non-agricultural seasonal, peak-load,
-      intermittent or one-time needs and is subject to an annual cap. Both
-      require recruitment of U.S. workers before the petition is filed.
+      Department of Labor and a USCIS petition (Form I-129, or Form I-129H2A for
+      online H-2A filings). H-2A covers agricultural work and carries housing and
+      transportation obligations; H-2B covers non-agricultural seasonal,
+      peak-load, intermittent or one-time needs and is subject to an annual cap.
+      Both require the employer to recruit U.S. workers.
 seo:
   title: "PERM & Employer Sponsorship Attorney | Green Card Overview"
   description: >-
@@ -185,7 +187,7 @@ seo:
       - sponsor employee for green card
       - AC21 portability
     internalLinks:
-      - /perm-labor-certification-process
-      - /how-to-sponsor-employee-green-card
+      - /how-long-does-perm-take-2026
+      - /how-much-does-perm-cost
       - /employment-based-green-cards-guide
 ---

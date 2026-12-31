@@ -36,7 +36,7 @@ post:
   title: "EB-2 NIW Attorney: National Interest Waiver Lawyers"
   image: ~/assets/images/NIW.jpg
   content: |
-    <p><strong>The EB-2 National Interest Waiver (NIW) lets you petition for a U.S. green card on your own, without an employer sponsor and without the PERM labor certification.</strong> Capitol Law Partners prepares NIW petitions for researchers, engineers, physicians, entrepreneurs and other advanced-degree professionals whose work matters to the United States. We build the legal argument, organize the evidence, and handle the case from the first consultation through approval.</p>
+    <p><strong>The EB-2 National Interest Waiver (NIW) lets you petition for a U.S. green card on your own, without an employer sponsor and without the PERM labor certification.</strong> Capitol Law Partners prepares NIW petitions for researchers, engineers, physicians, entrepreneurs and other advanced-degree professionals whose work matters to the United States. We build the legal argument, organize the evidence, and handle the case from the first consultation through the final decision.</p>
 
     <h2>What an EB-2 NIW attorney does for you</h2>
     <p>A National Interest Waiver petition is not a form-filling exercise. It is a written legal argument, supported by exhibits, that must persuade a USCIS officer on three separate points. Our role is to:</p>
@@ -54,25 +54,25 @@ post:
     <p>You must first meet the baseline EB-2 requirement in one of two ways:</p>
     <ul>
       <li><strong>Advanced degree:</strong> a U.S. master's degree or higher, a foreign equivalent, or a bachelor's degree followed by at least five years of progressive experience in your field.</li>
-      <li><strong>Exceptional ability:</strong> at least three of six regulatory criteria, such as an academic record relating to the field, ten years of full-time experience, a license or certification, a salary that reflects exceptional ability, membership in professional associations, or recognition of your achievements by peers or government bodies.</li>
+      <li><strong>Exceptional ability:</strong> at least three of <a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2">six regulatory criteria</a>, such as an academic record relating to the field, ten years of full-time experience, a license or certification, a salary that reflects exceptional ability, membership in professional associations, or recognition of your achievements by peers or government bodies. That is the minimum: USCIS then weighs the evidence as a whole.</li>
     </ul>
-    <p>The degree or ability must relate to the endeavor you propose. USCIS updated its Policy Manual guidance on NIW adjudication in January 2025 and now looks closely at that link, so we address it directly in every petition.</p>
-    <p>Typical NIW clients include university and industry researchers, software and AI engineers, physicians and public-health specialists, clean-energy and infrastructure professionals, cybersecurity experts, and founders whose companies create U.S. jobs or solve a problem of national scope.</p>
+    <p>The degree or ability must relate to the endeavor you propose, and on the degree route that endeavor must be in a profession: an occupation that normally requires at least a bachelor's degree. USCIS <a href="https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-5">updated its Policy Manual guidance on NIW adjudication</a> in January 2025 and now looks closely at both points, so we address them directly in every petition.</p>
+    <p>Typical NIW petitioners include university and industry researchers, software and AI engineers, physicians and public-health specialists, clean-energy and infrastructure professionals, cybersecurity experts, and founders whose companies do work of national importance.</p>
 
     <h2>The three Dhanasar prongs</h2>
-    <p>Since 2016, USCIS has evaluated every NIW under <em>Matter of Dhanasar</em>, 26 I&amp;N Dec. 884 (AAO 2016). You must satisfy all three prongs.</p>
+    <p>Since 2016, USCIS has evaluated NIW petitions under <a href="https://www.justice.gov/eoir/page/file/920996/dl"><em>Matter of Dhanasar</em></a>, 26 I&amp;N Dec. 884 (AAO 2016). You must satisfy all three prongs, and approval is discretionary. Physicians who commit to five years of full-time work in underserved areas or VA facilities can use a separate statutory waiver.</p>
     <h3>1. Substantial merit and national importance</h3>
-    <p>The endeavor itself, not your resume, must have substantial merit and national importance. Merit can be shown in science, technology, business, health, education, culture or policy. National importance turns on the prospective impact: does the work reach beyond one employer or one locality? We describe the endeavor concretely, tie it to documented national priorities, and show how its benefits spread across the country.</p>
+    <p>The endeavor itself, not your resume, must have substantial merit and national importance. Merit can be shown in science, technology, business, entrepreneurship, health, education or culture. National importance turns on the prospective impact: does the work have broader implications for a field, a region or the public, beyond one employer and its clients? We describe the endeavor concretely, tie it to documented national priorities, and show who benefits and how.</p>
     <h3>2. Well positioned to advance the endeavor</h3>
     <p>Here the focus shifts to you. USCIS weighs your education, skills, knowledge and record of success, your plan for future work, your progress so far, and the interest of investors, customers, institutions or agencies. Strong evidence includes publications and citations, patents, grants, awards, prior results, letters from independent experts, and a realistic business or research plan.</p>
     <h3>3. On balance, waiving the job offer benefits the United States</h3>
-    <p>Finally, you must show that it would be beneficial to waive the job offer and labor certification requirements. Arguments that work include the impracticality of a labor certification for self-employed founders or researchers, the urgency of the work, the harm caused by delay, and your unique contribution relative to other qualified workers.</p>
+    <p>Finally, you must show that it would be beneficial to waive the job offer and labor certification requirements. USCIS may weigh the impracticality of a labor certification for self-employed founders or researchers, the urgency of the work, and the benefit of your contributions even if other qualified U.S. workers are available.</p>
 
     <h2>Evidence that wins NIW petitions</h2>
     <p>Every claim in the petition letter must point to an exhibit. The evidence we rely on most often:</p>
     <ul>
       <li>A detailed endeavor statement with milestones, measurable outcomes and a timeline.</li>
-      <li>Independent expert letters from people who do not work with you, explaining the national importance of the work and your role in it.</li>
+      <li>Independent expert letters from people who do not work with you but know your achievements first-hand, explaining the national importance of the work and your role in it.</li>
       <li>Recommendation letters from supervisors, collaborators, clients or institutions.</li>
       <li>Publications, citation counts, conference presentations, peer-review service and editorial roles.</li>
       <li>Patents, licenses, product adoption data, revenue, contracts or letters of intent.</li>
@@ -85,15 +85,15 @@ post:
     <ol>
       <li><strong>Consultation and case assessment.</strong> We review your background and tell you whether the NIW is viable and how strong it is.</li>
       <li><strong>Strategy and evidence plan.</strong> We define the endeavor, list the exhibits we need, and draft letter outlines for your recommenders.</li>
-      <li><strong>Drafting.</strong> We prepare the petition letter, the endeavor statement and Form I-140, and assemble the exhibit binder.</li>
-      <li><strong>Filing.</strong> The I-140 is filed with USCIS. Premium processing is available for NIW petitions and commits USCIS to act within 45 business days. Regular processing times vary and are published by USCIS.</li>
+      <li><strong>Drafting.</strong> We prepare the petition letter, the endeavor statement, Form I-140 and the Form ETA-9089 parts a waiver still requires, and assemble the exhibit binder.</li>
+      <li><strong>Filing.</strong> The I-140 is filed with USCIS. <a href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing">Premium processing</a> is available for NIW petitions and commits USCIS to act (decide, or send an RFE or NOID) within 45 business days. Regular processing times vary and are published by USCIS.</li>
       <li><strong>RFE or NOID, if any.</strong> We respond with targeted evidence and argument within the deadline.</li>
-      <li><strong>Green card stage.</strong> If your priority date is current under the Visa Bulletin, you may file Form I-485 concurrently with the I-140 or after approval. If you are abroad, the case moves to consular processing after approval.</li>
+      <li><strong>Green card stage.</strong> If you are in the United States and your priority date is current under the Visa Bulletin, you may file Form I-485 concurrently with the I-140 or after approval. A <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">May 2026 USCIS memo</a> calls adjustment of status extraordinary, discretionary relief, so we weigh it against consular processing first. If you are abroad, the case moves to consular processing after approval.</li>
     </ol>
     <p>Your spouse and unmarried children under 21 can obtain green cards as derivative beneficiaries.</p>
 
     <h2>RFE and NOID strategy</h2>
-    <p>Most NIW Requests for Evidence target the same weaknesses: an endeavor described too broadly, national importance asserted rather than documented, letters that praise the person but say little about the work, or a plan without concrete next steps. We write petitions to pre-empt those issues. When an RFE arrives, we answer each point with new evidence and a focused brief rather than a restatement of the original filing. If you received an RFE or NOID on a petition prepared elsewhere, we can review it and take over the response.</p>
+    <p>NIW Requests for Evidence often target the same weaknesses: an endeavor described too broadly, national importance asserted rather than documented, letters that praise the person but say little about the work, or a plan without concrete next steps. We write petitions to pre-empt those issues, because USCIS officers <a href="https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6">may deny an incomplete or weak petition without sending an RFE first</a>, a policy restored in August 2026. When an RFE arrives, we answer each point with new evidence and a focused brief rather than a restatement of the original filing. If you received an RFE or NOID on a petition prepared elsewhere, we can review it and take over the response.</p>
 
     <h2>Common mistakes we help you avoid</h2>
     <ul>
@@ -109,8 +109,8 @@ post:
 
     <h2>Learn more about the EB-2 NIW</h2>
     <ul>
-      <li><a href="/eb-2-niw-eligibility-three-prongs">EB-2 NIW eligibility: the three Dhanasar prongs explained</a></li>
-      <li><a href="/eb-2-niw-evidence-examples">EB-2 NIW evidence examples that win waivers</a></li>
+      <li><a href="/eb-1a-vs-eb-2-niw-comparison">EB-1A vs EB-2 NIW: which self-petition fits your record?</a></li>
+      <li><a href="/eb-2-niw-evidence-examples">EB-2 NIW evidence examples: what to file for each prong</a></li>
       <li><a href="/self-petition-green-card-without-employer">Can you self-petition a green card without an employer?</a></li>
       <li><a href="/what-is-an-eb-2-visa-application-process-and-timeline">What is an EB-2 visa? Process and timeline</a></li>
     </ul>
@@ -128,49 +128,61 @@ faq:
     answer: >-
       Both allow self-petition. EB-1A requires evidence of extraordinary ability
       at the very top of your field and usually moves faster under the Visa
-      Bulletin. The NIW has a lower threshold, focusing on the national importance
-      of your work and your position to advance it, which makes it realistic for
-      strong professionals who are not yet household names in their discipline.
+      Bulletin. The NIW looks instead at the national importance of your work and
+      your position to advance it, so it can suit strong professionals who are not
+      yet household names in their discipline.
   - question: How long does an EB-2 NIW petition take?
     answer: >-
-      Preparing a petition typically takes two to four months, driven mostly by
-      how quickly recommenders return their letters. USCIS processing for the
-      I-140 varies by service center; premium processing guarantees action within
-      45 business days. The green card itself then depends on your priority date
-      under the monthly Visa Bulletin and on whether you adjust status in the
-      United States or process at a consulate.
+      Preparation time depends mostly on how quickly recommenders return their
+      letters. USCIS processing times for the I-140 vary and are posted on its
+      website; premium processing commits USCIS to act within 45 business days.
+      The green card itself then depends on your priority date under the monthly
+      Visa Bulletin and on whether you adjust status in the United States or
+      process at a consulate.
   - question: Can I file Form I-485 at the same time as my NIW petition?
     answer: >-
-      Yes, if you are in the United States in a lawful status and your priority
-      date is current for your country of birth under the Visa Bulletin. Concurrent
-      filing lets you apply for a work permit and advance parole while the case is
-      pending. If the category is backlogged, the I-485 is filed later when a visa
-      number becomes available.
+      Only if a visa number is available. You must be in the United States,
+      generally in a lawful status, and your priority date must be current for your
+      country of birth under the Visa Bulletin. An NIW priority date is the day the
+      I-140 is filed, unless you keep an earlier one from a prior approved petition.
+      So while EB-2 has a cutoff date for your country, a new petition usually goes
+      in first and the I-485 follows when your date becomes current. A pending I-485
+      lets you apply for a work permit and advance parole. Approval is
+      discretionary, and a May 2026 USCIS memo calls adjustment of status
+      extraordinary relief: a dual-intent status such as H-1B or L-1 is compatible
+      with filing, but not enough on its own.
   - question: Can entrepreneurs and business owners qualify for an NIW?
     answer: >-
-      Yes. USCIS guidance recognizes founders whose companies have national
-      importance, for example through job creation, innovation, investment or
-      work in a priority industry. The evidence is different from an academic
-      case: business plans, funding, contracts, revenue, customer letters,
-      incubator or accelerator participation, and letters from industry experts.
+      Yes, but not every founder will. Under current USCIS guidance, broad claims
+      about job creation or economic benefit are not enough: you need specific
+      evidence that the work has national importance. The evidence is different
+      from an academic case: business plans, funding, contracts, revenue, customer
+      letters, incubator or accelerator participation, and letters from industry
+      experts.
   - question: What happens if I receive a Request for Evidence?
     answer: >-
-      An RFE is not a denial. USCIS tells you which prong it finds weak and gives
-      you a deadline, usually around 87 days. We prepare a focused response with
-      new exhibits and a brief that answers each point. We also take over RFE and
-      NOID responses for petitions originally prepared by other firms or by the
-      applicant.
+      An RFE is not a denial. USCIS tells you what evidence it still needs and
+      sets a deadline: up to 12 weeks for an RFE or 30 days for a NOID, plus three
+      days if the notice is mailed, with no extensions. We prepare a focused
+      response with new exhibits and a brief that answers each point. We also take
+      over RFE and NOID responses for petitions originally prepared by other firms
+      or by the applicant.
   - question: Can my spouse and children get green cards through my NIW?
     answer: >-
       Yes. Your spouse and unmarried children under 21 are derivative
       beneficiaries. They can file their own I-485 applications with yours, or
-      process at a consulate, and they receive permanent residence when you do.
+      process at a consulate, and they can receive permanent residence with you or
+      after you, but not before.
   - question: Do I need to be in the United States to apply?
     answer: >-
       No. The I-140 can be filed from anywhere. If you are abroad, the approved
       petition moves to the National Visa Center and then to a U.S. consulate for
-      an immigrant visa interview. Our Istanbul office works with clients who are
-      applying from outside the United States.
+      an immigrant visa interview. Since June 2025, presidential proclamations have
+      barred new immigrants from certain countries, with limited exceptions, and
+      the list was widened in January 2026.
+      Many immigrant visa interviews have also been delayed since August 2026 while consular officers complete public charge training.
+      Our Istanbul office works with clients
+      who are applying from outside the United States.
 seo:
   title: "EB-2 NIW Attorney | National Interest Waiver Lawyers"
   description: >-
@@ -190,7 +202,7 @@ seo:
       - EB-2 NIW requirements
       - NIW self petition
     internalLinks:
-      - /eb-2-niw-eligibility-three-prongs
+      - /eb-1a-vs-eb-2-niw-comparison
       - /eb-2-niw-evidence-examples
       - /self-petition-green-card-without-employer
 ---

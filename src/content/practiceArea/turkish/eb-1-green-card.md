@@ -2,7 +2,7 @@
 metadata:
   title: "EB-1 Green Card Avukatı | Birinci Tercih Kategorisi"
   description: >-
-    Çalışma izni sertifikasyonu gerektirmeyen EB-1A, EB-1B ve EB-1C
+    İş gücü sertifikası gerektirmeyen EB-1A, EB-1B ve EB-1C
     dilekçeleri için green card avukatları. Washington DC, Virginia ve New York.
 hero:
   tagline: Bize Ulaşın
@@ -35,7 +35,7 @@ post:
   title: "EB-1 Green Card Avukatı: Birinci Tercih Göçmenlik Avukatları"
   image: ~/assets/images/practice-areas/flag-on-federal-building.jpg
   content: |
-    <p><strong>EB-1 green card (yeşil kart), olağanüstü yeteneğe sahip kişiler, seçkin profesörler ve araştırmacılar ile çok uluslu şirketlerin yöneticileri ve üst düzey yöneticileri için istihdama dayalı birinci tercih kategorisidir ve üç alt kategorisinin hiçbiri PERM çalışma izni sertifikasyonu (labor certification) gerektirmez.</strong> Capitol Law Partners; bilim insanları, akademisyenler, mühendisler, hekimler, sanatçılar, girişimciler ve yöneticiler ile onlara sponsor olan işverenler için üç alt kategoride de EB-1 dilekçelerini yürütür. Hangi alt kategorinin size uygun olduğunu, EB-2 Ulusal Çıkar Muafiyeti'nin (NIW) sizin için daha iyi olup olmadığını ve başvurunun statünüz ile Vize Bülteni'ne göre nasıl sıralanacağını söyleriz.</p>
+    <p><strong>EB-1 green card (yeşil kart), olağanüstü yeteneğe sahip kişiler, seçkin profesörler ve araştırmacılar ile çok uluslu şirketlerin yöneticileri ve üst düzey yöneticileri için istihdama dayalı birinci tercih kategorisidir ve üç alt kategorisinin hiçbiri PERM iş gücü sertifikası (labor certification) gerektirmez.</strong> Capitol Law Partners; bilim insanları, akademisyenler, mühendisler, hekimler, sanatçılar, girişimciler ve yöneticiler ile onlara sponsor olan işverenler için üç alt kategoride de EB-1 dilekçelerini yürütür. Hangi alt kategorinin size uygun olduğunu, EB-2 Ulusal Çıkar Muafiyeti'nin (NIW) sizin için daha iyi olup olmadığını ve başvurunun statünüz ile Vize Bülteni'ne göre nasıl sıralanacağını söyleriz.</p>
 
     <h2>EB-1 avukatı sizin için ne yapar?</h2>
     <ul>
@@ -55,7 +55,7 @@ post:
 
     <h2>Üç alt kategorinin ortak yönleri</h2>
     <ul>
-      <li><strong>Çalışma izni sertifikasyonu yok.</strong> Hiçbir EB-1 alt kategorisinde işe alım süreci veya geçerli ücret tespiti (prevailing wage determination) yoktur.</li>
+      <li><strong>İş gücü sertifikası yok.</strong> Hiçbir EB-1 alt kategorisinde işe alım süreci veya geçerli ücret tespiti (prevailing wage determination) yoktur.</li>
       <li><strong>Form I-140.</strong> Her EB-1 dosyası sizin veya işvereninizin sunduğu Form I-140 ile başlar ve başvuru tarihi öncelik tarihiniz olur.</li>
       <li><strong>Hızlandırılmış işlem.</strong> ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS), hızlandırılmış işlem talebinden itibaren EB-1A ve EB-1B dilekçelerinde 15 iş günü, EB-1C dilekçelerinde 45 iş günü içinde işlem yapmayı taahhüt eder.</li>
       <li><strong>Eşzamanlı başvuru.</strong> ABD'de yasal statüdeyseniz ve öncelik tarihiniz Vize Bülteni'ne göre güncelse, Form I-485'i I-140 ile birlikte sunabilir ve her ikisi beklerken çalışma izni ile seyahat izni (advance parole) talep edebilirsiniz.</li>
@@ -66,7 +66,7 @@ post:
     <p>Size sponsor olacak bir işveren yoksa veya tek bir işe bağlı olmayan bir dilekçe istiyorsanız, tek EB-1 seçeneği en yüksek standarda sahip EB-1A'dır. Bir kurum size kalıcı bir araştırma veya kadro yolunda pozisyon teklif ettiyse, EB-1B üç yerine iki kriter ister ve alanın zirvesini değil uluslararası tanınırlığı ölçer; ancak dilekçe işverene aittir. Yurt dışında çok uluslu bir şirkette bir ekibi veya fonksiyonu yönettiyseniz ve şirket sizi burada benzer bir rolde istihdam edecekse, EB-1C takdire değil şirket yapısına ve görevlere dayanır.</p>
 
     <h2>EB-2 NIW ne zaman daha uygundur?</h2>
-    <p><a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 Ulusal Çıkar Muafiyeti</a> de çalışma izni sertifikasyonunu gerektirmez ve kendi adınıza başvurmaya imkân tanır; ancak <em>Matter of Dhanasar</em> kararı uyarınca önerdiğiniz çalışmanın önemli bir değere ve ulusal öneme sahip olup olmadığını, bunu ilerletebilecek iyi bir konumda olup olmadığınızı ve iş teklifinden muafiyetin ABD'ye fayda sağlayıp sağlamadığını sorar. Geçmişiniz güçlü olduğu halde henüz sürekli takdiri göstermiyorsa NIW çoğu zaman daha güçlü yoldur. İkinci tercih kategorisi olduğu için Vize Bülteni EB-1'e göre daha az avantajlı olabilir; bu nedenle sıklıkla EB-1A ve NIW'yi birlikte sunarız.</p>
+    <p><a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 Ulusal Çıkar Muafiyeti</a> de iş gücü sertifikasınu gerektirmez ve kendi adınıza başvurmaya imkân tanır; ancak <em>Matter of Dhanasar</em> kararı uyarınca önerdiğiniz çalışmanın önemli bir değere ve ulusal öneme sahip olup olmadığını, bunu ilerletebilecek iyi bir konumda olup olmadığınızı ve iş teklifinden muafiyetin ABD'ye fayda sağlayıp sağlamadığını sorar. Geçmişiniz güçlü olduğu halde henüz sürekli takdiri göstermiyorsa NIW çoğu zaman daha güçlü yoldur. İkinci tercih kategorisi olduğu için Vize Bülteni EB-1'e göre daha az avantajlı olabilir; bu nedenle sıklıkla EB-1A ve NIW'yi birlikte sunarız.</p>
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
@@ -84,7 +84,7 @@ post:
     <p>EB-1A dilekçeleri en sık, USCIS'in üç kriteri kabul ettiği ancak sürekli takdir bulmadığı nihai esas değerlendirmesi aşamasında başarısız olur. EB-1B dilekçeleri, pozisyon kalıcı olmadığında veya özel bir işveren üç tam zamanlı araştırmacıyı gösteremediğinde reddedilir. EB-1C dilekçeleri ise görevler yönetsel değil operasyonel nitelikte olduğunda veya şirketler arası ilişki yetersiz belgelendiğinde reddedilir. Her sorunu başvurudan önce ele alır, başka yerde hazırlanmış dilekçelerdeki RFE ve ret kararlarını da üstleniriz.</p>
 
     <h2>Neden Capitol Law Partners?</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; iş ve marka hukukunun yanı sıra EB-1, EB-2 NIW, O-1, E-2 ve L-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. EB-1 müvekkillerimizi ABD genelinde <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışından başvuran müvekkillere hizmet verir.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; ticaret ve marka hukukunun yanı sıra EB-1, EB-2 NIW, O-1, E-2 ve L-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. EB-1 müvekkillerimizi ABD genelinde <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışından başvuran müvekkillere hizmet verir.</p>
 
     <h2>EB-1 green card hakkında daha fazla bilgi</h2>
     <ul>
@@ -98,7 +98,7 @@ post:
 faq:
   - question: EB-1A, EB-1B ve EB-1C arasındaki fark nedir?
     answer: >-
-      Üçü de çalışma izni sertifikasyonu gerektirmeyen birinci tercih green
+      Üçü de iş gücü sertifikası gerektirmeyen birinci tercih green
       card kategorileridir. EB-1A olağanüstü yeteneğe sahip kişiler içindir ve
       kendi adınıza başvurabilirsiniz. EB-1B, kalıcı bir iş teklifine sahip
       seçkin profesörler ve araştırmacılar içindir ve başvuruyu işveren yapar.
@@ -106,10 +106,10 @@ faq:
       düzey yöneticiler içindir ve başvuruyu ABD'deki işveren yapar. Hangisinin
       uygun olduğu, kimin başvurabileceğine ve geçmişinizin neyi gösterdiğine
       bağlıdır.
-  - question: Herhangi bir EB-1 kategorisi PERM çalışma izni sertifikasyonu gerektirir mi?
+  - question: Herhangi bir EB-1 kategorisi PERM iş gücü sertifikası gerektirir mi?
     answer: >-
       Hayır. Üç EB-1 alt kategorisinin hiçbiri ABD Çalışma Bakanlığı'ndan
-      çalışma izni sertifikasyonu gerektirmez; dolayısıyla işe alım süreci ve
+      iş gücü sertifikası gerektirmez; dolayısıyla işe alım süreci ve
       geçerli ücret tespiti yoktur. Dosya doğrudan Form I-140 ile başlar.
       EB-1B ve EB-1C işverenleri yine de teklif edilen ücreti ödeme güçlerini
       göstermeli, EB-1A başvurucuları ise ABD'de kendi alanlarında çalışmaya
@@ -164,7 +164,7 @@ faq:
 seo:
   title: "EB-1 Green Card Avukatı | Birinci Tercih Kategorisi"
   description: >-
-    Çalışma izni sertifikasyonu gerektirmeyen EB-1A, EB-1B ve EB-1C
+    İş gücü sertifikası gerektirmeyen EB-1A, EB-1B ve EB-1C
     dilekçeleri için green card avukatları. Washington DC, Virginia ve New York.
   schema:
     mode: merge

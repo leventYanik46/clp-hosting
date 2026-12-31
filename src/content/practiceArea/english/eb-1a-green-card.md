@@ -55,7 +55,7 @@ post:
     <p>No employer is needed. You may self-petition, but you must still show that you intend to keep working in your area of expertise, for example through contracts, letters from prospective employers or clients, or a detailed statement of your plans, as 8 CFR 204.5(h)(5) requires.</p>
 
     <h2>The ten EB-1A criteria and the Kazarian standard</h2>
-    <p>Under 8 CFR 204.5(h)(3), you can qualify with a single major internationally recognized award, such as a Nobel Prize. Nearly everyone else must document at least three of these ten criteria:</p>
+    <p>Under 8 CFR 204.5(h)(3), you can meet the initial evidence requirement with a single major internationally recognized award, such as a Nobel Prize. Nearly everyone else must document at least three of these <a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1">ten criteria</a>:</p>
     <ol>
       <li>Nationally or internationally recognized prizes or awards for excellence in the field.</li>
       <li>Membership in associations that require outstanding achievements of their members, as judged by recognized national or international experts.</li>
@@ -68,17 +68,17 @@ post:
       <li>A high salary or other significantly high remuneration in relation to others in the field.</li>
       <li>Commercial success in the performing arts.</li>
     </ol>
-    <p>If a criterion does not readily apply to your occupation, 8 CFR 204.5(h)(4) permits comparable evidence, and USCIS Policy Manual guidance addresses fields such as STEM research and entrepreneurship.</p>
-    <p>Meeting three criteria is only the first step. Since <em>Kazarian v. USCIS</em>, 596 F.3d 1115 (9th Cir. 2010), officers apply a two-part analysis: they first count the criteria you satisfy, then conduct a final merits determination asking whether the record as a whole shows sustained acclaim and a position at the very top of the field. Many petitions fail at this second step, so we write the brief to win it rather than to check boxes.</p>
+    <p>If a criterion does not readily apply to your occupation, 8 CFR 204.5(h)(4) permits comparable evidence, and <a href="https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2">USCIS Policy Manual guidance</a> addresses fields such as STEM research and entrepreneurship.</p>
+    <p>Meeting three criteria is only the first step. Since <em>Kazarian v. USCIS</em>, 596 F.3d 1115 (9th Cir. 2010), officers apply a two-part analysis: they first count the criteria you satisfy, then conduct a final merits determination asking whether the record as a whole shows sustained acclaim and a position at the very top of the field. Petitions that meet three criteria can still fail here, so we write the brief to win this step rather than to check boxes.</p>
 
     <h2>Process and timeline</h2>
     <ol>
       <li><strong>Case assessment.</strong> We review your CV, awards, publications, roles and press and tell you which criteria are strong and whether to file now.</li>
       <li><strong>Evidence plan.</strong> We list the exhibits needed for each criterion and draft letter outlines for your recommenders.</li>
       <li><strong>Drafting.</strong> We prepare the petition brief, Form I-140 and the exhibit index, and we review every letter before it is signed.</li>
-      <li><strong>Filing.</strong> Premium processing is available for EB-1A petitions and commits USCIS to act on the I-140 within 15 business days. Regular processing times vary and are published by USCIS.</li>
-      <li><strong>RFE or NOID, if any.</strong> We answer each point with targeted evidence and argument before the deadline.</li>
-      <li><strong>Green card stage.</strong> If your priority date is current under the Visa Bulletin and you are in the United States in lawful status, Form I-485 can be filed with the I-140 or after approval. If you are abroad, the approved petition moves to consular processing.</li>
+      <li><strong>Filing.</strong> <a href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing">Premium processing</a> is available for EB-1A petitions and commits USCIS to act on the I-140 within 15 business days. The Department of Homeland Security proposed in December 2026 to extend that to 30. Regular processing times vary and are published by USCIS.</li>
+      <li><strong>RFE or NOID, if any.</strong> We answer each point with targeted evidence and argument before the deadline. USCIS may also deny without sending either one, so the first filing must be complete.</li>
+      <li><strong>Green card stage.</strong> If your priority date is current under the <a href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin">Visa Bulletin chart USCIS designates each month</a> and you are in the United States in lawful status, Form I-485 can usually be filed with the I-140 or any time after it. Approval is discretionary, and a <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">May 2026 USCIS memo</a> tells officers to treat adjustment as extraordinary relief. If you are abroad, the approved petition moves to consular processing. Many immigrant visa interviews have been delayed since August 2026 while consular officers complete training on public charge determinations, and <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamation 10998</a> currently suspends most immigrant entry for nationals of the countries it lists.</li>
     </ol>
     <p>Availability in the EB-1 category depends on your country of birth and the monthly Visa Bulletin. Your spouse and unmarried children under 21 qualify as derivative beneficiaries.</p>
 
@@ -87,7 +87,7 @@ post:
       <li>Award certificates with evidence of each award's selection criteria, scope and reputation.</li>
       <li>Membership rules and bylaws showing that outstanding achievement is required for admission.</li>
       <li>Full copies of articles about you, with circulation or readership data for the publication.</li>
-      <li>Invitations and confirmations of peer review, editorial board service, competition judging or grant panels.</li>
+      <li>Invitations and confirmations of completed peer review, editorial board service, competition judging or grant panels.</li>
       <li>Publication and citation records, patents, licenses, adoption of your methods or products, and letters from independent experts describing the significance of your contributions.</li>
       <li>Organizational charts, letters and press establishing both your role and the organization's distinguished reputation.</li>
       <li>Pay records compared with reliable wage data for your occupation and location.</li>
@@ -95,7 +95,7 @@ post:
     </ul>
 
     <h2>Common problems in EB-1A cases</h2>
-    <p>Requests for Evidence in this category tend to raise the same issues: awards that are internal, student-level or local; memberships that only require a fee or a degree; press that only mentions you in passing; contributions described as important without evidence that others in the field adopted or relied on them; and letters written by close colleagues that praise you without explaining the work. A frequent reason for denial is the final merits determination, where the officer accepts three criteria but concludes that the record does not show sustained acclaim.</p>
+    <p>Requests for Evidence in this category tend to raise the same issues: awards that are internal, student-level or local; memberships that only require a fee or a degree; press that only mentions you in passing; contributions described as important without evidence that others in the field adopted or relied on them; and letters written by close colleagues that praise you without explaining the work. Denials also come at the final merits determination, where the officer accepts three criteria but concludes that the record does not show sustained acclaim.</p>
     <p>We address these issues before filing by documenting the standing of each award, publication and organization, by selecting independent recommenders, and by writing a brief that connects the exhibits to the legal standard. If you received an RFE, NOID or denial on a petition prepared elsewhere, we can evaluate the record and take over. When a case is stuck beyond posted processing times, we also bring <a href="/practice-area/key-services/immigration-mandamus">mandamus actions</a> to compel a decision.</p>
 
     <h2>Why Capitol Law Partners</h2>
@@ -103,8 +103,8 @@ post:
 
     <h2>Learn more about the EB-1A</h2>
     <ul>
-      <li><a href="/eb-1a-visa-do-you-qualify">EB-1A: do you qualify for the extraordinary ability green card?</a></li>
-      <li><a href="/file-eb-1a-without-job-offer">Can you file EB-1A without a job offer?</a></li>
+      <li><a href="/eb-1a-evidence-checklist">EB-1A evidence checklist: what to gather before you file</a></li>
+      <li><a href="/eb-1a-final-merits-determination">What is the final merits determination in an EB-1A case?</a></li>
       <li><a href="/self-petition-green-card-without-employer">Can you self-petition a green card without an employer?</a></li>
     </ul>
 
@@ -113,11 +113,11 @@ post:
 faq:
   - question: Do I need a job offer or an employer to file an EB-1A petition?
     answer: >-
-      No. The EB-1A is a self-petition category, so you file Form I-140 as your
-      own petitioner and no labor certification is required. You must still show
-      that you intend to continue working in your area of extraordinary ability in
-      the United States, for example through contracts, letters from prospective
-      employers or clients, or a detailed statement of your plans.
+      No. The EB-1A is a self-petition category, so you can file Form I-140 as
+      your own petitioner and no labor certification is required. You must still
+      show that you intend to continue working in your area of extraordinary
+      ability in the United States, for example through contracts, letters from
+      prospective employers or clients, or a detailed statement of your plans.
   - question: How many of the ten EB-1A criteria do I need to meet?
     answer: >-
       At least three, unless you hold a major internationally recognized award
@@ -132,30 +132,31 @@ faq:
       that you are among the small percentage at the very top of your field,
       which is a higher threshold, but the EB-1 category is often more favorable
       under the Visa Bulletin. The NIW focuses on the national importance of your
-      proposed work and your ability to advance it. Many clients qualify for both
-      and we often file them together.
+      proposed work and your ability to advance it. Some people qualify for both
+      and file two separate Form I-140 petitions.
   - question: How long does an EB-1A case take?
     answer: >-
-      Preparing the petition usually takes two to four months, depending mostly
-      on how quickly recommenders return their letters. With premium processing,
-      USCIS commits to act on the I-140 within 15 business days. The green card
-      itself then depends on your priority date under the Visa Bulletin and on
-      whether you adjust status in the United States or complete consular
+      Preparation time depends mostly on how quickly recommenders return their
+      letters. With premium processing, USCIS currently commits to act on the
+      I-140 (by approval, denial, RFE or NOID) within 15 business days. The green
+      card itself then depends on your priority date under the Visa Bulletin and
+      on whether you adjust status in the United States or complete consular
       processing abroad.
   - question: Can I file Form I-485 at the same time as my EB-1A petition?
     answer: >-
-      Yes, if you are in the United States in lawful status and a visa number is
-      available for your country of birth under the Visa Bulletin. Concurrent
-      filing lets you request employment authorization and advance parole while
-      the case is pending. Premium processing speeds up the I-140 decision but
-      does not change the I-485 timeline.
+      Generally yes, if you are in the United States in lawful status and a visa
+      number is available for your country of birth under the Visa Bulletin.
+      Concurrent filing lets you request employment authorization and advance
+      parole while the case is pending. Approval is discretionary, and a May 2026
+      USCIS memo calls adjustment extraordinary relief. Premium processing is
+      available for the I-140 but not for the I-485.
   - question: Can I file an EB-1A petition while I am on an O-1 or H-1B visa?
     answer: >-
       Yes. Filing an immigrant petition does not jeopardize O-1 status, and
       H-1B status permits dual intent, so both are common starting points for an
-      EB-1A case. Many professionals build their record on an O-1A and then use
-      the same evidence, strengthened over time, to support the EB-1A petition
-      and the green card.
+      EB-1A case. Evidence from an O-1A case, strengthened over time, can support
+      the EB-1A petition, but an O-1A approval does not guarantee an EB-1A
+      approval.
   - question: What happens if my EB-1A petition is denied?
     answer: >-
       A denial does not prevent you from filing again. Depending on the reasons
@@ -166,9 +167,9 @@ faq:
   - question: Can my spouse and children get green cards through my EB-1A petition?
     answer: >-
       Yes. Your spouse and unmarried children under 21 are derivative
-      beneficiaries. They can file their own I-485 applications with yours if you
-      are in the United States, or process at a U.S. consulate if abroad, and
-      they receive permanent residence when you do.
+      beneficiaries. They can file their own I-485 applications with yours if
+      they are in the United States, or process at a U.S. consulate if abroad.
+      They can receive permanent residence with you or after you, but not before.
 seo:
   title: "EB-1A Green Card Attorney | Extraordinary Ability Lawyers"
   description: >-
@@ -191,7 +192,5 @@ seo:
       - /eb-1a-rfe-response
       - /eb-1a-evidence-checklist
       - /eb-1a-final-merits-determination
-      - /eb-1a-visa-do-you-qualify
-      - /file-eb-1a-without-job-offer
       - /self-petition-green-card-without-employer
 ---

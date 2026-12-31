@@ -59,7 +59,7 @@ post:
     <p><a href="/tr/practice-area/key-services/investor-and-treaty-visas">Yatırımcı ve antlaşma vizelerine genel bakış</a> sayfamız bu yolları karşılaştırır.</p>
     <h3>İşveren sponsorluğunda green card ve diğer çalışanlar</h3>
     <ul>
-      <li><a href="/tr/practice-area/key-services/business-employment-immigration-solutions">PERM ve işveren sponsorluğu</a>: elinizde tutmak istediğiniz çalışanlar için çalışma izni sertifikasyonu (labor certification), I-140 ve statü düzeltme.</li>
+      <li><a href="/tr/practice-area/key-services/business-employment-immigration-solutions">PERM ve işveren sponsorluğu</a>: elinizde tutmak istediğiniz çalışanlar için iş gücü sertifikası (labor certification), I-140 ve statü düzeltme.</li>
       <li><a href="/tr/practice-area/key-services/eb-3-green-card">EB-3 green card</a>: PERM yoluyla sponsor edilen kalifiye işçiler, profesyoneller ve diğer işçiler.</li>
       <li><a href="/tr/practice-area/key-services/h-2a-visa">H-2A vizesi</a>: geçici veya mevsimlik tarım işçileri.</li>
       <li><a href="/tr/practice-area/key-services/h-2b-visa">H-2B vizesi</a>: mevsimlik, yoğun dönem veya tek seferlik tarım dışı işçiler.</li>
@@ -99,7 +99,7 @@ post:
     </ol>
 
     <h2>Neden Capitol Law Partners?</h2>
-    <p>Göçmenlik ve şirketler hukukunu aynı çatı altında yürütüyoruz; böylece şirket yapısı, sözleşmeler ve vize birlikte planlanır. Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; iş ve marka hukukunun yanı sıra H-1B, L-1, E-2 ve EB-2 NIW dosyaları dahil işgücü göçmenliği konusunda startup'lara ve işverenlere danışmanlık verir. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz.</p>
+    <p>Göçmenlik ve şirketler hukukunu aynı çatı altında yürütüyoruz; böylece şirket yapısı, sözleşmeler ve vize birlikte planlanır. Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; ticaret ve marka hukukunun yanı sıra H-1B, L-1, E-2 ve EB-2 NIW dosyaları dahil işgücü göçmenliği konusunda startup'lara ve işverenlere danışmanlık verir. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz.</p>
 
     <h2>İş göçmenliği hakkında daha fazla bilgi</h2>
     <ul>
@@ -155,11 +155,11 @@ faq:
       yöneticiler için EB-1C green card mümkün hale gelir.
   - question: Bir çalışan çalışma vizesinden green card'a nasıl geçer?
     answer: >-
-      İşveren sponsorluğundaki dosyaların çoğu PERM çalışma izni
-      sertifikasyonu ve EB-2 veya EB-3 kategorisinde bir I-140 dilekçesi
+      İşveren sponsorluğundaki dosyaların çoğu PERM iş gücü
+      sertifikası ve EB-2 veya EB-3 kategorisinde bir I-140 dilekçesi
       üzerinden yürür; ardından öncelik tarihi güncel olduğunda statü
       düzeltme yapılır. L-1A ile transfer edilen üst düzey yöneticiler
-      çalışma izni sertifikasyonu olmadan EB-1C'ye uygun olabilir; başarı
+      iş gücü sertifikası olmadan EB-1C'ye uygun olabilir; başarı
       geçmişi veya ulusal önemde çalışması olan çalışanlar ise EB-1A veya
       EB-2 NIW ile kendi adlarına başvurabilir. H-1B ve L-1 çifte niyetli
       kategoriler olduğundan bekleyen bir green card başvurusu vizeyi

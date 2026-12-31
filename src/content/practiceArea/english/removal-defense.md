@@ -40,9 +40,9 @@ post:
     <p><strong>Removal defense is the representation of a person whom the Department of Homeland Security is trying to deport, from the first hearing before the immigration judge through any appeal.</strong> Capitol Law Partners defends people in removal proceedings, requests bond for detained clients, presents applications for relief such as cancellation of removal, asylum, withholding of removal and adjustment of status, and files motions to reopen and appeals to the Board of Immigration Appeals. The decisions made in the first weeks after a Notice to Appear shape everything that follows.</p>
 
     <h2>What a removal defense attorney does for you</h2>
-    <p>Immigration court is adversarial. A DHS attorney argues for your removal, the rules of procedure are strict, and most deadlines cannot be extended. Our role is to:</p>
+    <p>Immigration court is adversarial. A DHS attorney argues for your removal, and the rules of procedure and filing deadlines are strict. Our role is to:</p>
     <ul>
-      <li>Obtain your complete immigration file and criminal record, and check the Notice to Appear for defects that may support termination.</li>
+      <li>Obtain your complete immigration file and criminal record, and check the Notice to Appear for defects, which must be raised early.</li>
       <li>Contest the charges of removability where the government cannot carry its burden, rather than conceding them by default.</li>
       <li>Identify every form of relief you may qualify for and choose the strongest.</li>
       <li>Request a bond hearing if you are detained, and negotiate with the DHS trial attorney where prosecutorial discretion is realistic.</li>
@@ -51,29 +51,29 @@ post:
 
     <h2>How removal proceedings work</h2>
     <h3>The Notice to Appear</h3>
-    <p>Proceedings begin when DHS files Form I-862, the Notice to Appear, with the immigration court. The NTA lists factual allegations and the legal grounds on which DHS claims you are inadmissible or deportable, and you must respond to each one. Under the Supreme Court's decisions in <em>Pereira v. Sessions</em> and <em>Niz-Chavez v. Garland</em>, an NTA that omits the hearing time and place does not stop the clock on continuous presence for cancellation of removal.</p>
+    <p>Proceedings begin when DHS files Form I-862, the Notice to Appear, with the immigration court. The NTA lists factual allegations and the legal grounds on which DHS claims you are inadmissible or deportable, and you must respond to each one. Under the Supreme Court's decisions in <em>Pereira v. Sessions</em> and <em>Niz-Chavez v. Garland</em>, an NTA that omits the hearing time or place does not stop the clock on continuous presence for cancellation of removal.</p>
     <h3>Master calendar hearings</h3>
-    <p>These short scheduling hearings are where you plead to the NTA, designate a country of removal, identify the relief you will seek and receive filing deadlines. Missing one can result in a removal order entered in your absence.</p>
+    <p>These short scheduling hearings are where you plead to the NTA, designate a country of removal, identify the relief you will seek and receive filing deadlines. In cases begun since November 23, 2026, if your lawyer files an appearance at least 15 days ahead, the court <a href="https://www.justice.gov/eoir/media/1474016/dl?inline">generally cancels the hearing and sets written deadlines</a> instead: by default, 10 days to answer the charges, then 10 days after the ruling on them to apply for relief. Attend unless the court has canceled, because missing a hearing can result in a removal order entered in your absence.</p>
     <h3>The individual hearing</h3>
-    <p>The individual hearing is a full trial on your application. You and your witnesses testify under oath, the DHS attorney cross-examines, and the judge either grants relief or orders removal. Documents are due well before the hearing, and late filings may be refused.</p>
+    <p>The individual hearing is a full trial on your application. You and your witnesses testify under oath, the DHS attorney cross-examines, and the judge either grants relief or orders removal. Documents are due well before the hearing, and late filings may be refused. Since 2025 a judge may also deny an asylum claim without this hearing when the facts alleged, even if true, would not qualify.</p>
     <h3>Bond hearings</h3>
-    <p>If you are detained, we can ask the judge for release on bond. The judge weighs danger to the community and flight risk, and we present family ties, employment, community support and the strength of your relief. Some people face mandatory detention because of criminal history or how they entered, and bond eligibility for people who entered without inspection has been actively contested in 2025, so we assess the current law before each request.</p>
+    <p>If you are detained, we can ask the judge for release on bond. The judge weighs danger to the community and flight risk, and we present family ties, employment, community support and the strength of your relief. Some people face mandatory detention because of criminal history or how they entered. The government now argues that this covers everyone who entered without inspection; federal appeals courts are divided, and <a href="https://www.supremecourt.gov/docket/docketfiles/html/qp/26-00104qp.pdf">the Supreme Court has agreed to decide the question</a>, so we first check the current law where you are held.</p>
 
     <h2>Forms of relief from removal</h2>
     <ul>
-      <li><strong>Cancellation of removal for non-permanent residents</strong> requires ten years of continuous physical presence before a proper NTA was served, good moral character, no disqualifying convictions, and exceptional and extremely unusual hardship to a U.S. citizen or permanent resident spouse, parent or child.</li>
-      <li><strong>Cancellation of removal for permanent residents</strong> requires five years as a lawful permanent resident, seven years of continuous residence after a lawful admission, and no aggravated felony conviction.</li>
-      <li><strong>Asylum, withholding of removal and Convention Against Torture protection</strong> are raised on Form I-589. Asylum carries the one-year filing deadline and leads to a green card; withholding and CAT have no deadline but require a higher likelihood of harm and offer no path to residence. Cases referred by USCIS after an <a href="/practice-area/key-services/affirmative-asylum-applications">affirmative asylum</a> interview are heard anew before the judge.</li>
-      <li><strong>Adjustment of status in proceedings</strong> is available to many respondents with an approved or approvable Form I-130 from a U.S. citizen or permanent resident relative; the judge, not USCIS, decides the I-485. A marriage entered after proceedings began must be proven genuine by clear and convincing evidence. See our <a href="/practice-area/key-services/family-based-immigration">family-based immigration</a> page.</li>
+      <li><strong>Cancellation of removal for non-permanent residents</strong> is discretionary and requires <a href="https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partIV-sec1229b.htm">ten years of continuous physical presence</a> before a proper NTA was served, good moral character, no disqualifying convictions, and exceptional and extremely unusual hardship to a U.S. citizen or permanent resident spouse, parent or unmarried child under 21.</li>
+      <li><strong>Cancellation of removal for permanent residents</strong> is also discretionary and requires five years as a lawful permanent resident, seven years of continuous residence after a lawful admission (a proper NTA or certain offenses stop the clock), and no aggravated felony conviction.</li>
+      <li><strong>Asylum, withholding of removal and Convention Against Torture protection</strong> are raised on Form I-589. Asylum carries the one-year filing deadline and can lead to a green card; withholding and CAT have no such deadline but require a higher likelihood of harm and offer no path to residence. Cases referred by USCIS after an <a href="/practice-area/key-services/affirmative-asylum-applications">affirmative asylum</a> interview are <a href="https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states">heard anew before the judge</a>.</li>
+      <li><strong>Adjustment of status in proceedings</strong> is also discretionary and available to many respondents with an approved or approvable Form I-130 from a U.S. citizen or permanent resident relative; the judge, not USCIS, decides the I-485 unless you are an arriving alien. A marriage entered after proceedings began must be proven genuine by clear and convincing evidence. See our <a href="/practice-area/key-services/family-based-immigration">family-based immigration</a> page.</li>
       <li><strong>Voluntary departure</strong> lets you leave at your own expense without a removal order, preserving options an order would foreclose. Failing to depart on time carries severe penalties, so we recommend it only when the client can comply.</li>
-      <li><strong>Prosecutorial discretion</strong> rests with the DHS attorney, who can agree to dismiss a case, though current enforcement policy makes this uncommon. DHS has also moved to dismiss cases on its own motion to pursue expedited removal, and we oppose dismissal when it would leave a client worse off.</li>
+      <li><strong>Prosecutorial discretion</strong> rests with the DHS attorney, who can ask the judge to dismiss a case, though the DHS guidelines for such dismissals were withdrawn in January 2025. DHS has also moved to dismiss cases to pursue expedited removal, and we oppose dismissal when it would leave a client worse off.</li>
     </ul>
 
     <h2>Motions to reopen and in absentia orders</h2>
-    <p>If you were ordered removed because you did not appear, the order can be rescinded on a motion to reopen filed within 180 days if exceptional circumstances kept you away, or at any time if you never received proper notice. Filing that motion automatically stays removal. Other motions to reopen must generally be filed within 90 days of the final order and are limited to one, with exceptions for changed country conditions in asylum cases, joint motions with DHS and the court's own authority to reopen. We also pursue reopening for ineffective assistance of prior counsel.</p>
+    <p>If you were ordered removed because you did not appear, the order can be rescinded on a motion to reopen <a href="https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partIV-sec1229a.htm">filed within 180 days</a> if exceptional circumstances kept you away, or at any time if you never received proper notice. Filing that motion automatically stays removal until the judge decides it. Other motions to reopen must generally be filed within 90 days of the final order and are limited to one, with exceptions for changed country conditions in asylum cases and joint motions with DHS. Judges have had a narrow power to reopen on their own, which a December 2026 Attorney General decision puts in doubt. We also pursue reopening for ineffective assistance of prior counsel.</p>
 
     <h2>Appeals to the Board of Immigration Appeals</h2>
-    <p>An appeal must be received by the BIA within 30 calendar days of the judge's decision, and a timely appeal automatically stays removal. If the Board rules against you, a petition for review may be filed in the federal court of appeals within 30 days, handled with our <a href="/practice-area/key-services/immigration-litigation">immigration litigation</a> practice. These deadlines are jurisdictional and cannot be extended.</p>
+    <p>An appeal must currently be received by the BIA within 30 calendar days of the judge's decision, and a timely appeal of a removal order automatically stays removal. A November 2026 rule would cut the deadline to 10 days for all but certain asylum cases; that change is <a href="https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0696-68">on hold by court order</a>, so contact us right after a decision. If the Board rules against you, a petition for review must be filed in the federal court of appeals within 30 days, handled with our <a href="/practice-area/key-services/immigration-litigation">immigration litigation</a> practice. Do not count on extending either deadline.</p>
 
     <h2>Evidence and documents</h2>
     <ul>
@@ -86,14 +86,14 @@ post:
 
     <h2>Common problems and how we handle them</h2>
     <ul>
-      <li><strong>Missed hearings.</strong> Address changes must be reported to the court on Form EOIR-33 within five days; many in absentia orders come from notices mailed to old addresses, and we move to reopen them quickly.</li>
+      <li><strong>Missed hearings.</strong> Address changes must be reported to the court on Form EOIR-33 within five days, because a notice mailed to the last address you gave the government, even before the case began, usually counts as proper notice. We move quickly to reopen in absentia orders.</li>
       <li><strong>Criminal records.</strong> We analyze each conviction under the categorical approach and coordinate with criminal defense counsel on post-conviction options.</li>
       <li><strong>Inconsistent filings.</strong> A declaration that contradicts an earlier application invites an adverse credibility finding, so we reconcile the record before anything is filed.</li>
       <li><strong>Fraud findings.</strong> A finding that a marriage or asylum claim was fraudulent carries permanent consequences, so we address weak points directly.</li>
     </ul>
 
     <h2>Your removal defense attorneys</h2>
-    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School whose practice spans family-based immigration, including the marriage-based green cards and fiancé visas that often provide the path to adjustment of status in proceedings, alongside employment-based immigration and business law. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French. From our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, we represent respondents before the immigration courts serving those regions, including the Arlington and Sterling courts in Northern Virginia and the New York City courts. Where agency delay is the problem, our <a href="/practice-area/key-services/immigration-mandamus">mandamus</a> practice can compel a decision.</p>
+    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School whose practice spans family-based immigration, including marriage-based green cards and fiancé visas, alongside employment-based immigration and business law. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French. From our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, we represent respondents before the immigration courts serving those regions, including the Annandale and Sterling courts in Northern Virginia and the New York City courts. Where agency delay is the problem, our <a href="/practice-area/key-services/immigration-mandamus">mandamus</a> practice can sue for a decision.</p>
 
     <h2>Learn more about removal proceedings</h2>
     <ul>
@@ -108,43 +108,45 @@ faq:
   - question: I received a Notice to Appear. What should I do first?
     answer: >-
       Read the hearing date and location, confirm the court has your current
-      address, and speak with an attorney before the first hearing. Do not admit
-      the allegations or concede removability on your own. Bring the NTA, every
-      immigration document you have and any criminal records to the consultation
-      so we can check the charges, identify relief and prepare pleadings.
+      address, and speak with an attorney well before the first hearing. Do not
+      admit the allegations or concede removability on your own. Bring the NTA,
+      every immigration document you have and any criminal records to the
+      consultation so we can check the charges, identify relief and prepare
+      pleadings.
   - question: What happens if I miss my immigration court hearing?
     answer: >-
-      The judge can order you removed in your absence if DHS proves the charges
-      with the documents in the file. That order can be rescinded on a motion to
-      reopen filed within 180 days for exceptional circumstances such as serious
-      illness, or at any time if you did not receive proper notice. Filing the
-      motion automatically stays removal, so contact us as soon as you learn of
-      the order.
+      The judge must order you removed in your absence if DHS proves that you
+      were given written notice and are removable. That order can be rescinded
+      on a motion to reopen filed within 180 days for exceptional circumstances
+      such as serious illness, or at any time if you did not receive proper
+      notice. Filing the motion automatically stays removal, so contact us as
+      soon as you learn of the order.
   - question: Can I get out of immigration detention on bond?
     answer: >-
       Many detained respondents can ask the immigration judge for a bond hearing,
       where the judge weighs danger to the community and flight risk. Others are
-      subject to mandatory detention because of certain convictions or the way
-      they entered. The rules for people who entered without inspection have been
-      contested in 2025, so we evaluate eligibility and federal court options at
-      the outset.
+      subject to mandatory detention because of certain arrests or convictions
+      or the way they entered. Courts disagree about people who entered without
+      inspection, and the Supreme Court is due to decide, so we evaluate
+      eligibility and federal court options at the outset.
   - question: What is cancellation of removal and who qualifies?
     answer: >-
-      Cancellation is a form of relief the immigration judge can grant to stop
-      removal. Non-permanent residents need ten years of continuous physical
-      presence, good moral character, no disqualifying convictions, and
-      exceptional and extremely unusual hardship to a U.S. citizen or permanent
-      resident spouse, parent or child. Permanent residents need five years as a
+      Cancellation is discretionary relief the immigration judge can grant to
+      stop removal. Non-permanent residents need ten years of continuous
+      physical presence before a proper Notice to Appear, good moral character,
+      no disqualifying convictions, and exceptional and extremely unusual
+      hardship to a U.S. citizen or permanent resident spouse, parent or
+      unmarried child under 21. Permanent residents need five years as a
       resident, seven years of continuous residence after admission, and no
       aggravated felony conviction.
   - question: Can I get a green card through my spouse while in removal proceedings?
     answer: >-
       In many cases, yes. Your U.S. citizen or permanent resident spouse files
       Form I-130 with USCIS, and once it is approved the immigration judge can
-      adjudicate your Form I-485 adjustment of status. Because the marriage
-      occurred during proceedings, you must prove it is genuine by clear and
-      convincing evidence. Eligibility depends on how you entered the United
-      States and on your record.
+      usually adjudicate your Form I-485 adjustment of status. A marriage entered
+      after proceedings began must be proven genuine by clear and convincing
+      evidence. Eligibility depends on how you entered the United States, on your
+      record and on whether your spouse is a citizen.
   - question: Is voluntary departure better than a removal order?
     answer: >-
       Often it is. Voluntary departure lets you leave at your own expense without
@@ -154,19 +156,22 @@ faq:
       weigh it against your chances of winning relief before recommending it.
   - question: How long do I have to appeal an immigration judge's decision?
     answer: >-
-      Your Notice of Appeal must be received by the Board of Immigration Appeals
-      within 30 calendar days of the judge's decision. A timely appeal
-      automatically stays removal. If the Board denies the appeal, a petition for
-      review must be filed with the federal court of appeals within 30 days, and
-      a separate stay must be requested. These deadlines cannot be extended.
+      As of December 2026, your Notice of Appeal must be received by the Board of
+      Immigration Appeals within 30 calendar days of the judge's decision. A new
+      10-day limit for many cases is on hold by court order, so ask us right away
+      which deadline applies. A timely appeal of a removal order automatically
+      stays removal. If the Board denies the appeal, a petition for review must be
+      filed with the federal court of appeals within 30 days, and a separate stay
+      must be requested.
   - question: Can an old removal order be reopened years later?
     answer: >-
       Sometimes. The general deadline is 90 days from the final order, but there
       are exceptions. In absentia orders can be reopened at any time for lack of
       notice. Asylum cases can be reopened based on changed conditions in your
-      country. DHS may agree to a joint motion, and the court retains its own
-      authority to reopen. Ineffective assistance by prior counsel can also
-      support a late motion.
+      country. DHS may agree to a joint motion. Two other arguments, the judge's
+      own power to reopen and extra time because of a prior lawyer's serious
+      mistakes, are much less certain since decisions issued in November and
+      December 2026.
 seo:
   title: "Removal Defense Attorney | Deportation Defense Lawyers"
   description: >-

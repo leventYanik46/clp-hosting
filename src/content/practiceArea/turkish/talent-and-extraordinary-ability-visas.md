@@ -36,7 +36,7 @@ post:
   title: "Yetenek ve Olağanüstü Yetenek Vizesi Avukatı: EB-1, EB-2 NIW ve O-1 Rehberi"
   image: ~/assets/images/practice-areas/i-am-an-american-book.jpg
   content: |
-    <p><strong>Kariyeriniz sizi alanınızın zirvesine yakın bir konuma taşıyorsa, ABD göçmenlik hukuku çalışma izni sertifikasyonunu (labor certification), bunlardan ikisinde ise işvereni de gerektirmeyen birden fazla yol sunar.</strong> Bu sayfa, Capitol Law Partners'ın yürüttüğü yolları özetler: üç EB-1 green card (yeşil kart) kategorisi, EB-2 Ulusal Çıkar Muafiyeti (National Interest Waiver, NIW) ve iki O-1 vizesi. Her birinin <a href="/tr/practice-area/immigration-law">göçmenlik hukuku</a> uygulamamız içinde ayrı bir sayfası bulunur.</p>
+    <p><strong>Kariyeriniz sizi alanınızın zirvesine yakın bir konuma taşıyorsa, ABD göçmenlik hukuku iş gücü sertifikasınu (labor certification), bunlardan ikisinde ise işvereni de gerektirmeyen birden fazla yol sunar.</strong> Bu sayfa, Capitol Law Partners'ın yürüttüğü yolları özetler: üç EB-1 green card (yeşil kart) kategorisi, EB-2 Ulusal Çıkar Muafiyeti (National Interest Waiver, NIW) ve iki O-1 vizesi. Her birinin <a href="/tr/practice-area/immigration-law">göçmenlik hukuku</a> uygulamamız içinde ayrı bir sayfası bulunur.</p>
 
     <h2>Bu alandaki hizmetlerimiz</h2>
     <ul>
@@ -44,7 +44,7 @@ post:
       <li><a href="/tr/practice-area/key-services/eb-1a-green-card">EB-1A green card</a>: bilim, sanat, eğitim, iş dünyası veya spor alanında olağanüstü yetenek için kişinin kendi adına yaptığı başvuru (self-petition); büyük bir uluslararası ödül ya da on kriterden üçü ve sürekli takdirle kanıtlanır.</li>
       <li><a href="/tr/practice-area/key-services/eb-1b-green-card">EB-1B green card</a>: üç yıllık deneyime ve uluslararası tanınırlığa sahip seçkin profesörler ve araştırmacılar için. Başvuruyu bir üniversite veya nitelikli araştırma işvereni yapar ve kalıcı bir pozisyon teklif etmelidir; altı kriterden ikisi gerekir.</li>
       <li><a href="/tr/practice-area/key-services/eb-1c-green-card">EB-1C green card</a>: son üç yıl içinde yurt dışında bir yıl nitelikli çalışmanın ardından çok uluslu bir şirket içinde transfer olan yöneticiler ve üst düzey yöneticiler için; başvuruyu ABD'deki işveren yapar ve dosya şirket yapısına ve görevlere dayanır.</li>
-      <li><a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 NIW green card</a>: önerdiği çalışma ulusal çıkara hizmet eden ileri dereceli veya istisnai yetenekli profesyoneller için ikinci tercih kategorisinde kendi adına başvuru; işveren, iş teklifi veya çalışma izni sertifikasyonu gerekmez.</li>
+      <li><a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 NIW green card</a>: önerdiği çalışma ulusal çıkara hizmet eden ileri dereceli veya istisnai yetenekli profesyoneller için ikinci tercih kategorisinde kendi adına başvuru; işveren, iş teklifi veya iş gücü sertifikası gerekmez.</li>
       <li><a href="/tr/practice-area/key-services/o-1a-visa">O-1A vizesi</a>: bilim, eğitim, iş dünyası veya sporda olağanüstü yetenek için geçici çalışma vizesi. Başvuruyu bir ABD işvereni veya acente, meslek grubu görüşüyle (peer group consultation) birlikte yapar; süre üç yıla kadardır ve birer yıllık uzatmalar mümkündür.</li>
       <li><a href="/tr/practice-area/key-services/o-1b-visa">O-1B vizesi</a>: sanatta seçkinliğe sahip sanatçılar ve sahne profesyonelleri ile olağanüstü başarı gösteren sinema ve televizyon profesyonelleri için O-1; vazgeçilmez destek personeli için O-2 statüsüyle birlikte.</li>
     </ul>
@@ -58,7 +58,7 @@ post:
     <p>O-1A ve O-1B geçicidir, ancak yıllık kotası veya kurası yoktur ve 8 CFR 214.2(o)(13) uyarınca göçmen dilekçesi sunulmuş olması bir O-1 dilekçesinin veya uzatmasının reddi için gerekçe değildir. Pek çok müvekkilimiz O-1 ile başlar ve daha sonra zamanla güçlenen aynı delillerle EB-1A veya NIW başvurusu yapar.</p>
 
     <h2>Dhanasar testi ve olağanüstü yetenek kriterleri</h2>
-    <p>NIW, <em>Matter of Dhanasar</em>, 26 I&amp;N Dec. 884 (AAO 2016) kararına göre değerlendirilir. Önerdiğiniz çalışmanın önemli bir değere ve ulusal öneme sahip olması, bu çalışmayı ilerletebilecek iyi bir konumda olmanız ve genel bir değerlendirmede iş teklifi ile çalışma izni sertifikasyonundan muafiyetin ABD'ye fayda sağlaması gerekir. Odak noktası, niteliklerin sayımı değil, önerilen çalışmadır.</p>
+    <p>NIW, <em>Matter of Dhanasar</em>, 26 I&amp;N Dec. 884 (AAO 2016) kararına göre değerlendirilir. Önerdiğiniz çalışmanın önemli bir değere ve ulusal öneme sahip olması, bu çalışmayı ilerletebilecek iyi bir konumda olmanız ve genel bir değerlendirmede iş teklifi ile iş gücü sertifikasından muafiyetin ABD'ye fayda sağlaması gerekir. Odak noktası, niteliklerin sayımı değil, önerilen çalışmadır.</p>
     <p>EB-1A ve O-1A ise kişiyi değerlendirir. Uluslararası alanda tanınmış büyük bir ödülünüz yoksa, sayılan kriterlerden en az üçünü belgelemeniz gerekir: EB-1A için on, O-1A için sekiz kriter vardır ve bunlar ödüller ve basın haberlerinden özgün katkılara ve kritik rollere kadar uzanır. EB-1A'da ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS) ardından tüm dosyaya <em>Kazarian</em> nihai esas değerlendirmesini (final merits determination) uygular.</p>
 
     <h2>Öncelik tarihleri, Vize Bülteni ve hızlandırılmış işlem</h2>
@@ -78,7 +78,7 @@ post:
     <p>Özgeçmişinizi, ödül belgelerinizi, yayın ve atıf kayıtlarınızı, hakkınızdaki makaleleri, ücret kayıtlarını ve patent veya fon belgelerini; EB-1C için şirket belgelerini, O-1 için ise ABD'de planlanan çalışmayı getirin.</p>
 
     <h2>Neden Capitol Law Partners?</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; iş ve marka hukukunun yanı sıra EB-1, EB-2 NIW ve O-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Müvekkillerimizi <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki bir konsoloslukta işlem gören müvekkillerimize destek verir.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; ticaret ve marka hukukunun yanı sıra EB-1, EB-2 NIW ve O-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Müvekkillerimizi <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki bir konsoloslukta işlem gören müvekkillerimize destek verir.</p>
 
     <h2>Daha fazla bilgi</h2>
     <ul>
@@ -91,7 +91,7 @@ post:
 faq:
   - question: EB-1A ile EB-2 NIW arasındaki fark nedir?
     answer: >-
-      Her ikisi de işveren veya çalışma izni sertifikasyonu gerektirmeyen,
+      Her ikisi de işveren veya iş gücü sertifikası gerektirmeyen,
       kişinin kendi adına yaptığı başvurulardır. EB-1A, alanınızın en üstündeki
       küçük bir yüzdeye dahil olduğunuzu kanıtlamanızı ister; bu daha yüksek bir
       standarttır, ancak birinci tercih kategorisi Vize Bülteni'nde genellikle

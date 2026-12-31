@@ -36,7 +36,7 @@ post:
   title: "EB-1B Green Card Avukatı: Seçkin Profesör ve Araştırmacı Başvuruları"
   image: ~/assets/images/practice-areas/whiteboard-equations.jpg
   content: |
-    <p><strong>EB-1B green card (yeşil kart), seçkin profesörler ve araştırmacılar için birinci tercih göçmenlik kategorisidir ve PERM çalışma izni sertifikasyonu (labor certification) gerektirmez; yalnızca kalıcı bir araştırma veya öğretim pozisyonu teklif eden bir işveren ve akademik alanınızda uluslararası tanınırlığı gösteren bir geçmiş gerekir.</strong> Capitol Law Partners, kurumlar ve sponsor oldukları araştırmacılar için EB-1B dilekçelerini ilk değerlendirmeden daimi oturma iznine kadar hazırlar.</p>
+    <p><strong>EB-1B green card (yeşil kart), seçkin profesörler ve araştırmacılar için birinci tercih göçmenlik kategorisidir ve PERM iş gücü sertifikası (labor certification) gerektirmez; yalnızca kalıcı bir araştırma veya öğretim pozisyonu teklif eden bir işveren ve akademik alanınızda uluslararası tanınırlığı gösteren bir geçmiş gerekir.</strong> Capitol Law Partners, kurumlar ve sponsor oldukları araştırmacılar için EB-1B dilekçelerini ilk değerlendirmeden daimi oturma iznine kadar hazırlar.</p>
 
     <h2>EB-1B avukatı sizin için ne yapar?</h2>
     <ul>
@@ -68,7 +68,7 @@ post:
     <p>Bu kriterlerin doğrudan uygulanamadığı durumlarda eşdeğer delillere izin verilir. <em>Kazarian v. USCIS</em>, 596 F.3d 1115 (9th Cir. 2010) kararından bu yana ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS) önce karşılanan kriterleri sayar, ardından dosyanın bütün olarak seçkinliğin uluslararası tanınırlığını gösterip göstermediğini soran nihai esas değerlendirmesini (final merits determination) yapar. Hakemlik ve yayınlar genellikle ilk adımı karşılar; dosya ikinci adımda atıflar, derginin itibarı, bağımsız referanslar ve başkalarının bu çalışmanın üzerine inşa ettiğini gösteren delillerle kazanılır veya kaybedilir.</p>
 
     <h2>İşverenin dilekçesi ve ödeme gücü</h2>
-    <p>Form I-140'ı kurum imzalar ve 8 CFR 204.5(g)(2) uyarınca öncelik tarihinden itibaren teklif edilen ücreti ödeme gücünü yıllık raporlar, federal vergi beyannameleri veya denetlenmiş mali tablolarla göstermelidir; 100 veya daha fazla çalışanı olan bir işveren bunun yerine mali işler yöneticisinin beyanını sunabilir. Çalışma izni sertifikasyonu gerekmez ve hızlandırılmış işlem (premium processing) USCIS'i 15 iş günü içinde işlem yapmakla yükümlü kılar.</p>
+    <p>Form I-140'ı kurum imzalar ve 8 CFR 204.5(g)(2) uyarınca öncelik tarihinden itibaren teklif edilen ücreti ödeme gücünü yıllık raporlar, federal vergi beyannameleri veya denetlenmiş mali tablolarla göstermelidir; 100 veya daha fazla çalışanı olan bir işveren bunun yerine mali işler yöneticisinin beyanını sunabilir. İş gücü sertifikası gerekmez ve hızlandırılmış işlem (premium processing) USCIS'i 15 iş günü içinde işlem yapmakla yükümlü kılar.</p>
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
@@ -98,7 +98,7 @@ post:
     <p>EB-1B lehtarlarının çoğu <a href="/tr/practice-area/key-services/h-1b-visa">H-1B</a>, <a href="/tr/practice-area/key-services/o-1a-visa">O-1A</a> veya <a href="/tr/practice-area/key-services/j-1-visa">J-1</a> araştırmacı statüsündedir. Başvuru, H-1B veya O-1 statüsünü tehlikeye atmaz. INA 212(e) kapsamındaki iki yıllık ülkede ikamet şartına tabi J-1 araştırmacılarının I-140'ı onaylanabilir, ancak şart yerine getirilmedikçe veya bundan muafiyet alınmadıkça statü düzeltmesi yapamazlar; bu nedenle muafiyeti zaman çizelgesine dahil ederiz.</p>
 
     <h2>Neden Capitol Law Partners?</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; iş ve marka hukukunun yanı sıra EB-1, EB-2 NIW, O-1, E-2 ve L-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Araştırmacıları ve kurumları ABD genelinde <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki müvekkillere hizmet verir.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Hukuk Fakültesi mezunudur; ticaret ve marka hukukunun yanı sıra EB-1, EB-2 NIW, O-1, E-2 ve L-1 dosyaları dahil istihdama dayalı göçmenlik alanına odaklanır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca çalışır. Araştırmacıları ve kurumları ABD genelinde <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Kuzey Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden temsil ediyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki müvekkillere hizmet verir.</p>
 
     <h2>EB-1B hakkında daha fazla bilgi</h2>
     <ul>
@@ -157,7 +157,7 @@ faq:
       başvurudur. EB-1B ise altı kriterden ikisini ve seçkin olarak
       uluslararası tanınırlığı ister; standart daha düşüktür, ancak başvuruyu
       bir işveren yapmalı ve kalıcı bir pozisyon teklif etmelidir. Her ikisi de
-      birinci tercih kategorisidir ve çalışma izni sertifikasyonu gerektirmez.
+      birinci tercih kategorisidir ve iş gücü sertifikası gerektirmez.
   - question: İşveren değiştirirsem EB-1B'me ne olur?
     answer: >-
       Dilekçe işverene aittir. Onaylanmasının üzerinden 180 gün veya daha uzun
