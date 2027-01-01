@@ -1333,3 +1333,8 @@
   from = "/tag/usciswaitingperiod"
   to   = "/category/immigration-law"
   status = 301
+
+[[redirects]]
+  from = "/small-business-%C4%B1ntellectual-property-protection-types"
+  to   = "/small-business-intellectual-property-protection-types"
+  status = 301
