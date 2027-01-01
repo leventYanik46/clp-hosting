@@ -6,15 +6,16 @@ excerpt: >-
   and economically damaging.” The Chamber says the fee exceeds the limits
   allowed under the Immigration and Nationality Act (INA) and would severely
   restrict U.S. companies’ access to skilled foreign talent, especially in tech
-  and engineering. The case, Chamber of Commerce v. DHS (No. 25-cv-3675), is
-  currently before the U.S. District Court for the District of Columbia, making
-  it a major development for employers tracking H-1B compliance and cost risk.
+  and engineering. The district court
+  in Washington, DC ruled for the government in December 2025, and the case is on
+  appeal. Orders from other courts block the payment for now.
 category: USA News
 service: h-1b-visa
 image: /images/news.jpg
 imageWidth: 6912
 imageHeight: 4160
 publishDate: 2025-10-20T16:13:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2
@@ -32,7 +33,9 @@ seo:
     https://capitollawpartners.com/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2
   title: "Chamber of Commerce Challenges New H-1B Visa Fee"
 ---
-In **September 2025**, former President **Donald Trump** announced a new executive order requiring U.S. companies sponsoring foreign workers through the **H-1B visa program** to pay a **$100,000 application fee** for each petition. 
+**Update, January 1, 2027:** the $100,000 payment took effect on September 21, 2025 and was extended to September 21, 2027, but court orders block its collection for now. A federal appeals court in Boston hears the government's appeal on January 7, 2027. In the case described here, the district court in Washington, DC ruled for the government on December 23, 2025, and the Chamber appealed. For today's rules, read our guide to the [H-1B visa process step by step](/understanding-the-h-1b-visa-process).
+
+In **September 2025**, President **Donald Trump** signed a proclamation requiring U.S. companies sponsoring foreign workers through the **H-1B visa program** to pay a **$100,000 application fee** for each petition. 
 
 Previously, most H-1B application costs ranged between **$2,000 – $5,000**, covering administrative and legal processing fees. 
 
@@ -108,11 +111,9 @@ If the $100,000 fee remains in place, experts say: 
 
 ### **What’s Next** 
 
-The case (*Chamber of Commerce v. DHS*, No. 25-cv-3675) is ongoing in the **U.S. District Court for D.C.** 
+The district court in Washington, DC upheld the payment on December 23, 2025 (*Chamber of Commerce v. DHS*, No. 25-cv-3675), and the case is on appeal. 
 
-The Chamber has requested an **injunction** to freeze implementation while litigation proceeds.  
-
-A ruling in favor of the Chamber could suspend or overturn the $100,000 fee entirely. 
+A ruling in favor of the Chamber on appeal could overturn the $100,000 payment. 
 
 If the Trump administration prevails, the policy could reshape how, and whether, U.S. companies hire foreign tech talent. 
 

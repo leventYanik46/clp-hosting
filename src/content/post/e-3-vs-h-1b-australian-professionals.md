@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-08T13:11:26.472-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-3 vs H-1B for Australians: Cap, Timing, and Intent"
   description: >-
@@ -24,7 +25,7 @@ An Australian citizen with a specialty occupation job offer usually qualifies fo
 
 ## Cap and lottery: the biggest practical difference
 
-The H-1B regular cap is 65,000 per fiscal year, with another 20,000 reserved for holders of U.S. master's degrees or higher. Demand runs far past supply, so USCIS runs an electronic registration in March and selects randomly. A selected worker cannot start cap-subject H-1B employment before October 1. Only employers that are cap-exempt, which our article on [which employers are H-1B cap-exempt](/h-1b-cap-exempt-employers) describes, can file at any time of year.
+The H-1B regular cap is 65,000 per fiscal year, with another 20,000 reserved for holders of U.S. master's degrees or higher. Demand runs far past supply, so USCIS runs an electronic registration in March and then a draw weighted by wage level. A selected worker cannot start cap-subject H-1B employment before October 1. Only employers that are cap-exempt, which our article on [which employers are H-1B cap-exempt](/h-1b-cap-exempt-employers) describes, can file at any time of year.
 
 The E-3 has its own limit of 10,500 per fiscal year, but it has never been a constraint in practice. There is no registration, no selection, and no fixed start date. If the offer comes in January, you can be at a consulate in February. For an Australian whose employer missed the H-1B registration window or lost the lottery, the E-3 is the obvious repair.
 

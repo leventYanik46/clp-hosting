@@ -12,6 +12,7 @@ image: /images/h-1b-visa-100.000-.jpg
 imageWidth: 6720
 imageHeight: 4480
 publishDate: 2025-09-24T16:32:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/us-h-1b-visa-overhaul-h-1b-visa-changes-faq
   description: >-
@@ -27,7 +28,9 @@ seo:
 ---
 ### US H-1B Visa Overhaul | H-1B Visa Changes - FAQ
 
-Trump signed an executive order imposing a $100,000 fee on new H-1B applications. However, the administration announced that current visa holders would not be affected by this change. But the wording in the documents is not entirely clear, and many questions remain unanswered. 
+**Update, January 1, 2027:** the $100,000 payment took effect on September 21, 2025 and was extended to September 21, 2027, but court orders block its collection for now. A federal appeals court in Boston hears the government's appeal on January 7, 2027. The answers below describe the rule as it was written and as it was understood in September 2025. For today's rules, read our guide to the [H-1B visa process step by step](/understanding-the-h-1b-visa-process).
+
+In September 2025, President Trump signed a proclamation that puts a $100,000 payment on certain new H-1B petitions. However, the administration announced that current visa holders would not be affected by this change. But the wording in the documents is not entirely clear, and many questions remain unanswered. 
 
 #### FAQ
 
@@ -53,11 +56,11 @@ It was stated that those with H-1B visas will be able to enter and exit the coun
 
 **Is a change of status (e.g., F-1 → H-1B) affected?** 
 
- Uncertain. USCIS has not issued guidance yet. 
+ Uncertain in September 2025. The payment is aimed at workers outside the United States, and court orders block it for now. 
 
 **Are cap-exempt H-1Bs (universities, research institutions) affected?** 
 
- Yes, for new applications filed after September 21, the $100,000 rule may apply. 
+ The rule as written has no exception for them, but court orders block the payment for now. 
 
 **Are H-4 visas (spouse & children) affected?** 
 
@@ -82,11 +85,11 @@ It was stated that those with H-1B visas will be able to enter and exit the coun
 
 **How long is the rule valid?** 
 
- Currently 1 year (until September 20, 2026). Extension is likely. 
+ It was first set for one year and has been extended to September 21, 2027. 
 
 **Can a court or administration change overturn this rule?** 
 
- Yes, it could be struck down or suspended. 
+ Yes. Court orders block its collection for now, and the appeals are not finished. 
 
 
 
@@ -98,7 +101,7 @@ It was stated that those with H-1B visas will be able to enter and exit the coun
 
   The H-1B visa is a temporary visa that allows professionals with advanced academic training in a specific field or at least 12 years of experience to live and work in the United States. The United States uses this visa to attract highly skilled foreign workers to the country. This visa is particularly aimed at professionals such as software engineers, data analysts, finance experts, and academics. It receives hundreds of thousands of applications each year, the majority of which are submitted by tech giants.   
 
-Currently, approximately 85,000 H-1B visas are issued each year. Of these visas, 65,000 are allocated to general applications, while the remaining 20,000 are reserved for individuals with advanced degrees. Application fees, which previously cost a few thousand dollars, must now be paid annually for each application under the new rules. 
+Currently, approximately 85,000 H-1B visas are issued each year. Of these visas, 65,000 are allocated to general applications, while the remaining 20,000 are reserved for individuals with advanced degrees. Since February 2026, the yearly draw for these visas has been weighted by wage level. 
 
 This change, a reflection of the “America First” rhetoric, forces technology companies to raise salaries while also creating a significant cost for them. In this process, only “high value-added” talent will be accepted into the country, American workers will be given priority, and others will be left out. 
 
