@@ -176,7 +176,8 @@ faq:
       depois que um oficial consular ou o USCIS considera você inadmissível. O
       Formulário I-601A perdoa apenas a permanência ilegal e é protocolado de
       dentro dos Estados Unidos, antes de você sair para a entrevista do visto
-      de imigrante, de modo que você tem uma resposta antes da saída. A
+      de imigrante, de modo que você tem uma resposta provisória antes da
+      saída. A
       aprovação é revogada automaticamente se o oficial consular encontrar outra
       causa. Os dois perdões geralmente exigem dificuldade extrema para um dos
       parentes previstos na lei (qualifying relative) que seja cidadão americano

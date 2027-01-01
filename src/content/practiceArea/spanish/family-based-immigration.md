@@ -178,7 +178,8 @@ faq:
       después de que un oficial consular o USCIS determina que usted es
       inadmisible. El Formulario I-601A perdona solo la presencia ilegal y se
       presenta desde Estados Unidos antes de salir para la entrevista de visa de
-      inmigrante, de modo que usted tiene una respuesta antes de irse. La
+      inmigrante, de modo que usted tiene una respuesta provisional antes de
+      irse. La
       aprobación se revoca automáticamente si el oficial consular encuentra otra
       causal. Ambos perdones normalmente exigen demostrar una dificultad extrema
       para un familiar calificado que sea ciudadano estadounidense o residente

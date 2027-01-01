@@ -60,7 +60,7 @@ post:
     <p>Our <a href="/practice-area/key-services/marriage-based-green-card">marriage-based green card</a>, <a href="/practice-area/key-services/green-card-for-parents">parent</a>, <a href="/practice-area/key-services/child-green-card">child</a> and <a href="/practice-area/key-services/sibling-green-card">sibling</a> green card pages cover each category.</p>
 
     <h2>Following to join: derivatives in family and employment cases</h2>
-    <p>In family preference and employment-based categories, the principal's spouse and unmarried children under 21 immigrate as derivatives without their own petition. If they do not travel with the principal, they can follow to join later with no new petition or priority date, provided the relationship existed when the principal immigrated. They must, however, <a href="https://fam.state.gov/FAM/09FAM/09FAM050201.html">immigrate before the principal becomes a U.S. citizen</a>; after that, the citizen has to file a new petition for them. If the principal adjusted status here, we file Form I-824 so USCIS notifies the consulate.</p>
+    <p>In family preference and employment-based categories, the principal's spouse and unmarried children under 21 immigrate as derivatives without their own petition. If they do not travel with the principal, they can follow to join later with no new petition or priority date, provided the relationship existed when the principal immigrated. A child born later to a marriage that already existed then also qualifies. They must, however, <a href="https://fam.state.gov/FAM/09FAM/09FAM050201.html">immigrate before the principal becomes a U.S. citizen</a>; after that, the citizen has to file a new petition for them. If the principal adjusted status here, we file Form I-824 so USCIS notifies the consulate.</p>
 
     <h2>Form I-730 for spouses and children of asylees and refugees</h2>
     <p>An asylee or refugee who received the status in their own case, not through a relative, can petition for a spouse and unmarried children under 21 on <a href="https://www.uscis.gov/i-730">Form I-730</a> within two years of the asylum grant or refugee admission, with a possible humanitarian extension. The relationship must have existed on that date. An asylee's child who was under 21 when the asylum application was filed can still qualify after turning 21, if unmarried and listed on the Form I-589 before the 21st birthday and before the decision. No visa number or affidavit of support is required, but approval of the petition does not guarantee that a relative abroad will receive a travel document. Relatives receive the same status and can qualify for green cards if they have one year of physical presence here in that status when USCIS decides. Our <a href="/practice-area/key-services/affirmative-asylum-applications">affirmative asylum</a> and <a href="/practice-area/key-services/green-card-through-asylum">green card through asylum</a> pages cover the underlying case.</p>
@@ -142,7 +142,8 @@ faq:
       existed when you became a permanent resident and they immigrate before you
       become a U.S. citizen. If you adjusted status in the United States, we
       file Form I-824 so USCIS notifies the consulate to begin processing for
-      your family.
+      your family. A child born later to a marriage that already existed then
+      also qualifies.
   - question: I was granted asylum. How do I bring my family?
     answer: >-
       File Form I-730 for your spouse and each unmarried child under 21 within

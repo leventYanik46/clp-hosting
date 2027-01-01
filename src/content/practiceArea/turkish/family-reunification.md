@@ -59,7 +59,7 @@ post:
     <p><a href="/tr/practice-area/key-services/marriage-based-green-card">Evlilik yoluyla green card</a>, <a href="/tr/practice-area/key-services/green-card-for-parents">anne-baba</a>, <a href="/tr/practice-area/key-services/child-green-card">çocuk</a> ve <a href="/tr/practice-area/key-services/sibling-green-card">kardeş</a> green card sayfalarımız her kategoriyi ayrıntılı olarak ele alır.</p>
 
     <h2>Sonradan katılma: aile ve istihdam dosyalarında türev lehtarlar</h2>
-    <p>Aile tercih ve istihdama dayalı kategorilerde, asıl lehtarın eşi ve 21 yaşından küçük bekar çocukları kendi dilekçeleri olmadan türev lehtar olarak göç eder. Asıl lehtarla birlikte seyahat etmezlerse, asıl lehtar göç ettiğinde akrabalık ilişkisinin mevcut olması kaydıyla, yeni bir dilekçe veya öncelik tarihi olmadan daha sonra katılabilirler (follow to join). Ancak <a href="https://fam.state.gov/FAM/09FAM/09FAM050201.html">asıl lehtar ABD vatandaşı olmadan önce göç etmeleri gerekir</a>; sonrasında vatandaşın onlar için yeni bir dilekçe sunması gerekir. Asıl lehtar burada statü düzeltme yaptıysa, USCIS'in konsolosluğu bilgilendirmesi için Form I-824 sunarız.</p>
+    <p>Aile tercih ve istihdama dayalı kategorilerde, asıl lehtarın eşi ve 21 yaşından küçük bekar çocukları kendi dilekçeleri olmadan türev lehtar olarak göç eder. Asıl lehtarla birlikte seyahat etmezlerse, asıl lehtar göç ettiğinde akrabalık ilişkisinin mevcut olması kaydıyla, yeni bir dilekçe veya öncelik tarihi olmadan daha sonra katılabilirler (follow to join). O tarihte var olan bir evlilikten daha sonra doğan çocuk da bu haktan yararlanır. Ancak <a href="https://fam.state.gov/FAM/09FAM/09FAM050201.html">asıl lehtar ABD vatandaşı olmadan önce göç etmeleri gerekir</a>; sonrasında vatandaşın onlar için yeni bir dilekçe sunması gerekir. Asıl lehtar burada statü düzeltme yaptıysa, USCIS'in konsolosluğu bilgilendirmesi için Form I-824 sunarız.</p>
 
     <h2>İltica sahiplerinin ve mültecilerin eş ve çocukları için Form I-730</h2>
     <p>Statüsünü bir aile üyesi üzerinden değil, kendi dosyasıyla almış olan bir iltica sahibi veya mülteci, eşi ve 21 yaşından küçük bekar çocukları için iltica kararından veya mülteci olarak kabulünden itibaren iki yıl içinde <a href="https://www.uscis.gov/i-730">Form I-730</a> ile dilekçe verebilir; insani gerekçeyle süre uzatımı mümkün olabilir. Akrabalık ilişkisi bu tarihte mevcut olmalıdır. İltica sahibinin, iltica başvurusu yapıldığında 21 yaşından küçük olan çocuğu, bekarsa ve 21 yaşını doldurmadan ve karar çıkmadan önce Form I-589'da gösterilmişse, 21 yaşını doldurduktan sonra da şartları karşılayabilir. Vize numarası veya mali destek taahhüdü gerekmez; ancak dilekçenin onaylanması, yurt dışındaki yakınınıza seyahat belgesi verileceğini garanti etmez. Yakınlar aynı statüyü alır ve USCIS karar verdiğinde bu statüde ABD'de bir yıl fiziksel olarak bulunmuşlarsa green card için uygun olabilirler. Esas dosya için <a href="/tr/practice-area/key-services/affirmative-asylum-applications">doğrudan iltica</a> ve <a href="/tr/practice-area/key-services/green-card-through-asylum">iltica yoluyla green card</a> sayfalarımıza bakın.</p>
@@ -141,7 +141,8 @@ faq:
       göç ederlerse, yeni bir dilekçe veya yeni bir öncelik tarihi olmadan size
       sonradan katılabilirler. Amerika Birleşik Devletleri'nde statü düzeltme
       yaptıysanız, USCIS'in ailenizin işlemlerini başlatması için konsolosluğu
-      bilgilendirmesi amacıyla Form I-824 sunarız.
+      bilgilendirmesi amacıyla Form I-824 sunarız. O tarihte var olan bir
+      evlilikten daha sonra doğan çocuk da bu haktan yararlanır.
   - question: İltica hakkı tanındı. Ailemi nasıl getirebilirim?
     answer: >-
       İltica kararınızdan itibaren iki yıl içinde eşiniz ve 21 yaşından küçük

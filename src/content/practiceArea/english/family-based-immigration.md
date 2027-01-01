@@ -169,7 +169,8 @@ faq:
       misrepresentation and certain crimes, and is usually filed after a consular
       officer or USCIS finds you inadmissible. Form I-601A waives only unlawful
       presence and is filed from inside the United States before you depart for
-      your immigrant visa interview, so you have an answer before leaving.
+      your immigrant visa interview, so you have a provisional answer before
+      leaving.
       Approval is revoked automatically if the consular officer finds another
       ground. Both waivers usually require extreme hardship to a qualifying U.S.
       citizen or permanent resident relative.

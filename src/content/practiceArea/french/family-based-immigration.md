@@ -180,7 +180,7 @@ faq:
       après qu’un agent consulaire ou l’USCIS vous a déclaré inadmissible. Le
       formulaire I-601A ne lève que la présence irrégulière et se dépose depuis
       les États-Unis, avant votre départ pour l’entretien de visa d’immigrant :
-      vous avez donc une réponse avant de partir. L’approbation est révoquée
+      vous avez donc une réponse provisoire avant de partir. L’approbation est révoquée
       automatiquement si l’agent consulaire constate un autre motif. Les deux
       dérogations exigent en général des difficultés extrêmes pour un proche
       ouvrant droit (qualifying relative), citoyen américain ou résident

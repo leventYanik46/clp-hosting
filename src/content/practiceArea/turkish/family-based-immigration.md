@@ -173,7 +173,7 @@ faq:
       veya USCIS sizi kabul edilemez bulduktan sonra sunulur. Form I-601A ise
       yalnızca yasa dışı bulunma için muafiyet sağlar ve göçmen vizesi
       mülakatınız için ülkeden ayrılmadan önce ABD içinden sunulur; böylece
-      ayrılmadan önce elinizde bir yanıt olur. Konsolosluk memuru başka bir
+      ayrılmadan önce elinizde geçici bir yanıt olur. Konsolosluk memuru başka bir
       gerekçe tespit ederse onay kendiliğinden geçersiz olur. Her iki muafiyet
       de genellikle, kanunun aradığı nitelikte (qualifying) bir ABD vatandaşı
       veya daimi oturum sahibi yakının aşırı mağduriyet yaşayacak olmasını
