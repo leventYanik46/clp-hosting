@@ -50,24 +50,25 @@ post:
     <h2>Who qualifies: the detention statutes</h2>
     <p>Four provisions govern immigration detention, and the argument depends on which one ICE invokes.</p>
     <ul>
-      <li><strong>INA 236(a)</strong> covers people who were admitted and later arrested inside the United States and, in most federal circuits, people who entered without inspection and were arrested while living here. An immigration judge can set bond, with the detainee bearing the burden under <em>Matter of Guerra</em> to show no danger and no flight risk.</li>
-      <li><strong>INA 236(c)</strong> requires detention without bond for people removable on specified criminal and security grounds. The only agency check is a <em>Matter of Joseph</em> hearing on whether the person belongs in the category.</li>
+      <li><strong>INA 236(a)</strong> covers people who were admitted (but not under the Visa Waiver Program, ESTA) and later arrested inside the United States and, in most federal circuits, people who entered without inspection and were arrested while living here. An immigration judge can set bond. In most circuits the detainee bears the burden under <em>Matter of Guerra</em> of showing no danger and no flight risk.</li>
+      <li><strong>INA 236(c)</strong> requires detention without bond for people removable on specified criminal and security grounds. For people who entered without inspection, by fraud or without valid entry documents, <a href="https://www.law.cornell.edu/uscode/text/8/1226">an arrest or a charge for certain offenses</a>, such as theft or assault on a law enforcement officer, is enough, even without a conviction. The only agency check is a <em>Matter of Joseph</em> hearing on whether the person belongs in the category.</li>
       <li><strong>INA 235(b)</strong> covers arriving aliens and other applicants for admission, who are detained for their proceedings and released only by ICE parole, not immigration judge bond.</li>
       <li><strong>INA 241(a)</strong> governs detention after a final order, mandatory during the 90 day removal period and permitted beyond it for certain categories.</li>
     </ul>
     <p>Habeas is the remedy when detention under any of these is unlawful: the wrong category, a refused hearing, unreasonably prolonged custody, removal that is not reasonably foreseeable, or a transfer that cut off access to counsel.</p>
 
     <h2>The Supreme Court framework</h2>
-    <p><em>Zadvydas v. Davis</em> (2001) read section 241(a)(6) to allow post-order detention only as long as reasonably necessary to carry out removal, with six months presumptively reasonable. After that, a detainee who shows good reason to believe there is no significant likelihood of removal in the reasonably foreseeable future must be released unless the government rebuts the showing.</p>
-    <p><em>Jennings v. Rodriguez</em> (2018) held that sections 235(b), 236(a) and 236(c) do not themselves require periodic bond hearings during prolonged detention, leaving open whether the Constitution does. Prolonged-detention claims now proceed as individual due process challenges, and courts often order a hearing at which the government must justify continued custody. <em>Johnson v. Arteaga-Martinez</em> (2022) reached the same result for section 241(a)(6), again leaving the constitutional question open.</p>
+    <p><em>Zadvydas v. Davis</em> (2001) read section 241(a)(6) to allow post-order detention only as long as reasonably necessary to carry out removal, with six months presumptively reasonable. After that, a detainee who shows good reason to believe there is no significant likelihood of removal in the reasonably foreseeable future must be released unless the government rebuts the showing. ICE may answer that a third country will take you. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html">The Supreme Court heard a case on third country removals on December 9, 2026</a> and has let them continue until it decides, so tell your lawyer at once if you fear being sent to another country.</p>
+    <p><em>Jennings v. Rodriguez</em> (2018) held that sections 235(b), 236(a) and 236(c) do not themselves require periodic bond hearings during prolonged detention, leaving open whether the Constitution does. <em>Johnson v. Arteaga-Martinez</em> (2022) reached the same result for section 241(a)(6), again leaving the constitutional question open.</p>
+    <p>Prolonged-detention claims now proceed as individual due process challenges, and the answer depends on where you are held. The appeals courts for New York (Second Circuit) and for Pennsylvania, New Jersey and Delaware (Third Circuit) require a hearing at which the government must justify custody once mandatory detention has become unreasonably long, and judges in other states have ordered such hearings too. The appeals courts of the <a href="https://ecf.ca8.uscourts.gov/opndir/24/09/222252P.pdf">Eighth Circuit</a> and the <a href="https://www.ca5.uscourts.gov/opinions/pub/26/26-50183-CV1.pdf">Fifth Circuit</a> (the ten states listed in the next section) have rejected claims based on length alone while the removal case is pending.</p>
 
     <h2>The fight over bond for people who entered without inspection</h2>
     <p>For decades, people who entered without inspection and were later arrested inside the United States could ask an immigration judge for bond under section 236(a). In 2025 the government reversed course, asserting that anyone who entered without inspection is an applicant for admission detained under section 235(b)(2)(A) and ineligible for immigration judge bond. The Board of Immigration Appeals adopted that reading in <em>Matter of Yajure Hurtado</em> in September 2025, and immigration judges began denying bond hearings.</p>
     <p>Whether you get a bond hearing now depends on the state where you are detained. The federal appeals courts for Texas, Louisiana and Mississippi (Fifth Circuit) and for Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota and South Dakota (Eighth Circuit) follow the government's reading. The appeals courts for all other states, including New York (Second Circuit) and Virginia and Maryland (Fourth Circuit), reject it and require a bond hearing for people arrested while living here. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">The Supreme Court hears the question on February 22, 2027</a>, and its ruling can change the rule everywhere.</p>
-    <p>Call a lawyer at once, before ICE moves the person to another state. We confirm the current law at every consultation, and where a judge refuses the hearing, we go directly to federal court.</p>
+    <p>Call a lawyer at once, before ICE moves the person to another state. We confirm the current law at every consultation, and where a judge refuses the hearing and the law of that circuit supports a petition, we go directly to federal court.</p>
 
     <h2>Where to file: venue and the immediate custodian</h2>
-    <p>Under <em>Rumsfeld v. Padilla</em> (2004), a habeas petition is generally filed in the district where the person is physically held and names the immediate custodian, usually the facility warden, along with the ICE field office director and the Secretary of Homeland Security. Our clients are most often detained within the Eastern District of Virginia, the District of Maryland and the Southern and Western Districts of New York. Because ICE frequently moves detainees, we file quickly and ask the court to bar transfer.</p>
+    <p>Under <em>Rumsfeld v. Padilla</em> (2004), a habeas petition is generally filed in the district where the person is physically held and names the immediate custodian, usually the facility warden, along with the ICE field office director and the Secretary of Homeland Security. In Virginia, Maryland and New York, that means for example the Eastern District of Virginia, the District of Maryland or the Southern or Western District of New York. Because ICE frequently moves detainees, we file quickly and ask the court to bar transfer.</p>
 
     <h2>What a federal court can order</h2>
     <ul>
@@ -79,14 +80,14 @@ post:
     <p>Habeas has limits. INA 236(e) bars review of the discretionary bond amount a judge sets. INA 242(e) confines habeas review of expedited removal orders to whether the petitioner is a noncitizen, whether an expedited order was entered, and whether the person is a lawful permanent resident, refugee or asylee, limits upheld in <em>DHS v. Thuraissigiam</em> (2020).</p>
 
     <h2>Habeas, mandamus and bond redetermination</h2>
-    <p>A <a href="/practice-area/key-services/immigration-mandamus">writ of mandamus</a> compels an agency to decide a pending application; it does not address custody. A bond redetermination is an agency hearing in which you carry the burden, and the immigration judge cannot rule on whether the detention statute is being applied unconstitutionally. Habeas asks an Article III judge whether the detention is lawful at all, and the court can shift the burden to the government. We often pair a bond request and <a href="/practice-area/key-services/bia-appeals-and-motions">bond appeal to the Board</a> with a habeas petition. Exhaustion is prudential, and courts commonly excuse it where the agency route is futile.</p>
+    <p>A <a href="/practice-area/key-services/immigration-mandamus">writ of mandamus</a> compels an agency to decide a pending application; it does not address custody. A bond redetermination is an agency hearing in which you generally carry the burden, and the immigration judge cannot rule on whether the detention statute is being applied unconstitutionally. Habeas asks an Article III judge whether the detention is lawful at all, and the court can shift the burden to the government. Where the case law of the region allows a bond hearing, we often pair a bond request and <a href="/practice-area/key-services/bia-appeals-and-motions">bond appeal to the Board</a> with a habeas petition. Exhaustion is prudential, and courts commonly excuse it where the agency route is futile.</p>
 
     <h2>Timeline</h2>
-    <p>Courts typically order the government to respond within days to a few weeks, and many petitions are decided within weeks of filing. When transfer or deportation is imminent, we file a motion for a temporary restraining order with the petition, and judges frequently rule within a day or two.</p>
+    <p>Federal law treats habeas as urgent. <a href="https://www.law.cornell.edu/uscode/text/28/2243">28 U.S.C. 2243</a> gives the government three days to respond, or up to 20 more for good cause, although in practice each court sets its own schedule. The statute sets no deadline for the decision itself, so the time differs from court to court. When transfer or deportation is imminent, we file a motion for a temporary restraining order with the petition, and a judge can rule on it before the government has answered.</p>
 
     <h2>What families should gather</h2>
     <ul>
-      <li>The A-number, printed on any immigration document, which unlocks the ICE Online Detainee Locator and the court record.</li>
+      <li>The A-number, printed on most immigration documents, and the person's country of birth: the ICE Online Detainee Locator asks for both, and the A-number also leads to the court record.</li>
       <li>The detention location from the ICE locator, the arrest date and any transfers.</li>
       <li>Certified dispositions for every arrest and conviction, which determine whether section 236(c) applies.</li>
       <li>Immigration history: entries, prior applications and orders, the Notice to Appear, Form I-286 and any bond decision.</li>
@@ -101,11 +102,11 @@ post:
     </ul>
 
     <h2>Why Capitol Law Partners</h2>
-    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and combines immigration practice with federal litigation, so the habeas petition, the <a href="/practice-area/key-services/immigration-detention-and-bond">bond hearing</a> and the underlying <a href="/practice-area/key-services/removal-defense">removal defense</a> or <a href="/practice-area/key-services/affirmative-asylum-applications">asylum</a> case are handled by one team. We work in English, Turkish, Spanish, Portuguese and French. From our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>, we appear in the federal courts of Virginia, Maryland and New York. Detention consultations are available by phone and video for family members.</p>
+    <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and combines immigration practice with federal litigation, so the habeas petition, the <a href="/practice-area/key-services/immigration-detention-and-bond">bond hearing</a> and the underlying <a href="/practice-area/key-services/removal-defense">removal defense</a> or <a href="/practice-area/key-services/affirmative-asylum-applications">asylum</a> case are handled by one team. We work in English, Turkish, Spanish, Portuguese and French. Our offices are in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>. Ask us which of our lawyers would appear in the court where your family member is held. Detention consultations are available by phone and video for family members.</p>
 
     <h2>Learn more</h2>
     <ul>
-      <li><a href="/immigration-mandamus-lawsuits">Immigration mandamus lawsuits explained</a></li>
+      <li><a href="/practice-area/key-services/immigration-mandamus">Immigration mandamus lawsuits explained</a></li>
       <li><a href="/removal-proceedings">Removal proceedings: what to expect in immigration court</a></li>
       <li><a href="/what-is-crimmigration">What is crimmigration?</a></li>
     </ul>
@@ -131,20 +132,25 @@ faq:
       the person does not need to be able to call us directly.
   - question: How long does a habeas case take?
     answer: >-
-      Far less time than most immigration matters. Courts usually order the
-      government to respond within days to a few weeks, and many petitions are
-      decided within a few weeks of filing. When ICE is about to transfer or
-      deport someone, we file a motion for a temporary restraining order with
-      the petition, and judges often rule within a day or two. Complex
-      prolonged-detention cases can take longer.
+      There is no fixed time. The statute gives the government three
+      days to respond, or up to 20 more for good cause, but each court
+      sets its own schedule, and no deadline applies to the decision
+      itself. Habeas cases generally move faster than other federal
+      lawsuits because a person's liberty is at stake. When ICE is about
+      to transfer or deport someone, we file a motion for a temporary
+      restraining order with the petition, and a judge can rule on it
+      before the government has answered. Complex prolonged-detention
+      cases can take longer.
   - question: Where is a habeas petition filed?
     answer: >-
-      Under Rumsfeld v. Padilla, generally in the federal district where the
-      person is physically detained, naming the warden or facility director as
-      the immediate custodian along with ICE and DHS officials. For our clients
-      that is most often the Eastern District of Virginia, the District of
-      Maryland, or the Southern or Western District of New York. If ICE transfers the person after filing, we argue that the
-      original court keeps jurisdiction.
+      Under Rumsfeld v. Padilla, generally in the federal district where
+      the person is physically detained, naming the warden or facility
+      director as the immediate custodian along with ICE and DHS
+      officials. In Virginia, Maryland and New York, that is for example
+      the Eastern District of Virginia, the District of Maryland, or the
+      Southern or Western District of New York. If ICE transfers the
+      person after filing, we argue that the original court keeps
+      jurisdiction.
   - question: I entered without inspection and the judge refused to hear my bond request. Can I file habeas?
     answer: >-
       Yes. The government and the Board of Immigration Appeals take the
@@ -170,14 +176,15 @@ faq:
       client's case.
   - question: What is the six month rule from Zadvydas v. Davis?
     answer: >-
-      After a removal order becomes final, ICE has a 90 day removal period
-      during which detention is mandatory. In Zadvydas v. Davis the Supreme
-      Court held that six months of detention are presumptively reasonable.
-      They count from the start of the removal period, so the 90 days are
-      included. After six months, if you show good reason to believe removal
-      is not likely in the reasonably foreseeable future, for example because
-      your country will not issue travel documents, the government must rebut
-      that showing or release you.
+      After a removal order becomes final, ICE has a 90 day removal
+      period during which detention is mandatory. In Zadvydas v. Davis
+      the Supreme Court held that six months of detention are
+      presumptively reasonable. They count from the start of the removal
+      period, so the 90 days are included. After six months, if you show
+      good reason to believe removal is not likely in the reasonably
+      foreseeable future, for example because your country will not
+      issue travel documents and no other country will take you, the
+      government must rebut that showing or release you.
   - question: Will a habeas petition stop my deportation?
     answer: >-
       Not by itself. Habeas challenges detention, and federal law sharply limits
@@ -210,7 +217,7 @@ seo:
       - /what-is-2241-habeas-petition-immigration
       - /prolonged-immigration-detention-due-process
       - /ice-detention-after-final-removal-order
-      - /immigration-mandamus-lawsuits
+      - /what-is-a-writ-of-mandamus
       - /removal-proceedings
       - /what-is-crimmigration
 ---

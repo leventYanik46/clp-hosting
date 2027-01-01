@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-11T17:53:05.603-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "How to Review a Contract Before Signing: A Working Method"
   description: >-
@@ -36,7 +37,7 @@ Pay attention to defined terms. A capitalized word means what the definitions se
 
 ## Check the term, the renewals, and the exits
 
-Find the initial term, then find how it ends. Many commercial contracts renew automatically unless one party gives notice within a window, often 60 or 90 days before the renewal date. Miss the window and you are committed for another year. Note whether the price can increase on renewal and by how much.
+Find the initial term, then find how it ends. Many commercial contracts renew automatically unless one party gives notice within a window, often 60 or 90 days before the renewal date. Miss the window and you are usually committed for another term. State law protects some buyers. In the District of Columbia, for example, the renewal clause of a contract with a first term of 12 months or more can be [void if the seller did not warn you 30 to 60 days before the deadline to cancel](https://code.dccouncil.gov/us/dc/council/code/sections/28A-203). Virginia has renewal rules that cover consumers and some small businesses, and New York has one for contracts to service, maintain, or repair property. Treat these as a last resort and calendar the date. Note whether the price can increase on renewal and by how much.
 
 Then compare termination rights. Can you terminate for convenience? Can they? On how much notice, and with what fee? If only the other side can walk away freely, that asymmetry is worth raising. Read the termination-for-cause clause for the cure period and the notice mechanics, and read the effect-of-termination clause for what happens to your data, your prepaid fees, and any transition assistance. A contract that is easy to enter and hard to leave is a contract you are reviewing for the wrong reasons. For agreements structured as a master agreement with separate statements of work, see [how an MSA and a statement of work fit together](/msa-vs-statement-of-work) for the precedence questions to check.
 
@@ -61,7 +62,7 @@ Sort the issues by what they could actually cost. The first group is terms that 
 
 Not every contract needs a lawyer, and the cost of review should match the risk. A short vendor agreement for a low-value, easily replaced service can be reviewed in-house against a checklist. Outside review is worth the cost when the contract carries significant revenue or spend, runs for more than a year, includes exclusivity, a guaranty, or a non-compete, assigns or licenses intellectual property, involves regulated data, or is the first of its kind for your company. It is also worth it when the counterparty's draft was clearly written by experienced counsel and yours was not, because the asymmetry shows up in every clause. For companies without an in-house legal function, our [general counsel services](/practice-area/general-counsel-services) practice provides this review on a standing basis, so the question of whether to send a contract out is answered before it arises.
 
-If a contract is on your desk and the signing date is close, Capitol Law Partners can review it against this method and tell you which terms to hold, which to trade, and which to sign. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If a contract is on your desk and the signing date is close, a consultation at our [Washington, DC office](/locations/washington-dc) can tell you which terms to hold, which to trade, and which to sign. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

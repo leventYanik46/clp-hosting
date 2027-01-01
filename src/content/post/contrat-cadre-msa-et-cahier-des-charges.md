@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-09T08:33:10.236-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "MSA et SOW : contenu de chacun et document qui prévaut"
   description: >-
@@ -54,11 +55,11 @@ En l'absence de clause d'ordre de priorité, les tribunaux tentent de lire les d
 
 Les changements de périmètre sont inévitables, et le SOW doit préciser comment ils interviennent. Une procédure d'ordres de modification (change orders) exige que tout changement de périmètre, de calendrier ou de prix soit consigné par écrit, signé par des représentants habilités des deux parties et annexé au SOW. Sans elle, le fournisseur effectue des travaux supplémentaires sur simple demande orale, le client refuse de payer un travail qu'il n'a jamais formellement commandé, et les deux parties ont en partie raison.
 
-La procédure doit aussi préciser qui peut signer. Désigner nommément les signataires habilités dans le SOW, et exiger que les changements au-delà d'un montant déterminé soient signés par un responsable de haut niveau, permet d'aligner la trace écrite sur les flux financiers.
+La procédure doit aussi préciser qui peut signer. Désigner nommément les signataires habilités dans le SOW, et exiger que les changements au-delà d'un montant déterminé soient signés par un responsable de haut niveau, permet d'aligner la trace écrite sur les flux financiers. Suivez ensuite cette procédure à chaque fois. Même lorsque le contrat exige que les modifications soient signées, un tribunal de Virginie peut [admettre une modification orale d'un contrat de services](https://www.vacourts.gov/opinions/opnscvwp/1990769.pdf) si la preuve est claire et qu'une contrepartie a été donnée, tandis que le [droit de New York](https://www.nysenate.gov/legislation/laws/GOB/15-301) s'en tient en principe à l'écrit signé.
 
 ## Les erreurs courantes avec un MSA et un SOW
 
-Les erreurs que nous voyons le plus souvent sont structurelles. Un SOW est signé avant que le MSA ne soit finalisé, de sorte que le projet se déroule sans aucune condition juridique. Un SOW renvoie à un MSA par un intitulé ou une date qui ne correspond pas à la version signée, ce qui fait le jeu de la partie qui voudra plus tard s'en dégager. Le travail commence sur la base d'un SOW non signé, et le litige sur les honoraires qui s'ensuit n'a aucun périmètre signé auquel se rattacher. Un MSA est résilié alors que des SOW sont encore en cours, et le MSA n'a jamais précisé si les SOW en cours survivent ou prennent fin avec lui.
+Les erreurs que nous voyons le plus souvent sont structurelles. Un SOW est signé avant que le MSA ne soit finalisé, de sorte que le projet se déroule sans les conditions juridiques négociées et que le droit commun comble les vides. Un SOW renvoie à un MSA par un intitulé ou une date qui ne correspond pas à la version signée, ce qui fait le jeu de la partie qui voudra plus tard s'en dégager. Le travail commence sur la base d'un SOW non signé, et le litige sur les honoraires qui s'ensuit n'a aucun périmètre signé auquel se rattacher. Un MSA est résilié alors que des SOW sont encore en cours, et le MSA n'a jamais précisé si les SOW en cours survivent ou prennent fin avec lui.
 
 Signez d'abord le MSA. Faites-y référence avec précision. Exigez un SOW signé avant tout début de travaux, avec un modèle de SOW simplifié pour les petits projets afin que cette exigence ne ralentisse personne. Indiquez dans le MSA si sa résiliation met fin ou non aux SOW en cours, et ce qu'il advient des travaux en cours dans chaque cas. Lorsque vous examinez le MSA d'une contrepartie avant de le signer, les étapes décrites dans notre article sur [comment relire un contrat avant de le signer](/fr/comment-relire-un-contrat-avant-de-le-signer) s'appliquent, et l'équipe de CLP chargée de la [révision de contrats et du conseil exécutif](/fr/practice-area/key-services/contract-review-and-executive-counsel) assure cette relecture pour les clients qui signent un volume élevé de SOW.
 
@@ -66,7 +67,7 @@ Signez d'abord le MSA. Faites-y référence avec précision. Exigez un SOW sign�
 
 Adoptez cette structure lorsque vous prévoyez plusieurs projets avec la même contrepartie, lorsque les projets varient en périmètre ou en prix, ou lorsque vous voulez que vos équipes commerciales et opérationnelles puissent lancer des travaux sans passer chaque fois par une revue juridique. Pour une mission unique et ponctuelle, un contrat de services autonome qui combine les deux documents est plus simple. L'approche de négociation est la même dans les deux cas, et notre article sur [comment négocier un contrat commercial](/fr/comment-negocier-un-contrat-commercial) présente les positions à défendre dans le MSA lui-même.
 
-Si votre entreprise signe régulièrement des cahiers des charges et que le contrat-cadre qui les encadre est obsolète, inexistant ou muet sur l'ordre de priorité, Capitol Law Partners peut rédiger un modèle de MSA et de SOW que votre équipe pourra utiliser sans friction. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si votre entreprise signe régulièrement des cahiers des charges et que le contrat-cadre qui les encadre est obsolète, inexistant ou muet sur l'ordre de priorité, notre [bureau de Herndon, en Virginie](/fr/locations/herndon-va), peut rédiger un modèle de MSA et de SOW que votre équipe pourra utiliser sans friction. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

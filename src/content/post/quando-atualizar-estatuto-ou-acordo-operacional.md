@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-03T12:59:45.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Quando atualizar o estatuto ou o acordo operacional"
   description: >-
@@ -24,7 +25,7 @@ A maioria das empresas redige o estatuto (bylaws) ou o acordo operacional (opera
 
 ## Por que um documento societário desatualizado é um problema real
 
-O estatuto (no caso de uma corporation) e o acordo operacional (no caso de uma LLC) são as regras que os sócios concordaram em seguir. Tribunais, credores, investidores e compradores os leem ao pé da letra. Se o acordo operacional diz que todos os membros precisam aprovar uma locação e o administrador assinou uma sozinho, a locação pode ser válida perante o locador, mas o administrador violou o acordo e um membro insatisfeito tem uma reclamação. Se o estatuto exige uma assembleia anual de acionistas e nenhuma foi realizada há anos, um acionista dissidente pode usar essa falha em uma disputa, e a due diligence de um comprador vai apontá-la.
+O estatuto (no caso de uma corporation) e o acordo operacional (no caso de uma LLC) são as regras que os sócios concordaram em seguir. Tribunais, credores, investidores e compradores os leem ao pé da letra. Se o acordo operacional diz que todos os membros precisam aprovar uma locação e o administrador assinou uma sozinho, a locação ainda assim pode vincular a empresa, mas o administrador violou o acordo e um membro insatisfeito tem uma reclamação. Se o estatuto exige uma assembleia anual de acionistas e nenhuma foi realizada há anos, um acionista dissidente pode usar essa falha em uma disputa, e a due diligence de um comprador vai apontá-la.
 
 Quando o documento é omisso, as regras supletivas da lei estadual preenchem a lacuna, e essas regras nem sempre correspondem ao que os sócios teriam escolhido. Virginia, DC e New York têm, cada um, suas próprias leis sobre LLCs e corporations, e as regras supletivas sobre temas como votação por percentual de participação ou por cabeça, transferência de participações e direito de retirada são diferentes. Um documento desatualizado ou omisso entrega essas questões a uma lei que os sócios nunca leram.
 
@@ -37,7 +38,7 @@ O padrão se repete em todos os setores. Atualize o estatuto ou o acordo operaci
 - Mudança na administração. Os fundadores que comandavam tudo se afastam, um CEO profissional é contratado ou uma LLC administrada por gestores (manager-managed) passa a funcionar como uma LLC administrada pelos membros (member-managed). As delegações de poderes, as funções dos diretores (officers) e os limites de gastos precisam corresponder à realidade.
 - Uma divisão 50/50 sem critério de desempate. Dois sócios com participações iguais e nenhum mecanismo para resolver impasses é uma dissolução esperando para acontecer. Nosso artigo sobre [como resolver um impasse entre sócios 50/50](/pt/impasse-entre-socios-50-50-como-resolver) explica as ferramentas, e todas funcionam melhor se estiverem no documento antes da disputa.
 - Uma venda, um financiamento ou uma auditoria planejados. Compradores e credores vão ler os documentos. Corrigi-los durante a due diligence é possível, mas passa uma imagem de descuido e custa credibilidade na negociação.
-- Uma mudança na lei ou no regime tributário. Optar pelo status de S corporation, converter o tipo de entidade ou uma mudança na lei estadual pode exigir alterações de adequação.
+- Uma mudança na lei ou no regime tributário. Optar pelo status de S corporation, converter o tipo de entidade ou uma mudança na lei estadual pode exigir alterações de adequação. Verifique também os acordos de acionistas antigos: em DC, um acordo que limita o conselho vale por dez anos, salvo disposição em contrário, e a [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-671.1/) aplica o mesmo limite aos acordos anteriores a 1º de julho de 2015.
 
 ## O que uma atualização geralmente cobre
 
@@ -51,13 +52,13 @@ Por fim, conflitos e conformidade: um procedimento para conflitos de interesse, 
 
 ## Como alterar o documento corretamente
 
-O próprio documento diz como pode ser alterado, e esse procedimento prevalece. O estatuto geralmente pode ser alterado pelo conselho, pelos acionistas ou por qualquer um dos dois, conforme o ato constitutivo (articles) e a lei estadual. Os acordos operacionais normalmente exigem uma votação dos membros com um quórum definido, e algumas disposições, como as que afetam os direitos econômicos de um membro específico, podem exigir o consentimento desse membro. Siga o procedimento, documente a votação em um consentimento por escrito ou em ata e guarde o documento alterado junto com os registros da empresa.
+O próprio documento geralmente diz como pode ser alterado, e esse procedimento prevalece. O estatuto geralmente pode ser alterado pelo conselho, pelos acionistas ou por qualquer um dos dois, conforme o ato constitutivo (articles) e a lei estadual. Os acordos operacionais normalmente exigem uma votação dos membros com um quórum definido, e algumas disposições, como as que afetam os direitos econômicos de um membro específico, podem exigir o consentimento desse membro. Se o seu acordo operacional nada disser, em DC e na [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1023/) todos os membros precisam concordar. Em New York, a maioria normalmente basta, mas uma mudança no que os membros aportam ou recebem também exige o consentimento por escrito de cada membro prejudicado. Siga o procedimento, documente a votação em um consentimento por escrito ou em ata e guarde o documento alterado junto com os registros da empresa.
 
 Verifique ao mesmo tempo o ato constitutivo (articles ou certificate of formation). Algumas disposições, como o número de ações autorizadas de uma corporation ou, em alguns estados, a estrutura de administração de uma LLC, constam do registro estadual e exigem uma alteração registrada no estado (a State Corporation Commission na Virginia, o Department of Licensing and Consumer Protection em DC ou o Department of State em New York).
 
 Uma alteração também é uma oportunidade para confirmar que os registros da empresa perante o estado estão em dia. A equipe de [constituição e estruturação de empresas](/pt/practice-area/key-services/business-formation-structuring) da CLP cuida das alterações da entidade junto com as atualizações de governança, para que o registro estadual e o documento interno coincidam.
 
-Se o seu estatuto ou acordo operacional não descreve mais como a sua empresa funciona, uma consulta com a Capitol Law Partners pode identificar o que mudar e como aprovar as mudanças da forma correta. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se o seu estatuto ou acordo operacional não descreve mais como a sua empresa funciona, uma consulta no nosso escritório de [New York](/pt/locations/new-york) ou de [Washington, DC](/pt/locations/washington-dc) pode identificar o que mudar e como aprovar as mudanças da forma correta. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

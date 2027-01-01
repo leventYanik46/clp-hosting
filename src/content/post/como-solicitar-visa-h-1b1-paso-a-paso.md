@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-27T12:07:13.413-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cómo solicitar la visa H-1B1: LCA, DS-160 y entrevista"
   description: >-
@@ -28,9 +29,9 @@ La H-1B1 exige la ciudadanía de Chile o Singapur, un empleador estadounidense q
 
 ## Paso 1: El empleador obtiene la certificación de la LCA
 
-El empleador presenta el Formulario ETA-9035 en el sistema FLAG del Departamento de Trabajo y selecciona la clasificación H-1B1 Chile o H-1B1 Singapur. Esa selección importa. Una LCA certificada bajo la clasificación H-1B común no sirve para una visa H-1B1, y es un error fácil de cometer porque los formularios se ven idénticos.
+El empleador presenta el Formulario ETA-9035 en el sistema FLAG del Departamento de Trabajo y selecciona la clasificación H-1B1 Chile o H-1B1 Singapore. Esa selección importa. Una LCA certificada bajo la clasificación H-1B común no sirve para una visa H-1B1, y es un error fácil de cometer porque los formularios se ven idénticos.
 
-En la LCA, el empleador declara que pagará el mayor entre el salario prevaleciente (prevailing wage) y el salario real que paga a trabajadores similares, que la contratación no perjudicará las condiciones laborales de los empleados estadounidenses en el mismo puesto y que dio aviso de la presentación en el lugar de trabajo, ya sea mediante un aviso físico o por vía electrónica. También debe mantener un expediente de acceso público (public access file) con la LCA y la documentación que respalda el salario que eligió.
+En la LCA, el empleador declara que pagará el mayor entre el salario prevaleciente (prevailing wage) y el salario real que paga a trabajadores similares, que la contratación no perjudicará las condiciones laborales de los empleados estadounidenses en el mismo puesto y que dio aviso de la presentación en el lugar de trabajo, ya sea mediante un aviso físico o por vía electrónica. Las LCA presentadas a partir del 9 de febrero de 2027 que se basen en la encuesta salarial del Departamento de Trabajo deben cumplir [niveles salariales más altos](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm). El empleador también debe mantener un expediente de acceso público (public access file) con la LCA y la documentación que respalda el salario que eligió.
 
 La revisión de la LCA suele ser la parte más rápida del proceso. La excepción es quien presenta por primera vez, cuyo Número de Identificación Patronal Federal (FEIN) debe verificarse en FLAG antes de poder enviar una LCA. Inicie esa verificación en cuanto se firme la oferta.
 
@@ -42,7 +43,8 @@ Los funcionarios consulares deciden los casos H-1B1 con base en los documentos q
 - La LCA certificada, firmada por el empleador
 - Una carta de oferta que indique el cargo, las funciones, el salario, el lugar de trabajo, la fecha de inicio y el título que exige el puesto
 - Sus diplomas y certificados de calificaciones, con una evaluación de credenciales si el programa duró menos de cuatro años o si el nombre del campo no tiene una equivalencia clara
-- Su currículum, y cualquier licencia profesional que exija el puesto o la prueba de que es elegible para obtenerla
+- Su currículum y cualquier licencia profesional estadounidense que ya tenga para el puesto (la visa [no se puede negar solo porque falte la licencia](https://fam.state.gov/fam/09FAM/09FAM040210.html))
+- Prueba de que el empleador pagó cualquier tarifa que corresponda a la contratación
 - Pruebas de sus planes después de la asignación, si su situación podría generar preguntas sobre su intención
 
 La carta de oferta y la LCA deben contar la misma historia. El mismo cargo, el mismo salario, el mismo lugar de trabajo, la misma fecha de inicio.
@@ -51,7 +53,7 @@ La carta de oferta y la LCA deben contar la misma historia. El mismo cargo, el m
 
 Complete el DS-160 en línea y seleccione la clasificación H-1B1 correspondiente a su nacionalidad. Copie el nombre y la dirección del empleador y los datos del puesto a partir de la LCA, no de memoria. Luego pague la tarifa de solicitud de visa y reserve la entrevista. Revise también la información de reciprocidad del Departamento de Estado para su nacionalidad, porque algunas categorías de visa conllevan una tarifa adicional de emisión para ciertos países.
 
-La mayoría de los solicitantes presenta la solicitud en la Embajada de Estados Unidos en Santiago o en Singapur. A veces es posible presentarla en un tercer país, pero cada consulado fija su propia política sobre los nacionales de terceros países, y usted asume el riesgo de quedarse esperando en el exterior si el caso queda retenido para revisión.
+La mayoría de los solicitantes presenta la solicitud en la Embajada de Estados Unidos en Santiago o en Singapur. El Departamento de Estado indica que se presente [en el país del que uno es ciudadano o en el que vive](https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html). En otro país puede ser más difícil obtener la visa, y usted asume el riesgo de quedarse esperando en el exterior si el caso queda retenido para revisión.
 
 ## Paso 4: La entrevista
 
@@ -67,7 +69,7 @@ Su cónyuge y sus hijos pueden acompañarlo con estatus H-4. Pueden estudiar, pe
 
 ## Cómo presentar la solicitud desde dentro de Estados Unidos
 
-Si usted ya está en Estados Unidos con un estatus válido, por ejemplo con OPT de F-1, su empleador puede presentar el Formulario I-129 con la LCA certificada y solicitar un cambio de estatus a H-1B1. Hay procesamiento prioritario (premium processing) disponible. No puede empezar el trabajo H-1B1 hasta que USCIS apruebe la solicitud, y no debe viajar mientras esté pendiente, ya que salir del país equivale a abandonar el cambio de estatus. La aprobación le otorga el estatus, no un sello de visa; en su próximo viaje al exterior tendrá que presentar la solicitud en un consulado antes de regresar. Nuestra página de [cambio y extensión de estatus](/es/practice-area/key-services/change-and-extension-of-status) explica cómo decidimos entre las dos vías.
+Si usted ya está en Estados Unidos con un estatus válido, por ejemplo con OPT de F-1, su empleador puede presentar el Formulario I-129 con la LCA certificada y solicitar un cambio de estatus a H-1B1. Esta vía está cerrada para quien entró con ESTA. USCIS [no ofrece procesamiento prioritario (premium processing)](https://www.uscis.gov/es/formularios/todos-los-formularios/como-solicito-el-servicio-de-procesamiento-prioritario) para la H-1B1, y la regla de cap-gap, que permite a algunos egresados seguir trabajando hasta que empiece una H-1B, no la cubre, por lo que quizá tenga que dejar de trabajar cuando termine la OPT. No puede empezar el trabajo H-1B1 hasta que USCIS apruebe la solicitud, y no debe viajar mientras esté pendiente, ya que salir del país equivale a abandonar el cambio de estatus. La aprobación le otorga el estatus, no un sello de visa; en su próximo viaje al exterior normalmente tendrá que presentar la solicitud en un consulado antes de regresar. Nuestra página de [cambio y extensión de estatus](/es/practice-area/key-services/change-and-extension-of-status) explica cómo decidimos entre las dos vías.
 
 ## Dónde fallan las solicitudes H-1B1
 

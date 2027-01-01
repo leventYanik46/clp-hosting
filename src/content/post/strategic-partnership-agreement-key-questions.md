@@ -12,6 +12,7 @@ tags:
   - Executive Counsel
 image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
 publishDate: 2026-10-08T12:11:52.141-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Strategic Partnership Agreement: Questions to Settle First"
   description: >-
@@ -25,13 +26,13 @@ A strategic partnership agreement is signed with optimism and tested by its exit
 
 ## Contract or joint venture entity?
 
-Most strategic partnerships are contractual: each company stays separate and the agreement governs how they cooperate. That is simpler, faster, and reversible. A separate joint venture entity, usually an LLC owned by both companies, makes sense when the partnership will hold assets, hire its own staff, raise its own capital, or needs a liability wall between the venture and its parents. The entity route brings its own governing documents and tax questions, which our [business formation and structuring](/practice-area/key-services/business-formation-structuring) team handles alongside the partnership agreement itself. Decide this first, because every other question is answered differently depending on the structure.
+Most strategic partnerships are contractual: each company stays separate and the agreement governs how they cooperate. That is simpler, faster, and reversible. Have the agreement say that it creates no legal partnership, but do not rely on the label: under Virginia law, for example, two companies that carry on a business for profit as co-owners [form a partnership even if they did not intend to](https://law.lis.virginia.gov/vacode/title50/chapter2.2/section50-73.88/), a share of the profits points to one, and each partner is liable for the partnership's debts. A separate joint venture entity, usually an LLC owned by both companies, makes sense when the partnership will hold assets, hire its own staff, raise its own capital, or needs a liability wall between the venture and its parents. The entity route brings its own governing documents and tax questions, which our [business formation and structuring](/practice-area/key-services/business-formation-structuring) team handles alongside the partnership agreement itself. Decide this first, because every other question is answered differently depending on the structure.
 
 ## Who owns what is built together
 
 This is the question most often left vague, and the one most likely to end in litigation. The agreement should separate three categories. Background IP is what each party brings in and keeps. Foreground IP is what is created under the partnership. Improvements to one party's background IP made during the work are a third category that needs its own rule.
 
-Joint ownership of foreground IP sounds fair and works badly. Under U.S. law, each joint owner can generally use and license jointly owned patents and copyrights independently, with rules that differ between the two, so neither party controls the asset and neither can stop the other from licensing it to a competitor. A cleaner structure assigns ownership to one party and grants the other a defined license, or divides ownership by component. Address data the same way: who owns the customer data, the usage data, and any models or analytics derived from it. If the partnership involves confidential processes or formulas, CLP's [trade secret protection](/practice-area/key-services/trade-secret-protection) team layers the use and access restrictions needed to keep those protected across two organizations.
+Joint ownership of foreground IP sounds fair and works badly. Under U.S. law, unless the agreement says otherwise, each joint owner of a [patent](https://www.law.cornell.edu/uscode/text/35/262) can use it without the other's consent and without sharing the proceeds, and each joint owner of a copyright can use the work or license it non-exclusively, but owes the other a share of the profits. So neither party controls the asset, and neither can generally stop the other from licensing it to a competitor. A cleaner structure assigns ownership to one party and grants the other a defined license, or divides ownership by component. Address data the same way: who owns the customer data, the usage data, and any models or analytics derived from it. If the partnership involves confidential processes or formulas, CLP's [trade secret protection](/practice-area/key-services/trade-secret-protection) team layers the use and access restrictions needed to keep those protected across two organizations.
 
 ## How money moves
 
@@ -43,7 +44,7 @@ Also address what each party commits to contribute: people, marketing spend, eng
 
 Exclusivity is the term most often requested and least often thought through. If you agree not to work with the partner's competitors, define the competitors by name or by a narrow category, limit the restriction by territory and product, set a duration, and add an exit if the partner fails to meet its own commitments. Open-ended exclusivity in a pilot-stage partnership can block a better deal for years.
 
-When the partners are themselves competitors in any market, antitrust law shapes what the agreement can contain and what the teams can discuss. Agreements on pricing, allocation of customers or territories, and sharing of competitively sensitive information outside the partnership's scope can create exposure regardless of intent. Involve counsel before those conversations start, not after.
+When the partners are themselves competitors in any market, antitrust law shapes what the agreement can contain and what the teams can discuss. Agreements on pricing, on allocation of customers or territories, or on [not hiring each other's employees](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-doj-jointly-issue-antitrust-guidelines-business-practices-impact-workers), and sharing of competitively sensitive information outside the partnership's scope, can create exposure regardless of intent. Involve counsel before those conversations start, not after.
 
 ## Decision rights, resources, and deadlock
 
@@ -57,7 +58,7 @@ Set an initial term that matches the time needed to know whether the partnership
 
 Then write the wind-down. Who owns the customer relationships and the contracts signed under the partnership? What transition support does each side provide, and for how long? Which licenses survive termination and which end? Do non-solicitation of employees, confidentiality, and the IP allocations survive, and for how long? These are the clauses that decide whether the end of a partnership is an orderly separation or a second dispute. The remaining terms, from governing law to assignment, follow the checklist in [which clauses every business contract needs](/essential-business-contract-clauses).
 
-If your company is entering a strategic partnership and the commercial outline is agreed but the document is not, Capitol Law Partners can work through these questions with leadership and draft or negotiate the agreement that results. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If your company is entering a strategic partnership and the commercial outline is agreed but the document is not, a consultation with your leadership at our [Herndon, Virginia office](/locations/herndon-va) can work through these questions before we draft or negotiate the agreement that results. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

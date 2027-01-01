@@ -55,41 +55,41 @@ post:
     <p>50 yaş ve üzerinde olup 20 yıldır daimi mukim olan ya da 55 yaş ve üzerinde olup 15 yıldır daimi mukim olan başvuru sahipleri İngilizce sınavından muaftır ve yurttaşlık bilgisi sınavına kendi dillerinde girebilir. 65 yaş ve üzerinde olup 20 yıldır daimi mukim olanlar basitleştirilmiş yurttaşlık bilgisi sınavına girer. Öğrenmeyi engelleyen bir engellilik durumu, yetkili bir hekim veya klinik psikolog tarafından doldurulan N-648 formuyla muafiyete konu olabilir.</p>
 
     <h2>Kesintisiz ikamet, yurt dışı kalışları ve N-470 formu</h2>
-    <p>Altı aydan uzun fakat bir yıldan kısa bir yokluğun kesintisiz ikameti bozduğu varsayılır; ancak bu karine, işinizi, evinizi, ailenizi ve vergi beyannamelerinizi burada sürdürdüğünüzü ve yurt dışında çalışmadığınızı gösteren delillerle çürütülebilir. Bir yıl veya daha uzun bir yokluk kesintisiz ikameti bozar ve dönüşünüzden itibaren yeni bir sürenin işlemesi gerekir; bu süre genellikle dört yıl bir gün, üç yıl kuralında ise iki yıl bir gündür. Yeniden giriş izni uzun seyahatlerde green card'ınızı korur ancak kesintisiz ikameti korumaz; ayrıntılar için <a href="/tr/practice-area/key-services/travel-and-reentry-permits">seyahat ve yeniden giriş izinleri</a> sayfamıza bakın. ABD hükümeti, yetkili Amerikan işverenleri veya araştırma kurumları ya da tanınmış uluslararası ve dini kuruluşlar tarafından yurt dışına gönderilen mukimler, ayrılmadan önce N-470 formu vererek ikametlerini koruyabilir.</p>
+    <p>Altı aydan uzun fakat bir yıldan kısa bir yokluğun kesintisiz ikameti bozduğu varsayılır; ancak bu karine, işinizi, evinizi, ailenizi ve vergi beyannamelerinizi burada sürdürdüğünüzü ve yurt dışında çalışmadığınızı gösteren delillerle çürütülebilir. Bir yıl veya daha uzun bir yokluk <a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3">kesintisiz ikameti bozar</a>. Dönüşünüzden dört yıl bir gün, üç yıl kuralında ise iki yıl bir gün sonra yeniden başvurabilirsiniz; ancak bu tarihte altı ay karinesini yine çürütmeniz gerekir. Dönüşünüzün üzerinden dört yıl altı ay (üç yıl kuralında iki yıl altı ay) geçtiğinde bu karine genellikle artık uygulanmaz. Yeniden giriş izni uzun seyahatlerde green card'ınızı korumaya yardımcı olur ancak kesintisiz ikameti korumaz; ayrıntılar için <a href="/tr/practice-area/key-services/travel-and-reentry-permits">seyahat ve yeniden giriş izinleri</a> sayfamıza bakın. ABD hükümeti, şartları karşılayan Amerikan işverenleri veya araştırma kurumları ya da tanınmış uluslararası ve dini kuruluşlar tarafından yurt dışına gönderilen mukimler, N-470 formu vererek ikametlerini koruyabilir; bunun için genellikle daimi mukim olarak burada kesintisiz bir yıl geçirmiş olmaları ve formu yurt dışında kesintisiz bir yılı doldurmadan önce vermeleri gerekir.</p>
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
       <li><strong>Uygunluk incelemesi.</strong> Geçmişiniz net değilse dosyanızı <a href="/tr/practice-area/key-services/foia-requests">FOIA talebi</a> yoluyla temin ederiz.</li>
-      <li><strong>N-400 formunun verilmesi:</strong> çevrimiçi veya posta yoluyla başvuru, ardından USCIS önceki parmak izlerini yeniden kullanmadıkça biyometrik randevu.</li>
-      <li><strong>Mülakat.</strong> Bir memur başvurunuzu yemin altında inceler ve İngilizce ile yurttaşlık bilginizi sınar. 2025 sonundan itibaren yapılan başvurular, daha geniş soru havuzu ve daha fazla soru içeren revize yurttaşlık sınavına tabidir; daha önceki başvurularda 2008 sürümü kullanılır. Sizi size uygulanacak sürüme göre hazırlarız. Herhangi bir bölümü geçemezseniz 60 ila 90 gün içinde yeniden sınava alınırsınız.</li>
-      <li><strong>Karar.</strong> Memur başvuruyu onaylayabilir, ek belge için erteleyebilir veya reddedebilir. Ret halinde 30 gün içinde N-336 formuyla duruşma talep edebilir, ardından federal bölge mahkemesinde de novo (baştan) inceleme isteyebilirsiniz.</li>
+      <li><strong><a href="https://www.uscis.gov/n-400">N-400 formunun</a> verilmesi:</strong> çevrimiçi veya posta yoluyla başvuru, ardından genellikle biyometrik randevu. USCIS, 19 Ocak 2027'den itibaren formun yalnızca 01/30/26 (30 Ocak 2026) tarihli sürümünü kabul eder.</li>
+      <li><strong>Mülakat.</strong> Bir memur başvurunuzu yemin altında inceler ve İngilizce ile yurttaşlık bilginizi sınar. 20 Ekim 2025'te veya sonrasında yapılan başvurular <a href="https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2">2025 yurttaşlık bilgisi sınavına</a> tabidir: 128 soruluk listeden 20 soruya kadar sorulur ve 12 doğru yanıt gerekir. Daha önceki başvurularda 2008 sürümü kullanılır. Sizi size uygulanacak sürüme göre hazırlarız. Herhangi bir bölümü geçemezseniz 60 ila 90 gün içinde yeniden sınava alınırsınız.</li>
+      <li><strong>Karar.</strong> Memur başvuruyu onaylayabilir, ek belge için erteleyebilir veya reddedebilir. Ret halinde, karar size ulaştıktan sonra 30 gün içinde N-336 formuyla duruşma talep edebilirsiniz. Ret kararı değişmezse federal bölge mahkemesinden de novo (baştan) inceleme istemek için 120 gününüz vardır.</li>
       <li><strong>Yemin töreni.</strong> Bağlılık Yemini'ni (Oath of Allegiance) ettiğinizde vatandaş olur ve Vatandaşlığa Geçiş Belgenizi (Certificate of Naturalization) alırsınız.</li>
     </ol>
 
     <h2>Ebeveyn yoluyla vatandaşlık: INA 301, 320 ve N-600 formu</h2>
-    <p>Yurt dışında doğan bir çocuk, ABD vatandaşı ebeveyni çocuğun doğduğu tarihte yürürlükte olan fiziksel bulunma şartlarını karşılamışsa INA 301 veya 309 uyarınca doğumla vatandaşlık kazanır. 2000 tarihli Child Citizenship Act (Çocuk Vatandaşlığı Yasası) ile değişik INA 320 uyarınca, 18 yaşını doldurmadan önce green card sahibi olan ve Amerika Birleşik Devletleri'nde ABD vatandaşı bir ebeveynin yasal ve fiili velayetinde yaşayan çocuk otomatik olarak vatandaş olur. 27 Şubat 2001'den önce 18 yaşını doldurmuş çocuklar, genellikle her iki ebeveynin de vatandaşlığa geçmesini gerektiren eski kurallara göre değerlendirilir. Bu talepleri N-600 formu veya pasaport başvurusu yoluyla belgeler, ebeveyni kendisi küçükken vatandaşlığa geçmiş her müvekkilimiz için bu ihtimali kontrol ederiz.</p>
+    <p>Yurt dışında doğan bir çocuk, ABD vatandaşı ebeveyni çocuğun doğduğu tarihte yürürlükte olan ikamet veya fiziksel bulunma şartlarını karşılamışsa INA 301 veya 309 uyarınca doğumla vatandaşlık kazanır. 2000 tarihli Child Citizenship Act (Çocuk Vatandaşlığı Yasası) ile değişik INA 320 uyarınca, 18 yaşını doldurmadan önce green card sahibi olan ve Amerika Birleşik Devletleri'nde ABD vatandaşı bir ebeveynin yasal ve fiili velayetinde yaşayan, evli olmayan çocuk <a href="https://www.uscis.gov/policy-manual/volume-12-part-h-chapter-4">otomatik olarak vatandaş olur</a>. 27 Şubat 2001'den önce 18 yaşını doldurmuş çocuklar, genellikle her iki ebeveynin de vatandaşlığa geçmesini gerektiren eski kurallara göre değerlendirilir. Bu talepleri N-600 formu veya pasaport başvurusu yoluyla belgeler, ebeveyni kendisi küçükken vatandaşlığa geçmiş her müvekkilimiz için bu ihtimali kontrol ederiz.</p>
 
     <h2>Askeri hizmet yoluyla vatandaşlık</h2>
-    <p>Askeri personel ve bazı gaziler, belirli bir ikamet süresi aranmaksızın bir yıllık onurlu hizmetten sonra INA 328 uyarınca; 11 Eylül 2001'den bu yana geçen dönemi de kapsayan, ilan edilmiş bir çatışma dönemindeki hizmet için ise Amerika Birleşik Devletleri'nde askere yazılmışlarsa önce green card sahibi olmaları gerekmeden INA 329 uyarınca vatandaşlığa geçebilir.</p>
+    <p>En az bir yıl onurlu hizmeti olan daimi mukimler INA 328 uyarınca vatandaşlığa geçebilir; başvurusunu hizmet sırasında veya onurlu ayrılıştan sonraki altı ay içinde yapanlardan belirli bir ikamet süresi aranmaz. INA 329 ise 11 Eylül 2001'den bu yana geçen dönemi de kapsayan, ilan edilmiş bir çatışma dönemindeki onurlu hizmet için geçerlidir ve kişi askere yazıldığı sırada Amerika Birleşik Devletleri'ndeyse önce green card sahibi olmasını gerektirmez.</p>
 
     <h2>Gecikmeler: 120 gün kuralı ve mandamus</h2>
-    <p>USCIS mülakattan sonraki 120 gün içinde başvurunuz hakkında karar vermezse, 8 U.S.C. 1447(b), yani INA 336(b), federal bölge mahkemesinden başvuruya bizzat karar vermesini veya USCIS'e derhal karar vermesini emretmesini istemenize imkân tanır. Dördüncü ve İkinci Daire dahil pek çok mahkemede davanın açılması yetkiyi mahkemeye geçirir. Mülakattan önceki gecikmelerde, ki bunlar genellikle güvenlik taramasından kaynaklanır, başvurulacak yol bir <a href="/tr/practice-area/key-services/immigration-mandamus">mandamus davasıdır</a>.</p>
+    <p>USCIS mülakattan sonraki 120 gün içinde başvurunuz hakkında karar vermezse, 8 U.S.C. 1447(b), yani INA 336(b), federal bölge mahkemesinden başvuruya bizzat karar vermesini veya USCIS'e derhal karar vermesini emretmesini istemenize imkân tanır. Dördüncü ve İkinci Daire dahil pek çok mahkemede davanın açılması yetkiyi mahkemeye geçirir. Mülakattan önceki gecikmelerde, ki bunlar çoğu zaman güvenlik taramasından kaynaklanır, başvurulacak yol bir <a href="/tr/practice-area/key-services/immigration-mandamus">mandamus davasıdır</a>. Hakkınızda süren bir sınır dışı etme davası varken vatandaşlığa geçiş genellikle mümkün değildir (8 U.S.C. 1429).</p>
 
     <h2>Yaygın sorunlar ve riskler</h2>
     <ul>
       <li><strong>Adli sicil.</strong> Bazı mahkûmiyetler iyi ahlaki karakteri kalıcı olarak engeller, bazıları kanuni süre boyunca engeller, bazıları ise sizi sınır dışı edilebilir hale getirir. Başvurudan önce her gözaltını analiz eder, bir kayıt endişe yarattığında <a href="/tr/practice-area/key-services/removal-defense">sınır dışı etme savunması</a> ekibimize danışırız.</li>
       <li><strong>Gerçeğe aykırı ABD vatandaşlığı beyanı ve yasa dışı oy kullanma.</strong> Bir istihdam formunda vatandaş kutusunu işaretlemek, seçmen kaydı yaptırmak veya oy kullanmak iyi ahlaki karakteri engelleyebilir ve sizi sınır dışı edilebilir hale getirebilir.</li>
-      <li><strong>Vergiler.</strong> Verilmemiş beyannameler, ödeme planı olmadan ödenmemiş vergiler veya yerleşik olmayan yabancı (nonresident alien) olarak beyanname vermek hem iyi ahlaki karakteri hem kesintisiz ikameti zayıflatır.</li>
-      <li><strong>Selective Service (askerlik kaydı).</strong> 18 ile 26 yaş arasında Amerika Birleşik Devletleri'nde yaşamış erkeklerin kayıt yaptırmış olması gerekir; kanuni süre içinde bilerek ve isteyerek kayıt yaptırmamak sorun yaratır.</li>
+      <li><strong>Vergiler.</strong> Verilmemiş beyannameler, ödeme planı olmadan ödenmemiş vergiler veya yerleşik olmayan yabancı (nonresident alien) olarak beyanname vermek iyi ahlaki karakteri, kesintisiz ikameti veya her ikisini birden zayıflatabilir.</li>
+      <li><strong>Selective Service (askerlik kaydı).</strong> 18 Aralık 2000'de veya sonrasında doğan erkeklerin neredeyse tamamı artık <a href="https://www.sss.gov/faq/">otomatik olarak kaydedilir</a>. Daha önce doğmuş olup 18 ile 26 yaş arasında Amerika Birleşik Devletleri'nde yaşamış erkeklerin ise genellikle kendilerinin kayıt yaptırması gerekiyordu; kanuni süre içinde bilerek ve isteyerek kayıt yaptırmamak sorun yaratır.</li>
       <li><strong>Green card dosyasındaki sorunlar.</strong> Daimi ikamet sahte bir evlilik, yanlış beyan veya idari bir hata yoluyla elde edilmişse USCIS N-400'ü reddedip dosyayı mahkemeye sevk edebilir.</li>
     </ul>
-    <p>2025 yılında USCIS iyi ahlaki karakterin daha kapsamlı ve bütüncül biçimde incelenmesini istemiş, ABD Adalet Bakanlığı da hukuki yoldan vatandaşlıktan çıkarma (denaturalization) davalarına öncelik vereceğini açıklamıştır. Başvurudan önce tüm göçmenlik geçmişinizi incelettirin. Güncel kuralları danışma görüşmesinde teyit ederiz.</p>
+    <p>USCIS artık yalnızca adli sicilinizi değil, davranışlarınızın tamamını değerlendiriyor. 25 Ağustos 2026'dan beri çevre soruşturmalarına (neighborhood investigation) yeniden başladı, ancak bunlardan vazgeçebilir; sizi tanıyan, akrabanız olmayan ve tercihen ABD vatandaşı olan kişilerin mektupları yardımcı olabilir. <a href="https://www.uscis.gov/sites/default/files/document/policy-alerts/PM-602-201-GMCPublicBenefits-20261104.pdf">4 Kasım 2026 tarihli genelge</a>, memurlardan bakmakla yükümlü olunan kişilere bilerek destek olmamayı, mali destek taahhüdüne uymamayı ve başta hileyle alınanlar olmak üzere sosyal yardımları incelemesini istiyor. Yasal olarak yardım almak tek başına engel değildir. ABD Adalet Bakanlığı 2025'ten bu yana hukuk davası yoluyla vatandaşlıktan çıkarma (denaturalization) dosyalarına öncelik veriyor; USCIS de bu dosyaların sevkine ilişkin yeni kurallarını Eylül 2026'da yayımladı. Başvurudan önce tüm göçmenlik geçmişinizi incelettirin. Güncel kuralları danışma görüşmesinde teyit ederiz.</p>
 
     <h2>Çifte vatandaşlık</h2>
-    <p>ABD hukuku, vatandaşlığa geçerken mevcut vatandaşlığınızdan vazgeçmenizi şart koşmaz; mevcut vatandaşlığınızı koruyup korumayacağınız kendi ülkenizin hukukuna bağlıdır. Türkiye çifte vatandaşlığa izin verir, ancak başka bir vatandaşlık edinen Türk vatandaşlarının ikinci vatandaşlığın kayda geçmesi için bir konsolosluk aracılığıyla Türk makamlarına bildirimde bulunması gerekir; Türk vatandaşlığından çıkmayı tercih edenler ise Mavi Kart'a başvurabilir.</p>
+    <p>ABD hukuku, vatandaşlığa geçerken mevcut vatandaşlığınızdan vazgeçmenizi şart koşmaz; mevcut vatandaşlığınızı koruyup korumayacağınız kendi ülkenizin hukukuna bağlıdır. Türkiye çifte vatandaşlığa izin verir, ancak başka bir vatandaşlık edinen Türk vatandaşlarının ikinci vatandaşlığın kayda geçmesi için bir konsolosluk aracılığıyla Türk makamlarına bildirimde bulunması gerekir; doğumla Türk vatandaşı olup izin alarak vatandaşlıktan çıkanlar ise Mavi Kart'a başvurabilir.</p>
 
     <h2>Neden Capitol Law Partners</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve iş hukukunun yanı sıra aile ve istihdama dayalı göçmenlik alanlarında çalışır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden, ülke genelindeki USCIS ofisleri nezdinde başvuru sahiplerini temsil ediyoruz.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve ticaret hukukunun yanı sıra aile ve istihdama dayalı göçmenlik alanlarında çalışır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden, ülke genelindeki USCIS ofisleri nezdinde başvuru sahiplerini temsil ediyoruz.</p>
 
     <h2>ABD vatandaşlığı hakkında daha fazla bilgi</h2>
     <ul>
@@ -102,35 +102,41 @@ post:
 faq:
   - question: Vatandaşlığa başvurabilmek için ne kadar süre green card sahibi olmam gerekir?
     answer: >-
-      Genel olarak beş yıl yasal daimi mukim olmanız, ya da bu üç yıl boyunca
-      ABD vatandaşı eşinizle evli olup birlikte yaşadıysanız ve eşiniz bu süre
-      boyunca vatandaşsa üç yıl. Beş veya üç yılı doldurmanızdan 90 gün öncesine
-      kadar başvurabilirsiniz. Bu süre boyunca kesintisiz ikamet, fiziksel
-      bulunma ve iyi ahlaki karakter şartlarını da karşılamanız gerekir.
+      Genel olarak beş yıl yasal daimi mukim olmanız gerekir. Üç yıl
+      boyunca ABD vatandaşı eşinizle evli kalıp birlikte yaşadıysanız ve
+      eşiniz bu sürenin tamamında vatandaşsa üç yıl yeterlidir. Beş veya
+      üç yılı doldurmanızdan 90 gün öncesine kadar başvurabilirsiniz;
+      ancak üç yıllık evlilik ve ülkede bulunmanız gereken gün sayısı
+      başvuru anında tamamlanmış olmalıdır. Kesintisiz ikamet ve iyi
+      ahlaki karakter şartlarını da karşılamanız gerekir.
   - question: Uzun bir yurt dışı seyahati vatandaşlık başvurumu etkiler mi?
     answer: >-
       Etkileyebilir. Altı aydan uzun fakat bir yıldan kısa bir yokluğun
-      kesintisiz ikameti bozduğu varsayılır; ancak evinizi, işinizi, ailenizi
-      ve vergi beyannamelerinizi Amerika Birleşik Devletleri'nde sürdürdüğünüzü
-      gösteren delillerle bu karineyi çürütebilirsiniz. Bir yıl veya daha uzun
-      bir yokluk kesintisiz ikameti bozar ve süreyi baştan başlatır. Yeniden
-      giriş izni green card'ınızı korur, ancak vatandaşlık sürenizi korumaz.
+      kesintisiz ikameti bozduğu varsayılır; ancak evinizi, işinizi,
+      ailenizi ve vergi beyannamelerinizi Amerika Birleşik Devletleri'nde
+      sürdürdüğünüzü gösteren delillerle bu karineyi çürütebilirsiniz. Bir
+      yıl veya daha uzun bir yokluk, USCIS yurt dışındaki belirli işler
+      için N-470 formunu onaylamadıkça, kesintisiz ikameti bozar ve süreyi
+      baştan başlatır. Yeniden giriş izni green card'ınızı korumaya
+      yardımcı olur, ancak vatandaşlık sürenizi korumaz.
   - question: Vatandaşlık sınavında neler var?
     answer: >-
       İki bölüm vardır. İngilizce sınavı, mülakat boyunca değerlendirilen
       konuşma becerisini ve kısa okuma ve yazma alıştırmalarını kapsar.
-      Yurttaşlık bilgisi sınavı ABD tarihi ve devlet yapısını kapsar. USCIS,
-      2025 sonundan itibaren yapılan başvurular için revize bir yurttaşlık
-      sınavı getirmiştir; daha önceki başvurularda 2008 sürümü kullanılır.
-      Herhangi bir bölümü geçemezseniz 60 ila 90 gün içinde ikinci bir hakkınız
-      olur. Yaş ve engellilik istisnaları uygulanabilir.
+      Yurttaşlık bilgisi sınavı ABD tarihi ve devlet yapısını kapsar. 20
+      Ekim 2025'te veya sonrasında yapılan başvurularda 2025 sürümü
+      uygulanır: 128 soruluk listeden 20 soruya kadar sorulur ve 12 doğru
+      yanıt gerekir. Daha önceki başvurularda 2008 sürümü kullanılır.
+      Herhangi bir bölümü geçemezseniz 60 ila 90 gün içinde ikinci bir
+      hakkınız olur. Yaş ve engellilik istisnaları uygulanabilir.
   - question: Çocuğum yurt dışında doğdu. Çocuğum zaten ABD vatandaşı mı?
     answer: >-
-      Olabilir. Yurt dışında ABD vatandaşı bir ebeveynden doğan çocuk, ebeveyn
-      o tarihte yürürlükte olan fiziksel bulunma kurallarını karşılıyorsa
-      doğumla vatandaşlık kazanmış olabilir. 18 yaşından önce green card alan
-      ve Amerika Birleşik Devletleri'nde vatandaş bir ebeveynle yaşayan çocuk
-      ise Child Citizenship Act uyarınca genellikle otomatik olarak vatandaş
+      Olabilir. Yurt dışında ABD vatandaşı bir ebeveynden doğan çocuk,
+      ebeveyn o tarihte yürürlükte olan ikamet veya fiziksel bulunma
+      kurallarını karşılıyorsa doğumla vatandaşlık kazanmış olabilir. 18
+      yaşından önce green card alan ve Amerika Birleşik Devletleri'nde
+      vatandaş bir ebeveynin velayetinde yaşayan çocuk ise Child
+      Citizenship Act uyarınca genellikle otomatik olarak vatandaş
       olmuştur. Bu talebi N-600 formu veya pasaport başvurusu yoluyla
       belgeleriz.
   - question: USCIS mülakattan sonra dosyama karar vermezse ne olur?
@@ -151,21 +157,27 @@ faq:
       göçmenlik geçmişinizi inceleriz.
   - question: Vatandaşlığa geçerken Türk veya diğer vatandaşlığımdan vazgeçmem gerekir mi?
     answer: >-
-      Hayır. ABD hukuku mevcut vatandaşlığınızdan vazgeçmenizi şart koşmaz;
-      mevcut vatandaşlığınızı koruyup korumayacağınız kendi ülkenizin hukukuna
-      bağlıdır. Türkiye çifte vatandaşlığa izin verir, ancak yurt dışında başka
-      bir vatandaşlık edinen Türk vatandaşları, yeni vatandaşlığın kayda
-      geçmesi için bir konsolosluk aracılığıyla Türk makamlarına bildirimde
-      bulunmalıdır. Türk vatandaşlığından çıkmayı seçenler, Türkiye'deki pek
-      çok hakkını korumak için Mavi Kart'a başvurabilir.
+      Hayır. ABD hukuku mevcut vatandaşlığınızdan vazgeçmenizi şart
+      koşmaz; mevcut vatandaşlığınızı koruyup korumayacağınız kendi
+      ülkenizin hukukuna bağlıdır. Türkiye çifte vatandaşlığa izin verir,
+      ancak yurt dışında başka bir vatandaşlık edinen Türk vatandaşları,
+      yeni vatandaşlığın kayda geçmesi için bir konsolosluk aracılığıyla
+      Türk makamlarına bildirimde bulunmalıdır. Doğumla Türk vatandaşı
+      olup izin alarak vatandaşlıktan çıkanlar, Türkiye'deki pek çok
+      hakkını korumak için Mavi Kart'a başvurabilir.
   - question: Selective Service kaydı yaptırmadıysam başvurabilir miyim?
     answer: >-
-      Genellikle evet. 18 ile 26 yaş arasında Amerika Birleşik Devletleri'nde
-      yaşamış erkeklerin kayıt yaptırması gerekiyordu. Artık kanuni sürenin
-      dışındaysanız, ki bu beş yıl kuralında genellikle 31 yaştır, kayıt
-      yaptırmamış olmanız iyi ahlaki karakter döneminin dışında kalır. Daha
-      gençseniz, Selective Service System'den alınan bir durum bilgi mektubuyla
-      kayıt yaptırmamanın bilerek ve isteyerek olmadığını belgeleriz.
+      Genellikle evet. 18 Aralık 2000'de veya sonrasında doğan erkeklerin
+      neredeyse tamamı artık otomatik olarak kaydedilir. Daha önce doğmuş olup 18 ile 26
+      yaş arasında Amerika Birleşik Devletleri'nde yaşamış erkeklerin ise
+      genellikle kendilerinin kayıt yaptırması gerekiyordu. Artık kanuni
+      sürenin dışındaysanız, ki bu beş yıl kuralında genellikle 31 yaştır,
+      kayıt yaptırmamış olmanız iyi ahlaki karakter döneminin dışında
+      kalır. Daha gençseniz, kayıt yaptırmamanın bilerek ve isteyerek
+      olmadığını sizin göstermeniz gerekir. Selective Service System 30
+      Haziran 2026'dan beri durum bilgi mektubu vermediği için bunu artık
+      kendi beyanınıza ve belgelerinize dayandırmanız gerekir;
+      hazırlanmalarına yardımcı oluruz.
 seo:
   title: "Vatandaşlık ve Vatandaşlığa Geçiş Avukatı | N-400"
   description: >-

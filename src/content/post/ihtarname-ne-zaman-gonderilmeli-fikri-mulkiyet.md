@@ -11,6 +11,7 @@ tags:
   - IP Litigation
 image: ~/assets/images/practice-areas/patent-agreement.jpg
 publishDate: 2026-09-11T14:11:43.799-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cease and Desist İhtarnamesi Göndermek: Ne Zaman, Nasıl?"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     Fikri mülkiyet ihlalinde cease and desist ihtarnamesi ne zaman gönderilmeli: önce neler doğrulanmalı, mektup neleri içermeli, riskler ve sonrası.
 ---
-Bir cease and desist ihtarnamesini (cease and desist letter); hakkın sahibi olduğunuzu doğruladığınızda, ihlali belgelediğinizde, ne istediğinize karar verdiğinizde ve karşı tarafın size karşı ilk davayı açmasına hazır olduğunuzda gönderin. Bu dört unsurdan biri eksikse mektup erkendir. İhlal uyuşmazlıklarının çoğu dava açılmadan mektup aşamasında çözülür; mektubun fikri mülkiyet haklarının korunmasında en çok iş gören araç olmasının nedeni budur. Ancak tescilsiz bir telif hakkına dayanarak ya da daha güçlü mali imkânlara ve hazırda bekleyen bir tespit davası avukatına sahip bir alıcıya gönderilen mektup, kazandırdığından çok daha fazlasına mal olabilir. CLP'nin [fikri mülkiyet hakkı koruma ve uyuşmazlık çözümü ekibi](/tr/practice-area/key-services/ip-litigation-and-dispute-resolution), talep mektuplarını ancak aşağıdaki kontroller yapıldıktan sonra gönderir.
+Bir cease and desist ihtarnamesini (cease and desist letter); hakkın sahibi olduğunuzu doğruladığınızda, ihlali belgelediğinizde, ne istediğinize karar verdiğinizde ve karşı tarafın size karşı ilk davayı açmasına hazır olduğunuzda gönderin. Bu dört unsurdan biri eksikse mektup erkendir. Birçok ihlal uyuşmazlığı dava açılmadan mektup aşamasında çözülür; mektubun fikri mülkiyet haklarının korunmasında en çok iş gören araç olmasının nedeni budur. Ancak tescilsiz bir telif hakkına dayanarak ya da daha güçlü mali imkânlara ve hazırda bekleyen bir tespit davası avukatına sahip bir alıcıya gönderilen mektup, kazandırdığından çok daha fazlasına mal olabilir. CLP'nin [fikri mülkiyet hakkı koruma ve uyuşmazlık çözümü ekibi](/tr/practice-area/key-services/ip-litigation-and-dispute-resolution), talep mektuplarını ancak aşağıdaki kontroller yapıldıktan sonra gönderir.
 
 ## Hakkın sahibi olduğunuzu ve hakkı ileri sürebileceğinizi doğrulayın
 
-Yazmadan önce hak zincirini (chain of title) doğrulayın. Bir markada tescil, mektubu gönderen kuruluş adına olmalı, yürürlükte bulunmalı ve alıcının sattıklarına yakın mal veya hizmetleri kapsamalıdır. Tescil olmadan tescilsiz (common law) marka haklarına dayanıyorsanız, kullanım önceliğini ve itibarınızın coğrafi kapsamını ispatlamaya hazır olun. Telif hakkında eserin tescilli olup olmadığını kontrol edin. Bir ABD eseri, tescil belgesi düzenlenene kadar bir davanın dayanağı olamaz; kanuni tazminat ve avukatlık ücreti ise yalnızca tescil ihlalden önce yapılmışsa veya ilk yayından itibaren üç ay içinde gerçekleşmişse talep edilebilir. Tescilsiz bir esere dayanarak dava tehdidinde bulunan bir mektup, hemen yerine getiremeyeceğiniz bir tehdittir ve deneyimli alıcılar bunu bilir. Zamanlama kurallarını [telif hakkı otomatik doğsa da tescilin neden önemli olduğunu](/tr/telif-hakki-tescilinin-avantajlari) anlattığımız yazıda açıklıyoruz. Eser tescilsizse önce başvuru yapın ve dava ihtimali yüksekse özel işlem (special handling) seçeneğini değerlendirin.
+Yazmadan önce hak zincirini (chain of title) doğrulayın. Bir markada tescil, mektubu gönderen kuruluş adına olmalı, yürürlükte bulunmalı ve alıcının sattıklarına yakın mal veya hizmetleri kapsamalıdır. Tescil olmadan tescilsiz (common law) marka haklarına dayanıyorsanız, kullanım önceliğini ve itibarınızın coğrafi kapsamını ispatlamaya hazır olun. Telif hakkında eserin tescilli olup olmadığını kontrol edin. Bir ABD eseri, [Telif Hakkı Ofisi (Copyright Office) onu tescil edene veya tescili reddedene kadar](https://www.copyright.gov/title17/92chap4.html#411) federal bir davanın dayanağı olamaz; mahkemede kanuni tazminat ve avukatlık ücreti ise yalnızca tescil ihlalden önce yapılmışsa veya ilk yayından itibaren üç ay içinde gerçekleşmişse talep edilebilir. Tescilsiz bir ABD eserine dayanarak dava tehdidinde bulunan bir mektup, hemen yerine getiremeyeceğiniz bir tehdittir ve deneyimli alıcılar bunu bilir. Zamanlama kurallarını [telif hakkı otomatik doğsa da tescilin neden önemli olduğunu](/tr/telif-hakki-tescilinin-avantajlari) anlattığımız yazıda açıklıyoruz. Eser tescilsizse önce başvuru yapın ve dava ihtimali yüksekse özel işlem (special handling) seçeneğini değerlendirin.
 
 Yükleniciler tarafından yaratılan eserlerde imzalı bir devir sözleşmesinin bulunduğunu teyit edin. Uyuşmazlığın ortasında logoyu tasarlayan serbest çalışanın hâlâ logonun sahibi olduğunu öğrenmek kötü bir andır.
 
@@ -42,11 +43,11 @@ Net bir hedefi olmayan mektup belirsiz bir cevap doğurur. Olağan hedefler şun
 
 Mektup gönderilmeden önce üç risk hakkında karar verilmelidir.
 
-Tespit davası riski. Makul bir dava endişesi yaratan bir mektup, alıcıya kendi mahkemesinde, bir hâkimden ihlal etmediğinin tespit edilmesini isteyen bir tespit davası (declaratory judgment action) açma ehliyeti verir. Bu durumda onların takviminde, onların seçtiği yerde dava yürütürsünüz. Daha yumuşak bir dil riski azaltır ama ortadan kaldırmaz; bazen doğru cevap, kendi davanızı önce açıp mektubu dava dilekçesiyle birlikte göndermektir. Marka sahipleri ek bir riskle, kendi tescillerine yönelik bir karşı saldırıyla karşı karşıyadır; bunu [önce marka ihtarnamesi gönderilip gönderilmemesi gerektiğini](/tr/marka-ihtarnamesi-gondermenin-riskleri) ele aldığımız yazıda anlatıyoruz.
+Tespit davası riski. Mektup, tüm koşullarla birlikte değerlendirildiğinde [gerçek ve güncel bir uyuşmazlık](https://www.law.cornell.edu/supremecourt/text/05-608) yaratıyorsa, alıcı sizden önce davranıp bir hâkimden ihlal etmediğinin tespit edilmesini isteyen bir tespit davası (declaratory judgment action) açabilir. Bu durumda onların takvimine göre, onların seçtiği yerde dava yürütmek zorunda kalabilirsiniz; ancak [tek başına bir mektup çoğu zaman](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/11/24/25-2105.pdf) alıcının eyaletindeki mahkemeye sizin üzerinizde yargı yetkisi vermeye yetmez. Daha yumuşak bir dil riski azaltır ama ortadan kaldırmaz; bazen doğru cevap, kendi davanızı önce açıp mektubu dava dilekçesiyle birlikte göndermektir. Marka sahipleri ek bir riskle, kendi tescillerine yönelik bir karşı saldırıyla karşı karşıyadır; bunu [önce marka ihtarnamesi gönderilip gönderilmemesi gerektiğini](/tr/marka-ihtarnamesi-gondermenin-riskleri) ele aldığımız yazıda anlatıyoruz.
 
 İtibar riski. Bireylere, küçük işletmelere, hayranlara veya eleştirmenlere gönderilen mektuplar çoğu zaman kamuoyuyla paylaşılır ve sert bir mektup uyuşmazlığa ihlalin kendisinin hiç çekmediği kadar dikkat çekebilir. Üslubu alıcıya göre ayarlayın: bir sahte ürün satıcısı ile logonuzu bir hayran sayfasında kullanan bir hobi meraklısı farklı mektupları hak eder.
 
-İkrar riski. Mektupta haklarınızın kapsamı, kullanım tarihleriniz veya pazara bakışınız hakkında yaptığınız beyanlar delil keşfi (discovery) kapsamında karşı tarafa açılabilir ve sizi bağlar. Yalnızca ispatlayabileceğiniz şeyleri söyleyin.
+İkrar riski. Mektupta haklarınızın kapsamı, kullanım tarihleriniz veya pazara bakışınız hakkında yaptığınız beyanlar delil keşfi (discovery) yoluyla elde edilebilir ve aleyhinize kullanılabilir. Yalnızca ispatlayabileceğiniz şeyleri söyleyin.
 
 ## Cease and desist ihtarnamesi neleri içermeli
 
@@ -59,7 +60,7 @@ Talep mektubu bir makale değil, kısa bir hukuki belgedir:
 - Delillerin korunması talebi.
 - Tüm hakların ve hukuki çarelerin saklı tutulması.
 
-Mektup doğru tüzel kişiye hitaben yazılmalı ve teslimi ispatlayacak şekilde gönderilmelidir. Abartılı tazminat iddialarından, kişisel saldırılardan ve bazı yargı bölgelerinde bir hukuk davasında avantaj elde etmek amacıyla kullanıldığında hukuka aykırı sayılan cezai kovuşturma tehditlerinden kaçınmalıdır.
+Mektup doğru tüzel kişiye hitaben yazılmalı ve teslimi ispatlayacak şekilde gönderilmelidir. Abartılı tazminat iddialarından, kişisel saldırılardan ve bazı yargı bölgelerinde bir hukuk davasında avantaj elde etmek amacıyla kullanıldığında uygunsuz sayılan cezai kovuşturma tehditlerinden kaçınmalıdır.
 
 ## Daha iyi işleyebilecek alternatifler
 

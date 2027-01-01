@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-22T16:58:00.579-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cláusula de limitação de responsabilidade explicada"
   description: >-
@@ -26,7 +27,7 @@ Uma cláusula de limitação de responsabilidade costuma ter três frases e deci
 
 O teto define o valor máximo que uma parte pode ser condenada a pagar por reclamações decorrentes do contrato, independentemente do tamanho do prejuízo real. As estruturas mais comuns são um teto igual aos valores pagos ou devidos nos doze meses anteriores à reclamação, um valor fixo em dólares ou um múltiplo dos valores anuais. Os fornecedores preferem o teto baseado nos valores do contrato, porque ele acompanha o tamanho do negócio. Os clientes preferem um valor fixo ou um múltiplo, porque uma ferramenta de software barata que guarda dados de clientes torna sem sentido um teto baseado nos valores pagos.
 
-A expressão "decorrentes deste Contrato ou a ele relacionadas" (arising out of or relating to this Agreement) abrange igualmente reclamações contratuais, extracontratuais e legais. Um teto "agregado" vale para todas as reclamações durante toda a vigência do contrato; um teto "por reclamação" se renova a cada vez.
+A expressão "decorrentes deste Contrato ou a ele relacionadas" (arising out of or relating to this Agreement) busca abranger igualmente reclamações contratuais, extracontratuais e legais, embora a lei não permita limitar todas as reclamações. Um teto "agregado" vale para todas as reclamações durante toda a vigência do contrato; um teto "por reclamação" se renova a cada vez.
 
 ## A renúncia a danos consequenciais
 
@@ -62,11 +63,11 @@ Uma parte não deve aceitar uma exposição que não consegue segurar, e os limi
 
 ## Onde termina a exequibilidade
 
-Os tribunais em geral aplicam cláusulas de limitação de responsabilidade entre partes comerciais sofisticadas. Os limites são definidos pela ordem pública e variam de estado para estado. Muitos estados, incluindo New York, não aplicam uma cláusula que proteja uma parte das consequências da própria culpa grave, conduta dolosa ou fraude, seja qual for a redação do contrato. Cláusulas impostas a uma parte sem nenhuma capacidade de negociação enfrentam questionamentos por abusividade (unconscionability). E um teto que deixa uma parte sem nenhum remédio efetivo pode ser atacado sob o argumento de que o remédio exclusivo do contrato falhou em seu propósito essencial.
+Os tribunais em geral aplicam cláusulas de limitação de responsabilidade entre partes comerciais sofisticadas. Os limites são definidos pela lei e pela ordem pública e variam de estado para estado. Em New York, por exemplo, uma cláusula que exclui a responsabilidade ou a [limita a um valor simbólico](https://www.law.cornell.edu/nyctap/079_0540.htm) não protege uma parte das consequências da própria culpa grave, conduta dolosa ou fraude, seja qual for a redação do contrato. Em contratos de construção, a [Virginia](https://law.lis.virginia.gov/vacode/title11/chapter1/section11-4.1/) e [New York](https://www.nysenate.gov/legislation/laws/GOB/5-322.1) consideram nula a cláusula que faz o empreiteiro pagar por lesões ou danos causados pela negligência da outra parte. Cláusulas impostas a uma parte sem nenhuma capacidade de negociação podem enfrentar questionamentos por abusividade (unconscionability). E um teto que deixa uma parte sem nenhum remédio efetivo pode ser atacado sob o argumento de que o remédio exclusivo do contrato falhou em seu propósito essencial.
 
-Na prática, um teto redigido com clareza e com exceções razoáveis se sustenta. Quando um inadimplemento de fato acontece, a primeira coisa que o advogado lê é esta cláusula, e é por isso que nosso artigo sobre [o que fazer quando a outra parte descumpre o contrato](/pt/quebra-de-contrato-o-que-fazer) começa por ela, e por isso que nossa equipe de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) a destaca em toda revisão.
+Na prática, um teto redigido com clareza e com exceções razoáveis costuma se sustentar. Quando um inadimplemento de fato acontece, a primeira coisa que o advogado lê é esta cláusula, e é por isso que nosso artigo sobre [o que fazer quando a outra parte descumpre o contrato](/pt/quebra-de-contrato-o-que-fazer) começa por ela, e por isso que nossa equipe de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) a destaca em toda revisão.
 
-Se os termos de responsabilidade e de indenização de uma contraparte não correspondem ao risco que você está de fato assumindo, a Capitol Law Partners pode reestruturá-los para que o teto, as exceções e a indenização protejam você em conjunto. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se os termos de responsabilidade e de indenização de uma contraparte não correspondem ao risco que você está de fato assumindo, leve a minuta ao nosso escritório de [New York](/pt/locations/new-york). Podemos reestruturá-los para que o teto, as exceções e a indenização protejam você em conjunto. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

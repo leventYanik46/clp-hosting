@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-27T12:07:13.413-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-1B1 Visa Application: LCA, DS-160, and the Interview"
   description: >-
@@ -20,17 +21,17 @@ seo:
   description: >-
     The H-1B1 visa application in order: the employer's LCA, your documents, the DS-160 and consular interview, entry on a one-year I-94, and the in-country route.
 ---
-An H-1B1 visa application usually never touches USCIS. If you are a citizen of Chile or Singapore applying from abroad, your employer certifies a Labor Condition Application with the Department of Labor, you apply for the visa directly at a U.S. embassy or consulate, and you enter the United States for up to one year. The petition stage that slows down H-1B cases does not exist on this route. Our [H-1B1 visa services for Chilean and Singaporean professionals](/practice-area/key-services/h-1b1-visa) cover both the consular route and the in-country route through Form I-129. This guide walks through the steps in the order they happen.
+An H-1B1 visa application usually never touches USCIS. If you are a citizen of Chile or Singapore applying from abroad, your employer gets a Labor Condition Application certified by the Department of Labor, you apply for the visa directly at a U.S. embassy or consulate, and you enter the United States for up to one year. The petition stage that slows down H-1B cases does not exist on this route. Our [H-1B1 visa services for Chilean and Singaporean professionals](/practice-area/key-services/h-1b1-visa) cover both the consular route and the in-country route through Form I-129. This guide walks through the steps in the order they happen.
 
 ## Before you start: confirm the H-1B1 fits
 
 The H-1B1 requires citizenship of Chile or Singapore, a U.S. employer offering a specialty occupation, a bachelor's degree or equivalent in a related field, and an intent to depart when your stay ends. If any one of those is uncertain, settle it first. A refused application stays in your record and must be explained in every later one, which makes a refusal far more expensive than a delay. Our article on [H-1B1 visa requirements](/h-1b1-visa-requirements-chile-singapore) covers each element in detail.
 
-## Step 1: The employer certifies the LCA
+## Step 1: The employer gets the LCA certified
 
 The employer files Form ETA-9035 in the Department of Labor's FLAG system and selects the H-1B1 Chile or H-1B1 Singapore classification. That selection matters. An LCA certified under the plain H-1B classification will not support an H-1B1 visa, and the mistake is easy to make because the forms look identical.
 
-On the LCA, the employer attests that it will pay the higher of the prevailing wage or the actual wage paid to similar workers, that the hire will not harm the working conditions of U.S. employees in the same role, and that it has given notice of the filing at the worksite, either by physical posting or electronically. It must also keep a public access file with the LCA and the documentation behind the wage it chose.
+On the LCA, the employer attests that it will pay the higher of the prevailing wage or the actual wage paid to similar workers, that the hire will not harm the working conditions of U.S. employees in the same role, and that it has given notice of the filing at the worksite, either by physical posting or electronically. LCAs filed on or after February 9, 2027 that use the Department's wage survey must meet [higher wage levels](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm). The employer must also keep a public access file with the LCA and the documentation behind the wage it chose.
 
 LCA review is usually the fastest part of the process. The exception is a first-time filer, whose Federal Employer Identification Number must be verified in FLAG before an LCA can be submitted. Start that verification as soon as the offer is signed.
 
@@ -42,7 +43,8 @@ Consular officers decide H-1B1 cases on the papers in front of them and a short 
 - The certified LCA, signed by the employer
 - An offer letter stating the job title, duties, salary, worksite, start date, and the degree the role requires
 - Your degree certificates and transcripts, with a credential evaluation if the program was shorter than four years or the field name does not translate cleanly
-- Your resume, and any professional license the role requires or proof that you are eligible for one
+- Your resume, and any U.S. professional license you already hold for the role (the visa [cannot be refused only because the license is missing](https://fam.state.gov/fam/09FAM/09FAM040210.html))
+- Proof that the employer has paid any fee that applies to the hire
 - Evidence of your plans after the assignment, if your situation might prompt questions about intent
 
 The offer letter and the LCA must tell the same story. Same title, same salary, same worksite, same start date.
@@ -51,7 +53,7 @@ The offer letter and the LCA must tell the same story. Same title, same salary, 
 
 Complete the online DS-160 and select the H-1B1 classification for your nationality. Copy the employer's name, address, and the job details from the LCA rather than from memory. Then pay the visa application fee and book an interview. Check the State Department's reciprocity information for your nationality as well, because some visa categories carry an additional issuance fee for certain countries.
 
-Most applicants apply at the U.S. Embassy in Santiago or Singapore. Applying in a third country is sometimes possible, but each post sets its own policy on third-country nationals, and you carry the risk of waiting abroad if the case is held for review.
+Most applicants apply at the U.S. Embassy in Santiago or Singapore. The State Department tells applicants to apply [in the country where they are citizens or live](https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html). Elsewhere the visa can be harder to get, and you carry the risk of waiting abroad if the case is held for review.
 
 ## Step 4: The interview
 
@@ -67,7 +69,7 @@ Your spouse and children can accompany you in H-4 status. They may study, but an
 
 ## Applying from inside the United States
 
-If you are already in the United States in valid status, for example on F-1 OPT, your employer can file Form I-129 with the certified LCA and request a change of status to H-1B1. Premium processing is available. You cannot start the H-1B1 job until USCIS approves the request, and you should not travel while it is pending, since leaving the country abandons a change of status. Approval gives you status, not a visa stamp; on your next trip abroad you will need to apply at a consulate before returning. Our [change and extension of status](/practice-area/key-services/change-and-extension-of-status) page explains how we decide between the two routes.
+If you are already in the United States in valid status, for example on F-1 OPT, your employer can file Form I-129 with the certified LCA and request a change of status to H-1B1. This route is closed to anyone who entered on ESTA. USCIS [does not offer premium processing](https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing) for the H-1B1, and the cap-gap rule, which lets some graduates keep working until an H-1B begins, does not cover it, so you may have to stop working when OPT ends. You cannot start the H-1B1 job until USCIS approves the request, and you should not travel while it is pending, since leaving the country abandons a change of status. Approval gives you status, not a visa stamp; on your next trip abroad you will normally need to apply at a consulate before returning. Our [change and extension of status](/practice-area/key-services/change-and-extension-of-status) page explains how we decide between the two routes.
 
 ## Where H-1B1 applications go wrong
 

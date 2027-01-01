@@ -11,6 +11,7 @@ tags:
   - Treaty Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-24T09:17:37.899-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Visa E-1 ou E-2 : commerce ou investissement ?"
   description: >-
@@ -20,23 +21,23 @@ seo:
   description: >-
     Visa E-1 ou E-2 : ce que vérifie chaque visa de traité, qui est admissible, personnel et conjoints, et comment choisir si la société commerce et investit.
 ---
-Le choix entre visa E-1 ou E-2 est plus simple qu'il n'y paraît, car les deux visas partagent presque toutes leurs règles, à une exception près. Le visa E-1 de négociant de traité (treaty trader) demande si votre société mène déjà un commerce substantiel, principalement avec votre pays signataire. Le visa E-2 d'investisseur de traité (treaty investor) demande si vous avez réalisé un investissement substantiel, exposé au risque, dans une entreprise américaine que vous développerez et dirigerez. Même critère de nationalité du traité, mêmes admissions de deux ans, mêmes droits pour les conjoints et les enfants. La vraie question est donc de savoir quel dossier vous pouvez prouver le plus nettement aujourd'hui, et lequel tiendra lors du renouvellement. Notre page consacrée au [visa E-1 fondé sur le commerce](/fr/practice-area/key-services/e-1-visa) traite en détail du volet commercial.
+Le choix entre visa E-1 ou E-2 est plus simple qu'il n'y paraît, car les deux visas partagent presque toutes leurs règles, à une exception près. Le visa E-1 de négociant de traité (treaty trader) demande si votre société mène déjà un commerce substantiel, principalement avec votre pays signataire. Le visa E-2 d'investisseur de traité (treaty investor) demande si vous avez réalisé un investissement substantiel, exposé au risque, dans une entreprise américaine que vous développerez et dirigerez. Même critère de nationalité du traité, mêmes admissions de deux ans au plus, mêmes droits pour les conjoints et les enfants. La vraie question est donc de savoir quel dossier vous pouvez prouver le plus nettement aujourd'hui, et lequel tiendra lors du renouvellement. Notre page consacrée au [visa E-1 fondé sur le commerce](/fr/practice-area/key-services/e-1-visa) traite en détail du volet commercial.
 
 ## Ce que l'E-1 et l'E-2 ont en commun
 
-Les deux visas exigent la nationalité du traité pour le demandeur et pour la société. Au moins 50 % de l'entreprise américaine doivent être détenus par des ressortissants du pays signataire qui vivent à l'étranger ou détiennent un statut E aux États-Unis. Les deux se demandent auprès d'un consulat avec les formulaires DS-160 et DS-156E, ou par un changement de statut au moyen du formulaire I-129 si vous êtes déjà aux États-Unis sous un statut valide.
+Les deux visas exigent la nationalité du traité pour le demandeur et pour la société. Au moins 50 % de l'entreprise américaine doivent être détenus par des ressortissants du pays signataire. Les associés qui vivent aux États-Unis doivent détenir un statut E ou être en train de l'obtenir par un changement de statut, et ceux qui vivent à l'étranger ne comptent que s'ils pourraient eux-mêmes prétendre au statut E. Les deux se demandent auprès d'un consulat avec le formulaire DS-160, ou par un changement de statut au moyen du formulaire I-129 si vous êtes déjà aux États-Unis sous un statut valide et n'êtes pas entré avec un ESTA. Au consulat, tout négociant E-1 et tout salarié E-1 ou E-2 [dépose en plus le formulaire DS-156E](https://fam.state.gov/FAM/09FAM/09FAM040209.html#M402_9_11_A) ; l'investisseur principal E-2 répond normalement à ces questions dans le DS-160.
 
-Les deux accordent une admission de deux ans à chaque entrée, sans limite de prolongations tant que l'entreprise remplit les conditions. Les deux permettent à la société de faire venir du personnel de même nationalité occupant un poste de direction, d'encadrement ou essentiel. Dans les deux cas, le conjoint est autorisé à travailler du fait même de son statut et les enfants peuvent étudier. Et dans les deux cas, vous devez avoir l'intention de partir à la fin de votre statut, ce qui ne vous empêche pas de demander plus tard une green card mais exige une planification.
+Les deux accordent une admission de deux ans au plus à chaque entrée, sans limite fixe de prolongations tant que l'entreprise remplit les conditions, même si les salariés venus uniquement pour un lancement n'en obtiennent généralement aucune. Les deux permettent à la société de faire venir du personnel de même nationalité occupant un poste de direction, d'encadrement ou essentiel. Dans les deux cas, le conjoint est autorisé à travailler du fait même de son statut et les enfants peuvent étudier. Et dans les deux cas, vous devez avoir l'intention de partir à la fin de votre statut, ce qui ne vous empêche pas de demander plus tard une green card mais exige une planification.
 
 ## La différence essentielle : commerce ou investissement
 
 L'E-1 évalue le commerce. Votre société doit déjà échanger des biens, des services ou de la technologie par-delà la frontière contre paiement, selon un flux continu comportant de nombreuses transactions, et plus de la moitié de son commerce international doit se faire avec le pays signataire. Aucun investissement n'est exigé. Vous pourriez exploiter une petite société d'importation depuis un entrepôt loué, avec un capital modeste, et être admissible si le commerce est bien là.
 
-L'E-2 évalue l'investissement. Vous devez avoir engagé des fonds dans l'entreprise, pour un montant substantiel au regard de son coût total, et l'entreprise ne doit pas être marginale. Le commerce n'entre pas en ligne de compte. Une entreprise qui n'a pas encore ouvert peut être admissible si l'argent est dépensé ou engagé de façon irrévocable et si le plan démontre une croissance. Notre page consacrée au [visa E-2 d'investisseur de traité](/fr/practice-area/key-services/e-2-visa) décrit le critère de l'investissement dans son ensemble.
+L'E-2 évalue l'investissement. Vous devez avoir engagé des fonds dans l'entreprise, pour un montant substantiel au regard de son coût total, et l'entreprise ne doit pas être marginale. Le commerce n'entre pas en ligne de compte. Une entreprise qui n'a pas encore ouvert peut être admissible si l'argent est dépensé ou engagé de façon irrévocable, si l'ouverture est proche et si le plan démontre une croissance. Notre page consacrée au [visa E-2 d'investisseur de traité](/fr/practice-area/key-services/e-2-visa) décrit le critère de l'investissement dans son ensemble.
 
 ## Quel visa est le plus facile à documenter
 
-Une nouvelle entreprise oriente presque toujours vers l'E-2. L'E-1 exige un commerce existant ; une société qui n'a encore rien expédié ni facturé ne peut donc pas l'utiliser.
+Une nouvelle entreprise oriente presque toujours vers l'E-2. L'E-1 exige un commerce existant ; une société qui n'a encore rien expédié ni facturé ne peut donc pas l'utiliser, sauf si elle dispose déjà de contrats signés qui engagent les deux parties et prévoient un échange immédiat.
 
 Un importateur ou exportateur établi, qui affiche depuis des années un volume régulier, oriente souvent vers l'E-1. Il évite le traçage de l'origine des fonds propre à l'E-2, qui peut être l'aspect le plus difficile d'un dossier d'investisseur lorsque l'argent provient de multiples sources accumulées sur de nombreuses années.
 
@@ -44,7 +45,7 @@ Les sociétés de services peuvent aller dans un sens comme dans l'autre. Un cab
 
 ## Vérifiez la liste des traités pour chacun des deux
 
-Les deux visas reposent sur des dispositions conventionnelles différentes, et le Département d'État les répertorie séparément. Certains pays sont admissibles à l'E-2 mais pas à l'E-1, et quelques-uns dans le sens inverse. Vérifiez l'admissibilité de votre pays au visa précis avant de construire le dossier. Si votre pays ne figure sur aucune des deux listes, aucun de ces visas n'est accessible, et les options réalistes se déplacent vers des voies comme le L-1A ou l'EB-5.
+Les deux visas reposent sur des dispositions conventionnelles différentes, et [le Département d'État les répertorie séparément](https://fam.state.gov/FAM/09FAM/09FAM040209.html#M402_9_10). Certains pays sont admissibles à l'E-2 mais pas à l'E-1, et quelques-uns dans le sens inverse. Vérifiez l'admissibilité de votre pays au visa précis avant de construire le dossier. Si votre pays ne figure sur aucune des deux listes, aucun de ces visas n'est accessible, et les options réalistes se déplacent vers des voies comme le L-1A ou l'EB-5.
 
 ## Quand votre société remplit les conditions des deux
 

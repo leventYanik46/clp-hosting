@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-22T16:58:00.579-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Limitation of Liability Clause and Indemnity Explained"
   description: >-
@@ -26,7 +27,7 @@ A limitation of liability clause is usually three sentences long and decides mor
 
 The cap sets the maximum a party can be ordered to pay for claims arising out of the contract, regardless of how large the actual loss is. The most common structures are a cap equal to the fees paid or payable in the twelve months before the claim, a fixed dollar figure, or a multiple of annual fees. Vendors prefer the fee-based cap because it scales with the deal. Customers prefer a fixed amount or a multiple, because a cheap software tool that holds customer data makes a fee-based cap meaningless.
 
-"Arising out of or relating to this Agreement" captures contract, tort, and statutory claims alike. A cap that is "aggregate" applies across all claims for the life of the contract; a cap that is "per claim" resets each time.
+"Arising out of or relating to this Agreement" is meant to capture contract, tort, and statutory claims alike, although the law does not let every claim be limited. A cap that is "aggregate" applies across all claims for the life of the contract; a cap that is "per claim" resets each time.
 
 ## The consequential damages waiver
 
@@ -62,11 +63,11 @@ A party should not accept exposure it cannot insure, and its insurer's limits ar
 
 ## Where enforceability ends
 
-Courts generally enforce limitation of liability clauses between sophisticated commercial parties. The limits are set by public policy and vary by state. Many states, including New York, will not enforce a clause that shields a party from the consequences of its own gross negligence, willful misconduct, or fraud, regardless of the contract's wording. Clauses imposed on a party with no ability to negotiate face unconscionability challenges. And a cap that leaves a party with no meaningful remedy at all can be attacked on the ground that the contract's exclusive remedy has failed of its essential purpose.
+Courts generally enforce limitation of liability clauses between sophisticated commercial parties. The limits are set by statute and public policy and vary by state. In New York, for example, a clause that excludes liability, or [caps it at a nominal sum](https://www.law.cornell.edu/nyctap/079_0540.htm), does not protect a party from the consequences of its own gross negligence, willful misconduct, or fraud, regardless of the contract's wording. In construction contracts, [Virginia](https://law.lis.virginia.gov/vacode/title11/chapter1/section11-4.1/) and [New York](https://www.nysenate.gov/legislation/laws/GOB/5-322.1) void a clause that makes the contractor pay for injury or damage caused by the other side's negligence. Clauses imposed on a party with no ability to negotiate can face unconscionability challenges. And a cap that leaves a party with no meaningful remedy at all can be attacked on the ground that the contract's exclusive remedy has failed of its essential purpose.
 
-In practice, a clearly drafted cap with reasonable carve-outs holds up. When a breach does happen, the first thing counsel reads is this clause, which is why our post on [what to do when the other party breaches a contract](/other-party-breached-contract-next-steps) begins there, and why our [contract review and executive counsel](/practice-area/key-services/contract-review-and-executive-counsel) team flags it on every review.
+In practice, a clearly drafted cap with reasonable carve-outs usually holds up. When a breach does happen, the first thing counsel reads is this clause, which is why our post on [what to do when the other party breaches a contract](/other-party-breached-contract-next-steps) begins there, and why our [contract review and executive counsel](/practice-area/key-services/contract-review-and-executive-counsel) team flags it on every review.
 
-If a counterparty's liability and indemnity terms do not match the risk you are actually taking on, Capitol Law Partners can restructure them so the cap, the carve-outs, and the indemnity protect you together. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If a counterparty's liability and indemnity terms do not match the risk you are actually taking on, bring the draft to our [New York office](/locations/new-york). We can restructure them so the cap, the carve-outs, and the indemnity protect you together. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

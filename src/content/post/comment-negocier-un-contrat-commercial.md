@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Négocier un contrat : priorités, révisions et replis"
   description: >-
@@ -50,7 +51,7 @@ Les clauses de responsabilité sont le terrain d'échange le plus fréquent, car
 
 ## Les clauses qui méritent d'être défendues
 
-Dans la plupart des contrats commerciaux, les combats qui comptent se concentrent sur quelques points : l'objet et la réception, le calendrier de paiement et les factures contestées, les droits de résiliation et leurs déclencheurs, la répartition des responsabilités, la propriété de la propriété intellectuelle et des données, ainsi que toute clause d'exclusivité, de non-sollicitation ou de renouvellement automatique. Le droit applicable et la juridiction compétente comptent si un litige est prévisible. Presque tout le reste, des modalités de notification aux exemplaires multiples, peut généralement être accepté tel que rédigé par une contrepartie raisonnable.
+Dans la plupart des contrats commerciaux, les combats qui comptent se concentrent sur quelques points : l'objet et la réception, le calendrier de paiement et les factures contestées, les droits de résiliation et leurs déclencheurs, la répartition des responsabilités, la propriété de la propriété intellectuelle et des données, ainsi que toute clause d'exclusivité, de non-sollicitation ou de renouvellement automatique. Le droit applicable et la juridiction compétente figurent aussi sur cette liste, car les règles de l'État choisi comblent les silences du contrat. Presque tout le reste, des modalités de notification aux exemplaires multiples, peut généralement être accepté tel que rédigé par une contrepartie raisonnable.
 
 Les entreprises qui négocient régulièrement le même type de contrat devraient consigner une fois pour toutes leurs positions et leurs solutions de repli, afin que chaque négociation parte d'une base approuvée plutôt que de zéro. Nous décrivons cette approche dans notre article sur [le guide contractuel (playbook) qui accélère les accords récurrents](/fr/playbook-contractuel-pour-accords-recurrents), et l'équipe de CLP chargée de la [révision de contrats et du conseil exécutif](/fr/practice-area/key-services/contract-review-and-executive-counsel) élabore ces guides pour les clients qui traitent un volume élevé d'opérations.
 
@@ -58,9 +59,9 @@ Les entreprises qui négocient régulièrement le même type de contrat devraien
 
 Les négociations ont des rendements décroissants. Après deux ou trois allers-retours sur le document, les points restants sont généralement ceux sur lesquels les parties sont réellement en désaccord, et une nouvelle série de révisions ne les réglera pas. À ce stade, réunissez les décideurs lors d'un appel avec une courte liste des points ouverts, et réglez-les de vive voix. Les avocats peuvent ensuite formaliser le résultat en un seul tour.
 
-Renoncez lorsqu'un point impératif est refusé et que l'autre partie a montré qu'elle ne l'échangerait pas. Renoncer est aussi le signal le plus fort de toute négociation, et il ne fonctionne que si vous avez décidé à l'avance que vous étiez sérieux. Quelle que soit l'issue, ne commencez pas à exécuter avant la signature du contrat. Le travail effectué sur la base d'un projet non signé est un travail effectué selon des conditions que personne n'a acceptées, et c'est le terrain des litiges que notre équipe de [conseil juridique stratégique pour les entreprises](/fr/practice-area/key-services/strategic-legal-guidance-for-businesses) est appelée à régler après coup.
+Renoncez lorsqu'un point impératif est refusé et que l'autre partie a montré qu'elle ne l'échangerait pas. Renoncer est aussi le signal le plus fort de toute négociation, et il ne fonctionne que si vous avez décidé à l'avance que vous étiez sérieux. Quelle que soit l'issue, ne commencez pas à exécuter avant la signature du contrat. Le travail effectué sur la base d'un projet non signé laisse planer un doute sur les conditions applicables : pour les ventes de marchandises, [le comportement des parties peut suffire à former un contrat](https://law.lis.virginia.gov/vacode/title8.2/part2/section8.2-204/), et l'autre partie pourra soutenir que vous avez accepté le projet tel quel. C'est le terrain des litiges que notre équipe de [conseil juridique stratégique pour les entreprises](/fr/practice-area/key-services/strategic-legal-guidance-for-businesses) est appelée à régler après coup.
 
-Si vous avez un contrat à négocier et souhaitez une position claire sur ce qu'il faut tenir, ce qu'il faut échanger et comment le formuler, Capitol Law Partners peut mener la négociation ou épauler votre équipe en coulisses. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous avez un contrat à négocier et souhaitez une position claire sur ce qu'il faut tenir, ce qu'il faut échanger et comment le formuler, notre [bureau de Herndon, en Virginie](/fr/locations/herndon-va), peut mener la négociation ou épauler votre équipe en coulisses. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

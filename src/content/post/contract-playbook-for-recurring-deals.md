@@ -1,7 +1,7 @@
 ---
 title: "How a Contract Playbook Speeds Up Recurring Deals"
 excerpt: >-
-  If your team negotiates the same agreement every month, a contract playbook with standard positions, fallbacks, and approval rules turns weeks into days.
+  If your team negotiates the same agreement every month, a contract playbook with standard positions, fallbacks, and approval rules can turn weeks into days.
 category: Corporate & Business Law
 lang: en
 translationGroup: contract-playbook-for-recurring-deals
@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/contract-review-table.jpg
 publishDate: 2026-10-13T14:24:28.518-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Contract Playbook: Standard Positions for Recurring Deals"
   description: >-
@@ -62,7 +63,7 @@ A playbook decays. Insurance renewals change the cap you can afford. A new produ
 
 The common failures are predictable. The playbook is too long and nobody reads it. The negotiator opens with the fallback instead of the preferred position, so the fallback becomes the starting point and the next concession is below it. The playbook is applied to the counterparty's paper as if it were your template, missing clauses your form does not contain. Deviations are approved verbally and never logged, so no one knows what was given to whom. Each of these is a process problem rather than a legal one, and each is avoided by keeping the document short, training the team on how to use it, and reviewing the log quarterly.
 
-If your company signs the same agreements repeatedly and every negotiation still starts from zero, Capitol Law Partners can build a playbook and template set that lets your team close deals without waiting on legal for each redline. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If your company signs the same agreements repeatedly and every negotiation still starts from zero, Capitol Law Partners can build a playbook and template set that lets your team close deals without waiting on legal for each redline. Bring a few signed deals and your template to our [New York office](/locations/new-york). [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

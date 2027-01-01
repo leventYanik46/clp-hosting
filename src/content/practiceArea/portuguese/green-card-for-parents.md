@@ -36,32 +36,32 @@ post:
   title: "Advogado de Green Card para Pais: Petição I-130 para Pai e Mãe"
   image: ~/assets/images/practice-areas/grandmother-granddaughter.jpg
   content: |
-    <p><strong>O cidadão americano com pelo menos 21 anos pode patrocinar o green card de cada um dos pais como parente imediato, sem limite anual e sem espera no Visa Bulletin.</strong> A Capitol Law Partners prepara o I-130 de cada genitor, o pacote de ajuste de status ou do processo consular, a declaração de apoio financeiro e eventual pedido de perdão, e representa você na entrevista e em qualquer pedido de provas adicionais (RFE). Nossa página de <a href="/pt/practice-area/key-services/family-based-immigration">imigração por vínculo familiar</a> explica o sistema como um todo.</p>
+    <p><strong>O cidadão americano com pelo menos 21 anos pode patrocinar o green card de cada um dos pais como parente imediato, sem limite anual e sem espera no Visa Bulletin.</strong> A Capitol Law Partners prepara o I-130 de cada genitor, o pacote de ajuste de status ou do processo consular, a declaração de apoio financeiro e eventual pedido de perdão, e representa você na entrevista no USCIS e em qualquer pedido de provas adicionais (RFE). Nossa página de <a href="/pt/practice-area/key-services/family-based-immigration">imigração por vínculo familiar</a> explica o sistema como um todo.</p>
 
     <h2>Quem pode fazer a petição para os pais</h2>
     <h3>O filho ou a filha cidadão americano</h3>
-    <p>Só um cidadão americano com pelo menos 21 anos pode fazer a petição para pai ou mãe. Residentes permanentes não podem patrocinar os pais, então o portador de green card precisa se naturalizar primeiro; se você está perto de cumprir os requisitos, programamos o N-400 para que o I-130 seja protocolado assim que você fizer o juramento.</p>
+    <p>Só um cidadão americano com pelo menos 21 anos pode fazer a petição para pai ou mãe. Residentes permanentes não podem patrocinar os pais, então o portador de green card precisa se naturalizar primeiro; se você está perto de cumprir os requisitos, programamos o N-400 e preparamos o I-130 para que esteja pronto assim que você se tornar cidadão.</p>
     <h3>Como provar o parentesco</h3>
     <p>Para a mãe, normalmente basta sua certidão de nascimento com o nome dela. Para o pai, acrescente a certidão de casamento dos seus pais. Se eles não eram casados, demonstramos que você foi legitimado antes dos 18 anos ou que existia uma relação genuína de pai e filho antes dos 21, com provas de sustento e convivência.</p>
     <h3>Padrastos, madrastas e pais adotivos</h3>
-    <p>Padrasto ou madrasta se qualifica se o casamento que criou o vínculo ocorreu antes de você completar 18 anos. O pai ou a mãe adotivo se qualifica se a adoção foi concluída antes de você completar 16 anos e se ele teve dois anos de guarda legal e dois anos de convivência sob o mesmo teto com você.</p>
+    <p>Padrasto ou madrasta se qualifica se o casamento que criou o vínculo ocorreu antes de você completar 18 anos. O pai ou a mãe adotivo se qualifica se a adoção foi concluída antes de você completar 16 anos (ou 18, se você for irmão biológico de outra criança adotada pelo mesmo genitor) e se ele teve dois anos de guarda legal e dois anos de convivência sob o mesmo teto com você.</p>
 
     <h2>Uma petição por genitor, sem derivados</h2>
     <p>Cada genitor é um beneficiário distinto, com um Formulário I-130 próprio. Petições de parente imediato não admitem derivados, então um dos pais não pode ser incluído no caso do outro, e os outros filhos dos seus pais também não. Seus irmãos e seus próprios filhos têm categorias próprias; veja <a href="/pt/practice-area/key-services/child-green-card">green card para filhos</a> e <a href="/pt/practice-area/key-services/sibling-green-card">green card para irmãos</a>.</p>
 
     <h2>Pais fora dos Estados Unidos: processo consular</h2>
-    <p>Depois que o Serviço de Cidadania e Imigração dos EUA (USCIS) aprova o I-130, o Centro Nacional de Vistos (NVC) recebe as taxas, o DS-260, os documentos civis e as certidões de antecedentes criminais do seu pai ou mãe e o seu Formulário I-864, e agenda a entrevista na embaixada ou no consulado americano no país dele. Pouco antes da entrevista, seu genitor faz o exame médico com um médico credenciado (panel physician) e, se o visto for emitido, paga a taxa de imigrante do USCIS e entra nos Estados Unidos como residente permanente. A <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamação 10998</a> suspende a maioria dos vistos de imigrante para nacionais dos países que lista, sem exceção geral para pais de cidadãos americanos, e muitas entrevistas de visto de imigrante estão atrasadas desde agosto de 2026. Nosso <a href="/pt/locations/istanbul">escritório de Istambul</a> prepara os pais que fazem o pedido a partir da Turquia.</p>
+    <p>Depois que o Serviço de Cidadania e Imigração dos EUA (USCIS) aprova o I-130, o Centro Nacional de Vistos (NVC) recebe as taxas, o DS-260, os documentos civis e as certidões de antecedentes criminais do seu pai ou mãe e o seu Formulário I-864, e agenda a entrevista na embaixada ou no consulado americano do país de residência dele ou, a pedido, do país de nacionalidade. Pouco antes da entrevista, seu genitor faz o exame médico com um médico credenciado (panel physician) e, se o visto for emitido, paga a taxa de imigrante do USCIS e entra nos Estados Unidos como residente permanente. A <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamação 10998</a> suspende a maioria dos vistos de imigrante para nacionais dos países que lista, sem exceção geral para pais de cidadãos americanos, e muitas entrevistas de visto de imigrante estão atrasadas desde agosto de 2026. Nosso <a href="/pt/locations/istanbul">escritório de Istambul</a> prepara os pais que fazem o pedido a partir da Turquia.</p>
 
     <h2>Pais que já estão nos Estados Unidos: ajuste de status</h2>
     <h3>Depois de uma entrada legal</h3>
-    <p>O genitor que foi inspecionado e admitido normalmente pode protocolar o Formulário I-485 junto com o I-130 e permanecer nos Estados Unidos enquanto o caso tramita. Como pais de cidadãos adultos são parentes imediatos, um status vencido, uma longa permanência além do prazo (overstay) ou trabalho não autorizado não impedem o ajuste, embora possam pesar contra a aprovação, que é <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">discricionária</a>. Protocolamos ao mesmo tempo o Formulário I-765 para autorização de trabalho e o Formulário I-131 para a permissão de viagem (advance parole); o genitor que sai do país sem advance parole aprovado em geral abandona o I-485. O genitor com mais de 180 dias de permanência ilegal não deve sair, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">nem mesmo com o advance parole</a>, sem antes falar com um advogado: desde 14 de agosto de 2026, a saída gera um impedimento de três ou de dez anos, e muitos pais não têm perdão disponível, como explicamos abaixo.</p>
+    <p>O genitor que foi inspecionado e admitido, ou que recebeu parole, normalmente pode protocolar o Formulário I-485 junto com o I-130 e aguardar nos Estados Unidos enquanto o caso tramita, embora <a href="https://www.uscis.gov/policy-manual/volume-6-part-b-chapter-5">uma petição não dê status nem impeça a remoção</a>. Como pais de cidadãos adultos são parentes imediatos, um status vencido, uma longa permanência além do prazo (overstay) ou trabalho não autorizado não impedem o ajuste, embora possam pesar contra a aprovação, que é <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">discricionária</a>. Protocolamos ao mesmo tempo o Formulário I-765 para autorização de trabalho e o Formulário I-131 para a permissão de viagem (advance parole); o genitor que sai do país sem advance parole aprovado em geral abandona o I-485. O genitor com mais de 180 dias de permanência ilegal não deve sair, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">nem mesmo com o advance parole</a>, sem antes falar com um advogado: desde 14 de agosto de 2026, a saída gera um impedimento de três ou de dez anos, e muitos pais não têm perdão disponível, como explicamos abaixo.</p>
     <h3>Entrada sem inspeção</h3>
-    <p>O genitor que cruzou a fronteira sem inspeção, em regra, não pode ajustar o status, salvo se uma petição ou certificação trabalhista protocolada até 30 de abril de 2001 o proteger pela seção 245(i). Caso contrário, o processo termina em um consulado no exterior, e sair do país depois de mais de 180 dias de permanência ilegal gera um impedimento de retorno. O perdão provisório no Formulário I-601A pode relevar essa permanência ilegal antes da saída, mas exige dificuldade extrema para um cônjuge ou genitor do requerente que seja cidadão americano ou residente permanente. O filho cidadão americano não conta, por isso muitos pais não têm perdão disponível.</p>
+    <p>O genitor que cruzou a fronteira sem inspeção, em regra, não pode ajustar o status, salvo se uma petição ou certificação trabalhista protocolada até 30 de abril de 2001 o proteger pela seção 245(i). Caso contrário, o processo termina em um consulado no exterior, e sair do país depois de mais de 180 dias de permanência ilegal gera um impedimento de retorno. O perdão provisório no Formulário I-601A pode relevar essa permanência ilegal antes da saída, mas exige dificuldade extrema para um cônjuge ou genitor do requerente que seja cidadão americano ou residente permanente. O filho cidadão americano não conta, por isso muitos pais não têm perdão disponível. Além disso, o perdão <a href="https://www.uscis.gov/family/family-of-us-citizens/provisional-unlawful-presence-waivers">cobre apenas a permanência ilegal</a>: não ajuda o genitor sujeito ao impedimento permanente, aplicado a quem voltou a entrar sem inspeção depois de uma remoção ou de mais de um ano de permanência ilegal.</p>
     <h3>Cuidado com o visto de turista</h3>
     <p>O genitor que entra com visto de turista já com o plano de ficar e fazer o ajuste corre o risco de uma constatação de declaração falsa (misrepresentation), difícil de perdoar, e pode ter a entrada negada enquanto há uma petição pendente. O ajuste é adequado quando a decisão de ficar surgiu depois de uma chegada legal. Se seu pai ou sua mãe está no exterior e pretende imigrar, o processo consular costuma ser o caminho mais seguro.</p>
 
     <h2>A declaração de apoio financeiro e o encargo público</h2>
-    <p>Você assina o Formulário I-864 e precisa demonstrar renda familiar igual ou superior a 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para uma família que inclua você, seus dependentes, qualquer outra pessoa que você já patrocinou e cada genitor que está patrocinando agora. Se a renda for insuficiente, certos bens, a renda de um membro da família no Formulário I-864A ou um copatrocinador (joint sponsor) com um I-864 próprio podem cobrir a diferença; a declaração é um contrato exigível. O oficial também avalia a causa de encargo público (public charge), considerando idade, saúde, situação familiar, recursos, escolaridade e qualificações do seu genitor, de modo que cumprir o critério de renda não resolve, por si só, a questão; uma <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">nova regra</a> se aplica aos Formulários I-485 protocolados desde 18 de setembro de 2026.</p>
+    <p>Você assina um Formulário I-864 separado para cada genitor e precisa demonstrar renda familiar igual ou superior a 125% das Diretrizes Federais de Pobreza (Federal Poverty Guidelines) para uma família que inclua você, seu cônjuge, seus filhos solteiros menores de 21 anos, seus demais dependentes, o genitor indicado nesse formulário e todo residente permanente que você ainda seja obrigado a sustentar por um I-864 anterior. Se a renda for insuficiente, certos bens, a renda de um membro da família no Formulário I-864A ou um copatrocinador (joint sponsor) com um I-864 próprio podem cobrir a diferença; a declaração é um contrato exigível. O oficial também avalia a causa de encargo público (public charge), considerando idade, saúde, situação familiar, recursos, escolaridade e qualificações do seu genitor, de modo que cumprir o critério de renda não resolve, por si só, a questão; uma <a href="https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14539.htm">nova regra</a> se aplica aos Formulários I-485 protocolados desde 18 de setembro de 2026.</p>
 
     <h2>Exame médico e entrevista</h2>
     <p>O genitor que faz o ajuste nos Estados Unidos preenche o Formulário I-693 com um médico credenciado pelo USCIS (civil surgeon), incluindo as vacinas exigidas, e apresentamos o formulário junto com o I-485. O USCIS pode entrevistar você e seu genitor ou decidir com base nos documentos; casos consulares sempre incluem entrevista.</p>
@@ -69,9 +69,9 @@ post:
     <h2>Processo e prazos</h2>
     <ol>
       <li><strong>Análise de elegibilidade.</strong> Sua cidadania e idade, o parentesco, o histórico de entrada de cada genitor e qualquer questão de inadmissibilidade.</li>
-      <li><strong>Protocolo do I-130.</strong> Uma petição por genitor. O genitor que está no país após uma admissão legal protocola ao mesmo tempo o I-485, o I-765, o I-131 e o I-693.</li>
+      <li><strong>Protocolo do I-130.</strong> Uma petição por genitor. O genitor que está no país após uma admissão legal ou um parole pode protocolar ao mesmo tempo o I-485, o I-765, o I-131 e o I-693.</li>
       <li><strong>Processamento no USCIS ou etapa do NVC.</strong> Biometria e, se necessário, entrevista nos casos de ajuste; DS-260, documentos civis e I-864 nos casos consulares.</li>
-      <li><strong>Entrevista e decisão.</strong> Acompanhamos as entrevistas no USCIS, preparamos seu genitor para a entrevista consular e respondemos a qualquer pedido de provas adicionais.</li>
+      <li><strong>Entrevista e decisão.</strong> Acompanhamos as entrevistas no USCIS, preparamos seu genitor para a entrevista consular e respondemos a qualquer pedido de provas adicionais. O USCIS também pode negar, sem pedir nada antes, um pedido em que faltem provas obrigatórias.</li>
       <li><strong>Residência permanente.</strong> Não há espera por data de prioridade; o prazo depende dos tempos de processamento atuais do USCIS, do NVC e do consulado.</li>
     </ol>
 
@@ -86,7 +86,7 @@ post:
     <ul>
       <li>Pai que não consta da certidão de nascimento, sem um plano para provar o parentesco.</li>
       <li>Entrada sem inspeção, ordem de remoção anterior ou declaração falsa descoberta depois do protocolo do I-485.</li>
-      <li>Caso parado além dos prazos normais de processamento. Se o USCIS ou o consulado não avança, uma ação de <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus em imigração</a> pode obrigar o órgão a decidir.</li>
+      <li>Caso parado além dos prazos normais de processamento. Se o USCIS ou o consulado não avança, uma ação de <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus em imigração</a> pode pedir que um juiz federal ordene uma decisão.</li>
     </ul>
 
     <h2>Por que a Capitol Law Partners</h2>
@@ -96,7 +96,7 @@ post:
     <ul>
       <li><a href="/pt/como-obter-o-green-card-para-seus-pais">Como obter o green card para seus pais</a></li>
       <li><a href="/pt/maneiras-mais-rapidas-de-obter-o-green-card-nos-eua">As maneiras mais rápidas de obter o green card nos EUA</a></li>
-      <li><a href="/pt/processo-do-green-card-nos-estados-unidos-guia-passo-a-passo">Guia passo a passo do processo de green card nos Estados Unidos</a></li>
+      <li><a href="/pt/processo-consular-para-pais-no-exterior">Como funciona o processo consular para pais que moram no exterior</a></li>
     </ul>
 
     <h2>Comece o caso de green card do seu pai ou da sua mãe</h2>
@@ -123,13 +123,14 @@ faq:
       Em geral, sim. Pais de cidadãos americanos adultos são parentes imediatos,
       e a permanência além do prazo após uma admissão legal não impede o ajuste
       de status, embora a aprovação seja discricionária. Protocolamos o I-130 e
-      o I-485 juntos e seu genitor permanece nos Estados Unidos enquanto o caso
-      tramita, com possibilidade de autorização de trabalho. O genitor com mais
-      de 180 dias de permanência ilegal não deve viajar sem orientação jurídica,
-      nem mesmo com o advance parole, porque sair gera um impedimento de três ou
-      de dez anos. A análise muda se ele entrou sem inspeção, tem ordem de
-      remoção anterior ou fez alguma declaração falsa na entrada, por isso
-      revisamos todo o histórico primeiro.
+      o I-485 juntos e seu genitor pode aguardar nos Estados Unidos enquanto o
+      caso tramita, com possibilidade de autorização de trabalho, embora uma
+      petição não impeça, por si só, a remoção. O genitor com mais de 180 dias
+      de permanência ilegal não deve viajar sem orientação jurídica, nem mesmo
+      com o advance parole, porque sair gera um impedimento de três ou de dez
+      anos. A análise muda se ele entrou sem inspeção, tem ordem de remoção
+      anterior ou fez alguma declaração falsa na entrada, por isso revisamos
+      todo o histórico primeiro.
   - question: Meu pai ou minha mãe entrou nos Estados Unidos sem inspeção. Ainda pode obter o green card?
     answer: >-
       Em regra, não por ajuste de status, salvo se uma petição ou certificação
@@ -139,7 +140,9 @@ faq:
       retorno. O perdão provisório I-601A pode resolver esse impedimento, mas
       exige dificuldade extrema para um cônjuge ou genitor do seu pai ou mãe que
       seja cidadão americano ou residente permanente; você, como filho, não
-      conta.
+      conta. O perdão também não cobre o impedimento permanente, aplicado ao
+      genitor que voltou a entrar sem inspeção depois de uma remoção ou de mais
+      de um ano de permanência ilegal.
   - question: Meu pai ou minha mãe deve vir aos Estados Unidos com visto de turista e fazer o pedido aqui?
     answer: >-
       Em geral, desaconselhamos. Entrar com visto de turista já com o plano de
@@ -151,11 +154,13 @@ faq:
       seguro.
   - question: Quanto preciso ganhar para patrocinar meus pais?
     answer: >-
-      Você assina o Formulário I-864 e precisa demonstrar renda familiar igual
-      ou superior a 125% das Diretrizes Federais de Pobreza para uma família que
-      inclua você, seus dependentes, qualquer pessoa que você já patrocinou e
-      cada genitor que está patrocinando agora. Se a renda for insuficiente,
-      certos bens, a renda de um membro da família no Formulário I-864A ou um
+      Você assina um Formulário I-864 separado para cada genitor e precisa
+      demonstrar renda familiar igual ou superior a 125% das Diretrizes Federais
+      de Pobreza para uma família que inclua você, seu cônjuge, seus filhos
+      solteiros menores de 21 anos, seus demais dependentes, o genitor indicado
+      nesse formulário e todo residente permanente que você ainda seja obrigado
+      a sustentar por um I-864 anterior. Se a renda for insuficiente, certos
+      bens, a renda de um membro da família no Formulário I-864A ou um
       copatrocinador com um I-864 próprio podem cobrir a diferença. A declaração
       é um contrato exigível, por isso explicamos as obrigações antes de
       qualquer assinatura.
@@ -165,18 +170,18 @@ faq:
       seu genitor biológico ocorreu antes de você completar 18 anos, e o vínculo
       pode subsistir após a morte desse genitor ou o divórcio se continuar de
       fato. O pai ou a mãe adotivo se qualifica se a adoção foi concluída antes
-      de você completar 16 anos e se ele teve dois anos de guarda legal e dois
-      anos de convivência com você. Documentamos as datas com cuidado, porque
-      são elas que decidem o caso.
+      de você completar 16 anos (18, no caso de certos irmãos biológicos) e se
+      ele teve dois anos de guarda legal e dois anos de convivência com você.
+      Documentamos as datas com cuidado, porque são elas que decidem o caso.
   - question: Quanto tempo leva o green card para pais?
     answer: >-
       Pais de cidadãos americanos são parentes imediatos, então não há limite
       anual nem espera por data de prioridade no Visa Bulletin. O caso anda na
       velocidade em que o USCIS, o Centro Nacional de Vistos e o consulado o
-      processam, e esses prazos mudam de ano para ano. Um pedido completo, com
-      o exame médico e a declaração de apoio financeiro incluídos, evita os
-      atrasos mais comuns. Damos uma estimativa realista já no primeiro
-      atendimento, com base nos prazos publicados.
+      processam, e esses prazos mudam de ano para ano. Um pedido completo, com o
+      exame médico e a declaração de apoio financeiro incluídos, ajuda a evitar
+      atrasos comuns. Damos uma estimativa realista já no primeiro atendimento,
+      com base nos prazos publicados.
 seo:
   title: "Advogado de Green Card para Pais | Petição I-130 para Pais"
   description: >-
@@ -203,5 +208,4 @@ seo:
       - /pt/documentos-do-i-130-para-pais
       - /pt/como-obter-o-green-card-para-seus-pais
       - /pt/maneiras-mais-rapidas-de-obter-o-green-card-nos-eua
-      - /pt/processo-do-green-card-nos-estados-unidos-guia-passo-a-passo
 ---

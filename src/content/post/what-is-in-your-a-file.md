@@ -11,20 +11,21 @@ tags:
   - FOIA
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-09-10T09:24:29.133-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "A-File Contents: What USCIS Keeps on You"
   description: >-
-    Your A-file holds every application, decision, sworn statement and order in your immigration history. What is in it, how to get it, and what to look for.
+    Your A-file holds the applications, decisions, sworn statements and orders of your immigration history. What is in it, how to get it, and what to look for.
 seo:
   title: "A-File Contents: What USCIS Keeps on You"
   description: >-
-    Your A-file holds every application, decision, sworn statement and order in your immigration history. What is in it, how to get it, and what to look for.
+    Your A-file holds the applications, decisions, sworn statements and orders of your immigration history. What is in it, how to get it, and what to look for.
 ---
-The A-file is the government's memory of your immigration life, and it remembers things you may have forgotten or never knew. Every application you or anyone else filed on your behalf, every decision, every statement you signed at a border or in an interview, and every order an immigration judge entered against you lives in that file. Before you file for naturalization, a waiver, asylum or a green card, the question is not whether USCIS will read your A-file. It will. The question is whether you have read it first. Capitol Law Partners obtains and reviews A-files through its [FOIA requests practice](/practice-area/key-services/foia-requests) as the first step in most complex cases.
+The A-file is the government's memory of your immigration life, and it remembers things you may have forgotten or never knew. The applications you or anyone else filed on your behalf, the decisions on them, the statements you signed at a border or in an interview, and the orders an immigration judge entered against you generally end up in that file. Before you file for naturalization, a waiver, asylum or a green card, the question is not whether USCIS will read your A-file. It will. The question is whether you have read it first. Capitol Law Partners obtains and reviews A-files through its [FOIA requests practice](/practice-area/key-services/foia-requests) as the first step in most complex cases.
 
 ## What an A-file is
 
-The Alien File is the consolidated record USCIS maintains for each noncitizen, identified by an A-number, the seven to nine digit number that appears on green cards, work permits and Notices to Appear. The file is opened the first time a person has a recorded contact with immigration authorities that generates a case: a petition filed for them, an application they file, an apprehension, or an immigration court proceeding. It then follows the person for life, absorbing records created by USCIS, its predecessor agency, CBP, ICE and, in part, consulates. Once a person naturalizes, the file is closed but not destroyed.
+The Alien File is the [official record of a person's immigration history](https://www.govinfo.gov/content/pkg/FR-2017-09-18/html/2017-19365.htm). USCIS maintains it for noncitizens who have an A-number, the seven to nine digit number that appears on green cards, work permits and Notices to Appear. The file is usually opened the first time a person has a recorded contact with immigration authorities that generates a case: a petition filed for them, an application they file, an apprehension, or an immigration court proceeding. It then follows the person for life, absorbing records created by USCIS, its predecessor agency, CBP, ICE and, in part, consulates. Naturalization does not erase it: A-files are kept and go to the National Archives 100 years after the person's date of birth.
 
 ## What is in an A-file
 
@@ -39,15 +40,15 @@ The contents vary with the person's history, but a full file commonly includes:
 - Prior counsel's Form G-28 appearances, which tell you who represented you and when.
 - Correspondence, address changes and notices returned as undeliverable.
 
-What is not there is as important. The immigration court's own record of proceedings is held by EOIR and must be requested separately. CBP's full inspection and travel history sits in CBP systems. Consular officers' notes on a visa refusal are confidential and are not released at all. For those, see [how to get your immigration court record from EOIR](/eoir-foia-record-of-proceedings) and [how to get your CBP entry and exit records](/cbp-foia-entry-exit-records).
+What is not there is as important. The immigration court's own record of proceedings is held by EOIR and must be requested separately. CBP's full inspection and travel history sits in CBP systems. Consular officers' notes on a visa refusal are confidential and generally not released. For those, see [how to get your immigration court record from EOIR](/eoir-foia-record-of-proceedings) and [how to get your CBP entry and exit records](/cbp-foia-entry-exit-records).
 
 ## Why it matters before naturalization
 
-The N-400 asks about every trip, every arrest, every prior application and every claim to citizenship. The officer compares your answers to the A-file. A discrepancy between the dates you list now and the dates on an old I-485, or a prior statement under oath that contradicts your current account, raises a question of good moral character or misrepresentation that can end the application and sometimes the green card. Reading the file first lets you explain a discrepancy before the interview rather than be confronted with it. Our [citizenship and naturalization](/practice-area/key-services/citizenship-and-naturalization) page covers the process from eligibility to the oath.
+The N-400 asks most applicants about their trips abroad during the last five years, and asks everyone whether they have ever been arrested, ever been placed in removal proceedings and ever claimed to be a U.S. citizen. The officer compares your answers to the A-file. A discrepancy between the dates you list now and the dates on an old I-485, or a prior statement under oath that contradicts your current account, raises a question of good moral character or misrepresentation that can end the application and sometimes the green card. Reading the file first lets you explain a discrepancy before the interview rather than be confronted with it. Our [citizenship and naturalization](/practice-area/key-services/citizenship-and-naturalization) page covers the process from eligibility to the oath.
 
 ## Why it matters for waivers, asylum and removal defense
 
-A waiver application has to name the exact ground of inadmissibility, and the A-file shows what USCIS or CBP actually found: a fraud finding, a prior removal order, a false claim to citizenship recorded in a sworn statement. An asylum declaration that conflicts with a credible fear interview record in the file invites an adverse credibility finding, so the record is read before the declaration is written. In removal defense, the file shows how and where a hearing notice was mailed, which decides whether an in absentia order can be rescinded, and it reveals any prior order a motion to reopen must address.
+A waiver application has to name the exact ground of inadmissibility, and the A-file shows what USCIS or CBP actually found: a fraud finding, a prior removal order, a false claim to citizenship recorded in a sworn statement. An asylum declaration that conflicts with a credible fear interview record in the file invites an adverse credibility finding, so the record is read before the declaration is written. In removal defense, the file can show how and where a hearing notice was mailed, which matters when you ask to rescind an in absentia order (a notice sent to the last address you gave the government is generally enough), and it reveals any prior order a motion to reopen must address.
 
 ## How to read the file
 
@@ -55,7 +56,7 @@ The release arrives as a large electronic document, roughly reverse chronologica
 
 ## Getting it
 
-The request goes to USCIS, online or on Form G-639, with your identifying information and a signed verification of identity; [how to file a USCIS FOIA request](/how-to-file-uscis-foia-request) walks through the steps. Complete A-file requests take time, so file early, before a deadline makes the wait expensive. If a hearing is already scheduled, say so in the request, since USCIS moves those files faster.
+The request goes to USCIS [through its online FOIA system](https://www.uscis.gov/records/request-records-through-the-freedom-of-information-act-or-privacy-act), with your identifying information and a signed verification of identity (since January 22, 2026, a mailed Form G-639 is accepted only in limited circumstances); [how to file a USCIS FOIA request](/how-to-file-uscis-foia-request) walks through the steps. Complete A-file requests take time, so file early, before a deadline makes the wait expensive. If a hearing is already scheduled, say so in the request, and attach proof, since USCIS gives those requests priority.
 
 If you are about to file an application and are not certain what your A-file contains, a consultation with Capitol Law Partners can start the request and review the results with you. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

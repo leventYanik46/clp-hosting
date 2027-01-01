@@ -1,7 +1,7 @@
 ---
 title: "Sözleşme Playbook'u: Tekrarlayan Anlaşmaları Hızlandırmanın Yolu"
 excerpt: >-
-  Ekibiniz her ay aynı sözleşmeyi müzakere ediyorsa, standart pozisyonlar, alternatifler ve onay kuralları içeren bir sözleşme playbook'u haftaları günlere indirir.
+  Ekibiniz her ay aynı sözleşmeyi müzakere ediyorsa, standart pozisyonlar, alternatifler ve onay kuralları içeren bir sözleşme playbook'u haftaları günlere indirebilir.
 category: Corporate & Business Law
 lang: tr
 translationGroup: contract-playbook-for-recurring-deals
@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/contract-review-table.jpg
 publishDate: 2026-10-13T14:24:28.518-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sözleşme Playbook'u: Tekrarlayan Anlaşmalarda Pozisyonlar"
   description: >-
@@ -62,7 +63,7 @@ Playbook zamanla eskir. Sigorta yenilemeleri karşılayabileceğiniz üst sını
 
 Yaygın hatalar öngörülebilirdir. Playbook çok uzundur ve kimse okumaz. Müzakereci tercih edilen pozisyon yerine alternatifle açılış yapar; böylece alternatif başlangıç noktası olur ve bir sonraki taviz onun da altına iner. Playbook, karşı tarafın taslağına sizin şablonunuzmuş gibi uygulanır ve sizin formunuzda bulunmayan maddeler gözden kaçar. Sapmalar sözlü olarak onaylanır ve hiç kaydedilmez; böylece kimse kime ne verildiğini bilmez. Bunların her biri hukuki değil, süreçle ilgili bir sorundur ve her biri belgeyi kısa tutarak, ekibi kullanımı konusunda eğiterek ve kaydı üç ayda bir gözden geçirerek önlenir.
 
-Şirketiniz aynı sözleşmeleri tekrar tekrar imzalıyorsa ve her müzakere hâlâ sıfırdan başlıyorsa, Capitol Law Partners ekibinizin her düzeltme için hukuk birimini beklemeden anlaşma kapatmasını sağlayacak bir playbook ve şablon seti hazırlayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Şirketiniz aynı sözleşmeleri tekrar tekrar imzalıyorsa ve her müzakere hâlâ sıfırdan başlıyorsa, Capitol Law Partners ekibinizin her düzeltme için hukuk birimini beklemeden anlaşma kapatmasını sağlayacak bir playbook ve şablon seti hazırlayabilir. İmzalanmış birkaç anlaşmanızı ve şablonunuzu [New York ofisimize](/tr/locations/new-york) getirin. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

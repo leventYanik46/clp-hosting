@@ -11,6 +11,7 @@ tags:
   - IP Litigation
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-17T10:39:09.997-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "IP Infringement Lawsuit: Stages, Forum, and Remedies"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     The stages of an IP infringement lawsuit in federal court: pre-suit checks, complaint, preliminary injunction, discovery, summary judgment, trial, and remedies.
 ---
-Most IP infringement lawsuits settle, and most of the ones that settle do so at one of three points: after the preliminary injunction ruling, after the close of discovery, or on the eve of trial. Knowing those pressure points in advance changes how a plaintiff pleads the case and how a defendant budgets for it. The stages below describe a typical federal case involving a trademark, copyright, or trade secret claim. Patent cases follow the same skeleton with additional claim construction steps and are handled with patent counsel. CLP's [IP litigation and dispute resolution practice](/practice-area/key-services/ip-litigation-and-dispute-resolution) represents plaintiffs and defendants through each of these stages, and the description that follows is the one we give clients at the first meeting.
+Very few IP infringement lawsuits [reach a trial](https://www.uscourts.gov/sites/default/files/document/jb_c4_0930.2026.pdf). Many settle, often at one of three points: after the preliminary injunction ruling, after the close of discovery, or on the eve of trial. Knowing those pressure points in advance changes how a plaintiff pleads the case and how a defendant budgets for it. The stages below describe a typical federal case involving a trademark, copyright, or trade secret claim. Patent cases follow the same skeleton with additional claim construction steps and are handled with patent counsel. CLP's [IP litigation and dispute resolution practice](/practice-area/key-services/ip-litigation-and-dispute-resolution) represents plaintiffs and defendants through each of these stages, and the description that follows is the one we give clients at the first meeting.
 
 ## Before filing an IP infringement lawsuit
 
-The pre-suit work decides much of the case. For a copyright claim on a U.S. work, registration must have issued, and the timing of that registration determines whether statutory damages and attorney's fees are on the table. For a trademark claim, the registration record and evidence of use are assembled. For a trade secret claim, the plaintiff must be able to identify the secret with reasonable particularity and show the measures taken to protect it, as discussed in our post on [what to do when an employee takes confidential information](/employee-took-confidential-information-what-to-do).
+The pre-suit work decides much of the case. For a copyright claim on a U.S. work, the Copyright Office must have [registered the work or refused to](https://www.copyright.gov/title17/92chap4.html#411), and the timing of the registration determines whether statutory damages and attorney's fees are on the table. For a trademark claim, the registration record and evidence of use are assembled. For a trade secret claim, the plaintiff must be able to identify the secret with reasonable particularity and show the measures taken to protect it, as discussed in our post on [what to do when an employee takes confidential information](/employee-took-confidential-information-what-to-do).
 
 Evidence is captured, a litigation hold issues internally, and a demand letter usually goes out, though where speed or surprise matters the complaint may be the first notice. Counsel also evaluates the defendant's likely defenses and counterclaims, including challenges to the validity of the plaintiff's registration, which can put the plaintiff's own rights at risk.
 
@@ -34,7 +35,7 @@ Federal courts have exclusive jurisdiction over copyright and patent claims. Tra
 
 ## The complaint and the answer
 
-The complaint identifies the parties, the IP at issue, the infringing conduct, and the relief sought. It is served on the defendant, who has a set period to respond with an answer or a motion to dismiss. The answer asserts defenses (non-infringement, invalidity, fair use, license, laches, unclean hands) and often counterclaims, such as a petition to cancel the plaintiff's trademark registration or a declaration that the copyright is invalid. Counterclaims can become the more dangerous half of the case.
+The complaint identifies the parties, the IP at issue, the infringing conduct, and the relief sought. It is served on the defendant, who generally has [21 days from service](https://www.law.cornell.edu/rules/frcp/rule_12) to respond with an answer or a motion to dismiss (60 days from the request if formal service was waived, or 90 if the request was sent abroad). The answer asserts defenses (non-infringement, invalidity, fair use, license, laches, unclean hands) and often counterclaims, such as a petition to cancel the plaintiff's trademark registration or a declaration that the copyright is invalid. Counterclaims can become the more dangerous half of the case.
 
 ## Temporary restraining orders and preliminary injunctions
 
@@ -50,11 +51,11 @@ Expert discovery follows. Damages experts calculate lost profits, royalties, or 
 
 ## Summary judgment and pretrial
 
-After discovery closes, either side may move for summary judgment on claims or defenses where the material facts are undisputed. Whether a work is protectable, a mark is valid, or a defense applies is often decided here, narrowing or ending the case. Many districts require the parties to attend mediation before trial, and the close of discovery, when each side finally knows the other's evidence, is the second pressure point for settlement. Our post on [resolving an IP dispute without a trial](/ip-dispute-mediation-arbitration-settlement) covers how mediation and settlement work at this stage.
+After discovery closes, either side may move for summary judgment on claims or defenses where the material facts are undisputed. Whether a work is protectable, a mark is valid, or a defense applies is often decided here, narrowing or ending the case. Many courts can order the parties to attend mediation before trial, and the close of discovery, when each side finally knows the other's evidence, is the second pressure point for settlement. Our post on [resolving an IP dispute without a trial](/ip-dispute-mediation-arbitration-settlement) covers how mediation and settlement work at this stage.
 
 ## Trial and remedies
 
-Cases that reach trial are tried to a jury when damages are claimed, or to the judge when only an injunction is sought. The remedies available depend on the claim. Copyright plaintiffs may recover actual damages plus the infringer's attributable profits, or statutory damages per work if the registration was timely, with the court able to increase them for willful infringement; attorney's fees are in the court's discretion. Trademark plaintiffs may recover the defendant's profits, their own damages, and costs, with enhanced damages and fees in exceptional cases and special remedies for counterfeit marks. Trade secret plaintiffs may recover actual loss and unjust enrichment or a reasonable royalty, with enhanced damages and fees for willful and malicious misappropriation. In all three, a permanent injunction and an order to destroy infringing goods are available where justified.
+Cases that reach trial can be tried to a jury when damages are claimed and a party [demanded a jury in time](https://www.law.cornell.edu/rules/frcp/rule_38), or to the judge when no one did or only an injunction is sought. The remedies available depend on the claim. Copyright plaintiffs may recover actual damages plus the infringer's attributable profits, or statutory damages per work if the registration was timely, with the court able to increase them for willful infringement; attorney's fees also depend on timely registration and are in the court's discretion. Trademark plaintiffs may recover the defendant's profits, their own damages, and costs, with damages of up to three times the loss where the circumstances justify it, attorney's fees in exceptional cases, and special remedies for counterfeit marks. Trade secret plaintiffs may recover actual loss and unjust enrichment or a reasonable royalty, with enhanced damages and fees for willful and malicious misappropriation. In all three, a permanent injunction is available where justified, and in copyright and trademark cases the court can also order infringing articles destroyed.
 
 ## Appeal
 

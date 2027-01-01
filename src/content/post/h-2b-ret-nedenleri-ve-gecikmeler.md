@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-30T08:06:10.789-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-2B Ret Nedenleri ve İşverenlerin Yanıt Seçenekleri"
   description: >-
@@ -24,7 +25,7 @@ Bir H-2B reddi üç yerden gelebilir. ABD Çalışma Bakanlığı (Department of
 
 ## DOL'da H-2B ret nedenleri: Eksiklik Bildirimi
 
-DOL'un Ulusal İşlem Merkezi (National Processing Center), her ETA-9142B'yi ve iş ilanını kabul etmeden önce inceler. Eksik veya tutarsız bir şey varsa, sorunları ve bunları düzeltmek için kısa bir süreyi belirten bir Eksiklik Bildirimi düzenler. Yanıt verilmemesi veya eksik yanıt verilmesi retle sonuçlanır.
+DOL'un Ulusal İşlem Merkezi (National Processing Center), her ETA-9142B'yi ve iş ilanını kabul etmeden önce inceler. Eksik veya tutarsız bir şey varsa, sorunları sıralayan bir Eksiklik Bildirimi düzenler. Düzeltilmiş bir başvuru göndermek veya idari inceleme istemek için [10 iş gününüz](https://www.law.cornell.edu/cfr/text/20/655.31) vardır. İkisini de yapmazsanız DOL başvuruyu reddeder ve bu karara itiraz edemezsiniz. Eksik bir yanıt da retle sonuçlanır.
 
 En yaygın tetikleyiciler şunlardır:
 
@@ -43,13 +44,13 @@ DOL başvuruyu kabul ettikten sonra da dosya işe alım aşamasında başarısı
 
 ## USCIS'te: ek delil talepleri ve retler
 
-USCIS, DOL sertifika vermiş olsa bile geçici ihtiyaca ikinci kez bakar. Daha fazla bordro geçmişi, sözleşme veya tarihlere ilişkin bir açıklama isteyen bir ek delil talebi düzenleyebilir. Ayrıca I-129'un sertifikayla uyumlu olup olmadığını kontrol eder: aynı işveren, aynı tarihler, aynı işçi sayısı, aynı çalışma yeri.
+USCIS, DOL sertifika vermiş olsa bile geçici ihtiyaca ikinci kez bakar. Daha fazla bordro geçmişi, sözleşme veya tarihlere ilişkin bir açıklama isteyen bir ek delil talebi düzenleyebilir. 5 Ağustos 2026'dan beri, zorunlu deliller eksikse [önceden sormadan da reddedebilir](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards); bu nedenle geçici ihtiyacınızın kanıtlarını ilk pakete koyun. Ayrıca I-129'un sertifikayla uyumlu olup olmadığını kontrol eder: aynı işveren, aynı başlangıç tarihi, aynı iş ve çalışma yeri ve DOL'un sertifika verdiğinden fazla olmayan bir işçi sayısı.
 
-Kota ayrı bir sorun yaratır. USCIS o yarı için kotaya ulaştıktan sonra alınan bir dilekçe karara bağlanmaz, kabul edilmeden iade edilir (rejected) ve işveren, ek vizeler açıklanmadıkça bu kontenjanları genellikle bir sonraki yarıya veya bir sonraki mali yıla kadar kullanamaz. [H-2B kotasının nasıl işlediğini](/tr/h-2b-vizesi-kotasi-nasil-isler) anlatan yazımız bu zamanlamayı ele alıyor.
+Kota ayrı bir sorun yaratır. USCIS o yarı için kotaya ulaştıktan sonra alınan bir dilekçe karara bağlanmaz, kabul edilmeden iade edilir (rejected) ve işveren, o başlangıç tarihi için kendi işçilerine açık ek vizeler yoksa bu kontenjanları genellikle bir sonraki yarıya veya bir sonraki mali yıla kadar kullanamaz. [H-2B kotasının nasıl işlediğini](/tr/h-2b-vizesi-kotasi-nasil-isler) anlatan yazımız bu zamanlamayı ele alıyor.
 
 ## Konsoloslukta: işçi vizesi retleri
 
-Onaylanmış bir dilekçe olsa bile her işçinin vizeye uygun olması gerekir. Konsolosluk memurları INA 214(b) kapsamındaki göçmen niyeti karinesini uygular; bu nedenle ülkesindeki bağlarını gösteremeyen bir işçinin vizesi reddedilebilir. Önceki izinsiz kalışlar (overstay), geçmişte izinsiz çalışma, yanlış beyan ve bazı sabıka kayıtları ülkeye kabul edilmezlik (inadmissibility) sebeplerini gündeme getirir. İşe alım ücreti ödemiş bir işçi, memur için bir uyarı işareti, işveren için ise bir uyum sorunudur. Memurun daha fazla bilgiye ihtiyacı olduğunda işçi bir karar yerine 221(g) bildirimi alır.
+Onaylanmış bir dilekçe olsa bile her işçinin vizeye uygun olması gerekir. Haiti dahil 19 ülkenin vatandaşları, [10998 sayılı Başkanlık Bildirisi (Proclamation 10998)](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) uyarınca, dar istisnalar dışında hiçbir türden yeni vize alamaz. Diğer herkes için konsolosluk memurları INA 214(b) kapsamındaki göçmen niyeti karinesini uygular; bu nedenle ülkesindeki bağlarını gösteremeyen bir işçinin vizesi reddedilebilir. Geçmişte 180 günü aşan bir izinsiz kalış (overstay), yanlış beyan ve bazı sabıka kayıtları işçinin ülkeye kabul edilmez (inadmissible) sayılmasına yol açabilir; geçmişte izinsiz çalışma da işçinin aleyhine değerlendirilebilir. Bir işçi işe alım ücreti ödediyse dilekçenin kendisi tehlikeye girer: USCIS, dar istisnalar dışında, [dilekçeyi reddeder veya onayını iptal eder](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29353.htm) ve ardından işverenin sonraki H-2B ve H-2A dilekçelerini en az bir yıl boyunca reddeder. Memurun bir belgeye veya ek bir incelemeye ihtiyacı olduğunda vize, 221(g) maddesi uyarınca şimdilik reddedilir; işçinin istenen belgeyi yeni bir başvuru yapmadan göndermek için genellikle bir yılı vardır.
 
 ## Retten sonraki seçenekler
 
@@ -57,11 +58,11 @@ Neler yapabileceğiniz, dosyayı kimin reddettiğine bağlıdır.
 
 ### DOL reddi
 
-İşveren, DOL'un Yabancı İşgücü Sertifikasyonu İtiraz Kurulu (Board of Alien Labor Certification Appeals) önünde idari inceleme (administrative review) veya dosyanın baştan incelendiği bir duruşma (de novo hearing) talep edebilir. Süre kısadır, iş günüyle hesaplanır ve kararda belirtilir; bu nedenle kararı geldiği gün okuyun. Yeniden başvuru bazen daha hızlıdır, ancak yeni başvurunun da gerçek bir ihtiyaç tarihinden önceki 75 ila 90 günlük aralığa denk gelmesi gerekir.
+İşverenin, DOL'un Yabancı İşgücü Sertifikasyonu İtiraz Kurulu'ndan (Board of Alien Labor Certification Appeals) idari inceleme (administrative review) istemek için karar tarihinden itibaren 10 iş günü vardır; bu nedenle kararı geldiği gün okuyun. Yeni bir duruşma yapılmaz: kurul yalnızca DOL'un karar verirken elinde bulunan dosyaya bakar ve [yeni delil ekleyemezsiniz](https://www.law.cornell.edu/cfr/text/20/655.61). Elinizde yeni bordro kayıtları veya sözleşmeler varsa yeniden başvurmak genellikle daha iyi yoldur, ancak yeni başvurunun da gerçek bir ihtiyaç tarihinden önceki 75 ila 90 günlük aralığa denk gelmesi gerekir.
 
 ### USCIS reddi
 
-İşveren, Form I-290B ile davanın yeniden açılması veya yeniden değerlendirilmesi talebinde (motion to reopen or reconsider) bulunabilir ya da İdari İtiraz Ofisine (Administrative Appeals Office) itiraz edebilir. Mevsimsel zamanlama düşünüldüğünde, kota numaraları hâlâ mevcutsa daha güçlü bir dosyayla yeniden başvurmak çoğu zaman zamanın daha iyi kullanımıdır.
+İşveren, Form I-290B ile dosyanın yeniden açılması veya yeniden değerlendirilmesi talebinde (motion to reopen or reconsider) bulunabilir ya da İdari İtiraz Ofisine (Administrative Appeals Office) itiraz edebilir. Mevsimsel zamanlama düşünüldüğünde, kota numaraları hâlâ mevcutsa daha güçlü bir dosyayla yeniden başvurmak çoğu zaman zamanın daha iyi kullanımıdır.
 
 ### Vize reddi
 

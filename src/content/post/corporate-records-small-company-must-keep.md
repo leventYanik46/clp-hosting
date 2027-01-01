@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-28T17:50:26.529-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Corporate Records Checklist for Small Companies"
   description: >-
@@ -26,7 +27,9 @@ The corporate records a small company must keep fit in one binder or one well-or
 
 Keep the filed articles of incorporation (or certificate of incorporation, or articles of organization for an LLC) with the state's stamp or acknowledgment, every amendment, and the receipt or confirmation for each. Keep the IRS letter assigning the employer identification number and any tax election filed with the IRS, such as Form 2553 for S corporation status or Form 8832 for an entity classification election.
 
-Add the foreign qualification certificate for every other state where the company is registered to do business, and the periodic report or fee confirmation each state requires. Virginia corporations file an annual report with the State Corporation Commission and Virginia LLCs pay an annual registration fee; DC companies file a biennial report; New York corporations and LLCs file a biennial statement. Missing these leads to loss of good standing, and reinstatement is a step a buyer or lender will notice. Federal beneficial ownership reporting requirements have changed more than once; confirm the current rule for your entity type as of the date you read this.
+Add the foreign qualification certificate for every other state where the company is registered to do business, and the periodic report or fee confirmation each state requires. Virginia corporations file an annual report with the State Corporation Commission and pay an annual registration fee, and Virginia LLCs pay the fee alone; DC companies file a biennial report; New York corporations and LLCs file a biennial statement. Missing these can cost more than good standing. If the fee is not paid, a [Virginia LLC ends automatically](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1050.2/) at the end of the third month after the due date. A Virginia corporation ends at the end of the fourth, even if only the annual report is missing. DC can dissolve the company after a notice, and New York shows it as past due. Reinstatement is usually possible, but a buyer or lender will notice it.
+
+Companies formed in the United States do not report their owners to [FinCEN](https://www.fincen.gov/boi): that exemption has been final since August 14, 2026. A company formed abroad must still report within 30 days of registering to do business in a state, unless an exemption applies, and an LLC formed abroad and registered in New York also files with the New York Department of State.
 
 ## Governing documents
 
@@ -52,15 +55,17 @@ File resolutions chronologically with the documents they approved. A resolution 
 
 The corporate records in the narrow sense stop at the minute book, but a company that is organized for transactions keeps the next layer in the same system: signed copies of material contracts, leases, loan documents, and insurance policies; business licenses and permits with their renewal dates; IP registrations and assignment agreements; and employment-related documents, including offer letters, invention assignments, and the handbook. This is the set a buyer requests on day one of diligence, as described in our post on [what due diligence covers when buying a business](/due-diligence-checklist-buying-a-business), and having it ready shortens the process.
 
+Keep the accounts there too. Virginia, DC, and New York all require a corporation to maintain accounting records, and an LLC formed in Virginia or New York must keep its income tax returns for the three most recent years. [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1028/) adds any financial statements the LLC has for the same years.
+
 ## Why these records protect the owners
 
-Limited liability depends on the company being treated as separate from its owners. When a creditor asks a court to disregard the entity and reach the owners personally (piercing the corporate veil), the court looks at factors that include whether the company observed its own formalities, kept records, held required meetings, kept its finances separate from the owners' finances, and was adequately capitalized. The standards vary by state and no single missing document decides the question, but a company with no minutes, no ledger, and commingled accounts has given the creditor its best argument.
+Limited liability depends on the company being treated as separate from its owners. When a creditor asks a court to disregard the entity and reach the owners personally (piercing the corporate veil), the court looks at factors that include whether the company observed its own formalities, kept records, held required meetings, kept its finances separate from the owners' finances, and was adequately capitalized. The standards vary by state and no single missing document decides the question. For a DC LLC, [the statute](https://code.dccouncil.gov/us/dc/council/code/sections/29-803.04) even says that missed formalities are not a ground for holding the members liable. Still, a company with no minutes, no ledger, and commingled accounts has given the creditor its best argument.
 
-Good records also matter in disputes among owners. When a minority member claims the majority acted without authority, the written consents answer the question. When an estate claims a decedent owned more than the ledger shows, the subscription agreements answer it. Our post on [what corporate law covers](/what-is-corporate-law) gives the broader context; the records are where those rules become evidence.
+Good records also matter in disputes among owners. When a minority member claims the majority acted without authority, the written consents answer the question. When an estate claims a decedent owned more than the ledger shows, the subscription agreements answer it. Our post on [what corporate law covers](/understanding-corporate-law-a-detailed-guide-legal-aspects-of-business) gives the broader context; the records are where those rules become evidence.
 
 Setting up the system is a formation-stage task that CLP's [business formation and structuring](/practice-area/key-services/business-formation-structuring) team includes with every new entity. Catching up later is possible, usually through a set of ratifying resolutions and a reconstructed ledger, and it is worth doing before the next financing or sale rather than during it.
 
-If your company's records are incomplete or you are not sure what you should be keeping, a consultation with Capitol Law Partners can set up or catch up the minute book. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If your company's records are incomplete or you are not sure what you should be keeping, a consultation at our [Herndon, Virginia office](/locations/herndon-va) can set up or catch up the minute book. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

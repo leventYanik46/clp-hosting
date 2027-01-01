@@ -61,9 +61,9 @@ post:
       <li>Ne s'est pas durablement réinstallé dans un autre pays.</li>
       <li>Est admissible aux États-Unis, ou peut bénéficier d'une dérogation.</li>
     </ul>
-    <p>Les bénéficiaires de l'asile sont dispensés de plusieurs motifs d'inadmissibilité applicables aux autres demandeurs, notamment la charge publique, la certification de travail et l'absence de documents d'entrée. D'autres motifs, comme certaines questions pénales, une fausse déclaration antérieure ou des motifs sanitaires, peuvent faire l'objet d'une dérogation au titre de l'INA 209(c) pour des raisons humanitaires, d'unité familiale ou d'intérêt public. Aucune dérogation n'est possible pour le trafic de stupéfiants et la plupart des motifs liés à la sécurité.</p>
+    <p>Les bénéficiaires de l'asile sont dispensés de plusieurs motifs d'inadmissibilité applicables aux autres demandeurs, notamment la charge publique, la certification de travail et l'absence de documents d'entrée. D'autres motifs, comme certaines questions pénales, une fausse déclaration antérieure ou des motifs sanitaires, <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3">peuvent faire l'objet d'une dérogation au titre de l'INA 209(c)</a> pour des raisons humanitaires, d'unité familiale ou d'intérêt public. Aucune dérogation n'est possible pour le trafic de stupéfiants et la plupart des motifs liés à la sécurité.</p>
     <h3>Ayants droit de l'asile</h3>
-    <p>Un conjoint ou un enfant ayant obtenu l'asile grâce à votre demande, qu'il ait été inclus dans l'I-589 ou admis plus tard par le formulaire I-730, dépose son propre formulaire I-485 et doit avoir un an de présence physique à compter de son propre octroi ou de sa propre admission. La loi sur la protection du statut des enfants (CSPA) protège en général l'enfant ayant droit qui a atteint 21 ans après le dépôt de votre I-589. L'enfant qui se marie, ou le conjoint qui divorce de vous, conserve le statut de bénéficiaire de l'asile, mais <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">ne peut plus demander l'ajustement en tant qu'ayant droit</a> et devrait nous parler avant tout dépôt.</p>
+    <p>Un conjoint ou un enfant ayant obtenu l'asile grâce à votre demande, qu'il ait été inclus dans l'I-589 ou admis plus tard par le formulaire I-730, dépose son propre formulaire I-485 et doit avoir un an de présence physique à compter de son propre octroi ou de sa propre admission. La loi sur la protection du statut des enfants (CSPA) protège en général l'enfant ayant droit qui a atteint 21 ans après le dépôt de votre I-589. L'enfant qui se marie, ou le conjoint qui divorce de vous, conserve le statut de bénéficiaire de l'asile, mais <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">ne peut plus demander l'ajustement en tant qu'ayant droit</a> et devrait nous parler avant tout dépôt. Il en va de même pour les membres de votre famille qui n'ont pas encore obtenu l'ajustement lorsque vous devenez citoyen américain.</p>
 
     <h2>Procédure et délais</h2>
     <ol>
@@ -73,12 +73,12 @@ post:
       <li><strong>Entretien, si nécessaire.</strong> L'USCIS peut dispenser d'entretien ou en fixer un au bureau local. Nous vous préparons et vous accompagnons.</li>
       <li><strong>Décision.</strong> L'approbation est discrétionnaire. En cas d'approbation, la date de votre résidence permanente est fixée à un an avant la date d'approbation. Grâce à cette rétroactivité, vous pouvez en général demander la naturalisation environ quatre ans après l'approbation de la green card, au lieu de cinq.</li>
     </ol>
-    <p>Les délais de traitement de l'ajustement des bénéficiaires de l'asile varient selon les bureaux et sont publiés par l'USCIS. Lorsqu'un dossier reste sans suite bien au-delà de la fourchette publiée, une action en mandamus devant un tribunal fédéral peut contraindre l'administration à statuer.</p>
+    <p>Les délais de traitement de l'ajustement des bénéficiaires de l'asile varient selon les bureaux et sont publiés par l'USCIS. Lorsqu'un dossier reste sans suite bien au-delà de la fourchette publiée, une action en mandamus permet de demander à un tribunal fédéral d'ordonner une décision, même si certains tribunaux refusent d'examiner les recours visant un I-485 en retard.</p>
 
     <h2>Preuves et documents</h2>
     <ul>
       <li>La preuve de l'octroi de l'asile : la lettre d'approbation de l'USCIS, l'ordonnance du juge de l'immigration ou le formulaire I-94 indiquant le statut de bénéficiaire de l'asile.</li>
-      <li>Passeport, acte de naissance et toute autre pièce d'identité, avec traductions certifiées.</li>
+      <li>Une pièce d'identité officielle avec photo et, si vous les avez, votre passeport et votre acte de naissance, avec traductions certifiées.</li>
       <li>La preuve d'un an de présence physique : baux, documents d'emploi, dossiers scolaires, déclarations d'impôts.</li>
       <li>Un historique de voyages complet, avec les dates et destinations de chaque déplacement depuis l'octroi.</li>
       <li>Le formulaire I-693 rempli par un médecin agréé par l'USCIS (civil surgeon).</li>
@@ -89,14 +89,14 @@ post:
     <h2>Problèmes fréquents</h2>
     <ul>
       <li><strong>Le retard.</strong> Il n'y a pas de date limite pour déposer, mais attendre vous expose au retrait de l'asile, aux changements de loi ou de politique et à des difficultés pour voyager et travailler. Nous recommandons de déposer dès que vous êtes admissible.</li>
-      <li><strong>Les voyages dans le pays d'origine.</strong> Les bénéficiaires de l'asile doivent voyager avec un titre de voyage de réfugié, et non avec le passeport de leur pays d'origine. Retourner dans le pays que vous avez fui peut être interprété comme la preuve que vous ne craignez plus la persécution ou que vous vous êtes à nouveau placé sous sa protection, et peut amener l'USCIS à remettre en cause ou à retirer votre statut.</li>
+      <li><strong>Les voyages dans le pays d'origine.</strong> Les bénéficiaires de l'asile doivent voyager avec un <a href="https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf">titre de voyage de réfugié</a>, et non avec le passeport de leur pays d'origine. Retourner dans le pays que vous avez fui peut être interprété comme la preuve que vous ne craignez plus la persécution ou que vous vous êtes à nouveau placé sous sa protection, et peut amener l'USCIS à remettre en cause ou à retirer votre statut.</li>
       <li><strong>Les incohérences.</strong> Des dates, des noms ou des faits sur l'I-485 qui ne correspondent pas à l'I-589 ou à votre témoignage attirent un examen approfondi.</li>
-      <li><strong>Les questions pénales.</strong> Même une infraction mineure peut soulever un motif d'inadmissibilité ou, dans les cas graves, un motif de retrait de l'asile.</li>
-      <li><strong>Le retrait de l'asile.</strong> L'USCIS peut retirer l'asile s'il constate une fraude dans la demande initiale, un changement fondamental de circonstances, une réinstallation durable ailleurs ou certains motifs pénaux ou de sécurité. Une personne dont le statut est retiré peut être placée en procédure d'expulsion, où notre équipe de <a href="/fr/practice-area/key-services/removal-defense">défense contre l'expulsion</a> peut rechercher d'autres recours.</li>
+      <li><strong>Les questions pénales.</strong> Même des poursuites pour des faits mineurs peuvent soulever un motif d'inadmissibilité ou, dans les cas graves, un motif de retrait de l'asile. Un refus fondé sur l'inadmissibilité peut aussi mener à une <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-5">procédure d'expulsion</a>.</li>
+      <li><strong>Le retrait de l'asile.</strong> L'USCIS <a href="https://www.law.cornell.edu/cfr/text/8/208.24">peut retirer l'asile</a> s'il constate une fraude dans la demande initiale, un changement fondamental de circonstances, une réinstallation durable ailleurs ou certains motifs pénaux ou de sécurité. Une personne dont le statut est retiré peut être placée en procédure d'expulsion, où notre équipe de <a href="/fr/practice-area/key-services/removal-defense">défense contre l'expulsion</a> peut rechercher d'autres recours.</li>
     </ul>
 
     <h2>Membres de la famille</h2>
-    <p>Le bénéficiaire principal de l'asile peut déposer une pétition pour son conjoint et ses enfants non mariés de moins de 21 ans qui n'étaient pas inclus dans l'octroi, au moyen du formulaire I-730 dans les deux ans suivant l'approbation de l'asile, qu'ils soient à l'étranger ou aux États-Unis. Le formulaire I-730 n'entraîne aucuns frais de dépôt, et son approbation ne garantit pas qu'un proche à l'étranger recevra un titre de voyage. Une fois admis comme ayants droit, les membres de la famille commencent leur propre période d'un an avant l'ajustement. Les parents et les enfants mariés ne peuvent pas être ayants droit ; pour eux, l'<a href="/fr/practice-area/key-services/family-based-immigration">immigration familiale</a> devient possible une fois que vous êtes citoyen américain. Les enfants du foyer qui ont été maltraités, négligés ou abandonnés par un parent peuvent aussi être admissibles au <a href="/fr/practice-area/key-services/special-immigrant-juvenile-status">statut de jeune immigrant spécial (SIJS)</a>, que nous évaluons en parallèle des options fondées sur l'asile.</p>
+    <p>Le bénéficiaire principal de l'asile peut déposer une pétition pour son conjoint et ses enfants non mariés de moins de 21 ans qui n'étaient pas inclus dans l'octroi, au moyen du formulaire I-730 dans les deux ans suivant l'approbation de l'asile (l'USCIS peut prolonger ce délai pour des raisons humanitaires), qu'ils soient à l'étranger ou aux États-Unis. Le formulaire I-730 n'entraîne aucuns frais de dépôt, et son approbation ne garantit pas qu'un proche à l'étranger recevra un titre de voyage. Une fois admis comme ayants droit, les membres de la famille commencent leur propre période d'un an avant l'ajustement. Les parents et les enfants mariés ne peuvent pas être ayants droit ; pour eux, l'<a href="/fr/practice-area/key-services/family-based-immigration">immigration familiale</a> devient possible une fois que vous êtes citoyen américain. Les enfants du foyer qui ont été maltraités, négligés ou abandonnés par un parent peuvent aussi être admissibles au <a href="/fr/practice-area/key-services/special-immigrant-juvenile-status">statut de jeune immigrant spécial (SIJS)</a>, que nous évaluons en parallèle des options fondées sur l'asile.</p>
 
     <h2>Pourquoi Capitol Law Partners</h2>
     <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School et dirige une pratique d'immigration qui couvre l'asile, l'ajustement de statut, les dossiers familiaux et professionnels et le contentieux fédéral contre les retards de l'administration. Nos avocats et notre équipe travaillent en anglais, en turc, en espagnol, en portugais et en français. Nous représentons les bénéficiaires de l'asile depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et <a href="/fr/locations/new-york">New York</a>.</p>
@@ -169,17 +169,22 @@ faq:
       locaux. Nous comparons d'abord votre dossier aux délais de traitement
       publiés et déposons, le cas échéant, une demande d'accélération ou de
       renseignements. Si l'USCIS n'agit toujours pas, une action en mandamus
-      devant un tribunal fédéral peut contraindre l'administration à statuer.
-      Notre équipe chargée des mandamus en immigration traite ces dossiers.
+      permet de demander à un tribunal fédéral d'ordonner une décision, même si
+      les tribunaux sont partagés sur leur pouvoir d'examiner les recours visant
+      un I-485 en retard. Notre équipe chargée des mandamus en immigration
+      traite ces dossiers.
   - question: L'USCIS peut-il me retirer l'asile ?
     answer: >-
       Oui. L'asile peut être retiré si l'USCIS constate que la demande initiale
       était frauduleuse, que la situation dans votre pays a fondamentalement
       changé, que vous vous êtes durablement réinstallé ailleurs ou que certains
-      motifs d'exclusion pénaux ou de sécurité s'appliquent. L'obtention de la
-      résidence permanente met fin à cette exposition liée au statut d'asile,
-      ce qui explique pourquoi nous encourageons les bénéficiaires de l'asile à
-      demander l'ajustement rapidement.
+      motifs d'exclusion pénaux ou de sécurité s'appliquent. Si c'est un juge de
+      l'immigration qui vous a accordé l'asile, l'USCIS ne peut pas le retirer
+      seul : le tribunal de l'immigration ou la Commission des recours en
+      matière d'immigration (BIA) doit d'abord rouvrir le dossier. L'obtention
+      de la résidence permanente met fin à cette exposition liée au statut
+      d'asile, ce qui explique pourquoi nous encourageons les bénéficiaires de
+      l'asile à demander l'ajustement rapidement.
 seo:
   title: "Avocat green card par l'asile | Formulaire I-485 pour asilés"
   description: >-

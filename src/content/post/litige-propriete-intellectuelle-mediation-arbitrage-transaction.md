@@ -1,7 +1,7 @@
 ---
 title: "Peut-on résoudre un litige de propriété intellectuelle sans procès ?"
 excerpt: >-
-  La plupart des litiges de PI se terminent par une transaction, une licence ou un accord de coexistence. Voici comment négociation, médiation, arbitrage et TTAB se comparent au procès.
+  Beaucoup de litiges de PI se terminent par une transaction, une licence ou un accord de coexistence. Voici comment négociation, médiation, arbitrage et TTAB se comparent au procès.
 category: Intellectual Property
 lang: fr
 translationGroup: ip-dispute-mediation-arbitration-settlement
@@ -11,6 +11,7 @@ tags:
   - IP Litigation
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-30T12:17:51.886-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Litiges de PI : médiation, arbitrage et transaction"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Comment résoudre un litige de propriété intellectuelle sans procès : négociation, coexistence, médiation, arbitrage, procédures devant le TTAB et contentieux.
 ---
-Oui, et c'est le cas de la plupart d'entre eux. L'immense majorité des litiges portant sur des marques, des droits d'auteur ou des secrets des affaires se terminent par un accord signé plutôt que par un verdict, et beaucoup prennent fin sans qu'aucune plainte n'ait jamais été déposée. La vraie question est de savoir quelle voie vous permet d'obtenir le plus de ce que vous voulez au moindre coût. Pour résoudre un litige de propriété intellectuelle, les options vont d'un appel téléphonique entre dirigeants à une sentence arbitrale obligatoire, chacune arbitrant différemment entre rapidité, confidentialité, force exécutoire et caractère définitif. La [pratique de CLP en contentieux et résolution des litiges en PI](/fr/practice-area/key-services/ip-litigation-and-dispute-resolution) commence chaque dossier en confrontant l'objectif du client à ces différentes voies, avant toute procédure.
+Oui, et c'est le cas de la plupart d'entre eux. Parmi les affaires de droit d'auteur, de marques et de secrets des affaires relevant du droit fédéral que les tribunaux fédéraux ont closes au cours de l'année achevée en septembre 2026, [moins d'une sur cent](https://www.uscourts.gov/sites/default/files/document/jb_c4_0930.2026.pdf) était allée jusqu'au procès. Beaucoup de litiges se terminent par un accord signé, certains sans qu'aucune plainte n'ait jamais été déposée. La vraie question est de savoir quelle voie vous permet d'obtenir le plus de ce que vous voulez au moindre coût. Pour résoudre un litige de propriété intellectuelle, les options vont d'un appel téléphonique entre dirigeants à une sentence arbitrale obligatoire, chacune arbitrant différemment entre rapidité, confidentialité, force exécutoire et caractère définitif. La [pratique de CLP en contentieux et résolution des litiges en PI](/fr/practice-area/key-services/ip-litigation-and-dispute-resolution) commence chaque dossier en confrontant l'objectif du client à ces différentes voies, avant toute procédure.
 
 ## La négociation directe et les accords qui mettent fin aux litiges
 
@@ -36,25 +37,25 @@ Notre article sur [ce qu'il faut faire après avoir reçu une mise en demeure](/
 
 ## La médiation
 
-La médiation est une négociation structurée menée avec un tiers neutre qui n'a aucun pouvoir de décision. Le médiateur rencontre chaque partie, généralement séparément, met à l'épreuve son appréciation du dossier et fait circuler les propositions. Elle est confidentielle, relativement rapide et peu coûteuse par rapport au contentieux. Son intérêt dans les litiges de PI tient à ce qu'un médiateur expérimenté dans la matière peut dire à chaque partie, en privé, comment sa position est perçue par une personne neutre, ce qu'aucune des parties n'a souvent jamais entendu auparavant.
+La médiation est une négociation structurée menée avec un tiers neutre qui n'a aucun pouvoir de décision. Le médiateur rencontre chaque partie, généralement séparément, met à l'épreuve son appréciation du dossier et fait circuler les propositions. Elle est généralement confidentielle, relativement rapide et peu coûteuse par rapport au contentieux. Son intérêt dans les litiges de PI tient à ce qu'un médiateur expérimenté dans la matière peut dire à chaque partie, en privé, comment sa position est perçue par une personne neutre, ce qu'aucune des parties n'a souvent jamais entendu auparavant.
 
-La médiation peut avoir lieu avant un procès, auprès de médiateurs privés ou du service de médiation de l'OMPI (WIPO), ou pendant celui-ci, de nombreux districts fédéraux l'imposant avant le procès. Elle échoue lorsqu'une partie n'est pas réellement disposée à transiger, ou lorsque le litige dépend d'une question juridique que seule une décision peut trancher, comme la validité d'un enregistrement.
+La médiation peut avoir lieu avant un procès, auprès de médiateurs privés ou du service de médiation de l'OMPI (WIPO), ou pendant celui-ci, de nombreux tribunaux fédéraux pouvant l'ordonner avant le procès. Elle échoue lorsqu'une partie n'est pas réellement disposée à transiger, ou lorsque le litige dépend d'une question juridique que seule une décision peut trancher, comme la validité d'un enregistrement.
 
 ## L'arbitrage
 
 L'arbitrage est un procès privé devant un ou trois arbitres dont la décision est obligatoire et exécutoire devant les tribunaux. Les parties y recourent parce qu'un contrat qui les lie (licence, contrat de distribution ou contrat de travail) contient une clause compromissoire, ou parce qu'elles conviennent de recourir à l'arbitrage après la naissance du litige.
 
-Les avantages sont réels : confidentialité, arbitres spécialisés en PI, meilleure maîtrise du calendrier et de la procédure, discovery limitée et caractère définitif, puisque le contrôle d'une sentence est étroit. Les inconvénients découlent des mêmes caractéristiques. Une discovery limitée pénalise la partie qui a besoin de documents de l'autre partie pour prouver ses prétentions. Un contrôle étroit signifie qu'une sentence erronée est généralement maintenue. Un arbitre ne peut pas lier les tiers, ne peut pas annuler un enregistrement de marque (même si la sentence peut ordonner à une partie d'y renoncer), et une injonction arbitrale doit être confirmée par un tribunal avant de pouvoir être exécutée. L'arbitrage convient à un concédant et à un licencié qui veulent continuer à travailler ensemble ; il est inaccessible face à un inconnu qui contrefait votre produit.
+Les avantages sont réels : confidentialité (si la clause ou le règlement choisi la prévoit), arbitres spécialisés en PI, meilleure maîtrise du calendrier et de la procédure, discovery limitée et caractère définitif, puisque le contrôle d'une sentence est étroit. Les inconvénients découlent des mêmes caractéristiques. Une discovery limitée pénalise la partie qui a besoin de documents de l'autre partie pour prouver ses prétentions. Un contrôle étroit signifie qu'une sentence erronée est généralement maintenue. Un arbitre ne peut pas lier les tiers, ne peut pas annuler un enregistrement de marque (même si la sentence peut ordonner à une partie d'y renoncer), et une injonction arbitrale doit être confirmée par un tribunal avant de pouvoir être exécutée. L'arbitrage convient à un concédant et à un licencié qui veulent continuer à travailler ensemble ; il est inaccessible face à un inconnu qui contrefait votre produit.
 
 ## Les procédures administratives propres à certains litiges
 
 Certains litiges disposent d'une instance dédiée, plus rapide et moins coûteuse qu'un tribunal, mais limitée dans ce qu'elle peut accorder.
 
-Le Trademark Trial and Appeal Board (TTAB) de l'USPTO connaît des oppositions aux demandes en cours et des demandes d'annulation d'enregistrements. Il se prononce uniquement sur la question de savoir si une marque peut être enregistrée ; il ne peut ni accorder de dommages-intérêts ni interdire un usage sur le marché. C'est l'instance appropriée lorsque le véritable enjeu est l'enregistrement, et ses conclusions sur le risque de confusion peuvent peser dans une procédure judiciaire ultérieure entre les mêmes parties. Notre page consacrée à la [défense des marques et aux procédures devant le TTAB](/fr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) présente ces procédures.
+Le Trademark Trial and Appeal Board (TTAB) de l'USPTO connaît des oppositions aux demandes en cours et des demandes d'annulation d'enregistrements. Il se prononce uniquement sur la question de savoir si une marque peut être enregistrée ; il ne peut ni accorder de dommages-intérêts ni interdire un usage sur le marché. C'est l'instance appropriée lorsque le véritable enjeu est l'enregistrement, et ses conclusions sur le risque de confusion peuvent [lier les mêmes parties dans une procédure judiciaire ultérieure](https://www.law.cornell.edu/supremecourt/text/13-352) lorsque les usages comparés sont pour l'essentiel les mêmes. Notre page consacrée à la [défense des marques et aux procédures devant le TTAB](/fr/practice-area/key-services/trademark-enforcement-and-ttab-proceedings) présente ces procédures.
 
-L'Uniform Domain-Name Dispute-Resolution Policy (UDRP), mise en œuvre par des organismes agréés par l'ICANN, règle les litiges relatifs aux noms de domaine enregistrés de mauvaise foi. Les seules mesures possibles sont le transfert ou la radiation, et le requérant doit démontrer que le nom de domaine prête à confusion avec sa marque, que le titulaire du nom de domaine n'a aucun intérêt légitime et que le nom a été enregistré et est utilisé de mauvaise foi.
+L'Uniform Domain-Name Dispute-Resolution Policy (UDRP), mise en œuvre par des organismes agréés par l'ICANN, règle les litiges relatifs aux noms de domaine enregistrés de mauvaise foi. Les seules mesures possibles sont le transfert ou la radiation, et le requérant doit démontrer que le nom de domaine est identique à sa marque ou prête à confusion avec elle, que le titulaire du nom de domaine n'a aucun intérêt légitime et que le nom a été enregistré et est utilisé de mauvaise foi.
 
-Le Copyright Claims Board, juridiction des petits litiges rattachée au Copyright Office, connaît des litiges de droit d'auteur de faible montant, avec des dommages-intérêts plafonnés et une procédure simplifiée. La participation est volontaire : le défendeur peut s'en retirer (opt out), laissant au demandeur le tribunal fédéral comme seule voie.
+Le Copyright Claims Board, juridiction des petits litiges rattachée au Copyright Office, connaît des litiges de droit d'auteur de faible montant, avec des dommages-intérêts plafonnés et une procédure simplifiée. La participation est volontaire : le défendeur peut [s'en retirer (opt out) dans les 60 jours](https://www.copyright.gov/title17/92chap15.html#1506) suivant la signification, laissant au demandeur le tribunal fédéral comme seule voie. Le défendeur qui ignore la réclamation est en revanche lié par la décision du Board, qui peut être rendue par défaut.
 
 Les dispositifs des plateformes, notamment les notifications DMCA et les systèmes de plainte des places de marché, permettent de retirer les contenus contrefaisants sans aucune procédure, dans les limites décrites dans notre article sur [le fonctionnement d'une notification de retrait DMCA](/fr/notification-de-retrait-dmca-procedure).
 

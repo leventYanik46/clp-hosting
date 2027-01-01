@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/team-hands-together.jpg
 publishDate: 2026-09-29T12:06:39.471-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-2B Temporary Need: Seasonal, Peakload, and Other Types"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     H-2B temporary need explained: the four types DOL and USCIS accept, why the employer's need matters more than the job, the evidence, and common mistakes.
 ---
-Every H-2B employer has to prove that its need for the workers is temporary, and that the need fits one of four recognized types: a one-time occurrence, a seasonal need, a peakload need, or an intermittent need. The job itself can be permanent in nature. A landscaping laborer does the same work in April as in October, and that is fine. What matters is whether the employer's need for the extra workers will end. H-2B temporary need is the single most contested issue in the program, at DOL and at USCIS, and it is decided on documents. Our [H-2B temporary worker visa](/practice-area/key-services/h-2b-visa) page describes how we build these filings; this article explains each type and what proves it.
+Every H-2B employer has to prove that its need for the workers is temporary, and that the need fits one of four recognized types: a one-time occurrence, a seasonal need, a peakload need, or an intermittent need. The job itself can be permanent in nature. A landscaping laborer does the same work in April as in October, and that is fine. What matters is whether the employer's need for the extra workers will end. H-2B temporary need is one of the most contested issues in the program, at DOL and at USCIS, and it is decided on documents. Our [H-2B temporary worker visa](/practice-area/key-services/h-2b-visa) page describes how we build these filings; this article explains each type and what proves it.
 
 ## The rule: the employer's need, not the job
 
-The governing principle comes from Matter of Artee Corp., a 1982 decision holding that the question is the nature of the employer's need, not the nature of the duties. DHS regulations at 8 CFR 214.2(h)(6)(ii)(B) adopt that approach and say a temporary need will generally last one year or less, except that a one-time occurrence can justify a need of up to three years.
+The governing principle comes from Matter of Artee Corp., a 1982 decision holding that the question is the nature of the employer's need, not the nature of the duties. DHS regulations at [8 CFR 214.2(h)(6)(ii)(B)](https://www.law.cornell.edu/cfr/text/8/214.2) adopt that approach and say a temporary need will generally last one year or less, except that a one-time occurrence can justify a need of up to three years.
 
-DOL has its own regulations, and for several years they set a shorter limit for seasonal, peakload, and intermittent needs. Congress has repeatedly directed DOL, through appropriations language, to apply the DHS definition instead. Check DOL's current position before you set your dates. Either way, the longer the requested period, the harder both agencies look at whether the need is truly temporary.
+DOL has its own regulations, and they still limit seasonal, peakload, and intermittent needs to nine months. The funding law in force until March 19, 2027 [keeps DOL from enforcing that limit](https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/H-2B%20Peak%20Season%20Webinar%20December%202026%20Presentation.pdf) and makes the DHS definition apply instead, as earlier funding laws did. Check whether that is still so before you set your dates. Either way, the longer the requested period, the harder both agencies look at whether the need is truly temporary.
 
 ## Seasonal need
 
@@ -38,11 +39,11 @@ The regulations say what does not count: a need is not seasonal if the period wh
 
 A peakload need fits an employer that regularly employs permanent workers in the occupation at the place of employment, but needs to supplement them temporarily because of a seasonal or short-term rise in demand. The temporary additions must not become part of the regular operation.
 
-This is the most common category, and the most commonly misused. The employer has to show a permanent workforce in that occupation and a predictable spike above it. A company with no permanent laborers on payroll cannot claim a peakload need for laborers.
+This category is often misused. The employer has to show a permanent workforce in that occupation and a predictable spike above it. A company with no permanent laborers on payroll cannot claim a peakload need for laborers.
 
 ## Intermittent need
 
-An intermittent need fits an employer that has not employed permanent or full-time workers in the occupation, but occasionally or intermittently needs temporary workers for short periods. It is the least used of the four and works best for operations that genuinely bring in a crew a few times a year and otherwise have no one in the role.
+An intermittent need fits an employer that has not employed permanent or full-time workers in the occupation, but occasionally or intermittently needs temporary workers for short periods. It works best for operations that genuinely bring in a crew a few times a year and otherwise have no one in the role.
 
 ## One-time occurrence
 
@@ -62,7 +63,7 @@ The most persuasive files are the boring ones: three or more years of payroll sh
 
 ## Mistakes that sink temporary need
 
-The recurring problems are easy to list: claiming peakload with no permanent staff in the occupation, requesting dates that cover most of the year, shifting the season from one year to the next without explanation, and staffing companies claiming a need that really belongs to their clients. DOL also notices when the number of workers requested grows each year without a matching growth in business. Our article on [why H-2B applications get delayed or denied](/h-2b-denial-delay-reasons) covers what happens when temporary need is challenged, and our guide to [the H-2B process for employers](/h-2b-visa-process-employers) shows where the statement of need sits in the filing sequence. If your work might be agricultural rather than non-agricultural, the [H-2A agricultural worker visa](/practice-area/key-services/h-2a-visa) may be the right program instead.
+The recurring problems are easy to list: claiming peakload with no permanent staff in the occupation, requesting dates that cover most of the year, shifting the season from one year to the next without explanation, and staffing companies claiming a need that really belongs to their clients. A staffing company must prove its own need, and DOL accepts only a seasonal or one-time need from it. DOL also notices when the number of workers requested grows each year without a matching growth in business. Our article on [why H-2B applications get delayed or denied](/h-2b-denial-delay-reasons) covers what happens when temporary need is challenged, and our guide to [the H-2B process for employers](/h-2b-visa-process-employers) shows where the statement of need sits in the filing sequence. If your work might be agricultural rather than non-agricultural, the [H-2A agricultural worker visa](/practice-area/key-services/h-2a-visa) may be the right program instead.
 
 If you are deciding which temporary need type fits your business, or your statement of need has been questioned, a consultation with Capitol Law Partners can map the right path for your situation. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

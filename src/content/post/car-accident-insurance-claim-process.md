@@ -11,6 +11,7 @@ tags:
   - Car Accidents
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-10-05T12:29:17.217-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Car Accident Insurance Claim: Step by Step"
   description: >-
@@ -24,7 +25,7 @@ A car accident insurance claim is really two or three claims running on differen
 
 ## Which policies are in play
 
-Start by identifying every policy that could pay. The at-fault driver's liability coverage is the obvious one, and it pays only up to the policy limit. Your own policy may include medical payments coverage, which pays early medical bills regardless of fault in Virginia and DC, and collision coverage for your vehicle. New York is a no-fault state: your own insurer pays basic economic losses such as medical bills and lost wages through personal injury protection, and you can sue the at-fault driver for pain and suffering only if your injury meets the state's serious injury threshold. All three jurisdictions require some form of uninsured motorist coverage, and underinsured coverage fills the gap when the other driver's limits are too low; our post on [uninsured and underinsured motorist coverage](/uninsured-underinsured-motorist-coverage-explained) explains how those claims work.
+Start by identifying every policy that could pay. The at-fault driver's liability coverage is the obvious one, and it pays only up to the policy limit. Your own policy may include coverage that pays early medical bills regardless of fault (medical payments coverage in Virginia, personal injury protection in DC) and collision coverage for your vehicle. In DC, get advice before you choose those benefits: you have 60 days from the crash to choose, and [the choice limits your right to sue the other driver](https://code.dccouncil.gov/us/dc/council/code/sections/31-2405). New York is a no-fault state: the insurer of the car you were in, usually your own, pays basic economic losses such as medical bills and part of your lost wages through personal injury protection, and you can sue the at-fault driver for pain and suffering only if your injury meets the state's [serious injury](https://www.nysenate.gov/legislation/laws/ISC/5102) threshold. In lawsuits begun since May 26, 2026, being kept from your usual activities for 90 days is no longer enough to meet it. All three jurisdictions require some form of uninsured motorist coverage, and underinsured coverage fills the gap when the other driver's limits are too low; our post on [uninsured and underinsured motorist coverage](/uninsured-underinsured-motorist-coverage-explained) explains how those claims work.
 
 If the at-fault driver was working at the time, the employer's commercial policy may also apply. Our [car, truck, and motorcycle accident practice](/practice-area/key-services/car-truck-and-motorcycle-accidents) requests policy limits early because the limits define what is realistically recoverable.
 
@@ -44,21 +45,21 @@ When treatment is complete or stable, the claim is presented in a demand package
 
 ## Negotiation and what adjusters weigh
 
-The adjuster evaluates liability, the severity and permanence of the injury, the consistency of the medical records, your credibility, and the policy limits. In Virginia and DC, any evidence that you shared fault is weighed heavily because contributory negligence can defeat the claim entirely; in New York, comparative fault reduces the value proportionally. Expect the first offer to be low and expect several rounds. A claim with clean liability, consistent treatment, and documented losses settles near its value; a claim with gaps and disputes settles at a discount or not at all.
+The adjuster evaluates liability, the severity and permanence of the injury, the consistency of the medical records, your credibility, and the policy limits. In Virginia and DC, any evidence that you shared fault is weighed heavily because contributory negligence can defeat a driver's claim entirely; in New York, your share of fault reduces the value, and in injury lawsuits begun since May 26, 2026 [it ends the claim](https://www.nysenate.gov/legislation/laws/CVP/1411) if you carry more of the blame than the people you sue. Expect the first offer to be low and expect several rounds. A claim with clean liability, consistent treatment, and documented losses is more likely to settle near its value; a claim with gaps and disputes tends to settle at a discount or not at all.
 
 - The insurer's offer reflects what it expects a jury to award, discounted by the risk that you will not sue.
-- Filing a lawsuit changes that calculation, and most filed cases still settle before trial.
+- Filing a lawsuit changes that calculation, and many filed cases still settle before trial.
 - Policy limits are a ceiling; a serious injury against a minimum-limits policy will exhaust the policy and turn attention to underinsured coverage.
 
 ## Settlement, releases, and liens
 
-A settlement is final once you sign the release. Before that, three things must be resolved. First, any health insurer, Medicare, Medicaid, or employer health plan that paid for treatment may have a right to reimbursement from the settlement. Second, medical providers may hold liens. Third, if you intend to make an underinsured motorist claim, your own insurer usually must be notified and given the chance to consent before you settle with the at-fault driver's carrier, or you risk forfeiting the coverage. Once these are resolved, the check is issued, liens and fees are paid, and the net amount is released to you.
+A settlement is final once you sign the release. Before that, three things must be resolved. First, a health insurer, Medicare, Medicaid, or an employer health plan that paid for treatment may have a right to reimbursement from the settlement, although the laws of [Virginia](https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3405/) and [New York](https://www.nysenate.gov/legislation/laws/GOB/5-335) generally bar an ordinary health insurance policy from claiming it. Second, medical providers may hold liens. Third, if you intend to make an underinsured motorist claim, notify your own insurer before you settle with the at-fault driver's carrier. In DC and New York, a settlement that ignores the consent rules of your policy can cost you the coverage; Virginia law lets you [accept the full available limits](https://law.lis.virginia.gov/vacode/title38.2/chapter22/section38.2-2206/) and keep the underinsured claim if the release follows the statute. Once these are resolved, the check is issued, liens and fees are paid, and the net amount is released to you.
 
 ## When the claim goes to litigation
 
-If the insurer disputes liability, undervalues the injury, or runs out the clock, a lawsuit is filed before the statute of limitations expires: two years in Virginia, three in DC and New York. Litigation adds discovery, depositions, and often mediation, and it tends to produce more realistic offers because the insurer now faces trial risk. The [personal injury](/practice-area/personal-injury-law) overview describes how we handle that stage.
+If the insurer disputes liability, undervalues the injury, or runs out the clock, a lawsuit is filed before the statute of limitations expires: for injuries, two years in Virginia and three in DC and New York. A crash with a government vehicle usually requires a written notice much earlier. Litigation adds discovery, depositions, and often mediation, and it tends to produce more realistic offers because the insurer now faces trial risk. The [personal injury](/practice-area/personal-injury-law) overview describes how we handle that stage.
 
-If you are in the middle of a crash claim and the process has stalled, a consultation with Capitol Law Partners can identify what the adjuster is waiting for and whether suit should be filed. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are in the middle of a crash claim and the process has stalled, a consultation at our [Washington, DC](/locations/washington-dc) or [Herndon, Virginia](/locations/herndon-va) office can identify what the adjuster is waiting for and whether suit should be filed. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

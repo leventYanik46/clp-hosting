@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-22T16:58:00.579-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cláusula de limitación de responsabilidad e indemnización"
   description: >-
@@ -26,7 +27,7 @@ Una cláusula de limitación de responsabilidad (limitation of liability) suele 
 
 El tope fija el máximo que se le puede ordenar pagar a una parte por los reclamos derivados del contrato, sin importar cuán grande sea la pérdida real. Las estructuras más comunes son un tope igual a los honorarios pagados o pagaderos en los doce meses anteriores al reclamo, una cifra fija en dólares o un múltiplo de los honorarios anuales. Los proveedores prefieren el tope basado en honorarios porque crece con la operación. Los clientes prefieren un monto fijo o un múltiplo, porque una herramienta de software barata que guarda datos de clientes vuelve irrelevante un tope basado en honorarios.
 
-La fórmula "derivados de este Acuerdo o relacionados con él" (arising out of or relating to this Agreement) abarca por igual los reclamos contractuales, extracontractuales y legales. Un tope "agregado" se aplica a todos los reclamos durante la vigencia del contrato; un tope "por reclamo" se reinicia cada vez.
+La fórmula "derivados de este Acuerdo o relacionados con él" (arising out of or relating to this Agreement) busca abarcar por igual los reclamos contractuales, extracontractuales y legales, aunque la ley no permite limitar todos los reclamos. Un tope "agregado" se aplica a todos los reclamos durante la vigencia del contrato; un tope "por reclamo" se reinicia cada vez.
 
 ## La renuncia a los daños consecuenciales
 
@@ -62,11 +63,11 @@ Una parte no debe aceptar una exposición que no puede asegurar, y los límites 
 
 ## Dónde termina la exigibilidad
 
-Los tribunales suelen hacer cumplir las cláusulas de limitación de responsabilidad entre partes comerciales con experiencia. Los límites los fija el orden público y varían según el estado. Muchos estados, entre ellos New York, no hacen cumplir una cláusula que proteja a una parte de las consecuencias de su propia negligencia grave, conducta dolosa o fraude, sin importar cómo esté redactado el contrato. Las cláusulas impuestas a una parte sin capacidad de negociar se exponen a impugnaciones por abusivas (unconscionability). Y un tope que deja a una parte sin ningún remedio significativo puede atacarse alegando que el remedio exclusivo del contrato no cumplió su propósito esencial.
+Los tribunales suelen hacer cumplir las cláusulas de limitación de responsabilidad entre partes comerciales con experiencia. Los límites los fijan la ley y el orden público, y varían según el estado. En New York, por ejemplo, una cláusula que excluye la responsabilidad o la [limita a una suma simbólica](https://www.law.cornell.edu/nyctap/079_0540.htm) no protege a una parte de las consecuencias de su propia negligencia grave, conducta dolosa o fraude, sin importar cómo esté redactado el contrato. En los contratos de construcción, [Virginia](https://law.lis.virginia.gov/vacode/title11/chapter1/section11-4.1/) y [New York](https://www.nysenate.gov/legislation/laws/GOB/5-322.1) consideran nula la cláusula que obliga al contratista a pagar por lesiones o daños causados por la negligencia de la otra parte. Las cláusulas impuestas a una parte sin capacidad de negociar pueden exponerse a impugnaciones por abusivas (unconscionability). Y un tope que deja a una parte sin ningún remedio significativo puede atacarse alegando que el remedio exclusivo del contrato no cumplió su propósito esencial.
 
-En la práctica, un tope redactado con claridad y con excepciones razonables se sostiene. Cuando ocurre un incumplimiento, lo primero que lee el abogado es esta cláusula; por eso nuestro artículo sobre [qué hacer cuando la otra parte incumple un contrato](/es/que-hacer-ante-incumplimiento-de-contrato) empieza por ahí, y por eso nuestro equipo de [revisión de contratos y asesoría ejecutiva](/es/practice-area/key-services/contract-review-and-executive-counsel) la señala en cada revisión.
+En la práctica, un tope redactado con claridad y con excepciones razonables suele sostenerse. Cuando ocurre un incumplimiento, lo primero que lee el abogado es esta cláusula; por eso nuestro artículo sobre [qué hacer cuando la otra parte incumple un contrato](/es/que-hacer-ante-incumplimiento-de-contrato) empieza por ahí, y por eso nuestro equipo de [revisión de contratos y asesoría ejecutiva](/es/practice-area/key-services/contract-review-and-executive-counsel) la señala en cada revisión.
 
-Si los términos de responsabilidad e indemnización de una contraparte no corresponden al riesgo que usted realmente asume, Capitol Law Partners puede reestructurarlos para que el tope, las excepciones y la indemnización lo protejan en conjunto. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si los términos de responsabilidad e indemnización de una contraparte no corresponden al riesgo que usted realmente asume, traiga el borrador a nuestra oficina de [New York](/es/locations/new-york). Podemos reestructurarlos para que el tope, las excepciones y la indemnización lo protejan en conjunto. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

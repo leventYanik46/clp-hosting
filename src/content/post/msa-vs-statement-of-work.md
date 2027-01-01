@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-09T08:33:10.236-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "MSA vs SOW: What Goes in Each and Which Controls"
   description: >-
@@ -54,11 +55,11 @@ Where no precedence clause exists, courts try to read the documents together, an
 
 Scope changes are inevitable, and the SOW should say how they happen. A change order procedure requires any change in scope, schedule, or price to be documented in writing, signed by authorized representatives of both parties, and attached to the SOW. Without it, the vendor performs extra work on verbal requests, the customer refuses to pay for work it never formally ordered, and both sides are partly right.
 
-The procedure should also say who can sign. Naming the authorized signers in the SOW, and requiring that changes above a stated amount be signed by someone senior, keeps the paper trail aligned with the money.
+The procedure should also say who can sign. Naming the authorized signers in the SOW, and requiring that changes above a stated amount be signed by someone senior, keeps the paper trail aligned with the money. Then follow the procedure every time. Even when the contract says changes must be signed, a Virginia court can [accept a spoken change to a services contract](https://www.vacourts.gov/opinions/opnscvwp/1990769.pdf) if the proof is clear and something was given in return, while [New York law](https://www.nysenate.gov/legislation/laws/GOB/15-301) generally holds both sides to the signed writing.
 
 ## Common MSA and SOW mistakes
 
-The errors we see most often are structural. A SOW gets signed before the MSA is final, so the project runs under no legal terms at all. A SOW references an MSA by a title or date that does not match the executed version, which is a gift to the party that later wants to disclaim it. Work starts on an unsigned SOW, and the fee dispute that follows has no signed scope to anchor it. An MSA is terminated while SOWs are still running, and the MSA never said whether outstanding SOWs survive or end with it.
+The errors we see most often are structural. A SOW gets signed before the MSA is final, so the project runs without the negotiated legal terms and general law fills the gaps. A SOW references an MSA by a title or date that does not match the executed version, which is a gift to the party that later wants to disclaim it. Work starts on an unsigned SOW, and the fee dispute that follows has no signed scope to anchor it. An MSA is terminated while SOWs are still running, and the MSA never said whether outstanding SOWs survive or end with it.
 
 Sign the MSA first. Reference it precisely. Require a signed SOW before work starts, with a short-form SOW template for small projects so the requirement does not slow anyone down. State in the MSA that termination of the MSA does or does not terminate active SOWs, and what happens to work in progress either way. When reviewing a counterparty's MSA before signing, the steps in [how to review a contract before you sign it](/how-to-review-contract-before-signing) apply, and CLP's [contract review and executive counsel](/practice-area/key-services/contract-review-and-executive-counsel) team handles that review for clients with high SOW volume.
 
@@ -66,7 +67,7 @@ Sign the MSA first. Reference it precisely. Require a signed SOW before work sta
 
 Use the structure when you expect more than one project with the same counterparty, when projects vary in scope or price, or when you want sales and delivery teams to be able to launch work without a legal review every time. For a single, one-off engagement, a standalone services agreement that combines both documents is simpler. The negotiation approach is the same either way, and our post on [how to negotiate a business contract](/how-to-negotiate-business-contract) covers the positions worth holding in the MSA itself.
 
-If your company signs statements of work regularly and the master agreement behind them is outdated, missing, or silent on precedence, Capitol Law Partners can draft an MSA and SOW template that your team can run without friction. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If your company signs statements of work regularly and the master agreement behind them is outdated, missing, or silent on precedence, our [Herndon, Virginia office](/locations/herndon-va) can draft an MSA and SOW template that your team can run without friction. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

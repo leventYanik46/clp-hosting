@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-09-25T15:10:54.970-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-1B1 Vizesi Şartları: Vatandaşlık, Diploma, LCA ve Niyet"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Şili ve Singapur vatandaşları için H-1B1 vizesi şartları: uzmanlık gerektiren meslekte iş teklifi, uygun diploma, onaylı LCA ve göçmen olmama niyeti.
 ---
-H-1B1 vizesi şartları, bir açıdan H-1B'ninkinden daha dar, bir başka açıdan ise daha esnektir. Daha dardır, çünkü bu kategoriyi yalnızca Şili ve Singapur vatandaşları kullanabilir; Kongre bu kategoriyi söz konusu iki ülkeyle yapılan serbest ticaret anlaşmaları çerçevesinde oluşturmuştur. Daha esnektir, çünkü bu kategori için ayrılan yıllık kontenjanlar (Şili için 1.400, Singapur için 5.400) bugüne kadar dolmamıştır; dolayısıyla kura ve belirli bir başvuru dönemi yoktur. [H-1B1 vizesi hizmetimizde](/tr/practice-area/key-services/h-1b1-visa) bu kategoriyi en çok, işverenleri aksi halde mart ayındaki H-1B kaydına (registration) bağlı kalacak mühendislerin, finans profesyonellerinin ve araştırmacıların kullandığını görüyoruz. Aşağıda H-1B1'in çalışandan ve işverenden neler beklediğini anlatıyoruz.
+H-1B1 vizesi şartları, bir açıdan H-1B'ninkinden daha dar, bir başka açıdan ise daha esnektir. Daha dardır, çünkü bu kategoriyi yalnızca Şili ve Singapur vatandaşları kullanabilir; Kongre bu kategoriyi söz konusu iki ülkeyle yapılan serbest ticaret anlaşmaları çerçevesinde oluşturmuştur. Daha esnektir, çünkü bu kategorinin, başvuru geldikçe dağıtılan [kendi yıllık kontenjanları](https://www.law.cornell.edu/uscode/text/8/1184) vardır (Şili için 1.400, Singapur için 5.400); dolayısıyla kura ve belirli bir başvuru dönemi yoktur. [H-1B1 vizesi hizmetimizde](/tr/practice-area/key-services/h-1b1-visa) bu kategoriyi en çok, işverenleri aksi halde mart ayındaki H-1B kaydına (registration) bağlı kalacak mühendislerin, finans profesyonellerinin ve araştırmacıların kullandığını görüyoruz. Aşağıda H-1B1'in çalışandan ve işverenden neler beklediğini anlatıyoruz.
 
 ## H-1B1 vizesi şartları, sade bir dille
 
@@ -30,7 +31,7 @@ H-1B1 vizesi şartları, bir açıdan H-1B'ninkinden daha dar, bir başka açıd
 
 ### Uzmanlık gerektiren bir meslek
 
-İş, uzmanlık gerektiren bir meslek (specialty occupation), yani normalde belirli bir uzmanlık alanında en az lisans diploması veya dengini gerektiren bir iş olmalıdır. Bu, USCIS'in ve konsolosluk memurlarının H-1B için uyguladığı ölçütün aynısıdır. İşverenin iş tanımı, belirli bir alanda diploma düzeyinde bilgi gerektiren görevleri sıralamalı ve işveren bu pozisyon için normalde diploma sahiplerini işe aldığını gösterebilmelidir. Ticaret anlaşmaları kapsamında, yönetim danışmanları ve afet yardımı hasar uzmanları (disaster relief claims adjusters) dahil kısa bir meslek listesi, lise sonrası bir sertifika artı deneyim gibi alternatif niteliklerle hak kazanabilir; diğer herkes için diploma kuralı geçerlidir.
+İş, uzmanlık gerektiren bir meslek (specialty occupation), yani normalde belirli bir uzmanlık alanında en az lisans diploması veya dengini gerektiren bir iş olmalıdır. Bu, USCIS'in ve konsolosluk memurlarının H-1B için uyguladığı ölçütle neredeyse aynıdır. İşverenin iş tanımı, belirli bir alanda diploma düzeyinde bilgi gerektiren görevleri sıralamalı ve işveren bu pozisyon için normalde diploma sahiplerini işe aldığını gösterebilmelidir. Ticaret anlaşmaları kapsamında [dört mesleğin](https://fam.state.gov/fam/09FAM/09FAM040210.html) kendine özgü nitelik şartları vardır: bir yönetim danışmanının diploması, ilgili alanda üç yıllık deneyimi varsa işle ilgisiz bir alandan olabilir; afet yardımı hasar uzmanı (disaster relief claims adjuster), hasar işlemlerinde üç yıllık deneyim ve afet hasarlarına ilişkin eğitimle hak kazanabilir; yalnızca Şili vatandaşları için, tarım işletmesi yöneticileri ve fizyoterapistler lise sonrası üç yıllık bir sertifika ve üç yıllık deneyimle hak kazanabilir. Diğer herkes için diploma kuralı geçerlidir.
 
 ### Diploma veya dengi
 
@@ -38,7 +39,7 @@ H-1B1 vizesi şartları, bir açıdan H-1B'ninkinden daha dar, bir başka açıd
 
 ### Onaylı bir İş Koşulları Başvurusu
 
-İşveren, ABD Çalışma Bakanlığı'na (Department of Labor, DOL) Form ETA-9035, yani İş Koşulları Başvurusunu (Labor Condition Application, LCA) sunmalı ve H-1B1 Chile veya H-1B1 Singapore sınıflandırmasını seçmelidir. LCA, ücreti meslek ve konum için geçerli ücretin (prevailing wage) altında olmayacak şekilde belirler ve işvereni, H-1B işverenleri için geçerli olan çalışma koşulları ve duyuru beyanlarının aynısıyla bağlar.
+İşveren, ABD Çalışma Bakanlığı'na (Department of Labor, DOL) Form ETA-9035, yani İş Koşulları Başvurusunu (Labor Condition Application, LCA) sunmalı ve H-1B1 Chile veya H-1B1 Singapore sınıflandırmasını seçmelidir. LCA, ücreti meslek ve konum için geçerli ücretin (prevailing wage) veya daha yüksekse işverenin benzer çalışanlara ödediği ücretin altında olmayacak şekilde belirler ve işvereni, H-1B işverenleri için geçerli olan çalışma koşulları ve duyuru beyanlarının aynısıyla bağlar. 9 Şubat 2027'de veya daha sonra sunulan ve DOL'un ücret araştırmasına dayanan LCA'lara [daha yüksek ücret düzeyleri](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm) uygulanır.
 
 ### Göçmen olmama niyeti
 
@@ -56,9 +57,9 @@ H-1B1, sizi işe alma, ücretinizi ödeme, denetleme ve işten çıkarma yetkisi
 
 Konsolosluk memurları H-1B1 başvuru sahiplerine INA 214(b) hükmünü uygular; bu da göç etmeye niyetli olduğunuz yönündeki karineyi çürütme yükünün sizde olduğu anlamına gelir. Şili veya Singapur ile bağlarınız yardımcı olur, ancak daha faydalı kanıt tutarlı bir hikâyedir: tanımlı bir görev, kariyerde mantıklı bir adım olarak görünen bir ABD pozisyonu ve sonsuza kadar kalmaya dayanmayan planlar. Bekleyen bir göçmen dilekçesi (immigrant petition) otomatik bir ret sebebi değildir, ancak açıklanması gerekir. Asıl hedefiniz daimi oturumsa, ilk başvurudan önce [H-1B1'den green card'a geçiş](/tr/h-1b1-statusunden-green-card-alma) yazımızı okuyun; çünkü sıralama önemlidir.
 
-## Kota ve neden nadiren önemli olduğu
+## Kota: ayrı kontenjan, kura yok
 
-Her mali yıl verilen 65.000 genel H-1B kontenjanından 6.800'ü H-1B1 için ayrılmıştır (Şili için 1.400, Singapur için 5.400). Kullanılmayan kısım bir sonraki yıl genel H-1B havuzuna geri döner. Ayrılan kontenjan bugüne kadar dolmadığından H-1B1 başvurusu herhangi bir ayda yapılabilir, çalışan vize verilir verilmez işe başlayabilir ve herhangi bir kayıt işlemi gerekmez.
+Her mali yıl verilen 65.000 genel H-1B kontenjanından 6.800'ü H-1B1 için ayrılmıştır (Şili için 1.400, Singapur için 5.400). Kullanılmayan kısım bir sonraki yıl genel H-1B havuzuna geri döner. Kontenjan dolmadığı sürece H-1B1 başvurusu herhangi bir ayda yapılabilir, çalışan yeni vizeyle giriş yaptıktan sonra işe başlayabilir ve herhangi bir kayıt işlemi gerekmez. Küçük olan pay Şili'nindir; bu nedenle Şili'den yapılacak ilk başvuru, 1 Ekim'de başlayan mali yılın ilk aylarında daha güvenlidir.
 
 ## H-1B1 statüsü ne kadar sürer
 
@@ -66,7 +67,7 @@ Kabul her seferinde bir yıl için verilir ve birer yıllık dilimler halinde ye
 
 ## H-1B1'in anlaşmaya dayalı diğer kategoriler arasındaki yeri
 
-H-1B1, vatandaşlığa dayalı üç uzmanlık gerektiren meslek yolundan biridir. Avustralyalılar E-3'ü, Kanadalılar ve Meksikalılar ise USMCA kapsamında TN'yi kullanır. Her biri aynı uzmanlık gerektiren meslek özüne ve aynı göçmen olmama niyeti kuralına sahiptir; süreleri ve bağımlı aile üyelerine ilişkin kuralları ise farklıdır. Birden fazla vatandaşlığınız varsa [TN vizesi](/tr/practice-area/key-services/tn-visa) ve [E-3 vizesi](/tr/practice-area/key-services/e-3-visa) sayfalarımız size H-1B1'den daha uygun bir seçenek gösterebilir.
+H-1B1, profesyoneller için vatandaşlığa dayalı üç yoldan biridir. Avustralyalılar, aynı uzmanlık gerektiren meslek özüne sahip olan E-3'ü; Kanadalılar ve Meksikalılar ise USMCA kapsamında, belirli bir meslek listesiyle sınırlı olan ve LCA gerektirmeyen TN'yi kullanır. Üçü de geçici kalışlar içindir; süreleri ile niyete ve bağımlı aile üyelerine ilişkin kuralları ise farklıdır. Birden fazla vatandaşlığınız varsa [TN vizesi](/tr/practice-area/key-services/tn-visa) ve [E-3 vizesi](/tr/practice-area/key-services/e-3-visa) sayfalarımız size H-1B1'den daha uygun bir seçenek gösterebilir.
 
 Bir ABD iş teklifi almış Şilili veya Singapurlu bir profesyonelseniz ve H-1B1 vizesi şartlarının diplomanız, pozisyonunuz ve uzun vadeli planlarınız açısından kontrol edilmesini istiyorsanız, Capitol Law Partners ile bir görüşme planlayarak durumunuz için doğru yolu belirleyebilirsiniz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

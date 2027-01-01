@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-03T12:59:45.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cuándo actualizar los estatutos o el acuerdo operativo"
   description: >-
@@ -24,7 +25,7 @@ La mayoría de las empresas redactan sus estatutos (bylaws) o su acuerdo operati
 
 ## Por qué un documento de gobierno desactualizado es un problema real
 
-Los estatutos (en una corporación) y el acuerdo operativo (en una LLC) son las reglas que los dueños acordaron seguir. Los tribunales, los prestamistas, los inversores y los compradores los leen al pie de la letra. Si el acuerdo operativo dice que todos los miembros deben aprobar un arrendamiento y el gerente firmó uno por su cuenta, el arrendamiento puede ser válido frente al arrendador, pero el gerente incumplió el acuerdo y un miembro descontento tiene un reclamo. Si los estatutos exigen una junta anual de accionistas y no se ha celebrado ninguna en años, un accionista disidente puede usar ese incumplimiento en una disputa, y la debida diligencia de un comprador lo señalará.
+Los estatutos (en una corporación) y el acuerdo operativo (en una LLC) son las reglas que los dueños acordaron seguir. Los tribunales, los prestamistas, los inversores y los compradores los leen al pie de la letra. Si el acuerdo operativo dice que todos los miembros deben aprobar un arrendamiento y el gerente firmó uno por su cuenta, el arrendamiento puede obligar de todos modos a la empresa, pero el gerente incumplió el acuerdo y un miembro descontento tiene un reclamo. Si los estatutos exigen una junta anual de accionistas y no se ha celebrado ninguna en años, un accionista disidente puede usar ese incumplimiento en una disputa, y la debida diligencia de un comprador lo señalará.
 
 Cuando el documento guarda silencio, se aplican las reglas supletorias del estado, y esas reglas no siempre son las que los dueños habrían elegido. Virginia, DC y New York tienen cada uno sus propias leyes de LLC y de corporaciones, y sus reglas supletorias sobre asuntos como el voto según el porcentaje de propiedad o por persona, la transferencia de participaciones y los derechos de retiro son distintas. Un documento desactualizado o que guarda silencio deja esas cuestiones en manos de una ley que los dueños nunca han leído.
 
@@ -37,7 +38,7 @@ El patrón se repite en todas las industrias. Actualice sus estatutos o su acuer
 - Un cambio en la administración. Los fundadores que lo dirigían todo dan un paso atrás, se contrata a un director ejecutivo profesional, o una LLC administrada por gerentes empieza a comportarse como una administrada por sus miembros. Las delegaciones de autoridad, las funciones de los directivos y los límites de gasto deben coincidir con la realidad.
 - Una división 50/50 sin mecanismo de desempate. Dos dueños con partes iguales y ningún mecanismo para resolver un bloqueo son una disolución a punto de ocurrir. Nuestro artículo sobre [cómo resolver un bloqueo entre socios al 50/50](/es/bloqueo-entre-socios-50-50-como-resolverlo) explica las herramientas, y todas funcionan mejor si están en el documento antes de la disputa.
 - Una venta, un financiamiento o una auditoría planificados. Los compradores y los prestamistas leerán los documentos. Corregirlos durante la debida diligencia es posible, pero da una imagen de descuido y cuesta credibilidad en la negociación.
-- Un cambio en la ley o en la situación fiscal. Elegir el estatus de corporación S, convertir el tipo de entidad o un cambio en la ley estatal puede requerir enmiendas de adecuación.
+- Un cambio en la ley o en la situación fiscal. Elegir el estatus de corporación S, convertir el tipo de entidad o un cambio en la ley estatal puede requerir enmiendas de adecuación. Revise también los acuerdos de accionistas antiguos: en DC, uno que limita a la junta dura diez años, salvo que disponga otra cosa, y [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-671.1/) aplica el mismo límite a los acuerdos anteriores al 1 de julio de 2015.
 
 ## Qué suele cubrir una actualización
 
@@ -51,13 +52,13 @@ Por último, los conflictos y el cumplimiento: un procedimiento para conflictos 
 
 ## Cómo modificar el documento correctamente
 
-El propio documento indica cómo puede modificarse, y ese procedimiento es el que rige. Los estatutos por lo general pueden ser modificados por la junta directiva, por los accionistas o por cualquiera de los dos, según los artículos de constitución y la ley estatal. Los acuerdos operativos normalmente exigen un voto de los miembros con una mayoría determinada, y algunas disposiciones, como las que afectan los derechos económicos de un miembro en particular, pueden requerir el consentimiento de ese miembro. Siga el procedimiento, documente la votación en un consentimiento por escrito o en un acta y guarde el documento modificado con los registros de la empresa.
+El propio documento suele indicar cómo puede modificarse, y ese procedimiento es el que rige. Los estatutos por lo general pueden ser modificados por la junta directiva, por los accionistas o por cualquiera de los dos, según los artículos de constitución y la ley estatal. Los acuerdos operativos normalmente exigen un voto de los miembros con una mayoría determinada, y algunas disposiciones, como las que afectan los derechos económicos de un miembro en particular, pueden requerir el consentimiento de ese miembro. Si su acuerdo operativo no dice nada, en DC y en [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1023/) deben estar de acuerdo todos los miembros. En New York normalmente basta la mayoría, pero un cambio en lo que los miembros aportan o reciben también necesita el consentimiento por escrito de cada miembro perjudicado. Siga el procedimiento, documente la votación en un consentimiento por escrito o en un acta y guarde el documento modificado con los registros de la empresa.
 
 Revise al mismo tiempo los artículos o el certificado de constitución. Algunas disposiciones, como las acciones autorizadas de una corporación o, en algunos estados, la estructura de administración de una LLC, constan en el documento presentado ante el estado y requieren registrar allí una enmienda (ante la State Corporation Commission en Virginia, el Department of Licensing and Consumer Protection en DC o el Department of State en New York).
 
 Una enmienda también es una oportunidad para confirmar que las presentaciones de la empresa están al día. El equipo de [constitución y estructuración de empresas](/es/practice-area/key-services/business-formation-structuring) de CLP se encarga de las enmiendas de la entidad junto con las actualizaciones de gobierno para que el registro estatal y el documento interno coincidan.
 
-Si sus estatutos o su acuerdo operativo ya no describen cómo funciona su empresa, una consulta con Capitol Law Partners puede identificar qué cambiar y cómo adoptarlo correctamente. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si sus estatutos o su acuerdo operativo ya no describen cómo funciona su empresa, una consulta en nuestra oficina de [New York](/es/locations/new-york) o de [Washington, DC](/es/locations/washington-dc) puede identificar qué cambiar y cómo adoptarlo correctamente. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

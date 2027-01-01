@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-27T12:07:13.413-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-1B1 Vizesi Başvurusu: LCA, DS-160 ve Mülakat"
   description: >-
@@ -30,7 +31,7 @@ H-1B1; Şili veya Singapur vatandaşlığı, uzmanlık gerektiren bir meslekte (
 
 İşveren, Çalışma Bakanlığı'nın FLAG sisteminde Form ETA-9035'i sunar ve H-1B1 Chile veya H-1B1 Singapore sınıflandırmasını seçer. Bu seçim önemlidir. Düz H-1B sınıflandırması altında onaylanmış bir LCA, H-1B1 vizesini desteklemez; formlar birbirinin aynısı göründüğü için bu hatayı yapmak kolaydır.
 
-İşveren LCA'da; geçerli ücret (prevailing wage) ile benzer işçilere fiilen ödenen ücretten hangisi yüksekse onu ödeyeceğini, bu işe alımın aynı pozisyondaki ABD'li çalışanların çalışma koşullarına zarar vermeyeceğini ve başvuruyu çalışma yerinde fiziki ilanla ya da elektronik olarak duyurduğunu beyan eder. Ayrıca LCA'yı ve seçtiği ücretin dayanağı olan belgeleri içeren, kamuya açık bir dosya (public access file) tutmalıdır.
+İşveren LCA'da; geçerli ücret (prevailing wage) ile benzer işçilere fiilen ödenen ücretten hangisi yüksekse onu ödeyeceğini, bu işe alımın aynı pozisyondaki ABD'li çalışanların çalışma koşullarına zarar vermeyeceğini ve başvuruyu çalışma yerinde fiziki ilanla ya da elektronik olarak duyurduğunu beyan eder. 9 Şubat 2027'de veya daha sonra sunulan ve Çalışma Bakanlığı'nın ücret araştırmasına dayanan LCA'lar [daha yüksek ücret düzeylerini](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm) karşılamalıdır. İşveren ayrıca LCA'yı ve seçtiği ücretin dayanağı olan belgeleri içeren, kamuya açık bir dosya (public access file) tutmalıdır.
 
 LCA incelemesi genellikle sürecin en hızlı kısmıdır. İstisnası, ilk kez başvuru yapan işverenlerdir: LCA sunulmadan önce bunların Federal İşveren Kimlik Numarası (Federal Employer Identification Number) FLAG'de doğrulanmalıdır. Teklif imzalanır imzalanmaz bu doğrulamayı başlatın.
 
@@ -42,7 +43,8 @@ Konsolosluk memurları H-1B1 dosyalarına önlerindeki belgelere ve kısa bir g�
 - İşveren tarafından imzalanmış onaylı LCA
 - İş unvanını, görevleri, maaşı, çalışma yerini, başlangıç tarihini ve pozisyonun gerektirdiği diplomayı belirten bir teklif mektubu
 - Diploma belgeleriniz ve not dökümleriniz; program dört yıldan kısaysa veya bölüm adı tam karşılık bulmuyorsa bir denklik değerlendirmesi (credential evaluation)
-- Özgeçmişiniz ve pozisyonun gerektirdiği mesleki ruhsat ya da ruhsata uygun olduğunuzun kanıtı
+- Özgeçmişiniz ve bu pozisyon için halihazırda sahip olduğunuz ABD mesleki ruhsatı ([yalnızca ruhsat eksik olduğu için vize reddedilemez](https://fam.state.gov/fam/09FAM/09FAM040210.html))
+- İşverenin, bu işe alım için ödemesi gereken bir harç varsa bunu ödediğinin kanıtı
 - Durumunuz niyetle ilgili sorulara yol açabilecekse, görev sonrasındaki planlarınızın kanıtı
 
 Teklif mektubu ile LCA aynı hikâyeyi anlatmalıdır. Aynı unvan, aynı maaş, aynı çalışma yeri, aynı başlangıç tarihi.
@@ -51,7 +53,7 @@ Teklif mektubu ile LCA aynı hikâyeyi anlatmalıdır. Aynı unvan, aynı maaş,
 
 Çevrimiçi DS-160 formunu doldurun ve uyruğunuza uygun H-1B1 sınıflandırmasını seçin. İşverenin adını, adresini ve iş bilgilerini hafızanızdan değil, LCA'dan aktararak yazın. Ardından vize başvuru ücretini ödeyin ve mülakat randevusu alın. Uyruğunuza ilişkin Dışişleri Bakanlığı (State Department) mütekabiliyet (reciprocity) bilgilerini de kontrol edin; çünkü bazı vize kategorileri belirli ülkeler için ek bir vize düzenleme ücreti gerektirir.
 
-Başvuru sahiplerinin çoğu Santiago'daki veya Singapur'daki ABD Büyükelçiliğine başvurur. Üçüncü bir ülkede başvurmak bazen mümkündür; ancak her konsolosluk üçüncü ülke vatandaşları için kendi politikasını belirler ve dosya incelemeye alınırsa yurt dışında bekleme riskini siz üstlenirsiniz.
+Başvuru sahiplerinin çoğu Santiago'daki veya Singapur'daki ABD Büyükelçiliğine başvurur. ABD Dışişleri Bakanlığı, başvurunun [vatandaşı olunan veya yaşanılan ülkede](https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html) yapılmasını istiyor. Başka bir ülkede vize almak daha zor olabilir ve dosya incelemeye alınırsa yurt dışında bekleme riskini siz üstlenirsiniz.
 
 ## 4. Adım: Mülakat
 
@@ -67,7 +69,7 @@ Eşiniz ve çocuklarınız H-4 statüsüyle size eşlik edebilir. Eğitim göreb
 
 ## ABD içinden başvuru
 
-Halihazırda geçerli bir statüyle ABD'deyseniz, örneğin F-1 OPT kapsamındaysanız, işvereniniz onaylı LCA ile birlikte Form I-129 sunarak H-1B1'e statü değişikliği (change of status) talep edebilir. Hızlandırılmış işlem (premium processing) seçeneği mevcuttur. USCIS talebi onaylayana kadar H-1B1 işine başlayamazsınız ve talep beklemedeyken seyahat etmemelisiniz; çünkü ülkeden ayrılmak statü değişikliğinden vazgeçmek anlamına gelir. Onay size vize damgası değil, statü kazandırır; yurt dışına bir sonraki seyahatinizde geri dönmeden önce bir konsoloslukta başvuru yapmanız gerekecektir. [Statü değişikliği ve süre uzatımı](/tr/practice-area/key-services/change-and-extension-of-status) sayfamız iki yol arasında nasıl karar verdiğimizi açıklıyor.
+Halihazırda geçerli bir statüyle ABD'deyseniz, örneğin F-1 OPT kapsamındaysanız, işvereniniz onaylı LCA ile birlikte Form I-129 sunarak H-1B1'e statü değişikliği (change of status) talep edebilir. ESTA ile giriş yapanlar için bu yol kapalıdır. USCIS, H-1B1 için [hızlandırılmış işlem (premium processing) sunmaz](https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing). Bazı mezunların H-1B başlayana kadar çalışmayı sürdürmesine izin veren cap-gap kuralı da H-1B1'i kapsamaz; bu nedenle OPT bittiğinde çalışmayı bırakmak zorunda kalabilirsiniz. USCIS talebi onaylayana kadar H-1B1 işine başlayamazsınız ve talep beklemedeyken seyahat etmemelisiniz; çünkü ülkeden ayrılmak statü değişikliğinden vazgeçmek anlamına gelir. Onay size vize damgası değil, statü kazandırır; yurt dışına bir sonraki seyahatinizde geri dönmeden önce normalde bir konsoloslukta başvuru yapmanız gerekecektir. [Statü değişikliği ve süre uzatımı](/tr/practice-area/key-services/change-and-extension-of-status) sayfamız iki yol arasında nasıl karar verdiğimizi açıklıyor.
 
 ## H-1B1 başvuruları nerede ters gidiyor
 

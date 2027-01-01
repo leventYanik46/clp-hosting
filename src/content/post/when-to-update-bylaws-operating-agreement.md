@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-03T12:59:45.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "When to Update Bylaws or an Operating Agreement"
   description: >-
@@ -24,7 +25,7 @@ Most companies write their bylaws or operating agreement once, at formation, fro
 
 ## Why a stale governing document is a real problem
 
-Bylaws (for a corporation) and an operating agreement (for an LLC) are the rules the owners agreed to follow. Courts, lenders, investors, and buyers read them literally. If the operating agreement says all members must approve a lease and the manager signed one alone, the lease may be valid against the landlord, but the manager has breached the agreement and a disgruntled member has a claim. If the bylaws require an annual shareholder meeting and none has been held in years, a dissident shareholder can use that failure in a dispute, and a buyer's diligence will flag it.
+Bylaws (for a corporation) and an operating agreement (for an LLC) are the rules the owners agreed to follow. Courts, lenders, investors, and buyers read them literally. If the operating agreement says all members must approve a lease and the manager signed one alone, the lease may still bind the company, but the manager has breached the agreement and a disgruntled member has a claim. If the bylaws require an annual shareholder meeting and none has been held in years, a dissident shareholder can use that failure in a dispute, and a buyer's diligence will flag it.
 
 Where the document is silent, state default rules fill in, and the defaults are not always what the owners would have chosen. Virginia, DC, and New York each have their own LLC and corporation statutes, and the defaults on matters like voting by ownership percentage versus per capita, transfer of interests, and withdrawal rights differ. An outdated or silent document hands those questions to a statute the owners have never read.
 
@@ -37,7 +38,7 @@ The pattern is consistent across industries. Update your bylaws or operating agr
 - A change in management. The founders who ran everything step back, a professional CEO is hired, or a manager-managed LLC starts behaving like a member-managed one. Delegations of authority, officer roles, and spending limits need to match reality.
 - A 50/50 split with no tie-breaker. Two equal owners and no deadlock mechanism is a dissolution waiting to happen. Our post on [breaking a deadlock between 50/50 owners](/breaking-50-50-owner-deadlock) explains the tools, all of which work better if they are in the document before the dispute.
 - A planned sale, financing, or audit. Buyers and lenders will read the documents. Fixing them during diligence is possible but looks careless and costs negotiating credibility.
-- A change in law or tax status. Electing S corporation status, converting entity type, or a change in the state statute may require conforming amendments.
+- A change in law or tax status. Electing S corporation status, converting entity type, or a change in the state statute may require conforming amendments. Check old shareholder agreements too: in DC, one that limits the board lasts ten years unless it says otherwise, and [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-671.1/) applies the same limit to agreements from before July 1, 2015.
 
 ## What an update usually covers
 
@@ -51,13 +52,13 @@ Finally, conflicts and compliance: a conflict of interest procedure, indemnifica
 
 ## How to amend the document correctly
 
-The document itself says how it can be amended, and that procedure controls. Bylaws can usually be amended by the board, the shareholders, or either, depending on the articles and the state statute. Operating agreements typically require a vote of members at a stated threshold, and some provisions, such as those affecting a particular member's economics, may require that member's consent. Follow the procedure, document the vote in a written consent or minutes, and keep the amended document with the company's records.
+The document itself usually says how it can be amended, and that procedure controls. Bylaws can usually be amended by the board, the shareholders, or either, depending on the articles and the state statute. Operating agreements typically require a vote of members at a stated threshold, and some provisions, such as those affecting a particular member's economics, may require that member's consent. If your operating agreement says nothing, every member has to agree in DC and [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1023/). In New York a majority is normally enough, but a change to what members pay in or receive also needs the written consent of each member it hurts. Follow the procedure, document the vote in a written consent or minutes, and keep the amended document with the company's records.
 
 Check the articles or certificate of formation at the same time. Some provisions, like a corporation's authorized shares or, in some states, an LLC's management structure, live in the state filing and require an amendment filed with the state (the State Corporation Commission in Virginia, the Department of Licensing and Consumer Protection in DC, or the Department of State in New York). Our post on the [documents required to set up a company in America](/documents-required-to-set-up-a-company-in-america) describes what those formation filings contain.
 
 An amendment is also a chance to confirm the company's filings are current. CLP's [business formation and structuring](/practice-area/key-services/business-formation-structuring) team handles entity amendments alongside governance updates so the state record and the internal document match.
 
-If your bylaws or operating agreement no longer describe how your company runs, a consultation with Capitol Law Partners can identify what to change and how to adopt it properly. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If your bylaws or operating agreement no longer describe how your company runs, a consultation at our [New York](/locations/new-york) or [Washington, DC](/locations/washington-dc) office can identify what to change and how to adopt it properly. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

@@ -61,9 +61,9 @@ post:
       <li>Não se reassentou de forma definitiva (firm resettlement) em outro país.</li>
       <li>É admissível nos Estados Unidos, ou se qualifica para um perdão.</li>
     </ul>
-    <p>Asilados estão isentos de várias causas de inadmissibilidade aplicáveis a outros requerentes, como encargo público (public charge), certificação trabalhista e falta de documentos de entrada. Outras causas, como certas questões criminais, declarações falsas anteriores ou motivos de saúde, podem ser perdoadas com base na INA 209(c) por razões humanitárias, unidade familiar ou interesse público. Não há perdão para tráfico de drogas nem para a maioria das causas ligadas à segurança nacional.</p>
+    <p>Asilados estão isentos de várias causas de inadmissibilidade aplicáveis a outros requerentes, como encargo público (public charge), certificação trabalhista e falta de documentos de entrada. Outras causas, como certas questões criminais, declarações falsas anteriores ou motivos de saúde, <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3">podem ser perdoadas com base na INA 209(c)</a> por razões humanitárias, unidade familiar ou interesse público. Não há perdão para tráfico de drogas nem para a maioria das causas ligadas à segurança nacional.</p>
     <h3>Asilados derivados</h3>
-    <p>O cônjuge ou filho que recebeu asilo por meio do seu pedido, seja por ter sido incluído no I-589, seja por ter sido admitido depois pelo Formulário I-730, apresenta um Formulário I-485 separado e precisa de um ano de presença física contado da própria concessão ou admissão. A Lei de Proteção ao Status da Criança (CSPA), em regra, protege o filho derivado que completou 21 anos depois que você apresentou o I-589. O filho que se casa, ou o cônjuge que se divorcia de você, mantém o status de asilado, mas <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">não pode mais fazer o ajuste como derivado</a> e deve falar conosco antes de protocolar.</p>
+    <p>O cônjuge ou filho que recebeu asilo por meio do seu pedido, seja por ter sido incluído no I-589, seja por ter sido admitido depois pelo Formulário I-730, apresenta um Formulário I-485 separado e precisa de um ano de presença física contado da própria concessão ou admissão. A Lei de Proteção ao Status da Criança (CSPA), em regra, protege o filho derivado que completou 21 anos depois que você apresentou o I-589. O filho que se casa, ou o cônjuge que se divorcia de você, mantém o status de asilado, mas <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">não pode mais fazer o ajuste como derivado</a> e deve falar conosco antes de protocolar. O mesmo acontece com os familiares que ainda não fizeram o ajuste quando você se torna cidadão americano.</p>
 
     <h2>Processo e prazos</h2>
     <ol>
@@ -73,12 +73,12 @@ post:
       <li><strong>Entrevista, se exigida.</strong> O USCIS pode dispensar a entrevista ou marcá-la no escritório local. Preparamos você e o acompanhamos.</li>
       <li><strong>Decisão.</strong> A aprovação é discricionária. Com a aprovação, a data da sua residência permanente é registrada como um ano antes da data de aprovação. Essa retroação significa que, em regra, você pode pedir a naturalização cerca de quatro anos após a aprovação do green card, e não cinco.</li>
     </ol>
-    <p>Os prazos de processamento do ajuste de asilados variam conforme o escritório local e são divulgados pelo USCIS. Quando o caso fica muito além do prazo publicado sem nenhuma movimentação, uma ação de mandamus na Justiça Federal pode obrigar o órgão a decidir.</p>
+    <p>Os prazos de processamento do ajuste de asilados variam conforme o escritório local e são divulgados pelo USCIS. Quando o caso fica muito além do prazo publicado sem nenhuma movimentação, uma ação de mandamus pode pedir à Justiça Federal que ordene uma decisão, embora alguns tribunais se recusem a julgar ações sobre um I-485 atrasado.</p>
 
     <h2>Provas e documentos</h2>
     <ul>
       <li>Prova da concessão do asilo: a carta de aprovação do USCIS, a decisão do juiz de imigração ou o Formulário I-94 com o status de asilado.</li>
-      <li>Passaporte, certidão de nascimento e outros documentos de identidade, com traduções juramentadas (certified translations).</li>
+      <li>Um documento de identidade oficial com foto e, se você os tiver, o passaporte e a certidão de nascimento, com traduções juramentadas (certified translations).</li>
       <li>Provas de um ano de presença física, como contratos de aluguel, registros de trabalho, registros escolares e declarações de imposto de renda.</li>
       <li>Histórico completo de viagens, com datas e destinos de cada saída desde a concessão.</li>
       <li>Formulário I-693 preenchido por um médico credenciado pelo USCIS (civil surgeon).</li>
@@ -89,14 +89,14 @@ post:
     <h2>Problemas comuns</h2>
     <ul>
       <li><strong>Demora.</strong> Não há prazo final para protocolar, mas esperar deixa você exposto à cassação do asilo, a mudanças na lei ou nas políticas e a dificuldades com viagens e trabalho. Recomendamos protocolar assim que houver elegibilidade.</li>
-      <li><strong>Viagem ao país de origem.</strong> Asilados devem viajar com o documento de viagem de refugiado, e não com o passaporte do país de origem. Voltar ao país do qual você fugiu pode ser visto como prova de que você não teme mais perseguição ou de que voltou a se valer da proteção daquele país, o que pode levar o USCIS a questionar ou cassar seu status.</li>
+      <li><strong>Viagem ao país de origem.</strong> Asilados devem viajar com o <a href="https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf">documento de viagem de refugiado</a>, e não com o passaporte do país de origem. Voltar ao país do qual você fugiu pode ser visto como prova de que você não teme mais perseguição ou de que voltou a se valer da proteção daquele país, o que pode levar o USCIS a questionar ou cassar seu status.</li>
       <li><strong>Inconsistências.</strong> Datas, nomes ou fatos no I-485 que não batem com o I-589 ou com seu depoimento chamam a atenção do órgão.</li>
-      <li><strong>Questões criminais.</strong> Até uma acusação leve pode gerar uma causa de inadmissibilidade ou, em casos graves, fundamento para cassar o asilo.</li>
-      <li><strong>Cassação do asilo.</strong> O USCIS pode cassar o asilo se constatar fraude no pedido original, mudança fundamental das circunstâncias, reassentamento definitivo ou certas causas criminais ou de segurança. O asilado cujo status é cassado pode ser colocado em processo de remoção, no qual nossa equipe de <a href="/pt/practice-area/key-services/removal-defense">defesa em processos de remoção</a> pode buscar outras formas de proteção.</li>
+      <li><strong>Questões criminais.</strong> Até uma acusação leve pode gerar uma causa de inadmissibilidade ou, em casos graves, fundamento para cassar o asilo. Uma negativa por inadmissibilidade também pode levar a um <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-5">processo de remoção</a>.</li>
+      <li><strong>Cassação do asilo.</strong> O USCIS <a href="https://www.law.cornell.edu/cfr/text/8/208.24">pode cassar o asilo</a> se constatar fraude no pedido original, mudança fundamental das circunstâncias, reassentamento definitivo ou certas causas criminais ou de segurança. O asilado cujo status é cassado pode ser colocado em processo de remoção, no qual nossa equipe de <a href="/pt/practice-area/key-services/removal-defense">defesa em processos de remoção</a> pode buscar outras formas de proteção.</li>
     </ul>
 
     <h2>Familiares</h2>
-    <p>O asilado principal pode fazer a petição para o cônjuge e os filhos solteiros menores de 21 anos que não foram incluídos na concessão, protocolando o Formulário I-730 em até dois anos da aprovação do asilo, estejam eles no exterior ou nos Estados Unidos. Não há taxa para o I-730, e a aprovação não garante que um parente no exterior receba o documento de viagem. Depois de admitidos como asilados derivados, os familiares começam a contar o próprio período de um ano antes do ajuste. Pais e filhos casados não se qualificam como derivados; para eles, a <a href="/pt/practice-area/key-services/family-based-immigration">imigração por vínculo familiar</a> fica disponível quando você se tornar cidadão americano. Crianças da família que sofreram abuso, negligência ou abandono por parte de um dos pais também podem se qualificar para o <a href="/pt/practice-area/key-services/special-immigrant-juvenile-status">Status de Imigrante Juvenil Especial (SIJS)</a>, que avaliamos junto com as opções baseadas no asilo.</p>
+    <p>O asilado principal pode fazer a petição para o cônjuge e os filhos solteiros menores de 21 anos que não foram incluídos na concessão, protocolando o Formulário I-730 em até dois anos da aprovação do asilo (o USCIS pode estender esse prazo por razões humanitárias), estejam eles no exterior ou nos Estados Unidos. Não há taxa para o I-730, e a aprovação não garante que um parente no exterior receba o documento de viagem. Depois de admitidos como asilados derivados, os familiares começam a contar o próprio período de um ano antes do ajuste. Pais e filhos casados não se qualificam como derivados; para eles, a <a href="/pt/practice-area/key-services/family-based-immigration">imigração por vínculo familiar</a> fica disponível quando você se tornar cidadão americano. Crianças da família que sofreram abuso, negligência ou abandono por parte de um dos pais também podem se qualificar para o <a href="/pt/practice-area/key-services/special-immigrant-juvenile-status">Status de Imigrante Juvenil Especial (SIJS)</a>, que avaliamos junto com as opções baseadas no asilo.</p>
 
     <h2>Por que a Capitol Law Partners</h2>
     <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e lidera uma prática de imigração que abrange asilo, ajuste de status, casos familiares e de trabalho e ações na Justiça Federal contra a demora dos órgãos. Nossos advogados e nossa equipe atendem em inglês, turco, espanhol, português e francês. Representamos asilados a partir dos nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>.</p>
@@ -168,16 +168,20 @@ faq:
       antecedentes ou acúmulo no escritório local. Primeiro comparamos seu caso
       com os prazos publicados e, quando cabível, enviamos um pedido de urgência
       ou uma consulta sobre o caso. Se o USCIS ainda assim não agir, uma ação de
-      mandamus na Justiça Federal pode obrigar o órgão a decidir o pedido. Nossa
-      equipe de mandamus em imigração cuida desses casos.
+      mandamus pode pedir à Justiça Federal que ordene uma decisão, embora os
+      tribunais divirjam sobre se podem julgar ações por demora em um I-485.
+      Nossa equipe de mandamus em imigração cuida desses casos.
   - question: O USCIS pode tirar meu asilo?
     answer: >-
-      Sim. O asilo pode ser cassado se o USCIS concluir que o pedido original foi
-      fraudulento, que as condições no seu país mudaram de forma fundamental, que
-      você se reassentou definitivamente em outro lugar ou que se aplicam certos
-      impedimentos criminais ou de segurança. A concessão da residência
-      permanente tira você dessa exposição própria do status de asilado, um dos
-      motivos pelos quais incentivamos os asilados a fazer o ajuste sem demora.
+      Sim. O asilo pode ser cassado se o USCIS concluir que o pedido original
+      foi fraudulento, que as condições no seu país mudaram de forma
+      fundamental, que você se reassentou definitivamente em outro lugar ou que
+      se aplicam certos impedimentos criminais ou de segurança. Se foi um juiz
+      de imigração que concedeu o asilo, o USCIS não pode cassá-lo sozinho: o
+      tribunal de imigração ou o Conselho de Apelações de Imigração precisa
+      antes reabrir o caso. A concessão da residência permanente tira você dessa
+      exposição própria do status de asilado, um dos motivos pelos quais
+      incentivamos os asilados a fazer o ajuste sem demora.
 seo:
   title: "Advogado de Green Card por Asilo | I-485 para Asilados"
   description: >-

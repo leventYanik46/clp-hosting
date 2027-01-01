@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "How to Negotiate a Contract: Redlines, Priorities, Fallbacks"
   description: >-
@@ -50,7 +51,7 @@ Liability terms are where trades happen most often, because each side's exposure
 
 ## The terms worth fighting for
 
-Across most commercial agreements, the fights that matter concentrate in a handful of places: scope and acceptance, payment timing and disputed invoices, termination rights and what triggers them, liability allocation, ownership of IP and data, and any exclusivity, non-solicit, or auto-renewal provision. Governing law and venue matter if a dispute is foreseeable. Almost everything else, from notice mechanics to counterparts, can usually be accepted as drafted by a reasonable counterparty.
+Across most commercial agreements, the fights that matter concentrate in a handful of places: scope and acceptance, payment timing and disputed invoices, termination rights and what triggers them, liability allocation, ownership of IP and data, and any exclusivity, non-solicit, or auto-renewal provision. Governing law and venue belong on the list too, because the chosen state's rules fill the gaps your contract leaves. Almost everything else, from notice mechanics to counterparts, can usually be accepted as drafted by a reasonable counterparty.
 
 Companies that negotiate the same type of contract repeatedly should write down their positions and fallbacks once, so each negotiation starts from an approved baseline instead of from scratch. We describe that approach in [how a contract playbook speeds up recurring deals](/contract-playbook-for-recurring-deals), and CLP's [contract review and executive counsel](/practice-area/key-services/contract-review-and-executive-counsel) team builds those playbooks for clients with high deal volume.
 
@@ -58,9 +59,9 @@ Companies that negotiate the same type of contract repeatedly should write down 
 
 Negotiations have diminishing returns. After two or three turns of the document, the remaining open points are usually ones where the parties genuinely disagree, and another round of redlines will not resolve them. At that point, get the principals on a call with a short list of open items, and settle them in conversation. Lawyers can then paper the result in one turn.
 
-Walk away when a must-have is refused and the other side has shown it will not trade for it. Walking away is also the strongest signal in any negotiation, and it only works if you have decided in advance that you mean it. Whatever the outcome, do not start performing before the contract is signed. Work done under an unsigned draft is work done under terms nobody has agreed to, and it is the setup for the disputes our [strategic legal guidance](/practice-area/key-services/strategic-legal-guidance-for-businesses) team is asked to resolve after the fact.
+Walk away when a must-have is refused and the other side has shown it will not trade for it. Walking away is also the strongest signal in any negotiation, and it only works if you have decided in advance that you mean it. Whatever the outcome, do not start performing before the contract is signed. Work done under an unsigned draft leaves the terms open to argument: for goods, [conduct alone can create a contract](https://law.lis.virginia.gov/vacode/title8.2/part2/section8.2-204/), and the other side may say you accepted the draft as it stood. It is the setup for the disputes our [strategic legal guidance](/practice-area/key-services/strategic-legal-guidance-for-businesses) team is asked to resolve after the fact.
 
-If you have a contract to negotiate and want a clear position on what to hold, what to trade, and how to say it, Capitol Law Partners can lead the negotiation or support your team behind the scenes. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you have a contract to negotiate and want a clear position on what to hold, what to trade, and how to say it, our [Herndon, Virginia office](/locations/herndon-va) can lead the negotiation or support your team behind the scenes. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

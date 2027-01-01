@@ -11,6 +11,7 @@ tags:
   - Real Estate Contracts
 image: ~/assets/images/practice-areas/real-estate-contract-signing.jpg
 publishDate: 2026-09-17T17:39:56.769-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "¿Es vinculante una carta de intención inmobiliaria?"
   description: >-
@@ -36,7 +37,7 @@ Algunos términos solo funcionan si son exigibles, y la carta de intención debe
 - acceso a la propiedad para inspecciones, con seguro e indemnización por daños;
 - ley aplicable, y una indicación de cuándo vence la carta si la otra parte no la firma.
 
-Un acuerdo expreso de negociar de buena fe es un caso intermedio. Algunos tribunales lo hacen cumplir como una obligación vinculante de intentarlo, sin obligar a ninguna de las partes a cerrar un trato, y el remedio por incumplimiento es incierto. Inclúyalo solo si entiende que puede darle a la otra parte un reclamo si usted se retira por motivos que ella considere indebidos.
+Un acuerdo expreso de negociar de buena fe es un caso intermedio. Algunos tribunales lo hacen cumplir como una obligación vinculante de intentarlo, sin obligar a ninguna de las partes a cerrar un trato, y el remedio por incumplimiento es incierto. En Virginia, en cambio, un simple acuerdo de negociar más adelante, aunque sea de buena fe, [por lo general no es exigible](https://www.vacourts.gov/opinions/opnscvwp/1150522.pdf). Incluya ese compromiso solo si entiende que puede darle a la otra parte un reclamo si usted se retira por motivos que ella considere indebidos.
 
 ## Los puntos esenciales que conviene fijar
 
@@ -44,13 +45,13 @@ El valor de la carta de intención está en resolver los puntos que son difícil
 
 ## Cómo una carta de intención se convierte sin querer en contrato
 
-El riesgo suele venir de la conducta y de un seguimiento descuidado, más que de la carta en sí. Una carta con todos los términos esenciales, sin cláusula de no vinculación y firmada por ambas partes parece un contrato. Una cadena de correos electrónicos en la que una parte responde "de acuerdo" a los términos finales de la otra puede ser un escrito firmado. Lo más peligroso es la ejecución: el comprador que paga un depósito, empieza las inspecciones y encarga un levantamiento, mientras el vendedor retira la propiedad del mercado y empieza a trasladar inquilinos, le ha dado a un tribunal motivos para concluir que ambas partes trataron la operación como cerrada. Si las partes quieren que el contrato definitivo sea el único contrato, deben actuar en consecuencia, y el contrato definitivo debe indicar que sustituye por completo a la carta de intención.
+El riesgo suele venir de la conducta y de un seguimiento descuidado, más que de la carta en sí. Una carta con todos los términos esenciales, sin cláusula de no vinculación y firmada por ambas partes parece un contrato. Una cadena de correos electrónicos en la que una parte responde "de acuerdo" a los términos finales de la otra puede ser un escrito firmado. Lo más peligroso es la ejecución: el comprador que paga un depósito, empieza las inspecciones y encarga un levantamiento, mientras el vendedor retira la propiedad del mercado y empieza a trasladar inquilinos, puede darle a un tribunal motivos para concluir que ambas partes trataron la operación como cerrada. Si las partes quieren que el contrato definitivo sea el único contrato, deben actuar en consecuencia, y el contrato definitivo debe indicar que sustituye por completo a la carta de intención.
 
 ## De la carta de intención al contrato de compraventa
 
 Una vez firmada la carta de intención, los abogados del comprador suelen redactar el contrato de compraventa, usando la carta como hoja de términos y completando lo que la carta dejó abierto: las declaraciones y garantías, los remedios en caso de incumplimiento, la mecánica de las [contingencias del contrato](/es/contingencias-del-contrato-de-compraventa-inmobiliaria), los documentos que deben entregarse en el cierre y el procedimiento de objeciones al título. El período de estudio de la carta debe ser lo bastante largo para cubrir la [debida diligencia que exige la propiedad](/es/debida-diligencia-de-propiedades-comerciales), porque una carta que promete un período corto hace difícil negociar uno más largo en el contrato. Nuestra práctica de [adquisiciones, arrendamiento y desarrollo de propiedades](/es/practice-area/key-services/property-acquisitions-leasing-development) coordina esos plazos para que los puntos esenciales de la carta pasen intactos al contrato.
 
-Si tiene una carta de intención delante y no está seguro de qué partes lo obligan, una consulta con Capitol Law Partners puede revisarla y marcar los cambios antes de que la firme. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si tiene una carta de intención delante y no está seguro de qué partes lo obligan, una consulta en nuestra [oficina de Herndon, Virginia](/es/locations/herndon-va) puede revisarla y marcar los cambios antes de que la firme. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

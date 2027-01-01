@@ -1,7 +1,7 @@
 ---
 title: "Playbook de contratos: como acelerar negócios recorrentes"
 excerpt: >-
-  Se a sua equipe negocia o mesmo contrato todo mês, um playbook de contratos com posições padrão, alternativas e regras de aprovação transforma semanas em dias.
+  Se a sua equipe negocia o mesmo contrato todo mês, um playbook de contratos com posições padrão, alternativas e regras de aprovação pode transformar semanas em dias.
 category: Corporate & Business Law
 lang: pt
 translationGroup: contract-playbook-for-recurring-deals
@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/contract-review-table.jpg
 publishDate: 2026-10-13T14:24:28.518-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Playbook de contratos para negociações recorrentes"
   description: >-
@@ -62,7 +63,7 @@ Um playbook se deteriora. As renovações de seguro mudam o teto que você pode 
 
 As falhas comuns são previsíveis. O playbook é longo demais e ninguém o lê. O negociador abre com a alternativa em vez da posição preferida, a alternativa vira o ponto de partida e a próxima concessão fica abaixo dela. O playbook é aplicado ao modelo da contraparte como se fosse o seu, e deixa passar cláusulas que o seu formulário não contém. Os desvios são aprovados verbalmente e nunca registrados, e ninguém sabe o que foi concedido a quem. Cada um desses é um problema de processo, e não jurídico, e cada um é evitado mantendo o documento curto, treinando a equipe para usá-lo e revisando o registro a cada trimestre.
 
-Se a sua empresa assina os mesmos contratos repetidamente e cada negociação ainda começa do zero, a Capitol Law Partners pode montar um playbook e um conjunto de modelos que permitam à sua equipe fechar negócios sem esperar o jurídico a cada redline. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se a sua empresa assina os mesmos contratos repetidamente e cada negociação ainda começa do zero, a Capitol Law Partners pode montar um playbook e um conjunto de modelos que permitam à sua equipe fechar negócios sem esperar o jurídico a cada redline. Leve alguns contratos assinados e o seu modelo ao nosso escritório de [New York](/pt/locations/new-york). [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

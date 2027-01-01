@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sözleşme Müzakeresi: Öncelikler, Düzeltmeler, Alternatifler"
   description: >-
@@ -50,7 +51,7 @@ Takasların en sık yaşandığı yer sorumluluk koşullarıdır; çünkü her t
 
 ## Sözleşme müzakeresinde uğruna mücadele etmeye değer koşullar
 
-Çoğu ticari sözleşmede önemli mücadeleler birkaç noktada yoğunlaşır: kapsam ve kabul, ödeme zamanlaması ve ihtilaflı faturalar, fesih hakları ve bunları neyin tetiklediği, sorumluluğun dağılımı, fikri mülkiyet ve verilerin sahipliği ve her türlü münhasırlık, ayartmama (non-solicit) veya otomatik yenileme hükmü. Bir uyuşmazlık öngörülebiliyorsa uygulanacak hukuk ve yetkili yer de önemlidir. Bildirim usullerinden nüshalara kadar diğer hemen her şey, makul bir karşı tarafla genellikle yazıldığı gibi kabul edilebilir.
+Çoğu ticari sözleşmede önemli mücadeleler birkaç noktada yoğunlaşır: kapsam ve kabul, ödeme zamanlaması ve ihtilaflı faturalar, fesih hakları ve bunları neyin tetiklediği, sorumluluğun dağılımı, fikri mülkiyet ve verilerin sahipliği ve her türlü münhasırlık, ayartmama (non-solicit) veya otomatik yenileme hükmü. Uygulanacak hukuk ve yetkili yer de bu listeye girer; çünkü sözleşmenin boş bıraktığı noktaları seçilen eyaletin kuralları doldurur. Bildirim usullerinden nüshalara kadar diğer hemen her şey, makul bir karşı tarafla genellikle yazıldığı gibi kabul edilebilir.
 
 Aynı türde sözleşmeyi tekrar tekrar müzakere eden şirketler, pozisyonlarını ve alternatif pozisyonlarını bir kez yazıya dökmelidir; böylece her müzakere sıfırdan değil, onaylanmış bir başlangıç noktasından başlar. Bu yaklaşımı [sözleşme playbook'unun tekrarlayan anlaşmaları nasıl hızlandırdığı](/tr/sozlesme-playbooku-tekrarlayan-anlasmalar) yazımızda anlatıyoruz; CLP'nin [sözleşme incelemesi ve üst düzey yönetici danışmanlığı](/tr/practice-area/key-services/contract-review-and-executive-counsel) ekibi de işlem hacmi yüksek müvekkiller için bu rehberleri hazırlar.
 
@@ -58,9 +59,9 @@ Aynı türde sözleşmeyi tekrar tekrar müzakere eden şirketler, pozisyonları
 
 Müzakerelerin getirisi giderek azalır. Belge üzerinde iki üç tur sonra kalan açık noktalar genellikle tarafların gerçekten anlaşamadığı noktalardır ve yeni bir düzeltme turu bunları çözmez. Bu noktada, kısa bir açık konular listesiyle yetkilileri bir görüşmede bir araya getirin ve konuları sözlü olarak çözün. Avukatlar daha sonra sonucu tek turda belgeye dökebilir.
 
-Vazgeçilmez bir koşul reddedildiğinde ve karşı taraf bunun için takas yapmayacağını gösterdiğinde masadan kalkın. Masadan kalkmak aynı zamanda her müzakerede en güçlü sinyaldir ve ancak bunu gerçekten kastettiğinize önceden karar verdiyseniz işe yarar. Sonuç ne olursa olsun, sözleşme imzalanmadan ifaya başlamayın. İmzalanmamış bir taslak kapsamında yapılan iş, kimsenin kabul etmediği koşullar altında yapılan iştir ve [işletmeler için stratejik hukuki rehberlik](/tr/practice-area/key-services/strategic-legal-guidance-for-businesses) ekibimizin sonradan çözmesi istenen uyuşmazlıkların zeminini hazırlar.
+Vazgeçilmez bir koşul reddedildiğinde ve karşı taraf bunun için takas yapmayacağını gösterdiğinde masadan kalkın. Masadan kalkmak aynı zamanda her müzakerede en güçlü sinyaldir ve ancak bunu gerçekten kastettiğinize önceden karar verdiyseniz işe yarar. Sonuç ne olursa olsun, sözleşme imzalanmadan ifaya başlamayın. İmzalanmamış bir taslak kapsamında yapılan iş, hangi koşulların geçerli olduğunu tartışmalı bırakır: Mal satışında [tarafların davranışı tek başına sözleşme kurabilir](https://law.lis.virginia.gov/vacode/title8.2/part2/section8.2-204/) ve karşı taraf, taslağı olduğu gibi kabul ettiğinizi ileri sürebilir. Bu durum, [işletmeler için stratejik hukuki rehberlik](/tr/practice-area/key-services/strategic-legal-guidance-for-businesses) ekibimizin sonradan çözmesi istenen uyuşmazlıkların zeminini hazırlar.
 
-Müzakere etmeniz gereken bir sözleşme varsa ve neyi koruyacağınız, neyi takas edeceğiniz ve bunu nasıl ifade edeceğiniz konusunda net bir pozisyon istiyorsanız, Capitol Law Partners müzakereyi yürütebilir veya ekibinizi perde arkasından destekleyebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Müzakere etmeniz gereken bir sözleşme varsa ve neyi koruyacağınız, neyi takas edeceğiniz ve bunu nasıl ifade edeceğiniz konusunda net bir pozisyon istiyorsanız, [Herndon, Virginia ofisimiz](/tr/locations/herndon-va) müzakereyi yürütebilir veya ekibinizi perde arkasından destekleyebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

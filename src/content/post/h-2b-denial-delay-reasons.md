@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-30T08:06:10.789-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-2B Denial Reasons and How Employers Can Respond"
   description: >-
@@ -24,7 +25,7 @@ An H-2B denial can come from three places. DOL can deny the temporary labor cert
 
 ## At DOL: the Notice of Deficiency
 
-DOL's National Processing Center reviews every ETA-9142B and job order before accepting it. If something is missing or inconsistent, it issues a Notice of Deficiency listing the problems and a short deadline to fix them. Failing to respond, or responding incompletely, leads to denial.
+DOL's National Processing Center reviews every ETA-9142B and job order before accepting it. If something is missing or inconsistent, it issues a Notice of Deficiency listing the problems. You have [10 business days](https://www.law.cornell.edu/cfr/text/20/655.31) to send a corrected application or ask for administrative review. If you do neither, DOL denies the case and you cannot appeal. An incomplete answer also leads to denial.
 
 The most common triggers:
 
@@ -43,13 +44,13 @@ Once DOL accepts the application, the case can still fail at recruitment. Reject
 
 ## At USCIS: requests for evidence and denials
 
-USCIS takes a second look at temporary need, even after DOL has certified it. It may issue a request for evidence asking for more payroll history, contracts, or an explanation of dates. It also checks that the I-129 matches the certification: same employer, same dates, same number of workers, same worksite.
+USCIS takes a second look at temporary need, even after DOL has certified it. It may issue a request for evidence asking for more payroll history, contracts, or an explanation of dates. Since August 5, 2026 it may also [deny without asking first](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) when required evidence is missing, so put the proof of your temporary need into the first package. It also checks that the I-129 matches the certification: same employer, same start date, same job and worksite, and no more workers than DOL certified.
 
-The cap creates a separate problem. A petition received after USCIS has reached the cap for that half is rejected, not decided, and the employer generally cannot use those numbers until the next half or the next fiscal year, unless supplemental visas become available. Our explainer on [how the H-2B cap works](/h-2b-visa-cap-explained) covers that timing.
+The cap creates a separate problem. A petition received after USCIS has reached the cap for that half is rejected, not decided, and the employer generally cannot use those numbers until the next half or the next fiscal year, unless supplemental visas are open to its workers for that start date. Our explainer on [how the H-2B cap works](/h-2b-visa-cap-explained) covers that timing.
 
 ## At the consulate: worker visa refusals
 
-Even with an approved petition, each worker must qualify for the visa. Consular officers apply the presumption of immigrant intent under INA 214(b), so a worker who cannot show ties at home may be refused. Prior overstays, past unauthorized work, misrepresentation, and certain criminal history raise grounds of inadmissibility. A worker who paid a recruitment fee is a warning sign for the officer and a compliance problem for the employer. When the officer needs more information, the worker receives a 221(g) notice instead of a decision.
+Even with an approved petition, each worker must qualify for the visa. Citizens of 19 countries, Haiti among them, can get no new visa at all under [Proclamation 10998](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm), apart from narrow exceptions. For everyone else, consular officers apply the presumption of immigrant intent under INA 214(b), so a worker who cannot show ties at home may be refused. A past overstay of more than 180 days, misrepresentation, and certain criminal history can make the worker inadmissible, and past unauthorized work can count against the worker. If a worker paid a recruitment fee, the petition itself is at risk: [USCIS denies or revokes it](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29353.htm), with narrow exceptions, and then denies the employer's next H-2B and H-2A petitions for at least a year. When the officer needs a document or a further check, the visa is refused under section 221(g) for the time being, and the worker generally has one year to send what was asked for without a new application.
 
 ## Options after a denial
 
@@ -57,7 +58,7 @@ What you can do depends on who denied the case.
 
 ### A DOL denial
 
-The employer can request administrative review or a de novo hearing before DOL's Board of Alien Labor Certification Appeals. The deadline is short, counted in business days, and stated in the decision, so read it the day it arrives. Refiling is sometimes faster, but the new application must still fall inside the 75-to-90-day window before a real date of need.
+The employer has 10 business days from the decision to ask DOL's Board of Alien Labor Certification Appeals for administrative review, so read the decision the day it arrives. There is no new hearing: the board looks only at the file DOL had when it decided, and [you cannot add evidence](https://www.law.cornell.edu/cfr/text/20/655.61). If you have new payroll records or contracts, refiling is usually the better road, but the new application must still fall inside the 75-to-90-day window before a real date of need.
 
 ### A USCIS denial
 

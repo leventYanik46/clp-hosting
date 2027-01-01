@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-09T08:33:10.236-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "MSA e SOW: o que vai em cada um e qual prevalece"
   description: >-
@@ -54,11 +55,11 @@ Quando não existe cláusula de prevalência, os tribunais tentam ler os documen
 
 Mudanças de escopo são inevitáveis, e o SOW deve dizer como elas acontecem. Um procedimento de ordem de mudança (change order) exige que qualquer alteração de escopo, cronograma ou preço seja documentada por escrito, assinada por representantes autorizados das duas partes e anexada ao SOW. Sem ele, o fornecedor executa trabalho extra a partir de pedidos verbais, o cliente se recusa a pagar por um trabalho que nunca encomendou formalmente, e os dois lados têm parte da razão.
 
-O procedimento também deve dizer quem pode assinar. Nomear os signatários autorizados no SOW, e exigir que alterações acima de um valor definido sejam assinadas por alguém de nível sênior, mantém a documentação alinhada com o dinheiro.
+O procedimento também deve dizer quem pode assinar. Nomear os signatários autorizados no SOW, e exigir que alterações acima de um valor definido sejam assinadas por alguém de nível sênior, mantém a documentação alinhada com o dinheiro. Depois, siga o procedimento todas as vezes. Mesmo quando o contrato diz que as mudanças precisam ser assinadas, um tribunal da Virginia pode [aceitar uma mudança verbal em um contrato de serviços](https://www.vacourts.gov/opinions/opnscvwp/1990769.pdf) se a prova for clara e algo tiver sido dado em troca, enquanto a [lei de New York](https://www.nysenate.gov/legislation/laws/GOB/15-301) em regra exige o documento assinado.
 
 ## Erros comuns com MSA e SOW
 
-Os erros que mais vemos são estruturais. Um SOW é assinado antes de o MSA estar finalizado, e o projeto corre sem termo jurídico nenhum. Um SOW faz referência a um MSA por um título ou data que não corresponde à versão assinada, o que é um presente para a parte que mais tarde quiser negar a vinculação. O trabalho começa com um SOW não assinado, e a disputa de honorários que vem depois não tem escopo assinado em que se apoiar. Um MSA é rescindido enquanto ainda há SOWs em andamento, e o MSA nunca disse se os SOWs pendentes sobrevivem ou terminam junto com ele.
+Os erros que mais vemos são estruturais. Um SOW é assinado antes de o MSA estar finalizado, e o projeto corre sem os termos jurídicos negociados, com as lacunas preenchidas pela lei geral. Um SOW faz referência a um MSA por um título ou data que não corresponde à versão assinada, o que é um presente para a parte que mais tarde quiser negar a vinculação. O trabalho começa com um SOW não assinado, e a disputa de honorários que vem depois não tem escopo assinado em que se apoiar. Um MSA é rescindido enquanto ainda há SOWs em andamento, e o MSA nunca disse se os SOWs pendentes sobrevivem ou terminam junto com ele.
 
 Assine o MSA primeiro. Faça referência a ele com precisão. Exija um SOW assinado antes do início do trabalho, com um modelo simplificado de SOW para projetos pequenos, para que a exigência não atrase ninguém. Declare no MSA se a rescisão do MSA encerra ou não os SOWs ativos, e o que acontece com o trabalho em andamento em cada caso. Ao revisar o MSA de uma contraparte antes de assinar, aplicam-se os passos de [como revisar um contrato antes de assiná-lo](/pt/como-revisar-um-contrato-antes-de-assinar), e a equipe de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) da CLP faz essa revisão para clientes com alto volume de SOWs.
 
@@ -66,7 +67,7 @@ Assine o MSA primeiro. Faça referência a ele com precisão. Exija um SOW assin
 
 Use essa estrutura quando você espera mais de um projeto com a mesma contraparte, quando os projetos variam em escopo ou preço, ou quando quer que as equipes de vendas e de entrega possam iniciar trabalhos sem uma revisão jurídica a cada vez. Para uma contratação única e pontual, um contrato de prestação de serviços autônomo que combine os dois documentos é mais simples. A abordagem de negociação é a mesma nos dois casos, e nosso artigo sobre [como negociar um contrato empresarial](/pt/como-negociar-um-contrato-empresarial) trata das posições que vale a pena manter no próprio MSA.
 
-Se a sua empresa assina escopos de trabalho com frequência e o contrato-quadro por trás deles está desatualizado, não existe ou não diz nada sobre prevalência, a Capitol Law Partners pode redigir um modelo de MSA e de SOW que a sua equipe consiga usar sem atrito. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se a sua empresa assina escopos de trabalho com frequência e o contrato-quadro por trás deles está desatualizado, não existe ou não diz nada sobre prevalência, nosso escritório de [Herndon, Virginia](/pt/locations/herndon-va) pode redigir um modelo de MSA e de SOW que a sua equipe consiga usar sem atrito. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

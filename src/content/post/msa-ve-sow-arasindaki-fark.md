@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-09T08:33:10.236-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "MSA ve SOW: Her Birinde Ne Olmalı, Hangisi Üstün Gelir"
   description: >-
@@ -54,11 +55,11 @@ Bazı müşteriler bunun tersini, yani SOW'un üstün gelmesini ister. Bu konuda
 
 Kapsam değişiklikleri kaçınılmazdır ve SOW bunların nasıl yapılacağını belirtmelidir. Değişiklik talebi (change order) prosedürü, kapsam, takvim veya fiyattaki her değişikliğin yazılı olarak belgelenmesini, her iki tarafın yetkili temsilcileri tarafından imzalanmasını ve SOW'a eklenmesini şart koşar. Bu prosedür olmadan tedarikçi sözlü talepler üzerine ek iş yapar, müşteri resmi olarak hiç sipariş etmediği iş için ödeme yapmayı reddeder ve iki taraf da kısmen haklıdır.
 
-Prosedür ayrıca kimin imza atabileceğini de belirtmelidir. Yetkili imzacıları SOW'da adıyla belirtmek ve belirli bir tutarın üzerindeki değişikliklerin üst düzey biri tarafından imzalanmasını şart koşmak, belge izini parayla uyumlu tutar.
+Prosedür ayrıca kimin imza atabileceğini de belirtmelidir. Yetkili imzacıları SOW'da adıyla belirtmek ve belirli bir tutarın üzerindeki değişikliklerin üst düzey biri tarafından imzalanmasını şart koşmak, belge izini parayla uyumlu tutar. Ardından bu prosedürü her seferinde uygulayın. Sözleşme değişikliklerin imzalı olmasını şart koşsa bile, Virginia'da bir mahkeme, kanıt açıksa ve karşılığında bir şey verilmişse [hizmet sözleşmesindeki sözlü bir değişikliği kabul edebilir](https://www.vacourts.gov/opinions/opnscvwp/1990769.pdf); [New York hukuku](https://www.nysenate.gov/legislation/laws/GOB/15-301) ise kural olarak imzalı belge şartını uygular.
 
 ## MSA ve SOW'da sık yapılan hatalar
 
-En sık gördüğümüz hatalar yapısaldır. MSA kesinleşmeden bir SOW imzalanır ve proje hiçbir hukuki koşula tabi olmadan yürür. Bir SOW, imzalanmış sürümle uyuşmayan bir başlık veya tarihle MSA'ya atıf yapar; bu da daha sonra MSA'yı reddetmek isteyen taraf için bir hediyedir. İş imzasız bir SOW ile başlar ve ardından gelen ücret anlaşmazlığında dayanılacak imzalı bir kapsam yoktur. SOW'lar hâlâ devam ederken MSA feshedilir ve MSA, devam eden SOW'ların yürürlükte kalıp kalmayacağını veya onunla birlikte sona erip ermeyeceğini hiç belirtmemiştir.
+En sık gördüğümüz hatalar yapısaldır. MSA kesinleşmeden bir SOW imzalanır ve proje, müzakere edilen hukuki koşullar olmadan yürür; boşlukları genel hukuk kuralları doldurur. Bir SOW, imzalanmış sürümle uyuşmayan bir başlık veya tarihle MSA'ya atıf yapar; bu da daha sonra MSA'yı reddetmek isteyen taraf için bir hediyedir. İş imzasız bir SOW ile başlar ve ardından gelen ücret anlaşmazlığında dayanılacak imzalı bir kapsam yoktur. SOW'lar hâlâ devam ederken MSA feshedilir ve MSA, devam eden SOW'ların yürürlükte kalıp kalmayacağını veya onunla birlikte sona erip ermeyeceğini hiç belirtmemiştir.
 
 Önce MSA'yı imzalayın. Ona doğru biçimde atıf yapın. İşe başlamadan önce imzalı bir SOW şartı koyun ve bu şartın kimseyi yavaşlatmaması için küçük projelerde kısa bir SOW şablonu kullanın. MSA'da, MSA'nın feshinin devam eden SOW'ları sona erdirip erdirmediğini ve her iki durumda da süren işlere ne olacağını belirtin. Bir karşı tarafın MSA'sını imzadan önce incelerken [bir sözleşmenin imzalamadan önce nasıl inceleneceği](/tr/sozlesme-imzalamadan-once-nasil-incelenir) yazımızdaki adımlar geçerlidir; CLP'nin [sözleşme incelemesi ve üst düzey yönetici danışmanlığı](/tr/practice-area/key-services/contract-review-and-executive-counsel) ekibi de SOW hacmi yüksek müvekkiller için bu incelemeyi üstlenir.
 
@@ -66,7 +67,7 @@ En sık gördüğümüz hatalar yapısaldır. MSA kesinleşmeden bir SOW imzalan
 
 Aynı karşı tarafla birden fazla proje bekliyorsanız, projelerin kapsamı veya fiyatı değişkense ya da satış ve teslimat ekiplerinizin her seferinde hukuki inceleme olmadan işe başlayabilmesini istiyorsanız bu yapıyı kullanın. Tek seferlik tek bir iş için, iki belgeyi birleştiren bağımsız bir hizmet sözleşmesi daha basittir. Müzakere yaklaşımı her iki durumda da aynıdır ve [ticari sözleşme müzakeresinin nasıl yapılacağı](/tr/ticari-sozlesme-muzakeresi-nasil-yapilir) hakkındaki yazımız MSA'nın kendisinde korunmaya değer pozisyonları ele alır.
 
-Şirketiniz düzenli olarak iş tanımı belgeleri imzalıyorsa ve bunların arkasındaki çerçeve sözleşme güncel değilse, eksikse veya öncelik konusunda sessizse, Capitol Law Partners ekibinizin sorunsuzca kullanabileceği bir MSA ve SOW şablonu hazırlayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Şirketiniz düzenli olarak iş tanımı belgeleri imzalıyorsa ve bunların arkasındaki çerçeve sözleşme güncel değilse, eksikse veya öncelik konusunda sessizse, [Herndon, Virginia ofisimiz](/tr/locations/herndon-va) ekibinizin sorunsuzca kullanabileceği bir MSA ve SOW şablonu hazırlayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

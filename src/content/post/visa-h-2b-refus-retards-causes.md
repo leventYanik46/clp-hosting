@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-30T08:06:10.789-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Motifs de refus H-2B et réponses possibles des employeurs"
   description: >-
@@ -24,7 +25,7 @@ Un refus H-2B peut venir de trois endroits. Le DOL peut refuser la certification
 
 ## Au DOL : l'avis de non-conformité
 
-Le National Processing Center du DOL examine chaque formulaire ETA-9142B et chaque offre d'emploi avant de les accepter. Si un élément manque ou est incohérent, il émet un avis de non-conformité énumérant les problèmes et fixant un bref délai pour les corriger. L'absence de réponse, ou une réponse incomplète, entraîne un refus.
+Le National Processing Center du DOL examine chaque formulaire ETA-9142B et chaque offre d'emploi avant de les accepter. Si un élément manque ou est incohérent, il émet un avis de non-conformité énumérant les problèmes. Vous avez [10 jours ouvrables](https://www.law.cornell.edu/cfr/text/20/655.31) pour envoyer une demande corrigée ou demander un réexamen administratif. Si vous ne faites ni l'un ni l'autre, le DOL refuse le dossier, et ce refus est sans appel. Une réponse incomplète entraîne aussi un refus.
 
 Les déclencheurs les plus fréquents :
 
@@ -43,13 +44,13 @@ Une fois la demande acceptée par le DOL, le dossier peut encore échouer au sta
 
 ## À l'USCIS : demandes de preuves complémentaires et refus
 
-L'USCIS réexamine le besoin temporaire, même après sa certification par le DOL. Il peut émettre une RFE demandant un historique de paie plus complet, des contrats ou une explication des dates. Il vérifie aussi que l'I-129 correspond à la certification : même employeur, mêmes dates, même nombre de travailleurs, même lieu de travail.
+L'USCIS réexamine le besoin temporaire, même après sa certification par le DOL. Il peut émettre une RFE demandant un historique de paie plus complet, des contrats ou une explication des dates. Depuis le 5 août 2026, il peut aussi [refuser sans demander d'abord](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) lorsqu'une preuve exigée manque : joignez donc les preuves de votre besoin temporaire dès le premier envoi. Il vérifie aussi que l'I-129 correspond à la certification : même employeur, même date de début, même poste et même lieu de travail, et pas plus de travailleurs que le DOL n'en a certifié.
 
-Le plafond crée un problème distinct. Une pétition reçue après que l'USCIS a atteint le plafond pour cette moitié est rejetée, et non tranchée, et l'employeur ne peut généralement pas utiliser ces numéros avant la moitié suivante ou l'exercice fiscal suivant, sauf si des visas supplémentaires deviennent disponibles. Notre article sur [le fonctionnement du plafond H-2B](/fr/visa-h-2b-plafond-annuel-explique) traite de ce calendrier.
+Le plafond crée un problème distinct. Une pétition reçue après que l'USCIS a atteint le plafond pour cette moitié est rejetée, et non tranchée, et l'employeur ne peut généralement pas utiliser ces numéros avant la moitié suivante ou l'exercice fiscal suivant, sauf si des visas supplémentaires sont ouverts à ses travailleurs pour cette date de début. Notre article sur [le fonctionnement du plafond H-2B](/fr/visa-h-2b-plafond-annuel-explique) traite de ce calendrier.
 
 ## Au consulat : les refus de visa des travailleurs
 
-Même avec une pétition approuvée, chaque travailleur doit remplir les conditions du visa. Les agents consulaires appliquent la présomption d'intention d'immigrer prévue par l'INA 214(b) : un travailleur qui ne peut pas démontrer ses attaches dans son pays peut donc se voir refuser le visa. Des dépassements de séjour antérieurs, un travail non autorisé dans le passé, une fausse déclaration et certains antécédents pénaux constituent des motifs d'inadmissibilité. Un travailleur qui a payé des frais de recrutement est un signal d'alerte pour l'agent et un problème de conformité pour l'employeur. Lorsque l'agent a besoin d'informations complémentaires, le travailleur reçoit un avis 221(g) au lieu d'une décision.
+Même avec une pétition approuvée, chaque travailleur doit remplir les conditions du visa. Les citoyens de 19 pays, dont Haïti, ne peuvent obtenir aucun nouveau visa en vertu de la [proclamation 10998](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm), sauf exceptions très limitées. Pour tous les autres, les agents consulaires appliquent la présomption d'intention d'immigrer prévue par l'INA 214(b) : un travailleur qui ne peut pas démontrer ses attaches dans son pays peut donc se voir refuser le visa. Un dépassement de séjour antérieur de plus de 180 jours, une fausse déclaration et certains antécédents pénaux peuvent rendre le travailleur inadmissible, et un travail non autorisé dans le passé peut jouer contre lui. Si un travailleur a payé des frais de recrutement, c'est la pétition elle-même qui est en danger : [l'USCIS la refuse ou la révoque](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29353.htm), sauf exceptions très limitées, puis refuse les pétitions H-2B et H-2A suivantes de l'employeur pendant au moins un an. Lorsque l'agent a besoin d'un document ou d'une vérification complémentaire, le visa est refusé pour le moment en vertu de la section 221(g), et le travailleur a généralement un an pour envoyer ce qui lui a été demandé sans déposer une nouvelle demande.
 
 ## Les options après un refus
 
@@ -57,7 +58,7 @@ Ce que vous pouvez faire dépend de l'autorité qui a refusé le dossier.
 
 ### Un refus du DOL
 
-L'employeur peut demander un réexamen administratif (administrative review) ou une audience de novo devant le Board of Alien Labor Certification Appeals (BALCA) du DOL. Le délai est court, compté en jours ouvrables et indiqué dans la décision : lisez-la donc le jour même de sa réception. Un nouveau dépôt est parfois plus rapide, mais la nouvelle demande doit toujours s'inscrire dans la fenêtre de 75 à 90 jours précédant une date de besoin réelle.
+L'employeur a 10 jours ouvrables à compter de la décision pour demander un réexamen administratif (administrative review) au Board of Alien Labor Certification Appeals (BALCA) du DOL : lisez donc la décision le jour même de sa réception. Il n'y a pas de nouvelle audience : la commission n'examine que le dossier dont le DOL disposait au moment de sa décision, et [vous ne pouvez pas ajouter de preuves](https://www.law.cornell.edu/cfr/text/20/655.61). Si vous avez de nouveaux registres de paie ou de nouveaux contrats, un nouveau dépôt est généralement la meilleure voie, mais la nouvelle demande doit toujours s'inscrire dans la fenêtre de 75 à 90 jours précédant une date de besoin réelle.
 
 ### Un refus de l'USCIS
 

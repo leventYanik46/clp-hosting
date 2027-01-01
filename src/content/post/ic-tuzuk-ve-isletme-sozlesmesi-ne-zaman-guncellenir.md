@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-03T12:59:45.131-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "İç Tüzük ve İşletme Sözleşmesi Ne Zaman Güncellenir"
   description: >-
@@ -24,7 +25,7 @@ seo:
 
 ## Güncelliğini yitirmiş bir şirket belgesi neden gerçek bir sorundur
 
-İç tüzük (corporation için) ve işletme sözleşmesi (LLC için), ortakların uymayı kabul ettiği kurallardır. Mahkemeler, kredi verenler, yatırımcılar ve alıcılar bu belgeleri harfiyen okur. İşletme sözleşmesi bir kira sözleşmesi için tüm üyelerin onayını öngörüyorsa ve yönetici sözleşmeyi tek başına imzalamışsa, kira sözleşmesi kiraya verene karşı geçerli olabilir; ancak yönetici işletme sözleşmesine aykırı davranmıştır ve hoşnutsuz bir üyenin elinde bir talep vardır. İç tüzük yıllık pay sahipleri toplantısını zorunlu kılıyorsa ve yıllardır böyle bir toplantı yapılmamışsa, muhalif bir pay sahibi bu eksikliği bir uyuşmazlıkta kullanabilir; bir alıcının incelemesi de bunu işaretleyecektir.
+İç tüzük (corporation için) ve işletme sözleşmesi (LLC için), ortakların uymayı kabul ettiği kurallardır. Mahkemeler, kredi verenler, yatırımcılar ve alıcılar bu belgeleri harfiyen okur. İşletme sözleşmesi bir kira sözleşmesi için tüm üyelerin onayını öngörüyorsa ve yönetici sözleşmeyi tek başına imzalamışsa, kira sözleşmesi yine de şirketi bağlayabilir; ancak yönetici işletme sözleşmesine aykırı davranmıştır ve hoşnutsuz bir üyenin elinde bir talep vardır. İç tüzük yıllık pay sahipleri toplantısını zorunlu kılıyorsa ve yıllardır böyle bir toplantı yapılmamışsa, muhalif bir pay sahibi bu eksikliği bir uyuşmazlıkta kullanabilir; bir alıcının incelemesi de bunu işaretleyecektir.
 
 Belgenin sessiz kaldığı yerlerde eyaletin varsayılan kuralları devreye girer ve bu kurallar her zaman ortakların seçeceği kurallar değildir. Virginia, DC ve New York'un her birinin kendi LLC ve corporation kanunları vardır; pay oranına göre oylama ile kişi başı oylama, payların devri ve ayrılma hakları gibi konulardaki varsayılan kurallar birbirinden farklıdır. Güncelliğini yitirmiş veya sessiz bir belge, bu soruları ortakların hiç okumadığı bir kanuna bırakır.
 
@@ -37,7 +38,7 @@ Bu örüntü sektörden sektöre değişmez. Aşağıdakilerden herhangi biri ge
 - Yönetim değişir. Her şeyi yöneten kurucular geri çekilir, profesyonel bir CEO işe alınır veya yönetici tarafından yönetilen (manager-managed) bir LLC, üyeler tarafından yönetilen (member-managed) bir LLC gibi davranmaya başlar. Yetki devirleri, şirket yetkililerinin (officers) rolleri ve harcama limitleri gerçeklikle örtüşmelidir.
 - Eşitliği bozacak bir mekanizma olmadan 50/50 ortaklık. Eşit paylı iki ortak ve hiçbir kilitlenme (deadlock) mekanizması olmaması, gerçekleşmeyi bekleyen bir fesih demektir. [50/50 ortaklar arasındaki kilitlenmeyi aşmaya](/tr/50-50-ortaklikta-kilitlenme-nasil-asilir) ilişkin yazımız bu araçları açıklıyor; hepsi de uyuşmazlık çıkmadan önce belgede yer alırsa daha iyi işler.
 - Planlanan bir satış, finansman veya denetim. Alıcılar ve kredi verenler belgeleri okuyacaktır. Bunları inceleme sırasında düzeltmek mümkündür, ancak özensiz görünür ve müzakerede güvenilirlik kaybettirir.
-- Mevzuatta veya vergi statüsünde değişiklik. S corporation statüsünü seçmek, şirket türünü dönüştürmek veya eyalet kanununda bir değişiklik olması, belgede uyum sağlayıcı değişiklikler gerektirebilir.
+- Mevzuatta veya vergi statüsünde değişiklik. S corporation statüsünü seçmek, şirket türünü dönüştürmek veya eyalet kanununda bir değişiklik olması, belgede uyum sağlayıcı değişiklikler gerektirebilir. Eski pay sahipleri sözleşmelerini de kontrol edin: DC'de yönetim kurulunun yetkisini sınırlayan bir sözleşme aksi kararlaştırılmadıkça on yıl geçerlidir; [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-671.1/) aynı sınırı 1 Temmuz 2015'ten önceki sözleşmelere uygular.
 
 ## İç tüzük veya işletme sözleşmesi güncellemesi neleri kapsar
 
@@ -51,13 +52,13 @@ Son olarak çıkar çatışmaları ve uyum konularını ele alın: bir çıkar �
 
 ## Belgeyi doğru şekilde değiştirmek
 
-Belgenin nasıl değiştirilebileceğini belgenin kendisi söyler ve bu usul bağlayıcıdır. İç tüzük, kuruluş belgesine ve eyalet kanununa bağlı olarak genellikle yönetim kurulu, pay sahipleri ya da bunlardan herhangi biri tarafından değiştirilebilir. İşletme sözleşmeleri tipik olarak belirli bir oranda üye oyu gerektirir; belirli bir üyenin ekonomik haklarını etkileyenler gibi bazı hükümler ise o üyenin onayını gerektirebilir. Usulü izleyin, oylamayı yazılı bir onay veya toplantı tutanağıyla belgeleyin ve değiştirilmiş belgeyi şirket kayıtlarıyla birlikte saklayın.
+Belgenin nasıl değiştirilebileceğini genellikle belgenin kendisi söyler ve bu usul bağlayıcıdır. İç tüzük, kuruluş belgesine ve eyalet kanununa bağlı olarak genellikle yönetim kurulu, pay sahipleri ya da bunlardan herhangi biri tarafından değiştirilebilir. İşletme sözleşmeleri tipik olarak belirli bir oranda üye oyu gerektirir; belirli bir üyenin ekonomik haklarını etkileyenler gibi bazı hükümler ise o üyenin onayını gerektirebilir. İşletme sözleşmeniz bu konuda sessizse DC'de ve [Virginia'da](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1023/) tüm üyelerin anlaşması gerekir. New York'ta çoğunluk genellikle yeterlidir; ancak üyelerin koyacağı veya alacağı tutarları değiştiren bir düzenleme, bundan zarar gören her üyenin yazılı onayını da gerektirir. Usulü izleyin, oylamayı yazılı bir onay veya toplantı tutanağıyla belgeleyin ve değiştirilmiş belgeyi şirket kayıtlarıyla birlikte saklayın.
 
 Aynı zamanda kuruluş belgesini (articles of incorporation veya certificate of formation) de kontrol edin. Bir corporation'ın çıkarmaya yetkili olduğu pay sayısı (authorized shares) veya bazı eyaletlerde bir LLC'nin yönetim yapısı gibi bazı hükümler eyalete yapılan kuruluş başvurusunda yer alır ve eyalete bir değişiklik başvurusu yapılmasını gerektirir (Virginia'da State Corporation Commission, DC'de Department of Licensing and Consumer Protection, New York'ta ise Department of State). [Amerika'da şirket kurmak için gerekli belgeleri](/tr/amerikada-sirket-kurmak-icin-gerekli-belgeler) anlattığımız yazımız, bu kuruluş başvurularının neleri içerdiğini açıklıyor.
 
 Bir değişiklik, şirketin eyalet nezdindeki bildirimlerinin güncel olduğunu teyit etmek için de bir fırsattır. CLP'nin [şirket kuruluşu ve yapılandırma](/tr/practice-area/key-services/business-formation-structuring) ekibi, eyalet kaydı ile iç belge birbiriyle örtüşsün diye şirket değişikliklerini yönetişim güncellemeleriyle birlikte yürütür.
 
-İç tüzüğünüz veya işletme sözleşmeniz artık şirketinizin nasıl yönetildiğini yansıtmıyorsa, Capitol Law Partners ile yapacağınız bir görüşmede neyin değişmesi gerektiğini ve değişikliğin usulüne uygun olarak nasıl kabul edileceğini belirleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+İç tüzüğünüz veya işletme sözleşmeniz artık şirketinizin nasıl yönetildiğini yansıtmıyorsa, Capitol Law Partners'ın [New York](/tr/locations/new-york) veya [Washington, DC](/tr/locations/washington-dc) ofisinde yapacağınız bir görüşmede neyin değişmesi gerektiğini ve değişikliğin usulüne uygun olarak nasıl kabul edileceğini belirleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

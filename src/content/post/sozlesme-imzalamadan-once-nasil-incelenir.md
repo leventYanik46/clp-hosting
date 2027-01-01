@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-11T17:53:05.603-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sözleşmeyi İmzalamadan Önce İnceleme: Pratik Bir Yöntem"
   description: >-
@@ -36,7 +37,7 @@ Tanımlanmış terimlere dikkat edin. Büyük harfle başlayan bir kelime, genel
 
 ## Süreyi, yenilemeleri ve çıkış yollarını kontrol edin
 
-İlk süreyi bulun, ardından nasıl sona erdiğini bulun. Pek çok ticari sözleşme, taraflardan biri belirli bir pencere içinde, genellikle yenileme tarihinden 60 veya 90 gün önce bildirimde bulunmadıkça otomatik olarak yenilenir. Bu pencereyi kaçırırsanız bir yıl daha bağlanırsınız. Fiyatın yenilemede artıp artamayacağını ve ne kadar artabileceğini not edin.
+İlk süreyi bulun, ardından nasıl sona erdiğini bulun. Pek çok ticari sözleşme, taraflardan biri belirli bir pencere içinde, genellikle yenileme tarihinden 60 veya 90 gün önce bildirimde bulunmadıkça otomatik olarak yenilenir. Bu pencereyi kaçırırsanız genellikle bir dönem daha bağlanırsınız. Eyalet hukuku bazı alıcıları korur. Örneğin District of Columbia'da, ilk süresi 12 ay veya daha uzun olan bir sözleşmenin yenileme maddesi, [satıcı sizi iptal için son tarihten 30 ila 60 gün önce uyarmadıysa](https://code.dccouncil.gov/us/dc/council/code/sections/28A-203) geçersiz olabilir. Virginia'nın tüketicileri ve bazı küçük işletmeleri kapsayan yenileme kuralları, New York'un ise malların servis, bakım veya onarımına ilişkin sözleşmeler için bir kuralı vardır. Bunları son çare olarak görün ve tarihi takviminize işleyin. Fiyatın yenilemede artıp artamayacağını ve ne kadar artabileceğini not edin.
 
 Ardından fesih haklarını karşılaştırın. Siz gerekçesiz fesih yapabilir misiniz? Onlar yapabilir mi? Ne kadar önceden bildirimle ve hangi ücret karşılığında? Yalnızca karşı taraf serbestçe çekilebiliyorsa, bu asimetri gündeme getirilmeye değer. Haklı nedenle fesih maddesini giderme süresi ve bildirim usulü açısından, feshin sonuçlarına ilişkin maddeyi ise verilerinize, peşin ödediğiniz ücretlere ve varsa geçiş desteğine ne olacağı açısından okuyun. Girmesi kolay, çıkması zor bir sözleşmeyi inceliyorsanız, yanlış nedenlerle inceliyorsunuz demektir. Ayrı iş tanımı belgeleri olan bir çerçeve sözleşme şeklinde yapılandırılmış anlaşmalarda, kontrol edilecek öncelik soruları için [MSA ile iş tanımı belgesinin (SOW) nasıl birlikte işlediği](/tr/msa-ve-sow-arasindaki-fark) yazımıza bakın.
 
@@ -61,7 +62,7 @@ Sorunları gerçekte neye mal olabileceklerine göre sıralayın. Birinci grup, 
 
 Her sözleşme bir avukat gerektirmez ve incelemenin maliyeti riskle orantılı olmalıdır. Düşük değerli ve kolayca değiştirilebilen bir hizmet için kısa bir tedarikçi sözleşmesi, şirket içinde bir kontrol listesine göre incelenebilir. Sözleşme önemli bir gelir veya harcama içeriyorsa, bir yıldan uzun sürüyorsa, münhasırlık, kefalet veya rekabet yasağı içeriyorsa, fikri mülkiyet devrediyor veya lisanslıyorsa, düzenlemeye tabi verileri kapsıyorsa ya da şirketiniz için türünün ilk örneğiyse, dışarıdan inceleme maliyetine değer. Karşı tarafın taslağı açıkça deneyimli bir avukat tarafından yazılmışsa ve sizinki öyle değilse de buna değer; çünkü bu asimetri her maddede kendini gösterir. Şirket içi hukuk birimi olmayan şirketler için [genel hukuk müşavirliği](/tr/practice-area/general-counsel-services) hizmetimiz bu incelemeyi sürekli olarak sağlar; böylece bir sözleşmenin dışarıya gönderilip gönderilmeyeceği sorusu daha ortaya çıkmadan cevaplanmış olur.
 
-Masanızda bir sözleşme varsa ve imza tarihi yaklaşıyorsa, Capitol Law Partners sözleşmeyi bu yönteme göre inceleyebilir ve hangi koşulları korumanız, hangilerini takas etmeniz ve hangilerini imzalamanız gerektiğini söyleyebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Masanızda bir sözleşme varsa ve imza tarihi yaklaşıyorsa, [Washington, DC ofisimizde](/tr/locations/washington-dc) yapacağınız bir görüşmede hangi koşulları korumanız, hangilerini takas etmeniz ve hangilerini imzalamanız gerektiğini belirleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

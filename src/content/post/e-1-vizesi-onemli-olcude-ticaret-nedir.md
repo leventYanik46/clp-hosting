@@ -11,6 +11,7 @@ tags:
   - Treaty Visa
 image: ~/assets/images/practice-areas/international-business-signing.jpg
 publishDate: 2026-09-10T15:05:08.561-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-1 Vizesinde Önemli Ölçüde Ticaret: Memurlar Nasıl Ölçer?"
   description: >-
@@ -20,23 +21,23 @@ seo:
   description: >-
     E-1 vizesinde önemli ölçüde ticaretin ölçülmesi: hacim, işlem sıklığı, yüzde 50'yi aşan ağırlıklı ticaret kuralı ve mülakata götürülecek kayıtlar.
 ---
-E-1 vizesinde önemli ölçüde ticaret (substantial trade) için bir dolar eşiği yoktur. Anlaşılması gereken ilk nokta budur ve bu durum iki yönlü işler. Mütevazı bir şirket düzenli ticaret yaptığı sürece uygunluk kazanabilir; tek bir büyük sözleşmesi olan bir şirket ise tek bir işlem bir akış oluşturmadığı için başarısız olabilir. Konsolosluk memurları, zaman içinde çok sayıda işlemle süren kesintisiz bir uluslararası ticaret akışı olup olmadığını ve şirketin uluslararası ticaretinin yarısından fazlasının Amerika Birleşik Devletleri ile antlaşma ülkesi arasında gerçekleşip gerçekleşmediğini sorar. [E-1 antlaşma tüccarı vizesi hizmet sayfamız](/tr/practice-area/key-services/e-1-visa) dosyanın geri kalanını ele alır; bu yazı ise her testin uygulamada nasıl işlediğini ve hangi kayıtların bu testlere yanıt verdiğini açıklar.
+E-1 vizesinde önemli ölçüde ticaret (substantial trade) için bir dolar eşiği yoktur. Anlaşılması gereken ilk nokta budur ve bu durum iki yönlü işler. Mütevazı bir şirket düzenli ticaret yaptığı sürece uygunluk kazanabilir; tek bir işleme dayanan bir şirket ise, bu işlem ne kadar büyük olursa olsun uygunluk kazanamaz, çünkü tek bir işlem bir akış oluşturmaz. Konsolosluk memurları, zaman içinde çok sayıda işlemle süren kesintisiz bir uluslararası ticaret akışı olup olmadığını ve şirketin uluslararası ticaretinin yarısından fazlasının Amerika Birleşik Devletleri ile antlaşma ülkesi arasında gerçekleşip gerçekleşmediğini sorar. [E-1 antlaşma tüccarı vizesi hizmet sayfamız](/tr/practice-area/key-services/e-1-visa) dosyanın geri kalanını ele alır; bu yazı ise her testin uygulamada nasıl işlediğini ve hangi kayıtların bu testlere yanıt verdiğini açıklar.
 
 ## Asgari tutar yok, ancak kesintisiz bir akış gerekli
 
-Dışişleri Bakanlığı (Department of State) yönergeleri önemli ölçüde ticareti, zaman içinde çok sayıda işlemi kapsayan, kayda değer büyüklükteki uluslararası ticari kalemlerin kesintisiz akışı olarak tanımlar. Bu ifadenin içinde üç fikir yer alır.
+[E-1'i düzenleyen yönetmelik](https://www.law.cornell.edu/cfr/text/8/214.2) önemli ölçüde ticareti, Amerika Birleşik Devletleri ile antlaşma ülkesi arasında, zaman içinde çok sayıda işlemle kesintisiz bir akış sağlamaya yetecek miktarda ticaret olarak tanımlar. Bu tanımın içinde üç fikir yer alır.
 
 Ticaret kesintisiz olmalıdır. Mülakattan önceki ay yoğunlaşan bir sevkiyat dalgası, vize için ayarlanmış gibi görünür. Memurlar her çeyrekte aynı düzeni gösteren bir geçmişi tercih eder.
 
-Ticaret kayda değer büyüklükte olmalıdır ve memurlar bunu işletmenin türüne göre değerlendirir. Özel gıda ürünleri ithal eden bir firma ile bir makine distribütörü aynı rakamları göstermez ve memur bunu bilir.
+Tutarlar da önemlidir; ancak kural, tek bir işlem için asgari bir değer veya hacim belirlemez. Özel gıda ürünleri ithal eden bir firma ile bir makine distribütörü aynı rakamları göstermez ve memur bunu bilir.
 
-Ticaret çok sayıda işlem içermelidir. Yönergelere göre daha yüksek değerli ve daha çok sayıdaki değişimlere daha fazla ağırlık verilir; ancak iki şirket aynı toplam tutarda ticaret yapıyorsa, çok sayıda işlemi olan şirket genellikle birkaç işlemi olan şirketten daha güçlü bir görüntü sunar. Daha küçük işletmeler için memurlar ayrıca ticaretten elde edilen gelirin tüccarı ve ailesini geçindirmeye yetip yetmediğini sorar.
+Ticaret çok sayıda işlem içermelidir. Yönergelere göre daha yüksek değerli ve daha çok sayıdaki değişimlere daha fazla ağırlık verilir; ancak iki şirket aynı toplam tutarda ticaret yapıyorsa, çok sayıda işlemi olan şirket genellikle birkaç işlemi olan şirketten daha güçlü bir görüntü sunar. Daha küçük işletmelerde, ticaretten elde edilen gelirin tüccarı ve ailesini geçindirmeye yetmesi lehinize değerlendirilir.
 
-Ticaret var olmadan bunların hiçbiri değerlendirilemez. E-1, ticarete başlamayı planlayan bir işletme için mümkün değildir. [E-1 antlaşma tüccarı vizesi şartlarına](/tr/e-1-antlasma-tuccari-vizesi-sartlari) ilişkin genel değerlendirmemiz, mevcut ticaret kuralını vatandaşlık ve ortaklık şartlarıyla birlikte ele alır.
+Ticaret var olmadan bunların hiçbiri değerlendirilemez. E-1, ticarete başlamayı planlayan bir işletme için mümkün değildir; imzalı sözleşmeler de ilk sevkiyattan önce yalnızca iki tarafı da bağlıyor ve mal veya hizmet değişiminin hemen yapılmasını öngörüyorsa sayılır. [E-1 antlaşma tüccarı vizesi şartlarına](/tr/e-1-antlasma-tuccari-vizesi-sartlari) ilişkin genel değerlendirmemiz, mevcut ticaret kuralını vatandaşlık ve ortaklık şartlarıyla birlikte ele alır.
 
 ## Ağırlıklı ticaret testi: yüzde 50'den fazla
 
-İkinci test ticaretin yönüyle ilgilidir. Tüccarın uluslararası ticaretinin yüzde 50'den fazlası Amerika Birleşik Devletleri ile antlaşma ülkesi arasında olmalıdır.
+İkinci test ticaretin yönüyle ilgilidir. Tüccarın uluslararası ticaretinin yüzde 50'den fazlası Amerika Birleşik Devletleri ile antlaşma ülkesi arasında olmalıdır. ABD'deki ofisiniz ayrı bir şirket değil de bir şube (branch) ise memurlar [yabancı şirketin bütününün ticaretini](https://fam.state.gov/FAM/09FAM/09FAM040209.html#M402_9_5_D), tüm ülkelerle birlikte hesaba katar.
 
 Payda yalnızca uluslararası ticarettir. Amerika Birleşik Devletleri içindeki yurt içi satışlar hiç hesaba katılmaz. Bu da bir şirketin ithal ettiği malları gün boyu ABD'li müşterilere satabileceği, yanında büyük bir yerel hizmet işi yürütebileceği ve sınır ötesi ticaretinin çoğu antlaşma ülkesiyle olduğu sürece testi yine de karşılayabileceği anlamına gelir.
 
@@ -54,15 +55,15 @@ Memur ticaretinizi göremez. Bunu göstermeniz gerekir ve en iyi delil, uluslara
 - çerçeve sözleşmeler, distribütörlük sözleşmeleri veya hizmet sözleşmeleri
 - muhasebecinizin hazırladığı, ticareti ülke ve döneme göre toplayan bir defter özeti
 
-Her şeyi değil, örnekleri getirin. Açık bir özetle birlikte iyi düzenlenmiş bir seçki, dizinlenmemiş bir kutu dolusu faturadan daha etkilidir. Özetin dayanak belgelerle örtüştüğünden emin olun; memurlar bazen tek bir satırı rastgele kontrol eder.
+Konsolosluğunuz her sevkiyatın belgesini istemiyorsa her şeyi değil, örnekleri getirin. Açık bir özetle birlikte iyi düzenlenmiş bir seçki, dizinlenmemiş bir kutu dolusu faturadan daha etkilidir. Özetin dayanak belgelerle örtüştüğünden emin olun; memurlar bazen tek bir satırı rastgele kontrol eder.
 
 ## E-1 ticaret dosyalarını batıran sorunlar
 
 En yaygın sorun çok yeni olan ticarettir. Birkaç ay önce ithalata başlayan bir şirketin gerçek işlemleri olabilir, ancak henüz bir düzeni olmayabilir. Biraz daha beklemek veya bu arada farklı bir statüye başvurmak, erken başvurup reddedilmekten daha akıllıca olabilir.
 
-Bir diğeri ticaretin güzergâhıdır. Antlaşma ülkesinden gelen mallar Amerika Birleşik Devletleri'ne üçüncü bir ülkedeki distribütör üzerinden ulaşıyorsa, memur ticaretin ABD şirketi ile o üçüncü ülkedeki distribütör arasında olduğuna karar verebilir. Gerçek durum buysa, sözleşmeler ve sevkiyat belgeleri karşı taraf olarak antlaşma ülkesini göstermelidir.
+Bir diğeri ticaretin güzergâhıdır. Antlaşma ülkesinden gelen mallar Amerika Birleşik Devletleri'ne üçüncü bir ülkedeki distribütör üzerinden ulaşıyorsa, memur ticaretin ABD şirketi ile o üçüncü ülkedeki distribütör arasında olduğuna karar verebilir. Karşı taraf gerçekten antlaşma ülkesindeyse, sözleşmeler ve sevkiyat belgeleri bunu açıkça göstermelidir.
 
-Ortaklık yapısı da güçlü bir ticaret kaydını boşa çıkarabilir. Antlaşma ülkesi vatandaşları şirketin yarısından azına sahipse veya bazı ortaklar ABD vatandaşı ya da green card sahibi olduysa, şirket antlaşma ülkesi vatandaşlığını kaybedebilir. Faturalara bakmadan önce ortaklık tablosunu (cap table) kontrol edin.
+Ortaklık yapısı da güçlü bir ticaret kaydını boşa çıkarabilir. Bir ortak ABD vatandaşı veya green card sahibi olduğunda payı artık hesaba katılmaz; antlaşma ülkesi vatandaşlarının yarısından azına sahip olduğu bir şirket ise antlaşma ülkesi uyruğunu taşımaz. Faturalara bakmadan önce ortaklık tablosunu (cap table) kontrol edin.
 
 Son olarak, uzatma başvurularının ticareti yeniden sınadığını unutmayın. Antlaşma ülkesinin payı yarının altına düşerse veya hacim azalırsa, ilk vize onaylanmış olsa bile uzatma başvurusu başarısız olabilir. Ticaret özetini bir kez hazırlanan bir belge olarak değil, her yıl güncellediğiniz bir kayıt olarak görün.
 

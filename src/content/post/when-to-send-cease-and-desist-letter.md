@@ -11,6 +11,7 @@ tags:
   - IP Litigation
 image: ~/assets/images/practice-areas/patent-agreement.jpg
 publishDate: 2026-09-11T14:11:43.799-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sending a Cease and Desist Letter: When and How"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     When to send a cease and desist letter for IP infringement, what to confirm first, what the letter should contain, the risks, and what usually happens next.
 ---
-Send a cease and desist letter when you have confirmed you own the right, documented the infringement, decided what you want, and are prepared for the recipient to sue you first. If any of those four is missing, the letter is premature. Most infringement disputes are resolved at the letter stage without a lawsuit, which is why the letter is the workhorse of IP enforcement, but a letter sent on an unregistered copyright, or to a recipient with deeper pockets and a declaratory judgment lawyer on retainer, can cost far more than it recovers. CLP's [IP enforcement and dispute resolution practice](/practice-area/key-services/ip-litigation-and-dispute-resolution) sends demand letters only after the checks below are done.
+Send a cease and desist letter when you have confirmed you own the right, documented the infringement, decided what you want, and are prepared for the recipient to sue you first. If any of those four is missing, the letter is premature. Many infringement disputes are resolved at the letter stage without a lawsuit, which is why the letter is the workhorse of IP enforcement, but a letter sent on an unregistered copyright, or to a recipient with deeper pockets and a declaratory judgment lawyer on retainer, can cost far more than it recovers. CLP's [IP enforcement and dispute resolution practice](/practice-area/key-services/ip-litigation-and-dispute-resolution) sends demand letters only after the checks below are done.
 
 ## Confirm you own and can enforce the right
 
-Before writing, verify the chain of title. For a trademark, the registration should be in the name of the entity sending the letter, live, and cover goods or services close to what the recipient is selling. If you rely on common-law rights without a registration, be prepared to prove priority of use and the geographic scope of your reputation. For a copyright, check whether the work is registered. A U.S. work cannot be the basis of a lawsuit until registration issues, and statutory damages and attorney's fees are available only if registration preceded the infringement or came within three months of first publication. A letter that threatens suit on an unregistered work is a threat you cannot immediately carry out, and experienced recipients know it. The timing rules are explained in our post on [why registration matters when copyright is automatic](/is-copyright-automatic-why-register). If the work is unregistered, file first, and consider special handling if litigation is likely.
+Before writing, verify the chain of title. For a trademark, the registration should be in the name of the entity sending the letter, live, and cover goods or services close to what the recipient is selling. If you rely on common-law rights without a registration, be prepared to prove priority of use and the geographic scope of your reputation. For a copyright, check whether the work is registered. A U.S. work cannot be the basis of a federal lawsuit [until the Copyright Office registers it or refuses to](https://www.copyright.gov/title17/92chap4.html#411), and statutory damages and attorney's fees are available in court only if registration preceded the infringement or came within three months of first publication. A letter that threatens suit on an unregistered U.S. work is a threat you cannot immediately carry out, and experienced recipients know it. The timing rules are explained in our post on [why registration matters when copyright is automatic](/is-copyright-automatic-why-register). If the work is unregistered, file first, and consider special handling if litigation is likely.
 
 For contractor-created works, confirm a signed assignment exists. Discovering mid-dispute that the freelancer who designed the logo still owns it is a bad moment.
 
@@ -42,11 +43,11 @@ A letter without a clear objective produces a vague response. The usual objectiv
 
 Three risks deserve a decision before the letter goes out.
 
-The declaratory judgment risk. A letter that creates a reasonable apprehension of suit gives the recipient standing to file a declaratory judgment action in their home court, asking a judge to rule that they do not infringe. You then litigate on their timetable, in their forum. Softer language reduces but does not eliminate the risk, and sometimes the right answer is to file your own complaint first and send the letter with it. Trademark owners face an extra exposure, a counterattack on their own registration, which we cover in [whether to send a trademark cease and desist letter first](/trademark-cease-and-desist-letter-risks).
+The declaratory judgment risk. If the letter, judged with all the other circumstances, creates [a real and immediate controversy](https://www.law.cornell.edu/supremecourt/text/05-608), the recipient can file a declaratory judgment action first, asking a judge to rule that they do not infringe. You may then litigate on their timetable and in a forum they picked, although [a letter alone is often not enough](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/11/24/25-2105.pdf) to give the court in the recipient's home state jurisdiction over you. Softer language reduces but does not eliminate the risk, and sometimes the right answer is to file your own complaint first and send the letter with it. Trademark owners face an extra exposure, a counterattack on their own registration, which we cover in [whether to send a trademark cease and desist letter first](/trademark-cease-and-desist-letter-risks).
 
 The reputational risk. Letters to individuals, small businesses, fans, or critics are often published, and a heavy-handed letter can draw more attention to the dispute than the infringement ever did. Match the tone to the recipient: a counterfeiter and a hobbyist who used your logo on a fan page warrant different letters.
 
-The admission risk. Statements in the letter about the scope of your rights, your dates of use, or your view of the market are discoverable and binding. Say only what you can prove.
+The admission risk. Statements in the letter about the scope of your rights, your dates of use, or your view of the market can be obtained in discovery and used against you. Say only what you can prove.
 
 ## What a cease and desist letter should contain
 

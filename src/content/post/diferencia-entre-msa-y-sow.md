@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-09T08:33:10.236-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "MSA y SOW: qué va en cada uno y cuál prevalece"
   description: >-
@@ -54,11 +55,11 @@ Cuando no existe una cláusula de prelación, los tribunales intentan interpreta
 
 Los cambios de alcance son inevitables, y el SOW debe decir cómo se hacen. Un procedimiento de órdenes de cambio exige que cualquier cambio de alcance, calendario o precio se documente por escrito, lo firmen representantes autorizados de ambas partes y se adjunte al SOW. Sin él, el proveedor realiza trabajo adicional por pedidos verbales, el cliente se niega a pagar un trabajo que nunca encargó formalmente y ambas partes tienen parte de razón.
 
-El procedimiento también debe decir quién puede firmar. Nombrar en el SOW a los firmantes autorizados, y exigir que los cambios por encima de un monto establecido los firme alguien de rango superior, mantiene el registro documental en línea con el dinero.
+El procedimiento también debe decir quién puede firmar. Nombrar en el SOW a los firmantes autorizados, y exigir que los cambios por encima de un monto establecido los firme alguien de rango superior, mantiene el registro documental en línea con el dinero. Después, siga el procedimiento siempre. Aunque el contrato diga que los cambios deben firmarse, un tribunal de Virginia puede [aceptar un cambio verbal a un contrato de servicios](https://www.vacourts.gov/opinions/opnscvwp/1990769.pdf) si la prueba es clara y se dio algo a cambio, mientras que la [ley de New York](https://www.nysenate.gov/legislation/laws/GOB/15-301) por regla general exige el escrito firmado.
 
 ## Errores comunes con el MSA y el SOW
 
-Los errores que vemos con más frecuencia son estructurales. Se firma un SOW antes de que el MSA esté terminado, de modo que el proyecto avanza sin ningún término legal. Un SOW hace referencia a un MSA con un título o una fecha que no coinciden con la versión firmada, lo cual es un regalo para la parte que más tarde quiera desconocerlo. El trabajo empieza con un SOW sin firmar, y la disputa sobre honorarios que sigue no tiene un alcance firmado en el cual apoyarse. Se termina un MSA mientras todavía hay SOW en curso, y el MSA nunca dijo si los SOW pendientes subsisten o terminan con él.
+Los errores que vemos con más frecuencia son estructurales. Se firma un SOW antes de que el MSA esté terminado, de modo que el proyecto avanza sin los términos legales negociados y la ley general llena los vacíos. Un SOW hace referencia a un MSA con un título o una fecha que no coinciden con la versión firmada, lo cual es un regalo para la parte que más tarde quiera desconocerlo. El trabajo empieza con un SOW sin firmar, y la disputa sobre honorarios que sigue no tiene un alcance firmado en el cual apoyarse. Se termina un MSA mientras todavía hay SOW en curso, y el MSA nunca dijo si los SOW pendientes subsisten o terminan con él.
 
 Firme primero el MSA. Haga referencia a él con precisión. Exija un SOW firmado antes de empezar el trabajo, con una plantilla breve de SOW para proyectos pequeños, de modo que el requisito no frene a nadie. Indique en el MSA si su terminación pone fin o no a los SOW activos, y qué pasa en cada caso con el trabajo en curso. Al revisar el MSA de una contraparte antes de firmar, se aplican los pasos de [cómo revisar un contrato antes de firmarlo](/es/como-revisar-un-contrato-antes-de-firmarlo), y el equipo de [revisión de contratos y asesoría ejecutiva](/es/practice-area/key-services/contract-review-and-executive-counsel) de CLP se encarga de esa revisión para clientes con un alto volumen de SOW.
 
@@ -66,7 +67,7 @@ Firme primero el MSA. Haga referencia a él con precisión. Exija un SOW firmado
 
 Use esta estructura cuando prevea más de un proyecto con la misma contraparte, cuando los proyectos varíen en alcance o en precio, o cuando quiera que sus equipos de ventas y de ejecución puedan poner en marcha un trabajo sin una revisión legal cada vez. Para un encargo único y aislado, es más sencillo un contrato de servicios independiente que combine ambos documentos. El enfoque de negociación es el mismo en ambos casos, y nuestro artículo sobre [cómo negociar un contrato comercial](/es/como-negociar-un-contrato-comercial) explica las posiciones que vale la pena sostener en el propio MSA.
 
-Si su empresa firma declaraciones de trabajo con regularidad y el acuerdo marco que las respalda está desactualizado, no existe o no dice nada sobre la prelación, Capitol Law Partners puede redactar un MSA y una plantilla de SOW que su equipo pueda usar sin fricciones. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si su empresa firma declaraciones de trabajo con regularidad y el acuerdo marco que las respalda está desactualizado, no existe o no dice nada sobre la prelación, nuestra oficina de [Herndon, Virginia](/es/locations/herndon-va) puede redactar un MSA y una plantilla de SOW que su equipo pueda usar sin fricciones. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

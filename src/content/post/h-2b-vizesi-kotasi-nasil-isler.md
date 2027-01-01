@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-27T11:24:19.164-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "H-2B Vizesi Kotası: 66.000 Sınırı ve Nasıl Bölündüğü"
   description: >-
@@ -28,14 +29,14 @@ Bir işçinin hangi yarıdan sayılacağını dilekçenin ne zaman sunulduğu de
 
 İlk yarı 33.000 kontenjanının tamamını kullanmazsa, kullanılmayan kontenjanlar ikinci yarıya aktarılır. Kontenjanlar bir mali yıldan diğerine aktarılmaz; 30 Eylül'e kadar kullanılmayan kontenjan kaybolur.
 
-USCIS dilekçeleri aldıkça sayar ve kotaya ulaşmaya yetecek sayıda dilekçe aldığında bunu duyurur. Ardından bir son kabul tarihi (final receipt date) belirler. O tarihte kalan kontenjandan fazla dilekçe gelen yıllarda USCIS, o gün alınan dilekçeler arasında rastgele seçim yapmıştır. Kota dolduktan sonra gelen dilekçeler esastan reddedilmez (denied), kabul edilmeden iade edilir (rejected) ve işveren bunları o yarı için kullanamaz.
+USCIS dilekçeleri aldıkça sayar ve kotaya ulaşmaya yetecek sayıda dilekçe aldığında bunu [duyurur](https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/cap-count-for-h-2b-nonimmigrants). Yeterli sayıya ulaşılan gün son kabul tarihidir (final receipt date); duyuru bundan günler sonra gelebilir. O tarihte kalan kontenjandan fazla dilekçe gelirse USCIS, o gün alınan dilekçeler arasında rastgele seçim yapabilir. Kota dolduktan sonra gelen dilekçeler esastan reddedilmez (denied), kabul edilmeden iade edilir (rejected) ve işveren bunları o yarı için kullanamaz.
 
 ## Kotaya kimler sayılmaz
 
 Her H-2B işçisi bir kota numarası kullanmaz. Başlıca muafiyetler şunlardır:
 
-- Aynı mali yıl içinde kotadan zaten sayılmış olan ve yeni bir işverenin kendileri için başvurduğu ya da yeni bir işe geçen işçiler
-- Kalış süresi uzatılan mevcut H-2B işçileri
+- Aynı mali yıl içinde kotadan zaten sayılmış olan ve yeni bir işverenin kendileri için başvurduğu ya da yeni bir işe geçen işçiler; dilekçede isimlerinin ve daha önce sayıldıklarının belirtilmesi şartıyla
+- Hâlihazırda ABD'de H-2B statüsünde olup kalış süresini uzatan, işveren değiştiren veya iş koşulları değişen işçiler
 - Balık yumurtası (fish roe) işleyicileri, balık yumurtası teknisyenleri ve balık yumurtası işleme süpervizörleri
 - Özel kanuni kurallar kapsamında Guam'da ve Kuzey Mariana Adaları Topluluğu'nda (Commonwealth of the Northern Mariana Islands) yapılan bazı işler
 
@@ -43,15 +44,21 @@ Kongre geçmiş yıllarda, önceki yıllarda kotadan sayılmış olan geri döne
 
 ## Ek H-2B vizeleri
 
-2017'den bu yana çoğu yılda Kongre, ABD işletmelerinin aksi halde zarar göreceği durumlarda İç Güvenlik Bakanlığı'na (DHS) 66.000'in üzerinde ek H-2B vizesi açıklama yetkisi vermiştir. DHS bu yetkiyi kullandığında; ek vize sayısını, bunları kimlerin kullanabileceğini ve koşulları belirleyen geçici bir nihai kural (temporary final rule) yayımlar. Son kurallar bazı vizeleri geri dönen işçilere, bazılarını ise belirli ülkelerin vatandaşlarına ayırmış; işverenlerin işçiler olmadan telafisi imkânsız zarara (irreparable harm) uğrayacaklarını beyan etmelerini ve ek işe alım faaliyetleri yürütmelerini şart koşmuştur.
+2017'den bu yana çoğu yılda Kongre, ABD işletmelerinin aksi halde zarar göreceği durumlarda İç Güvenlik Bakanlığı'na (DHS) 66.000'in üzerinde ek H-2B vizesi açıklama yetkisi vermiştir. DHS bu yetkiyi kullandığında; ek vize sayısını, bunları kimlerin kullanabileceğini ve koşulları belirleyen geçici bir nihai kural (temporary final rule) yayımlar. [2027 mali yılına ait kural](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25257.htm) üç grup halinde 64.716'ya kadar ek vize getirir:
+
+- 1 Aralık 2026 ile 31 Mart 2027 arasında başlayan işler için 22.000, yalnızca geri dönen işçilere
+- Nisan 2027'de başlayan işler için 24.716, yalnızca geri dönen işçilere
+- 1 Mayıs ile 30 Eylül 2027 arasında başlayan işler için 18.000, yeni işçilere de açık
+
+Geri dönen işçi, 2024, 2025 veya 2026 mali yılında H-2B vizesi almış veya kendisine H-2B statüsü verilmiş kişidir. Üç grup da, aralarında Türkiye'nin de bulunduğu 79 ülkelik bir listedeki ülkelerin vatandaşlarıyla sınırlıdır ve hiç kimse bu vizeleri ABD içinde statü değiştirmek için kullanamaz. İşveren, talep ettiği işçilerin tamamı olmadan telafisi imkânsız zarara (irreparable harm), yani kalıcı ve ağır bir mali kayba uğradığını veya uğrayacağını, yalan beyanın cezai sorumluluğunu üstlenerek beyan etmelidir. USCIS, ilk grubun dilekçelerini ikinci yarının olağan vizeleri tükendikten sonraki 14. güne kadar, nisan grubunun dilekçelerini 15. günden 44. güne kadar, mayıs grubunun dilekçelerini ise 45. günden 15 Eylül 2027'ye kadar, her durumda yalnızca vize kaldığı sürece kabul eder. Bu dilekçeler postayla gönderilir: USCIS internetten yapılan başvuruyu reddeder ve ücreti iade etmez.
 
 Ek vizeler faydalıdır ama öngörülemezdir. Sayı, zamanlama ve uygunluk kuralları her yıl değişir ve bazı yıllarda sezonun geç bir döneminde gelir. Bunları bir plan olarak değil, yedek olarak görün.
 
 ## Yarışı neden ihtiyaç tarihi belirler
 
-Kotanın arkasında üç başvuru dönemi üst üste biner. Form ETA-9142B ile yapılan ABD Çalışma Bakanlığı (DOL) başvurusu, ihtiyaç tarihinden (date of need) 75 ila 90 gün önce sunulmalıdır. I-129, ihtiyaç tarihinden en fazla 120 gün önce ve ancak DOL sertifika verdikten sonra sunulabilir. 1 Nisan başlangıç tarihi için DOL başvuru dönemi 1 Ocak'ta açılır; DOL'un ocağın ilk günlerinde bir başvuru seli almasının nedeni budur. Son sezonlarda DOL bu yoğunluğu, dönemin ilk günlerinde sunulan başvuruları rastgele sıralayarak yönetmiştir; dolayısıyla gece yarısı başvurmak öne geçmeyi garanti etmez.
+Sizinle kota numarası arasında iki başvuru adımı vardır. Form ETA-9142B ile yapılan ABD Çalışma Bakanlığı (DOL) başvurusu, ihtiyaç tarihinden (date of need) 75 ila 90 gün önce sunulmalıdır. I-129 ancak DOL sertifika verdikten sonra sunulabilir. 1 Nisan başlangıç tarihi için DOL başvuru dönemi 1 Ocak'ta açılır; DOL'un ocağın ilk günlerinde bir başvuru seli almasının nedeni budur. DOL bu yoğunluğu, dönemin ilk üç gününde sunulan başvuruları rastgele sıraya koyarak yönetir; dolayısıyla gece yarısı başvurmak öne geçmeyi garanti etmez.
 
-Bu nedenle ihtiyaç tarihi 1 Nisan olan işverenler aynı kontenjanlar için aynı anda yarışır. İhtiyaç tarihi mayısta olan bir işveren daha geç başvurur; bu da ikinci yarı dolduktan sonra başvurmak anlamına gelebilir. [İşverenler için H-2B süreci](/tr/h-2b-vizesi-sureci-isverenler-icin) rehberimiz her adımın nasıl zamanlandığını gösteriyor.
+Bu nedenle ihtiyaç tarihi 1 Nisan olan işverenler aynı kontenjanlar için aynı anda yarışır. İhtiyaç tarihi mayısta olan bir işveren daha geç başvurur; bu da ikinci yarı dolduktan sonra başvurmak anlamına gelebilir. 2027'de böyle bir işveren yukarıda anlatılan 18.000 ek vizeye de başvurabilir. [İşverenler için H-2B süreci](/tr/h-2b-vizesi-sureci-isverenler-icin) rehberimiz her adımın nasıl zamanlandığını gösteriyor.
 
 ## Kota dolduktan sonra işverenlerin yapabilecekleri
 
@@ -59,15 +66,15 @@ Kota, işçileriniz sayılmadan dolduğunda seçenekler daralır ama ortadan kal
 
 ### Kotadan muaf işçilere bakın
 
-Bu mali yıl içinde zaten sayılmış H-2B işçileri, sertifikanız ve dilekçeniz usulüne uygunsa yeni bir kota numarası olmadan şirketinize geçebilir.
+ABD'de H-2B statüsünde bulunan veya bu mali yıl içinde zaten sayılmış işçiler, sertifikanız ve dilekçeniz usulüne uygunsa yeni bir kota numarası olmadan şirketinize geçebilir. ABD'deki işçiler için dilekçe, kalış süreleri dolmadan sunulmalıdır.
 
 ### Ek vizeleri takip edin
 
-DHS ek kontenjan açıklarsa, uygunluk kuralları genellikle yeni bir beyan ve ek işe alım gerektirir. Telafisi imkânsız zarara ilişkin belgelerinizi hazır tutun.
+Hangi grubun başlangıç tarihinize, işçilerinizin H-2B geçmişine ve uyruğuna uyduğunu kontrol edin. Dilekçeyle birlikte zarar beyanı sunulmalıdır; yazılı açıklama ve kanıtları da başvuru günü hazır olmalıdır.
 
 ### Gelecek sezonun tarihlerini yeniden değerlendirin
 
-Daha geç veya daha erken bir ihtiyaç tarihi kotayı aşmanın bir yolu değildir. Tarihleriniz gerçek geçici ihtiyacınızla örtüşmelidir; bunu [H-2B geçici ihtiyaç şartı](/tr/h-2b-vizesi-gecici-ihtiyac-turleri) yazımız açıklıyor. Ancak sezonu gerçekten kışın başlayan bir işletme, daha az kalabalık olan ilk yarıya girebilir.
+Daha geç veya daha erken bir ihtiyaç tarihi kotayı aşmanın bir yolu değildir. Tarihleriniz gerçek geçici ihtiyacınızla örtüşmelidir; bunu [H-2B geçici ihtiyaç şartı](/tr/h-2b-vizesi-gecici-ihtiyac-turleri) yazımız açıklıyor. Ancak sezonu gerçekten kışın başlayan bir işletme ilk yarıya girebilir. O yarı da erken dolar: 2027 mali yılının ilk yarısı, mali yıl daha başlamadan 4 Eylül 2026'da dolmuştur.
 
 ### Diğer programları değerlendirin
 

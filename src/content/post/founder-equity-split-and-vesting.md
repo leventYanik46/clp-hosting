@@ -11,6 +11,7 @@ tags:
   - Business Formation
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-25T17:51:35.106-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Founder Equity Split and Vesting: How to Set It Up"
   description: >-
@@ -38,7 +39,7 @@ One more point: the split is not permanent in effect, even if it is permanent on
 
 ## Why vesting protects the founders who stay
 
-Vesting means a founder's shares are issued now but subject to the company's right to repurchase unvested shares at cost if the founder leaves. The market standard is four years with a one-year cliff: nothing vests for the first twelve months, then a quarter vests at once, then the rest vests monthly. Investors will insist on it, so adopting it from the start avoids renegotiating later.
+Vesting means a founder's shares are issued now but subject to the company's right to repurchase unvested shares at cost if the founder leaves. The market standard is four years with a one-year cliff: nothing vests for the first twelve months, then a quarter vests at once, then the rest vests monthly. Investors usually insist on it, so adopting it from the start avoids renegotiating later.
 
 Vesting is not a sign of distrust. It is insurance for whoever stays. Without it, a co-founder who leaves after six months keeps a third of the company forever, and the remaining founders work for years to build value for someone who is gone. With it, the departing founder keeps what vested and the rest returns to the company for the next hire.
 
@@ -46,13 +47,13 @@ Negotiate acceleration while everyone is still friendly. Single-trigger accelera
 
 ## The 83(b) election and the 30-day deadline
 
-When a founder receives stock subject to vesting, the default tax rule taxes the founder as each tranche vests, on the value at that time. In a company that is growing, that means ordinary income every vesting date on shares the founder cannot sell. An 83(b) election tells the IRS to tax the entire grant now, at today's value, which for a new company is usually close to nothing. Future growth is then capital gain on sale.
+When a founder receives stock subject to vesting, the default tax rule taxes the founder as each tranche vests, on the value at that time minus what the founder paid. In a company that is growing, that means ordinary income every vesting date on shares the founder cannot sell. An 83(b) election tells the IRS to tax the entire grant now, at today's value, which for a new company is usually close to nothing. Future growth is then generally capital gain on sale.
 
-The election must be filed with the IRS within 30 days of the date the shares are issued. There is no late filing, no extension, and no fix. File it by a method that proves the filing date, keep a copy, and give one to the company. LLC members who receive profits interests face a similar question, and many advisors file a protective 83(b) election for those grants too. If you are choosing between entity types, our comparison of [an LLC and a corporation for a startup](/llc-vs-corporation-for-startup) explains why equity grants are simpler in a corporation.
+The election must be filed no later than 30 days after the date the shares are transferred to you. You can mail [Form 15620](https://www.irs.gov/pub/irs-pdf/f15620.pdf), the IRS's own version of it, to the IRS office where you file your tax return, or [submit the form online](https://www.irs.gov/forms-pubs/mobile-friendly-forms?find=15620) through an IRS online account. If you mail it and the 30th day falls on a weekend or legal holiday, a postmark on the next business day counts. Beyond that, do not count on a late filing or an extension. Keep proof of the date and a copy, and give a copy to the company. One caution: if you later forfeit unvested shares, you get no deduction for the income you reported on them. LLC members who receive profits interests face a similar question, and many advisors file a protective 83(b) election for those grants too. If you are choosing between entity types, our comparison of [an LLC and a corporation for a startup](/llc-vs-corporation-for-startup) explains why equity grants are simpler in a corporation.
 
 ## The documents that put the split on paper
 
-In a corporation, each founder signs a restricted stock purchase agreement that states the number of shares, the price paid, the vesting schedule, the repurchase right, and any acceleration. The board approves the issuances by written consent, the company records them in its stock ledger, and each founder files the 83(b). Each founder also signs an invention assignment agreement that transfers any pre-formation IP and all future work product to the company. Investors check this in diligence, and a missing assignment from a departed founder can hold up a financing; see our [intellectual property law](/practice-area/ip-law) page for what assignment covers.
+In a corporation, each founder signs a restricted stock purchase agreement that states the number of shares, the price paid, the vesting schedule, the repurchase right, and any acceleration. The board approves the issuances by written consent, the company records them in its stock ledger, and each founder files the 83(b). Each founder also signs an invention assignment agreement that transfers to the company the pre-formation IP of the business and the work the founder later does for it. Investors check this in diligence, and a missing assignment from a departed founder can hold up a financing; see our [intellectual property law](/practice-area/ip-law) page for what assignment covers.
 
 In an LLC, the same terms live in the operating agreement and in unit grant agreements. The operating agreement needs to address vesting, repurchase, and what a departed member's economic rights look like, which we cover in [what a multi-member LLC operating agreement should include](/llc-operating-agreement-what-to-include).
 
@@ -62,7 +63,7 @@ If the documents are in place, the departure follows a script. The company exerc
 
 If the documents are not in place, the departure becomes a negotiation with a person who has no reason to be reasonable. The company may have to buy the founder out at a price that reflects the company's current value, or live with a passive shareholder who can block certain actions. That outcome is avoidable, and the cost of avoiding it is a few documents signed in the first month. For founders who are also planning their own immigration path, our post on [whether a startup founder can get an O-1 visa](/can-startup-founder-get-o-1-visa) explains how ownership and control interact with that petition.
 
-If you and your co-founders have not yet signed vesting and stock agreements, Capitol Law Partners can set up the split, the schedule, and the 83(b) filings before the deadline runs. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you and your co-founders have not yet signed vesting and stock agreements, bring the split you have in mind to our [New York office](/locations/new-york), so that the agreements, the schedule, and the 83(b) filings are ready before the deadline runs. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

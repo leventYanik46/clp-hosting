@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-11T17:53:05.603-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como revisar um contrato antes de assinar: um método"
   description: >-
@@ -36,7 +37,7 @@ Preste atenção aos termos definidos. Uma palavra com inicial maiúscula signif
 
 ## Confira o prazo, as renovações e as saídas
 
-Encontre o prazo inicial e depois descubra como ele termina. Muitos contratos comerciais se renovam automaticamente, a menos que uma das partes envie aviso dentro de uma janela, muitas vezes de 60 ou 90 dias antes da data de renovação. Perca a janela e você fica comprometido por mais um ano. Verifique se o preço pode aumentar na renovação e em quanto.
+Encontre o prazo inicial e depois descubra como ele termina. Muitos contratos comerciais se renovam automaticamente, a menos que uma das partes envie aviso dentro de uma janela, muitas vezes de 60 ou 90 dias antes da data de renovação. Perca a janela e, em regra, você fica comprometido por mais um período. A lei estadual protege alguns compradores. No District of Columbia, por exemplo, a cláusula de renovação de um contrato com prazo inicial de 12 meses ou mais pode ser [nula se o vendedor não avisou você entre 30 e 60 dias antes da data-limite para cancelar](https://code.dccouncil.gov/us/dc/council/code/sections/28A-203). A Virginia tem regras de renovação que abrangem consumidores e algumas pequenas empresas, e New York tem uma para contratos de serviço, manutenção ou reparo de bens. Trate essas regras como último recurso e anote a data no calendário. Verifique se o preço pode aumentar na renovação e em quanto.
 
 Depois, compare os direitos de rescisão. Você pode rescindir sem motivo (termination for convenience)? E eles? Com quanto tempo de aviso, e com que multa? Se apenas o outro lado pode sair livremente, vale a pena levantar essa assimetria. Leia a cláusula de rescisão por justa causa para ver o prazo para sanar e a mecânica das notificações, e leia a cláusula de efeitos da rescisão para ver o que acontece com os seus dados, com os valores pagos antecipadamente e com eventual apoio na transição. Um contrato fácil de assinar e difícil de deixar é um contrato que você está revisando pelos motivos errados. Para contratos estruturados como contrato-quadro com escopos de trabalho separados, veja [como o MSA e o escopo de trabalho se encaixam](/pt/diferenca-entre-msa-e-sow) para as questões de prevalência a conferir.
 
@@ -61,7 +62,7 @@ Classifique as questões pelo que elas poderiam realmente custar. O primeiro gru
 
 Nem todo contrato precisa de advogado, e o custo da revisão deve ser proporcional ao risco. Um contrato curto com fornecedor, para um serviço de baixo valor e fácil de substituir, pode ser revisado internamente com base em um checklist. A revisão externa compensa o custo quando o contrato envolve receita ou gasto relevante, dura mais de um ano, inclui exclusividade, garantia pessoal ou cláusula de não concorrência, cede ou licencia propriedade intelectual, envolve dados regulados ou é o primeiro do tipo para a sua empresa. Também compensa quando a minuta da contraparte foi claramente escrita por advogados experientes e a sua não, porque a assimetria aparece em cada cláusula. Para empresas sem departamento jurídico interno, nossa área de [consultoria jurídica externa e serviços de assessoria](/pt/practice-area/general-counsel-services) oferece essa revisão de forma contínua, de modo que a pergunta sobre mandar ou não um contrato para fora já está respondida antes de surgir.
 
-Se há um contrato na sua mesa e a data de assinatura está próxima, a Capitol Law Partners pode revisá-lo com base neste método e dizer quais termos manter, quais trocar e quais assinar. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se há um contrato na sua mesa e a data de assinatura está próxima, uma consulta no nosso escritório de [Washington, DC](/pt/locations/washington-dc) pode mostrar quais termos manter, quais trocar e quais assinar. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

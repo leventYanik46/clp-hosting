@@ -59,9 +59,9 @@ post:
       <li>Has not been firmly resettled in any other country.</li>
       <li>Is admissible to the United States, or qualifies for a waiver.</li>
     </ul>
-    <p>Asylees are exempt from several grounds of inadmissibility that apply to other applicants, including public charge, labor certification and lack of entry documents. Other grounds, such as certain criminal issues, prior misrepresentation or health-related grounds, may be waived under INA 209(c) for humanitarian purposes, family unity or the public interest. Waivers are not available for drug trafficking and most security-related grounds.</p>
+    <p>Asylees are exempt from several grounds of inadmissibility that apply to other applicants, including public charge, labor certification and lack of entry documents. Other grounds, such as certain criminal issues, prior misrepresentation or health-related grounds, <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-3">may be waived under INA 209(c)</a> for humanitarian purposes, family unity or the public interest. Waivers are not available for drug trafficking and most security-related grounds.</p>
     <h3>Derivative asylees</h3>
-    <p>A spouse or child who received asylum through your application, whether included on the I-589 or admitted later on Form I-730, files a separate Form I-485 and needs one year of physical presence counted from their own grant or admission. The Child Status Protection Act generally protects a derivative child who turned 21 after you filed the I-589. A child who marries, or a spouse who divorces you, keeps asylee status but <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">can no longer adjust as a derivative</a> and should speak with us before filing.</p>
+    <p>A spouse or child who received asylum through your application, whether included on the I-589 or admitted later on Form I-730, files a separate Form I-485 and needs one year of physical presence counted from their own grant or admission. The Child Status Protection Act generally protects a derivative child who turned 21 after you filed the I-589. A child who marries, or a spouse who divorces you, keeps asylee status but <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-2">can no longer adjust as a derivative</a> and should speak with us before filing. The same happens to family members who have not yet adjusted when you become a U.S. citizen.</p>
 
     <h2>Process and timeline</h2>
     <ol>
@@ -71,12 +71,12 @@ post:
       <li><strong>Interview, if required.</strong> USCIS may waive the interview or schedule one at the local field office. We prepare you and attend with you.</li>
       <li><strong>Decision.</strong> Approval is discretionary. On approval, your permanent resident date is recorded as one year before the approval date. That backdating means you can generally apply for naturalization about four years after the green card is approved, rather than five.</li>
     </ol>
-    <p>Processing times for asylee adjustment vary by field office and are published by USCIS. When a case sits well beyond the posted range without action, a mandamus action in federal court can compel a decision.</p>
+    <p>Processing times for asylee adjustment vary by field office and are published by USCIS. When a case sits well beyond the posted range without action, a mandamus action can ask a federal court to order a decision, although some courts refuse to hear suits over a delayed I-485.</p>
 
     <h2>Evidence and documents</h2>
     <ul>
       <li>Proof of the asylum grant: the USCIS approval letter, the immigration judge's order, or the Form I-94 showing asylee status.</li>
-      <li>Passport, birth certificate and any other identity documents, with certified translations.</li>
+      <li>A government-issued photo ID and, if you have them, your passport and birth certificate, with certified translations.</li>
       <li>Evidence of one year of physical presence, such as leases, employment records, school records and tax returns.</li>
       <li>A complete travel history with dates and destinations for every trip since the grant.</li>
       <li>Form I-693 completed by a USCIS-designated civil surgeon.</li>
@@ -87,14 +87,14 @@ post:
     <h2>Common problems</h2>
     <ul>
       <li><strong>Delay.</strong> There is no deadline to file, but waiting leaves you exposed to termination of asylum, changes in law or policy, and problems with travel and employment. We recommend filing as soon as you are eligible.</li>
-      <li><strong>Travel to the home country.</strong> Asylees should travel on a refugee travel document, not the home country's passport. Returning to the country you fled can be treated as evidence that you no longer fear persecution or that you have re-availed yourself of its protection, and can lead USCIS to question or terminate your status.</li>
+      <li><strong>Travel to the home country.</strong> Asylees should travel on a <a href="https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf">refugee travel document</a>, not the home country's passport. Returning to the country you fled can be treated as evidence that you no longer fear persecution or that you have re-availed yourself of its protection, and can lead USCIS to question or terminate your status.</li>
       <li><strong>Inconsistencies.</strong> Dates, names or facts on the I-485 that do not match the I-589 or your testimony invite scrutiny.</li>
-      <li><strong>Criminal issues.</strong> Even a minor charge can raise an inadmissibility ground or, in serious cases, a basis to terminate asylum.</li>
-      <li><strong>Termination of asylum.</strong> USCIS can terminate asylum if it finds fraud in the original application, a fundamental change in circumstances, firm resettlement, or certain criminal or security grounds. An asylee whose status is terminated can be placed in removal proceedings, where our <a href="/practice-area/key-services/removal-defense">removal defense</a> team can seek other relief.</li>
+      <li><strong>Criminal issues.</strong> Even a minor charge can raise an inadmissibility ground or, in serious cases, a basis to terminate asylum. A denial based on inadmissibility can also lead to <a href="https://www.uscis.gov/policy-manual/volume-7-part-m-chapter-5">removal proceedings</a>.</li>
+      <li><strong>Termination of asylum.</strong> USCIS <a href="https://www.law.cornell.edu/cfr/text/8/208.24">can terminate asylum</a> if it finds fraud in the original application, a fundamental change in circumstances, firm resettlement, or certain criminal or security grounds. An asylee whose status is terminated can be placed in removal proceedings, where our <a href="/practice-area/key-services/removal-defense">removal defense</a> team can seek other relief.</li>
     </ul>
 
     <h2>Family members</h2>
-    <p>A principal asylee can petition for a spouse and unmarried children under 21 who were not included in the grant by filing Form I-730 within two years of the asylum approval, whether they are abroad or in the United States. There is no filing fee for the I-730, and approval does not guarantee that a relative abroad will receive a travel document. Once admitted as derivative asylees, family members begin their own one-year period before adjustment. Parents and married children do not qualify as derivatives; for them, <a href="/practice-area/key-services/family-based-immigration">family-based immigration</a> becomes available once you are a U.S. citizen. Children in the household who were abused, neglected or abandoned by a parent may also qualify for <a href="/practice-area/key-services/special-immigrant-juvenile-status">Special Immigrant Juvenile Status</a>, which we evaluate alongside asylum-based options.</p>
+    <p>A principal asylee can petition for a spouse and unmarried children under 21 who were not included in the grant by filing Form I-730 within two years of the asylum approval (USCIS can extend that period for humanitarian reasons), whether they are abroad or in the United States. There is no filing fee for the I-730, and approval does not guarantee that a relative abroad will receive a travel document. Once admitted as derivative asylees, family members begin their own one-year period before adjustment. Parents and married children do not qualify as derivatives; for them, <a href="/practice-area/key-services/family-based-immigration">family-based immigration</a> becomes available once you are a U.S. citizen. Children in the household who were abused, neglected or abandoned by a parent may also qualify for <a href="/practice-area/key-services/special-immigrant-juvenile-status">Special Immigrant Juvenile Status</a>, which we evaluate alongside asylum-based options.</p>
 
     <h2>Why Capitol Law Partners</h2>
     <p><a href="/our-team/cagatay">Cagatay Ersoy</a>, founder and managing partner of Capitol Law Partners, is a graduate of Columbia Law School and leads an immigration practice that covers asylum, adjustment of status, family and employment-based cases and federal litigation against agency delay. Our attorneys and staff work in English, Turkish, Spanish, Portuguese and French. We represent asylees from our offices in <a href="/locations/washington-dc">Washington, DC</a>, <a href="/locations/herndon-va">Herndon, Virginia</a> and <a href="/locations/new-york">New York</a>.</p>
@@ -102,7 +102,7 @@ post:
     <h2>Learn more</h2>
     <ul>
       <li><a href="/affirmative-asylum">What is affirmative asylum? The process explained</a></li>
-      <li><a href="/understanding-the-u-s-green-card-process-a-step-by-step-guide">Understanding the U.S. green card process: a step-by-step guide</a></li>
+      <li><a href="/when-can-asylee-apply-for-green-card">When can an asylee apply for a green card?</a></li>
       <li><a href="/ways-to-get-a-green-card-in-the-united-states">Ways to get a green card in the United States</a></li>
     </ul>
 
@@ -164,17 +164,20 @@ faq:
       Asylee adjustment cases are sometimes delayed by background checks or
       field office backlogs. We first compare your case to the posted
       processing times and submit an expedite or case inquiry where
-      appropriate. If USCIS still does not act, a mandamus lawsuit in federal
-      court can compel the agency to decide the application. Our immigration
-      mandamus team handles these cases.
+      appropriate. If USCIS still does not act, a mandamus lawsuit can ask a
+      federal court to order a decision, although courts disagree on whether
+      they may hear suits over a delayed I-485. Our immigration mandamus team
+      handles these cases.
   - question: Can USCIS take away my asylum?
     answer: >-
       Yes. Asylum can be terminated if USCIS finds that the original claim was
       fraudulent, that conditions in your country have fundamentally changed,
       that you were firmly resettled elsewhere, or that certain criminal or
-      security bars apply. A grant of permanent residence removes the asylum
-      status from this exposure, which is one reason we encourage asylees to
-      adjust promptly.
+      security bars apply. If an immigration judge granted your asylum, USCIS
+      cannot end it on its own: the immigration court or the Board of
+      Immigration Appeals has to reopen the case first. A grant of permanent
+      residence removes the asylum status from this exposure, which is one
+      reason we encourage asylees to adjust promptly.
 seo:
   title: "Green Card Through Asylum Attorney | Asylee I-485 Lawyers"
   description: >-
@@ -200,6 +203,5 @@ seo:
       - /asylee-i-485-documents-checklist
       - /asylee-travel-before-green-card
       - /affirmative-asylum
-      - /understanding-the-u-s-green-card-process-a-step-by-step-guide
       - /ways-to-get-a-green-card-in-the-united-states
 ---

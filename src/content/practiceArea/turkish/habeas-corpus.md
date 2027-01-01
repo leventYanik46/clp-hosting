@@ -50,24 +50,25 @@ post:
     <h2>Kimler başvurabilir: gözaltı hükümleri</h2>
     <p>Göçmenlik gözaltısını dört hüküm düzenler ve savunma, ICE'ın hangisine dayandığına bağlıdır.</p>
     <ul>
-      <li><strong>INA 236(a)</strong>, ülkeye kabul edilmiş ve sonradan Amerika Birleşik Devletleri içinde gözaltına alınmış kişileri ve federal istinaf dairelerinin çoğunda, denetimsiz giriş yapmış ve ABD'de yaşarken gözaltına alınmış kişileri kapsar. Göçmenlik hâkimi kefalet belirleyebilir; <em>Matter of Guerra</em> kararı uyarınca tehlike ve kaçma riski olmadığını ispat yükü gözaltındaki kişidedir.</li>
-      <li><strong>INA 236(c)</strong>, belirli suç ve güvenlik gerekçeleriyle sınır dışı edilebilecek kişilerin kefaletsiz gözaltını zorunlu kılar. Kurum içindeki tek denetim, kişinin bu kategoriye girip girmediğine ilişkin <em>Matter of Joseph</em> duruşmasıdır.</li>
+      <li><strong>INA 236(a)</strong>, ülkeye kabul edilmiş (Vize Muafiyet Programı, ESTA ile gelenler hariç) ve sonradan Amerika Birleşik Devletleri içinde gözaltına alınmış kişileri ve federal istinaf dairelerinin çoğunda, denetimsiz giriş yapmış ve ABD'de yaşarken gözaltına alınmış kişileri kapsar. Göçmenlik hâkimi kefalet belirleyebilir; <em>Matter of Guerra</em> kararı uyarınca dairelerin çoğunda tehlike ve kaçma riski olmadığını ispat yükü gözaltındaki kişidedir.</li>
+      <li><strong>INA 236(c)</strong>, belirli suç ve güvenlik gerekçeleriyle sınır dışı edilebilecek kişilerin kefaletsiz gözaltını zorunlu kılar. Denetimsiz, hileyle veya geçerli giriş belgesi olmadan giriş yapmış kişiler için hırsızlık ya da kolluk görevlisine saldırı gibi <a href="https://www.law.cornell.edu/uscode/text/8/1226">belirli suçlardan gözaltına alınmak veya suçlanmak</a> yeterlidir; mahkûmiyet aranmaz. Kurum içindeki tek denetim, kişinin bu kategoriye girip girmediğine ilişkin <em>Matter of Joseph</em> duruşmasıdır.</li>
       <li><strong>INA 235(b)</strong>, sınıra gelen yabancıları ve diğer kabul başvuru sahiplerini kapsar; bu kişiler süreç boyunca gözaltında tutulur ve göçmenlik hâkiminin kefaletiyle değil, yalnızca ICE'ın şartlı salıvermesiyle (parole) serbest bırakılır.</li>
       <li><strong>INA 241(a)</strong>, kesinleşmiş karardan sonraki gözaltını düzenler; 90 günlük sınır dışı etme süresi içinde zorunludur ve belirli kategoriler için bu sürenin ötesinde de izin verilir.</li>
     </ul>
     <p>Bu hükümlerden herhangi biri kapsamındaki gözaltı hukuka aykırı olduğunda çözüm habeas'tır: yanlış kategori, reddedilen duruşma, makul olmayan şekilde uzayan gözaltı, makul olarak öngörülebilir olmayan sınır dışı etme ya da avukata erişimi kesen bir nakil.</p>
 
     <h2>ABD Yüksek Mahkemesi'nin çerçevesi</h2>
-    <p><em>Zadvydas v. Davis</em> (2001) kararı, 241(a)(6) maddesini kesinleşmiş karardan sonraki gözaltına yalnızca sınır dışı etmeyi gerçekleştirmek için makul olarak gerekli olduğu sürece izin veren şekilde yorumlamış ve altı ayı makul kabul edilen süre olarak belirlemiştir. Bu sürenin ardından, makul olarak öngörülebilir bir gelecekte sınır dışı edilme ihtimalinin kayda değer olmadığına inanmak için haklı bir neden gösteren gözaltındaki kişi, devlet bunu çürütmedikçe serbest bırakılmalıdır.</p>
-    <p><em>Jennings v. Rodriguez</em> (2018) kararı, 235(b), 236(a) ve 236(c) maddelerinin uzayan gözaltı sırasında periyodik kefalet duruşmalarını kendiliğinden gerektirmediğine hükmetmiş, Anayasa'nın bunu gerektirip gerektirmediği sorusunu açık bırakmıştır. Uzayan gözaltı talepleri artık bireysel hukuki güvence (due process) itirazları olarak ilerlemektedir ve mahkemeler çoğu zaman devletin gözaltının devamını gerekçelendirmek zorunda olduğu bir duruşma yapılmasını emretmektedir. <em>Johnson v. Arteaga-Martinez</em> (2022) kararı, 241(a)(6) maddesi için aynı sonuca varmış ve anayasal soruyu yine açık bırakmıştır.</p>
+    <p><em>Zadvydas v. Davis</em> (2001) kararı, 241(a)(6) maddesini kesinleşmiş karardan sonraki gözaltına yalnızca sınır dışı etmeyi gerçekleştirmek için makul olarak gerekli olduğu sürece izin veren şekilde yorumlamış ve altı ayı makul kabul edilen süre olarak belirlemiştir. Bu sürenin ardından, makul olarak öngörülebilir bir gelecekte sınır dışı edilme ihtimalinin kayda değer olmadığına inanmak için haklı bir neden gösteren gözaltındaki kişi, devlet bunu çürütmedikçe serbest bırakılmalıdır. ICE buna, üçüncü bir ülkenin sizi kabul edeceğini söyleyerek karşılık verebilir. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html">ABD Yüksek Mahkemesi üçüncü ülkelere göndermeye ilişkin davayı 9 Aralık 2026'da görüşmüştür</a> ve karar verene kadar bu uygulamanın sürmesine izin vermiştir; başka bir ülkeye gönderilmekten korkuyorsanız bunu avukatınıza hemen söyleyin.</p>
+    <p><em>Jennings v. Rodriguez</em> (2018) kararı, 235(b), 236(a) ve 236(c) maddelerinin uzayan gözaltı sırasında periyodik kefalet duruşmalarını kendiliğinden gerektirmediğine hükmetmiş, Anayasa'nın bunu gerektirip gerektirmediği sorusunu açık bırakmıştır. <em>Johnson v. Arteaga-Martinez</em> (2022) kararı, 241(a)(6) maddesi için aynı sonuca varmış ve anayasal soruyu yine açık bırakmıştır.</p>
+    <p>Uzayan gözaltı talepleri artık bireysel hukuki güvence (due process) itirazları olarak ilerlemektedir ve sonuç tutulduğunuz yere bağlıdır. New York'a bakan İkinci Daire ile Pennsylvania, New Jersey ve Delaware'e bakan Üçüncü Daire istinaf mahkemeleri, zorunlu gözaltı makul olmayan ölçüde uzadığında devletin gözaltıyı gerekçelendirmek zorunda olduğu bir duruşma yapılmasını şart koşmaktadır; başka eyaletlerdeki hâkimler de bu tür duruşmalar yapılmasını emretmiştir. <a href="https://ecf.ca8.uscourts.gov/opndir/24/09/222252P.pdf">Sekizinci Daire</a> ve <a href="https://www.ca5.uscourts.gov/opinions/pub/26/26-50183-CV1.pdf">Beşinci Daire</a> istinaf mahkemeleri ise (bir sonraki bölümde sayılan on eyalet), sınır dışı etme davası sürerken yalnızca süreye dayanan talepleri reddetmiştir.</p>
 
     <h2>Denetimsiz giriş yapanların kefaleti üzerine tartışma</h2>
     <p>Onlarca yıl boyunca, denetimsiz olarak ülkeye giren ve daha sonra Amerika Birleşik Devletleri içinde gözaltına alınan kişiler 236(a) maddesi kapsamında göçmenlik hâkiminden kefalet isteyebiliyordu. 2025'te devlet bu tutumu tersine çevirmiş ve denetimsiz giriş yapan herkesin 235(b)(2)(A) maddesi kapsamında gözaltında tutulan bir kabul başvuru sahibi olduğunu ve göçmenlik hâkiminden kefalet alamayacağını ileri sürmüştür. Göçmenlik İtiraz Kurulu (BIA) bu yorumu Eylül 2025'te <em>Matter of Yajure Hurtado</em> kararında benimsemiş ve göçmenlik hâkimleri kefalet duruşmalarını reddetmeye başlamıştır.</p>
     <p>Kefalet duruşması hakkınızın olup olmadığı artık tutulduğunuz eyalete bağlıdır. Teksas, Louisiana ve Mississippi'ye bakan Beşinci Daire ile Arkansas, Iowa, Minnesota, Missouri, Nebraska, Kuzey Dakota ve Güney Dakota'ya bakan Sekizinci Daire federal istinaf mahkemeleri devletin yorumunu benimsemektedir. New York'a bakan İkinci Daire ile Virginia ve Maryland'e bakan Dördüncü Daire dahil, diğer bütün eyaletlere bakan istinaf mahkemeleri bu yorumu reddetmekte ve ABD'de yaşarken gözaltına alınan kişiler için kefalet duruşması yapılmasını şart koşmaktadır. <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html">ABD Yüksek Mahkemesi bu konuyu 22 Şubat 2027'de görüşecektir</a>; vereceği karar kuralı her yerde değiştirebilir.</p>
-    <p>ICE kişiyi başka bir eyalete nakletmeden önce hemen bir avukatı arayın. Her danışma görüşmesinde güncel hukuku teyit eder, hâkim duruşmayı reddettiğinde doğrudan federal mahkemeye başvururuz.</p>
+    <p>ICE kişiyi başka bir eyalete nakletmeden önce hemen bir avukatı arayın. Her danışma görüşmesinde güncel hukuku teyit eder, hâkim duruşmayı reddettiğinde ve o dairenin içtihadı buna elverdiğinde doğrudan federal mahkemeye başvururuz.</p>
 
     <h2>Nereye başvurulur: yetkili yer ve doğrudan muhafız</h2>
-    <p><em>Rumsfeld v. Padilla</em> (2004) kararı uyarınca habeas dilekçesi genellikle kişinin fiziken tutulduğu bölgede verilir ve ICE saha ofisi direktörü ile İç Güvenlik Bakanı'nın yanı sıra doğrudan muhafızı, yani genellikle tesis müdürünü davalı gösterir. Müvekkillerimiz en sık Virginia Doğu Bölgesi, Maryland Bölgesi ile New York Güney ve Batı Bölgeleri içinde tutulmaktadır. ICE gözaltındaki kişileri sık sık naklettiğinden hızla başvurur ve mahkemeden nakli yasaklamasını isteriz.</p>
+    <p><em>Rumsfeld v. Padilla</em> (2004) kararı uyarınca habeas dilekçesi genellikle kişinin fiziken tutulduğu bölgede verilir ve ICE saha ofisi direktörü ile İç Güvenlik Bakanı'nın yanı sıra doğrudan muhafızı, yani genellikle tesis müdürünü davalı gösterir. Virginia, Maryland ve New York'ta bu, örneğin Virginia Doğu Bölgesi, Maryland Bölgesi ya da New York Güney veya Batı Bölgesi demektir. ICE gözaltındaki kişileri sık sık naklettiğinden hızla başvurur ve mahkemeden nakli yasaklamasını isteriz.</p>
 
     <h2>Federal mahkeme neye hükmedebilir</h2>
     <ul>
@@ -79,14 +80,14 @@ post:
     <p>Habeas'ın sınırları vardır. INA 236(e), hâkimin takdire dayalı olarak belirlediği kefalet miktarının denetlenmesini yasaklar. INA 242(e), hızlandırılmış sınır dışı etme kararlarının habeas yoluyla denetimini, dilekçe sahibinin yabancı olup olmadığı, hızlandırılmış bir karar verilip verilmediği ve kişinin yasal daimi mukim, mülteci veya sığınma hakkı sahibi olup olmadığı sorularıyla sınırlar; bu sınırlar <em>DHS v. Thuraissigiam</em> (2020) kararında onaylanmıştır.</p>
 
     <h2>Habeas, mandamus ve kefaletin yeniden belirlenmesi</h2>
-    <p><a href="/tr/practice-area/key-services/immigration-mandamus">Mandamus davası</a>, bir kurumu bekleyen bir başvuruya karar vermeye zorlar; gözaltıyı ele almaz. Kefaletin yeniden belirlenmesi, ispat yükünün sizde olduğu bir kurum duruşmasıdır ve göçmenlik hâkimi gözaltı hükmünün anayasaya aykırı uygulanıp uygulanmadığına karar veremez. Habeas ise Anayasa'nın III. Maddesi kapsamındaki bir hâkime gözaltının hukuka uygun olup olmadığını sorar ve mahkeme ispat yükünü devlete kaydırabilir. Kefalet talebini ve <a href="/tr/practice-area/key-services/bia-appeals-and-motions">Kurul'a kefalet itirazını</a> çoğu zaman bir habeas dilekçesiyle birlikte yürütürüz. İdari yolların tüketilmesi takdire bağlı bir şarttır ve mahkemeler, idari yol sonuçsuz olduğunda bu şartı genellikle aramaz.</p>
+    <p><a href="/tr/practice-area/key-services/immigration-mandamus">Mandamus davası</a>, bir kurumu bekleyen bir başvuruya karar vermeye zorlar; gözaltıyı ele almaz. Kefaletin yeniden belirlenmesi, ispat yükünün genellikle sizde olduğu bir kurum duruşmasıdır ve göçmenlik hâkimi gözaltı hükmünün anayasaya aykırı uygulanıp uygulanmadığına karar veremez. Habeas ise Anayasa'nın III. Maddesi kapsamındaki bir hâkime gözaltının hukuka uygun olup olmadığını sorar ve mahkeme ispat yükünü devlete kaydırabilir. Bölgenin içtihadı kefalet duruşmasına izin veriyorsa, kefalet talebini ve <a href="/tr/practice-area/key-services/bia-appeals-and-motions">Kurul'a kefalet itirazını</a> çoğu zaman bir habeas dilekçesiyle birlikte yürütürüz. İdari yolların tüketilmesi takdire bağlı bir şarttır ve mahkemeler, idari yol sonuçsuz olduğunda bu şartı genellikle aramaz.</p>
 
     <h2>Zaman çizelgesi</h2>
-    <p>Mahkemeler genellikle devletin birkaç gün ila birkaç hafta içinde yanıt vermesini emreder ve pek çok dilekçe başvurudan sonraki birkaç hafta içinde karara bağlanır. Nakil veya sınır dışı etme yakınsa dilekçeyle birlikte geçici tedbir talebinde bulunuruz ve hâkimler çoğu zaman bir iki gün içinde karar verir.</p>
+    <p>Federal hukuk habeas dilekçesini acil bir iş olarak görür. <a href="https://www.law.cornell.edu/uscode/text/28/2243">28 U.S.C. 2243</a>, devlete yanıt için üç gün, haklı bir neden varsa en fazla 20 gün daha tanır; uygulamada ise her mahkeme kendi takvimini belirler. Kanun, kararın kendisi için bir süre koymaz; bu nedenle süre mahkemeden mahkemeye değişir. Nakil veya sınır dışı etme yakınsa dilekçeyle birlikte geçici tedbir talebinde bulunuruz ve hâkim bu talebi devletin yanıtını beklemeden karara bağlayabilir.</p>
 
     <h2>Ailelerin toplaması gerekenler</h2>
     <ul>
-      <li>Her göçmenlik belgesinde yazılı olan ve ICE Çevrimiçi Gözaltı Bulucu ile mahkeme kaydına erişim sağlayan A numarası.</li>
+      <li>Göçmenlik belgelerinin çoğunda yazılı olan A numarası ve kişinin doğum ülkesi: ICE Çevrimiçi Gözaltı Bulucu ikisini de ister; A numarası mahkeme kaydına erişim de sağlar.</li>
       <li>ICE bulucusundan gözaltı yeri, gözaltı tarihi ve varsa nakiller.</li>
       <li>236(c) maddesinin uygulanıp uygulanmayacağını belirleyen, her gözaltı ve mahkûmiyete ilişkin onaylı karar örnekleri.</li>
       <li>Göçmenlik geçmişi: girişler, önceki başvurular ve kararlar, Mahkemeye Çıkma Bildirimi, I-286 formu ve varsa kefalet kararı.</li>
@@ -101,7 +102,7 @@ post:
     </ul>
 
     <h2>Neden Capitol Law Partners</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve göçmenlik uygulamasını federal davacılıkla birleştirir; böylece habeas dilekçesi, <a href="/tr/practice-area/key-services/immigration-detention-and-bond">kefalet duruşması</a> ve asıl <a href="/tr/practice-area/key-services/removal-defense">sınır dışı etme savunması</a> veya <a href="/tr/practice-area/key-services/affirmative-asylum-applications">iltica</a> dosyası tek bir ekip tarafından yürütülür. İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet veririz. <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden Virginia, Maryland ve New York federal mahkemelerinde dava yürütürüz. Aile üyeleri için gözaltı danışma görüşmeleri telefonla ve görüntülü olarak yapılabilir.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve göçmenlik uygulamasını federal davacılıkla birleştirir; böylece habeas dilekçesi, <a href="/tr/practice-area/key-services/immigration-detention-and-bond">kefalet duruşması</a> ve asıl <a href="/tr/practice-area/key-services/removal-defense">sınır dışı etme savunması</a> veya <a href="/tr/practice-area/key-services/affirmative-asylum-applications">iltica</a> dosyası tek bir ekip tarafından yürütülür. İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet veririz. Ofislerimiz <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> şehirlerindedir. Aile üyenizin tutulduğu yerdeki mahkemede hangi avukatımızın görev alacağını bize sorun. Aile üyeleri için gözaltı danışma görüşmeleri telefonla ve görüntülü olarak yapılabilir.</p>
 
     <h2>Bir habeas corpus avukatıyla görüşün</h2>
     <p>Bir aile üyeniz kefalet duruşması yapılmadan ICE gözaltındaysa veya kesinleşmiş karardan sonra aylardır tutuluyorsa, bize A numarasını ve gözaltı yerini gönderin. <a href="/tr/schedule">Danışma randevusu alın</a> veya <a href="tel:+12024402272">+1 (202) 440-2272</a> numarasını arayın.</p>
@@ -126,21 +127,24 @@ faq:
       bizi doğrudan arayabilmesi gerekmez.
   - question: Habeas davası ne kadar sürer?
     answer: >-
-      Çoğu göçmenlik işinden çok daha kısa. Mahkemeler genellikle devletin
-      birkaç gün ila birkaç hafta içinde yanıt vermesini emreder ve pek çok
-      dilekçe başvurudan sonraki birkaç hafta içinde karara bağlanır. ICE
-      birini nakletmek veya sınır dışı etmek üzereyse dilekçeyle birlikte
-      geçici tedbir talebinde bulunuruz ve hâkimler çoğu zaman bir iki gün
-      içinde karar verir. Karmaşık uzayan gözaltı dosyaları daha uzun
-      sürebilir.
+      Belirli bir süresi yoktur. Kanun devlete yanıt için üç gün, haklı
+      bir neden varsa en fazla 20 gün daha tanır; ancak her mahkeme
+      kendi takvimini belirler ve kararın kendisi için bir süre yoktur.
+      Kişinin özgürlüğü söz konusu olduğundan habeas davaları genellikle
+      diğer federal davalardan daha hızlı ilerler. ICE birini nakletmek
+      veya sınır dışı etmek üzereyse dilekçeyle birlikte geçici tedbir
+      talebinde bulunuruz ve hâkim bu talebi devletin yanıtını
+      beklemeden karara bağlayabilir. Karmaşık uzayan gözaltı dosyaları
+      daha uzun sürebilir.
   - question: Habeas dilekçesi nereye verilir?
     answer: >-
-      Rumsfeld v. Padilla kararı uyarınca, genellikle kişinin fiziken tutulduğu
-      federal bölgede; ICE ve DHS yetkililerinin yanı sıra doğrudan muhafız
-      olarak tesis müdürü davalı gösterilir. Müvekkillerimiz için bu en sık
-      Virginia Doğu Bölgesi, Maryland Bölgesi ya da New York Güney veya Batı
-      Bölgesidir. ICE kişiyi başvurudan sonra naklederse, yetkinin ilk
-      mahkemede kaldığını savunuruz.
+      Rumsfeld v. Padilla kararı uyarınca, genellikle kişinin fiziken
+      tutulduğu federal bölgede; ICE ve DHS yetkililerinin yanı sıra
+      doğrudan muhafız olarak tesis müdürü davalı gösterilir. Virginia,
+      Maryland ve New York'ta bu, örneğin Virginia Doğu Bölgesi,
+      Maryland Bölgesi ya da New York Güney veya Batı Bölgesidir. ICE
+      kişiyi başvurudan sonra naklederse, yetkinin ilk mahkemede
+      kaldığını savunuruz.
   - question: Ülkeye denetimsiz giriş yaptım ve hâkim kefalet talebimi dinlemeyi reddetti. Habeas başvurusu yapabilir miyim?
     answer: >-
       Evet. Devlet ve Göçmenlik İtiraz Kurulu, denetimsiz giriş yapan
@@ -168,15 +172,16 @@ faq:
       dosyasında kullanırız.
   - question: Zadvydas v. Davis kararındaki altı ay kuralı nedir?
     answer: >-
-      Sınır dışı etme kararı kesinleştikten sonra ICE'ın, gözaltının zorunlu
-      olduğu 90 günlük bir sınır dışı etme süresi vardır. ABD Yüksek Mahkemesi
-      Zadvydas v. Davis kararında altı aylık gözaltının makul kabul
-      edileceğine hükmetmiştir; bu altı ay sınır dışı etme süresinin başından
-      itibaren sayılır, yani 90 günü de içerir. Altı aydan sonra, örneğin
-      ülkeniz seyahat belgesi düzenlemediği için makul olarak öngörülebilir
-      bir gelecekte sınır dışı edilmenizin muhtemel olmadığına inanmak için
-      haklı bir neden gösterirseniz, devlet bunu çürütmek ya da sizi serbest
-      bırakmak zorundadır.
+      Sınır dışı etme kararı kesinleştikten sonra ICE'ın, gözaltının
+      zorunlu olduğu 90 günlük bir sınır dışı etme süresi vardır. ABD
+      Yüksek Mahkemesi Zadvydas v. Davis kararında altı aylık gözaltının
+      makul kabul edileceğine hükmetmiştir; bu altı ay sınır dışı etme
+      süresinin başından itibaren sayılır, yani 90 günü de içerir. Altı
+      aydan sonra, örneğin ülkeniz seyahat belgesi düzenlemediği ve
+      başka hiçbir ülke sizi kabul etmediği için makul olarak
+      öngörülebilir bir gelecekte sınır dışı edilmenizin muhtemel
+      olmadığına inanmak için haklı bir neden gösterirseniz, devlet bunu
+      çürütmek ya da sizi serbest bırakmak zorundadır.
   - question: Habeas dilekçesi sınır dışı edilmemi durdurur mu?
     answer: >-
       Tek başına durdurmaz. Habeas gözaltıya itiraz eder ve federal hukuk,

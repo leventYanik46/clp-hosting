@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-22T16:58:00.579-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sorumluluk Sınırlaması Maddesi ve Tazminat: Nasıl İşler"
   description: >-
@@ -26,7 +27,7 @@ Bir sorumluluk sınırlaması (limitation of liability) maddesi genellikle üç 
 
 Üst sınır, gerçek zararın büyüklüğünden bağımsız olarak, bir tarafın sözleşmeden doğan talepler için ödemeye mahkûm edilebileceği azami tutarı belirler. En yaygın yapılar; talepten önceki on iki ay içinde ödenen veya ödenecek ücretlere eşit bir üst sınır, sabit bir dolar tutarı veya yıllık ücretlerin bir katıdır. Tedarikçiler ücrete dayalı üst sınırı tercih eder, çünkü anlaşmanın büyüklüğüyle orantılıdır. Müşteriler ise sabit bir tutarı veya bir katı tercih eder; çünkü müşteri verilerini barındıran ucuz bir yazılım aracında ücrete dayalı bir üst sınır anlamsız kalır.
 
-"Bu Sözleşmeden doğan veya bu Sözleşmeyle ilgili" ifadesi, sözleşmeden, haksız fiilden ve kanundan doğan talepleri aynı şekilde kapsar. "Toplam" (aggregate) bir üst sınır, sözleşmenin süresi boyunca tüm taleplere birlikte uygulanır; "talep başına" (per claim) bir üst sınır ise her seferinde sıfırlanır.
+"Bu Sözleşmeden doğan veya bu Sözleşmeyle ilgili" ifadesi, sözleşmeden, haksız fiilden ve kanundan doğan talepleri aynı şekilde kapsamayı amaçlar; ancak hukuk her talebin sınırlanmasına izin vermez. "Toplam" (aggregate) bir üst sınır, sözleşmenin süresi boyunca tüm taleplere birlikte uygulanır; "talep başına" (per claim) bir üst sınır ise her seferinde sıfırlanır.
 
 ## Netice zararlarından feragat
 
@@ -62,11 +63,11 @@ Bir taraf sigortalayamayacağı bir riski kabul etmemelidir ve sigortacısının
 
 ## Uygulanabilirliğin sınırları
 
-Mahkemeler, deneyimli ticari taraflar arasındaki sorumluluk sınırlaması maddelerini genellikle uygular. Sınırları kamu düzeni belirler ve eyaletten eyalete değişir. New York dahil pek çok eyalet, sözleşmenin ifadesi ne olursa olsun, bir tarafı kendi ağır ihmalinin, kasıtlı kötü davranışının veya hilesinin sonuçlarından koruyan bir maddeyi uygulamaz. Pazarlık imkânı olmayan bir tarafa dayatılan maddeler, hakkaniyete açıkça aykırılık (unconscionability) itirazlarıyla karşılaşır. Bir tarafı anlamlı hiçbir çözüm yolu olmadan bırakan bir üst sınır ise sözleşmedeki münhasır çözüm yolunun temel amacını gerçekleştiremediği (failure of essential purpose) gerekçesiyle itiraza açıktır.
+Mahkemeler, deneyimli ticari taraflar arasındaki sorumluluk sınırlaması maddelerini genellikle uygular. Sınırları kanunlar ve kamu düzeni belirler; bunlar eyaletten eyalete değişir. Örneğin New York'ta, sorumluluğu tamamen kaldıran veya [sembolik bir tutarla sınırlayan](https://www.law.cornell.edu/nyctap/079_0540.htm) bir madde, sözleşmenin ifadesi ne olursa olsun, bir tarafı kendi ağır ihmalinin, kasıtlı kötü davranışının veya hilesinin sonuçlarından korumaz. İnşaat sözleşmelerinde [Virginia](https://law.lis.virginia.gov/vacode/title11/chapter1/section11-4.1/) ve [New York](https://www.nysenate.gov/legislation/laws/GOB/5-322.1), karşı tarafın ihmalinin yol açtığı yaralanmaları veya zararları yükleniciye ödeten maddeyi geçersiz sayar. Pazarlık imkânı olmayan bir tarafa dayatılan maddeler, hakkaniyete açıkça aykırılık (unconscionability) itirazlarıyla karşılaşabilir. Bir tarafı anlamlı hiçbir çözüm yolu olmadan bırakan bir üst sınır ise sözleşmedeki münhasır çözüm yolunun temel amacını gerçekleştiremediği (failure of essential purpose) gerekçesiyle itiraza açıktır.
 
-Uygulamada, makul istisnalar içeren ve açıkça yazılmış bir üst sınır ayakta kalır. Bir ihlal gerçekleştiğinde avukatın ilk okuduğu madde budur; bu yüzden [karşı taraf sözleşmeyi ihlal ettiğinde ne yapılması gerektiği](/tr/karsi-taraf-sozlesmeyi-ihlal-ederse-ne-yapmali) hakkındaki yazımız bu maddeyle başlar ve [sözleşme incelemesi ve üst düzey yönetici danışmanlığı](/tr/practice-area/key-services/contract-review-and-executive-counsel) ekibimiz her incelemede bu maddeye dikkat çeker.
+Uygulamada, makul istisnalar içeren ve açıkça yazılmış bir üst sınır genellikle ayakta kalır. Bir ihlal gerçekleştiğinde avukatın ilk okuduğu madde budur; bu yüzden [karşı taraf sözleşmeyi ihlal ettiğinde ne yapılması gerektiği](/tr/karsi-taraf-sozlesmeyi-ihlal-ederse-ne-yapmali) hakkındaki yazımız bu maddeyle başlar ve [sözleşme incelemesi ve üst düzey yönetici danışmanlığı](/tr/practice-area/key-services/contract-review-and-executive-counsel) ekibimiz her incelemede bu maddeye dikkat çeker.
 
-Bir karşı tarafın sorumluluk ve tazminat koşulları fiilen üstlendiğiniz riskle örtüşmüyorsa, Capitol Law Partners bu koşulları üst sınır, istisnalar ve tazminat sizi birlikte koruyacak şekilde yeniden yapılandırabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Bir karşı tarafın sorumluluk ve tazminat koşulları fiilen üstlendiğiniz riskle örtüşmüyorsa, taslağı [New York ofisimize](/tr/locations/new-york) getirin. Bu koşulları üst sınır, istisnalar ve tazminat sizi birlikte koruyacak şekilde yeniden yapılandırabiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

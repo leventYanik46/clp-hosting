@@ -11,6 +11,7 @@ tags:
   - FOIA
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-10-07T14:08:22.991-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ação FOIA para registros de imigração: quando ajuizar"
   description: >-
@@ -24,23 +25,23 @@ Quando um órgão perde o prazo legal da Freedom of Information Act (FOIA), voc�
 
 ## Os prazos que abrem caminho para uma ação FOIA
 
-O órgão precisa determinar, em até 20 dias úteis do recebimento de um pedido regular, se vai atendê-lo e comunicar a decisão a você. Em circunstâncias incomuns, como a necessidade de buscar em vários escritórios ou de consultar outro órgão, pode prorrogar esse prazo por 10 dias úteis, mediante aviso por escrito. O órgão também pode pedir que você restrinja o pedido ou concorde com um prazo mais longo. Se não fizer nenhuma das duas coisas e o prazo passar sem decisão, considera-se que você esgotou as vias administrativas e pode processar.
+O órgão precisa determinar, em até 20 dias úteis do recebimento de um pedido regular, se vai atendê-lo e comunicar a decisão a você. Em circunstâncias incomuns, como a necessidade de buscar em vários escritórios ou de consultar outro órgão, pode prorrogar esse prazo por 10 dias úteis, mediante aviso por escrito. O órgão também pode pedir a você, uma única vez, informações de que precise, o que suspende o prazo até a sua resposta, e pode pedir que você restrinja o pedido ou concorde com um prazo mais longo. Se o prazo passar, com a prorrogação que houver, e ainda não existir uma decisão, [considera-se que você esgotou as vias administrativas](https://www.law.cornell.edu/uscode/text/5/552) e pode processar. Recusar uma proposta razoável de restringir o pedido pode pesar contra você se o órgão depois pedir mais tempo ao tribunal.
 
-Há uma ressalva. Se o órgão responder, mesmo com atraso, antes de você ajuizar a petição inicial, o esgotamento presumido deixa de valer e você precisa passar pelo recurso administrativo antes de processar. Por isso o momento importa: uma vez decidido o litígio, ajuíze logo, em vez de esperar uma resposta que reiniciaria o processo. A resposta que apenas confirma o recebimento e atribui um número de controle não é uma decisão; a carta que libera alguns registros e retém outros é.
+Há uma ressalva. Se o órgão responder, mesmo com atraso, antes de você ajuizar a petição inicial, o esgotamento presumido deixa de valer e você precisa passar pelo recurso administrativo antes de processar. Por isso o momento importa: uma vez decidido o litígio, ajuíze logo, em vez de esperar uma resposta que reiniciaria o processo. A resposta que apenas confirma o recebimento e atribui um número de controle não é uma decisão. O tribunal federal de apelações de Washington, DC [exige no mínimo](https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-05004/pdf/USCOURTS-caDC-12-05004-0.pdf) que o órgão tenha examinado os documentos, informe o que vai liberar e reter e por quê, e diga que você pode recorrer.
 
-Se o órgão respondeu e você contesta as tarjas ou uma conclusão de "nenhum registro encontrado", o caminho é o recurso administrativo dentro do prazo indicado, em geral 90 dias, e depois a ação judicial, se o recurso for negado ou ficar sem resposta por 20 dias úteis.
+Se o órgão respondeu e você contesta as tarjas ou uma conclusão de "nenhum registro encontrado", o caminho é o recurso administrativo dentro do prazo indicado na carta ([90 dias úteis](https://www.law.cornell.edu/cfr/text/6/5.8) para o USCIS, o ICE e a CBP, [90 dias corridos](https://www.law.cornell.edu/cfr/text/28/16.8) para o EOIR), e depois a ação judicial, se o recurso for negado ou ficar sem resposta por 20 dias úteis.
 
 ## O que uma ação FOIA pode lhe dar
 
-A petição inicial é ajuizada no tribunal federal distrital do distrito onde você mora, onde os registros estão guardados ou no Distrito de Columbia. O órgão precisa responder em 30 dias, prazo menor do que o habitual nas ações contra o governo. O tribunal examina a questão do zero, e o ônus de justificar qualquer retenção é do órgão.
+A petição inicial é ajuizada no tribunal federal distrital do distrito onde você mora, onde os registros estão guardados ou no Distrito de Columbia. O órgão precisa responder em até 30 dias da citação, prazo menor do que o habitual nas ações contra o governo. O tribunal examina a questão do zero, e o ônus de justificar qualquer retenção é do órgão.
 
-Na prática, a maioria das ações FOIA sobre registros de imigração não termina em um julgamento sobre as exceções. Termina com o órgão processando o pedido segundo um cronograma, muitas vezes negociado entre os advogados e homologado como ordem judicial, com entregas parciais sucessivas e relatórios de andamento. Quando o órgão retém material, precisa apresentar um índice que descreva cada documento retido e a exceção invocada, e o tribunal pode examinar os documentos de forma reservada e ordenar a liberação de tudo o que foi retido indevidamente.
+Na prática, muitas ações FOIA sobre registros de imigração não terminam em um julgamento sobre as exceções. Terminam com o órgão processando o pedido segundo um cronograma, muitas vezes negociado entre os advogados e homologado como ordem judicial, com entregas parciais sucessivas e relatórios de andamento. Quando o órgão retém material, em geral precisa apresentar um índice que descreva os documentos retidos e as exceções invocadas, e o tribunal pode examinar os documentos de forma reservada e ordenar a liberação de tudo o que foi retido indevidamente.
 
 O órgão pode pedir mais tempo ao tribunal demonstrando circunstâncias excepcionais e diligência na redução do seu acúmulo de pedidos, e os tribunais às vezes concedem essas suspensões. Mas um acúmulo previsível, por si só, não é circunstância excepcional pela lei, a menos que o órgão demonstre progresso razoável em reduzi-lo, e o requerente que demonstra uma necessidade concreta, como uma audiência marcada ou um prazo prestes a vencer, está em boa posição para resistir.
 
 ## Honorários advocatícios
 
-A Freedom of Information Act tem a sua própria regra de transferência de honorários, mais generosa para os autores do que a Equal Access to Justice Act. O requerente que vence de forma substancial pode recuperar honorários e custas, e, desde uma alteração de 2007, vencer de forma substancial inclui uma mudança voluntária ou unilateral na posição do órgão provocada pela ação. Se o órgão entrega o dossiê só porque você processou, os honorários estão em jogo. O tribunal então pondera o benefício público da divulgação, o seu interesse pessoal nela e se a retenção pelo órgão tinha base razoável. A pessoa que pede o próprio dossiê de imigração costuma se sair bem neste último ponto quando o órgão simplesmente deixou de responder. [É possível recuperar honorários advocatícios após vencer o USCIS?](/pt/honorarios-advocaticios-eaja-em-casos-de-imigracao) compara isso com a regra das ações por atraso.
+A Freedom of Information Act tem a sua própria regra de transferência de honorários, mais generosa para os autores do que a Equal Access to Justice Act. O requerente que vence de forma substancial pode recuperar honorários e custas, e, desde uma alteração de 2007, vencer de forma substancial inclui uma mudança voluntária ou unilateral na posição do órgão provocada pela ação. Se o órgão entrega o dossiê só porque você processou, os honorários estão em jogo. O tribunal então pondera o benefício público da divulgação, o seu interesse pessoal nela e se a retenção pelo órgão tinha base razoável. A concessão fica a critério do juiz, e o benefício de obter o próprio dossiê de imigração é sobretudo particular, por isso não conte com a recuperação dos honorários mesmo que o órgão simplesmente não tenha respondido. [É possível recuperar honorários advocatícios após vencer o USCIS?](/pt/honorarios-advocaticios-eaja-em-casos-de-imigracao) compara isso com a regra das ações por atraso.
 
 ## Ação FOIA versus mandamus
 
@@ -48,7 +49,7 @@ As duas costumam ser confundidas porque ambas obrigam um órgão federal a agir.
 
 ## Antes de processar
 
-- Confirme que o pedido foi regular: órgão correto, identificação suficiente, verificação de identidade assinada e consentimento para quaisquer registros de terceiros.
+- Confirme que o pedido foi regular: órgão correto, canal correto (desde 22 de janeiro de 2026, o USCIS, o ICE e a CBP [em geral só aceitam pedidos on-line](https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23783.htm)), identificação suficiente, verificação de identidade assinada e consentimento para quaisquer registros de terceiros.
 - Calcule o prazo em dias úteis a partir do recebimento pelo órgão, somando qualquer prorrogação que o órgão tenha invocado por escrito.
 - Documente as suas consultas de acompanhamento e a falta de resposta do órgão.
 - Considere um pedido por escrito de processamento urgente se houver uma necessidade premente, o que gera uma decisão separada e revisável.

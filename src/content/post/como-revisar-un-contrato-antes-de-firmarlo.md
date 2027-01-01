@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-11T17:53:05.603-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Revisar un contrato antes de firmarlo: un método práctico"
   description: >-
@@ -36,7 +37,7 @@ Preste atención a los términos definidos. Una palabra con mayúscula inicial s
 
 ## Revise el plazo, las renovaciones y las salidas
 
-Encuentre el plazo inicial y luego cómo termina. Muchos contratos comerciales se renuevan automáticamente salvo que una parte avise dentro de una ventana, a menudo 60 o 90 días antes de la fecha de renovación. Si deja pasar la ventana, queda comprometido por otro año. Fíjese si el precio puede aumentar con la renovación y en cuánto.
+Encuentre el plazo inicial y luego cómo termina. Muchos contratos comerciales se renuevan automáticamente salvo que una parte avise dentro de una ventana, a menudo 60 o 90 días antes de la fecha de renovación. Si deja pasar la ventana, por lo general queda comprometido por otro período. La ley estatal protege a algunos compradores. En el Distrito de Columbia, por ejemplo, la cláusula de renovación de un contrato con un plazo inicial de 12 meses o más puede ser [nula si el vendedor no le avisó entre 30 y 60 días antes de la fecha límite para cancelar](https://code.dccouncil.gov/us/dc/council/code/sections/28A-203). Virginia tiene reglas de renovación que cubren a los consumidores y a algunas pequeñas empresas, y New York tiene una para los contratos de servicio, mantenimiento o reparación de bienes. Considérelas un último recurso y anote la fecha en su calendario. Fíjese si el precio puede aumentar con la renovación y en cuánto.
 
 Luego compare los derechos de terminación. ¿Puede usted terminar por conveniencia? ¿Pueden ellos? ¿Con cuánto aviso y con qué cargo? Si solo la otra parte puede retirarse libremente, vale la pena plantear esa asimetría. Lea la cláusula de terminación por causa justificada para ver el plazo de subsanación y la mecánica de las notificaciones, y lea la cláusula de efectos de la terminación para ver qué pasa con sus datos, con los honorarios que pagó por adelantado y con cualquier asistencia en la transición. Un contrato fácil de firmar y difícil de dejar es un contrato que usted está revisando por las razones equivocadas. Para los acuerdos estructurados como un acuerdo marco con declaraciones de trabajo separadas, consulte [cómo se complementan un MSA y una declaración de trabajo](/es/diferencia-entre-msa-y-sow) para ver las cuestiones de prelación que conviene verificar.
 
@@ -61,7 +62,7 @@ Ordene los temas según lo que realmente podrían costar. El primer grupo son lo
 
 No todo contrato necesita un abogado, y el costo de la revisión debe corresponder al riesgo. Un contrato breve con un proveedor por un servicio de poco valor y fácil de reemplazar puede revisarse internamente con una lista de verificación. La revisión externa vale su costo cuando el contrato conlleva ingresos o gastos importantes, dura más de un año, incluye exclusividad, una garantía o un pacto de no competencia, cede u otorga en licencia propiedad intelectual, involucra datos regulados o es el primero de su tipo para su empresa. También vale la pena cuando el borrador de la contraparte claramente lo redactó un abogado con experiencia y el suyo no, porque esa asimetría se nota en cada cláusula. Para las empresas sin un área legal interna, nuestro servicio de [asesoría general y servicios consultivos](/es/practice-area/general-counsel-services) ofrece esta revisión de forma permanente, de modo que la pregunta de si enviar o no un contrato a revisión queda resuelta antes de que surja.
 
-Si tiene un contrato sobre su escritorio y la fecha de firma está cerca, Capitol Law Partners puede revisarlo con este método y decirle qué términos sostener, cuáles intercambiar y cuáles firmar. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si tiene un contrato sobre su escritorio y la fecha de firma está cerca, una consulta en nuestra oficina de [Washington, DC](/es/locations/washington-dc) puede aclararle qué términos sostener, cuáles intercambiar y cuáles firmar. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

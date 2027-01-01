@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cómo negociar un contrato comercial: prioridades y redlines"
   description: >-
@@ -50,7 +51,7 @@ Los términos de responsabilidad son donde más intercambios se producen, porque
 
 ## Los términos por los que vale la pena pelear
 
-En la mayoría de los acuerdos comerciales, las peleas que importan se concentran en unos pocos lugares: el alcance y la aceptación, los plazos de pago y las facturas en disputa, los derechos de terminación y lo que los activa, la asignación de responsabilidad, la titularidad de la propiedad intelectual y de los datos, y cualquier disposición de exclusividad, de no captación (non-solicit) o de renovación automática. La ley aplicable y el foro importan si es previsible una disputa. Casi todo lo demás, desde la mecánica de las notificaciones hasta los ejemplares, por lo general puede aceptarse tal como está redactado cuando la contraparte es razonable.
+En la mayoría de los acuerdos comerciales, las peleas que importan se concentran en unos pocos lugares: el alcance y la aceptación, los plazos de pago y las facturas en disputa, los derechos de terminación y lo que los activa, la asignación de responsabilidad, la titularidad de la propiedad intelectual y de los datos, y cualquier disposición de exclusividad, de no captación (non-solicit) o de renovación automática. La ley aplicable y el foro también van en esa lista, porque las reglas del estado elegido llenan los vacíos que deja el contrato. Casi todo lo demás, desde la mecánica de las notificaciones hasta los ejemplares, por lo general puede aceptarse tal como está redactado cuando la contraparte es razonable.
 
 Las empresas que negocian el mismo tipo de contrato una y otra vez deberían poner por escrito sus posiciones y alternativas una sola vez, para que cada negociación parta de una base aprobada en lugar de empezar de cero. Describimos ese enfoque en [cómo un manual de contratos acelera los acuerdos recurrentes](/es/manual-de-contratos-para-acuerdos-recurrentes), y el equipo de [revisión de contratos y asesoría ejecutiva](/es/practice-area/key-services/contract-review-and-executive-counsel) de CLP elabora esos manuales para clientes con un alto volumen de operaciones.
 
@@ -58,9 +59,9 @@ Las empresas que negocian el mismo tipo de contrato una y otra vez deberían pon
 
 Las negociaciones tienen rendimientos decrecientes. Después de dos o tres vueltas del documento, los puntos que quedan abiertos suelen ser aquellos en los que las partes realmente no están de acuerdo, y otra ronda de redlines no los resolverá. En ese momento, reúna a los responsables de cada parte en una llamada con una lista breve de puntos pendientes y resuélvalos conversando. Los abogados pueden luego plasmar el resultado en una sola vuelta.
 
-Retírese cuando se rechace un imprescindible y la otra parte haya demostrado que no lo intercambiará. Retirarse es además la señal más fuerte de cualquier negociación, y solo funciona si usted decidió de antemano que va en serio. Sea cual sea el resultado, no empiece a ejecutar antes de que el contrato esté firmado. El trabajo hecho con un borrador sin firmar es trabajo hecho bajo términos que nadie ha aceptado, y es el origen de las disputas que luego se le pide resolver a nuestro equipo de [asesoría jurídica estratégica para empresas](/es/practice-area/key-services/strategic-legal-guidance-for-businesses).
+Retírese cuando se rechace un imprescindible y la otra parte haya demostrado que no lo intercambiará. Retirarse es además la señal más fuerte de cualquier negociación, y solo funciona si usted decidió de antemano que va en serio. Sea cual sea el resultado, no empiece a ejecutar antes de que el contrato esté firmado. El trabajo hecho con un borrador sin firmar deja en discusión qué términos se aplican: en la compraventa de mercaderías, [la conducta de las partes puede bastar para formar un contrato](https://law.lis.virginia.gov/vacode/title8.2/part2/section8.2-204/), y la otra parte puede alegar que usted aceptó el borrador tal como estaba. Ese es el origen de las disputas que luego se le pide resolver a nuestro equipo de [asesoría jurídica estratégica para empresas](/es/practice-area/key-services/strategic-legal-guidance-for-businesses).
 
-Si tiene un contrato por negociar y quiere una posición clara sobre qué sostener, qué intercambiar y cómo decirlo, Capitol Law Partners puede dirigir la negociación o apoyar a su equipo tras bambalinas. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si tiene un contrato por negociar y quiere una posición clara sobre qué sostener, qué intercambiar y cómo decirlo, nuestra oficina de [Herndon, Virginia](/es/locations/herndon-va) puede dirigir la negociación o apoyar a su equipo tras bambalinas. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

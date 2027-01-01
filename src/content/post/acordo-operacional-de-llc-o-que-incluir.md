@@ -11,6 +11,7 @@ tags:
   - Business Formation
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-20T10:33:08.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Acordo operacional de LLC: o que incluir"
   description: >-
@@ -20,17 +21,17 @@ seo:
   description: >-
     O acordo operacional de LLC deve definir aportes, divisão de lucros, administração, limites de cessão, impasse e saída. Veja o que cada seção precisa ter.
 ---
-Se a sua LLC tem mais de um membro e nenhum acordo operacional por escrito, a lei estadual supletiva é o seu acordo operacional, e ela não foi escrita pensando no seu negócio. O acordo operacional de LLC (operating agreement) é o documento que decide quem é dono de quê, quem decide o quê, como o dinheiro sai da empresa e o que acontece quando um membro quer sair, morre, se divorcia ou simplesmente deixa de aparecer. A maioria das disputas entre membros que vemos remonta a uma pergunta que o acordo nunca respondeu. A seguir, explicamos o que um acordo com vários membros deve resolver, seção por seção.
+Se a sua LLC tem mais de um membro e nenhum acordo operacional por escrito, a lei estadual supletiva ocupa em grande parte o lugar dele, e ela não foi escrita pensando no seu negócio. O acordo operacional de LLC (operating agreement) é o documento que decide quem é dono de quê, quem decide o quê, como o dinheiro sai da empresa e o que acontece quando um membro quer sair, morre, se divorcia ou simplesmente deixa de aparecer. A maioria das disputas entre membros que vemos remonta a uma pergunta que o acordo nunca respondeu. A seguir, explicamos o que um acordo com vários membros deve resolver, seção por seção.
 
 ## Por que as regras supletivas do acordo operacional de LLC não bastam
 
-A lei de LLC de cada estado preenche lacunas com regras supletivas (default rules), e essas regras variam. Alguns estados dividem os lucros por membro, independentemente do capital aportado. Outros dividem de acordo com o aporte. Alguns permitem que qualquer membro vincule a empresa a um contrato. Outros exigem consentimento unânime para admitir um novo membro, o que pode paralisar a empresa quando um dos fundadores deixa de responder. New York vai além e espera que toda LLC adote um acordo operacional por escrito, embora não dissolva a empresa que deixa de fazê-lo.
+A lei de LLC de cada estado preenche lacunas com regras supletivas (default rules), e essas regras variam. Alguns estados dividem os lucros por membro, independentemente do capital aportado. Outros dividem de acordo com o aporte. Alguns permitem que qualquer membro vincule a empresa a um contrato. Outros exigem consentimento unânime para admitir um novo membro, o que pode paralisar a empresa quando um dos fundadores deixa de responder. New York vai além: a lei de LLC do estado exige que os membros [adotem um acordo operacional por escrito](https://www.nysenate.gov/legislation/laws/LLC/417) em até 90 dias depois do registro do certificado de constituição (articles of organization), embora esse dispositivo não preveja sanção para o atraso.
 
-O acordo também importa para a limitação de responsabilidade. Tribunais e bancos procuram provas de que a LLC é uma entidade real, com governança própria e separada. Um acordo operacional assinado, e seguido na prática, é a primeira coisa que eles pedem. Nossa equipe de [constituição e estruturação de empresas](/pt/practice-area/key-services/business-formation-structuring) redige esses acordos junto com o certificado de constituição (articles of organization), porque os dois documentos devem ser pensados em conjunto.
+O acordo também importa para a limitação de responsabilidade. Tribunais e bancos procuram provas de que a LLC é uma entidade real, com governança própria e separada. Um acordo operacional assinado, e seguido na prática, é uma das primeiras coisas que eles pedem. Nossa equipe de [constituição e estruturação de empresas](/pt/practice-area/key-services/business-formation-structuring) redige esses acordos junto com o certificado de constituição (articles of organization), porque os dois documentos devem ser pensados em conjunto.
 
 ## Propriedade, capital e alocação dos lucros
 
-Comece pelo que cada membro aporta: dinheiro, bens, propriedade intelectual ou serviços, e quanto isso vale. Depois, indique o percentual de participação ou o número de unidades (units) de cada membro. Esses dois números não precisam coincidir. Um membro que aporta a maior parte do dinheiro pode ter uma participação menor se outro membro contribuir com anos de trabalho, mas o acordo precisa dizer isso de forma expressa, ou as alocações tributárias não se sustentarão.
+Comece pelo que cada membro aporta: dinheiro, bens, propriedade intelectual ou serviços, e quanto isso vale. Depois, indique o percentual de participação ou o número de unidades (units) de cada membro. Esses dois números não precisam coincidir. Um membro que aporta a maior parte do dinheiro pode ter uma participação menor se outro membro contribuir com anos de trabalho, mas o acordo precisa dizer isso de forma expressa, e as alocações tributárias precisam corresponder ao negócio econômico real; caso contrário, [o IRS pode refazê-las](https://www.law.cornell.edu/uscode/text/26/704).
 
 Em seguida, trate do que acontece quando a empresa precisa de mais dinheiro. Os gestores podem fazer chamadas de capital adicional? O que acontece com o membro que não paga: diluição, um empréstimo dos demais membros a uma taxa definida ou perda da participação? Os membros raramente querem pensar nisso na assinatura, e é exatamente por isso que o tema pertence ao documento.
 
@@ -38,7 +39,7 @@ As distribuições merecem uma cláusula própria. A alocação de lucro para fi
 
 ## Administração e votação
 
-Decida se a LLC será administrada pelos membros (member-managed) ou por gestores (manager-managed). Na LLC administrada pelos membros, todos os membros têm poderes para agir em nome da empresa. Na LLC administrada por gestores, um ou mais gestores conduzem as operações do dia a dia e os membros votam apenas nas matérias reservadas. Quando há mais de dois ou três membros, ou qualquer investidor passivo, a administração por gestores costuma ser a estrutura certa.
+Decida se a LLC será administrada pelos membros (member-managed) ou por gestores (manager-managed). Na LLC administrada pelos membros, estados como Virginia e New York permitem que qualquer membro vincule a empresa nos negócios do dia a dia; DC não dá esse poder a alguém apenas por ser membro. Na LLC administrada por gestores, um ou mais gestores conduzem as operações do dia a dia e os membros votam apenas nas matérias reservadas. Quando há mais de dois ou três membros, ou qualquer investidor passivo, a administração por gestores costuma ser a estrutura certa.
 
 A lista de matérias reservadas é onde você se protege. Itens típicos que exigem maioria qualificada ou voto unânime:
 
@@ -48,7 +49,7 @@ A lista de matérias reservadas é onde você se protege. Itens típicos que exi
 - Alterar o acordo operacional ou mudar o objeto social
 - Transações com partes relacionadas envolvendo um membro ou gestor
 
-Em empresas com dois membros em 50/50, inclua um mecanismo de desempate. As opções vão de um desempatador neutro e mediação até um gatilho de compra e venda (buy-sell), em que um membro fixa um preço e o outro escolhe comprar ou vender por esse valor. Sem esse mecanismo, um impasse 50/50 termina em dissolução judicial ou em uma paralisação que asfixia o negócio. Procedimentos e políticas permanentes do conselho são uma camada separada; a equipe de [governança corporativa e políticas internas](/pt/practice-area/key-services/corporate-governance-and-internal-policies) da CLP estrutura esse conjunto quando a empresa já está em funcionamento.
+Em empresas com dois membros em 50/50, inclua um mecanismo de desempate. As opções vão de um desempatador neutro e mediação até um gatilho de compra e venda (buy-sell), em que um membro fixa um preço e o outro escolhe comprar ou vender por esse valor. Sem esse mecanismo, um impasse 50/50 pode terminar em uma ação de dissolução judicial ou em uma paralisação que asfixia o negócio. Procedimentos e políticas permanentes do conselho são uma camada separada; a equipe de [governança corporativa e políticas internas](/pt/practice-area/key-services/corporate-governance-and-internal-policies) da CLP estrutura esse conjunto quando a empresa já está em funcionamento.
 
 ## Cessões, saídas e recompras
 
@@ -64,7 +65,7 @@ Liste os eventos que dissolvem a empresa e a ordem em que os ativos são distrib
 
 Por fim, assine o acordo e mantenha-o atualizado. Uma minuta não assinada em uma pasta compartilhada vale muito pouco. Quando os membros mudarem, quando entrar capital ou quando o negócio mudar de rumo, altere o acordo em vez de depender de uma troca de e-mails. Se você ainda está decidindo o tipo de entidade, comece pelo artigo sobre [se sua startup deve ser uma LLC ou uma corporation](/pt/llc-ou-corporation-para-startup); a documentação de registro vem depois dessa escolha. Para contratos com terceiros, e não entre os membros, conheça nosso trabalho de [redação, revisão e negociação de contratos](/pt/practice-area/key-services/contract-drafting-review-negotiation).
 
-Se a sua LLC funciona com um modelo pronto de acordo, ou sem acordo nenhum, a Capitol Law Partners pode redigir ou revisar um acordo operacional que corresponda à forma como seus membros realmente trabalham juntos. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se a sua LLC funciona com um modelo pronto de acordo, ou sem acordo nenhum, uma consulta no nosso [escritório de New York](/pt/locations/new-york) pode definir o que um acordo operacional precisa dizer para corresponder à forma como seus membros realmente trabalham juntos. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

@@ -12,6 +12,7 @@ tags:
   - Executive Counsel
 image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
 publishDate: 2026-10-08T12:11:52.141-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Stratejik Ortaklık Sözleşmesi: Önce Netleştirilecek Sorular"
   description: >-
@@ -25,13 +26,13 @@ Bir stratejik ortaklık sözleşmesi iyimserlikle imzalanır ve çıkış maddes
 
 ## Stratejik ortaklık: Sözleşme mi, ortak girişim şirketi mi?
 
-Stratejik ortaklıkların çoğu sözleşmeye dayalıdır: Her şirket ayrı kalır ve iş birliğinin nasıl yürüyeceğini sözleşme düzenler. Bu daha basit, daha hızlı ve geri alınabilirdir. Ayrı bir ortak girişim (joint venture) şirketi, genellikle her iki şirketin sahip olduğu bir LLC, ortaklık varlık edinecek, kendi personelini istihdam edecek, kendi sermayesini toplayacak veya girişim ile ana şirketler arasında bir sorumluluk duvarına ihtiyaç duyacaksa mantıklıdır. Şirket yolu, kendine ait kuruluş belgeleri ve vergi sorularını beraberinde getirir; [şirket kuruluşu ve yapılandırma](/tr/practice-area/key-services/business-formation-structuring) ekibimiz bunları ortaklık sözleşmesinin kendisiyle birlikte ele alır. Önce buna karar verin; çünkü diğer her soru, yapıya bağlı olarak farklı cevaplanır.
+Stratejik ortaklıkların çoğu sözleşmeye dayalıdır: Her şirket ayrı kalır ve iş birliğinin nasıl yürüyeceğini sözleşme düzenler. Bu daha basit, daha hızlı ve geri alınabilirdir. Sözleşmeye, hukuki anlamda bir ortaklık (partnership) kurulmadığını yazın, ama yalnızca bu ifadeye güvenmeyin: Örneğin Virginia hukukunda, kâr amaçlı bir işi ortak sahip olarak birlikte yürüten iki şirket [niyetleri bu olmasa bile bir ortaklık kurmuş olur](https://law.lis.virginia.gov/vacode/title50/chapter2.2/section50-73.88/); kârdan pay almak buna işaret eder ve her ortak, ortaklığın borçlarından sorumludur. Ayrı bir ortak girişim (joint venture) şirketi, genellikle her iki şirketin sahip olduğu bir LLC, ortaklık varlık edinecek, kendi personelini istihdam edecek, kendi sermayesini toplayacak veya girişim ile ana şirketler arasında bir sorumluluk duvarına ihtiyaç duyacaksa mantıklıdır. Şirket yolu, kendine ait kuruluş belgeleri ve vergi sorularını beraberinde getirir; [şirket kuruluşu ve yapılandırma](/tr/practice-area/key-services/business-formation-structuring) ekibimiz bunları ortaklık sözleşmesinin kendisiyle birlikte ele alır. Önce buna karar verin; çünkü diğer her soru, yapıya bağlı olarak farklı cevaplanır.
 
 ## Birlikte üretilen şeyin sahibi kim
 
 Bu, en sık belirsiz bırakılan ve davayla sonuçlanma ihtimali en yüksek olan sorudur. Sözleşme üç kategoriyi birbirinden ayırmalıdır. Mevcut fikri mülkiyet (background IP), her tarafın getirdiği ve elinde tuttuğu fikri mülkiyettir. Ortaklık kapsamında üretilen fikri mülkiyet (foreground IP), ortaklık çerçevesinde yaratılandır. Çalışma sırasında bir tarafın mevcut fikri mülkiyetinde yapılan geliştirmeler ise kendi kuralına ihtiyaç duyan üçüncü bir kategoridir.
 
-Ortaklık kapsamında üretilen fikri mülkiyetin ortak mülkiyeti kulağa adil gelir ama kötü işler. ABD hukukunda her ortak malik, ortak sahip olunan patentleri ve telif haklarını genellikle bağımsız olarak kullanabilir ve lisanslayabilir; ancak bu iki hak türü için kurallar farklıdır. Sonuçta hiçbir taraf varlığı kontrol edemez ve hiçbiri diğerinin onu bir rakibe lisanslamasını engelleyemez. Daha temiz bir yapı, mülkiyeti bir tarafa verir ve diğerine tanımlanmış bir lisans tanır ya da mülkiyeti bileşenlere göre böler. Verileri de aynı şekilde ele alın: müşteri verilerinin, kullanım verilerinin ve bunlardan türetilen her türlü model veya analizin sahibi kim? Ortaklık gizli süreçler veya formüller içeriyorsa, CLP'nin [ticari sır koruması](/tr/practice-area/key-services/trade-secret-protection) ekibi bunların iki kuruluş arasında korunması için gereken kullanım ve erişim kısıtlamalarını katman katman oluşturur.
+Ortaklık kapsamında üretilen fikri mülkiyetin ortak mülkiyeti kulağa adil gelir ama kötü işler. ABD hukukunda, sözleşmede aksi yazmadıkça, ortak sahip olunan bir [patenti](https://www.law.cornell.edu/uscode/text/35/262) her ortak malik diğerinin onayı olmadan ve geliri paylaşmadan kullanabilir; ortak sahip olunan bir telif hakkında ise her ortak malik eseri kullanabilir veya münhasır olmayan lisans verebilir, ancak kârdan diğerine pay vermek zorundadır. Sonuçta hiçbir taraf varlığı kontrol edemez ve genellikle hiçbiri diğerinin onu bir rakibe lisanslamasını engelleyemez. Daha temiz bir yapı, mülkiyeti bir tarafa verir ve diğerine tanımlanmış bir lisans tanır ya da mülkiyeti bileşenlere göre böler. Verileri de aynı şekilde ele alın: müşteri verilerinin, kullanım verilerinin ve bunlardan türetilen her türlü model veya analizin sahibi kim? Ortaklık gizli süreçler veya formüller içeriyorsa, CLP'nin [ticari sır koruması](/tr/practice-area/key-services/trade-secret-protection) ekibi bunların iki kuruluş arasında korunması için gereken kullanım ve erişim kısıtlamalarını katman katman oluşturur.
 
 ## Para nasıl akar
 
@@ -43,7 +44,7 @@ Her tarafın neyi katkı olarak taahhüt ettiğini de düzenleyin: personel, paz
 
 Münhasırlık, en sık talep edilen ve en az üzerinde düşünülen koşuldur. Ortağınızın rakipleriyle çalışmamayı kabul ediyorsanız, rakipleri adıyla veya dar bir kategoriyle tanımlayın, kısıtlamayı bölge ve ürünle sınırlayın, bir süre belirleyin ve ortağın kendi taahhütlerini yerine getirmemesi halinde bir çıkış yolu ekleyin. Pilot aşamasındaki bir ortaklıkta açık uçlu bir münhasırlık, daha iyi bir anlaşmayı yıllarca engelleyebilir.
 
-Ortaklar herhangi bir pazarda birbirinin rakibiyse, rekabet hukuku (antitrust) sözleşmenin neleri içerebileceğini ve ekiplerin neleri konuşabileceğini belirler. Fiyatlandırma, müşteri veya bölge paylaşımı ve ortaklığın kapsamı dışında rekabet açısından hassas bilgilerin paylaşılması konusundaki anlaşmalar, niyetten bağımsız olarak risk yaratabilir. Avukatı bu konuşmalar başlamadan önce sürece dahil edin, sonra değil.
+Ortaklar herhangi bir pazarda birbirinin rakibiyse, rekabet hukuku (antitrust) sözleşmenin neleri içerebileceğini ve ekiplerin neleri konuşabileceğini belirler. Fiyatlandırma, müşteri veya bölge paylaşımı ya da [birbirinin çalışanlarını işe almama](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-doj-jointly-issue-antitrust-guidelines-business-practices-impact-workers) konusundaki anlaşmalar ile rekabet açısından hassas bilgilerin ortaklığın kapsamı dışında paylaşılması, niyetten bağımsız olarak risk yaratabilir. Avukatı bu konuşmalar başlamadan önce sürece dahil edin, sonra değil.
 
 ## Karar hakları, kaynaklar ve kilitlenme
 
@@ -57,7 +58,7 @@ Ortaklığın işe yarayıp yaramadığını anlamak için gereken süreye uygun
 
 Ardından tasfiye sürecini yazın. Müşteri ilişkilerinin ve ortaklık kapsamında imzalanan sözleşmelerin sahibi kim olacak? Her taraf hangi geçiş desteğini ve ne kadar süreyle sağlayacak? Hangi lisanslar fesihten sonra da geçerli kalacak ve hangileri sona erecek? Çalışanları ayartmama, gizlilik ve fikri mülkiyet paylaşımı fesihten sonra da geçerli kalacak mı ve ne kadar süreyle? Bir ortaklığın sonunun düzenli bir ayrılık mı yoksa ikinci bir uyuşmazlık mı olacağını bu maddeler belirler. Uygulanacak hukuktan devre kadar kalan koşullar, [her ticari sözleşmede olması gereken maddeler](/tr/ticari-sozlesmede-olmasi-gereken-maddeler) kontrol listesini izler.
 
-Şirketiniz bir stratejik ortaklığa giriyorsa ve ticari çerçeve üzerinde anlaşılmış ama belge henüz hazır değilse, Capitol Law Partners bu soruları yönetimle birlikte ele alabilir ve sonuçta ortaya çıkan sözleşmeyi hazırlayabilir veya müzakere edebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Şirketiniz bir stratejik ortaklığa giriyorsa ve ticari çerçeve üzerinde anlaşılmış ama belge henüz hazır değilse, yönetiminizle [Herndon, Virginia ofisimizde](/tr/locations/herndon-va) yapacağımız bir görüşmede bu soruları ele alabilir, ardından sözleşmeyi hazırlayabilir veya müzakere edebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

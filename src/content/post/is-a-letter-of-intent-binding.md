@@ -11,6 +11,7 @@ tags:
   - Real Estate Contracts
 image: ~/assets/images/practice-areas/real-estate-contract-signing.jpg
 publishDate: 2026-09-17T17:39:56.769-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Is a Real Estate Letter of Intent Binding?"
   description: >-
@@ -36,7 +37,7 @@ Some terms only work if they are enforceable, and the LOI should say expressly t
 - access to the property for inspections, with insurance and indemnity for damage;
 - governing law, and a statement of when the letter expires if not countersigned.
 
-An express agreement to negotiate in good faith is a middle case. Some courts enforce it as a binding obligation to try, without obligating either party to reach a deal, and the remedy for breach is uncertain. Include it only if you understand that it may give the other side a claim if you walk away for reasons they consider improper.
+An express agreement to negotiate in good faith is a middle case. Some courts enforce it as a binding obligation to try, without obligating either party to reach a deal, and the remedy for breach is uncertain. In Virginia, by contrast, a bare agreement to negotiate later, even in good faith, is [generally unenforceable](https://www.vacourts.gov/opinions/opnscvwp/1150522.pdf). Include such a promise only if you understand that it may give the other side a claim if you walk away for reasons they consider improper.
 
 ## The deal points to pin down
 
@@ -44,13 +45,13 @@ The LOI's value lies in settling the points that are hard to reopen later, so it
 
 ## How an LOI accidentally becomes a contract
 
-The risk usually comes from conduct and sloppy follow-up rather than from the LOI itself. A letter with all essential terms, no non-binding clause, and signatures from both sides looks like a contract. An email chain in which one party writes "agreed" to the other's final terms can be a signed writing. Most dangerous is performance: a buyer who pays a deposit, begins inspections, and orders a survey, while the seller takes the property off the market and starts moving tenants, has given a court reasons to find that both sides treated the deal as done. If the parties want the definitive agreement to be the only contract, they should act that way, and the definitive agreement should state that it supersedes the LOI entirely.
+The risk usually comes from conduct and sloppy follow-up rather than from the LOI itself. A letter with all essential terms, no non-binding clause, and signatures from both sides looks like a contract. An email chain in which one party writes "agreed" to the other's final terms can be a signed writing. Most dangerous is performance: a buyer who pays a deposit, begins inspections, and orders a survey, while the seller takes the property off the market and starts moving tenants, may give a court reasons to find that both sides treated the deal as done. If the parties want the definitive agreement to be the only contract, they should act that way, and the definitive agreement should state that it supersedes the LOI entirely.
 
 ## From the LOI to the purchase agreement
 
 Once the LOI is signed, the buyer's counsel typically drafts the purchase agreement, using the LOI as the term sheet and filling in what the LOI left open: the representations and warranties, the remedies on default, the mechanics of the [contract contingencies](/real-estate-contract-contingencies), the closing deliverables, and the title objection process. The LOI's study period should be long enough to cover the [due diligence the property requires](/commercial-property-due-diligence-checklist), because an LOI that promises a short period makes it hard to negotiate a longer one in the contract. Our [acquisitions and leasing](/practice-area/key-services/property-acquisitions-leasing-development) practice coordinates that timing so the deal points in the letter survive into the agreement intact.
 
-If you have an LOI in front of you and are unsure which parts of it bind you, a consultation with Capitol Law Partners can mark it up before you sign. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you have an LOI in front of you and are unsure which parts of it bind you, a consultation at our [Herndon, Virginia office](/locations/herndon-va) can mark it up before you sign. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

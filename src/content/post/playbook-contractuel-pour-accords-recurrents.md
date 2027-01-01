@@ -1,7 +1,7 @@
 ---
 title: "Playbook contractuel : accélérer la négociation des accords récurrents"
 excerpt: >-
-  Si votre équipe négocie le même contrat chaque mois, un playbook contractuel avec positions types, replis et règles d'approbation ramène des semaines à quelques jours.
+  Si votre équipe négocie le même contrat chaque mois, un playbook contractuel avec positions types, replis et règles d'approbation peut ramener des semaines à quelques jours.
 category: Corporate & Business Law
 lang: fr
 translationGroup: contract-playbook-for-recurring-deals
@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/contract-review-table.jpg
 publishDate: 2026-10-13T14:24:28.518-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Playbook contractuel : positions types et replis"
   description: >-
@@ -62,7 +63,7 @@ Un playbook se périme. Les renouvellements d'assurance modifient le plafond que
 
 Les échecs habituels sont prévisibles. Le playbook est trop long et personne ne le lit. Le négociateur ouvre avec le repli au lieu de la position privilégiée, si bien que le repli devient le point de départ et que la concession suivante se situe en dessous. Le playbook est appliqué aux modèles de la contrepartie comme s'il s'agissait du vôtre, en passant à côté de clauses que votre formulaire ne contient pas. Les écarts sont approuvés oralement et jamais consignés, de sorte que personne ne sait ce qui a été accordé à qui. Chacun de ces problèmes relève du processus plutôt que du droit, et chacun s'évite en gardant le document court, en formant l'équipe à son utilisation et en examinant le registre chaque trimestre.
 
-Si votre société signe régulièrement les mêmes contrats et que chaque négociation repart encore de zéro, Capitol Law Partners peut élaborer un playbook et un jeu de modèles qui permettent à votre équipe de conclure sans attendre le service juridique à chaque révision. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si votre société signe régulièrement les mêmes contrats et que chaque négociation repart encore de zéro, Capitol Law Partners peut élaborer un playbook et un jeu de modèles qui permettent à votre équipe de conclure sans attendre le service juridique à chaque révision. Apportez quelques contrats signés et votre modèle à notre [bureau de New York](/fr/locations/new-york). [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

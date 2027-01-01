@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/elderly-hands-ring.jpg
 publishDate: 2026-10-02T17:51:40.278-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Gerçek Evlilik Kanıtları: USCIS Neleri Görmek İster"
   description: >-
@@ -25,7 +26,7 @@ Evlilik belgesi evlendiğinizi kanıtlar. Neden evlendiğinizi kanıtlamaz. USCI
 
 ## Gerçek evlilik kanıtlarının göstermesi gerekenler
 
-Hukuki soru, evliliğin yapıldığı tarihte iyi niyetle yapılıp yapılmadığıdır. USCIS, sahte evlilik dosyalarında bulunmayan işaretleri arar: iç içe geçmiş mali durum, ortak bir ikametgâh, her eşin diğerinin önemli evraklarında adının geçmesi ve çiftin dışında onları evli olarak tanıyan kişiler. Form I-130'a ilişkin düzenlemeler birkaç kategoriyi açıkça sayar: mülkün ortak sahipliği, ortak kira sözleşmesi, birleştirilmiş mali kaynaklar, evlilikten doğan çocukların doğum belgeleri ve üçüncü kişilerin yeminli beyanları. [Evlilik yoluyla green card](/tr/practice-area/key-services/marriage-based-green-card) alanındaki çalışmalarımızda dosyaları önce bu kategoriler etrafında kurar, ardından çifte özgü unsurları ekleriz.
+Hukuki soru, evliliğin yapıldığı tarihte iyi niyetle yapılıp yapılmadığıdır. USCIS, sahte evlilik dosyalarında bulunmayan işaretleri arar: iç içe geçmiş mali durum, ortak bir ikametgâh, her eşin diğerinin önemli evraklarında adının geçmesi ve çiftin dışında onları evli olarak tanıyan kişiler. [Form I-130'a ilişkin düzenlemeler](https://www.law.cornell.edu/cfr/text/8/204.2) birkaç kategoriyi açıkça sayar: mülkün ortak sahipliği, ortak kira sözleşmesi, birleştirilmiş mali kaynaklar, evlilikten doğan çocukların doğum belgeleri ve üçüncü kişilerin yeminli beyanları. [Evlilik yoluyla green card](/tr/practice-area/key-services/marriage-based-green-card) alanındaki çalışmalarımızda dosyaları önce bu kategoriler etrafında kurar, ardından çifte özgü unsurları ekleriz.
 
 Kontrol listesine geçmeden önce iki uyarı. Birincisi, miktar güç demek değildir. Tek bir ortak banka hesap özeti olmadan sunulan üç yüz fotoğraf, cevapladığından fazla soru doğurur. İkincisi, kanıtlar düğünden başvuruya ve daha sonra mülakata kadar uzanan dönemin tamamını kapsamalıdır. Başvurudan bir hafta önce imzalanmış ortak bir kira sözleşmesi, tam olarak neyse öyle görünür.
 
@@ -40,21 +41,21 @@ Mali kayıtlar ve konut kayıtları ilk sırada gelir; çünkü bunların sahtes
 - Ortak adreste her iki isme düzenlenmiş elektrik, su, telefon veya internet faturaları ya da tek bir isme düzenlenmiş faturalarla birlikte diğer eşin aynı adrese gelen postaları.
 - Evlilikten doğan veya evlilik içinde evlat edinilen çocukların doğum belgeleri.
 
-Bir kategori eksikse, boşluk bırakmak yerine nedenini kısa bir açıklama notuyla belirtin. Kültürel veya pratik nedenlerle ayrı hesaplar tutan bir çift, ortak harcamalarını yine de para transferleri ve makbuzlarla gösterebilir.
+Bir kategori eksikse, boşluk bırakmak yerine nedenini kısa bir açıklama notuyla belirtin. Kültürel veya pratik nedenlerle ayrı hesaplar tutan bir çift, ortak harcamalarını yine de para transferleri ve makbuzlarla gösterebilir. Kanıtları dilekçeyle birlikte gönderin; çünkü USCIS, dilekçeyi [eksik kanıtları önce istemeden reddedebilir](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6).
 
 ## Fotoğraflar, mesajlar ve yeminli beyanlar
 
 Fotoğraflar dosyada yer almalıdır, ancak seçilerek. Farklı zamanlara ve mekânlara yayılan, aile ve arkadaşları da içeren makul sayıda fotoğraf seçin: düğün, özel günler, seyahatler, evde geçen sıradan akşamlar. Her birine tarih, yer ve fotoğraftaki kişileri belirten bir açıklama ekleyin. Mesajlar, arama kayıtları ve seyahat planları en çok ayrı zaman geçirmiş çiftler için önem taşır; çünkü ilişkinin ayrılık döneminde de sürdüğünü gösterir.
 
-Sizi çift olarak tanıyan kişilerden alınan yeminli beyanlar (affidavit), somut olduklarında ağırlık taşır. İyi bir yeminli beyan; yazanın kim olduğunu, çifti nasıl tanıdığını, onları ne sıklıkla gördüğünü ve neler gözlemlediğini anlatır: pazar akşam yemekleri, daireye taşınma, hastane ziyareti. İmzalı ve tarihlidir, iletişim bilgilerini içerir. Altı arkadaştan gelen ve evliliğin gerçek olduğunu söyleyen tek paragraflık matbu mektuplar ise pek bir şey katmaz.
+Sizi çift olarak tanıyan kişilerden alınan yeminli beyanlar (affidavit), somut olduklarında ağırlık taşır. İyi bir yeminli beyan; yazanın kim olduğunu, çifti nasıl tanıdığını, onları ne sıklıkla gördüğünü ve neler gözlemlediğini anlatır: pazar akşam yemekleri, daireye taşınma, hastane ziyareti. Beyan, yemin altında veya yemin yerine geçen bir doğruluk beyanıyla (sworn to or affirmed) verilmeli; yazanın tam adını, adresini, doğum tarihini ve doğum yerini içermeli ve evliliği nereden bildiğini açıklamalıdır. Altı arkadaştan gelen ve evliliğin gerçek olduğunu söyleyen tek paragraflık matbu mektuplar ise pek bir şey katmaz.
 
 ## Daha zor dosya durumları için kanıtlar
 
 Bazı evlilikler gerçektir ama kâğıt üzerinde yine de zayıf görünür. Tanıştıktan kısa süre sonra evlenen çiftler, aralarında büyük yaş farkı olan çiftler, ortak bir dili akıcı konuşmayan çiftler, eşlerden biri sınır dışı etme sürecindeyken evlenen çiftler ve eşlerden birinin iş nedeniyle seyahat ettiği çiftler daha yakından incelenir.
 
-Cevap her durumda aynıdır: gerçek hayatınızı belgeleyin. Hızlı evlendiyseniz ilişkinin nasıl geliştiğini ve zamanlamanın neden mantıklı olduğunu gösterin. İş nedeniyle ayrı yaşıyorsanız iki ev arasındaki seyahatleri, ortak mali durumu ve birlikte yaşama planınızı gösterin. Evlilik bir Mahkemeye Çıkma Bildirimi (Notice to Appear) düzenlendikten sonra gerçekleştiyse kanun açık ve ikna edici kanıt (clear and convincing evidence) arar ve dosya bir hakime sunulacakmış gibi hazırlanmalıdır. Bu durumdaysanız [aile temelli göçmenlik](/tr/practice-area/key-services/family-based-immigration) ekibimiz dilekçeyi sınır dışı etme savunması avukatıyla koordineli olarak yürütür.
+Cevap her durumda aynıdır: gerçek hayatınızı belgeleyin. Hızlı evlendiyseniz ilişkinin nasıl geliştiğini ve zamanlamanın neden mantıklı olduğunu gösterin. İş nedeniyle ayrı yaşıyorsanız iki ev arasındaki seyahatleri, ortak mali durumu ve birlikte yaşama planınızı gösterin. Evlilik bir Mahkemeye Çıkma Bildirimi (Notice to Appear) düzenlendikten sonra gerçekleştiyse kanun genellikle açık ve ikna edici kanıt (clear and convincing evidence) ile I-130'la birlikte sunulan yazılı bir gerçek evlilik istisnası (bona fide marriage exemption) talebi arar; dosya da bir hakime sunulacakmış gibi hazırlanmalıdır. Bu durumdaysanız [aile temelli göçmenlik](/tr/practice-area/key-services/family-based-immigration) ekibimiz dilekçeyi sınır dışı etme savunması avukatıyla koordineli olarak yürütür.
 
-USCIS'in dilekçe sahibinin (petitioner) ve lehtarın (beneficiary) önceki dilekçelerini de kontrol ettiğini unutmayın. Daha önce başka biri için sunulmuş bir eş dilekçesi tek başına engel teşkil etmez; ancak memurun dosyasında yer alacaktır ve mevcut dilekçe bunu açıklamalıdır.
+USCIS'in dilekçe sahibinin (petitioner) ve lehtarın (beneficiary) önceki dilekçelerini de kontrol ettiğini unutmayın. Daha önce başka biri için sunulmuş bir eş dilekçesi tek başına engel teşkil etmez; ancak memurun dosyasında yer alacaktır ve mevcut dilekçe bunu açıklamalıdır. İki durumda kurallar daha katıdır. Green card'ını beş yıldan kısa bir süre önce, önceki bir evlilik yoluyla almış bir daimi oturum sahibi, o evlilik eşin ölümüyle sona ermediyse, genellikle önceki evliliğinin gerçek olduğunu açık ve ikna edici kanıtlarla ispatlamalıdır. Lehtarın geçmişte göçmenlik hukukunu dolanmak için evlilik yaptığı yönündeki bir tespit ise sonraki tüm göçmen dilekçelerinin onaylanmasını engeller.
 
 ## Başvurudan sonra kanıt toplamaya devam edin
 

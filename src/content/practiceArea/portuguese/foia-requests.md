@@ -44,22 +44,22 @@ post:
 
     <h2>Qual órgão guarda quais registros</h2>
     <ul>
-      <li><strong>O USCIS</strong> guarda o Alien File, ou A-file: todos os pedidos e petições apresentados ao antigo INS e ao USCIS, as decisões, as anotações de entrevistas, as declarações juramentadas e os registros de outros componentes do Departamento de Segurança Interna (DHS). Os pedidos são feitos on-line pelo sistema FOIA do USCIS ou pelo Formulário G-639.</li>
-      <li><strong>O EOIR</strong>, Executive Office for Immigration Review, guarda os autos (Record of Proceedings) de cada caso no tribunal de imigração: a Notificação para Comparecimento (Notice to Appear), as provas, as gravações das audiências, a decisão do juiz e qualquer peça apresentada ao Conselho de Apelações de Imigração (BIA). A situação do caso e as datas de audiência também podem ser consultadas no sistema automatizado de informações de casos do EOIR.</li>
+      <li><strong>O USCIS</strong> guarda o Alien File, ou A-file: os pedidos e petições apresentados ao antigo INS e ao USCIS, as decisões, as anotações de entrevistas, as declarações juramentadas e os registros de outros componentes do Departamento de Segurança Interna (DHS). Desde 22 de janeiro de 2026, o USCIS, a CBP e o ICE <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23783.htm">em geral só aceitam pedidos on-line</a>, com exceções limitadas, por exemplo para pessoas presas. No caso do USCIS, isso significa o <a href="https://www.uscis.gov/records/request-records-through-the-freedom-of-information-act-or-privacy-act">sistema FOIA dentro de uma conta on-line do USCIS</a>, e não mais um Formulário G-639 enviado pelo correio.</li>
+      <li><strong>O EOIR</strong>, Executive Office for Immigration Review, guarda os autos (Record of Proceedings) de cada caso no tribunal de imigração: a Notificação para Comparecimento (Notice to Appear), as provas, as gravações das audiências, a decisão do juiz e qualquer peça apresentada ao Conselho de Apelações de Imigração (BIA). Se o seu caso está em andamento, você ou o advogado habilitado nos autos podem <a href="https://www.justice.gov/eoir/ROPrequest">pedir uma cópia diretamente ao tribunal de imigração ou ao Conselho</a>, sem FOIA. Um caso encerrado muitas vezes exige um pedido FOIA ao EOIR. A situação do caso e as datas de audiência também podem ser consultadas no sistema automatizado de informações de casos do EOIR.</li>
       <li><strong>A CBP</strong>, Customs and Border Protection, guarda os registros de entrada e saída, o histórico de I-94, os registros de inspeção, incluindo anotações da inspeção secundária, e os documentos de remoção sumária e de retirada do pedido de admissão. O histórico recente de I-94 está disponível on-line; registros mais antigos exigem pedido FOIA.</li>
       <li><strong>O ICE</strong>, Immigration and Customs Enforcement, guarda os registros de detenção, o Registro de Estrangeiro Deportável ou Inadmissível no Formulário I-213, mandados, detainers e o histórico de fiscalização.</li>
-      <li><strong>O Departamento de Estado</strong> guarda os registros de vistos, que são sigilosos pela INA 222(f). Em geral, ele libera apenas os documentos que você mesmo apresentou e retém as anotações dos oficiais consulares e os motivos de uma recusa.</li>
+      <li><strong>O Departamento de Estado</strong> guarda os registros de vistos, que são sigilosos pela INA 222(f). Em geral, ele libera apenas os documentos que você apresentou e a correspondência trocada com você, e retém as anotações dos oficiais consulares e os motivos de uma recusa.</li>
       <li><strong>O FBI</strong> fornece o Identity History Summary, um registro baseado em impressões digitais das prisões e desfechos comunicados ao FBI, solicitado diretamente ao FBI com as digitais.</li>
     </ul>
 
     <h2>Filas de processamento e tratamento urgente</h2>
-    <p>O USCIS divide os pedidos em três filas: pedidos simples, pedidos complexos, como um A-file completo, e uma fila acelerada para pessoas com audiência marcada perante um juiz de imigração, que exige comprovação do processo pendente, como a Notificação para Comparecimento ou um aviso de audiência. Os regulamentos do DHS também permitem o processamento urgente quando a demora ameaçaria a vida ou a segurança ou causaria a perda de direitos substanciais de devido processo legal. A lei dá aos órgãos 20 dias úteis para responder, prorrogáveis por mais 10 em circunstâncias incomuns, mas pedidos complexos costumam levar meses.</p>
+    <p>O USCIS divide os pedidos em três filas: pedidos simples, pedidos complexos, como um A-file completo, e uma fila acelerada para pessoas com audiência marcada perante um juiz de imigração, que exige comprovação da próxima audiência, como a Notificação para Comparecimento ou um aviso de audiência. Os regulamentos do DHS também permitem o processamento urgente quando a demora ameaçaria a vida ou a segurança ou causaria a perda de direitos substanciais de devido processo legal. <a href="https://www.law.cornell.edu/uscode/text/5/552">A lei</a> dá aos órgãos 20 dias úteis para responder, prorrogáveis por mais 10 em circunstâncias incomuns, mas os pedidos de um dossiê completo muitas vezes demoram mais do que a lei permite.</p>
 
     <h2>A Privacy Act, o consentimento e registros de terceiros</h2>
-    <p>Você tem direito aos seus próprios registros, mas um órgão não libera registros sobre outra pessoa sem o consentimento por escrito dessa pessoa, assinado sob pena de perjúrio ou autenticada por um notary public (tabelião) nos EUA, ou sem prova de que a pessoa faleceu. Isso importa quando um caso depende do dossiê de um pai, mãe ou cônjuge. Preparamos o consentimento e o Formulário G-28 para que os registros sejam liberados diretamente ao escritório.</p>
+    <p>Você pode pedir os seus próprios registros, mas em geral um órgão não libera registros sobre outra pessoa sem o consentimento por escrito dessa pessoa, assinado sob pena de perjúrio ou autenticado por um notary public (tabelião) nos EUA, ou sem prova de que a pessoa faleceu. Isso importa quando um caso depende do dossiê de um pai, mãe ou cônjuge. Preparamos o consentimento e o Formulário G-28 para que os registros sejam liberados diretamente ao escritório. O pedido não é anônimo. Você precisa informar nome, endereço atual e data e local de nascimento, e o <a href="https://www.govinfo.gov/content/pkg/FR-2014-02-04/html/2014-02206.htm">aviso de privacidade do DHS para registros FOIA</a> permite que o DHS compartilhe esses dados com os seus setores de fiscalização. Se puder existir uma ordem de remoção antiga contra você, fale com um advogado antes de protocolar.</p>
 
     <h2>Quando o órgão não responde: ações FOIA</h2>
-    <p>Se um órgão perde o prazo legal, considera-se que você esgotou as vias administrativas e pode entrar com ação no tribunal federal distrital com base no 5 U.S.C. 552(a)(4)(B). O tribunal pode ordenar a entrega dos documentos, examinar o material retido e conceder honorários advocatícios quando o requerente vence de forma substancial. A ação FOIA e o <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus</a> são instrumentos relacionados: a FOIA obriga à entrega dos registros, o mandamus obriga à decisão de um pedido atrasado, e os registros obtidos pela FOIA muitas vezes mostram se uma ação de mandamus é prudente. Quando o cliente está detido, o dossiê também é a base de uma petição de <a href="/pt/practice-area/key-services/habeas-corpus">habeas corpus</a>.</p>
+    <p>Se um órgão perde o prazo legal e ainda não decidiu quando você entra com a ação, considera-se que você esgotou as vias administrativas e pode entrar com ação no tribunal federal distrital com base no 5 U.S.C. 552(a)(4)(B). O tribunal pode ordenar a entrega dos documentos, examinar o material retido e conceder honorários advocatícios quando o requerente vence de forma substancial. A ação FOIA e o <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus</a> são instrumentos relacionados: a FOIA obriga à entrega dos registros, o mandamus obriga à decisão de um pedido atrasado, e os registros obtidos pela FOIA muitas vezes mostram se uma ação de mandamus é prudente. Quando o cliente está detido, o dossiê também é a base de uma petição de <a href="/pt/practice-area/key-services/habeas-corpus">habeas corpus</a>.</p>
 
     <h2>Como ler e usar os resultados</h2>
     <p>O material liberado é um arquivo eletrônico extenso, muitas vezes fora de ordem e com muitas tarjas. Nós o indexamos, montamos uma linha do tempo de entradas, pedidos e decisões, e a comparamos com o seu relato. Os resultados então são postos em uso:</p>
@@ -71,7 +71,7 @@ post:
     </ul>
 
     <h2>Tarjas e recursos administrativos</h2>
-    <p>Os órgãos retêm material com base nas exceções da FOIA, na maioria das vezes anotações de oficiais e deliberações internas, informações pessoais de terceiros e técnicas de fiscalização. Algumas tarjas são indevidas, e uma resposta de "nenhum registro encontrado" às vezes está errada, muitas vezes porque o A-number foi digitado incorretamente ou o pedido foi enviado ao componente errado. Você pode apresentar um recurso administrativo, em geral em até 90 dias da resposta, e a carta do órgão indica o prazo exato.</p>
+    <p>Os órgãos retêm material com base nas exceções da FOIA, na maioria das vezes anotações de oficiais e deliberações internas, informações pessoais de terceiros e técnicas de fiscalização. Algumas tarjas são indevidas, e uma resposta de "nenhum registro encontrado" às vezes está errada, muitas vezes porque o A-number foi digitado incorretamente ou o pedido foi enviado ao componente errado. Você pode apresentar um recurso administrativo. No caso do USCIS, da CBP e do ICE, ele precisa ser enviado <a href="https://www.law.cornell.edu/cfr/text/6/5.8">em até 90 dias úteis</a> da data da resposta e, no do EOIR, em até 90 dias corridos. A carta do órgão indica o prazo; siga a carta.</p>
 
     <h2>Por que a Capitol Law Partners</h2>
     <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e atua em imigração familiar e por emprego, além de direito empresarial. Nossos advogados e equipe trabalham em inglês, turco, espanhol, português e francês. De nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>, cuidamos de pedidos de registros para clientes em qualquer lugar dos Estados Unidos e do exterior.</p>
@@ -91,21 +91,21 @@ faq:
       isso normalmente significa o seu A-file no USCIS, os autos do tribunal de
       imigração no EOIR, os registros de entrada e saída na CBP, os registros de
       detenção e fiscalização no ICE e os registros de visto no Departamento de
-      Estado. Vários órgãos aceitam pedidos on-line, e os resultados são
-      entregues em formato eletrônico.
+      Estado. Hoje o USCIS, a CBP e o ICE em geral só aceitam pedidos
+      on-line, e os resultados costumam ser entregues em formato eletrônico.
   - question: Quanto tempo leva um pedido FOIA ao USCIS?
     answer: >-
       A lei exige resposta em até 20 dias úteis, prorrogáveis por mais 10, mas
-      pedidos complexos de um A-file completo no USCIS costumam levar meses.
-      Pedidos de pessoas com audiência marcada no tribunal de imigração vão para
-      uma fila acelerada e andam mais rápido, desde que você inclua a
-      comprovação da audiência. Se o órgão ignorar o prazo, considera-se que
-      você esgotou as vias administrativas e pode entrar com ação na Justiça
-      Federal.
+      os pedidos de um A-file completo ao USCIS muitas vezes demoram mais. O
+      USCIS dá prioridade a pessoas com audiência marcada no tribunal de
+      imigração, desde que você inclua a comprovação da audiência. Se o órgão
+      perder o prazo e ainda não tiver decidido quando você entrar com a ação,
+      considera-se que você esgotou as vias administrativas e pode recorrer à
+      Justiça Federal.
   - question: Posso pedir os registros de imigração de outra pessoa?
     answer: >-
-      Somente com o consentimento por escrito dessa pessoa, assinado sob pena
-      de perjúrio ou autenticada por um notary public (tabelião) nos EUA, ou com prova de que a
+      Em geral, somente com o consentimento por escrito dessa pessoa, assinado
+      sob pena de perjúrio ou autenticado por um notary public (tabelião) nos EUA, ou com prova de que a
       pessoa faleceu. Isso acontece com frequência quando a cidadania de um
       filho depende do dossiê de naturalização de um dos pais, ou quando uma
       dispensa depende do histórico de um cônjuge. Preparamos os documentos de
@@ -113,16 +113,19 @@ faq:
       ao escritório.
   - question: Um pedido FOIA vai alertar as autoridades de imigração sobre a minha presença?
     answer: >-
-      O pedido FOIA é uma solicitação de registros de rotina tratada por um
-      setor de FOIA separado, e não é um pedido de benefício nem uma confissão
-      sobre o seu status. Todo pedido inclui dados de identificação, por isso
-      conversamos sobre a sua situação antes de protocolar, inclusive sobre a
-      possível existência de uma ordem de remoção anterior. Na maioria dos
-      casos, saber o que há no dossiê é muito mais seguro do que adivinhar.
+      Pode alertar. O pedido FOIA é tratado por um setor de FOIA separado, e
+      não é um pedido de benefício nem uma confissão sobre o seu status. Mas
+      você precisa informar nome, endereço atual e data e local de nascimento,
+      e o aviso de privacidade do DHS para registros FOIA permite que o DHS
+      compartilhe esses dados com os seus setores de fiscalização. Se você não
+      tem status legal, ou se puder existir uma ordem de remoção anterior, fale
+      com um advogado antes de protocolar. O USCIS aceita o endereço do seu
+      advogado como o seu endereço atual se ele for autenticado por um notary
+      public ou declarado sob pena de perjúrio.
   - question: O que contém um A-file?
     answer: >-
       O Alien File é o dossiê principal que o USCIS mantém sobre uma pessoa. Em
-      geral, inclui todos os pedidos e petições apresentados ao antigo INS ou ao
+      geral, inclui os pedidos e petições apresentados ao antigo INS ou ao
       USCIS, os avisos e as decisões, as anotações de entrevistas, as
       declarações juramentadas, os registros de biometria, cópias de
       passaportes e vistos, Notificações para Comparecimento e documentos
@@ -132,14 +135,15 @@ faq:
     answer: >-
       Normalmente não. Os registros de vistos são sigilosos pela INA 222(f), e o
       Departamento de Estado em geral libera apenas os documentos que você
-      apresentou, como o seu DS-160 ou DS-260, retendo as anotações do oficial
-      e os motivos internos. Ainda assim, um pedido FOIA pode confirmar o que
+      apresentou, como o seu DS-160 ou DS-260, e a correspondência trocada com
+      você, retendo as anotações do oficial e os motivos internos. Ainda assim, um pedido FOIA pode confirmar o que
       foi apresentado e quando, o que ajuda em uma dispensa ou em um pedido
       posterior.
   - question: O que posso fazer diante de uma resposta de nenhum registro ou de muitas tarjas?
     answer: >-
       Apresente um recurso administrativo dentro do prazo indicado na carta do
-      órgão, em geral 90 dias. A resposta de nenhum registro muitas vezes
+      órgão: 90 dias úteis para o USCIS, a CBP e o ICE, e 90 dias corridos para
+      o EOIR. A resposta de nenhum registro muitas vezes
       resulta de um A-number digitado errado, de uma grafia diferente do nome ou
       de um pedido enviado ao órgão errado, e nós corrigimos e reenviamos. Se as
       tarjas parecerem indevidas, o recurso contesta a exceção invocada, e a

@@ -11,6 +11,7 @@ tags:
   - Trusts
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-09-26T14:51:05.692-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Yaşam Tröstü ve Vasiyetname: Probate, Mahremiyet ve Maliyet"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     Yaşam tröstü mü vasiyetname mi: kapsamları, probate, mahremiyet, ehliyetsizlik ve eyalet dışı mülkün seçime etkisi ve tröstün neden vasiyetname gerektirdiği.
 ---
-Vasiyetname de geri alınabilir yaşam tröstü (revocable living trust) de öldüğünüzde mallarınızı kimin alacağını belirtir. Fark, malların oraya nasıl ulaştığındadır. Vasiyetname, vasiyeti yerine getirme görevlinizi (executor) atayan ve dağıtımı denetleyen, kamuya açık bir mahkeme süreci olan miras tasfiyesi (probate) aracılığıyla işler. Fonlanmış bir geri alınabilir tröst ise elindeki varlıkları, hiçbir mahkeme müdahalesi olmadan halef tröst yöneticiniz (successor trustee) aracılığıyla lehtarlarınıza geçirir. Yaşam tröstü mü vasiyetname mi sorusu, hangi belgenin daha iyi olduğundan çok, sizin özel durumunuzda miras tasfiyesinden kaçınmanın bir tröstün getirdiği ek işe değip değmeyeceğiyle ilgilidir.
+Vasiyetname de geri alınabilir yaşam tröstü (revocable living trust) de öldüğünüzde mallarınızı kimin alacağını belirtir. Fark, malların oraya nasıl ulaştığındadır. Vasiyetname, vasiyeti yerine getirme görevlinizi (executor) atayan ve dağıtımı denetleyen, kamuya açık bir mahkeme süreci olan miras tasfiyesi (probate) aracılığıyla işler. Fonlanmış bir geri alınabilir tröst ise elindeki varlıkları, normalde hiçbir mahkeme müdahalesi olmadan halef tröst yöneticiniz (successor trustee) aracılığıyla lehtarlarınıza geçirir. Yaşam tröstü mü vasiyetname mi sorusu, hangi belgenin daha iyi olduğundan çok, sizin özel durumunuzda miras tasfiyesinden kaçınmanın bir tröstün getirdiği ek işe değip değmeyeceğiyle ilgilidir.
 
 ## Vasiyetnamenin yapabildiği, tröstün yapamadığı şeyler
 
-Vasiyetname, reşit olmayan çocuklar için vasi gösterebilen tek belgedir; mülkiyetini tröste devretmeyi bir türlü başaramadığınız varlıkları yakalayan da tek belgedir. Bu nedenle [vasiyetname ve tröst ekibimizin](/tr/practice-area/key-services/wills-trusts-probate-administration) hazırladığı tröste dayalı planların neredeyse tamamı, ölüm anında tröst dışında kalmış miras tasfiyesine tabi varlıkları tröste gönderen kısa bir "tröste aktaran" vasiyetname (pour-over will) içerir. Vasiyetnamenin imzalanması da daha basit, hazırlanması da daha ucuzdur. Virginia, DC ve New York'ta iki tanık gerektirir ve geçerlilik kuralları katı ama iyi bilinen kurallardır. Şekil şartlarının ayrıntıları eyaletten eyalete değişse de mantık, büromuzun faaliyet gösterdiği yargı bölgelerinde de benzerdir.
+Ebeveynler reşit olmayan çocukları için vasiyi genellikle vasiyetnamede gösterir; tröst bunu yapamaz. Mülkiyetini tröste devretmeyi bir türlü başaramadığınız varlıkları yakalayan tek belge de vasiyetnamedir. Bu nedenle [vasiyetname ve tröst ekibimizin](/tr/practice-area/key-services/wills-trusts-probate-administration) hazırladığı tröste dayalı planların neredeyse tamamı, ölüm anında tröst dışında kalmış miras tasfiyesine tabi varlıkları tröste gönderen kısa bir "tröste aktaran" vasiyetname (pour-over will) içerir. Vasiyetnamenin imzalanması da daha basit, hazırlanması da daha ucuzdur. Virginia, DC ve New York'ta genellikle iki tanık gerektirir (Virginia, tamamı el yazısıyla yazılıp imzalanmış bir vasiyetnameyi de kabul eder) ve geçerlilik kuralları katı ama iyi bilinen kurallardır. Şekil şartları eyaletten eyalete değişir.
 
 ## Geri alınabilir tröstün yapabildiği, vasiyetnamenin yapamadığı şeyler
 
@@ -34,21 +35,21 @@ Tröst adına kayıtlı varlıklar; mahkeme başvurusu, alacaklılara ilan yoluy
 
 ### Planı gizli tutar
 
-Miras tasfiyesinden geçen bir vasiyetname, birçok yargı bölgesinde varlık envanteriyle birlikte kamuya açık bir kayıt haline gelir. Tröst ise özel bir sözleşmedir. Bir işletmesi, kamuoyunda tanınırlığı veya adını duyurmak istemedikleri bir lehtarı olan aileler çoğu zaman yalnızca bu nedenle tröstü tercih eder.
+Miras tasfiyesinden geçen bir vasiyetname, birçok yargı bölgesinde varlık envanteriyle birlikte kamuya açık bir kayıt haline gelir. Tröst ise gizli kalan özel bir belgedir; ancak DC ve Virginia'da tröst yöneticisi, ölümünüzden sonra lehtarları tröst hakkında normalde bilgilendirmek zorundadır. Bir işletmesi, kamuoyunda tanınırlığı veya adını duyurmak istemedikleri bir lehtarı olan aileler çoğu zaman yalnızca bu nedenle tröstü tercih eder.
 
 ### Ehliyetsizliği mahkemeye gitmeden çözer
 
-İşlerinizi yönetemez hale gelirseniz, halef tröst yöneticiniz sizin yazdığınız hükümler çerçevesinde tröst varlıkları üzerinde derhal göreve başlar. Vasiyetname hayatınız boyunca hiçbir şey yapmaz. Kalıcı vekaletname de ehliyetsizliği kapsar, ancak kurumlar zaman zaman vekaletnamelere direnç gösterir; tröst yöneticisinin tröst hesapları üzerindeki yetkisi ise nadiren sorgulanır.
+İşlerinizi yönetemez hale gelirseniz, halef tröst yöneticiniz, sizin yazdığınız koşullar gerçekleşir gerçekleşmez, mahkemeye gerek kalmadan tröst varlıkları üzerinde göreve başlar. Vasiyetname hayatınız boyunca hiçbir şey yapmaz. Kalıcı vekaletname de ehliyetsizliği kapsar, ancak kurumlar zaman zaman vekaletnamelere direnç gösterir; tröst yöneticisinin tröst hesapları üzerindeki yetkisi ise nadiren sorgulanır.
 
 ### Diğer eyaletlerde ek miras tasfiyesinden kaçınır
 
-İkinci bir eyalette tek başına adınıza kayıtlı gayrimenkul, orada ayrı bir miras tasfiyesi süreci gerektirir. Tapusu tröstünüze devredilmiş gayrimenkul ise gerektirmez. Florida'da bir kat mülkü, Virginia'da bir aile evi ve New York'ta bir dairesi olan müvekkiller için belirleyici etken genellikle budur.
+İkinci bir eyalette tek başına adınıza kayıtlı gayrimenkul, orada genellikle ayrı bir miras tasfiyesi süreci gerektirir (Virginia normalde yalnızca ilk mahkemenin belgelerinin kayda geçirilmesini ister). Tapusu tröstünüze devredilmiş gayrimenkul ise gerektirmez. Florida'da bir kat mülkü, Virginia'da bir aile evi ve New York'ta bir dairesi olan müvekkiller için belirleyici etken genellikle budur.
 
 ## Geri alınabilir tröstün yapmadığı şeyler
 
-Geri alınabilir tröst, alacaklılarınıza karşı hiçbir koruma ve hiçbir veraset vergisi tasarrufu sağlamaz. Tam kontrol sizde kaldığından hukuk; davalar, Medicaid'e uygunluk ve vergiler dahil her açıdan varlıkları sizin malınız sayar. Koruma isteyen müvekkillerin farklı, geri alınamaz bir yapıya ihtiyacı vardır; bu yapıyı [miras planlaması ve varlık koruma](/tr/practice-area/key-services/estate-planning-asset-protection) ekibimiz tasarlar, [geri alınabilir ve geri alınamaz tröstleri](/tr/geri-alinabilir-ve-geri-alinamaz-trost-farki) karşılaştırdığımız yazımız da bu ödünleşimi açıklar.
+Geri alınabilir tröst, alacaklılarınıza karşı hiçbir koruma ve hiçbir veraset vergisi tasarrufu sağlamaz. Tam kontrol sizde kaldığından hukuk; davalarda, Medicaid'e uygunlukta ve vergilerde varlıkları sizin malınız sayar. Koruma isteyen müvekkillerin farklı, geri alınamaz bir yapıya ihtiyacı vardır; bu yapıyı [miras planlaması ve varlık koruma](/tr/practice-area/key-services/estate-planning-asset-protection) ekibimiz tasarlar, [geri alınabilir ve geri alınamaz tröstleri](/tr/geri-alinabilir-ve-geri-alinamaz-trost-farki) karşılaştırdığımız yazımız da bu ödünleşimi açıklar.
 
-Tröst, kendisine hiç devredilmemiş varlıklar için de hiçbir şey yapmaz. Fonlama; hesapların mülkiyetinin değiştirilmesi, yeni tapuların tescil ettirilmesi ve işletme paylarının devredilmesi anlamına gelir. İmzalanıp bir çekmeceye konan ve bütün varlıkları hâlâ müvekkilin şahsi adına kayıtlı olan bir tröst, yine de eksiksiz bir miras tasfiyesine yol açar; üstelik hiç kullanılmamış bir tröstün maliyeti de buna eklenir. New York'ta hayattayken kurulan bir tröstün geçerli olabilmesi için ayrıca belirli şekil şartlarıyla, yani ya noter huzurunda onaylanarak ya da iki kişinin tanıklığında imzalanması gerekir.
+Tröst, kendisine hiç devredilmemiş varlıklar için de hiçbir şey yapmaz. Fonlama; hesapların mülkiyetinin değiştirilmesi, yeni tapuların tescil ettirilmesi ve işletme paylarının devredilmesi anlamına gelir. İmzalanıp bir çekmeceye konan ve bütün varlıkları hâlâ müvekkilin şahsi adına kayıtlı olan bir tröst, yine de eksiksiz bir miras tasfiyesine yol açabilir; üstelik hiç kullanılmamış bir tröstün maliyeti de buna eklenir. New York'ta hayattayken kurulan bir tröstün geçerli olabilmesi için ayrıca [belirli şekil şartlarıyla](https://www.nysenate.gov/legislation/laws/EPT/7-1.17), yani ya noter huzurunda onaylanarak ya da iki kişinin tanıklığında imzalanması gerekir. Tröstü siz imzalarsınız; tek yönetici siz değilseniz yöneticilerden birinin de imzalaması gerekir.
 
 ## Yaşam tröstü ve vasiyetname: bugünkü ve sonraki maliyet
 
@@ -62,7 +63,7 @@ Tröst; birden fazla eyalette gayrimenkulü olan, mahremiyet isteyen, bir ehliye
 
 Her iki yol da kalıcı bir vekaletname, bir sağlık talimatı ve emeklilik hesapları ile hayat sigortasında doğru lehtar tayinleri gerektirir. Planın temelini hangi belge oluşturursa oluştursun, birbiriyle uyumlu olmaları için onu bu parçalarla birlikte hazırlar ve tröstün karşılığını ödediğiniz işi yapması için fonlamayı gözden geçiririz. Büromuzun daha kapsamlı [vasiyet ve miras hizmetleri](/tr/practice-area/estate-planning), iki belgenin de tek başına ele almadığı ehliyetsizlik ve vesayet konularını kapsar.
 
-Vasiyetname ile yaşam tröstü arasında karar vermeye çalışıyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede varlıklarınızı birlikte gözden geçirip size gerçekten hangisinin uyduğunu söyleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Vasiyetname ile yaşam tröstü arasında karar vermeye çalışıyorsanız, [New York ofisimizde](/tr/locations/new-york) yapacağınız bir görüşmede varlıklarınızı birlikte gözden geçirip size gerçekten hangisinin uyduğunu söyleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

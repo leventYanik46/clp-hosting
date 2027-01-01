@@ -11,6 +11,7 @@ tags:
   - Trainee Visa
 image: ~/assets/images/practice-areas/whiteboard-equations.jpg
 publishDate: 2026-10-01T13:54:22.399-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Capacitación H-3 no disponible en su país: cómo probarlo"
   description: >-
@@ -24,15 +25,15 @@ A efectos de la visa H-3, una capacitación "no está disponible en el país de 
 
 ## Los cuatro requisitos y el lugar que ocupa este
 
-Una petición de aprendiz H-3 con el Formulario I-129 debe cumplir cuatro requisitos reglamentarios. La capacitación no debe estar disponible en el país del beneficiario. El beneficiario no debe ocupar un puesto que forme parte de la operación normal del negocio y en el que se emplee habitualmente a ciudadanos y trabajadores residentes de Estados Unidos. El beneficiario no debe realizar empleo productivo, salvo que sea accesorio y necesario para la capacitación. Y la capacitación debe beneficiar al beneficiario en el desarrollo de una carrera fuera de Estados Unidos.
+Una petición de aprendiz H-3 con el Formulario I-129 debe cumplir [cuatro requisitos reglamentarios](https://www.law.cornell.edu/cfr/text/8/214.2). La capacitación no debe estar disponible en el país del beneficiario. El beneficiario no debe ocupar un puesto que forme parte de la operación normal del negocio y en el que se emplee habitualmente a ciudadanos y trabajadores residentes de Estados Unidos. El beneficiario no debe realizar empleo productivo, salvo que sea accesorio y necesario para la capacitación. Y la capacitación debe beneficiar al beneficiario en el desarrollo de una carrera fuera de Estados Unidos.
 
-El primer y el cuarto requisito están vinculados. Si la habilidad solo es útil en Estados Unidos, USCIS concluirá que el programa es en realidad un mecanismo para cubrir personal, y el reglamento prohíbe por separado los programas en campos donde es poco probable que el conocimiento se use en el extranjero. Nuestra página de [visa H-3 para aprendices](/es/practice-area/key-services/h-3-visa) explica cómo construimos la petición en torno a los cuatro requisitos a la vez, porque un funcionario que concluye que la capacitación está disponible en el extranjero por lo general también concluye que el puesto es empleo productivo, y ambas conclusiones se refuerzan entre sí en una negación.
+El primer y el cuarto requisito están vinculados. Si la habilidad solo es útil en Estados Unidos, USCIS puede concluir que el programa es en realidad un mecanismo para cubrir personal, y el reglamento prohíbe por separado los programas en campos donde es poco probable que el conocimiento se use en el extranjero. Nuestra página de [visa H-3 para aprendices](/es/practice-area/key-services/h-3-visa) explica cómo construimos la petición en torno a los cuatro requisitos a la vez, porque un funcionario que concluye que la capacitación está disponible en el extranjero puede concluir también que el puesto es empleo productivo, y ambas conclusiones se refuerzan entre sí en una negación.
 
 ## Pruebas de que la capacitación H-3 no está disponible en su país
 
 Los expedientes más sólidos demuestran la falta de disponibilidad en tres niveles: el peticionario, la industria y el país.
 
-- Nivel del peticionario: pruebas de que la capacitación involucra sistemas, equipos, software o metodologías propios que solo existen en las instalaciones de Estados Unidos. Incluya descripciones técnicas, manuales internos (con las partes confidenciales tachadas cuando sea necesario) y una explicación de por qué la filial extranjera o el futuro empleador en el extranjero no los tienen.
+- Nivel del peticionario: pruebas de que la capacitación involucra sistemas, equipos, software o metodologías propios que solo existen en las instalaciones de Estados Unidos. Incluya descripciones técnicas, manuales internos (con las partes confidenciales tachadas cuando sea necesario) y una explicación de por qué la filial extranjera o el futuro empleador en el extranjero no los tienen. Explique después cómo usará el aprendiz la habilidad en su país si el sistema no existe allí, por ejemplo, porque el empleador en el extranjero está por instalarlo. En una decisión de 2025, la oficina de apelaciones de USCIS [planteó exactamente esa pregunta](https://www.uscis.gov/sites/default/files/err/D5-Alien-Trainee_H-3/Decisions_Issued_in_2025/FEB142025_01D5101.pdf).
 - Nivel de la industria: una declaración, idealmente de un experto independiente o de una asociación del sector, de que la capacitación no la ofrecen instituciones educativas ni empleadores en el país de origen. Nombre las instituciones que se consideraron y explique por qué ninguna la imparte.
 - Nivel del país: datos del mercado o de la regulación que muestren que la tecnología, la práctica o el estándar aún no se han adoptado allí, lo que además explica por qué el aprendiz será valioso en su país después.
 
@@ -43,7 +44,7 @@ Las cartas del empleador extranjero del aprendiz son valiosas cuando indican que
 Varios patrones generan Solicitudes de Evidencia (RFE) o negaciones con regularidad:
 
 1. Capacitación en habilidades empresariales genéricas (técnicas de ventas, servicio al cliente, gestión general) que cualquier empleador grande del país de origen enseña.
-2. Capacitación para un aprendiz que ya tiene una experiencia considerable en el campo. El reglamento prohíbe los programas para alguien que ya posee la capacitación, así que un ingeniero con diez años de experiencia no puede ser aprendiz H-3 en fundamentos de ingeniería.
+2. Capacitación para un aprendiz que ya tiene una experiencia considerable en el campo. El reglamento prohíbe los programas para alguien que ya posee una capacitación y experiencia considerables en el campo de la capacitación, así que un ingeniero con diez años de experiencia no puede ser aprendiz H-3 en fundamentos de ingeniería. Una materia que solo enseña su empresa puede ser un caso distinto.
 3. Capacitación en un campo donde es poco probable que el conocimiento se use fuera de Estados Unidos, como el cumplimiento normativo propio de Estados Unidos para una empresa sin operaciones en el extranjero.
 4. Programas que describen la capacitación solo en función de lo que produce el aprendiz, porque eso demuestra empleo productivo y no instrucción.
 5. Peticiones que no explican por qué la filial extranjera no puede llevar a cabo el programa, cuando el peticionario tiene una.
@@ -52,7 +53,7 @@ Un peticionario que no puede responder con honestidad a la pregunta de "por qué
 
 ## Capacitación médica y de enfermería
 
-Los médicos no pueden usar la H-3 para educación o formación médica de posgrado; las residencias y las subespecialidades (fellowships) corresponden a la [visa J-1 de visitante de intercambio](/es/practice-area/key-services/j-1-visa) y, en casos limitados, a la H-1B. Existen excepciones limitadas para estudiantes de medicina que hacen rotaciones externas (externships) durante las vacaciones escolares y para enfermeros extranjeros, cada una con requisitos específicos, entre ellos pruebas de que el enfermero está plenamente calificado según la ley de su país y una declaración del peticionario sobre la necesidad de la capacitación. Estas peticiones se examinan con mucho rigor y no deben intentarse con una plantilla H-3 genérica. Nuestro panorama sobre [cómo pueden trabajar en Estados Unidos los profesionales de la salud](/es/como-los-profesionales-de-la-salud-pueden-trabajar-en-estados-unidos) cubre las categorías que encajan con funciones clínicas.
+Los médicos no pueden usar la H-3 para educación o formación médica de posgrado; las residencias y las subespecialidades (fellowships) corresponden a la [visa J-1 de visitante de intercambio](/es/practice-area/key-services/j-1-visa) y, en casos limitados, a la H-1B. Existen dos vías limitadas. Un hospital aprobado para internados o residencias puede presentar una petición para un estudiante de una facultad de medicina extranjera como practicante (extern) durante sus vacaciones académicas. Un enfermero puede venir para un período breve de capacitación que no está disponible en su país si tiene una licencia plena y sin restricciones en el país donde estudió enfermería, o si estudió en Estados Unidos o Canadá. El peticionario debe demostrar que existe una necesidad real de la capacitación y que esta se ha diseñado para beneficiar al enfermero y a su empleador en el extranjero después del regreso. También debe certificar que el enfermero está plenamente calificado para recibirla según las leyes del lugar donde se impartirá y que esas leyes autorizan al peticionario a impartirla. Estas peticiones se examinan con mucho rigor y no deben intentarse con una plantilla H-3 genérica. Nuestro panorama sobre [cómo pueden trabajar en Estados Unidos los profesionales de la salud](/es/como-los-profesionales-de-la-salud-pueden-trabajar-en-estados-unidos) cubre las categorías que encajan con funciones clínicas.
 
 ## Cómo demostrar la carrera en el extranjero
 

@@ -11,6 +11,7 @@ tags:
   - Business Formation
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-25T17:51:35.106-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Divisão de participação entre fundadores e vesting"
   description: >-
@@ -38,7 +39,7 @@ Mais um ponto: a divisão não é permanente nos efeitos, ainda que seja permane
 
 ## Por que o vesting protege os fundadores que ficam
 
-Vesting significa que as ações do fundador são emitidas agora, mas ficam sujeitas ao direito da empresa de recomprar pelo custo as ações ainda não consolidadas se o fundador sair. O padrão de mercado é de quatro anos com cliff de um ano: nada se consolida nos primeiros doze meses, então um quarto se consolida de uma vez e o restante se consolida mês a mês. Os investidores vão insistir nisso, então adotá-lo desde o início evita renegociar depois.
+Vesting significa que as ações do fundador são emitidas agora, mas ficam sujeitas ao direito da empresa de recomprar pelo custo as ações ainda não consolidadas se o fundador sair. O padrão de mercado é de quatro anos com cliff de um ano: nada se consolida nos primeiros doze meses, então um quarto se consolida de uma vez e o restante se consolida mês a mês. Os investidores costumam insistir nisso, então adotá-lo desde o início evita renegociar depois.
 
 O vesting não é sinal de desconfiança. É um seguro para quem fica. Sem ele, um cofundador que sai depois de seis meses fica com um terço da empresa para sempre, e os fundadores que permanecem trabalham por anos para gerar valor para alguém que já foi embora. Com ele, o fundador que sai mantém o que já se consolidou e o restante volta para a empresa, para a próxima contratação.
 
@@ -46,13 +47,13 @@ Negocie a aceleração enquanto todos ainda estão em bons termos. A aceleraçã
 
 ## A opção 83(b) e o prazo de 30 dias
 
-Quando um fundador recebe ações sujeitas a vesting, a regra tributária padrão tributa o fundador à medida que cada parcela se consolida, pelo valor daquele momento. Em uma empresa em crescimento, isso significa renda ordinária a cada data de vesting, sobre ações que o fundador não pode vender. A opção 83(b) diz ao IRS para tributar toda a concessão agora, pelo valor de hoje, que em uma empresa nova costuma ser quase nada. O crescimento futuro passa então a ser ganho de capital na venda.
+Quando um fundador recebe ações sujeitas a vesting, a regra tributária padrão tributa o fundador à medida que cada parcela se consolida, pelo valor daquele momento menos o que o fundador pagou. Em uma empresa em crescimento, isso significa renda ordinária a cada data de vesting, sobre ações que o fundador não pode vender. A opção 83(b) diz ao IRS para tributar toda a concessão agora, pelo valor de hoje, que em uma empresa nova costuma ser quase nada. O crescimento futuro passa então a ser, em regra, ganho de capital na venda.
 
-A opção deve ser apresentada ao IRS em até 30 dias da data de emissão das ações. Não existe apresentação fora do prazo, nem prorrogação, nem correção. Envie por um meio que comprove a data de apresentação, guarde uma cópia e entregue outra à empresa. Membros de LLC que recebem participações nos lucros (profits interests) enfrentam uma questão parecida, e muitos assessores apresentam uma opção 83(b) preventiva também para essas concessões. Se você está escolhendo entre tipos de entidade, nossa comparação entre [LLC ou corporation para uma startup](/pt/llc-ou-corporation-para-startup) explica por que as concessões de participação são mais simples em uma corporation.
+A opção deve ser apresentada no máximo 30 dias depois da data em que as ações são transferidas a você. Você pode enviar pelo correio o [Formulário 15620](https://www.irs.gov/pub/irs-pdf/f15620.pdf), o modelo do próprio IRS, ao escritório do IRS em que entrega sua declaração de imposto, ou [enviar o formulário on-line](https://www.irs.gov/forms-pubs/mobile-friendly-forms?find=15620) por uma conta on-line do IRS. Se enviar pelo correio e o 30º dia cair em fim de semana ou feriado legal, vale o carimbo postal do dia útil seguinte. Fora isso, não conte com apresentação fora do prazo nem com prorrogação. Guarde o comprovante da data e uma cópia, e entregue outra cópia à empresa. Um alerta: se mais tarde você perder ações ainda não consolidadas, não poderá deduzir a renda que declarou por elas. Membros de LLC que recebem participações nos lucros (profits interests) enfrentam uma questão parecida, e muitos assessores apresentam uma opção 83(b) preventiva também para essas concessões. Se você está escolhendo entre tipos de entidade, nossa comparação entre [LLC ou corporation para uma startup](/pt/llc-ou-corporation-para-startup) explica por que as concessões de participação são mais simples em uma corporation.
 
 ## Os documentos que colocam a divisão no papel
 
-Em uma corporation, cada fundador assina um contrato de compra de ações restritas (restricted stock purchase agreement) que indica o número de ações, o preço pago, o cronograma de vesting, o direito de recompra e eventual aceleração. O conselho aprova as emissões por deliberação escrita (written consent), a empresa as registra no livro de registro de ações e cada fundador apresenta a 83(b). Cada fundador também assina um contrato de cessão de invenções (invention assignment agreement), que transfere à empresa qualquer propriedade intelectual anterior à constituição e todo o trabalho futuro. Os investidores verificam isso na diligência, e a falta da cessão de um fundador que já saiu pode travar uma rodada; veja nossa página de [direito de propriedade intelectual](/pt/practice-area/ip-law) para entender o que a cessão abrange.
+Em uma corporation, cada fundador assina um contrato de compra de ações restritas (restricted stock purchase agreement) que indica o número de ações, o preço pago, o cronograma de vesting, o direito de recompra e eventual aceleração. O conselho aprova as emissões por deliberação escrita (written consent), a empresa as registra no livro de registro de ações e cada fundador apresenta a 83(b). Cada fundador também assina um contrato de cessão de invenções (invention assignment agreement), que transfere à empresa a propriedade intelectual do negócio anterior à constituição e o trabalho que o fundador fizer depois para ela. Os investidores verificam isso na diligência, e a falta da cessão de um fundador que já saiu pode travar uma rodada; veja nossa página de [direito de propriedade intelectual](/pt/practice-area/ip-law) para entender o que a cessão abrange.
 
 Em uma LLC, os mesmos termos ficam no acordo operacional e nos contratos de concessão de unidades. O acordo operacional precisa tratar de vesting, recompra e de como ficam os direitos econômicos de um membro que saiu, tema que abordamos em [o que incluir no acordo operacional de uma LLC com vários membros](/pt/acordo-operacional-de-llc-o-que-incluir).
 
@@ -62,7 +63,7 @@ Se os documentos estiverem em ordem, a saída segue um roteiro. A empresa exerce
 
 Se os documentos não estiverem em ordem, a saída vira uma negociação com alguém que não tem motivo para ser razoável. A empresa pode ter de comprar a participação do fundador por um preço que reflita o valor atual da empresa, ou conviver com um acionista passivo capaz de bloquear certas decisões. Esse desfecho é evitável, e o custo de evitá-lo são alguns documentos assinados no primeiro mês. Fundadores que também estão planejando o próprio caminho imigratório, por exemplo um visto O-1, devem considerar como a propriedade e o controle da empresa interagem com essa petição.
 
-Se você e seus cofundadores ainda não assinaram os contratos de vesting e de ações, a Capitol Law Partners pode estruturar a divisão, o cronograma e as opções 83(b) antes que o prazo se esgote. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você e seus cofundadores ainda não assinaram os contratos de vesting e de ações, leve a divisão que vocês têm em mente ao nosso [escritório de New York](/pt/locations/new-york), para que os contratos, o cronograma e as opções 83(b) fiquem prontos antes que o prazo se esgote. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

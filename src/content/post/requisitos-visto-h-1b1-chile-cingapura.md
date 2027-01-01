@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/business-deal-handshake.jpg
 publishDate: 2026-09-25T15:10:54.970-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Requisitos do visto H-1B1: cidadania, diploma, LCA, intenção"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Requisitos do visto H-1B1 para chilenos e cingapurianos: oferta em ocupação especializada, diploma compatível, LCA certificada e intenção de não imigrante.
 ---
-Os requisitos do visto H-1B1 são mais restritos que os do H-1B em um aspecto e mais flexíveis em outro. Mais restritos porque apenas cidadãos do Chile e de Cingapura podem usar a categoria, criada pelo Congresso no âmbito dos acordos de livre comércio com esses dois países. Mais flexíveis porque as cotas anuais reservadas para ela (1.400 para o Chile e 5.400 para Cingapura) não têm se esgotado, então não há loteria nem temporada fixa de protocolo. A nossa área de [visto H-1B1](/pt/practice-area/key-services/h-1b1-visa) vê essa categoria ser usada principalmente por engenheiros, profissionais de finanças e pesquisadores cujos empregadores, de outra forma, ficariam presos ao registro do H-1B em março. Veja o que o H-1B1 exige do trabalhador e do empregador.
+Os requisitos do visto H-1B1 são mais restritos que os do H-1B em um aspecto e mais flexíveis em outro. Mais restritos porque apenas cidadãos do Chile e de Cingapura podem usar a categoria, criada pelo Congresso no âmbito dos acordos de livre comércio com esses dois países. Mais flexíveis porque ela tem [cotas anuais próprias](https://www.law.cornell.edu/uscode/text/8/1184) (1.400 para o Chile e 5.400 para Cingapura), distribuídas à medida que os pedidos chegam, então não há loteria nem temporada fixa de protocolo. A nossa área de [visto H-1B1](/pt/practice-area/key-services/h-1b1-visa) vê essa categoria ser usada principalmente por engenheiros, profissionais de finanças e pesquisadores cujos empregadores, de outra forma, ficariam presos ao registro do H-1B em março. Veja o que o H-1B1 exige do trabalhador e do empregador.
 
 ## Os requisitos do visto H-1B1 em termos simples
 
@@ -30,7 +31,7 @@ Você precisa ser cidadão de um dos dois países e fazer o pedido com esse pass
 
 ### Uma ocupação especializada
 
-O cargo precisa ser daqueles que normalmente exigem pelo menos um bacharelado, ou equivalente, em uma especialidade determinada. É o mesmo teste que o USCIS e os oficiais consulares aplicam ao H-1B. A descrição do cargo feita pelo empregador deve listar atribuições que exigem conhecimento de nível superior em uma área definida, e o empregador deve ser capaz de demonstrar que normalmente contrata pessoas com diploma para a função. Pelos acordos comerciais, uma lista curta de ocupações, que inclui consultores de gestão e reguladores de sinistros em situações de desastre (disaster relief claims adjusters), pode se qualificar com credenciais alternativas, como um certificado de nível pós-secundário somado a experiência; para todos os demais, vale a regra do diploma.
+O cargo precisa ser daqueles que normalmente exigem pelo menos um bacharelado, ou equivalente, em uma especialidade determinada. É quase o mesmo teste que o USCIS e os oficiais consulares aplicam ao H-1B. A descrição do cargo feita pelo empregador deve listar atribuições que exigem conhecimento de nível superior em uma área definida, e o empregador deve ser capaz de demonstrar que normalmente contrata pessoas com diploma para a função. Pelos acordos comerciais, [quatro ocupações](https://fam.state.gov/fam/09FAM/09FAM040210.html) têm credenciais próprias: um consultor de gestão pode ter diploma de uma área sem relação com o trabalho, desde que tenha três anos de experiência relacionada; um regulador de sinistros em situações de desastre (disaster relief claims adjuster) pode se qualificar com três anos de experiência em sinistros e treinamento em sinistros de desastres; e, só para chilenos, administradores agrícolas e fisioterapeutas podem se qualificar com um certificado pós-secundário de três anos e três anos de experiência. Para todos os demais, vale a regra do diploma.
 
 ### Um diploma ou equivalente
 
@@ -38,7 +39,7 @@ Você precisa de um bacharelado ou título superior em uma área relacionada ao 
 
 ### Uma Labor Condition Application certificada
 
-O empregador precisa protocolar o Formulário ETA-9035 no Departamento do Trabalho (DOL) e selecionar a classificação H-1B1 Chile ou H-1B1 Singapore. A LCA fixa o salário em valor não inferior ao salário prevalecente (prevailing wage) da ocupação e da localidade e compromete o empregador com as mesmas declarações sobre condições de trabalho e aviso que se aplicam aos empregadores de H-1B.
+O empregador precisa protocolar o Formulário ETA-9035 no Departamento do Trabalho (DOL) e selecionar a classificação H-1B1 Chile ou H-1B1 Singapore. A LCA fixa o salário em valor não inferior ao salário prevalecente (prevailing wage) da ocupação e da localidade, ou ao que o empregador paga a funcionários comparáveis, se for maior, e compromete o empregador com as mesmas declarações sobre condições de trabalho e aviso que se aplicam aos empregadores de H-1B. [Níveis salariais mais altos](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm) valem para as LCAs protocoladas a partir de 9 de fevereiro de 2027 que usem a pesquisa salarial do DOL.
 
 ### Intenção de não imigrante
 
@@ -56,9 +57,9 @@ A lista do empregador é curta em comparação com um patrocínio de H-1B. Ele p
 
 Os oficiais consulares aplicam a INA 214(b) aos candidatos ao H-1B1, o que significa que cabe a você afastar a presunção de que pretende imigrar. Vínculos com o Chile ou com Cingapura ajudam, mas a prova mais útil é uma história coerente: uma missão definida, um cargo nos EUA que faça sentido como etapa de carreira e planos que não dependam de ficar para sempre. Uma petição de imigrante pendente não leva automaticamente à recusa, mas precisa ser explicada. Se a residência permanente é o objetivo real, leia a nossa análise sobre [como passar do H-1B1 ao green card](/pt/do-visto-h-1b1-ao-green-card) antes do primeiro pedido, porque a sequência importa.
 
-## O limite anual e por que ele raramente importa
+## O limite anual: cotas próprias, sem loteria
 
-Dos 65.000 números regulares de H-1B de cada ano fiscal, 6.800 são reservados para o H-1B1 (1.400 para o Chile e 5.400 para Cingapura). O que não é usado volta para a reserva geral do H-1B no ano seguinte. Como a cota reservada não tem se esgotado, o pedido de H-1B1 pode ser feito em qualquer mês, o trabalhador pode começar assim que o visto for emitido e não há registro envolvido.
+Dos 65.000 números regulares de H-1B de cada ano fiscal, 6.800 são reservados para o H-1B1 (1.400 para o Chile e 5.400 para Cingapura). O que não é usado volta para a reserva geral do H-1B no ano seguinte. Enquanto houver números disponíveis, o pedido de H-1B1 pode ser feito em qualquer mês, o trabalhador pode começar depois de entrar com o novo visto e não há registro envolvido. O Chile tem a parcela menor, por isso o primeiro pedido de um chileno é mais seguro no começo do ano fiscal, que se inicia em 1º de outubro.
 
 ## Quanto tempo dura o status H-1B1
 
@@ -66,7 +67,7 @@ A admissão é concedida por um ano de cada vez e pode ser renovada em períodos
 
 ## Como o H-1B1 se compara a outras categorias baseadas em tratado
 
-O H-1B1 é uma de três vias de ocupação especializada baseadas em nacionalidade. Australianos usam o E-3, e canadenses e mexicanos usam o TN, previsto no USMCA. Todas têm o mesmo núcleo de ocupação especializada e a mesma regra de intenção de não imigrante, com durações e regras para dependentes diferentes. Se você tem mais de uma cidadania, as nossas páginas sobre o [visto TN](/pt/practice-area/key-services/tn-visa) e o [visto E-3](/pt/practice-area/key-services/e-3-visa) podem mostrar uma opção mais adequada que o H-1B1.
+O H-1B1 é uma de três vias para profissionais baseadas em nacionalidade. Australianos usam o E-3, que tem o mesmo núcleo de ocupação especializada, e canadenses e mexicanos usam o TN, previsto no USMCA, que abrange uma lista fechada de profissões e dispensa a LCA. As três são para estadias temporárias, com durações diferentes e regras diferentes sobre intenção e dependentes. Se você tem mais de uma cidadania, as nossas páginas sobre o [visto TN](/pt/practice-area/key-services/tn-visa) e o [visto E-3](/pt/practice-area/key-services/e-3-visa) podem mostrar uma opção mais adequada que o H-1B1.
 
 Se você é um profissional chileno ou cingapuriano com uma oferta nos EUA e quer conferir os requisitos do visto H-1B1 em relação ao seu diploma, ao seu cargo e aos seus planos de longo prazo, uma consulta com a Capitol Law Partners pode traçar o caminho certo para a sua situação. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - Seasonal Workers
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-30T08:06:10.789-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Motivos de negación H-2B y cómo puede responder el empleador"
   description: >-
@@ -24,7 +25,7 @@ Una negación H-2B puede venir de tres lugares. El DOL puede negar la certificac
 
 ## Ante el DOL: el Aviso de Deficiencia
 
-El Centro Nacional de Procesamiento (National Processing Center) del DOL revisa cada ETA-9142B y cada orden de trabajo antes de aceptarlos. Si falta algo o hay inconsistencias, emite un Aviso de Deficiencia que enumera los problemas y fija un plazo corto para corregirlos. No responder, o responder de forma incompleta, conduce a la negación.
+El Centro Nacional de Procesamiento (National Processing Center) del DOL revisa cada ETA-9142B y cada orden de trabajo antes de aceptarlos. Si falta algo o hay inconsistencias, emite un Aviso de Deficiencia que enumera los problemas. Usted tiene [10 días hábiles](https://www.law.cornell.edu/cfr/text/20/655.31) para enviar una solicitud corregida o pedir una revisión administrativa. Si no hace ninguna de las dos cosas, el DOL niega el caso y esa decisión no se puede apelar. Una respuesta incompleta también conduce a la negación.
 
 Los detonantes más comunes:
 
@@ -43,13 +44,13 @@ Una vez que el DOL acepta la solicitud, el caso todavía puede fracasar en el re
 
 ## Ante USCIS: solicitudes de evidencia y negaciones
 
-USCIS vuelve a examinar la necesidad temporal, aun después de que el DOL la haya certificado. Puede emitir una solicitud de evidencia que pida más historial de nómina, contratos o una explicación de las fechas. También verifica que el I-129 coincida con la certificación: el mismo empleador, las mismas fechas, el mismo número de trabajadores, el mismo lugar de trabajo.
+USCIS vuelve a examinar la necesidad temporal, aun después de que el DOL la haya certificado. Puede emitir una solicitud de evidencia que pida más historial de nómina, contratos o una explicación de las fechas. Desde el 5 de agosto de 2026 también puede [negar sin preguntar antes](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) cuando falta una prueba exigida, así que incluya las pruebas de su necesidad temporal en el primer paquete. También verifica que el I-129 coincida con la certificación: el mismo empleador, la misma fecha de inicio, el mismo puesto y lugar de trabajo, y no más trabajadores de los que certificó el DOL.
 
-El límite anual crea un problema aparte. Una petición recibida después de que USCIS alcanzó el límite para esa mitad se rechaza (se devuelve sin tramitar), no se decide, y por lo general el empleador no puede usar esos números hasta la siguiente mitad o el siguiente año fiscal, salvo que haya visas suplementarias disponibles. Nuestra explicación sobre [cómo funciona el límite anual de la H-2B](/es/limite-anual-visa-h-2b-como-funciona) cubre ese calendario.
+El límite anual crea un problema aparte. Una petición recibida después de que USCIS alcanzó el límite para esa mitad se rechaza (se devuelve sin tramitar), no se decide, y por lo general el empleador no puede usar esos números hasta la siguiente mitad o el siguiente año fiscal, salvo que haya visas suplementarias abiertas a sus trabajadores para esa fecha de inicio. Nuestra explicación sobre [cómo funciona el límite anual de la H-2B](/es/limite-anual-visa-h-2b-como-funciona) cubre ese calendario.
 
 ## En el consulado: rechazos de visa de los trabajadores
 
-Aun con una petición aprobada, cada trabajador debe calificar para la visa. Los funcionarios consulares aplican la presunción de intención inmigrante de INA 214(b), así que un trabajador que no pueda demostrar vínculos con su país puede ser rechazado. Las permanencias más allá del plazo autorizado, el trabajo no autorizado en el pasado, la tergiversación de hechos y ciertos antecedentes penales dan lugar a causales de inadmisibilidad. Un trabajador que pagó una tarifa de reclutamiento es una señal de alerta para el funcionario y un problema de cumplimiento para el empleador. Cuando el funcionario necesita más información, el trabajador recibe un aviso 221(g) en lugar de una decisión.
+Aun con una petición aprobada, cada trabajador debe calificar para la visa. Los ciudadanos de 19 países, incluido Haití, no pueden obtener ninguna visa nueva según la [Proclamación 10998](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm), salvo excepciones limitadas. Para los demás, los funcionarios consulares aplican la presunción de intención inmigrante de INA 214(b), así que un trabajador que no pueda demostrar vínculos con su país puede ser rechazado. Una permanencia anterior de más de 180 días después del plazo autorizado, la tergiversación de hechos y ciertos antecedentes penales pueden hacer inadmisible al trabajador, y el trabajo no autorizado en el pasado puede pesar en su contra. Si un trabajador pagó una tarifa de reclutamiento, la petición misma corre peligro: [USCIS la niega o la revoca](https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29353.htm), salvo excepciones limitadas, y luego niega las siguientes peticiones H-2B y H-2A del empleador durante al menos un año. Cuando el funcionario necesita un documento o una verificación adicional, la visa se niega por el momento conforme a la sección 221(g), y el trabajador generalmente tiene un año para enviar lo que se le pidió sin presentar una nueva solicitud.
 
 ## Opciones tras una negación H-2B
 
@@ -57,7 +58,7 @@ Lo que usted puede hacer depende de quién negó el caso.
 
 ### Una negación del DOL
 
-El empleador puede solicitar una revisión administrativa o una audiencia de novo ante la Junta de Apelaciones de Certificación Laboral de Extranjeros (Board of Alien Labor Certification Appeals) del DOL. El plazo es corto, se cuenta en días hábiles y figura en la decisión, así que léala el mismo día en que llegue. A veces volver a presentar es más rápido, pero la nueva solicitud igual debe caer dentro de la ventana de 75 a 90 días antes de una fecha de necesidad real.
+El empleador tiene 10 días hábiles desde la decisión para pedir una revisión administrativa a la Junta de Apelaciones de Certificación Laboral de Extranjeros (Board of Alien Labor Certification Appeals) del DOL, así que lea la decisión el mismo día en que llegue. No hay una nueva audiencia: la junta examina solo el expediente que el DOL tenía cuando decidió, y [usted no puede agregar pruebas](https://www.law.cornell.edu/cfr/text/20/655.61). Si tiene nuevos registros de nómina o contratos, por lo general conviene más volver a presentar, pero la nueva solicitud igual debe caer dentro de la ventana de 75 a 90 días antes de una fecha de necesidad real.
 
 ### Una negación de USCIS
 

@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/globe-in-sunlight.jpg
 publishDate: 2026-09-14T14:57:39.169-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Extensión de la visa H-1B1: renovar su estatus cada año"
   description: >-
@@ -28,29 +29,29 @@ Los tratados comerciales con Chile y Singapur dieron lugar a una categoría con 
 
 ## Vía 1: Extensión de la visa H-1B1 ante USCIS
 
-El empleador presenta el Formulario I-129 para solicitar una extensión de la estadía H-1B1 con el mismo empleador. La presentación necesita una Solicitud de Condición Laboral (Labor Condition Application) certificada que cubra el nuevo período. Si la LCA usada para el primer año todavía tiene vigencia suficiente, el empleador puede apoyarse en ella; si no, debe certificarse una nueva LCA antes de presentar el I-129. Hay procesamiento prioritario (premium processing) disponible.
+El empleador presenta el Formulario I-129 para solicitar una extensión de la estadía H-1B1 con el mismo empleador. La presentación necesita una Solicitud de Condición Laboral (Labor Condition Application) certificada que cubra el nuevo período. Si la LCA usada para el primer año todavía tiene vigencia suficiente, el empleador puede apoyarse en ella; si no, debe certificarse una nueva LCA antes de presentar el I-129. Cada dos extensiones, la ley [exige una nueva LCA](https://www.law.cornell.edu/uscode/text/8/1184) antes de la siguiente, y una LCA presentada para una extensión no puede abarcar más de dos años. Si se presenta a partir del 9 de febrero de 2027 y se basa en la encuesta salarial del Departamento de Trabajo, se aplican [niveles salariales más altos](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm). USCIS [no ofrece procesamiento prioritario (premium processing)](https://www.uscis.gov/es/formularios/todos-los-formularios/como-solicito-el-servicio-de-procesamiento-prioritario) para la H-1B1, así que presente con tiempo y con toda la evidencia: USCIS ahora puede negar una extensión sin pedir antes lo que falta.
 
 Dos reglas hacen atractiva esta vía.
 
 ### La regla de los 240 días
 
-Si la extensión con el I-129 se presenta antes de que venza su I-94 actual, usted puede seguir trabajando para el mismo empleador, en las mismas condiciones, hasta 240 días después de la fecha de vencimiento del I-94 mientras USCIS decide el caso. Esta protección se extendió a los trabajadores H-1B1 por reglamento en 2017 y es la principal razón por la que los empleadores presentan dentro del país.
+Si la extensión con el I-129 se presenta antes de que venza su I-94 actual, usted puede seguir trabajando para el mismo empleador, en las mismas condiciones, hasta 240 días después de la fecha de vencimiento del I-94 mientras USCIS decide el caso. [Esta protección](https://www.law.cornell.edu/cfr/text/8/274a.12) cubre a los trabajadores H-1B1 desde febrero de 2016 y es la principal razón por la que los empleadores presentan dentro del país. Termina en cuanto USCIS notifica una negativa.
 
 ### Sin entrevista consular
 
 Una extensión dentro del país no lo pone frente a un funcionario consular, lo que importa a cualquiera cuyos planes migratorios se hayan complicado desde la última entrevista de visa.
 
-Los límites también son reales. Una extensión aprobada le da un nuevo I-94, no un nuevo sello de visa. La próxima vez que salga de Estados Unidos, necesitará una visa H-1B1 vigente para regresar, lo que de todos modos implica una solicitud consular. Y si viaja mientras la extensión está pendiente, necesitará una visa para volver y USCIS puede considerar abandonada la solicitud de extensión.
+Los límites también son reales. Una extensión aprobada le da un nuevo I-94, no un nuevo sello de visa. La próxima vez que salga de Estados Unidos, normalmente necesitará una visa H-1B1 vigente para regresar, lo que implica una solicitud consular si la suya ya venció. Y si viaja mientras la extensión está pendiente, necesitará una visa para volver y USCIS puede considerar abandonada la solicitud de extensión.
 
 ## Vía 2: Renovación en un consulado
 
-La alternativa es salir de Estados Unidos, solicitar una nueva visa H-1B1 con la LCA vigente y volver a entrar por otro año. Lleve la LCA, una carta del empleador que confirme la continuidad de su empleo y su salario actual, sus recibos de sueldo recientes y sus documentos tributarios más recientes que demuestren que se le pagó al menos el salario de la LCA. El consulado puede exigir o no una entrevista, según el consulado y la política vigente del Departamento de Estado.
+La alternativa es salir de Estados Unidos, solicitar una nueva visa H-1B1 con la LCA vigente y volver a entrar por otro año. Lleve la LCA, una carta del empleador que confirme la continuidad de su empleo y su salario actual, sus recibos de sueldo recientes y sus documentos tributarios más recientes que demuestren que se le pagó al menos el salario de la LCA. Cuente con una entrevista en persona: desde el 1 de octubre de 2025, [casi todos los solicitantes la necesitan](https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html), también en las renovaciones. Presente la solicitud en el país del que es ciudadano o en el que vive.
 
 La ventaja es un sello de visa que le permite viajar libremente durante el año siguiente. El riesgo es una retención 221(g) mientras usted está fuera del país, con su trabajo en espera. Elija esta vía cuando de todos modos pensaba viajar, su expediente es sencillo y tiene una cita confirmada antes de comprar los boletos. Nuestra guía para [solicitar la visa H-1B1](/es/como-solicitar-visa-h-1b1-paso-a-paso) describe el proceso consular paso a paso.
 
 ## Qué debe mantenerse igual y qué exige una nueva presentación
 
-Un aumento de sueldo en el mismo puesto, o un traslado dentro de la misma área metropolitana ya cubierta por la LCA, no requiere una nueva presentación. Sí la requieren una ocupación diferente, un lugar de trabajo fuera del área indicada en la LCA, una reducción de tiempo completo a medio tiempo o un cambio de empleador.
+Un aumento de sueldo en el mismo puesto, o un traslado dentro de la misma área metropolitana ya cubierta por la LCA, no requiere una nueva presentación. Aun así, el empleador debe publicar el aviso de la LCA en el nuevo lugar de trabajo a más tardar el día en que usted empiece allí. Sí requieren una nueva presentación una ocupación diferente, un lugar de trabajo fuera del área indicada en la LCA, una reducción de tiempo completo a medio tiempo o un cambio de empleador.
 
 Lo último exige especial cuidado. La H-1B1 no tiene regla de portabilidad. A diferencia de un trabajador H-1B, usted no puede empezar con un nuevo empleador cuando este presenta su petición. El nuevo empleador debe obtener la certificación de su propia LCA y, además, conseguir que USCIS apruebe una solicitud de cambio de empleador con el I-129 o enviarlo a usted a un consulado para obtener una nueva visa, y usted solo puede empezar después de que se complete una de esas vías. Nuestra página de [cambio y extensión de estatus](/es/practice-area/key-services/change-and-extension-of-status) explica cómo planificamos esos cambios.
 
@@ -60,7 +61,7 @@ Cada renovación es una nueva oportunidad para que un funcionario pregunte si su
 
 ## Si el empleo termina entre renovaciones
 
-Si su empleo termina antes de la próxima renovación, usted no queda fuera de estatus de inmediato. Los trabajadores H-1B1 y sus dependientes reciben un período de gracia de hasta 60 días, o hasta que venza el I-94 si eso ocurre antes, una vez por cada período de vigencia autorizado. Durante ese tiempo no puede trabajar, pero un nuevo empleador puede presentar una solicitud a su favor, usted puede solicitar el cambio a otro estatus o puede prepararse para salir del país. Presentar después de que termine el período de gracia es demasiado tarde.
+Si su empleo termina antes de la próxima renovación, usted normalmente no queda fuera de estatus de inmediato. Los trabajadores H-1B1 y sus dependientes pueden tener un período de gracia de hasta 60 días, o hasta que venza el I-94 si eso ocurre antes, una vez por cada período de vigencia autorizado. El Departamento de Seguridad Nacional (DHS) [propuso en septiembre de 2026](https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm) eliminarlo; a diciembre de 2026 la propuesta no es definitiva, así que confirme que el período de gracia todavía existe. Durante ese tiempo no puede trabajar, pero un nuevo empleador puede presentar una solicitud a su favor, usted puede solicitar el cambio a otro estatus o puede prepararse para salir del país. Por lo general, presentar después de que termine el período de gracia es demasiado tarde.
 
 ## Un calendario de renovación que funciona
 

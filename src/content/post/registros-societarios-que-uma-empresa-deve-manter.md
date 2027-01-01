@@ -11,6 +11,7 @@ tags:
   - Corporate Governance
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-28T17:50:26.529-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Checklist de registros societários para pequenas empresas"
   description: >-
@@ -26,7 +27,9 @@ Os registros societários que uma pequena empresa deve manter cabem em um fichá
 
 Guarde o ato constitutivo registrado (articles of incorporation, certificate of incorporation ou, no caso de uma LLC, articles of organization) com o carimbo ou a confirmação do estado, todas as alterações e o recibo ou a confirmação de cada uma. Guarde a carta do IRS que atribui o número de identificação do empregador (EIN) e qualquer opção tributária apresentada ao IRS, como o Form 2553 para o status de S corporation ou o Form 8832 para a opção de classificação da entidade.
 
-Acrescente o certificado de qualificação como empresa de outro estado (foreign qualification) de cada estado onde a empresa está registrada para operar e a declaração periódica ou o comprovante de taxa que cada estado exige. As corporations da Virginia entregam um relatório anual à State Corporation Commission, e as LLCs da Virginia pagam uma taxa anual de registro; as empresas de DC entregam um relatório bienal; as corporations e LLCs de New York entregam uma declaração bienal. Deixar de cumprir essas obrigações leva à perda da situação regular, e a reativação é um passo que um comprador ou credor vai notar. As exigências federais de declaração de beneficiário final (beneficial ownership) mudaram mais de uma vez; confirme a regra vigente para o seu tipo de entidade na data em que você estiver lendo este texto.
+Acrescente o certificado de qualificação como empresa de outro estado (foreign qualification) de cada estado onde a empresa está registrada para operar e a declaração periódica ou o comprovante de taxa que cada estado exige. As corporations da Virginia entregam um relatório anual à State Corporation Commission e pagam uma taxa anual de registro, e as LLCs da Virginia pagam apenas a taxa; as empresas de DC entregam um relatório bienal; as corporations e LLCs de New York entregam uma declaração bienal. Deixar de cumprir essas obrigações pode custar mais do que a situação regular. Se a taxa não for paga, uma [LLC da Virginia deixa de existir automaticamente](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1050.2/) no fim do terceiro mês após o vencimento. Uma corporation da Virginia deixa de existir no fim do quarto, mesmo que falte apenas o relatório anual. DC pode dissolver a empresa depois de uma notificação e New York a mostra como em atraso (past due). A reativação geralmente é possível, mas um comprador ou credor vai notá-la.
+
+Empresas constituídas nos Estados Unidos não declaram seus beneficiários finais ao [FinCEN](https://www.fincen.gov/boi): essa isenção é definitiva desde 14 de agosto de 2026. Uma empresa constituída em outro país ainda deve fazer a declaração em até 30 dias após o registro para operar em um estado, salvo se houver uma isenção, e uma LLC constituída em outro país e registrada em New York também apresenta uma declaração ao Department of State de New York.
 
 ## Documentos societários
 
@@ -52,15 +55,17 @@ Arquive as resoluções em ordem cronológica, com os documentos que elas aprova
 
 Os registros societários em sentido estrito terminam no livro de atas, mas uma empresa organizada para transações mantém a camada seguinte no mesmo sistema: cópias assinadas dos contratos relevantes, locações, documentos de empréstimo e apólices de seguro; licenças e alvarás de funcionamento com as datas de renovação; registros e contratos de cessão de PI; e documentos trabalhistas, incluindo cartas de oferta, cessões de invenções e o manual do empregado. Esse é o conjunto que o comprador pede no primeiro dia da due diligence, como descrito no nosso artigo sobre [o que a due diligence cobre na compra de uma empresa](/pt/due-diligence-na-compra-de-empresa), e tê-lo pronto encurta o processo.
 
+Guarde ali também as contas. Virginia, DC e New York exigem que toda corporation mantenha registros contábeis, e uma LLC constituída na Virginia ou em New York deve guardar as declarações de imposto de renda dos três anos mais recentes. A [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1028/) exige também as demonstrações financeiras desses mesmos anos, se a LLC as tiver.
+
 ## Por que os registros societários protegem os sócios
 
-A responsabilidade limitada depende de a empresa ser tratada como separada de seus sócios. Quando um credor pede a um tribunal que desconsidere a entidade e alcance os sócios pessoalmente (desconsideração da personalidade jurídica, ou piercing the corporate veil), o tribunal examina fatores que incluem se a empresa observou suas próprias formalidades, manteve registros, realizou as reuniões exigidas, manteve suas finanças separadas das finanças dos sócios e tinha capital adequado. Os critérios variam de estado para estado e nenhum documento ausente decide a questão sozinho, mas uma empresa sem atas, sem livro de registro e com contas misturadas entregou ao credor o seu melhor argumento.
+A responsabilidade limitada depende de a empresa ser tratada como separada de seus sócios. Quando um credor pede a um tribunal que desconsidere a entidade e alcance os sócios pessoalmente (desconsideração da personalidade jurídica, ou piercing the corporate veil), o tribunal examina fatores que incluem se a empresa observou suas próprias formalidades, manteve registros, realizou as reuniões exigidas, manteve suas finanças separadas das finanças dos sócios e tinha capital adequado. Os critérios variam de estado para estado e nenhum documento ausente decide a questão sozinho. Para uma LLC de DC, [a lei](https://code.dccouncil.gov/us/dc/council/code/sections/29-803.04) chega a dizer que a inobservância de formalidades não é fundamento para responsabilizar os membros. Ainda assim, uma empresa sem atas, sem livro de registro e com contas misturadas entregou ao credor o seu melhor argumento.
 
 Bons registros também importam nas disputas entre sócios. Quando um membro minoritário alega que a maioria agiu sem autorização, os consentimentos por escrito respondem à pergunta. Quando um espólio alega que o falecido tinha mais do que o livro de registro mostra, os contratos de subscrição respondem. É nos registros que as regras do direito societário se transformam em prova.
 
 Montar esse sistema é uma tarefa da fase de constituição que a equipe de [constituição e estruturação de empresas](/pt/practice-area/key-services/business-formation-structuring) da CLP inclui em toda nova entidade. Pôr os registros em dia depois é possível, geralmente por meio de um conjunto de resoluções de ratificação e de um livro de registro reconstruído, e vale a pena fazer isso antes do próximo financiamento ou venda, e não durante.
 
-Se os registros da sua empresa estão incompletos ou você não tem certeza do que deveria manter, uma consulta com a Capitol Law Partners pode montar ou pôr em dia o livro de atas. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se os registros da sua empresa estão incompletos ou você não tem certeza do que deveria manter, uma consulta no nosso [escritório de Herndon, Virginia](/pt/locations/herndon-va) pode montar ou pôr em dia o livro de atas. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

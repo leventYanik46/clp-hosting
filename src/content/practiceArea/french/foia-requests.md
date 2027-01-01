@@ -45,34 +45,34 @@ post:
 
     <h2>Quelle administration détient quels documents</h2>
     <ul>
-      <li><strong>L'USCIS</strong> détient le dossier d'étranger (Alien File, ou dossier A) : toutes les demandes et pétitions déposées auprès de l'ancien INS et de l'USCIS, les décisions, les notes d'entretien, les déclarations sous serment et les documents provenant d'autres services du DHS. Les demandes se font en ligne par le système FOIA de l'USCIS ou sur formulaire G-639.</li>
-      <li><strong>L'EOIR</strong> détient le dossier de procédure (Record of Proceedings) de chaque affaire devant le tribunal de l'immigration : la Notice to Appear, les pièces, les enregistrements des audiences, la décision du juge et tout acte déposé devant la Commission des recours en matière d'immigration (BIA). L'état d'avancement et les dates d'audience sont aussi consultables par le système automatisé d'information sur les dossiers de l'EOIR.</li>
+      <li><strong>L'USCIS</strong> détient le dossier d'étranger (Alien File, ou dossier A) : les demandes et pétitions déposées auprès de l'ancien INS et de l'USCIS, les décisions, les notes d'entretien, les déclarations sous serment et les documents provenant d'autres services du DHS. Depuis le 22 janvier 2026, l'USCIS, le CBP et l'ICE <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23783.htm">n'acceptent en général que les demandes en ligne</a>, avec des exceptions limitées, par exemple pour les personnes incarcérées. Pour l'USCIS, il s'agit du <a href="https://www.uscis.gov/records/request-records-through-the-freedom-of-information-act-or-privacy-act">système FOIA accessible depuis un compte USCIS en ligne</a>, et non plus d'un formulaire G-639 envoyé par courrier.</li>
+      <li><strong>L'EOIR</strong> détient le dossier de procédure (Record of Proceedings) de chaque affaire devant le tribunal de l'immigration : la Notice to Appear, les pièces, les enregistrements des audiences, la décision du juge et tout acte déposé devant la Commission des recours en matière d'immigration (BIA). Si votre affaire est en cours, vous ou l'avocat constitué au dossier pouvez <a href="https://www.justice.gov/eoir/ROPrequest">demander une copie directement au tribunal de l'immigration ou à la Commission</a>, sans FOIA. Une affaire close exige souvent une demande FOIA auprès de l'EOIR. L'état d'avancement et les dates d'audience sont aussi consultables par le système automatisé d'information sur les dossiers de l'EOIR.</li>
       <li><strong>Le CBP</strong> détient les relevés d'entrée et de sortie, l'historique des I-94, les dossiers d'inspection, y compris les notes d'inspection secondaire, et les documents relatifs à l'expulsion accélérée et au retrait de la demande d'admission. L'historique récent des I-94 est disponible en ligne ; les documents plus anciens exigent une demande FOIA.</li>
       <li><strong>L'ICE</strong> détient les dossiers de détention, le procès-verbal d'étranger expulsable ou interdit de territoire sur formulaire I-213, les mandats, les demandes de maintien en détention (detainers) et l'historique des mesures d'exécution.</li>
-      <li><strong>Le Département d'État</strong> détient les dossiers de visa, confidentiels en vertu de l'article 222(f) de l'INA. Il ne communique généralement que les documents que vous avez vous-même fournis et retient les notes des agents consulaires et les motifs d'un refus.</li>
+      <li><strong>Le Département d'État</strong> détient les dossiers de visa, confidentiels en vertu de l'article 222(f) de l'INA. Il ne communique généralement que les documents que vous avez fournis et la correspondance échangée avec vous, et retient les notes des agents consulaires et les motifs d'un refus.</li>
       <li><strong>Le FBI</strong> fournit l'Identity History Summary, un relevé fondé sur les empreintes digitales des arrestations et des suites judiciaires signalées au FBI, à demander directement au FBI avec les empreintes.</li>
     </ul>
 
     <h2>Filières de traitement et traitement accéléré</h2>
-    <p>L'USCIS répartit les demandes en trois filières : les demandes simples, les demandes complexes comme un dossier A complet, et une filière accélérée pour les personnes ayant une audience programmée devant un juge de l'immigration, qui exige la preuve de la procédure en cours, comme la Notice to Appear ou une convocation à l'audience. La réglementation du DHS permet aussi un traitement accéléré lorsqu'un retard menacerait la vie ou la sécurité ou entraînerait la perte de droits procéduraux substantiels. La loi accorde aux administrations 20 jours ouvrables pour répondre, prorogeables de 10 jours dans des circonstances inhabituelles, mais les demandes complexes prennent couramment des mois.</p>
+    <p>L'USCIS répartit les demandes en trois filières : les demandes simples, les demandes complexes comme un dossier A complet, et une filière accélérée pour les personnes ayant une audience programmée devant un juge de l'immigration, qui exige la preuve de l'audience à venir, comme la Notice to Appear ou une convocation à l'audience. La réglementation du DHS permet aussi un traitement accéléré lorsqu'un retard menacerait la vie ou la sécurité ou entraînerait la perte de droits procéduraux substantiels. <a href="https://www.law.cornell.edu/uscode/text/5/552">La loi</a> accorde aux administrations 20 jours ouvrables pour répondre, prorogeables de 10 jours ouvrables dans des circonstances inhabituelles, mais les demandes portant sur un dossier complet prennent souvent plus de temps que la loi ne le permet.</p>
 
     <h2>Le Privacy Act, le consentement et les dossiers de tiers</h2>
-    <p>Vous avez droit à vos propres dossiers, mais une administration ne communiquera pas les dossiers concernant une autre personne sans son consentement écrit, signé sous peine de parjure ou certifié par un notaire, ou sans la preuve de son décès. C'est important lorsqu'une affaire dépend du dossier d'un parent ou d'un conjoint. Nous préparons le consentement et le formulaire G-28 afin que les documents soient transmis directement au cabinet.</p>
+    <p>Vous pouvez demander vos propres dossiers, mais une administration ne communique en principe pas les dossiers concernant une autre personne sans son consentement écrit, signé sous peine de parjure ou certifié par un notaire, ou sans la preuve de son décès. C'est important lorsqu'une affaire dépend du dossier d'un parent ou d'un conjoint. Nous préparons le consentement et le formulaire G-28 afin que les documents soient transmis directement au cabinet. La demande n'est pas anonyme. Vous devez indiquer votre nom, votre adresse actuelle, ainsi que votre date et votre lieu de naissance, et l'<a href="https://www.govinfo.gov/content/pkg/FR-2014-02-04/html/2014-02206.htm">avis de confidentialité du DHS relatif aux dossiers FOIA</a> permet au DHS de communiquer ces informations à ses services chargés du contrôle de l'immigration. Si une ancienne mesure d'expulsion peut exister à votre encontre, parlez à un avocat avant de déposer la demande.</p>
 
     <h2>Quand l'administration ne répond pas : le contentieux FOIA</h2>
-    <p>Si une administration ne respecte pas le délai légal, vous êtes réputé avoir épuisé les voies de recours administratives et pouvez agir devant le tribunal fédéral de district en vertu du 5 U.S.C. 552(a)(4)(B). Le tribunal peut ordonner la communication, examiner les documents retenus et accorder le remboursement des honoraires d'avocat lorsque le demandeur obtient gain de cause pour l'essentiel. Le contentieux FOIA et le <a href="/fr/practice-area/key-services/immigration-mandamus">mandamus</a> sont des outils voisins : la FOIA impose la communication des documents, le mandamus impose une décision sur une demande retardée, et les documents obtenus par la FOIA montrent souvent si une action en mandamus est judicieuse. Lorsqu'un client est détenu, le dossier constitue aussi le fondement d'une requête en <a href="/fr/practice-area/key-services/habeas-corpus">habeas corpus</a>.</p>
+    <p>Si une administration ne respecte pas le délai légal et n'a toujours pas statué lorsque vous saisissez le tribunal, vous êtes réputé avoir épuisé les voies de recours administratives et pouvez agir devant le tribunal fédéral de district en vertu du 5 U.S.C. 552(a)(4)(B). Le tribunal peut ordonner la communication, examiner les documents retenus et accorder le remboursement des honoraires d'avocat lorsque le demandeur obtient gain de cause pour l'essentiel. Le contentieux FOIA et le <a href="/fr/practice-area/key-services/immigration-mandamus">mandamus</a> sont des outils voisins : la FOIA impose la communication des documents, le mandamus impose une décision sur une demande retardée, et les documents obtenus par la FOIA montrent souvent si une action en mandamus est judicieuse. Lorsqu'un client est détenu, le dossier constitue aussi le fondement d'une requête en <a href="/fr/practice-area/key-services/habeas-corpus">habeas corpus</a>.</p>
 
     <h2>Lire et exploiter les résultats</h2>
     <p>Les documents communiqués forment un volumineux fichier électronique, souvent en désordre et largement caviardé. Nous l'indexons, établissons une chronologie des entrées, des dépôts et des décisions, et la comparons à votre récit. Les résultats sont ensuite mis à profit :</p>
     <ul>
       <li><strong>Naturalisation.</strong> Vérifier les dates du dossier de carte verte (green card), les déclarations antérieures sous serment et toute question de bonne moralité avant le dépôt d'un N-400. Voir <a href="/fr/practice-area/key-services/citizenship-and-naturalization">citoyenneté et naturalisation</a>.</li>
       <li><strong>Dérogations.</strong> Identifier le motif exact d'interdiction de territoire, les mesures d'expulsion antérieures et les constatations de fraude ou de fausse déclaration auxquelles une dérogation doit répondre.</li>
-      <li><strong>Asile.</strong> Retrouver les déclarations sous serment faites à la frontière et les notes de l'entretien de crainte fondée (credible fear) afin que la déclaration soit cohérente avec elles.</li>
+      <li><strong>Asile.</strong> Retrouver les déclarations sous serment faites à la frontière et les notes de l'entretien de crainte crédible (credible fear) afin que la déclaration soit cohérente avec elles.</li>
       <li><strong>Défense contre l'expulsion.</strong> Vérifier les allégations de la Notice to Appear, prouver la manière dont les convocations ont été notifiées et retrouver les décisions antérieures auxquelles une <a href="/fr/practice-area/key-services/bia-appeals-and-motions">requête en réouverture</a> doit répondre. Notre équipe de <a href="/fr/practice-area/key-services/removal-defense">défense contre l'expulsion</a> s'appuie sur le dossier dans chaque affaire.</li>
     </ul>
 
     <h2>Caviardages et recours administratifs</h2>
-    <p>Les administrations retiennent des documents en invoquant les exceptions prévues par la FOIA, le plus souvent les notes des agents et les délibérations internes, les données personnelles de tiers et les techniques des services répressifs. Certains caviardages sont injustifiés, et une réponse « aucun document » (no records) est parfois erronée, souvent parce que le numéro A a été mal saisi ou que la demande a été adressée au mauvais service. Vous pouvez former un recours administratif, en général dans les 90 jours suivant la réponse, et la lettre de l'administration indique le délai exact.</p>
+    <p>Les administrations retiennent des documents en invoquant les exceptions prévues par la FOIA, le plus souvent les notes des agents et les délibérations internes, les données personnelles de tiers et les techniques des services répressifs. Certains caviardages sont injustifiés, et une réponse « aucun document » (no records) est parfois erronée, souvent parce que le numéro A a été mal saisi ou que la demande a été adressée au mauvais service. Vous pouvez former un recours administratif. Pour l'USCIS, le CBP et l'ICE, il doit être envoyé <a href="https://www.law.cornell.edu/cfr/text/6/5.8">dans les 90 jours ouvrables</a> suivant la date de la réponse, et pour l'EOIR, dans les 90 jours calendaires. La lettre de l'administration indique le délai ; fiez-vous à cette lettre.</p>
 
     <h2>Pourquoi Capitol Law Partners</h2>
     <p><a href="/fr/our-team/cagatay">Cagatay Ersoy</a>, fondateur et associé gérant de Capitol Law Partners, est diplômé de la Columbia Law School ; sa pratique couvre l'immigration familiale et professionnelle ainsi que le droit des affaires. Nos avocats et notre équipe travaillent en anglais, turc, espagnol, portugais et français. Depuis nos bureaux de <a href="/fr/locations/washington-dc">Washington, DC</a>, de <a href="/fr/locations/herndon-va">Herndon, en Virginie</a> et de <a href="/fr/locations/new-york">New York</a>, nous traitons les demandes de documents de clients partout aux États-Unis et à l'étranger.</p>
@@ -92,22 +92,22 @@ faq:
       d'immigration, il s'agit généralement de votre dossier A de l'USCIS, du
       dossier du tribunal de l'immigration détenu par l'EOIR, des relevés
       d'entrée et de sortie du CBP, des dossiers de détention et d'exécution
-      de l'ICE, et des dossiers de visa du Département d'État. Plusieurs
-      administrations acceptent les demandes en ligne, et les résultats sont
-      transmis par voie électronique.
+      de l'ICE, et des dossiers de visa du Département d'État. L'USCIS, le
+      CBP et l'ICE n'acceptent désormais en général que les demandes en ligne,
+      et les résultats sont le plus souvent transmis par voie électronique.
   - question: Combien de temps prend une demande FOIA auprès de l'USCIS ?
     answer: >-
       La loi exige une réponse dans les 20 jours ouvrables, prorogeables de 10
-      jours, mais les demandes complexes portant sur un dossier A complet
-      prennent couramment des mois à l'USCIS. Les demandes des personnes ayant
-      une audience programmée devant le tribunal de l'immigration sont placées
-      dans une filière accélérée et avancent plus vite, à condition de joindre
-      la preuve de l'audience. Si l'administration ne respecte pas le délai,
-      vous êtes réputé avoir épuisé les voies de recours administratives et
+      jours ouvrables, mais les demandes portant sur un dossier A complet
+      prennent souvent plus de temps à l'USCIS. L'USCIS donne la priorité aux
+      personnes ayant une audience programmée devant le tribunal de
+      l'immigration, à condition de joindre la preuve de l'audience. Si
+      l'administration dépasse le délai et n'a toujours pas statué lorsque vous
+      saisissez le tribunal, vous êtes réputé avoir épuisé les voies de recours administratives et
       pouvez agir devant un tribunal fédéral.
   - question: Puis-je demander le dossier d'immigration d'une autre personne ?
     answer: >-
-      Uniquement avec le consentement écrit de cette personne, signé sous
+      En principe, uniquement avec le consentement écrit de cette personne, signé sous
       peine de parjure ou certifié par un notaire, ou avec la preuve de son
       décès. La question se pose souvent lorsque la revendication de
       citoyenneté d'un enfant dépend du dossier de naturalisation d'un parent,
@@ -116,17 +116,20 @@ faq:
       soient envoyés directement au cabinet.
   - question: Une demande FOIA va-t-elle signaler ma présence aux autorités de l'immigration ?
     answer: >-
-      Une demande FOIA est une demande de documents ordinaire traitée par un
-      service FOIA distinct ; ce n'est ni une demande de bénéfice ni un aveu
-      concernant votre statut. Chaque demande comporte toutefois des
-      informations d'identification ; nous examinons donc votre situation
-      avant le dépôt, y compris la possibilité qu'une mesure d'expulsion
-      antérieure existe. Dans la plupart des cas, savoir ce que contient le
-      dossier est bien plus sûr que de deviner.
+      C'est possible. La demande FOIA est traitée par un service FOIA distinct ;
+      ce n'est ni une demande de bénéfice ni un aveu concernant votre statut.
+      Mais vous devez indiquer votre nom, votre adresse actuelle, ainsi que
+      votre date et votre lieu de naissance, et l'avis de confidentialité du DHS
+      relatif aux dossiers FOIA permet au DHS de communiquer ces informations à
+      ses services chargés du contrôle de l'immigration. Si vous n'avez pas de
+      statut légal, ou si une mesure d'expulsion antérieure peut exister, parlez
+      à un avocat avant de déposer la demande. L'USCIS accepte l'adresse de
+      votre avocat comme adresse actuelle si elle est certifiée par un notaire
+      ou déclarée sous peine de parjure.
   - question: Que contient un dossier A ?
     answer: >-
       Le dossier d'étranger (Alien File) est le dossier principal que l'USCIS
-      tient sur une personne. Il comprend généralement toutes les demandes et
+      tient sur une personne. Il comprend généralement les demandes et
       pétitions déposées auprès de l'ancien INS ou de l'USCIS, les avis et
       décisions, les notes d'entretien, les déclarations sous serment, les
       données biométriques, les copies de passeports et de visas, les Notices
@@ -138,13 +141,14 @@ faq:
       En général, non. Les dossiers de visa sont confidentiels en vertu de
       l'article 222(f) de l'INA, et le Département d'État ne communique
       généralement que les documents que vous avez fournis, comme votre DS-160
-      ou DS-260, en retenant les notes de l'agent et les motifs internes. Une
+      ou DS-260, et la correspondance échangée avec vous, en retenant les notes de l'agent et les motifs internes. Une
       demande FOIA peut néanmoins confirmer ce qui a été fourni et à quelle
       date, ce qui aide pour une dérogation ou une demande ultérieure.
   - question: Que faire en cas de réponse « aucun document » ou de caviardages importants ?
     answer: >-
       Former un recours administratif dans le délai indiqué dans la lettre de
-      l'administration, en général 90 jours. Une réponse « aucun document »
+      l'administration : 90 jours ouvrables pour l'USCIS, le CBP et l'ICE, 90
+      jours calendaires pour l'EOIR. Une réponse « aucun document »
       résulte souvent d'un numéro A mal saisi, d'une orthographe différente du
       nom ou d'une demande adressée à la mauvaise administration ; nous
       corrigeons et déposons de nouveau la demande. Si les caviardages

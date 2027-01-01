@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/signing-documents-desk.jpg
 publishDate: 2026-09-22T16:58:00.579-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Clause de limitation de responsabilité et indemnisation"
   description: >-
@@ -26,7 +27,7 @@ Une clause de limitation de responsabilité tient généralement en trois phrase
 
 Le plafond fixe le montant maximal qu'une partie peut être condamnée à payer au titre des réclamations découlant du contrat, quelle que soit l'ampleur de la perte réelle. Les structures les plus courantes sont un plafond égal aux honoraires payés ou dus au cours des douze mois précédant la réclamation, un montant fixe en dollars ou un multiple des honoraires annuels. Les fournisseurs préfèrent le plafond fondé sur les honoraires, car il évolue avec l'opération. Les clients préfèrent un montant fixe ou un multiple, car pour un logiciel bon marché qui héberge des données de clients, un plafond fondé sur les honoraires n'a aucun sens.
 
-La formule « découlant du présent contrat ou s'y rapportant » (arising out of or relating to this Agreement) englobe aussi bien les réclamations contractuelles que délictuelles ou fondées sur la loi. Un plafond « global » (aggregate) s'applique à l'ensemble des réclamations pendant toute la durée du contrat ; un plafond « par réclamation » (per claim) se réinitialise à chaque fois.
+La formule « découlant du présent contrat ou s'y rapportant » (arising out of or relating to this Agreement) vise à englober aussi bien les réclamations contractuelles que délictuelles ou fondées sur la loi, même si le droit ne permet pas de limiter toutes les réclamations. Un plafond « global » (aggregate) s'applique à l'ensemble des réclamations pendant toute la durée du contrat ; un plafond « par réclamation » (per claim) se réinitialise à chaque fois.
 
 ## La renonciation aux dommages consécutifs
 
@@ -62,11 +63,11 @@ Une partie ne devrait pas accepter une exposition qu'elle ne peut pas assurer, e
 
 ## Les limites de la force exécutoire
 
-Les tribunaux font généralement respecter les clauses de limitation de responsabilité entre parties commerciales averties. Les limites relèvent de l'ordre public et varient selon les États. De nombreux États, dont New York, refusent d'appliquer une clause qui protège une partie contre les conséquences de sa propre faute lourde, de sa faute intentionnelle ou de sa fraude, quelle que soit la rédaction du contrat. Les clauses imposées à une partie qui n'avait aucune capacité de négociation s'exposent à une contestation pour caractère abusif (unconscionability). Et un plafond qui ne laisse à une partie aucun recours significatif peut être attaqué au motif que le recours exclusif prévu par le contrat a manqué son objectif essentiel (failure of essential purpose).
+Les tribunaux font généralement respecter les clauses de limitation de responsabilité entre parties commerciales averties. Les limites viennent de la loi et de l'ordre public et varient selon les États. À New York, par exemple, une clause qui exclut la responsabilité ou la [plafonne à une somme symbolique](https://www.law.cornell.edu/nyctap/079_0540.htm) ne protège pas une partie contre les conséquences de sa propre faute lourde, de sa faute intentionnelle ou de sa fraude, quelle que soit la rédaction du contrat. Dans les contrats de construction, la [Virginie](https://law.lis.virginia.gov/vacode/title11/chapter1/section11-4.1/) et [New York](https://www.nysenate.gov/legislation/laws/GOB/5-322.1) frappent de nullité la clause qui fait payer à l'entrepreneur les blessures ou les dommages causés par la négligence de l'autre partie. Les clauses imposées à une partie qui n'avait aucune capacité de négociation peuvent s'exposer à une contestation pour caractère abusif (unconscionability). Et un plafond qui ne laisse à une partie aucun recours significatif peut être attaqué au motif que le recours exclusif prévu par le contrat a manqué son objectif essentiel (failure of essential purpose).
 
-En pratique, un plafond clairement rédigé et assorti d'exceptions raisonnables tient. Lorsqu'un manquement survient, c'est la première clause que lit l'avocat, ce qui explique pourquoi notre article sur [ce qu'il faut faire lorsque l'autre partie ne respecte pas le contrat](/fr/inexecution-du-contrat-que-faire) commence par elle, et pourquoi notre équipe de [révision de contrats et conseil exécutif](/fr/practice-area/key-services/contract-review-and-executive-counsel) la signale à chaque relecture.
+En pratique, un plafond clairement rédigé et assorti d'exceptions raisonnables tient généralement. Lorsqu'un manquement survient, c'est la première clause que lit l'avocat, ce qui explique pourquoi notre article sur [ce qu'il faut faire lorsque l'autre partie ne respecte pas le contrat](/fr/inexecution-du-contrat-que-faire) commence par elle, et pourquoi notre équipe de [révision de contrats et conseil exécutif](/fr/practice-area/key-services/contract-review-and-executive-counsel) la signale à chaque relecture.
 
-Si les clauses de responsabilité et d'indemnisation d'une contrepartie ne correspondent pas au risque que vous prenez réellement, Capitol Law Partners peut les restructurer pour que le plafond, les exceptions et l'indemnisation vous protègent ensemble. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si les clauses de responsabilité et d'indemnisation d'une contrepartie ne correspondent pas au risque que vous prenez réellement, apportez le projet à notre [bureau de New York](/fr/locations/new-york). Nous pouvons les restructurer pour que le plafond, les exceptions et l'indemnisation vous protègent ensemble. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

@@ -11,6 +11,7 @@ tags:
   - EB-5
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-09-25T14:24:27.674-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-5 centre régional ou direct : emplois, contrôle, risque"
   description: >-
@@ -24,17 +25,19 @@ Le choix entre un EB-5 en centre régional (regional center) ou un investissemen
 
 ## Comment fonctionne chaque structure
 
-Dans un EB-5 direct, vous créez ou rachetez une nouvelle entreprise commerciale, investissez vous-même le capital, participez à sa gestion et embauchez au moins dix salariés admissibles à temps plein. Vous déposez le formulaire I-526. L'entreprise vous appartient, et sa réussite ou son échec dépend largement de vous.
+Dans un EB-5 direct, vous créez ou rachetez une nouvelle entreprise commerciale, investissez vous-même le capital, participez à sa gestion et embauchez au moins dix salariés admissibles à temps plein. Vous déposez le formulaire I-526. Par cette voie, vous ne pouvez pas mettre votre argent en commun avec d'autres investisseurs EB-5 : hors d'un centre régional, l'USCIS [rejette les pétitions groupées (pooled)](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/eb-5-questions-and-answers-updated-dec-2023). L'entreprise vous appartient, et sa réussite ou son échec dépend largement de vous.
 
-Dans un EB-5 en centre régional, un centre régional désigné par l'USCIS parraine un projet. Les investisseurs deviennent généralement associés commanditaires (limited partners) d'une nouvelle entreprise commerciale qui réunit leurs capitaux et les prête à une entité créatrice d'emplois, ou les y investit, par exemple un promoteur hôtelier ou immobilier. Vous déposez le formulaire I-526E. Le programme des centres régionaux a été reconduit par l'EB-5 Reform and Integrity Act de 2022 et court, à la date de rédaction, jusqu'au 30 septembre 2027.
+Dans un EB-5 en centre régional, un centre régional désigné par l'USCIS parraine un projet. Les investisseurs deviennent généralement associés commanditaires (limited partners) d'une nouvelle entreprise commerciale qui réunit leurs capitaux et les prête à une entité créatrice d'emplois, ou les y investit, par exemple un promoteur hôtelier ou immobilier. Vous déposez le formulaire I-526E, une fois que le centre a déposé le formulaire I-956F pour le projet.
+
+Le programme des centres régionaux a une date de fin. [La loi](https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partI-sec1153.htm) prévoit ces visas jusqu'au 30 septembre 2027, sauf si le Congrès prolonge le programme. S'il expire, l'USCIS doit continuer à traiter les pétitions déposées au plus tard le 30 septembre 2026. Une pétition en centre régional déposée aujourd'hui n'a pas cette garantie. La voie directe n'a pas de date de fin.
 
 Notre page consacrée au [visa d'investisseur EB-5](/fr/practice-area/key-services/eb-5-green-card) explique comment nous évaluons l'une ou l'autre structure avant que vous ne vous engagiez.
 
 ## Le calcul des emplois : la différence décisive
 
-Dans un investissement direct, les dix emplois doivent être des emplois directs : des salariés W-2 de l'entreprise ou de ses filiales à 100 %, travaillant au moins 35 heures par semaine. Les prestataires indépendants ne comptent pas. Vous, votre famille et les salariés sous statut de non-immigrant ne comptez pas davantage. Pour de nombreuses petites entreprises, dix embauches W-2 à temps plein représentent un véritable défi, et les preuves sont réexaminées lorsque vous demandez la levée des conditions.
+Dans un investissement direct, les dix emplois doivent être des emplois directs : des salariés W-2 de l'entreprise ou de ses filiales à 100 %, travaillant au moins 35 heures par semaine. Les prestataires indépendants ne comptent pas. Vous, votre conjoint, vos enfants et les salariés sous statut de non-immigrant ne comptez pas davantage. Si vous rachetez une société existante, son personnel ne compte pas non plus, sauf s'il s'agit d'une entreprise en difficulté (troubled business). Pour de nombreuses petites entreprises, dix embauches W-2 à temps plein représentent un véritable défi, et les preuves sont réexaminées lorsque vous demandez la levée des conditions.
 
-Dans un projet de centre régional, les emplois peuvent être comptabilisés indirectement. Un économiste utilise un modèle entrées-sorties reconnu pour estimer les emplois créés par les dépenses du projet, y compris les emplois chez les fournisseurs et ceux soutenus par les dépenses locales des travailleurs. Un grand projet de construction réunissant de nombreux investisseurs peut ainsi démontrer suffisamment d'emplois modélisés pour couvrir chacun d'eux, même si peu de personnes figurent finalement sur la liste de paie du projet lui-même.
+Dans un projet de centre régional, jusqu'à 90 % des emplois exigés peuvent être comptabilisés indirectement. Un économiste utilise un modèle entrées-sorties reconnu pour estimer les emplois créés par les dépenses du projet, y compris les emplois chez les fournisseurs et ceux soutenus par les dépenses locales des travailleurs. Un grand projet de construction réunissant de nombreux investisseurs peut ainsi démontrer suffisamment d'emplois modélisés pour couvrir chacun d'eux, même si peu de personnes figurent finalement sur la liste de paie du projet lui-même.
 
 C'est cette souplesse qui explique la prédominance des centres régionaux dans l'investissement EB-5. Elle signifie aussi que votre green card dépend du rapport de l'économiste et du fait que le projet dépense ce qu'il a promis de dépenser.
 
@@ -46,7 +49,7 @@ L'investissement en centre régional convient aux investisseurs passifs. En tant
 
 ## Risque et restitution du capital
 
-Les deux structures exigent que votre capital soit exposé au risque. Aucune offre EB-5 légitime ne peut garantir un rendement ni promettre le remboursement de votre argent selon un calendrier fixe.
+Les deux structures exigent que votre capital soit exposé au risque pendant au moins deux ans. Il ne compte pas si le contrat garantit un rendement ou vous donne le droit d'être remboursé ou de faire racheter votre part, même si le paiement dépend de la trésorerie disponible.
 
 Les risques sont de nature différente. Dans un investissement direct, le risque est que votre entreprise ne donne pas les résultats attendus et que vous ne puissiez pas créer ou maintenir les emplois. Dans un projet de centre régional, les risques tiennent au promoteur, aux retards de construction, à un projet qui ne lève pas la totalité de ses capitaux, et à un prêt remboursé en retard ou pas du tout. La loi de 2022 a ajouté des obligations de conformité, de déclaration et d'audit pour les centres régionaux, mais elle ne supprime pas le risque d'investissement. Lisez les documents d'offre avec un conseiller financier indépendant, en plus d'un avocat en immigration.
 

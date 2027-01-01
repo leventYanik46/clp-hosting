@@ -11,6 +11,7 @@ tags:
   - Real Estate Contracts
 image: ~/assets/images/practice-areas/real-estate-contract-signing.jpg
 publishDate: 2026-09-17T17:39:56.769-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lettre d'intention immobilière : est-elle contraignante ?"
   description: >-
@@ -36,7 +37,7 @@ Certaines clauses ne fonctionnent que si elles sont exécutoires, et la LOI doit
 - l'accès au bien pour les inspections, avec assurance et indemnisation en cas de dommage ;
 - la loi applicable, et la date à laquelle la lettre expire si elle n'est pas contresignée.
 
-L'engagement exprès de négocier de bonne foi constitue un cas intermédiaire. Certains tribunaux le font exécuter comme une obligation contraignante de tenter d'aboutir, sans obliger l'une ou l'autre partie à conclure, et la sanction de sa violation est incertaine. Ne l'incluez que si vous comprenez qu'il peut ouvrir une action à l'autre partie si vous vous retirez pour des raisons qu'elle juge illégitimes.
+L'engagement exprès de négocier de bonne foi constitue un cas intermédiaire. Certains tribunaux le font exécuter comme une obligation contraignante de tenter d'aboutir, sans obliger l'une ou l'autre partie à conclure, et la sanction de sa violation est incertaine. En Virginie, en revanche, un simple accord de négocier plus tard, même de bonne foi, n'est [généralement pas exécutoire](https://www.vacourts.gov/opinions/opnscvwp/1150522.pdf). N'incluez un tel engagement que si vous comprenez qu'il peut ouvrir une action à l'autre partie si vous vous retirez pour des raisons qu'elle juge illégitimes.
 
 ## Les points clés à arrêter
 
@@ -44,13 +45,13 @@ La valeur de la LOI tient au règlement des points difficiles à rouvrir par la 
 
 ## Comment une lettre d'intention devient un contrat par accident
 
-Le risque tient généralement au comportement des parties et à un suivi négligent plutôt qu'à la LOI elle-même. Une lettre comportant toutes les conditions essentielles, sans clause de non-engagement et signée des deux parties ressemble à un contrat. Une chaîne d'e-mails dans laquelle une partie répond « d'accord » aux conditions finales de l'autre peut constituer un écrit signé. Le plus dangereux reste l'exécution : un acheteur qui verse un dépôt, commence les inspections et commande un relevé de géomètre, pendant que le vendeur retire le bien du marché et commence à déplacer des locataires, a donné à un tribunal des raisons de conclure que les deux parties considéraient l'accord comme conclu. Si les parties veulent que le contrat définitif soit le seul contrat, elles doivent se comporter en conséquence, et le contrat définitif doit préciser qu'il remplace entièrement la LOI.
+Le risque tient généralement au comportement des parties et à un suivi négligent plutôt qu'à la LOI elle-même. Une lettre comportant toutes les conditions essentielles, sans clause de non-engagement et signée des deux parties ressemble à un contrat. Une chaîne d'e-mails dans laquelle une partie répond « d'accord » aux conditions finales de l'autre peut constituer un écrit signé. Le plus dangereux reste l'exécution : un acheteur qui verse un dépôt, commence les inspections et commande un relevé de géomètre, pendant que le vendeur retire le bien du marché et commence à déplacer des locataires, peut donner à un tribunal des raisons de conclure que les deux parties considéraient l'accord comme conclu. Si les parties veulent que le contrat définitif soit le seul contrat, elles doivent se comporter en conséquence, et le contrat définitif doit préciser qu'il remplace entièrement la LOI.
 
 ## De la lettre d'intention au contrat d'achat
 
 Une fois la LOI signée, l'avocat de l'acheteur rédige généralement le contrat d'achat en s'appuyant sur la LOI comme feuille de conditions et en complétant ce que celle-ci laissait ouvert : les déclarations et garanties, les recours en cas de manquement, le mécanisme des [conditions suspensives du contrat](/fr/conditions-suspensives-contrat-immobilier), les documents à remettre lors de la clôture et la procédure d'objection sur le titre. La période d'étude prévue par la LOI doit être assez longue pour couvrir la [due diligence que le bien exige](/fr/due-diligence-immobilier-commercial-checklist), car une LOI qui promet une période courte rend difficile la négociation d'une période plus longue dans le contrat. Notre pratique en [acquisitions, location et développement immobilier](/fr/practice-area/key-services/property-acquisitions-leasing-development) coordonne ce calendrier afin que les points clés de la lettre se retrouvent intacts dans le contrat.
 
-Si vous avez une LOI sous les yeux et ne savez pas avec certitude quelles parties vous engagent, une consultation avec Capitol Law Partners permet de l'annoter avant votre signature. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous avez une LOI sous les yeux et ne savez pas avec certitude quelles parties vous engagent, une consultation à notre [bureau de Herndon, en Virginie](/fr/locations/herndon-va), permet de l'annoter avant votre signature. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-09-11T17:53:05.603-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Relire un contrat avant de le signer : une méthode"
   description: >-
@@ -36,7 +37,7 @@ Soyez attentif aux termes définis. Un mot qui commence par une majuscule signif
 
 ## Vérifier la durée, les renouvellements et les sorties
 
-Repérez la durée initiale, puis la manière dont le contrat prend fin. De nombreux contrats commerciaux se renouvellent automatiquement, sauf si une partie donne un préavis dans un délai déterminé, souvent 60 ou 90 jours avant la date de renouvellement. Manquez ce délai et vous êtes engagé pour une année de plus. Notez si le prix peut augmenter au renouvellement, et dans quelle mesure.
+Repérez la durée initiale, puis la manière dont le contrat prend fin. De nombreux contrats commerciaux se renouvellent automatiquement, sauf si une partie donne un préavis dans un délai déterminé, souvent 60 ou 90 jours avant la date de renouvellement. Manquez ce délai et vous êtes généralement engagé pour une nouvelle période. Le droit des États protège certains acheteurs. Dans le district de Columbia, par exemple, la clause de renouvellement d'un contrat dont la durée initiale est d'au moins 12 mois peut être [nulle si le vendeur ne vous a pas averti entre 30 et 60 jours avant la date limite de résiliation](https://code.dccouncil.gov/us/dc/council/code/sections/28A-203). La Virginie a des règles de renouvellement qui couvrent les consommateurs et certaines petites entreprises, et New York en a une pour les contrats de service, d'entretien ou de réparation de biens. Voyez-y un dernier recours et notez la date dans votre agenda. Notez si le prix peut augmenter au renouvellement, et dans quelle mesure.
 
 Comparez ensuite les droits de résiliation. Pouvez-vous résilier sans motif ? L'autre partie le peut-elle ? Avec quel préavis, et moyennant quelle indemnité ? Si seule l'autre partie peut se retirer librement, cette asymétrie mérite d'être soulevée. Lisez la clause de résiliation pour manquement pour le délai de régularisation et les modalités de notification, et la clause relative aux effets de la résiliation pour ce qu'il advient de vos données, de vos honoraires payés d'avance et de toute assistance à la transition. Un contrat dans lequel il est facile d'entrer et difficile de sortir est un contrat que vous relisez pour de mauvaises raisons. Pour les accords structurés en contrat-cadre assorti de cahiers des charges distincts, consultez notre article sur [l'articulation entre contrat-cadre de services (MSA) et cahier des charges](/fr/contrat-cadre-msa-et-cahier-des-charges) pour les questions de priorité à vérifier.
 
@@ -61,7 +62,7 @@ Classez les points selon ce qu'ils pourraient réellement coûter. Le premier gr
 
 Tous les contrats n'exigent pas un avocat, et le coût de la relecture doit être proportionné au risque. Un court contrat fournisseur portant sur un service de faible valeur et facile à remplacer peut être examiné en interne à l'aide d'une liste de contrôle. Une relecture externe vaut son coût lorsque le contrat porte sur un chiffre d'affaires ou des dépenses importants, dure plus d'un an, comporte une exclusivité, une caution ou une clause de non-concurrence, cède ou concède sous licence de la propriété intellectuelle, implique des données réglementées ou est le premier de son genre pour votre société. Elle se justifie aussi lorsque le projet de la contrepartie a manifestement été rédigé par des avocats expérimentés et le vôtre non, car l'asymétrie se retrouve dans chaque clause. Pour les sociétés dépourvues de service juridique interne, notre pôle de [conseil juridique externe et services d'accompagnement](/fr/practice-area/general-counsel-services) assure cette relecture de manière permanente, de sorte que la question de savoir s'il faut confier un contrat à l'extérieur est réglée avant même de se poser.
 
-Si un contrat est sur votre bureau et que la date de signature approche, Capitol Law Partners peut le relire selon cette méthode et vous dire quelles clauses tenir, lesquelles échanger et lesquelles signer telles quelles. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si un contrat vous attend et que la date de signature approche, une consultation à notre bureau de [Washington, DC](/fr/locations/washington-dc) permet de déterminer quelles clauses tenir, lesquelles échanger et lesquelles signer telles quelles. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

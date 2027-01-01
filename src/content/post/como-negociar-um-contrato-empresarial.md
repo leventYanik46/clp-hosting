@@ -11,6 +11,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como negociar um contrato: prioridades e redlines"
   description: >-
@@ -50,7 +51,7 @@ Os termos de responsabilidade são onde as trocas mais acontecem, porque a expos
 
 ## Os termos pelos quais vale brigar
 
-Na maioria dos contratos comerciais, as brigas que importam se concentram em poucos pontos: escopo e aceite, prazo de pagamento e faturas contestadas, direitos de rescisão e o que os aciona, distribuição de responsabilidade, titularidade de propriedade intelectual e de dados, e qualquer cláusula de exclusividade, não aliciamento ou renovação automática. Lei aplicável e foro importam se uma disputa for previsível. Quase todo o resto, da mecânica das notificações à assinatura em vias separadas, normalmente pode ser aceito como está quando a contraparte é razoável.
+Na maioria dos contratos comerciais, as brigas que importam se concentram em poucos pontos: escopo e aceite, prazo de pagamento e faturas contestadas, direitos de rescisão e o que os aciona, distribuição de responsabilidade, titularidade de propriedade intelectual e de dados, e qualquer cláusula de exclusividade, não aliciamento ou renovação automática. Lei aplicável e foro também entram nessa lista, porque as regras do estado escolhido preenchem as lacunas do contrato. Quase todo o resto, da mecânica das notificações à assinatura em vias separadas, normalmente pode ser aceito como está quando a contraparte é razoável.
 
 Empresas que negociam o mesmo tipo de contrato repetidamente devem registrar suas posições e alternativas uma única vez, para que cada negociação comece de uma base aprovada, e não do zero. Descrevemos essa abordagem em [como um playbook de contratos acelera negócios recorrentes](/pt/playbook-de-contratos-para-negocios-recorrentes), e a equipe de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) da CLP monta esses playbooks para clientes com alto volume de negócios.
 
@@ -58,9 +59,9 @@ Empresas que negociam o mesmo tipo de contrato repetidamente devem registrar sua
 
 As negociações têm retornos decrescentes. Depois de duas ou três rodadas do documento, os pontos que continuam abertos costumam ser aqueles em que as partes realmente discordam, e outra rodada de redlines não vai resolvê-los. Nesse momento, coloque os responsáveis de cada lado em uma ligação com uma lista curta de pendências e resolva tudo na conversa. Os advogados podem então formalizar o resultado em uma única rodada.
 
-Desista quando um indispensável for recusado e o outro lado tiver mostrado que não vai trocá-lo por nada. Desistir também é o sinal mais forte em qualquer negociação, e só funciona se você tiver decidido de antemão que está falando sério. Seja qual for o resultado, não comece a executar antes de o contrato ser assinado. O trabalho feito com base em uma minuta não assinada é feito em termos com que ninguém concordou, e prepara o terreno para as disputas que a nossa equipe de [orientação jurídica estratégica para empresas](/pt/practice-area/key-services/strategic-legal-guidance-for-businesses) é chamada a resolver depois do fato.
+Desista quando um indispensável for recusado e o outro lado tiver mostrado que não vai trocá-lo por nada. Desistir também é o sinal mais forte em qualquer negociação, e só funciona se você tiver decidido de antemão que está falando sério. Seja qual for o resultado, não comece a executar antes de o contrato ser assinado. O trabalho feito com base em uma minuta não assinada deixa em discussão quais termos se aplicam: na compra e venda de mercadorias, [a conduta das partes pode bastar para formar um contrato](https://law.lis.virginia.gov/vacode/title8.2/part2/section8.2-204/), e o outro lado pode alegar que você aceitou a minuta como estava. Isso prepara o terreno para as disputas que a nossa equipe de [orientação jurídica estratégica para empresas](/pt/practice-area/key-services/strategic-legal-guidance-for-businesses) é chamada a resolver depois do fato.
 
-Se você tem um contrato para negociar e quer uma posição clara sobre o que manter, o que trocar e como dizer isso, a Capitol Law Partners pode conduzir a negociação ou apoiar a sua equipe nos bastidores. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você tem um contrato para negociar e quer uma posição clara sobre o que manter, o que trocar e como dizer isso, nosso escritório de [Herndon, Virginia](/pt/locations/herndon-va) pode conduzir a negociação ou apoiar a sua equipe nos bastidores. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

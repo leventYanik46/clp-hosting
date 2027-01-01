@@ -11,6 +11,7 @@ tags:
   - EB-5
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-09-25T14:24:27.674-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-5 Bölgesel Merkez mi Doğrudan Yatırım mı: Kontrol ve Risk"
   description: >-
@@ -24,17 +25,19 @@ EB-5'te bölgesel merkez (regional center) ile doğrudan yatırım arasındaki k
 
 ## Her yapı nasıl işler
 
-Doğrudan EB-5'te yeni bir ticari işletme kurar veya satın alır, sermayeyi kendiniz yatırır, yönetimine katılır ve en az on tam zamanlı uygun çalışanı işe alırsınız. Form I-526 dosyalarsınız. İşletme size aittir ve başarısı ya da başarısızlığı büyük ölçüde sizin elinizdedir.
+Doğrudan EB-5'te yeni bir ticari işletme kurar veya satın alır, sermayeyi kendiniz yatırır, yönetimine katılır ve en az on tam zamanlı uygun çalışanı işe alırsınız. Form I-526 dosyalarsınız. Bu yolda paranızı diğer EB-5 yatırımcılarıyla bir havuzda birleştiremezsiniz: USCIS, bölgesel merkez dışındaki [toplu yatırım dilekçelerini kabul etmez](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/eb-5-questions-and-answers-updated-dec-2023). İşletme size aittir ve başarısı ya da başarısızlığı büyük ölçüde sizin elinizdedir.
 
-Bölgesel merkez EB-5'inde ise USCIS tarafından yetkilendirilmiş bir bölgesel merkez bir projeye sponsor olur. Yatırımcılar genellikle sermayelerini bir havuzda toplayan ve bunu bir otel veya konut geliştiricisi gibi istihdam yaratan bir kuruluşa (job-creating entity) kredi olarak veren ya da yatıran yeni bir ticari işletmede komanditer ortak (limited partner) olur. Form I-526E dosyalarsınız. Bölgesel merkez programı 2022 tarihli EB-5 Reform and Integrity Act ile yeniden yetkilendirildi ve bu yazının yazıldığı tarih itibarıyla 30 Eylül 2027'ye kadar yürürlüktedir.
+Bölgesel merkez EB-5'inde ise USCIS tarafından yetkilendirilmiş bir bölgesel merkez bir projeye sponsor olur. Yatırımcılar genellikle sermayelerini bir havuzda toplayan ve bunu bir otel veya konut geliştiricisi gibi istihdam yaratan bir kuruluşa (job-creating entity) kredi olarak veren ya da yatıran yeni bir ticari işletmede komanditer ortak (limited partner) olur. Merkez proje için Form I-956F sunduktan sonra Form I-526E dosyalarsınız.
+
+Bölgesel merkez programının bir bitiş tarihi vardır. Kongre programı uzatmazsa [kanun](https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partI-sec1153.htm) bu vizeleri 30 Eylül 2027'ye kadar mümkün kılar. Program sona ererse USCIS, 30 Eylül 2026'da veya öncesinde sunulmuş dilekçeleri işlemeye devam etmek zorundadır. Şimdi sunulan bir bölgesel merkez dilekçesinin böyle bir güvencesi yoktur. Doğrudan yatırım yolunun ise bitiş tarihi yoktur.
 
 [EB-5 yatırımcı vizesi](/tr/practice-area/key-services/eb-5-green-card) sayfamız, siz taahhütte bulunmadan önce her iki yapıyı nasıl değerlendirdiğimizi anlatır.
 
 ## İstihdamın sayılması: belirleyici fark
 
-Doğrudan yatırımda on işin doğrudan istihdam olması gerekir: işletmenin veya tamamına sahip olduğu iştiraklerinin haftada en az 35 saat çalışan W-2 çalışanları. Bağımsız yükleniciler sayılmaz. Siz, aileniz veya göçmen olmayan statüdeki çalışanlar da sayılmaz. Pek çok küçük işletme için on tam zamanlı W-2 çalışanı işe almak gerçekten zorlayıcıdır ve deliller şartların kaldırılması için başvurduğunuzda yeniden sınanır.
+Doğrudan yatırımda on işin doğrudan istihdam olması gerekir: işletmenin veya tamamına sahip olduğu iştiraklerinin haftada en az 35 saat çalışan W-2 çalışanları. Bağımsız yükleniciler sayılmaz. Siz, eşiniz, çocuklarınız ve göçmen olmayan statüdeki çalışanlar da sayılmaz. Mevcut bir şirketi satın alırsanız, sıkıntıdaki bir işletme (troubled business) sayılmadığı sürece onun personeli de hesaba katılmaz. Pek çok küçük işletme için on tam zamanlı W-2 çalışanı işe almak gerçekten zorlayıcıdır ve deliller şartların kaldırılması için başvurduğunuzda yeniden sınanır.
 
-Bölgesel merkez projesinde istihdam dolaylı olarak sayılabilir. Bir ekonomist, tedarikçilerdeki işler ve çalışanların ücretlerini yerel olarak harcamasıyla desteklenen işler dahil olmak üzere, projenin harcamalarıyla yaratılan istihdamı tahmin etmek için kabul görmüş bir girdi-çıktı modeli kullanır. Çok sayıda yatırımcısı olan büyük bir inşaat projesi, sonunda projenin kendi bordrosunda az sayıda kişi bulunsa bile, her yatırımcıyı karşılayacak kadar modellenmiş istihdam gösterebilir.
+Bölgesel merkez projesinde gereken işlerin yüzde 90'a kadarı dolaylı olarak sayılabilir. Bir ekonomist, tedarikçilerdeki işler ve çalışanların ücretlerini yerel olarak harcamasıyla desteklenen işler dahil olmak üzere, projenin harcamalarıyla yaratılan istihdamı tahmin etmek için kabul görmüş bir girdi-çıktı modeli kullanır. Çok sayıda yatırımcısı olan büyük bir inşaat projesi, sonunda projenin kendi bordrosunda az sayıda kişi bulunsa bile, her yatırımcıyı karşılayacak kadar modellenmiş istihdam gösterebilir.
 
 Bölgesel merkezlerin EB-5 yatırımlarına hâkim olmasının nedeni bu esnekliktir. Bu aynı zamanda green card'ınızın ekonomistin raporuna ve projenin harcamayı vaat ettiği tutarı harcamasına bağlı olduğu anlamına gelir.
 
@@ -46,7 +49,7 @@ Bölgesel merkez yatırımı pasif yatırımcılara uygundur. Olağan ortaklık 
 
 ## Risk ve sermayenin iadesi
 
-Her iki yapı da sermayenizin risk altında olmasını gerektirir. Meşru hiçbir EB-5 teklifi getiri garanti edemez veya paranızı sabit bir takvime göre geri ödemeyi vaat edemez.
+Her iki yapı da sermayenizin en az iki yıl risk altında kalmasını gerektirir. Sözleşme bir getiriyi garanti ediyorsa veya size paranızı geri alma ya da payınızı geri satma hakkı veriyorsa, ödeme eldeki nakde bağlı olsa bile sermayeniz sayılmaz.
 
 Riskler türü bakımından farklıdır. Doğrudan yatırımda risk, işletmenizin beklenenin altında performans göstermesi ve istihdamı yaratamamanız veya sürdürememenizdir. Bölgesel merkez projesinde riskler geliştirici riski, inşaat gecikmeleri, sermayesinin tamamını toplayamayan bir proje ve geç ödenen ya da hiç ödenmeyen bir kredidir. 2022 tarihli kanun bölgesel merkezler için uyum, raporlama ve denetim yükümlülükleri getirdi, ancak yatırım riskini ortadan kaldırmaz. Teklif belgelerini bir göçmenlik avukatının yanı sıra bağımsız bir iş danışmanıyla birlikte okuyun.
 
