@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-08T13:11:26.472-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-3 ou H-1B para australianos: limite, prazos e intenção"
   description: >-
@@ -24,7 +25,7 @@ Um cidadão australiano com uma oferta de emprego em ocupação especializada (s
 
 ## Limite anual e loteria: a maior diferença prática
 
-O limite regular do H-1B é de 65.000 vistos por ano fiscal, com mais 20.000 reservados para quem tem mestrado ou título superior obtido nos EUA. A demanda supera em muito a oferta, então o USCIS realiza um registro eletrônico em março e faz uma seleção aleatória. O trabalhador selecionado não pode começar um emprego H-1B sujeito ao limite antes de 1º de outubro. Apenas empregadores isentos do limite anual (cap-exempt) podem protocolar em qualquer época do ano.
+O limite regular do H-1B é de 65.000 vistos por ano fiscal, com mais 20.000 reservados para quem tem mestrado ou título superior obtido nos EUA. A demanda supera em muito a oferta, então o USCIS realiza um registro eletrônico em março e depois um sorteio ponderado pelo nível salarial. O trabalhador selecionado não pode começar um emprego H-1B sujeito ao limite antes de 1º de outubro. Apenas empregadores isentos do limite anual (cap-exempt) podem protocolar em qualquer época do ano.
 
 O E-3 tem o seu próprio limite, de 10.500 vistos por ano fiscal, mas ele nunca foi uma restrição na prática. Não há registro, nem seleção, nem data de início fixa. Se a oferta chegar em janeiro, você pode estar em um consulado em fevereiro. Para um australiano cujo empregador perdeu a janela de registro do H-1B ou não foi sorteado na loteria, o E-3 é a solução óbvia.
 

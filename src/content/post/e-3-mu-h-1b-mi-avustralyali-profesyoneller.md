@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-08T13:11:26.472-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-3 ve H-1B Karşılaştırması: Kota, Zamanlama ve Niyet"
   description: >-
@@ -24,7 +25,7 @@ Uzmanlık gerektiren meslek (specialty occupation) kapsamında iş teklifi almı
 
 ## Kota ve kura: en büyük pratik fark
 
-H-1B'nin genel kotası her mali yıl için 65.000'dir; buna ek olarak 20.000 vize, ABD'de yüksek lisans veya daha üst bir derece almış kişilere ayrılmıştır. Talep arzın çok üzerinde olduğundan USCIS mart ayında elektronik bir kayıt (registration) dönemi düzenler ve rastgele seçim yapar. Seçilen bir çalışan, kotaya tabi H-1B istihdamına 1 Ekim'den önce başlayamaz. Yılın herhangi bir zamanında başvuru yapabilenler yalnızca kotadan muaf (cap-exempt) işverenlerdir.
+H-1B'nin genel kotası her mali yıl için 65.000'dir; buna ek olarak 20.000 vize, ABD'de yüksek lisans veya daha üst bir derece almış kişilere ayrılmıştır. Talep arzın çok üzerinde olduğundan USCIS mart ayında elektronik bir kayıt (registration) dönemi, ardından da ücret düzeyine göre ağırlıklandırılmış bir kura düzenler. Seçilen bir çalışan, kotaya tabi H-1B istihdamına 1 Ekim'den önce başlayamaz. Yılın herhangi bir zamanında başvuru yapabilenler yalnızca kotadan muaf (cap-exempt) işverenlerdir.
 
 E-3'ün her mali yıl için 10.500'lük kendi sınırı vardır, ancak bu sınır uygulamada hiçbir zaman bir kısıt olmamıştır. Kayıt, seçim veya sabit bir başlangıç tarihi yoktur. Teklif ocakta gelirse şubatta konsoloslukta olabilirsiniz. İşvereni H-1B kayıt dönemini kaçırmış ya da kurada seçilememiş bir Avustralyalı için E-3 en akla yatkın çözümdür.
 

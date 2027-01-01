@@ -11,6 +11,7 @@ tags:
   - Work Visa
 image: ~/assets/images/practice-areas/passport-visa-pages.jpg
 publishDate: 2026-09-08T13:11:26.472-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-3 ou H-1B : le comparatif pour les Australiens"
   description: >-
@@ -24,7 +25,7 @@ Un citoyen australien qui a reçu une offre d'emploi dans une profession spécia
 
 ## Plafond et loterie : la principale différence pratique
 
-Le plafond ordinaire du H-1B est de 65 000 visas par exercice fiscal, auxquels s'ajoutent 20 000 visas réservés aux titulaires d'un master américain ou d'un diplôme supérieur. La demande dépasse largement l'offre : l'USCIS organise donc une inscription électronique en mars et procède à une sélection aléatoire. Un travailleur sélectionné ne peut pas commencer un emploi H-1B soumis au plafond avant le 1er octobre. Seuls les employeurs exemptés du plafond (cap-exempt) peuvent déposer à tout moment de l'année.
+Le plafond ordinaire du H-1B est de 65 000 visas par exercice fiscal, auxquels s'ajoutent 20 000 visas réservés aux titulaires d'un master américain ou d'un diplôme supérieur. La demande dépasse largement l'offre : l'USCIS organise donc une inscription électronique en mars, puis un tirage au sort pondéré selon le niveau de salaire. Un travailleur sélectionné ne peut pas commencer un emploi H-1B soumis au plafond avant le 1er octobre. Seuls les employeurs exemptés du plafond (cap-exempt) peuvent déposer à tout moment de l'année.
 
 L'E-3 a son propre plafond de 10 500 visas par exercice fiscal, mais celui-ci n'a jamais été une contrainte en pratique. Il n'y a ni inscription, ni sélection, ni date de début imposée. Si l'offre arrive en janvier, vous pouvez être au consulat en février. Pour un Australien dont l'employeur a manqué la période d'inscription H-1B ou n'a pas été sélectionné à la loterie, l'E-3 est la solution évidente.
 

@@ -10,6 +10,7 @@ tags:
   - H-1B
 image: /images/h-1b-visa-for-employers.jpg
 publishDate: 2026-07-20T09:01:53.253-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/h-1b-visa-for-employers
   description: >-
@@ -30,7 +31,7 @@ You're attesting to pay the required wage, that the role is a specialty occupati
 There's a yearly limit on new H-1Bs, with a set number reserved for advanced-degree holders from U.S. institutions. Once the cap is hit, no more new petitions are accepted that year unless the employer is cap-exempt.
 
 ## The registration lottery
-Because demand far exceeds the cap, employers electronically register candidates in a set window each spring, and USCIS runs a random selection. Only selected registrations can move forward to a full petition. Registration and selection happen before you file the heavy paperwork.
+Because demand far exceeds the cap, employers electronically register candidates in a set window each spring, and USCIS runs a selection that is weighted by wage level: a higher wage level gives a person more entries in the draw. Only selected registrations can move forward to a full petition. Registration and selection happen before you file the heavy paperwork.
 
 ## Planning around it
 Identify candidates early, get wage and role documentation ready before the registration window, and have a backup plan for candidates who aren't selected: cap-exempt options, L-1, O-1, or trying again next cycle.
