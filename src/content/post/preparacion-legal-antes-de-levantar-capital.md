@@ -12,6 +12,7 @@ tags:
   - Startups
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-09-28T17:41:40.861-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Preparación legal antes de levantar capital: lista clave"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     La preparación legal que una startup debe completar antes de levantar capital: tabla de capitalización, cesiones de PI, registros, términos y Formulario D.
 ---
-La preparación legal antes de levantar capital se reduce a una prueba: cuando los abogados de un inversionista abran su sala de datos (data room), ¿encontrarán una empresa cuya propiedad, propiedad intelectual y registros coinciden con lo que usted les dijo? La mayoría de los retrasos en una ronda semilla (seed) o Serie A provienen de vacíos que habría sido barato corregir antes: un cofundador que nunca firmó una cesión de propiedad intelectual, acciones emitidas sin aprobación de la junta directiva, un asesor al que se le prometió participación en un correo electrónico o una elección fiscal que no se presentó a tiempo. Corríjalos antes de la hoja de términos (term sheet), y la debida diligencia (due diligence) se convierte en un trámite en lugar de una renegociación.
+La preparación legal antes de levantar capital se reduce a una prueba: cuando los abogados de un inversionista abran su sala de datos (data room), ¿encontrarán una empresa cuya propiedad, propiedad intelectual y registros coinciden con lo que usted les dijo? La mayoría de los retrasos en una ronda semilla (seed) o Serie A provienen de vacíos que habría sido barato corregir antes: un cofundador que nunca firmó una cesión de propiedad intelectual, acciones emitidas sin aprobación de la junta directiva, un asesor al que se le prometió participación en un correo electrónico o una elección fiscal que no se presentó a tiempo. Corríjalos antes de la hoja de términos (term sheet), y será menos probable que la debida diligencia (due diligence) termine en una renegociación.
 
 Una revisión previa al financiamiento es uno de los proyectos más comunes de nuestro trabajo de [asesoría jurídica estratégica para empresas](/es/practice-area/key-services/strategic-legal-guidance-for-businesses) con fundadores. Estas son las áreas que cubre.
 
@@ -31,7 +32,7 @@ Su tabla de capitalización (cap table) debe mostrar cada acción, opción, warr
 
 - Participación prometida de manera informal a los primeros empleados, asesores o contratistas, sin ningún documento de otorgamiento.
 - Acciones de los fundadores emitidas sin calendario de consolidación (vesting), algo que los inversionistas suelen pedir que se añada.
-- Elecciones 83(b) no presentadas. Un fundador que recibe acciones restringidas sujetas a consolidación generalmente tiene 30 días desde el otorgamiento para presentar una elección 83(b) ante el IRS. No cumplir ese plazo puede generar ingresos gravables a medida que las acciones se consolidan, y normalmente no se puede corregir después.
+- Elecciones 83(b) no presentadas. Un fundador que recibe acciones restringidas sujetas a consolidación tiene 30 días desde la transferencia de las acciones para presentar una [elección 83(b)](https://www.law.cornell.edu/cfr/text/26/1.83-2) ante el IRS. No cumplir ese plazo puede generar ingresos gravables a medida que las acciones se consolidan, y normalmente no se puede corregir después.
 - Opciones sobre acciones otorgadas sin una valuación vigente conforme a la Sección 409A, lo que puede crear problemas fiscales para los empleados que las tienen.
 
 Corrija las promesas informales documentándolas ahora, con un otorgamiento claro o una renuncia por escrito, en lugar de dejar que salgan a la luz durante la debida diligencia.
@@ -56,7 +57,7 @@ Permite un número ilimitado de inversionistas acreditados (accredited investors
 ### Regla 506(c)
 Permite la promoción general, como publicaciones públicas sobre la ronda, pero todos los compradores deben ser acreditados, y la empresa debe tomar medidas razonables para verificar esa condición.
 
-Con cualquiera de las dos reglas, la empresa presenta un Formulario D (Form D) ante la SEC dentro de los 15 días siguientes a la primera venta, y la mayoría de los estados exigen su propio aviso. Las primeras rondas suelen usar SAFE o pagarés convertibles, que posponen la cuestión de la valuación; las rondas con valuación fijan un precio y normalmente traen asientos en la junta directiva, disposiciones de protección y acuerdos de derechos de los inversionistas. Entienda cómo se convierte cada instrumento y cuánto diluye a los fundadores antes de firmar.
+Con cualquiera de las dos reglas, la empresa presenta un [Formulario D (Form D)](https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice) ante la SEC dentro de los 15 días siguientes a la primera venta, y la mayoría de los estados exigen su propio aviso. Las primeras rondas suelen usar SAFE o pagarés convertibles, que posponen la cuestión de la valuación; las rondas con valuación fijan un precio y normalmente traen asientos en la junta directiva, disposiciones de protección y acuerdos de derechos de los inversionistas. Entienda cómo se convierte cada instrumento y cuánto diluye a los fundadores antes de firmar.
 
 ## Arme una sala de datos y planifique la negociación
 

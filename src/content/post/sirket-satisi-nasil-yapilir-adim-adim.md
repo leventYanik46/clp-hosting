@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/business-analytics-laptop.jpg
 publishDate: 2026-10-07T14:13:44.338-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Şirket Satışı Adımları: Hazırlıktan Kapanışa"
   description: >-
@@ -20,15 +21,15 @@ seo:
   description: >-
     Şirket satışı adımları sırasıyla: hazırlık, NDA, niyet mektubu, due diligence, satın alma sözleşmesi, kapanış şartları ve kapanış sonrası yükümlülükler.
 ---
-Şirket satışı adımları, alıcı ister bir rakip, ister bir özel sermaye fonu, ister genel müdürünüz olsun, kabaca aynıdır: şirketi hazırlayın, bir alıcı bulup yeterliliğini değerlendirin, şartlar üzerinde bir niyet mektubuyla anlaşın, inceleme sürecini atlatın, satın alma sözleşmesini müzakere edin, kapanış şartlarını yerine getirin ve ardından kapanış sonrası şartlarla yaşayın. Değişen, her adımın ne kadar sürdüğü ve işlemin nerede dağılabileceğidir. Capitol Law Partners'ın satıcı tarafındaki [birleşme ve satın alma uygulaması](/tr/practice-area/key-services/mergers-acquisitions-business-transactions), çabasının büyük kısmını ilk adıma harcar; çünkü hazırlık aşamasında bulunan sorunlar, aynı sorunların alıcı tarafından bulunmasına göre çok daha az maliyetlidir.
+Şirket satışı adımları, alıcı ister bir rakip, ister bir özel sermaye fonu, ister genel müdürünüz olsun, kabaca aynıdır: şirketi hazırlayın, bir alıcı bulup yeterliliğini değerlendirin, şartlar üzerinde bir niyet mektubuyla anlaşın, inceleme sürecini atlatın, satın alma sözleşmesini müzakere edin, kapanış şartlarını yerine getirin ve ardından kapanış sonrası şartlarla yaşayın. Değişen, her adımın ne kadar sürdüğü ve işlemin nerede dağılabileceğidir. Capitol Law Partners'ın satıcı tarafındaki [birleşme ve satın alma uygulaması](/tr/practice-area/key-services/mergers-acquisitions-business-transactions), işe ilk adımdan başlar; çünkü hazırlık aşamasında bulunan sorunlar, aynı sorunların alıcı tarafından bulunmasına göre genellikle daha az maliyetlidir.
 
 ## 1. Adım: Şirketi, kimse incelemeden önce hazırlayın
 
 Alıcılar temiz işletmelere bedel öder, dağınık olanlarda ise indirim ister. Piyasaya çıkmadan önce, alıcının incelemesinde ortaya çıkacak şeyleri düzeltin. Karar defterini güncelleyin, pay dağılım tablosunun (cap table) pay defteriyle uyumlu olduğunu teyit edin ve her ortağın kayıtlarda yer aldığından emin olun. Her önemli sözleşmenin imzalı bir nüshasını toplayın ve hangilerinin devir için onay gerektirdiğini ya da kontrol değişikliği hükmü içerdiğini not edin. Ürününüzü geliştiren her çalışan ve yüklenicinin bir buluş devri sözleşmesi imzaladığını teyit edin. Görülmekte olan uyuşmazlıkları çözün ya da en azından belgeleyin. Eyalet bildirimlerini ve vergi beyannamelerini güncel hale getirin.
 
-Ne sattığınıza karar vermenin zamanı da budur. Şirket, elinizde tutmak istediğiniz gayrimenkul veya yan bir işletme gibi varlıklara sahipse, bunları şimdi ayırın. Şirketin geçmişten gelen borçları varsa, varlık satışının gerçekçi olup olmadığını düşünün; [varlık alımı ile hisse alımını](/tr/varlik-alimi-ve-hisse-alimi-farki) karşılaştıran yazımız, alıcıların neden çoğu zaman birini, satıcıların ise diğerini istediğini açıklıyor.
+Ne sattığınıza karar vermenin zamanı da budur. Şirket, elinizde tutmak istediğiniz gayrimenkul veya yan bir işletme gibi varlıklara sahipse, bunları vergi danışmanlığı alarak şimdi ayırın; çünkü bir corporation'dan mal varlığı çıkarmak [başlı başına vergi doğurabilir](https://www.law.cornell.edu/uscode/text/26/311). Şirketin geçmişten gelen borçları varsa, varlık satışının gerçekçi olup olmadığını düşünün; [varlık alımı ile hisse alımını](/tr/varlik-alimi-ve-hisse-alimi-farki) karşılaştıran yazımız, alıcıların neden çoğu zaman birini, satıcıların ise diğerini istediğini açıklıyor.
 
-Kurumsal yetki de önemlidir. Şirketin satışı genellikle yönetim kurulu onayı gerektirir; varlıkların tamamının veya tamamına yakınının satışında ise ayrıca şirket belgeleri ve eyalet hukuku uyarınca pay sahibi veya üye onayı gerekir. [Yönetim kurulu kararının ne zaman gerektiğini](/tr/yonetim-kurulu-karari-ne-zaman-gerekir) anlattığımız yazımız işleyişi açıklıyor.
+Kurumsal yetki de önemlidir. Şirket varlıklarının satışı genellikle yönetim kurulu onayı gerektirir; varlıkların tamamının veya tamamına yakınının satışında ise ayrıca şirket belgeleri ve eyalet hukuku uyarınca pay sahibi veya üye onayı gerekir. Hisse satışında her ortak kendi hissesini satar; bu nedenle ortaklar arasındaki sözleşme başkalarının onlar adına imza atmasına izin vermedikçe, hisseleri işleme dahil olan herkesin imzası gerekir. [Yönetim kurulu kararının ne zaman gerektiğini](/tr/yonetim-kurulu-karari-ne-zaman-gerekir) anlattığımız yazımız işleyişi açıklıyor.
 
 ## 2. Adım: Gizlilik ve niyet mektubu
 
@@ -38,7 +39,7 @@ Ardından niyet mektubu (letter of intent, LOI) fiyatı, yapıyı ve başlıca e
 
 ## 3. Adım: Due diligence (hukuki ve mali inceleme)
 
-LOI imzalandıktan sonra alıcı bir talep listesi gönderir ve satıcı bir veri odasını (data room) doldurur. Kurumsal kayıtlar, sözleşmeler, mali tablolar, vergi, çalışanlar, fikri mülkiyet, davalar, sigorta ve düzenleyici konuları kapsayan talepler bekleyin. Satıcının görevi doğru ve eksiksiz yanıt vermektir; çünkü şimdi açıklanan her şey, daha sonra satıcının beyanlarını sınırlayan açıklama cetvellerinin parçası olur. Gizlenen ve kapanıştan sonra ortaya çıkan her şey ise bir tazminat talebine, hatta daha kötüsüne dönüşür.
+LOI imzalandıktan sonra alıcı bir talep listesi gönderir ve satıcı bir veri odasını (data room) doldurur. Kurumsal kayıtlar, sözleşmeler, mali tablolar, vergi, çalışanlar, fikri mülkiyet, davalar, sigorta ve düzenleyici konuları kapsayan talepler bekleyin. Satıcının görevi doğru ve eksiksiz yanıt vermektir; çünkü şimdi açıklananların, daha sonra satıcının beyanlarını sınırlayan açıklama cetvellerine de aktarılması gerekir. Yalnızca veri odasında duran bir belge, satın alma sözleşmesi bunu öngörmedikçe satıcıyı korumayabilir. Gizlenen ve kapanıştan sonra ortaya çıkan her şey ise bir tazminat talebine, hatta daha kötüsüne dönüşebilir.
 
 Satıcılar da bu aşamada alıcı hakkında kendi incelemelerini yapmalıdır: fon kanıtı veya finansman taahhüdü, alıcının işlemleri kapatma konusundaki geçmişi ve performansa bağlı ek ödeme (earnout) içeren bir işlemde alıcının işletmeyi nasıl yönetmeyi planladığı.
 
@@ -50,7 +51,7 @@ Sözleşmeyle birlikte yan belgeler de hazırlanır: varlık alımında bir sat�
 
 ## 5. Adım: Kapanış şartları ve kapanışın kendisi
 
-İmza ve kapanış aynı gün olabileceği gibi aralarında haftalar da olabilir. Ayrı olduklarında aradaki süre şartların yerine getirilmesi içindir: kilit sözleşmelerin veya kira sözleşmelerinin devri için üçüncü kişi onayları, düzenleyici onaylar veya lisans devirleri, kredi verenlerden borç kapama yazıları ve rehin fekleri, çalışanlara yapılması gereken bildirimler ve daha büyük işlemlerde, işlem büyüklüğü her yıl güncellenen eşikleri aşıyorsa FTC ve Department of Justice nezdinde rekabet hukuku bildirimleri. Satıcı genellikle bu süre boyunca şirketi olağan iş akışı içinde işletmeyi taahhüt eder.
+İmza ve kapanış aynı gün olabileceği gibi aralarında haftalar da olabilir. Ayrı olduklarında aradaki süre şartların yerine getirilmesi içindir: kilit sözleşmelerin veya kira sözleşmelerinin devri için üçüncü kişi onayları, düzenleyici onaylar veya lisans devirleri, kredi verenlerden borç kapama yazıları ve rehin fekleri, çalışanlara yapılması gereken bildirimler ve daha büyük işlemlerde, işlem büyüklüğü her yıl güncellenen eşikleri aşıyorsa FTC ve Department of Justice nezdinde rekabet hukuku bildirimleri. Satıcı genellikle bu süre boyunca şirketi olağan iş akışı içinde işletmeyi taahhüt eder. Varlık satışında alıcının eyalete yapacağı vergi bildirimini de hesaba katın: New York'ta ödemeden veya teslim almadan [en az 10 gün önce](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/bulk_sales.htm), Washington, DC'de [en az 15 gün önce](https://code.dccouncil.gov/us/dc/council/code/sections/47-4461). New York bir vergi alacağı olabileceğini bildirirse bedel emanette (escrow) beklemelidir. Virginia'da alıcı, siz eyaletin makbuzunu veya belgesini gösterene kadar ödenmemiş satış vergisi için [bedelin yeterli bir kısmını alıkoyar](https://law.lis.virginia.gov/vacode/title58.1/chapter6/section58.1-629/).
 
 Kapanışta taraflar imzaları ve fonları karşılıklı olarak teslim eder, alıcı kontrolü devralır ve emanet hesabı fonlanır. Satın alma sözleşmesinin imzalandığı günden itibaren avukatlar tarafından tutulan bir kapanış kontrol listesi, teslim edilmesi gereken her belgenin hazır olduğundan emin olmanın tek güvenilir yoludur.
 
@@ -58,9 +59,9 @@ Kapanışta taraflar imzaları ve fonları karşılıklı olarak teslim eder, al
 
 İşlem kapanışla bitmez. Belirlenen süre içinde alıcı bir kapanış bilançosu hazırlar ve işletme sermayesi düzeltmesi sonuçlandırılır. Earnout varsa satıcı, ölçütleri ve alıcının işletmeye ilişkin taahhütlere uyumunu takip eder. Tazminat geçerlilik süresi işlemeye devam eder ve emanet, bu süreler doldukça aşamalı olarak serbest bırakılır. Varlık satışında satıcı, satıcı şirketi tasfiye eder, son vergi beyannamelerini verir ve satış bedelini dağıtır.
 
-Çalışan veya danışman olarak işletmede kalmaya devam eden satıcılar, işletmeyle ilişkilerinin değiştiğini bilmelidir: artık alıcı için, kendine ait süre ve fesih hükümleri olan bir sözleşme kapsamında çalışırlar. Bu sözleşmeler ve genellikle bunlara eşlik eden rekabet yasağı, satışı yürüten aynı [iş ve şirketler hukuku](/tr/practice-area/business-corporate-law) ekibi tarafından incelenir.
+Çalışan veya danışman olarak işletmede kalmaya devam eden satıcılar, işletmeyle ilişkilerinin değiştiğini bilmelidir: artık alıcı için, kendine ait süre ve fesih hükümleri olan bir sözleşme kapsamında çalışırlar. Bu sözleşmeler ve genellikle bunlara eşlik eden rekabet yasağı, satışı yürüten aynı [iş ve şirketler hukuku](/tr/practice-area/business-corporate-law) ekibi tarafından incelenir. Alım bir SBA 7(a) kredisiyle ödeniyorsa, [kredi verenlere yönelik kurallar](https://www.sba.gov/document/sop-50-10-lender-development-company-loan-programs) earnout'a izin vermez. Şirket dışından bir alıcı şirketin tamamını böyle bir krediyle alıyorsa, siz yalnızca danışman olarak ve en fazla 24 ay kalabilirsiniz.
 
-Şirketinizi satmayı planlıyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede şirketinize özgü adımları belirleyebilir ve alıcılar incelemeye başlamadan önce neleri düzeltmeniz gerektiğini tespit edebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Şirketinizi satmayı planlıyorsanız, [Washington, DC ofisimizde](/tr/locations/washington-dc) yapacağınız bir görüşmede şirketinize özgü adımları belirleyebilir ve alıcılar incelemeye başlamadan önce neleri düzeltmeniz gerektiğini tespit edebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

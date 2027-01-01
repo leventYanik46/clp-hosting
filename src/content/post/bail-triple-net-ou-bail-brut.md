@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/neighborhood-aerial.jpg
 publishDate: 2026-10-07T14:11:01.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Bail triple net ou bail brut : qui paie quoi"
   description: >-
@@ -24,9 +25,9 @@ Un loyer annoncé plus bas peut coûter davantage qu'un loyer plus élevé, selo
 
 ## Ce qu'un bail triple net transfère au locataire
 
-Les trois « nets » sont les impôts fonciers, l'assurance du bien et les charges d'exploitation, généralement appelées entretien des parties communes (common area maintenance, ou CAM). Le locataire paie sa quote-part, calculée en divisant la surface qu'il occupe par la surface locative de l'immeuble. Le bailleur estime à l'avance les charges de l'année, les facture chaque mois avec le loyer de base et procède à une régularisation par rapport aux coûts réels après la clôture de l'exercice, en adressant au locataire soit une facture pour le complément, soit un avoir pour le trop-perçu.
+Les trois « nets » sont les impôts fonciers, l'assurance du bien et les charges d'exploitation, généralement appelées entretien des parties communes (common area maintenance, ou CAM). Le locataire paie sa quote-part, calculée en divisant la surface qu'il occupe par la surface locative de l'immeuble. Le bailleur estime à l'avance les charges de l'année, les facture chaque mois avec le loyer de base et procède à une régularisation par rapport aux coûts réels après la clôture de l'exercice, en adressant au locataire soit une facture pour le complément, soit un avoir pour le trop-perçu. À Manhattan, au sud de la 96e Rue, vérifiez aussi la [taxe municipale sur les loyers commerciaux (commercial rent tax)](https://www.nyc.gov/site/finance/business/business-commercial-rent-tax-crt.page) : elle peut s'appliquer dès que le loyer annuel atteint 250 000 dollars, même si un crédit peut en dispenser les petites entreprises, et les impôts ou l'assurance que vous payez pour le compte du bailleur [comptent comme du loyer](https://www.nyc.gov/assets/finance/downloads/pdf/commercial_rent/cr-a-instructions-2025-26.pdf).
 
-Dans un immeuble à locataire unique, le bail est souvent « net absolu » (absolute net), ce qui signifie que le locataire prend aussi directement en charge la toiture, la structure et les grosses réparations. Dans un immeuble à plusieurs locataires, le bailleur réalise les travaux et en refacture le coût. Dans les deux cas, le coût d'occupation total du locataire correspond au loyer de base augmenté d'un montant que seul le bailleur maîtrise, ce qui explique que la définition des charges d'exploitation soit la section la plus âprement négociée d'un bail net. Lorsque nous représentons des locataires, notre pratique en [acquisitions, location et développement immobilier](/fr/practice-area/key-services/property-acquisitions-leasing-development) consacre plus de temps à cette définition qu'au loyer.
+Dans un immeuble à locataire unique, le bail est souvent « net absolu » (absolute net), ce qui signifie que le locataire prend aussi directement en charge la toiture, la structure et les grosses réparations. Dans un immeuble à plusieurs locataires, le bailleur réalise les travaux et en refacture le coût. Dans les deux cas, le coût d'occupation total du locataire correspond au loyer de base augmenté d'un montant que le locataire ne maîtrise pas, ce qui explique que la définition des charges d'exploitation soit la section la plus âprement négociée d'un bail net. Lorsque nous représentons des locataires, notre pratique en [acquisitions, location et développement immobilier](/fr/practice-area/key-services/property-acquisitions-leasing-development) consacre plus de temps à cette définition qu'au loyer.
 
 ## Le fonctionnement d'un bail brut
 
@@ -54,7 +55,7 @@ Ce sont des demandes courantes. Un bailleur qui les refuse toutes vous en dit lo
 
 Un bail net convient au locataire qui souhaite un loyer de base plus bas, peut budgéter des charges variables et dispose du personnel nécessaire pour examiner les régularisations. Un bail brut convient au locataire qui tient à un montant fixe et accepte de payer une prime pour l'obtenir. L'occupant unique d'un bâtiment indépendant se verra presque toujours proposer un bail net et doit considérer l'état de la toiture, du chauffage, ventilation et climatisation (HVAC) et du parking comme une composante du loyer. Avant de choisir, lisez notre liste des autres [clauses du bail commercial à négocier](/fr/bail-commercial-clauses-a-negocier), car la structure des charges interagit avec le loyer de renouvellement, la contribution aux aménagements et toute [caution personnelle](/fr/caution-personnelle-bail-commercial) que le bailleur pourrait demander.
 
-Si vous comparez des propositions de bail aux structures de charges différentes, une consultation avec Capitol Law Partners permet de les comparer sur une même base et de repérer les clauses de refacturation qui vous coûteront cher plus tard. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous comparez des propositions de bail aux structures de charges différentes, une consultation à notre [bureau de New York](/fr/locations/new-york) permet de les comparer sur une même base et de repérer les clauses de refacturation qui vous coûteront cher plus tard. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

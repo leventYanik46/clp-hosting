@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-10-03T15:19:06.577-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Commercial Lease Terms Tenants Should Negotiate"
   description: >-
@@ -44,14 +45,14 @@ The assignment clause decides whether you can sell your business. The landlord's
 
 ## Default, guaranty, and the landlord's remedies
 
-Finally, read the default section as if you will someday be in it. The tenant should have written notice and a cure period before a monetary default becomes an event of default, a longer cure period for non-monetary defaults, and no acceleration of all future rent without a credit for the landlord's reletting. A personal guaranty is the landlord's usual request from a new business, and its scope is negotiable; our note on [personal guaranties in commercial leases](/personal-guaranty-commercial-lease) describes the caps and burn-off provisions landlords accept. Two more items deserve a look before signing:
+Finally, read the default section as if you will someday be in it. The tenant should have written notice and a cure period before a monetary default becomes an event of default, a longer cure period for non-monetary defaults, and no acceleration of all future rent without a credit for the landlord's reletting. Ask for a duty to relet as well: in [Virginia](https://www.vacourts.gov/static/opinions/opncavwp/0463234.pdf) and [New York](https://www.law.cornell.edu/nyctap/I95_0280.htm), a landlord generally has no duty to look for a new tenant when a business tenant leaves early, unless the lease says otherwise. A personal guaranty is the landlord's usual request from a new business, and its scope is negotiable; our note on [personal guaranties in commercial leases](/personal-guaranty-commercial-lease) describes the caps and burn-off provisions landlords accept. Two more items deserve a look before signing:
 
 - a subordination, non-disturbance, and attornment agreement from the landlord's lender, so a foreclosure does not terminate your lease;
 - a relocation clause that, if it cannot be deleted, limits moves to comparable space at the landlord's cost and with meaningful notice.
 
 Holdover rent, security deposit terms, and the landlord's right to enter round out the list. Each of these is routine for the landlord's counsel and expensive for a tenant who signed without reading. Our [real estate contract and negotiation](/practice-area/key-services/real-estate-contracts-and-negotiations) team marks up the landlord's form against this list before the LOI is final, while the landlord still expects to negotiate.
 
-If you have received a form lease or a letter of intent for commercial space, a consultation with Capitol Law Partners can identify which terms to push on before you commit. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you have received a form lease or a letter of intent for commercial space, a consultation at our [Herndon, Virginia office](/locations/herndon-va) can identify which terms to push on before you commit. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

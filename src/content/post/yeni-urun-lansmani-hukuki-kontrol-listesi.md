@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-10-08T11:56:21.443-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Yeni Ürün Lansmanı İçin Hukuki Kontrol Listesi"
   description: >-
@@ -26,13 +27,13 @@ Lansmandan önce fikri mülkiyet, pazarlama, düzenleyici kurallar ve sözleşme
 
 ## Yeni ürün lansmanından önce adı temize çıkarın
 
-Ekipler çoğu zaman kimse kontrol etmeden aylar önce bir ürün adına gönül verir. Marka uygunluk araştırması (trademark clearance search), ses, görünüm veya anlam bakımından benzer olan ve ilgili mal veya hizmetler için kullanılan tescilli ve tescilsiz mevcut markaları arar. Bir çakışma, lansmandan sonra marka değişikliği ya da bir dava anlamına gelebilir. Ad temize çıktıktan sonra, ürün piyasaya çıkmadan önce kullanım niyetine (intent-to-use) dayalı olarak USPTO'ya ABD marka başvurusu yapabilir ve erken bir rüçhan tarihi elde edebilirsiniz. Alan adlarını ve sosyal medya kullanıcı adlarını da aynı anda kontrol edin.
+Ekipler çoğu zaman kimse kontrol etmeden aylar önce bir ürün adına gönül verir. Marka uygunluk araştırması (trademark clearance search), ses, görünüm veya anlam bakımından benzer olan ve ilgili mal veya hizmetler için kullanılan tescilli ve tescilsiz mevcut markaları arar. Bir çakışma, lansmandan sonra marka değişikliği ya da bir dava anlamına gelebilir. Ad temize çıktıktan sonra, ürün piyasaya çıkmadan önce kullanım niyetine (intent-to-use) dayalı olarak USPTO'ya ABD marka başvurusu yapabilirsiniz; marka tescil edildiğinde bu başvuru size erken bir rüçhan tarihi kazandırır. Alan adlarını ve sosyal medya kullanıcı adlarını da aynı anda kontrol edin.
 
 Ürün yükleniciler tarafından oluşturulmuş teknoloji veya içerik barındırıyorsa, şirketin bunların sahibi olduğunu yazılı devir sözleşmeleriyle teyit edin. Yazılım ayrıca, lisansları atıf yapılmasını veya kaynak kodunuzun açıklanmasını gerektirebilecek açık kaynak bileşenler açısından da incelenmelidir.
 
 ## Her pazarlama iddiasını belgeleyin
 
-FTC Act uyarınca reklamlar doğru olmalı ve yanıltıcı olmamalıdır; nesnel iddiaların da yayına girmeden önce makul bir dayanağı bulunmalıdır. Klinik olarak kanıtlanmış, iki kat daha hızlı, çevre dostu veya Made in USA gibi iddiaların hepsinin desteklenmesi gerekir. Örneğin FTC'nin Made in USA standardı, ürünün tamamının veya neredeyse tamamının ABD'de üretilmiş olmasını şart koşar. Rakiplerle ilgili karşılaştırmalı iddialar da Lanham Act kapsamında yanıltıcı reklam davalarına yol açabilir.
+FTC Act uyarınca reklamlar doğru olmalı ve yanıltıcı olmamalıdır; nesnel iddiaların da yayına girmeden önce makul bir dayanağı bulunmalıdır. Klinik olarak kanıtlanmış, iki kat daha hızlı veya Made in USA gibi iddiaların hepsinin desteklenmesi gerekir. Örneğin FTC'nin Made in USA standardı, ürünün tamamının veya neredeyse tamamının ABD'de üretilmiş olmasını şart koşar. Bir ürüne yalnızca çevre dostu demekle yetinmeyin: FTC'nin [Green Guides](https://www.law.cornell.edu/cfr/text/16/260.4) kılavuzuna göre bu kadar geniş bir iddia neredeyse hiçbir zaman kanıtlanamaz; bunun yerine somut faydayı belirtin. Rakiplerle ilgili karşılaştırmalı iddialar da Lanham Act kapsamında yanıltıcı reklam davalarına yol açabilir.
 
 Influencer'lar veya müşteri yorumları kullanıyorsanız, FTC'nin Endorsement Guides kuralları ücretsiz ürün veya ödeme gibi önemli bağlantıların açıkça belirtilmesini şart koşar; tipik olmayan sonuçları yansıtan yorumların da uygun şekilde nitelendirilmesi gerekir. Bir itiraza hızla yanıt verebilmek için lansmandan önce her önemli iddia için bir kanıt dosyası oluşturun.
 
@@ -44,9 +45,9 @@ Bazı ürünler satıştan önce izin, kayıt veya test gerektirir. Örnekler:
 - Tüketici ürünleri, özellikle çocuk ürünleri, Consumer Product Safety Commission standartlarına ve testlerine tabidir.
 - Radyo frekansı enerjisi yayan cihazlar genellikle FCC ekipman yetkilendirmesi gerektirir.
 - Finansal ürünler, alkol, ateşli silahlar ve pek çok mesleki hizmet eyalet veya federal lisans gerektirir.
-- 13 yaşından küçük çocuklara yönelik çevrimiçi hizmetler COPPA'ya uymak zorundadır.
+- 13 yaşından küçük çocuklara yönelik olan veya bu çocuklardan veri topladığını bilen çevrimiçi hizmetler [COPPA](https://www.law.cornell.edu/cfr/text/16/312.3) kurallarına uymak zorundadır.
 
-Eyalet hukuku bunlara bir katman daha ekler: tüketiciyi koruma kanunları, abonelikler için otomatik yenileme kuralları (New York'ta böyle bir kural vardır) ve çok sayıda Virginia sakinine ait kişisel verileri işleyen şirketlere uygulanan Virginia Consumer Data Protection Act gibi eyalet gizlilik yasaları.
+Eyalet hukuku bunlara bir katman daha ekler: tüketiciyi koruma kanunları, abonelikler için otomatik yenileme kuralları (New York, [Virginia](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/) ve Washington, DC'de bu tür kurallar vardır) ve çok sayıda Virginia sakinine ait kişisel verileri işleyen şirketlere uygulanan Virginia Consumer Data Protection Act gibi eyalet gizlilik yasaları.
 
 ## Müşteri koşullarınızı ve gizlilik politikanızı güncelleyin
 

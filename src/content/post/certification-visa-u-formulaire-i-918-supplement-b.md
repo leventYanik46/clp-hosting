@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-14T10:51:22.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Formulaire I-918 Supplément B : la certification du visa U"
   description: >-
@@ -28,7 +29,7 @@ Le responsable certificateur atteste un ensemble limité de faits : le pétition
 
 ## Qui peut signer la certification
 
-La réglementation définit l'autorité certificatrice comme tout organisme fédéral, étatique, local, tribal ou territorial chargé de la détection, de l'enquête ou des poursuites relatives à une activité criminelle visée par la loi. Cela inclut les services de police et les shérifs, les bureaux des procureurs, les juges, ainsi que des organismes qui ne relèvent pas des forces de l'ordre traditionnelles mais disposent d'un pouvoir d'enquête sur des crimes énumérés : le département du Travail et les administrations du travail des États pour la servitude involontaire et la fraude dans le recrutement de main-d'œuvre étrangère, l'Equal Employment Opportunity Commission (EEOC) pour les agressions sexuelles sur le lieu de travail, et les services de protection de l'enfance pour la maltraitance des enfants. Le formulaire doit être signé par le chef de l'organisme ou par un supérieur qu'il a désigné pour signer les certifications de visa U. L'agent de patrouille qui a enregistré la plainte ne peut généralement pas signer ; la demande doit parvenir au bon service.
+La réglementation et les instructions du formulaire définissent l'autorité certificatrice comme tout organisme fédéral, étatique, local, tribal ou territorial chargé de la détection, de l'enquête ou des poursuites relatives à une activité criminelle visée par la loi. Cela inclut les services de police et les shérifs, les bureaux des procureurs, les juges, ainsi que des organismes qui ne relèvent pas des forces de l'ordre traditionnelles mais disposent d'un pouvoir d'enquête sur des crimes énumérés : le département du Travail et les administrations du travail des États pour la servitude involontaire et la fraude dans le recrutement de main-d'œuvre étrangère, l'Equal Employment Opportunity Commission (EEOC) pour les agressions sexuelles sur le lieu de travail, et les services de protection de l'enfance pour la maltraitance des enfants. Le formulaire doit être signé [par le chef de l'organisme, par un supérieur qu'il a désigné pour signer les certifications de visa U ou par un juge](https://www.law.cornell.edu/cfr/text/8/214.14). L'agent de patrouille qui a enregistré la plainte ne peut généralement pas signer ; la demande doit parvenir au bon service.
 
 ## La règle des six mois et les autres pièges de calendrier
 
@@ -48,7 +49,7 @@ Le suivi fait partie du travail. De nombreux organismes confient les demandes à
 
 ## Lorsque l'organisme refuse ou tarde
 
-Il n'existe aucun recours fédéral contre le refus de certifier d'un organisme ; la réponse consiste donc à trouver une autre voie. Un autre organisme a peut-être participé à la même affaire : le bureau du procureur qui a engagé les poursuites, le juge qui a rendu une ordonnance de protection ou le service de protection de l'enfance qui a ouvert un dossier. Les faits peuvent aussi correspondre à un autre crime énuméré sur lequel un autre organisme a enquêté. Plusieurs États ont adopté des lois qui obligent les organismes à répondre aux demandes de certification dans un délai fixé et limitent les motifs de refus ; nous vérifions si l'organisme relève d'un tel État et invoquons la loi lorsqu'elle s'applique. Si tous les certificateurs refusent, le visa U peut être hors de portée, mais d'autres protections, dont l'[auto-pétition VAWA](/fr/auto-petition-vawa-conditions-i-360) lorsque l'agresseur est citoyen ou résident, peuvent n'exiger aucune certification.
+Il n'existe aucun recours fédéral contre le refus de certifier d'un organisme ; la réponse consiste donc à trouver une autre voie. Un autre organisme a peut-être participé à la même affaire : le bureau du procureur qui a engagé les poursuites, le juge qui a rendu une ordonnance de protection ou le service de protection de l'enfance qui a ouvert un dossier. Les faits peuvent aussi correspondre à un autre crime énuméré sur lequel un autre organisme a enquêté. Plusieurs États ont adopté des lois qui obligent les organismes à répondre aux demandes de certification dans un délai fixé. [Celle de la Virginie](https://law.lis.virginia.gov/vacode/title9.1/chapter15/section9.1-1501/) accorde en général 120 jours, ou 21 jours ouvrés lorsque la victime est en procédure d'expulsion ou détenue, et exige une explication écrite en cas de refus. Nous vérifions si l'organisme relève d'un tel État et invoquons la loi lorsqu'elle s'applique. Si tous les certificateurs refusent, le visa U peut être hors de portée, mais d'autres protections, dont l'[auto-pétition VAWA](/fr/auto-petition-vawa-conditions-i-360) lorsque l'agresseur est citoyen ou résident, peuvent n'exiger aucune certification.
 
 ## L'aide se poursuit après la signature
 

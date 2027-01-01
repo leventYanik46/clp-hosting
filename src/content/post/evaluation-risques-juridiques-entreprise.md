@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-12T09:44:34.042-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Évaluation des risques juridiques : étapes et livrables"
   description: >-
@@ -30,7 +31,7 @@ Le périmètre dépend de ce que vous faites et de l'endroit où vous le faites.
 
 - Structure et gouvernance : situation en règle auprès de l'État (good standing), rapports annuels, immatriculations dans chaque État où vous exercez, registres de propriété à jour et accords d'exploitation (operating agreements) ou pactes d'actionnaires signés.
 - Contrats : vos conditions clients, vos principaux contrats fournisseurs, vos baux et tout accord comportant une exclusivité, une reconduction tacite, une responsabilité illimitée ou une garantie personnelle.
-- Emploi : qualification des travailleurs, pratiques en matière de salaires et de durée du travail, registres du formulaire I-9, politiques du manuel des employés, clauses restrictives et statut de visa des salariés parrainés.
+- Emploi : qualification des travailleurs (un [nouveau critère fédéral](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking) s'applique à partir du 22 janvier 2027 au titre de la loi fédérale sur les salaires et la durée du travail, et les critères des États restent applicables), pratiques en matière de salaires et de durée du travail, registres du formulaire I-9, politiques du manuel des employés, clauses restrictives et statut de visa des salariés parrainés.
 - Données et vie privée : les données personnelles que vous collectez, la conformité de votre politique de confidentialité avec ce que vous faites réellement et la façon dont vous réagiriez à une violation de données.
 - Réglementation sectorielle : licences, permis et règles des agences propres à votre domaine.
 - Propriété intellectuelle : à qui appartiennent le code, la marque et les contenus dont dépend votre activité.
@@ -52,7 +53,7 @@ Chaque obligation est comparée à la pratique actuelle. Un écart peut être un
 Chaque écart est noté selon deux axes : la probabilité qu'il cause un problème et ce qu'il coûterait le cas échéant, en comptant les amendes, les dommages-intérêts, les contrats perdus et le temps de la direction. Certaines équipes utilisent une simple carte de chaleur (heat map). Le classement compte plus que le format, car il transforme une longue liste en plan d'action.
 
 ### 5. Plan de correction
-Le livrable est un plan hiérarchisé : quoi corriger, qui en est responsable et pour quand. Les gains rapides passent en premier, comme le dépôt d'un rapport annuel oublié ou l'ajout d'une clause de limitation de responsabilité à votre modèle de contrat. Les chantiers plus lourds, comme la refonte d'un programme de protection des données ou la requalification de prestataires, reçoivent un calendrier et un budget.
+Le livrable est un plan hiérarchisé : quoi corriger, qui en est responsable et pour quand. Les gains rapides passent en premier, comme le dépôt d'un rapport annuel oublié ou l'ajout d'une clause de limitation de responsabilité à votre modèle de contrat. Les chantiers plus lourds, comme la refonte d'un programme de protection des données, reçoivent un calendrier et un budget. Les prestataires qui auraient dû être traités comme des salariés et les heures supplémentaires impayées doivent figurer en haut de la liste, même si la correction est lourde, car la somme que vous devez peut augmenter à chaque paie.
 
 ## Qui doit la mener, et pourquoi le secret professionnel compte
 

@@ -41,7 +41,7 @@ post:
     <h2>Our services in this area</h2>
     <h3>Work visas for employees</h3>
     <ul>
-      <li><a href="/practice-area/key-services/h-1b-visa">H-1B visa</a>: degreed professionals in specialty occupations, via the cap lottery or a cap-exempt employer.</li>
+      <li><a href="/practice-area/key-services/h-1b-visa">H-1B visa</a>: degreed professionals in specialty occupations, via the annual cap selection (weighted by wage level) or a cap-exempt employer.</li>
       <li><a href="/practice-area/key-services/l-1a-visa">L-1A visa</a>: executives and managers transferring from a related foreign company, including to a new U.S. office.</li>
       <li><a href="/practice-area/key-services/l-1b-visa">L-1B visa</a>: transferees with specialized knowledge of the company's products or processes.</li>
       <li><a href="/practice-area/key-services/tn-visa">TN visa</a>: Canadian and Mexican citizens in USMCA-listed professions.</li>
@@ -60,9 +60,9 @@ post:
     <h3>Employer-sponsored green cards and other workers</h3>
     <ul>
       <li><a href="/practice-area/key-services/business-employment-immigration-solutions">PERM and employer sponsorship</a>: labor certification, the I-140 and adjustment of status for employees you want to keep.</li>
-      <li><a href="/practice-area/key-services/eb-3-green-card">EB-3 green card</a>: skilled workers, professionals and other workers sponsored through PERM.</li>
+      <li><a href="/practice-area/key-services/eb-3-green-card">EB-3 green card</a>: skilled workers, professionals and other workers, usually sponsored through PERM.</li>
       <li><a href="/practice-area/key-services/h-2a-visa">H-2A visa</a>: temporary or seasonal agricultural workers.</li>
-      <li><a href="/practice-area/key-services/h-2b-visa">H-2B visa</a>: seasonal, peak-load or one-time non-agricultural workers.</li>
+      <li><a href="/practice-area/key-services/h-2b-visa">H-2B visa</a>: non-agricultural workers for a seasonal, peak-load, intermittent or one-time need.</li>
       <li><a href="/practice-area/key-services/r-1-visa">R-1 visa</a>: ministers and religious workers at non-profit religious organizations.</li>
       <li><a href="/practice-area/key-services/p-1-visa">P-1 visa</a>: internationally recognized athletes and entertainment groups.</li>
       <li><a href="/practice-area/key-services/h-3-visa">H-3 visa</a>: trainees in structured programs not available in their home country.</li>
@@ -73,22 +73,22 @@ post:
     <h3>Hiring a foreign professional for the first time</h3>
     <p>Start with the candidate's status and the job. A graduate on F-1 OPT, a transfer from a foreign office and a Canadian engineer each point to a different category with different costs, timing and attestations. We recommend a primary route and a fallback before filing.</p>
     <h3>Cap season planning</h3>
-    <p>Cap-subject H-1B registrations are submitted in March for an October start, so candidates must be identified early and bridged if not selected. We prepare alternatives such as O-1A, TN or L-1 so a lottery result does not stop a hire.</p>
+    <p>Cap-subject H-1B registrations are usually submitted in March for a start on October 1 or later, so candidates must be identified early and bridged if not selected. Selection is no longer a plain lottery: since 2026 it is <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season">weighted by wage level</a>, from four entries at Level IV to one at Level I, so the offered wage affects the odds. We prepare alternatives such as O-1A, TN or L-1 so a hire does not depend on the selection alone.</p>
     <h3>Transfers and extensions</h3>
-    <p>A new employer, a new metropolitan area, materially different duties or an extension each requires a filing. We track the dates and changes so no one works outside an approved petition.</p>
+    <p>A new employer, a new metropolitan area, materially different duties or an extension each generally requires a filing. We track the dates and changes to keep the work within what each filing allows.</p>
     <h3>Compliance: LCA public access files and Form I-9</h3>
-    <p>H-1B and E-3 employers must keep a public access file for every Labor Condition Application, with the certified LCA, the wage rate and its basis, the posting notices and a benefits summary, retained after the LCA ends. Every employer must also complete Form I-9 for each new hire within three business days of the start date and reverify expiring work authorization. We set up and audit both.</p>
+    <p>H-1B, H-1B1 and E-3 employers must keep a <a href="https://www.law.cornell.edu/cfr/text/20/655.760">public access file</a> for every Labor Condition Application, with the certified LCA, the wage rate and its basis, the posting notices and a benefits summary, until one year after the last day anyone is employed under that LCA. Every employer must also complete Form I-9 for each new hire: the employee's section by the first day of work, the employer's section within three business days of the start date, and a reverification by the day a work authorization expires. We set up and audit both.</p>
     <h3>When an employee leaves</h3>
-    <p>A bona fide termination of an H-1B worker requires written notice to the worker, notice to USCIS to withdraw the petition, and an offer to pay reasonable return transportation; until then, the LCA wage obligation can continue. The worker generally has up to 60 days to find a new sponsor, change status or depart.</p>
+    <p>A bona fide termination of an H-1B worker rests on three steps: clear notice to the worker, preferably in writing; immediate notice to USCIS to withdraw the petition; and, when the employer dismisses the worker before the authorized stay ends, an offer to pay reasonable return transportation abroad (not owed to a worker who resigns). Until then, the LCA wage obligation can continue. The worker generally has <a href="https://www.law.cornell.edu/cfr/text/8/214.1">up to 60 days, or until the authorized stay ends if that is sooner</a>, to find a new sponsor, change status or depart; the Department of Homeland Security (DHS) has proposed to end this period.</p>
 
     <h2>A guide for founders and investors</h2>
-    <p>The visa follows the stage of the business. A treaty-country founder funding a new U.S. company usually begins with the E-2, which has no fixed minimum investment and is renewable while the business qualifies. An established foreign company opening a U.S. subsidiary transfers its leadership on the L-1A. A founder with a strong record may qualify for the O-1A or an EB-2 National Interest Waiver. Investors seeking permanent residence directly consider the EB-5; executives who have run the U.S. company for a year move to the EB-1C. Our <a href="/practice-area/business-corporate-law">business and corporate law</a> team handles the entity, operating agreements and contracts behind the visa.</p>
+    <p>The visa follows the stage of the business. A treaty-country founder funding a new U.S. company usually begins with the E-2, which has no fixed minimum investment and is renewable while the business qualifies. An established foreign company opening a U.S. subsidiary can use the L-1A to transfer executives and managers who have worked for the group in such a role for a continuous year within the past three. A founder with a strong record may qualify for the O-1A or an EB-2 National Interest Waiver. Investors seeking permanent residence directly consider the EB-5. Once the U.S. company has done business for a year, it can petition for the <a href="https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-4">EB-1C</a> for an executive or manager who spent a year in such a role at the related company abroad within the past three years (counted back from entry to the United States if the person already works here for the group). Our <a href="/practice-area/business-corporate-law">business and corporate law</a> team handles the entity, operating agreements and contracts behind the visa.</p>
 
     <h2>Turkish companies and investors</h2>
-    <p>Turkey maintains a treaty of commerce and navigation with the United States, so Turkish nationals qualify for the E-2 and E-1 visas, and Turkish companies opening U.S. offices use the L-1A and later the EB-1C. Our <a href="/locations/istanbul">Istanbul office</a> works with founders on business plans, source-of-funds documentation and interview preparation; our U.S. offices handle formation and USCIS filings.</p>
+    <p>Turkey is a treaty country for both E visas, so Turkish nationals may apply for the E-2 and the E-1, and Turkish companies opening U.S. offices can use the L-1A and later the EB-1C. Our <a href="/locations/istanbul">Istanbul office</a> works with founders on business plans, source-of-funds documentation and interview preparation; our U.S. offices handle formation and USCIS filings.</p>
 
-    <h2>2025 fee and policy changes</h2>
-    <p>New fees, entry restrictions and selection rules affecting several employment categories were announced in 2025, and their scope remains subject to agency guidance and litigation. We confirm the rules that apply to your filing at consultation.</p>
+    <h2>Fee and policy changes in 2025 and 2026</h2>
+    <p>Several rules changed for employers. The H-1B cap selection is weighted by wage level. A $100,000 payment on certain H-1B petitions, mainly for workers abroad, is blocked by court orders for now; <a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations">USCIS posts the current status</a>. A <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm">December 2026 rule</a> raises the prevailing wage levels for LCAs and PERM wage requests filed on or after February 9, 2027. Since August 2026 USCIS may deny a petition that lacks required evidence without asking for it first, and visas are suspended for nationals of some countries. We confirm the rules that apply to your filing at consultation.</p>
 
     <h2>Process overview and what to bring</h2>
     <ol>
@@ -104,8 +104,8 @@ post:
     <h2>Learn more about business immigration</h2>
     <ul>
       <li><a href="/what-business-immigration-lawyer-does">What a business immigration lawyer does for your company</a></li>
-      <li><a href="/immigration-counsel-tech-companies-virginia">Immigration counsel for tech companies in Virginia</a></li>
-      <li><a href="/employment-based-green-cards-guide">Employment-based green cards: a guide for employers and workers</a></li>
+      <li><a href="/immigration-counsel-tech-companies-virginia">Immigration lawyer for tech companies and startups in Virginia</a></li>
+      <li><a href="/employment-based-green-cards-guide">Employment-based green cards: EB-1, EB-2, EB-3 and EB-5 compared</a></li>
     </ul>
 
     <h2>Start planning your workforce or investment</h2>
@@ -113,71 +113,88 @@ post:
 faq:
   - question: Which work visa should a startup use for its first foreign hire?
     answer: >-
-      It depends on the candidate. A degreed professional usually points to the
-      H-1B, but the lottery makes timing uncertain, so we also test the O-1A for
-      candidates with a strong record, the TN for Canadians and Mexicans, the E-3
-      for Australians, the H-1B1 for Chileans and Singaporeans, and the L-1 when
-      the person already works for a related company abroad. We map the primary
-      route and a fallback before the offer letter goes out.
+      It depends on the candidate. A degreed professional usually points to
+      the H-1B, but the annual cap selection makes the outcome uncertain, so
+      we also test the O-1A for candidates with a strong record, the TN for
+      Canadians and Mexicans, the E-3 for Australians, the H-1B1 for Chileans
+      and Singaporeans, and the L-1 when the person has already worked for a
+      related company abroad for at least a year. We map the primary route and
+      a fallback before the offer letter goes out.
   - question: What happens if our H-1B registration is not selected?
     answer: >-
-      The company cannot file a cap-subject petition for that fiscal year, but
-      the hire is not necessarily lost. The worker may remain on F-1 OPT or STEM
-      OPT, move to a cap-exempt employer, qualify for O-1A, TN, E-3, H-1B1 or L-1
-      status, or begin a green card process directly. Planning these alternatives
-      before registration keeps the business plan intact whatever the lottery
-      result.
+      Unless USCIS holds a later selection, the company cannot file a
+      cap-subject petition for that fiscal year, but the hire is not
+      necessarily lost. The worker may remain on F-1 OPT or STEM OPT while it
+      lasts, move to a cap-exempt employer, qualify for O-1A, TN, E-3, H-1B1
+      or L-1 status, or begin a green card process, which at first gives no
+      right to work. Planning these alternatives before registration keeps the
+      business plan from depending on the selection alone.
   - question: What must an employer keep in an LCA public access file?
     answer: >-
-      For every certified Labor Condition Application, the employer keeps the
-      LCA itself, documentation of the wage rate and the prevailing wage source,
+      For every Labor Condition Application, the employer keeps the LCA
+      itself, documentation of the wage rate and the prevailing wage source,
       the actual wage memorandum, the posting notices, a summary of benefits
-      offered to workers, and corporate change documents where relevant. The file
-      must be available for public inspection within one working day of filing
-      and retained after the LCA period ends. We build and audit these files for
-      employers.
+      offered to workers, and corporate change documents where relevant.
+      H-1B-dependent employers may need further records. The file must be
+      available for public inspection within one working day of filing the LCA
+      and kept until one year after the last day anyone is employed under it.
+      We build and audit these files for employers.
   - question: Which visa fits a founder who wants to start a company in the United States?
     answer: >-
       For a national of a treaty country, the E-2 is usually the first choice:
-      it has no fixed minimum investment, no quota and no lottery, and it can be
-      renewed while the business qualifies. Founders from non-treaty countries
-      look at the L-1A if they run a company abroad, the O-1A if they have a
-      record of achievement, or an EB-2 National Interest Waiver self-petition
-      when the venture has national importance.
+      it has no fixed minimum investment, no quota and no lottery, and it can
+      be renewed while the business qualifies. Founders from non-treaty
+      countries look at the L-1A if they have run a company abroad for at
+      least a year, the O-1A if they have a record of achievement, or an EB-2
+      National Interest Waiver self-petition when they qualify for the EB-2
+      category and the venture has national importance.
   - question: Can a Turkish company transfer its managers to a U.S. office?
     answer: >-
       Yes. A Turkish company that forms a U.S. subsidiary or affiliate can
-      transfer executives and managers on the L-1A, including through a
-      new-office petition when the U.S. entity has operated for less than a year.
-      Turkish nationals also qualify for the E-2 and E-1 treaty visas. After the
-      U.S. company has operated for a year, the EB-1C green card becomes
-      available for qualifying managers.
+      transfer executives and managers on the L-1A if they worked for it for a
+      continuous year within the past three. When the U.S. entity has operated
+      for less than a year, this takes a new-office petition, and that year
+      must have been in an executive or managerial role. Turkish nationals may
+      also apply for the E-2 and E-1 treaty visas. After the U.S. company has
+      done business for a year, it can petition for an EB-1C green card for
+      those whose year abroad was in such a role.
   - question: How does an employee move from a work visa to a green card?
     answer: >-
-      Most employer-sponsored cases run through PERM labor certification and an
-      I-140 petition in the EB-2 or EB-3 category, followed by adjustment of
-      status when the priority date is current. Executives transferred on the
-      L-1A may qualify for the EB-1C without labor certification, and employees
-      with a record of achievement or nationally important work may self-petition
-      through the EB-1A or EB-2 NIW. H-1B and L-1 are dual-intent categories, so
-      a pending green card does not jeopardize the visa.
+      Most employer-sponsored cases run through PERM labor certification and
+      an I-140 petition in the EB-2 or EB-3 category, followed by adjustment
+      of status when the priority date is current. Executives and managers
+      transferred on the L-1A may qualify for the EB-1C without labor
+      certification, and employees with a record of achievement or nationally
+      important work may be able to self-petition through the EB-1A or EB-2
+      NIW. H-1B and L-1 are dual-intent categories, so a pending green card
+      case does not by itself count against the visa. Approval of adjustment
+      is still discretionary, and a May 2026 USCIS memo says dual-intent
+      status alone is not enough.
   - question: What are an employer's obligations when a sponsored employee leaves?
     answer: >-
-      For an H-1B worker, the employer should give written notice of
-      termination, notify USCIS so the petition is withdrawn, and offer to pay the
-      reasonable cost of return transportation. Until the termination is bona
-      fide, the LCA wage obligation can continue. Form I-9 records must be
-      retained for the required period after separation, and the public access
-      file must be kept for the retention period. The worker generally has up to
-      60 days to find a new sponsor or change status.
-  - question: Did the 2025 fee and policy changes affect business immigration?
+      For an H-1B worker, the employer should give clear notice of
+      termination, preferably in writing. It must also notify USCIS at once so
+      the petition is withdrawn and, if it dismisses the worker before the
+      authorized stay ends, offer to pay the reasonable cost of return
+      transportation abroad. That cost is not owed to a worker who resigns.
+      Until the termination is bona fide, the LCA wage obligation can
+      continue. Form I-9 must be kept for three years after the hire or one
+      year after employment ends, whichever is later, and the public access
+      file until one year after the last day anyone is employed under the LCA.
+      The worker generally has up to 60 days, or until the authorized stay
+      ends if that is sooner, to find a new sponsor or change status.
+  - question: Did the 2025 and 2026 fee and policy changes affect business immigration?
     answer: >-
-      Yes. New fees, entry restrictions and selection rules affecting the H-1B
-      and other employment categories were announced in 2025, and their scope,
-      exemptions and implementation have been addressed in agency guidance and
-      challenged in court. Because the details continue to change, we confirm
-      the rules and costs that apply to your specific filing at consultation
-      rather than rely on general summaries.
+      Yes. H-1B cap selection has been weighted by wage level since February
+      2026. A September 2025 proclamation, renewed in September 2026, ties a
+      $100,000 payment to certain H-1B petitions, mainly for workers abroad
+      without a valid H-1B visa; court orders block its collection for now,
+      but DHS still plans to collect it if they are lifted. Prevailing wage
+      levels rise on February 9, 2027, and since August 2026 USCIS may deny a
+      case with missing evidence without asking for it first. DHS has also
+      proposed a new fee on cap petitions and an end to the 60-day grace
+      period. Because the details continue to change, we confirm the rules and
+      costs that apply to your filing at consultation.
 seo:
   title: "Business Immigration Attorney | Employer & Investor Overview"
   description: >-

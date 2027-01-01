@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/adult-child-hands.jpg
 publishDate: 2026-09-25T16:24:48.858-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "SIJS Age Out Rules: Federal vs State Court Deadlines"
   description: >-
@@ -24,13 +25,13 @@ Two clocks run in every Special Immigrant Juvenile Status case, and they do not 
 
 ## The federal SIJS age limit: under 21 on the filing date
 
-Under 8 CFR 204.11, the petitioner must be under 21 and unmarried when USCIS receives Form I-360. Congress fixed the age question at filing in 2008, so a petitioner who files at 20 and turns 21 while USCIS is deciding does not lose eligibility. The same protection carries through to the green card: turning 21 while waiting for an EB-4 visa number does not end the case. Marriage is different. The young person must stay unmarried until USCIS decides the petition, and a marriage during that window ends eligibility with no waiver available.
+Under 8 CFR 204.11, the petitioner must be under 21 and unmarried when USCIS receives Form I-360. The petition has to be filed [on a day before the 21st birthday](https://www.uscis.gov/policy-manual/volume-6-part-j-chapter-2), and in November 2026 USCIS dropped the option of a field office appointment for filings in the last two weeks. Congress fixed the age question at filing in 2008, so a petitioner who files at 20 and turns 21 while USCIS is deciding does not lose eligibility. The same protection carries through to the green card: turning 21 while waiting for an EB-4 visa number does not end the case. Marriage is different. The young person must stay unmarried until USCIS decides the petition, and a marriage during that window ends eligibility with no waiver available.
 
 The filing date also becomes the priority date for the visa number. In a category with a backlog, filing in March rather than June can mean a materially shorter wait years later. Our [SIJS representation](/practice-area/key-services/special-immigrant-juvenile-status) is built around getting the state order and the federal petition done in the shortest sequence the facts allow.
 
 ## The state court clock: jurisdiction can end at 18
 
-The harder deadline is almost always in state court. The federal statute requires a juvenile court order, and a juvenile court can only act while it has jurisdiction over the young person under state law. In many states, and in many types of proceedings, that jurisdiction ends on the eighteenth birthday. Some states have extended it for SIJS purposes. New York, for example, allows the Family Court to appoint a guardian for a young person who is over 18 but under 21 when the young person consents. In the District of Columbia and Virginia, the answer depends on the type of case and the court, and in some proceedings the practical cutoff is 18.
+The harder deadline is almost always in state court. The federal statute requires a juvenile court order, and a juvenile court can only act while it has jurisdiction over the young person under state law. In some states, and in many types of proceedings, that jurisdiction ends on the eighteenth birthday. Other states have extended it. New York allows the Family Court to [appoint a guardian](https://www.nysenate.gov/legislation/laws/FCT/661) for a young person who is over 18 but under 21 when the young person consents. The District of Columbia has had a [guardianship for unmarried noncitizens aged 18 to 20](https://code.dccouncil.gov/us/dc/council/laws/25-188) since July 2024. In Virginia, a juvenile court can [keep a case it already has until 21](https://law.lis.virginia.gov/vacode/title16.1/chapter11/section16.1-241/) to make the findings, and an unmarried noncitizen aged 18 to 20 who was abused, neglected or abandoned can ask to be placed in the physical custody of a named person. These routes are specific: a different type of case in the same court can still stop at 18.
 
 Age is measured when the state case is filed in some courts and when the order is entered in others. If a court requires the young person to be under 18 when the petition is filed, a case filed the week before the birthday may be enough. If it requires the order itself to be entered before 18, there is often no time for service by publication on an absent parent. We check the rule for the specific court before promising a family anything.
 
@@ -40,7 +41,7 @@ The regulation requires that the state court order be in effect when the I-360 i
 
 ## Other deadlines inside an SIJS case
 
-Age is the headline deadline, but a few others shape the case. USCIS is directed to decide the I-360 within 180 days, which gives families a benchmark for when to follow up. A Request for Evidence sets a fixed response date, and if the answer requires an amended state court order, the state court's calendar must fit inside it. Each sibling needs their own state order and their own I-360, because SIJS has no derivative beneficiaries. And the SIJS recipient's later eligibility for the green card, covered in our post on [the SIJS green card after I-360 approval](/sijs-green-card-adjustment-of-status), depends on the priority date set by the original filing.
+Age is the headline deadline, but a few others shape the case. USCIS is directed to decide the I-360 within 180 days, which gives families a benchmark for when to follow up. A Request for Evidence sets a fixed response date, and if the answer requires an amended state court order, the state court's calendar must fit inside it. USCIS may also deny a petition without asking first when required evidence is missing. Each sibling needs their own court findings and their own I-360, because SIJS has no derivative beneficiaries. And the SIJS recipient's later eligibility for the green card, covered in our post on [the SIJS green card after I-360 approval](/sijs-green-card-adjustment-of-status), depends on the priority date set by the original filing.
 
 ## A working timeline for a 17-year-old
 
@@ -48,9 +49,9 @@ For a client who is 17 and living with a relative in Northern Virginia, the plan
 
 ## When the start is late
 
-A young person who is already 18 in a court that stops at 18 has not necessarily run out of options. Some may have an [asylum claim](/practice-area/key-services/affirmative-asylum-applications) if they fear persecution at home, a family petition through a U.S. citizen or permanent resident relative, or a U visa if they were the victim of a crime in the United States. A young person already in immigration court may have defenses the judge can grant. The eligibility rules for the SIJS route itself are set out in [who qualifies for Special Immigrant Juvenile Status](/who-qualifies-for-sijs). What no one can do is restart the state court clock, which is why we treat every call about a 17-year-old as a same-week matter.
+A young person who is already 18 in a court that stops at 18 has not necessarily run out of options. Another type of case may still be open to them, as described above. Some may have an [asylum claim](/practice-area/key-services/affirmative-asylum-applications) if they fear persecution at home, a family petition through a U.S. citizen or permanent resident relative, or a U visa if they were the victim of a crime in the United States. A young person already in immigration court may have defenses the judge can grant. The eligibility rules for the SIJS route itself are set out in [who qualifies for Special Immigrant Juvenile Status](/who-qualifies-for-sijs). What no one can do is restart the state court clock, which is why we treat every call about a young person of 17 or older as a same-week matter.
 
-If a child in your care is 16 or 17 and cannot return to a parent, the time to start the state court case is now. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If a young person in your care is between 16 and 20 and cannot return to a parent, the time to start the state court case is now. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

@@ -1,7 +1,7 @@
 ---
 title: "Qué hacer después de descubrir un incumplimiento normativo"
 excerpt: >-
-  Descubrir un incumplimiento normativo dentro de su empresa pone en marcha el reloj. Detenga la conducta, preserve los registros, investigue bajo privilegio y luego decida si lo revela.
+  Descubrir un incumplimiento normativo dentro de su empresa pone en marcha el reloj. Detenga la conducta, preserve los registros, investigue bajo privilegio y decida sin demora si lo revela.
 category: Corporate & Business Law
 lang: es
 translationGroup: discovered-compliance-violation-next-steps
@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-09-08T11:20:10.766-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "¿Descubrió un incumplimiento normativo? Primeros pasos"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Qué hacer al descubrir un incumplimiento normativo en su empresa: detener la conducta, preservar pruebas, investigar, evaluar si debe reportarlo y corregir.
 ---
-Cuando descubre un incumplimiento normativo dentro de su empresa, los primeros días marcan el tono de todo lo que sigue. Detenga la conducta, preserve los registros, involucre a un abogado antes de que alguien escriba un correo extenso sobre lo ocurrido y, solo entonces, decida si la empresa tiene la obligación de reportarlo o si le conviene hacerlo. Los errores más dañinos en este período suelen cometerse con buena intención: un gerente confronta al empleado y, sin querer, borra el rastro de las pruebas, o alguien le envía a un regulador una explicación franca antes de que nadie conozca todos los hechos.
+Cuando descubre un incumplimiento normativo dentro de su empresa, los primeros días marcan el tono de todo lo que sigue. Detenga la conducta, preserve los registros e involucre a un abogado antes de que alguien escriba un correo extenso sobre lo ocurrido. El abogado debe entonces verificar de inmediato si ya corre algún plazo para reportarlo y valorar con usted si a la empresa le conviene presentarse por iniciativa propia. Los errores más dañinos en este período suelen cometerse con buena intención: un gerente confronta al empleado y, sin querer, borra el rastro de las pruebas, o alguien le envía a un regulador una explicación franca antes de que nadie conozca todos los hechos.
 
 Nuestros [abogados de cumplimiento legal y gestión de riesgos](/es/practice-area/key-services/risk-management-and-legal-compliance) manejan esta secuencia para empresas que necesitan actuar con rapidez sin agravar el problema. Este es el orden que seguimos.
 
 ## Paso 1: detenga la conducta y contenga el daño
 
-Si el problema continúa, póngale fin. Eso puede significar suspender una práctica de facturación, retirar una afirmación sobre un producto de su sitio web, congelar un pago a un tercero o cortar el acceso de un contratista a sus sistemas. La contención no exige decidir quién tiene la culpa. Sí exige actuar rápido, porque continuar con la conducta después de conocerla cambia la forma en que la ven los reguladores y los tribunales: un error se convierte en una infracción a sabiendas.
+Si el problema continúa, póngale fin. Eso puede significar suspender una práctica de facturación, retirar una afirmación sobre un producto de su sitio web, congelar un pago a un tercero o cortar el acceso de un contratista a sus sistemas. La contención no exige decidir quién tiene la culpa. Sí exige actuar rápido, porque continuar con la conducta después de conocerla cambia la forma en que la ven los reguladores y los tribunales: un error puede convertirse en una infracción a sabiendas.
 
 Si el asunto implica una filtración de datos, la contención incluye medidas técnicas de su equipo de tecnología o de una firma forense externa, y es posible que los plazos de notificación ya estén corriendo. Todos los estados tienen una ley de notificación de filtraciones de datos, y los plazos y los destinatarios varían.
 
@@ -36,7 +37,7 @@ Desde el momento en que una empresa prevé razonablemente un litigio o una inves
 
 ## Paso 3: investigue bajo la dirección de un abogado
 
-Antes de decidir cualquier otra cosa, averigüe qué pasó, cuánto tiempo duró, quién lo sabía y cuánto daño causó. Haga que un abogado dirija la investigación para que las entrevistas, el análisis y las conclusiones tengan la mejor oportunidad de quedar protegidos por el privilegio abogado-cliente (attorney-client privilege). Los hechos en sí nunca están protegidos, pero el análisis que el abogado haga de ellos sí puede estarlo. Explicamos cómo organizarlo en nuestro artículo sobre [el privilegio en las investigaciones internas](/es/privilegio-abogado-cliente-en-investigacion-interna).
+Una vez detenida la conducta y conservados los registros, averigüe qué pasó, cuánto tiempo duró, quién lo sabía y cuánto daño causó. Los plazos para reportar no esperan al informe final, así que atienda el Paso 4 al mismo tiempo. Haga que un abogado dirija la investigación para que las entrevistas, el análisis y las conclusiones tengan la mejor oportunidad de quedar protegidos por el privilegio abogado-cliente (attorney-client privilege). Los hechos en sí nunca están protegidos, pero el análisis que el abogado haga de ellos sí puede estarlo. Explicamos cómo organizarlo en nuestro artículo sobre [el privilegio en las investigaciones internas](/es/privilegio-abogado-cliente-en-investigacion-interna).
 
 Mantenga la investigación en proporción al problema. Un error aislado en una sola factura no requiere el mismo proceso que un patrón de certificaciones falsas a un cliente del gobierno.
 
@@ -45,10 +46,10 @@ Mantenga la investigación en proporción al problema. Un error aislado en una s
 Se trata de dos preguntas distintas.
 
 ### Reporte obligatorio
-Algunas obligaciones exigen revelar el problema dentro de un plazo. Por ejemplo, los avisos de filtración de datos a las personas afectadas y, en ocasiones, a los fiscales generales estatales; la obligación de los contratistas federales de revelar pruebas creíbles de ciertas infracciones por fraude y reclamaciones falsas (false claims); y las condiciones de reporte incluidas en las licencias y permisos de los sectores regulados. Los contratos también pueden obligarle a notificar a clientes o prestamistas una infracción de la ley. Un abogado debe identificar todas las obligaciones aplicables, porque omitir un reporte obligatorio suele ser peor que el problema original.
+Algunas obligaciones exigen revelar el problema sin demora o dentro de un plazo fijo. Por ejemplo, los avisos de filtración de datos a las personas afectadas y, en ocasiones, a los fiscales generales estatales; la obligación de los contratistas federales de [revelar pruebas creíbles](https://www.acquisition.gov/far/52.203-13) de ciertas infracciones por fraude y reclamaciones falsas (false claims); y las condiciones de reporte incluidas en las licencias y permisos de los sectores regulados. Los contratos también pueden obligarle a notificar a clientes o prestamistas una infracción de la ley. Desde los primeros días, un abogado debe identificar todas las obligaciones aplicables, porque omitir un reporte obligatorio puede ser peor que el problema original.
 
 ### Autodenuncia voluntaria
-Muchas agencias otorgan beneficios a quien se presenta por iniciativa propia. La política de aplicación de la ley en materia corporativa (corporate enforcement policy) del Departamento de Justicia premia la autodenuncia voluntaria, la cooperación y la corrección. La OFAC considera la autodenuncia voluntaria de infracciones a las sanciones como un factor atenuante importante, y las autoridades de control de exportaciones y las autoridades fiscales tienen sus propias vías de divulgación. La autodenuncia es una decisión estratégica: puede reducir las sanciones, pero garantiza que la agencia se entere del asunto y puede dar pie a una revisión más amplia. Tome esa decisión con todos los hechos y con la asesoría de un abogado, no durante la primera semana.
+Muchas agencias otorgan beneficios a quien se presenta por iniciativa propia. La política de aplicación de la ley en materia corporativa ([corporate enforcement policy](https://www.justice.gov/dag/media/1430731/dl?inline)) del Departamento de Justicia premia la autodenuncia voluntaria, la cooperación y la corrección. La OFAC considera la autodenuncia voluntaria de infracciones a las sanciones como un factor atenuante importante, y las autoridades de control de exportaciones y las autoridades fiscales tienen sus propias vías de divulgación. La autodenuncia es una decisión estratégica: puede reducir las sanciones, pero garantiza que la agencia se entere del asunto y puede dar pie a una revisión más amplia. El momento también cuenta. La política del Departamento de Justicia pide que la autodenuncia se haga en un plazo razonablemente breve, por regla general antes de que el gobierno conozca la conducta por otra vía, y la alienta incluso antes de que termine la investigación interna. Por eso, valore la cuestión con un abogado en los primeros días, sin esperar a que se conozcan todos los hechos.
 
 ## Paso 5: corrija la causa, no solo el incidente
 

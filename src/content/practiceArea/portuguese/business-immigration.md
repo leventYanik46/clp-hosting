@@ -43,13 +43,13 @@ post:
     <h2>Nossos serviços nesta área</h2>
     <h3>Vistos de trabalho para funcionários</h3>
     <ul>
-      <li><a href="/pt/practice-area/key-services/h-1b-visa">Visto H-1B</a>: profissionais com diploma superior em ocupações especializadas, pelo sorteio da cota ou por um empregador isento da cota.</li>
+      <li><a href="/pt/practice-area/key-services/h-1b-visa">Visto H-1B</a>: profissionais com diploma superior em ocupações especializadas, pela seleção anual da cota (ponderada pelo nível salarial) ou por um empregador isento da cota.</li>
       <li><a href="/pt/practice-area/key-services/l-1a-visa">Visto L-1A</a>: executivos e gerentes transferidos de uma empresa estrangeira relacionada, inclusive para abrir um novo escritório nos EUA.</li>
       <li><a href="/pt/practice-area/key-services/l-1b-visa">Visto L-1B</a>: funcionários transferidos com conhecimento especializado dos produtos ou processos da empresa.</li>
       <li><a href="/pt/practice-area/key-services/tn-visa">Visto TN</a>: cidadãos canadenses e mexicanos em profissões listadas no USMCA.</li>
       <li><a href="/pt/practice-area/key-services/e-3-visa">Visto E-3</a>: australianos em ocupações especializadas, com LCA, mas sem sorteio.</li>
       <li><a href="/pt/practice-area/key-services/h-1b1-visa">Visto H-1B1</a>: profissionais em ocupações especializadas do Chile e de Singapura.</li>
-      <li><a href="/pt/practice-area/key-services/o-1a-visa">Visto O-1A</a>: habilidade extraordinária em ciências, negócios, educação ou esportes; sem cota e sem salário prevalente.</li>
+      <li><a href="/pt/practice-area/key-services/o-1a-visa">Visto O-1A</a>: habilidade extraordinária em ciências, negócios, educação ou esportes; sem cota e sem salário prevalecente.</li>
     </ul>
     <h3>Caminhos para investidores e de tratado</h3>
     <ul>
@@ -62,9 +62,9 @@ post:
     <h3>Green cards patrocinados pelo empregador e outros trabalhadores</h3>
     <ul>
       <li><a href="/pt/practice-area/key-services/business-employment-immigration-solutions">PERM e patrocínio pelo empregador</a>: certificação trabalhista, I-140 e ajuste de status para os funcionários que você quer manter.</li>
-      <li><a href="/pt/practice-area/key-services/eb-3-green-card">Green card EB-3</a>: trabalhadores qualificados, profissionais e outros trabalhadores patrocinados por meio do PERM.</li>
+      <li><a href="/pt/practice-area/key-services/eb-3-green-card">Green card EB-3</a>: trabalhadores qualificados, profissionais e outros trabalhadores, em geral patrocinados por meio do PERM.</li>
       <li><a href="/pt/practice-area/key-services/h-2a-visa">Visto H-2A</a>: trabalhadores agrícolas temporários ou sazonais.</li>
-      <li><a href="/pt/practice-area/key-services/h-2b-visa">Visto H-2B</a>: trabalhadores não agrícolas sazonais, para picos de demanda ou para necessidade pontual.</li>
+      <li><a href="/pt/practice-area/key-services/h-2b-visa">Visto H-2B</a>: trabalhadores não agrícolas para uma necessidade sazonal, de pico de demanda, intermitente ou pontual.</li>
       <li><a href="/pt/practice-area/key-services/r-1-visa">Visto R-1</a>: ministros e trabalhadores religiosos em organizações religiosas sem fins lucrativos.</li>
       <li><a href="/pt/practice-area/key-services/p-1-visa">Visto P-1</a>: atletas e grupos de entretenimento reconhecidos internacionalmente.</li>
       <li><a href="/pt/practice-area/key-services/h-3-visa">Visto H-3</a>: treinandos em programas estruturados que não existem no país de origem.</li>
@@ -75,22 +75,22 @@ post:
     <h3>Contratando um profissional estrangeiro pela primeira vez</h3>
     <p>Comece pelo status do candidato e pela vaga. Um recém-formado em F-1 OPT, uma transferência de um escritório no exterior e um engenheiro canadense apontam, cada um, para uma categoria diferente, com custos, prazos e declarações próprias. Recomendamos um caminho principal e uma alternativa antes do protocolo.</p>
     <h3>Planejamento da temporada de cota</h3>
-    <p>Os registros de H-1B sujeitos à cota são enviados em março para início em outubro, por isso os candidatos devem ser identificados cedo e ter uma solução de transição caso não sejam sorteados. Preparamos alternativas como O-1A, TN ou L-1 para que o resultado do sorteio não impeça a contratação.</p>
+    <p>Os registros de H-1B sujeitos à cota são normalmente enviados em março para início em 1º de outubro ou depois, por isso os candidatos devem ser identificados cedo e ter uma solução de transição caso não sejam selecionados. A seleção deixou de ser um simples sorteio: desde 2026 ela é <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season">ponderada pelo nível salarial</a>, de quatro entradas no Nível IV a uma no Nível I, de modo que o salário oferecido influencia as chances. Preparamos alternativas como O-1A, TN ou L-1 para que a contratação não dependa apenas da seleção.</p>
     <h3>Transferências e prorrogações</h3>
-    <p>Um novo empregador, uma nova região metropolitana, funções substancialmente diferentes ou uma prorrogação exigem, cada um, um novo protocolo. Acompanhamos datas e mudanças para que ninguém trabalhe fora de uma petição aprovada.</p>
+    <p>Um novo empregador, uma nova região metropolitana, funções substancialmente diferentes ou uma prorrogação geralmente exigem, cada um, um novo protocolo. Acompanhamos datas e mudanças para manter o trabalho dentro do que cada protocolo permite.</p>
     <h3>Compliance: arquivos públicos de LCA e Formulário I-9</h3>
-    <p>Empregadores de H-1B e E-3 devem manter um arquivo de acesso público (public access file) para cada Labor Condition Application (LCA), com a LCA certificada, o salário e o seu fundamento, os avisos afixados e um resumo dos benefícios, guardado mesmo após o término da LCA. Todo empregador também deve preencher o Formulário I-9 para cada novo contratado em até três dias úteis da data de início e reverificar autorizações de trabalho que estejam vencendo. Estruturamos e auditamos os dois.</p>
+    <p>Empregadores de H-1B, H-1B1 e E-3 devem manter um <a href="https://www.law.cornell.edu/cfr/text/20/655.760">arquivo de acesso público (public access file)</a> para cada Labor Condition Application (LCA), com a LCA certificada, o salário e o seu fundamento, os avisos afixados e um resumo dos benefícios, e guardá-lo até que se complete um ano do último dia em que alguém trabalhe com base nessa LCA. Todo empregador também deve preencher o Formulário I-9 para cada novo contratado: a seção do funcionário, até o primeiro dia de trabalho; a do empregador, em até três dias úteis da data de início; e uma nova verificação, até o dia em que uma autorização de trabalho vencer. Estruturamos e auditamos os dois.</p>
     <h3>Quando um funcionário sai</h3>
-    <p>O desligamento efetivo (bona fide) de um trabalhador H-1B exige aviso por escrito ao trabalhador, comunicação ao Serviço de Cidadania e Imigração dos EUA (USCIS) para retirar a petição e oferta de pagamento de uma passagem razoável de retorno; até lá, a obrigação salarial da LCA pode continuar. O trabalhador geralmente tem até 60 dias para encontrar um novo patrocinador, mudar de status ou sair do país.</p>
+    <p>O desligamento efetivo (bona fide) de um trabalhador H-1B se apoia em três passos: um aviso claro ao trabalhador, de preferência por escrito; a comunicação imediata ao Serviço de Cidadania e Imigração dos EUA (USCIS) para retirar a petição; e, quando o empregador dispensa o trabalhador antes do fim da permanência autorizada, a oferta de pagar o custo razoável do transporte de retorno ao exterior (não devido a quem pede demissão). Até lá, a obrigação salarial da LCA pode continuar. O trabalhador geralmente tem <a href="https://www.law.cornell.edu/cfr/text/8/214.1">até 60 dias, ou até o fim da permanência autorizada, se ela terminar antes</a>, para encontrar um novo patrocinador, mudar de status ou sair do país; o Departamento de Segurança Interna (DHS) propôs acabar com esse período.</p>
 
     <h2>Guia para fundadores e investidores</h2>
-    <p>O visto acompanha o estágio do negócio. Um fundador de país com tratado que financia uma nova empresa nos EUA geralmente começa pelo E-2, que não tem investimento mínimo fixo e pode ser renovado enquanto o negócio se qualificar. Uma empresa estrangeira estabelecida que abre uma subsidiária nos EUA transfere a sua liderança com o L-1A. Um fundador com histórico sólido pode se qualificar para o O-1A ou para um EB-2 National Interest Waiver. Investidores que buscam residência permanente diretamente avaliam o EB-5; executivos que dirigem a empresa americana há um ano passam para o EB-1C. A nossa equipe de <a href="/pt/practice-area/business-corporate-law">direito empresarial e societário</a> cuida da pessoa jurídica, dos acordos operacionais e dos contratos por trás do visto.</p>
+    <p>O visto acompanha o estágio do negócio. Um fundador de país com tratado que financia uma nova empresa nos EUA geralmente começa pelo E-2, que não tem investimento mínimo fixo e pode ser renovado enquanto o negócio se qualificar. Uma empresa estrangeira estabelecida que abre uma subsidiária nos EUA pode usar o L-1A para transferir executivos e gerentes que tenham trabalhado para o grupo em uma função desse tipo por um ano contínuo dentro dos últimos três. Um fundador com histórico sólido pode se qualificar para o O-1A ou para um EB-2 National Interest Waiver. Investidores que buscam residência permanente diretamente avaliam o EB-5. Depois que a empresa americana completa um ano de atividade, ela pode protocolar uma petição <a href="https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-4">EB-1C</a> para um executivo ou gerente que tenha passado um ano em uma função desse tipo na empresa relacionada no exterior, dentro dos últimos três anos (contados para trás a partir da entrada nos Estados Unidos, se a pessoa já trabalha aqui para o grupo). A nossa equipe de <a href="/pt/practice-area/business-corporate-law">direito empresarial e societário</a> cuida da pessoa jurídica, dos acordos operacionais e dos contratos por trás do visto.</p>
 
     <h2>Empresas e investidores turcos</h2>
-    <p>A Turquia mantém um tratado de comércio e navegação com os Estados Unidos, por isso cidadãos turcos se qualificam para os vistos E-2 e E-1, e empresas turcas que abrem escritórios nos EUA usam o L-1A e, depois, o EB-1C. O nosso <a href="/pt/locations/istanbul">escritório de Istambul</a> trabalha com fundadores em planos de negócios, documentação da origem dos recursos e preparação para entrevistas; os nossos escritórios nos EUA cuidam da constituição da empresa e dos protocolos no USCIS.</p>
+    <p>A Turquia é um país com tratado para os dois vistos E, por isso cidadãos turcos podem pedir o E-2 e o E-1, e empresas turcas que abrem escritórios nos EUA podem usar o L-1A e, depois, o EB-1C. O nosso <a href="/pt/locations/istanbul">escritório de Istambul</a> trabalha com fundadores em planos de negócios, documentação da origem dos recursos e preparação para entrevistas; os nossos escritórios nos EUA cuidam da constituição da empresa e dos protocolos no USCIS.</p>
 
-    <h2>Mudanças de taxas e de políticas em 2025</h2>
-    <p>Em 2025 foram anunciadas novas taxas, restrições de entrada e regras de seleção que afetam várias categorias de emprego, e o alcance delas continua sujeito a orientações dos órgãos e a disputas judiciais. Confirmamos na consulta as regras que se aplicam ao seu protocolo.</p>
+    <h2>Mudanças de taxas e de políticas em 2025 e 2026</h2>
+    <p>Várias regras mudaram para os empregadores. A seleção da cota do H-1B é ponderada pelo nível salarial. O pagamento de US$ 100.000 em certas petições H-1B, principalmente para trabalhadores no exterior, está bloqueado, por enquanto, por decisões judiciais; <a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations">o USCIS publica a situação atual</a>. Uma <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm">norma de dezembro de 2026</a> eleva os níveis do salário prevalecente para as LCAs e os pedidos de determinação salarial do PERM protocolados a partir de 9 de fevereiro de 2027. Desde agosto de 2026, o USCIS pode negar uma petição à qual faltem provas exigidas sem antes pedi-las, e os vistos estão suspensos para cidadãos de alguns países. Confirmamos na consulta as regras que se aplicam ao seu protocolo.</p>
 
     <h2>Visão geral do processo e o que trazer</h2>
     <ol>
@@ -114,74 +114,97 @@ faq:
   - question: Qual visto de trabalho uma startup deve usar na primeira contratação estrangeira?
     answer: >-
       Depende do candidato. Um profissional com diploma superior geralmente
-      aponta para o H-1B, mas o sorteio torna o prazo incerto, por isso também
-      avaliamos o O-1A para candidatos com histórico sólido, o TN para
-      canadenses e mexicanos, o E-3 para australianos, o H-1B1 para chilenos e
-      singapurenses e o L-1 quando a pessoa já trabalha para uma empresa
-      relacionada no exterior. Definimos o caminho principal e uma alternativa
-      antes de enviar a carta de oferta.
-  - question: O que acontece se o nosso registro de H-1B não for sorteado?
+      aponta para o H-1B, mas a seleção anual da cota torna o resultado
+      incerto, por isso também avaliamos o O-1A para candidatos com histórico
+      sólido, o TN para canadenses e mexicanos, o E-3 para australianos, o
+      H-1B1 para chilenos e singapurenses e o L-1 quando a pessoa já trabalhou
+      por pelo menos um ano para uma empresa relacionada no exterior.
+      Definimos o caminho principal e uma alternativa antes de enviar a carta
+      de oferta.
+  - question: O que acontece se o nosso registro de H-1B não for selecionado?
     answer: >-
-      A empresa não pode protocolar uma petição sujeita à cota naquele ano
-      fiscal, mas a contratação não está necessariamente perdida. O trabalhador
-      pode continuar em F-1 OPT ou STEM OPT, ir para um empregador isento da
-      cota, se qualificar para status O-1A, TN, E-3, H-1B1 ou L-1, ou iniciar
-      diretamente um processo de green card. Planejar essas alternativas antes
-      do registro mantém o plano de negócios de pé, qualquer que seja o
-      resultado do sorteio.
+      A menos que o USCIS faça uma nova seleção mais tarde, a empresa não pode
+      protocolar uma petição sujeita à cota naquele ano fiscal, mas a
+      contratação não está necessariamente perdida. O trabalhador pode
+      continuar em F-1 OPT ou STEM OPT enquanto durar, ir para um empregador
+      isento da cota, se qualificar para status O-1A, TN, E-3, H-1B1 ou L-1,
+      ou iniciar um processo de green card, que no começo não dá direito a
+      trabalhar. Planejar essas alternativas antes do registro evita que o
+      plano de negócios dependa apenas da seleção.
   - question: O que o empregador deve manter no arquivo de acesso público da LCA?
     answer: >-
-      Para cada Labor Condition Application certificada, o empregador mantém a
-      própria LCA, a documentação do salário e da fonte do salário prevalente, o
-      memorando do salário efetivamente pago, os avisos afixados, um resumo dos
-      benefícios oferecidos aos trabalhadores e, quando for o caso, documentos
-      de alterações societárias. O arquivo deve estar disponível para consulta
-      pública em até um dia útil após o protocolo e ser guardado após o fim do
-      período da LCA. Montamos e auditamos esses arquivos para empregadores.
+      Para cada Labor Condition Application, o empregador mantém a própria
+      LCA, a documentação do salário e da fonte do salário prevalecente, o
+      memorando do salário efetivamente pago, os avisos afixados, um resumo
+      dos benefícios oferecidos aos trabalhadores e, quando for o caso,
+      documentos de alterações societárias. Empregadores considerados
+      dependentes de H-1B (H-1B-dependent) podem precisar de registros
+      adicionais. O arquivo deve estar disponível para consulta pública em até
+      um dia útil após o protocolo da LCA e ser guardado até que se complete
+      um ano do último dia em que alguém trabalhe com base nela. Montamos e
+      auditamos esses arquivos para empregadores.
   - question: Qual visto serve para um fundador que quer abrir uma empresa nos Estados Unidos?
     answer: >-
       Para cidadãos de países com tratado, o E-2 costuma ser a primeira opção:
       não tem investimento mínimo fixo, cota nem sorteio e pode ser renovado
-      enquanto o negócio se qualificar. Fundadores de países sem tratado avaliam
-      o L-1A se dirigem uma empresa no exterior, o O-1A se têm um histórico de
-      realizações ou uma autopetição EB-2 National Interest Waiver quando o
-      empreendimento tem importância nacional.
+      enquanto o negócio se qualificar. Fundadores de países sem tratado
+      avaliam o L-1A se dirigiram uma empresa no exterior por pelo menos um
+      ano, o O-1A se têm um histórico de realizações ou uma autopetição EB-2
+      National Interest Waiver quando cumprem os requisitos da categoria EB-2
+      e o empreendimento tem importância nacional.
   - question: Uma empresa turca pode transferir seus gerentes para um escritório nos EUA?
     answer: >-
       Sim. Uma empresa turca que constitui uma subsidiária ou afiliada nos EUA
-      pode transferir executivos e gerentes com o L-1A, inclusive por meio de
-      uma petição de novo escritório quando a empresa americana opera há menos
-      de um ano. Cidadãos turcos também se qualificam para os vistos de tratado
-      E-2 e E-1. Depois que a empresa americana completa um ano de operação, o
-      green card EB-1C passa a estar disponível para gerentes qualificados.
+      pode transferir com o L-1A executivos e gerentes que tenham trabalhado
+      para ela por um ano contínuo dentro dos últimos três. Quando a empresa
+      americana opera há menos de um ano, é necessária uma petição de novo
+      escritório, e esse ano precisa ter sido em função executiva ou
+      gerencial. Cidadãos turcos também podem pedir os vistos de tratado E-2 e
+      E-1. Depois que a empresa americana completa um ano de atividade, ela
+      pode protocolar uma petição de green card EB-1C para quem passou o ano
+      no exterior em uma função desse tipo.
   - question: Como um funcionário passa de um visto de trabalho para o green card?
     answer: >-
       A maioria dos casos patrocinados pelo empregador passa pela certificação
       trabalhista PERM e por uma petição I-140 na categoria EB-2 ou EB-3,
       seguida do ajuste de status quando a data de prioridade fica corrente.
-      Executivos transferidos com L-1A podem se qualificar para o EB-1C sem
-      certificação trabalhista, e funcionários com histórico de realizações ou
-      trabalho de importância nacional podem fazer autopetição pelo EB-1A ou
-      EB-2 NIW. H-1B e L-1 são categorias de dupla intenção, então um green card
-      pendente não coloca o visto em risco.
+      Executivos e gerentes transferidos com L-1A podem se qualificar para o
+      EB-1C sem certificação trabalhista, e funcionários com histórico de
+      realizações ou trabalho de importância nacional talvez possam fazer
+      autopetição pelo EB-1A ou EB-2 NIW. H-1B e L-1 são categorias de dupla
+      intenção, então um processo de green card pendente não prejudica, por si
+      só, o visto. Ainda assim, a aprovação do ajuste é discricionária, e um
+      memorando do USCIS de maio de 2026 diz que ter um status de dupla
+      intenção, por si só, não basta.
   - question: Quais são as obrigações do empregador quando um funcionário patrocinado sai?
     answer: >-
-      No caso de um trabalhador H-1B, o empregador deve dar aviso de
-      desligamento por escrito, comunicar o USCIS para que a petição seja
-      retirada e oferecer o pagamento do custo razoável da passagem de retorno.
-      Enquanto o desligamento não for efetivo, a obrigação salarial da LCA pode
-      continuar. Os registros do Formulário I-9 devem ser guardados pelo prazo
-      exigido após o desligamento, e o arquivo de acesso público deve ser mantido
-      pelo período de guarda. O trabalhador geralmente tem até 60 dias para
-      encontrar um novo patrocinador ou mudar de status.
-  - question: As mudanças de taxas e de políticas de 2025 afetaram a imigração empresarial?
+      No caso de um trabalhador H-1B, o empregador deve dar um aviso claro de
+      desligamento, de preferência por escrito. Também é obrigado a comunicar
+      imediatamente o USCIS para que a petição seja retirada e, se dispensar o
+      trabalhador antes do fim da permanência autorizada, a oferecer o
+      pagamento do custo razoável do transporte de retorno ao exterior. Esse
+      custo não é devido a quem pede demissão. Enquanto o desligamento não for
+      efetivo, a obrigação salarial da LCA pode continuar. O Formulário I-9
+      deve ser guardado por três anos após a contratação ou um ano após o fim
+      do emprego, o que ocorrer por último, e o arquivo de acesso público, até
+      que se complete um ano do último dia em que alguém trabalhe com base na
+      LCA. O trabalhador geralmente tem até 60 dias, ou até o fim da
+      permanência autorizada, se ela terminar antes, para encontrar um novo
+      patrocinador ou mudar de status.
+  - question: As mudanças de taxas e de políticas de 2025 e 2026 afetaram a imigração empresarial?
     answer: >-
-      Sim. Em 2025 foram anunciadas novas taxas, restrições de entrada e regras
-      de seleção que afetam o H-1B e outras categorias de emprego, e o alcance,
-      as isenções e a implementação dessas medidas foram tratados em
-      orientações dos órgãos e contestados na Justiça. Como os detalhes
+      Sim. Desde fevereiro de 2026, a seleção da cota do H-1B é ponderada pelo
+      nível salarial. Uma proclamação de setembro de 2025, renovada em
+      setembro de 2026, vincula um pagamento de US$ 100.000 a certas petições
+      H-1B, principalmente para trabalhadores no exterior sem um visto H-1B
+      válido; decisões judiciais bloqueiam a cobrança por enquanto, mas o DHS
+      ainda planeja cobrar esse valor se elas deixarem de valer. Os níveis do
+      salário prevalecente sobem em 9 de fevereiro de 2027 e, desde agosto de
+      2026, o USCIS pode negar um caso com provas faltantes sem pedi-las
+      antes. O DHS também propôs uma nova taxa para as petições sujeitas à
+      cota e o fim do período de tolerância de 60 dias. Como os detalhes
       continuam mudando, confirmamos na consulta as regras e os custos que se
-      aplicam ao seu protocolo específico, em vez de confiar em resumos gerais.
+      aplicam ao seu protocolo.
 seo:
   title: "Advogado de Imigração Empresarial | Empresas e Investidores"
   description: >-

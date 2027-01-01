@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-11T13:11:35.676-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Üvey Kardeş ve Baba Bir Kardeş İçin Green Card Kuralları"
   description: >-
@@ -29,27 +30,27 @@ INA'nın 203(a)(4) maddesi, dördüncü aile tercih kategorisini en az 21 yaşı
 
 ## Anne bir veya baba bir kardeşler: tek ortak ebeveyn
 
-Ortak ebeveyn anne olduğunda, anne bir kardeş için green card dosyası olağan bir dosyadır. Aynı kadının adının yer aldığı iki doğum belgesi ilişkiyi kanıtlar ve USCIS'in ebeveyn bağı hakkında başka bir şeye ihtiyacı yoktur.
+Ortak ebeveyn anne olduğunda, anne bir kardeş için green card dosyası en kolay olanıdır. Aynı kadının adının yer aldığı iki doğum belgesi ilişkiyi kanıtlar ve USCIS'in ebeveyn bağı hakkında genellikle başka bir şeye ihtiyacı olmaz.
 
-Ortak ebeveyn baba olduğunda, her birinizin onun çocuğu sayılması gerekir. Babadan evlilik içinde doğan çocuk otomatik olarak şartları karşılar; bu nedenle babanın her bir anneyle evlilik belgesini ve evliliklerin sırayla sona erdiğini gösteren boşanma veya ölüm kayıtlarını ekleyin. Evlilik dışında doğan çocuk ise ancak baba çocuğun nesebini 18 yaşından önce düzeltmişse (legitimation) veya çocuk 21 yaşına girmeden önce gerçek (bona fide) bir baba-çocuk ilişkisi bulunuyorsa şartları karşılar: maddi destek, birlikte ikamet, yazışmalar, babanın adının okul veya sağlık kayıtlarında yer alması. İkinizden biri evlilik dışında doğmuşsa ve bu deliller zayıfsa dilekçe takılır. Belgelerin yetmediği durumlarda iki kardeş arasında yapılacak DNA testi ortak babayı kanıtlayabilir ve konsolosluklar bazen bunu kendiliğinden önerir.
+Ortak ebeveyn baba olduğunda, her birinizin onun çocuğu sayılması gerekir. Babadan evlilik içinde doğan çocuk otomatik olarak şartları karşılar; bu nedenle babanın her bir anneyle evlilik belgesini ve evliliklerin sırayla sona erdiğini gösteren boşanma veya ölüm kayıtlarını ekleyin. Evlilik dışında doğan çocuk ise ancak baba çocuğun nesebini 18 yaşından önce düzeltmişse (legitimation) veya çocuk 21 yaşına girmeden önce gerçek (bona fide) bir baba-çocuk ilişkisi bulunuyorsa şartları karşılar: maddi destek, birlikte ikamet, yazışmalar, babanın adının okul veya sağlık kayıtlarında yer alması. İkinizden biri evlilik dışında doğmuşsa ve bu deliller zayıfsa USCIS dilekçeyi reddedebilir. Belgeler biyolojik bağı kanıtlamaya yetmediğinde, ek delil isteyen görevliler artık isteğe bağlı olan [DNA testini önermek](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-DNAEvidence.pdf) zorundadır. Eşleşen bir sonuç diğer kanıtların yerini tutmaz: evlilik dışında doğan ve nesebi düzeltilmemiş bir çocuk için [yönetmelik](https://www.law.cornell.edu/cfr/text/8/204.2) yalnızca biyolojik bağı değil, gerçek bir baba-çocuk ilişkisini arar.
 
 ## Üvey kardeşler: 18 yaş öncesi evlilik kuralı
 
-Üvey kardeşler arasında hiçbir kan bağı yoktur. Bağ bir evliliktir: ebeveyniniz üvey kardeşinizin ebeveyniyle evlenmiş ve bu da üvey kardeşinizi ebeveyninizin üvey çocuğu yapmıştır. 101(b)(1)(B) maddesi uyarınca üvey çocuk, ancak evlilik üvey çocuk 18 yaşına girmeden önce gerçekleşmişse çocuk sayılır. Dolayısıyla üvey kardeş için green card dilekçesi, düğün üvey kardeşinizin 18. yaş gününden önce gerçekleşmişse işler (dilekçe sahibinin düğündeki yaşı önemsizdir, çünkü dilekçe sahibi ortak ebeveynin öz çocuğudur). Deliller; ebeveynlerin evlilik belgesi, her bir ebeveynin önceki evliliklerinin sona erdiğinin kanıtı ve her iki doğum belgesidir.
+Üvey kardeşler arasında hiçbir kan bağı yoktur. Bağ bir evliliktir: ebeveyniniz üvey kardeşinizin ebeveyniyle evlenmiş ve bu evlilik her birinizi diğerinin ebeveyninin üvey çocuğu yapmıştır. 101(b)(1)(B) maddesi uyarınca üvey çocuk, ancak evlilik üvey çocuk 18 yaşına girmeden önce gerçekleşmişse çocuk sayılır. Dolayısıyla üvey kardeş için green card dilekçesi, evlilik tarihinde ikinizden en az biri 18 yaşından küçükse işler: o kişi diğerinin öz ebeveyninin çocuğu sayılır ve böylece yasa karşısında ortak bir ebeveyniniz olur. Deliller; ebeveynlerin evlilik belgesi, her bir ebeveynin önceki evliliklerinin sona erdiğinin kanıtı ve her iki doğum belgesidir.
 
-Ebeveynler daha sonra boşanmışsa veya ortak ebeveyn vefat etmişse üvey ilişki mutlaka sona ermez. BIA, aile ilişkisinin fiilen devam ettiği durumlarda üvey kardeş ilişkisinin de devam edebileceğini kabul etmiştir ve USCIS gerçek geçmişe bakar. Başvurudan önce süregelen iletişimin kanıtlarını toplayın. Aynı kural üvey çocuk dilekçeleri için de geçerlidir; bunu [üvey çocuk için green card sponsorluğu](/tr/uvey-cocuk-icin-green-card-sartlari) hakkındaki yazımızda ele alıyoruz.
+Evlilik daha sonra boşanma veya ölümle sona ermişse üvey ilişki mutlaka sona ermez. BIA, aralarındaki aile ilişkisi fiilen devam eden üvey kardeşlerin şartları karşılamayı sürdürdüğüne [karar vermiştir](https://www.justice.gov/sites/default/files/eoir/legacy/2012/08/14/2882.pdf) ve USCIS gerçek geçmişe bakar. Başvurudan önce süregelen iletişimin kanıtlarını toplayın. Aynı kural üvey çocuk dilekçeleri için de geçerlidir; bunu [üvey çocuk için green card sponsorluğu](/tr/uvey-cocuk-icin-green-card-sartlari) hakkındaki yazımızda ele alıyoruz.
 
 ## Evlat edinilmiş kardeşler
 
 Evlat edinilmiş kardeş, evlat edinme evlatlık çocuk kurallarını karşılamışsa şartları karşılar: evlat edinmenin çocuk 16 yaşına girmeden önce kesinleşmesi (aynı ebeveynler tarafından 16 yaşından küçükken evlat edinilen bir çocuğun öz kardeşi için 18 yaşından önce) ve evlat edinen ebeveynle iki yıllık yasal velayet ile iki yıllık birlikte ikamet. Evlat edinme kararı, velayet kararı ve okul kaydı veya kira sözleşmesi gibi ikamet kayıtları dosyayı kanıtlar.
 
-Evlat edinme, ailenin biyolojik tarafını da değiştirir. Yasa, öz ebeveynlerin evlatlık verilen çocuk aracılığıyla göçmenlik haklarından yararlanmasını engeller; evlatlık bir çocuk ile biyolojik kardeşleri arasındaki dilekçeler, kimse başvuru yapmadan önce dikkatle incelenmesi gereken sorular doğurur.
+Evlat edinme, ailenin biyolojik tarafını da değiştirir. Yasa, öz ebeveynlerin evlatlık verilen çocuk aracılığıyla göçmenlik haklarından yararlanmasını engeller; BIA da bu kurallara göre evlat edinilmiş çocuk sayılan bir kişinin biyolojik kardeşi için dilekçe veremeyeceğine [karar vermiştir](https://www.justice.gov/sites/default/files/eoir/legacy/2014/07/25/3351.pdf). Dilekçeyi evlat edinilmiş kişi için biyolojik kardeşi vermek istiyorsa, başvurudan önce dosyayı bir avukata inceletin.
 
 ## Delil sorunları ve çözümleri
 
 - Belgeler arasında farklılık gösteren isimler: evlilik belgeleri, mahkeme kararları veya yeminli açıklamalar ekleyin ve mümkünse nüfus kayıt dairesinden düzeltilmiş bir kayıt isteyin.
 - Yıllar sonra kaydedilmiş bir doğum belgesi: onu o dönemde oluşturulmuş ikincil delillerle (vaftiz, okul veya sağlık kayıtları) ve asıl kayıt dairesinde kayıt yoksa kaydın mevcut olmadığına dair bir yazıyla destekleyin.
-- Doğum belgesinde baba adının bulunmaması: nesep düzeltme kayıtları, babalığın tanınmasına ilişkin belge, ilişki delilleri veya DNA testi.
+- Doğum belgesinde baba adının bulunmaması: nesep düzeltme kayıtları, babalığın tanınmasına ilişkin belge veya ilişki delilleri; bunlara ek destek olarak DNA testi.
 - Ortak ebeveynin birden fazla evliliği: USCIS'in her evliliğin geçerli olduğunu görebilmesi için tüm boşanma kararları ve ölüm belgeleri, sırasıyla.
 - Dışişleri Bakanlığı'nın Mütekabiliyet Tablosu'nun (Reciprocity Schedule) belgelerin güvenilmez olduğunu belirttiği ülkelerden gelen kayıtlar: daha sıkı bir inceleme bekleyin ve ikincil delilleri baştan sunun.
 

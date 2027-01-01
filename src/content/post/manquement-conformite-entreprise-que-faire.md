@@ -1,7 +1,7 @@
 ---
 title: "Que faire après la découverte d'un manquement à la conformité ?"
 excerpt: >-
-  Un manquement à la conformité découvert dans l'entreprise lance le compte à rebours : faire cesser les faits, conserver les documents, enquêter sous secret professionnel, puis décider.
+  Un manquement à la conformité découvert dans l'entreprise lance le compte à rebours : faire cesser les faits, conserver les documents, enquêter sous secret professionnel et décider sans tarder d'une éventuelle divulgation.
 category: Corporate & Business Law
 lang: fr
 translationGroup: discovered-compliance-violation-next-steps
@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-09-08T11:20:10.766-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Manquement à la conformité découvert : les premières étapes"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Après la découverte d'un manquement à la conformité : faire cesser les faits, conserver les preuves, enquêter, peser l'obligation de déclarer et corriger.
 ---
-Lorsque vous découvrez un manquement à la conformité (compliance violation) au sein de votre entreprise, les premiers jours donnent le ton de tout ce qui suit. Faites cesser les agissements, conservez les documents, impliquez un avocat avant que quiconque n'écrive un long e-mail sur ce qui s'est passé, et seulement ensuite décidez si l'entreprise doit le signaler ou si elle choisit de le faire. Les erreurs les plus dommageables à ce stade partent généralement d'une bonne intention : un manager confronte le salarié et efface par accident la trace des preuves, ou quelqu'un adresse une explication franche à un régulateur avant que l'on connaisse l'ensemble des faits.
+Lorsque vous découvrez un manquement à la conformité (compliance violation) au sein de votre entreprise, les premiers jours donnent le ton de tout ce qui suit. Faites cesser les agissements, conservez les documents et impliquez un avocat avant que quiconque n'écrive un long e-mail sur ce qui s'est passé. L'avocat doit alors vérifier aussitôt si un délai de déclaration court déjà, et examiner avec vous si l'entreprise a intérêt à se manifester d'elle-même. Les erreurs les plus dommageables à ce stade partent généralement d'une bonne intention : un manager confronte le salarié et efface par accident la trace des preuves, ou quelqu'un adresse une explication franche à un régulateur avant que l'on connaisse l'ensemble des faits.
 
 Nos [avocats en conformité juridique et gestion des risques](/fr/practice-area/key-services/risk-management-and-legal-compliance) prennent en charge cette séquence pour les entreprises qui doivent agir vite sans aggraver le problème. Voici l'ordre que nous suivons.
 
 ## Étape 1 : faire cesser les agissements et contenir le préjudice
 
-Si le problème est en cours, mettez-y fin. Cela peut signifier suspendre une pratique de facturation, retirer une allégation sur un produit de votre site web, bloquer un paiement à un tiers ou couper l'accès d'un prestataire à vos systèmes. Contenir le problème ne suppose pas de désigner un responsable. Cela suppose d'agir vite, car poursuivre les agissements après en avoir eu connaissance change la façon dont les régulateurs et les tribunaux les perçoivent : une erreur devient une violation commise en connaissance de cause.
+Si le problème est en cours, mettez-y fin. Cela peut signifier suspendre une pratique de facturation, retirer une allégation sur un produit de votre site web, bloquer un paiement à un tiers ou couper l'accès d'un prestataire à vos systèmes. Contenir le problème ne suppose pas de désigner un responsable. Cela suppose d'agir vite, car poursuivre les agissements après en avoir eu connaissance change la façon dont les régulateurs et les tribunaux les perçoivent : une erreur peut devenir une violation commise en connaissance de cause.
 
 Si le problème concerne une violation de données, le confinement comprend des mesures techniques prises par votre équipe informatique ou par un cabinet externe d'investigation numérique, et des délais de notification peuvent déjà courir. Chaque État dispose d'une loi sur la notification des violations de données, et les délais comme les destinataires diffèrent.
 
@@ -36,7 +37,7 @@ Dès qu'une entreprise peut raisonnablement anticiper un litige ou une enquête 
 
 ## Étape 3 : enquêter sous la direction d'un avocat
 
-Avant de décider quoi que ce soit d'autre, établissez ce qui s'est passé, pendant combien de temps, qui était au courant et quel préjudice en a résulté. Confiez la direction de l'enquête à un avocat afin que les entretiens, les analyses et les conclusions aient les meilleures chances de rester couverts par le secret professionnel. Les faits eux-mêmes ne sont jamais couverts par le secret, mais l'analyse qu'en fait l'avocat peut l'être. Nous expliquons comment organiser cela dans notre article sur [le secret professionnel dans les enquêtes internes](/fr/enquete-interne-secret-professionnel-avocat).
+Une fois les agissements arrêtés et les documents à l'abri, établissez ce qui s'est passé, pendant combien de temps, qui était au courant et quel préjudice en a résulté. Les délais de déclaration n'attendent pas le rapport final : traitez donc l'étape 4 en parallèle. Confiez la direction de l'enquête à un avocat afin que les entretiens, les analyses et les conclusions aient les meilleures chances de rester couverts par le secret professionnel. Les faits eux-mêmes ne sont jamais couverts par le secret, mais l'analyse qu'en fait l'avocat peut l'être. Nous expliquons comment organiser cela dans notre article sur [le secret professionnel dans les enquêtes internes](/fr/enquete-interne-secret-professionnel-avocat).
 
 Gardez une enquête proportionnée. Une erreur ponctuelle sur une seule facture n'exige pas la même procédure qu'une série de fausses certifications remises à un client public.
 
@@ -45,10 +46,10 @@ Gardez une enquête proportionnée. Une erreur ponctuelle sur une seule facture 
 Il s'agit de deux questions différentes.
 
 ### Déclaration obligatoire
-Certaines obligations imposent une divulgation dans un délai donné. On peut citer les notifications de violation de données aux personnes concernées et parfois aux procureurs généraux des États, l'obligation pour les titulaires de contrats fédéraux de divulguer les preuves crédibles de certaines fraudes et violations relatives aux fausses demandes de paiement (false claims), et les conditions de déclaration intégrées aux licences et permis dans les secteurs réglementés. Les contrats peuvent aussi vous obliger à informer vos clients ou vos prêteurs d'une violation de la loi. L'avocat doit recenser chaque obligation applicable, car manquer une déclaration obligatoire est souvent plus grave que le problème initial.
+Certaines obligations imposent une divulgation sans tarder ou dans un délai fixe. On peut citer les notifications de violation de données aux personnes concernées et parfois aux procureurs généraux des États, l'obligation pour les titulaires de contrats fédéraux de [divulguer les preuves crédibles](https://www.acquisition.gov/far/52.203-13) de certaines fraudes et violations relatives aux fausses demandes de paiement (false claims), et les conditions de déclaration intégrées aux licences et permis dans les secteurs réglementés. Les contrats peuvent aussi vous obliger à informer vos clients ou vos prêteurs d'une violation de la loi. Dès les premiers jours, l'avocat doit recenser chaque obligation applicable, car manquer une déclaration obligatoire peut être plus grave que le problème initial.
 
 ### Divulgation volontaire
-De nombreuses agences tiennent compte d'une démarche spontanée. La politique du ministère de la Justice en matière de poursuites contre les entreprises (corporate enforcement policy) récompense la divulgation volontaire (voluntary self-disclosure), la coopération et les mesures correctives. L'OFAC considère la divulgation volontaire de violations des sanctions comme un facteur atténuant important, et les autorités chargées du contrôle des exportations et de la fiscalité disposent de leurs propres procédures de divulgation. La divulgation volontaire est un choix stratégique : elle peut réduire les sanctions, mais elle garantit que l'agence apprendra l'existence du problème et peut entraîner un examen plus large. Prenez cette décision en connaissant l'ensemble des faits et avec l'avis de l'avocat, pas au cours de la première semaine.
+De nombreuses agences tiennent compte d'une démarche spontanée. La politique du ministère de la Justice en matière de poursuites contre les entreprises ([corporate enforcement policy](https://www.justice.gov/dag/media/1430731/dl?inline)) récompense la divulgation volontaire (voluntary self-disclosure), la coopération et les mesures correctives. L'OFAC considère la divulgation volontaire de violations des sanctions comme un facteur atténuant important, et les autorités chargées du contrôle des exportations et de la fiscalité disposent de leurs propres procédures de divulgation. La divulgation volontaire est un choix stratégique : elle peut réduire les sanctions, mais elle garantit que l'agence apprendra l'existence du problème et peut entraîner un examen plus large. Le moment compte aussi. La politique du ministère de la Justice demande une divulgation dans un délai raisonnablement bref, en principe avant que les autorités n'apprennent les faits par une autre voie, et l'encourage même avant la fin de l'enquête interne. Examinez donc la question avec l'avocat dès les premiers jours, sans attendre que tous les faits soient connus.
 
 ## Étape 5 : corriger la cause, pas seulement l'incident
 

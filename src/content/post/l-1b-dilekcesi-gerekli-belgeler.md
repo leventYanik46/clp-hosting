@@ -11,6 +11,7 @@ tags:
   - L-1
 image: ~/assets/images/practice-areas/globe-on-desk.jpg
 publishDate: 2026-10-02T15:15:08.160-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "L-1B Dilekçesi Belgeleri: İşveren Kontrol Listesi"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     İşverenler için L-1B dilekçesi belge listesi: şirket kayıtları, yurt dışındaki bir yılın kanıtı, özel bilgi delilleri ve konsolosluk belgeleri.
 ---
-Bir L-1B dilekçesi üç şeyi kanıtlayan belgeler gerektirir: ABD ve yabancı şirketlerin mülkiyet ve kontrol yoluyla bağlantılı olduğunu, çalışanın son üç yıl içinde yabancı şirkette kesintisiz bir yıl çalıştığını ve çalışanın ABD'deki görevde kullanılacak özel bilgiye (specialized knowledge) sahip olduğunu. L-1B ek delil taleplerinin (Request for Evidence, RFE) çoğu formların kendisinden değil, bu üç alandan birindeki eksikliklerden kaynaklanır. Doğru L-1B dilekçesi belgelerini başvurudan önce toplamak haftalar kazandırır ve destek mektubuna atıf yapabileceği somut bir dayanak sağlar. Aşağıdaki kontrol listesi, [L-1B özel bilgi vizesi](/tr/practice-area/key-services/l-1b-visa) ekibimizin ek listesini oluştururken izlediği sırayı takip eder.
+Bir L-1B dilekçesi üç şeyi kanıtlayan belgeler gerektirir: ABD ve yabancı şirketlerin mülkiyet ve kontrol yoluyla bağlantılı olduğunu, çalışanın son üç yıl içinde yabancı şirkette kesintisiz bir yıl çalıştığını ve çalışanın ABD'deki görevde kullanılacak özel bilgiye (specialized knowledge) sahip olduğunu. Birçok L-1B ek delil talebi (Request for Evidence, RFE) formların kendisinden değil, bu üç alandan birindeki eksikliklerden kaynaklanır. [5 Ağustos 2026'dan bu yana](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf) USCIS, gerekli deliller eksikse bunları önce istemeden de dilekçeyi reddedebilir. Bu nedenle doğru L-1B dilekçesi belgelerini başvurudan önce toplayın; bu belgeler destek mektubuna da atıf yapabileceği somut bir dayanak sağlar. Aşağıdaki kontrol listesi, [L-1B özel bilgi vizesi](/tr/practice-area/key-services/l-1b-visa) ekibimizin ek listesini oluştururken izlediği sırayı takip eder.
 
 ## L-1B dilekçesi için şirketler arası ilişki belgeleri
 
-USCIS, ABD'deki dilekçe sahibinin yabancı işverenin ana şirketi, şubesi, yan kuruluşu veya iştiraki olduğunu ve her iki kuruluşun da iş yaptığını görmek ister. Mülkiyetin yalnızca iddia edilmesi değil, izlenebilmesi gerekir. Birkaç katmanlı holding şirketlerinden oluşan bir grubun her halkasını belgelemesi gerekir.
+USCIS, ABD'deki dilekçe sahibinin yabancı işverenin ana şirketi, şubesi, yan kuruluşu veya iştiraki olduğunu ve grubun ABD'de ve en az bir başka ülkede iş yaptığını, transfer boyunca da yapacağını görmek ister. Mülkiyetin yalnızca iddia edilmesi değil, izlenebilmesi gerekir. Birkaç katmanlı holding şirketlerinden oluşan bir grubun her halkasını belgelemesi gerekir.
 
 - Her iki kuruluşun ana sözleşmeleri veya kuruluş belgeleri ve tüm değişiklikleri.
 - Kimin neye sahip olduğunu gösteren pay defterleri, hisse senetleri, şirket sözleşmeleri (operating agreement) veya üyelik kayıtları.
@@ -32,11 +33,11 @@ USCIS, ABD'deki dilekçe sahibinin yabancı işverenin ana şirketi, şubesi, ya
 - Her iki kuruluşun yakın tarihli vergi beyannameleri veya mali tabloları.
 - Sözleşmeler, faturalar, banka hesap özetleri, kira sözleşmesi ve bordro kayıtları gibi aktif iş faaliyetinin kanıtı.
 
-ABD kuruluşu bir yıldan kısa süredir iş yapıyorsa, dilekçe bir yeni ofis dosyasıdır ve daha fazlasını gerektirir: fiziki mekâna ilişkin bir kira sözleşmesi, bir iş planı ve ana şirketin faaliyeti finanse edebileceğine dair kanıt. [Yeni ofis L-1A dilekçeleri](/tr/yeni-ofis-l-1a-dilekcesi-sartlari) hakkındaki yazımız bu delilleri ele alır ve bunların büyük kısmı yeni ofis L-1B başvuruları için de geçerlidir.
+Grup ABD'de bir yıldan kısa süredir iş yapıyorsa, dilekçe bir yeni ofis dosyasıdır ve daha fazlasını gerektirir: kira sözleşmesi gibi, fiziki mekânın temin edildiğini gösteren bir kanıt ve şirketin çalışanın ücretini ödeyip faaliyete başlayabileceğine dair kanıt; bir iş planı bunu göstermeye yardımcı olur. [Yeni ofis L-1A dilekçeleri](/tr/yeni-ofis-l-1a-dilekcesi-sartlari) hakkındaki yazımız bu delilleri ele alır ve bunların büyük kısmı yeni ofis L-1B başvuruları için de geçerlidir; ancak bir L-1B dilekçesinin, ofisin bir yıl içinde bir yönetici pozisyonunu destekleyeceğini göstermesi gerekmez.
 
 ## Yurt dışındaki bir yılın kanıtı
 
-Çalışanın, başvurudan önceki üç yıl içinde yabancı nitelikli kuruluşta en az bir yıl kesintisiz çalışmış olması gerekir. Yarı zamanlı çalışma genellikle bu bir yıla sayılmaz; çalışanın Amerika Birleşik Devletleri'nde geçirdiği süre de bu yıla sayılmaz, ancak üç yıllık pencereyi bozmaz.
+Çalışanın, başvurudan önceki üç yıl içinde yabancı nitelikli kuruluşta özel bilgi, yöneticilik veya üst düzey yöneticilik gerektiren bir görevde en az bir yıl kesintisiz ve tam zamanlı çalışmış olması gerekir. Yarı zamanlı çalışma genellikle bu bir yıla sayılmaz. [ABD'de geçen günler](https://www.uscis.gov/policy-manual/volume-2-part-l-chapter-6) de sayılmaz: kısa ziyaretler bu yılı kesintiye uğratmaz, ancak yıldan düşülür. Çalışan ABD'de, örneğin H-1B statüsünde, zaten grup için çalışıyorsa üç yıllık dönem o süre kadar geriye kayar.
 
 Yabancı şirketin antetli kâğıdına yazılmış, kesin başlangıç tarihlerini ve unvanları içeren bir çalışma belgesi, nitelikli döneme ait bordro kayıtları veya maaş bordroları ve çalışanın konumunu gösteren yabancı kuruluşun organizasyon şemasını toplayın. Çalışan bu yıl içinde görev değiştirdiyse her görevi belgeleyin. Bir yılın hesaplanmasındaki hatalar, retlerin yaygın ve önlenebilir bir nedenidir.
 
@@ -54,13 +55,13 @@ Gizli bilgileri ölçülü kullanın. USCIS'in kaynak koda veya ticari sırlara 
 
 ## ABD'deki pozisyon ve üçüncü taraf görevlendirmesi
 
-ABD'deki işi somut ifadelerle tanımlayın: görevler, her birine ayrılan zaman yüzdesi, ekip, raporlama hattı, ücret ve çalışma yeri. Çalışan ağırlıklı olarak bağlantısız bir müşterinin iş yerinde çalışacaksa, müşteri sözleşmesini, iş tanımı belgesini (statement of work) ve işi müşterinin değil dilekçe sahibinin kontrol ettiğini ve denetlediğini gösteren bir mektubu ekleyin. Bunlar olmadan USCIS, L-1B kurallarının yasakladığı bir kiralık iş gücü sağlama düzenlemesi görebilir.
+ABD'deki işi somut ifadelerle tanımlayın: görevler, her birine ayrılan zaman yüzdesi, ekip, raporlama hattı, ücret ve çalışma yeri. Çalışan ağırlıklı olarak bağlantısız bir müşterinin iş yerinde çalışacaksa, müşteri sözleşmesini, iş tanımı belgesini (statement of work) ve işi müşterinin değil dilekçe sahibinin kontrol ettiğini ve denetlediğini, görevlendirmenin de dilekçe sahibine özgü bilgi gerektirdiğini gösteren bir mektubu ekleyin. Bunlar olmadan USCIS, L-1B kurallarının yasakladığı bir kiralık iş gücü sağlama düzenlemesi görebilir.
 
 ## Formlar, ücretler ve konsolosluk belgeleri
 
-Dilekçenin kendisi, L Sınıflandırma Eki ile birlikte Form I-129'dur ve güncel USCIS başvuru ücreti, dolandırıcılığı önleme ve tespit ücreti ve işverene uygulanan diğer ücretlerle birlikte sunulur; başvurudan önce USCIS ücret tarifesini kontrol edin. Çok sayıda H-1B ve L-1 çalışanı olan büyük işverenlerin ek bir yasal ücret ödemesi gerekebilir. Şirket hızlandırılmış işlem (premium processing) talep ederse Form I-907 eklenir.
+Dilekçenin kendisi, L Sınıflandırma Eki ile birlikte Form I-129'dur ve güncel USCIS başvuru ücreti, çalışan için yapılan ilk L-1 dilekçesinde dolandırıcılığı önleme ve tespit ücreti, çoğu işveren için iltica programı ücreti (Asylum Program Fee) ve uygulanan diğer ücretlerle birlikte sunulur; başvurudan önce USCIS ücret tarifesini kontrol edin. ABD'de 50 veya daha fazla çalışanı olan ve bunların yarısından fazlası H-1B veya L-1 statüsünde bulunan işverenler ek bir yasal ücret öder; bu ücret [9 Eylül 2026'dan bu yana uzatmalarda da](https://www.uscis.gov/forms/all-forms/h-and-l-filing-fees-for-form-i-129-petition-for-a-nonimmigrant-worker) alınır. Şirket hızlandırılmış işlem (premium processing) talep ederse Form I-907 eklenir.
 
-Onaydan sonra yurt dışındaki çalışan, DS-160 onay sayfası, geçerli bir pasaport, I-797 onay bildirimi ve dilekçenin bir kopyasıyla bir ABD konsolosluğunda vize başvurusu yapar. Kanada vatandaşları onaylanmış dilekçeyi bir giriş noktasında (port of entry) sunabilir. L-2 statüsü için başvuran aile üyelerinin evlilik ve doğum belgelerine, gerektiğinde onaylı tercümeleriyle birlikte ihtiyacı vardır. Halihazırda başka bir statüyle Amerika Birleşik Devletleri'nde bulunan çalışanlar aynı başvuruda statü değişikliği talep edebilir. Transfer bunun yerine bir [blanket L dilekçesi](/tr/blanket-l-dilekcesi-nedir-kimler-kullanabilir) kapsamında yapılabiliyorsa, belge seti Form I-129S ve konsolosluk mülakatına göre değişir.
+Onaydan sonra yurt dışındaki çalışan, DS-160 onay sayfası, geçerli bir pasaport, I-797 onay bildirimi ve dilekçenin bir kopyasıyla bir ABD konsolosluğunda vize başvurusu yapar. Önce vatandaşlığı kontrol edin: bir Başkanlık bildirisi şu anda belirli ülkelerin vatandaşları için L-1 dahil [yeni vizeleri askıya alıyor](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm). Kanada vatandaşlarının vizeye ihtiyacı yoktur; dilekçeyi belirli sınır kapılarında ve ön gümrükleme (preclearance) noktalarında sunabilirler. L-2 statüsü için başvuran aile üyelerinin evlilik ve doğum belgelerine, gerektiğinde onaylı tercümeleriyle birlikte ihtiyacı vardır. Halihazırda başka bir statüyle Amerika Birleşik Devletleri'nde bulunan çalışanlar aynı başvuruda statü değişikliği talep edebilecek durumda olabilir. Transfer bunun yerine bir [blanket L dilekçesi](/tr/blanket-l-dilekcesi-nedir-kimler-kullanabilir) kapsamında yapılabiliyorsa, belge seti Form I-129S ve konsolosluk mülakatına göre değişir.
 
 ## Başvurudan önce son kontroller
 

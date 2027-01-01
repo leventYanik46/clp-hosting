@@ -11,6 +11,7 @@ tags:
   - Mandamus
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-09-18T12:51:42.591-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Atraso injustificado do USCIS: os critérios TRAC"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Os juízes decidem se um atraso do USCIS é injustificado pelos seis critérios TRAC. O que cada um significa, que provas ajudam e por que certas esperas perdem.
 ---
-Nenhuma lei diz que um atraso do USCIS se torna injustificado aos doze meses, aos vinte e quatro ou aos quarenta. Quando você processa o órgão por um caso parado, o juiz decide se o atraso do USCIS é injustificado ponderando seis critérios extraídos de uma decisão de 1984 do Circuito do D.C., Telecommunications Research and Action Center v. FCC, conhecidos em toda parte como critérios TRAC. Entendê-los revela duas coisas antes do ajuizamento: se a sua espera é do tipo que os tribunais corrigem e quais provas reunir. A Capitol Law Partners faz essa análise em todo dossiê antes que a nossa [equipe de mandamus e de ações contra atrasos](/pt/practice-area/key-services/immigration-mandamus) redija uma petição inicial, porque uma ação que não passa pelos critérios desperdiça dinheiro e pode endurecer a posição do órgão.
+Nenhuma lei diz que um atraso do USCIS se torna injustificado aos doze meses, aos vinte e quatro ou aos quarenta. Quando você processa o órgão por um caso parado, o juiz decide se o atraso do USCIS é injustificado ponderando seis critérios extraídos de uma decisão de 1984 do Circuito do D.C., Telecommunications Research and Action Center v. FCC, conhecidos em toda parte como critérios TRAC. Entendê-los revela duas coisas antes do ajuizamento: se a sua espera é do tipo que os tribunais corrigem e quais provas reunir. A Capitol Law Partners faz essa análise em todo dossiê antes que a nossa [equipe de mandamus e de ações contra atrasos](/pt/practice-area/key-services/immigration-mandamus) redija uma petição inicial, porque uma ação que não passa pelos critérios custa dinheiro e tempo a você.
 
 ## Os seis critérios TRAC usados para avaliar um atraso injustificado do USCIS
 
@@ -33,17 +34,17 @@ Os critérios, na ordem em que os tribunais costumam examiná-los:
 - A natureza e a extensão dos interesses prejudicados pelo atraso.
 - Se o órgão agiu de forma imprópria, embora nenhuma impropriedade seja necessária para considerar um atraso injustificado.
 
-Os tribunais dizem que o primeiro critério é o mais importante e que os critérios são ponderados, não contados. Três critérios favoráveis não garantem a vitória.
+Os tribunais dizem que o primeiro critério é o mais importante e que os critérios são ponderados, não contados. O tribunal de apelação de Washington, DC deu o maior peso ao primeiro e ao quarto. Três critérios favoráveis não garantem a vitória.
 
 ## Critérios um e dois: o ritmo do órgão e o que disse o Congresso
 
 ### Critério um: existe um critério razoável?
 
-O USCIS argumenta que decide os casos por ordem de chegada dentro de cada tipo de formulário e de escritório, e que isso é um critério razoável mesmo quando a fila é longa. Os autores respondem com os prazos de processamento publicados pelo próprio órgão: se o prazo divulgado para o seu formulário no seu escritório já passou, o órgão, pela sua própria medida, se afastou da sua regra. Um caso dentro dos prazos publicados é muito difícil de ganhar. Um caso muito além deles, sem explicação, é o núcleo de uma boa petição inicial. Quando o atraso é atribuído a uma verificação de antecedentes ou a uma revisão de segurança, os tribunais têm sido mais deferentes, mas ainda esperam que o órgão demonstre que a verificação está de fato andando.
+O USCIS argumenta que decide os casos por ordem de chegada dentro de cada tipo de formulário e de escritório, e que isso é um critério razoável mesmo quando a fila é longa. (Nas entrevistas de asilo, em geral agenda primeiro os pedidos mais recentes.) Os autores respondem com os prazos de processamento publicados pelo próprio órgão: se o prazo divulgado para o seu formulário no seu escritório já passou, alegam, o órgão se afastou da sua própria medida. Um caso dentro dos prazos publicados é muito difícil de ganhar. Um caso muito além deles, sem explicação, é o núcleo de uma boa petição inicial, mas nem isso garante o resultado. Em [Da Costa v. Immigrant Investor Program Office](https://www.govinfo.gov/content/pkg/USCOURTS-caDC-22-05313/pdf/USCOURTS-caDC-22-05313-0.pdf) (2023), o tribunal de apelação de Washington, DC rejeitou uma ação por uma espera de cerca de quatro anos e meio, e os juízes de primeira instância de lá em geral não consideraram injustificados atrasos de dois ou três anos, mas sim os de mais de cinco. O Quarto Circuito, que abrange a Virgínia e Maryland, disse em [Gonzalez v. Cuccinelli](https://www.ca4.uscourts.gov/opinions/191435.P.pdf) (2021) que uma alegação desse tipo depende dos fatos e normalmente não deveria ser rejeitada na primeira fase. Quando o atraso é atribuído a uma verificação de antecedentes ou a uma revisão de segurança, os tribunais têm sido mais deferentes, embora alguns juízes ainda esperem que o órgão demonstre que a verificação está de fato andando.
 
 ### Critério dois: o que disse o Congresso
 
-O Congresso declarou no 8 U.S.C. 1571 que os pedidos de benefícios imigratórios devem ser processados em até 180 dias. Os tribunais tratam isso como uma declaração de política, e não como um prazo vinculante, mas o dispositivo é citado com frequência para mostrar que atrasos de anos excedem o que o Congresso previu. Para a naturalização, o Congresso foi além e criou um remédio direto quando a decisão não é tomada em até 120 dias após a entrevista, descrito em [a regra dos 120 dias para um N-400 parado](/pt/n-400-regra-dos-120-dias-apos-entrevista).
+O Congresso declarou no [8 U.S.C. 1571](https://www.law.cornell.edu/uscode/text/8/1571) que os pedidos de benefícios imigratórios devem ser processados em até 180 dias. Os tribunais tratam isso como uma declaração de política, e não como um prazo vinculante, mas o dispositivo é citado com frequência para mostrar que atrasos de anos excedem o que o Congresso previu. Para a naturalização, o Congresso foi além e criou um remédio direto quando a decisão não é tomada em até 120 dias após a entrevista, descrito em [a regra dos 120 dias para um N-400 parado](/pt/n-400-regra-dos-120-dias-apos-entrevista).
 
 ## Critérios três e cinco: o dano a você
 
@@ -53,7 +54,7 @@ O Congresso declarou no 8 U.S.C. 1571 que os pedidos de benefícios imigratório
 
 Esse é o ponto mais forte do governo e o que derruba muitas ações. O USCIS argumenta que ordenar a decisão do seu caso simplesmente coloca você à frente de requerentes igualmente merecedores que protocolaram antes, de modo que o tribunal estaria reordenando uma fila, e não corrigindo um atraso. Tribunais de alguns distritos aceitam esse argumento com facilidade, sobretudo nos acúmulos de asilo e em certas categorias por emprego, em que a fila é longa e o órgão consegue mostrar que está avançando nela. A resposta é mostrar que o seu caso não está preso em fila alguma, e sim que saiu dela: casos protocolados depois do seu já foram decididos, as suas consultas só produziram respostas padrão ou o dossiê está parado em uma etapa que não depende de outros casos.
 
-Um ponto relacionado diz respeito à disponibilidade de vistos. Um I-485 que não pode ser aprovado porque ainda não há número de visto disponível pelo Visa Bulletin não está injustificadamente atrasado em sentido jurídico; o órgão não tem o dever de decidir o que não pode conceder. Antes de ajuizar, confira em que ponto a sua data de prioridade (priority date) está no Visa Bulletin.
+Um ponto relacionado diz respeito à disponibilidade de vistos. Se, pelo Visa Bulletin, não há número de visto disponível para você, o USCIS não pode aprovar o seu I-485, e uma ação judicial não pode criar um. Em 2025, o Quarto Circuito [decidiu que os tribunais não podem revisar](https://www.ca4.uscourts.gov/opinions/231799.p.pdf) a prática do USCIS de reter um I-485 por esse motivo e registrou que o Terceiro, o Quinto, o Oitavo e o Décimo Primeiro Circuitos pensam da mesma forma. Em 2026, alguns tribunais foram além e se recusaram a julgar qualquer ação pelo atraso de um I-485: o Quinto Circuito (Texas, Luisiana e Mississippi), em decisão não publicada, e [um juiz de primeira instância de Washington, DC](https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0824-16). Outros juízes de Washington, DC discordam, e o tribunal de apelação de lá ainda não decidiu a questão. Antes de ajuizar, confira em que ponto a sua data de prioridade (priority date) está no Visa Bulletin.
 
 ## Critério seis: má-fé
 
@@ -61,7 +62,7 @@ Você não precisa provar que o USCIS está agindo de má-fé, e a maioria das p
 
 ## O que o tribunal ordena quando você vence
 
-O juiz que considera o atraso injustificado em geral ordena que o órgão decida em um número determinado de dias. O tribunal não diz ao USCIS como decidir. Muitos casos nem chegam a esse ponto, porque o órgão decide depois da citação e a ação é extinta por perda de objeto. De qualquer forma, o resultado é uma decisão, e é por isso que a solidez do pedido subjacente precisa ser avaliada antes da ação; uma decisão forçada sobre um dossiê fraco é uma negativa rápida. Para o contexto mais amplo dos remédios federais, veja a nossa página de [recursos, atrasos e Justiça Federal em imigração](/pt/practice-area/key-services/immigration-appeals-delays-and-federal-court).
+O juiz que considera o atraso injustificado em geral ordena que o órgão decida em um número determinado de dias. O tribunal não diz ao USCIS como decidir. Alguns casos nem chegam a esse ponto, porque o órgão decide depois da citação e a ação é extinta por perda de objeto. De qualquer forma, o resultado é uma decisão, e é por isso que a solidez do pedido subjacente precisa ser avaliada antes da ação; uma decisão forçada sobre um dossiê fraco é uma negativa rápida. Segundo uma política de agosto de 2026, o USCIS pode negar sem antes solicitar as provas que faltam, e uma negativa quando você não tem status legal [geralmente leva a uma Notificação de Comparecimento (Notice to Appear)](https://www.uscis.gov/sites/default/files/document/policy-alerts/NTA_Policy_FINAL_2.28.25_FINAL.pdf) no tribunal de imigração. Para o contexto mais amplo dos remédios federais, veja a nossa página de [recursos, atrasos e Justiça Federal em imigração](/pt/practice-area/key-services/immigration-appeals-delays-and-federal-court).
 
 Se o seu caso passou dos prazos de processamento publicados, uma consulta com a Capitol Law Partners pode avaliar o seu dossiê à luz dos critérios TRAC antes que você gaste qualquer valor com uma ação judicial. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

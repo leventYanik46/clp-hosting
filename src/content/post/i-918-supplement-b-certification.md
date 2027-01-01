@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-14T10:51:22.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Form I-918 Supplement B: Getting the U Visa Certification"
   description: >-
@@ -28,7 +29,7 @@ The certifying official attests to a limited set of facts: that the petitioner w
 
 ## Who can sign the certification
 
-The regulations define a certifying agency as any federal, state, local, tribal or territorial agency with responsibility for the detection, investigation or prosecution of qualifying criminal activity. That includes police departments and sheriffs, prosecutors' offices, judges, and agencies that are not traditional law enforcement but have investigative authority over listed crimes: the Department of Labor and state labor departments for involuntary servitude and fraud in foreign labor contracting, the Equal Employment Opportunity Commission for workplace sexual assault, and child protective services for abuse of children. The form must be signed by the head of the agency or by a supervisor the head has designated to sign U visa certifications. A patrol officer who took the report usually cannot sign; the request has to reach the right desk.
+The regulations and the form instructions define a certifying agency as any federal, state, local, tribal or territorial agency with responsibility for the detection, investigation or prosecution of qualifying criminal activity. That includes police departments and sheriffs, prosecutors' offices, judges, and agencies that are not traditional law enforcement but have investigative authority over listed crimes: the Department of Labor and state labor departments for involuntary servitude and fraud in foreign labor contracting, the Equal Employment Opportunity Commission for workplace sexual assault, and child protective services for abuse of children. The form must be signed by [the head of the agency, a supervisor the head has designated to sign U visa certifications, or a judge](https://www.law.cornell.edu/cfr/text/8/214.14). A patrol officer who took the report usually cannot sign; the request has to reach the right desk.
 
 ## The six-month rule and other timing traps
 
@@ -48,7 +49,7 @@ Follow-up is part of the work. Many agencies route requests to a single coordina
 
 ## When the agency refuses or delays
 
-No federal appeal exists from an agency's refusal to certify, so the response is to find another path. A different agency may have been involved in the same crime: the prosecutor's office that filed charges, the judge who issued a protective order, or the child protective services unit that opened a file. The facts may support a different qualifying crime that a different agency investigated. Several states have passed laws that require agencies to respond to certification requests within a set period and limit the grounds for refusal; we check whether the agency sits in such a state and cite the law when it applies. If every certifier refuses, the U visa may be unavailable, but other relief, including a [VAWA self-petition](/vawa-self-petition-requirements) where the abuser is a citizen or resident, may not require any certification at all.
+No federal appeal exists from an agency's refusal to certify, so the response is to find another path. A different agency may have been involved in the same crime: the prosecutor's office that filed charges, the judge who issued a protective order, or the child protective services unit that opened a file. The facts may support a different qualifying crime that a different agency investigated. Several states have passed laws that require agencies to respond to certification requests within a set period. [Virginia's](https://law.lis.virginia.gov/vacode/title9.1/chapter15/section9.1-1501/) generally allows 120 days, or 21 business days when the victim is in removal proceedings or detained, and requires a written explanation when the agency refuses. We check whether the agency sits in such a state and cite the law when it applies. If every certifier refuses, the U visa may be unavailable, but other relief, including a [VAWA self-petition](/vawa-self-petition-requirements) where the abuser is a citizen or resident, may not require any certification at all.
 
 ## Helpfulness continues after the signature
 

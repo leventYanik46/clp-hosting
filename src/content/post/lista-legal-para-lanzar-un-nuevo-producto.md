@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-10-08T11:56:21.443-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lista legal para el lanzamiento de un nuevo producto"
   description: >-
@@ -26,13 +27,13 @@ Detectar problemas de propiedad intelectual, publicidad, regulación y contratos
 
 ## Verifique el nombre antes del lanzamiento de un nuevo producto
 
-Los equipos suelen enamorarse del nombre de un producto meses antes de que alguien lo verifique. Una búsqueda de disponibilidad de marca busca marcas existentes, registradas o no, que sean similares en sonido, apariencia o significado y que se usen para productos o servicios relacionados. Un conflicto puede significar un cambio de marca después del lanzamiento, o una demanda. Una vez verificado el nombre, puede presentar una solicitud de marca en EE. UU. ante la USPTO con base en la intención de uso (intent to use) antes de que el producto llegue al mercado, lo que asegura una fecha de prioridad temprana. Revise al mismo tiempo los nombres de dominio y los nombres de usuario en redes sociales.
+Los equipos suelen enamorarse del nombre de un producto meses antes de que alguien lo verifique. Una búsqueda de disponibilidad de marca busca marcas existentes, registradas o no, que sean similares en sonido, apariencia o significado y que se usen para productos o servicios relacionados. Un conflicto puede significar un cambio de marca después del lanzamiento, o una demanda. Una vez verificado el nombre, puede presentar una solicitud de marca en EE. UU. ante la USPTO con base en la intención de uso (intent to use) antes de que el producto llegue al mercado, lo que le da una fecha de prioridad temprana una vez registrada la marca. Revise al mismo tiempo los nombres de dominio y los nombres de usuario en redes sociales.
 
 Si el producto incluye tecnología o contenido creados por contratistas, confirme que la empresa es dueña de ellos mediante cesiones por escrito. El software también debe revisarse para detectar componentes de código abierto cuyas licencias podrían exigir la atribución o la divulgación de su código fuente.
 
 ## Respalde cada afirmación publicitaria
 
-Según la Ley de la FTC (FTC Act), la publicidad debe ser veraz y no engañosa, y las afirmaciones objetivas necesitan una base razonable antes de publicarse. Afirmaciones como clínicamente comprobado, el doble de rápido, ecológico o Made in USA necesitan respaldo. El estándar de la FTC para Made in USA, por ejemplo, exige que la totalidad o prácticamente la totalidad del producto se fabrique en el país. Las afirmaciones comparativas sobre los competidores también pueden dar lugar a demandas por publicidad falsa conforme a la Ley Lanham.
+Según la Ley de la FTC (FTC Act), la publicidad debe ser veraz y no engañosa, y las afirmaciones objetivas necesitan una base razonable antes de publicarse. Afirmaciones como clínicamente comprobado, el doble de rápido o Made in USA necesitan respaldo. El estándar de la FTC para Made in USA, por ejemplo, exige que la totalidad o prácticamente la totalidad del producto se fabrique en el país. No se limite a decir que un producto es ecológico: según las [Guías Verdes (Green Guides)](https://www.law.cornell.edu/cfr/text/16/260.4) de la FTC, una afirmación tan amplia casi nunca puede respaldarse, así que indique el beneficio concreto. Las afirmaciones comparativas sobre los competidores también pueden dar lugar a demandas por publicidad falsa conforme a la Ley Lanham.
 
 Si recurre a influencers o a testimonios de clientes, las Guías sobre Respaldos (Endorsement Guides) de la FTC exigen revelar con claridad los vínculos relevantes, como productos gratuitos o pagos, y los testimonios que no reflejan resultados típicos deben matizarse debidamente. Arme un expediente de respaldo para cada afirmación importante antes del lanzamiento, para poder responder rápidamente a una impugnación.
 
@@ -44,9 +45,9 @@ Algunos productos necesitan una autorización, un registro o pruebas antes de ve
 - Los productos de consumo, sobre todo los productos para niños, están sujetos a las normas y pruebas de la Comisión de Seguridad de Productos del Consumidor (Consumer Product Safety Commission).
 - Los dispositivos que emiten energía de radiofrecuencia generalmente necesitan una autorización de equipos de la FCC.
 - Los productos financieros, el alcohol, las armas de fuego y muchos servicios profesionales requieren licencias estatales o federales.
-- Los servicios en línea dirigidos a menores de 13 años deben cumplir con la COPPA.
+- Los servicios en línea dirigidos a menores de 13 años, o que saben que recopilan datos de ellos, deben cumplir con la [COPPA](https://www.law.cornell.edu/cfr/text/16/312.3).
 
-La ley estatal añade otra capa, que incluye leyes de protección al consumidor, normas sobre la renovación automática de suscripciones (New York tiene una) y leyes estatales de privacidad como la Virginia Consumer Data Protection Act, que se aplica a las empresas que manejan datos personales de un gran número de residentes de Virginia.
+La ley estatal añade otra capa, que incluye leyes de protección al consumidor, normas sobre la renovación automática de suscripciones (New York, [Virginia](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/) y Washington, DC las tienen) y leyes estatales de privacidad como la Virginia Consumer Data Protection Act, que se aplica a las empresas que manejan datos personales de un gran número de residentes de Virginia.
 
 ## Actualice sus términos con clientes y su política de privacidad
 

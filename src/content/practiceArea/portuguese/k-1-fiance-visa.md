@@ -56,17 +56,18 @@ post:
       <li><strong>Ambos livres para casar.</strong> Qualquer casamento anterior de um dos dois deve ter terminado por divórcio, anulação ou morte, com documentos que o comprovem.</li>
       <li><strong>Intenção real de casar em até 90 dias após a entrada.</strong> O relacionamento deve ser verdadeiro e o plano de casamento, concreto. Os dois assinam declarações de intenção.</li>
       <li><strong>Encontro presencial nos dois anos anteriores ao protocolo.</strong> O casal precisa ter se encontrado pessoalmente pelo menos uma vez nesse período; contato apenas on-line não conta. O USCIS pode dispensar o requisito se o encontro violar costumes rígidos e tradicionais da cultura do noivo ou da noiva estrangeira, ou se causar dificuldade extrema ao cidadão americano.</li>
-      <li><strong>Informações exigidas pela IMBRA.</strong> A Lei de Regulamentação de Agências Internacionais de Casamento (IMBRA) exige que o peticionário informe certas condenações criminais e qualquer I-129F anterior. O peticionário que já apresentou duas ou mais petições K-1, ou que teve uma aprovada nos últimos dois anos, precisa de uma dispensa dos limites de protocolo.</li>
+      <li><strong>Informações exigidas pela IMBRA.</strong> A Lei de Regulamentação de Agências Internacionais de Casamento (IMBRA) exige que o peticionário informe certas condenações criminais e ordens de proteção, além de qualquer I-129F anterior. O peticionário que já fez petições para dois ou mais noivos ou noivas, ou cuja petição anterior aprovada foi protocolada há menos de dois anos, precisa de uma dispensa dos limites de protocolo.</li>
+      <li><strong>Nenhuma condenação por crime contra menor.</strong> O peticionário condenado por um <a href="https://www.uscis.gov/policy-manual/volume-6-part-c-chapter-1">crime específico contra menor</a> não pode patrocinar noivo ou noiva, a menos que o USCIS conclua que ele não representa nenhum risco para essa pessoa.</li>
     </ul>
     <p>Casais do mesmo sexo se qualificam nas mesmas condições, inclusive quando o país do noivo ou da noiva não reconhece o relacionamento, porque o casamento será realizado nos Estados Unidos.</p>
 
     <h2>Processo e prazos</h2>
     <ol>
       <li><strong>Formulário I-129F.</strong> O cidadão protocola a petição no USCIS com provas do relacionamento, do encontro e da intenção de casar. Os prazos de processamento são divulgados pelo USCIS e variam; acompanhamos o caso e tomamos providências se ele travar.</li>
-      <li><strong>Centro Nacional de Vistos e consulado.</strong> A petição aprovada vai para o Centro Nacional de Vistos (NVC) e depois para a embaixada ou o consulado americano no país do noivo ou da noiva. Ele ou ela preenche o DS-160, o pedido de visto de não imigrante, reúne certidões de antecedentes criminais e documentos civis e faz o exame médico com um médico credenciado (panel physician).</li>
-      <li><strong>Entrevista.</strong> O oficial consular entrevista o noivo ou a noiva sobre o relacionamento e analisa a declaração de apoio financeiro do peticionário no Formulário I-134. Filhos menores de 21 anos pedem o visto K-2 ao mesmo tempo ou em até um ano após a emissão do K-1.</li>
+      <li><strong>Centro Nacional de Vistos e consulado.</strong> A petição aprovada vai para o Centro Nacional de Vistos (NVC) e depois para a embaixada ou o consulado americano no país do noivo ou da noiva. Ele ou ela preenche o DS-160, o pedido de visto de não imigrante, reúne certidões de antecedentes criminais e documentos civis e faz o exame médico com um médico credenciado (panel physician). Os requerentes do K-1 também precisam deixar seus perfis em redes sociais no modo público, porque o Departamento de Estado <a href="https://travel.state.gov/content/travel/en/News/visas-news/announcement-of-expanded-screening-and-vetting-for-visa-applicants.html">analisa sua presença on-line</a>.</li>
+      <li><strong>Entrevista.</strong> O oficial consular entrevista o noivo ou a noiva sobre o relacionamento e analisa as provas de apoio financeiro, em geral a declaração do peticionário no Formulário I-134. Filhos solteiros menores de 21 anos pedem o visto K-2 ao mesmo tempo ou depois, mas o visto K-2 precisa ser emitido em até um ano após a emissão do K-1.</li>
       <li><strong>Entrada e casamento.</strong> O noivo ou a noiva entra com o K-1, e o casal deve se casar em até 90 dias. O K-1 não pode ser prorrogado.</li>
-      <li><strong>Ajuste de status.</strong> Depois do casamento, protocolamos o Formulário I-485 com o Formulário I-765 para autorização de trabalho, o Formulário I-131 para a permissão de viagem (advance parole) e a declaração de apoio financeiro no Formulário I-864. Não é preciso um I-130 separado. O USCIS agenda a biometria e, normalmente, uma entrevista. Se o casamento tiver menos de dois anos na data da aprovação, o cônjuge recebe um cartão condicional de dois anos e depois protocola o Formulário I-751.</li>
+      <li><strong>Ajuste de status.</strong> Depois do casamento, protocolamos o Formulário I-485 com o exame médico no Formulário I-693 (completo ou em parte, conforme o exame consular), o Formulário I-765 para autorização de trabalho, o Formulário I-131 para a permissão de viagem (advance parole) e a declaração de apoio financeiro no Formulário I-864. Não é preciso um I-130 separado. O USCIS agenda a biometria e, normalmente, uma entrevista. A aprovação é <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">discricionária</a>, portanto cumprir os requisitos não basta por si só. Se o casamento tiver menos de dois anos na data da aprovação, o cônjuge recebe um cartão condicional de dois anos e depois protocola o Formulário I-751.</li>
     </ol>
 
     <h2>Provas e documentos</h2>
@@ -81,10 +82,10 @@ post:
     </ul>
 
     <h2>Limites do status K-1</h2>
-    <p>O K-1 é um visto de finalidade única. Quem o tem não pode mudar para outro status de não imigrante, como visto de estudante ou de trabalho, nem ajustar o status por meio de outra pessoa que não seja o cidadão que protocolou o I-129F. Isso vale mesmo que o noivo ou a noiva depois se case com outro cidadão americano ou receba uma oferta de emprego. Se o casamento não acontecer em até 90 dias, espera-se que ele ou ela saia do país; permanecer gera permanência ilegal e não deixa nenhum caminho para o green card dentro dos Estados Unidos por outro casamento ou por um empregador. Casais que se casam entre si depois de passados os 90 dias normalmente ainda podem fazer o ajuste, porque o pedido se baseia no casamento com o peticionário, mas a demora precisa ser explicada.</p>
+    <p>O K-1 é um visto de finalidade única. Quem o tem não pode mudar para outro status de não imigrante, como visto de estudante ou de trabalho, nem ajustar o status por meio de outra pessoa que não seja o cidadão que protocolou o I-129F. Isso vale mesmo que o noivo ou a noiva depois se case com outro cidadão americano ou receba uma oferta de emprego. Se o casamento não acontecer em até 90 dias, espera-se que ele ou ela saia do país; permanecer gera permanência ilegal e não deixa nenhum caminho para o green card dentro dos Estados Unidos por outro casamento ou por um empregador. Casais que se casam entre si depois de passados os 90 dias devem consultar um advogado antes de protocolar qualquer pedido. O ajuste do K-1 exige um casamento dentro dos 90 dias; se ele ocorre depois, o USCIS informa que o cidadão <a href="https://www.uscis.gov/family/family-of-us-citizens/visas-for-fiancees-of-us-citizens">pode protocolar o Formulário I-130</a>, mas o cônjuge ficou fora de status nesse meio-tempo, e é preciso verificar antes se o caso ainda pode ser concluído nos Estados Unidos.</p>
 
     <h2>K-1 ou visto de imigrante CR-1?</h2>
-    <p>Casais que podem se casar no exterior têm uma segunda opção: casar primeiro, protocolar o Formulário I-130 e concluir o processo consular de um visto de imigrante CR-1 ou IR-1. Esse caminho do <a href="/pt/practice-area/key-services/marriage-based-green-card">green card por casamento</a> traz o cônjuge aos Estados Unidos já como residente permanente, com autorização de trabalho na chegada e sem um segundo pedido. O K-1 muitas vezes traz o noivo ou a noiva mais cedo e permite que o casal se case nos Estados Unidos, mas é seguido de um processo de ajuste separado, com formulários, taxa e espera próprias pela autorização de trabalho. Comparamos os dois caminhos considerando o seu cronograma, onde vocês preferem esperar e se um casamento no exterior é viável.</p>
+    <p>Casais que podem se casar no exterior têm uma segunda opção: casar primeiro, protocolar o Formulário I-130 e concluir o processo consular de um visto de imigrante CR-1 ou IR-1. Esse caminho do <a href="/pt/practice-area/key-services/marriage-based-green-card">green card por casamento</a> traz o cônjuge aos Estados Unidos já como residente permanente, com autorização de trabalho na chegada e sem um I-485 para protocolar, embora o cônjuge casado há menos de dois anos na entrada ainda protocole o Formulário I-751 mais tarde. O K-1 pode trazer o noivo ou a noiva mais cedo e permite que o casal se case nos Estados Unidos, mas é seguido de um processo de ajuste separado, com formulários, taxa e espera próprios pela autorização de trabalho. A nacionalidade pode decidir a questão: a <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamação 10998</a> atualmente suspende a maior parte das entradas como imigrante de nacionais dos países que ela lista, e os vistos K-1 para alguns desses países. Muitas entrevistas de visto de imigrante também vêm sofrendo atrasos desde agosto de 2026, enquanto os oficiais consulares concluem um treinamento sobre encargo público (public charge). Comparamos os dois caminhos considerando o seu cronograma, onde vocês preferem esperar e se um casamento no exterior é viável.</p>
 
     <h2>Problemas comuns que ajudamos você a evitar</h2>
     <ul>
@@ -92,7 +93,7 @@ post:
       <li>Casamento anterior não informado ou informações da IMBRA incompletas, o que pode levar à negativa e a uma constatação de declaração falsa.</li>
       <li>Recorrer ao K-1 quando o peticionário é residente permanente ou quando o casal já é casado.</li>
       <li>Protocolar o I-485 antes da emissão da certidão de casamento, ou esperar tanto depois do casamento que a demora precise de explicação.</li>
-      <li>Viajar ao exterior depois de entrar com o K-1 e antes da aprovação do advance parole, o que pode deixar o cônjuge impedido de voltar aos Estados Unidos.</li>
+      <li>Viajar ao exterior depois de entrar com o K-1 e antes da aprovação do advance parole, o que pode deixar o cônjuge impedido de voltar aos Estados Unidos. O advance parole não ajuda o cônjuge com mais de 180 dias de permanência ilegal: sair <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">pode gerar um impedimento de três ou dez anos</a> mesmo com ele.</li>
       <li>I-129F parado muito além dos prazos publicados, sem nenhuma movimentação. Nossa equipe de <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus em imigração</a> pode pedir a um tribunal federal que obrigue o órgão a decidir.</li>
     </ul>
 
@@ -126,19 +127,26 @@ faq:
       duas dispensas exigem provas detalhadas.
   - question: Meus filhos podem vir comigo com o visto K-1?
     answer: >-
-      Sim. Seus filhos solteiros menores de 21 anos podem pedir o visto K-2, na
-      mesma entrevista ou em até um ano após a emissão do seu K-1. Eles precisam
-      constar do I-129F. Depois do casamento, cada filho K-2 protocola seu próprio
-      Formulário I-485 para ajustar o status junto com você, e o filho ainda
-      precisa ser solteiro e menor de 21 anos na data do ajuste.
+      Sim. Seus filhos solteiros menores de 21 anos podem pedir o visto K-2 na
+      mesma entrevista ou depois, mas o visto K-2 precisa ser emitido em até um
+      ano após a emissão do seu K-1. Eles precisam constar do I-129F. Depois do
+      casamento, cada filho K-2 protocola seu próprio Formulário I-485 para
+      ajustar o status junto com você e precisa continuar solteiro. Pelos
+      precedentes do Conselho de Apelações de Imigração (BIA), o filho que tinha
+      menos de 21 anos quando foi admitido nos Estados Unidos não perde a
+      elegibilidade ao completar 21 anos antes da decisão.
   - question: O que acontece se não nos casarmos em 90 dias?
     answer: >-
       O K-1 não pode ser prorrogado. Se o casamento não acontecer, espera-se que
       o noivo ou a noiva saia dos Estados Unidos; permanecer gera permanência
       ilegal, e ele ou ela não pode ajustar o status por meio de ninguém além do
       peticionário. Se o casal se casar depois de passados os 90 dias, o ajuste
-      normalmente ainda é possível, mas a demora precisa ser explicada e
-      documentada.
+      habitual do K-1 pode já não estar disponível, porque exige um casamento
+      dentro dos 90 dias. O USCIS informa que o cidadão pode então protocolar o
+      Formulário I-130. Consulte um advogado antes de protocolar qualquer pedido
+      ou de sair do país: o tempo fora de status pode pesar contra o pedido, e
+      sair depois de mais de 180 dias de permanência ilegal gera um impedimento
+      de retorno.
   - question: Posso trabalhar depois de entrar com o visto K-1?
     answer: >-
       Na maioria dos casos, não de imediato. O titular do K-1 pode pedir uma
@@ -149,29 +157,33 @@ faq:
       de casamento estiver disponível para encurtar a espera.
   - question: Posso mudar para um visto de estudante ou de trabalho em vez de me casar?
     answer: >-
-      Não. O K-1 é um visto de finalidade única. Quem o tem não pode mudar para
-      outro status de não imigrante dentro dos Estados Unidos nem ajustar o
-      status com base em outra coisa que não seja o casamento com o cidadão que
-      protocolou o I-129F. O noivo ou a noiva que decide não se casar, ou que
-      prefere estudar ou trabalhar, precisa sair do país e pedir o visto
-      adequado em um consulado no exterior.
+      Não. O K-1 é um visto de finalidade única. Quem o tem não pode mudar,
+      dentro dos Estados Unidos, para um status de estudante, de trabalho ou
+      outro status comum de não imigrante, nem ajustar o status por meio de
+      outro cônjuge ou de um empregador. O noivo ou a noiva que decide não se
+      casar, ou que prefere estudar ou trabalhar, precisa sair do país e pedir o
+      visto adequado em um consulado no exterior.
   - question: O K-1 é mais rápido que o visto CR-1 para cônjuge?
     answer: >-
       Depende dos prazos de processamento atuais, divulgados pelo USCIS e pelo
-      Departamento de Estado. O K-1 muitas vezes traz o noivo ou a noiva aos
-      Estados Unidos mais cedo, mas é seguido de um processo de ajuste de status
+      Departamento de Estado. O K-1 pode trazer o noivo ou a noiva aos Estados
+      Unidos mais cedo, mas é seguido de um processo de ajuste de status
       separado antes de o green card e a autorização de trabalho chegarem. O
-      CR-1 demora mais antes da entrada, mas o cônjuge chega como residente
-      permanente, sem um segundo pedido.
+      CR-1 pode demorar mais antes da entrada, mas o cônjuge chega como
+      residente permanente, sem um I-485 para protocolar. O cônjuge casado há
+      menos de dois anos na entrada protocola o Formulário I-751 mais tarde. Com
+      as restrições de entrada atuais, a nacionalidade do noivo, da noiva ou do
+      cônjuge também importa.
   - question: O que é a IMBRA e como ela afeta minha petição?
     answer: >-
       A Lei de Regulamentação de Agências Internacionais de Casamento (IMBRA)
       exige que o peticionário cidadão americano informe certas condenações
-      criminais e qualquer I-129F anterior, e essas informações são repassadas
-      ao noivo ou à noiva no consulado. O peticionário que já apresentou duas ou
-      mais petições K-1, ou que teve uma aprovada nos últimos dois anos, precisa
-      pedir uma dispensa dos limites de protocolo. Omissões podem levar à
-      negativa e a uma constatação de declaração falsa.
+      criminais e ordens de proteção, além de qualquer I-129F anterior, e essas
+      informações são repassadas ao noivo ou à noiva no consulado. O
+      peticionário que já fez petições para dois ou mais noivos ou noivas, ou
+      cuja petição anterior aprovada foi protocolada há menos de dois anos,
+      precisa pedir uma dispensa dos limites de protocolo. Omissões podem levar
+      à negativa e a uma constatação de declaração falsa.
 seo:
   title: "Advogado de Visto K-1 de Noivo(a) | Petição I-129F"
   description: >-

@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-16T16:50:54.154-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Declarações e garantias em M&A: como funcionam"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Declarações e garantias no contrato de compra: o que o vendedor promete, como os anexos de divulgação as limitam e como operam teto e franquia da indenização.
 ---
-As declarações e garantias (representations and warranties) são a parte do contrato de compra em que o vendedor descreve a empresa por escrito e responde por essa descrição. A indenização (indemnification) é o que acontece quando uma descrição se revela errada: o vendedor paga o prejuízo do comprador, dentro de limites que as partes negociam. Para o comprador, essas duas seções são a principal proteção contra problemas que a due diligence não detectou. Para o vendedor, elas definem quanto do preço de compra continua em risco depois do fechamento, e por quanto tempo. Nas operações de [fusões, aquisições e transações empresariais](/pt/practice-area/key-services/mergers-acquisitions-business-transactions) que a Capitol Law Partners conduz, essas seções consomem mais horas de negociação do que o preço.
+As declarações e garantias (representations and warranties) são a parte do contrato de compra em que o vendedor descreve a empresa por escrito e responde por essa descrição. A indenização (indemnification) é o que acontece quando uma descrição se revela errada: o vendedor paga o prejuízo do comprador, dentro de limites que as partes negociam. Para o comprador, essas duas seções são a principal proteção contra problemas que a due diligence não detectou. Para o vendedor, elas definem quanto do preço de compra continua em risco depois do fechamento, e por quanto tempo. Em muitas operações de [fusões, aquisições e transações empresariais](/pt/practice-area/key-services/mergers-acquisitions-business-transactions), essas seções exigem mais tempo de negociação do que o preço.
 
 ## O que as declarações e garantias realmente dizem
 
@@ -34,11 +35,11 @@ Cada declaração é qualificada por um anexo de divulgação (disclosure schedu
 
 A indenização é a promessa do vendedor de compensar o comprador por prejuízos decorrentes da violação de uma declaração, do descumprimento de uma obrigação contratual (covenant) ou de questões específicas já identificadas (um processo existente, uma exposição tributária conhecida, condições ambientais anteriores ao fechamento). É nos limites negociados que está a parte econômica de verdade:
 
-- Sobrevivência (survival). Por quanto tempo após o fechamento o comprador pode apresentar uma reclamação? As declarações gerais costumam sobreviver por um período contado em meses ou em poucos anos; as declarações fundamentais e tributárias muitas vezes sobrevivem por muito mais tempo, às vezes até o fim do prazo prescricional.
+- Sobrevivência (survival). Por quanto tempo após o fechamento o comprador pode apresentar uma reclamação? As declarações gerais costumam sobreviver por um período contado em meses ou em poucos anos; as declarações fundamentais e tributárias muitas vezes sobrevivem por muito mais tempo, às vezes até o fim do prazo prescricional. Se o contrato não fixar um prazo, aplica-se o prazo geral para reclamações contratuais: três anos em Washington, DC, cinco na Virginia para um contrato assinado e [seis em New York](https://www.nysenate.gov/legislation/laws/CVP/213). Não conte a partir do dia em que você descobre o problema: na Virginia, por exemplo, o prazo [corre a partir da violação](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-230/). O contrato de compra geralmente não pode prorrogar esse prazo de antemão na [Virginia](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-232/) nem em [New York](https://www.nysenate.gov/legislation/laws/GOB/17-103), portanto uma cláusula que diz que uma declaração sobrevive para sempre promete demais.
 - Franquia (basket). Um limite abaixo do qual o vendedor não paga. Na franquia dedutível (deductible basket), o vendedor paga apenas os prejuízos acima do limite. Na franquia de gatilho (tipping basket), quando os prejuízos ultrapassam o limite, o vendedor paga desde o primeiro dólar.
 - Teto (cap). O valor máximo que o vendedor pagará por violações das declarações gerais, geralmente um percentual do preço de compra. As declarações fundamentais muitas vezes têm teto igual ao preço total, e a fraude normalmente não tem teto.
 - Escrow ou retenção (holdback). Uma parte do preço mantida por um terceiro ou retida pelo comprador durante o período de sobrevivência, para que o comprador tenha uma fonte de ressarcimento sem precisar processar o vendedor.
-- Remédio exclusivo (exclusive remedy). Uma cláusula que estabelece a indenização como o único remédio do comprador para violações, o que impede o comprador de apresentar pedidos de responsabilidade extracontratual (tort) para escapar do teto.
+- Remédio exclusivo (exclusive remedy). Uma cláusula que estabelece a indenização como o único remédio do comprador para violações, o que busca impedir o comprador de apresentar pedidos de responsabilidade extracontratual (tort) para escapar do teto, em geral com uma exceção para fraude.
 
 Cada um desses elementos se move em relação aos outros. O vendedor que aceita um teto mais baixo pode insistir em uma franquia dedutível e em um prazo de sobrevivência curto; o comprador que quer um prazo de sobrevivência longo pode aceitar um escrow menor. A estrutura do negócio também importa, porque o comprador em uma compra de ações herda todos os passivos e vai pressionar mais em todos esses pontos do que o comprador em uma operação de ativos, distinção que tratamos no nosso artigo sobre [compra de ativos ou compra de ações](/pt/compra-de-ativos-ou-de-acoes-qual-escolher).
 
@@ -54,7 +55,7 @@ Os qualificadores de conhecimento limitam uma declaração ao que o vendedor sab
 
 ## Seguro de declarações e garantias
 
-Em operações maiores, o seguro de declarações e garantias (representation and warranty insurance, ou RWI) substitui boa parte da indenização do vendedor. O comprador contrata uma apólice, a seguradora cobre os prejuízos decorrentes de violações acima de uma retenção e a exposição do vendedor cai para um pequeno escrow ou para zero. Com o passar dos anos, o RWI passou a aparecer em operações menores, e vale a pena perguntar sobre ele sempre que o vendedor quiser uma saída limpa e o comprador quiser proteção real. A apólice exclui questões conhecidas e certas categorias, então as indenizações específicas para problemas identificados ainda precisam ser negociadas diretamente com o vendedor.
+Em operações maiores, o seguro de declarações e garantias (representation and warranty insurance, ou RWI) substitui boa parte da indenização do vendedor. O comprador contrata uma apólice, a seguradora cobre os prejuízos decorrentes de violações acima de uma retenção e a exposição do vendedor, salvo em caso de fraude, muitas vezes cai para um pequeno escrow ou para zero. Com o passar dos anos, o RWI passou a aparecer em operações menores, e vale a pena perguntar sobre ele sempre que o vendedor quiser uma saída limpa e o comprador quiser proteção real. A apólice exclui questões conhecidas e certas categorias, então as indenizações específicas para problemas identificados ainda precisam ser negociadas diretamente com o vendedor.
 
 ## Quando surge uma reclamação depois do fechamento
 
@@ -62,7 +63,7 @@ O contrato estabelece um procedimento: notificação por escrito dentro do prazo
 
 Os termos desta seção costumam ser esboçados na carta de intenções, como descrito no nosso [artigo sobre a carta de intenções](/pt/carta-de-intencoes-e-vinculante-compra-de-empresa), e depois detalhados no contrato de compra. O vendedor que aceitou um teto e uma franquia na LOI sem advogado entregou a negociação antes de ela começar.
 
-Se você está negociando as declarações, garantias ou termos de indenização de um contrato de compra, uma consulta com a Capitol Law Partners pode mostrar onde está a exposição real. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está negociando as declarações, garantias ou termos de indenização de um contrato de compra, uma consulta no nosso [escritório de New York](/pt/locations/new-york) pode mostrar onde está a exposição real. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

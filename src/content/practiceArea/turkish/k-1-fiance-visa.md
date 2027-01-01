@@ -54,17 +54,18 @@ post:
       <li><strong>Her ikisinin de evlenmeye engeli olmaması.</strong> Taraflardan herhangi birinin önceki evliliği boşanma, iptal veya ölümle sona ermiş olmalı ve bu belgelerle ispatlanmalıdır.</li>
       <li><strong>Girişten itibaren 90 gün içinde evlenmeye yönelik gerçek niyet.</strong> İlişki gerçek, evlilik planı somut olmalıdır. Her iki taraf da niyet beyanı imzalar.</li>
       <li><strong>Başvurudan önceki iki yıl içinde yüz yüze görüşme.</strong> Çift bu süre içinde en az bir kez yüz yüze görüşmüş olmalıdır; yalnızca çevrimiçi iletişim yeterli değildir. Görüşme yabancı nişanlının kültürünün katı ve köklü geleneklerini ihlal edecekse veya ABD vatandaşı için aşırı mağduriyete yol açacaksa USCIS bu şarttan feragat edebilir.</li>
-      <li><strong>IMBRA beyanları.</strong> Uluslararası Evlilik Aracısı Düzenleme Yasası (IMBRA), dilekçe sahibinin belirli cezai mahkumiyetlerini ve önceki tüm I-129F başvurularını beyan etmesini şart koşar. İki veya daha fazla K-1 dilekçesi sunmuş ya da son iki yıl içinde bir dilekçesi onaylanmış olan dilekçe sahibi, başvuru sınırlarından feragat talep etmelidir.</li>
+      <li><strong>IMBRA beyanları.</strong> Uluslararası Evlilik Aracısı Düzenleme Yasası (IMBRA), dilekçe sahibinin belirli cezai mahkumiyetlerini, hakkındaki koruma kararlarını ve önceki tüm I-129F başvurularını beyan etmesini şart koşar. Daha önce iki veya daha fazla nişanlı için dilekçe sunmuş ya da onaylanan önceki dilekçesini iki yıldan kısa bir süre önce sunmuş olan dilekçe sahibi, başvuru sınırlarından feragat talep etmelidir.</li>
+      <li><strong>Çocuğa karşı işlenmiş bir suçtan mahkumiyet olmaması.</strong> <a href="https://www.uscis.gov/policy-manual/volume-6-part-c-chapter-1">Kanunda sayılan ve çocuğa karşı işlenmiş bir suçtan</a> mahkum olan dilekçe sahibi, USCIS bu kişinin nişanlı için hiçbir risk oluşturmadığına karar vermedikçe nişanlısına sponsor olamaz.</li>
     </ul>
     <p>Evlilik Amerika Birleşik Devletleri'nde yapılacağından, nişanlının ülkesi ilişkiyi tanımasa bile eşcinsel çiftler aynı şartlarla uygundur.</p>
 
     <h2>Süreç ve zaman çizelgesi</h2>
     <ol>
       <li><strong>Form I-129F.</strong> Vatandaş, ilişkinin, görüşmenin ve evlenme niyetinin delilleriyle birlikte dilekçeyi USCIS'e sunar. İşlem süreleri USCIS tarafından yayımlanır ve değişkenlik gösterir; dosyayı takip eder, durursa üst mercilere taşırız.</li>
-      <li><strong>Ulusal Vize Merkezi ve konsolosluk.</strong> Onaylanan dilekçe Ulusal Vize Merkezi'ne (NVC), ardından nişanlının ülkesindeki ABD büyükelçiliği veya konsolosluğuna gider. Nişanlı DS-160 göçmen olmayan vize başvurusunu doldurur, adli sicil kayıtlarını ve nüfus belgelerini toplar ve bir panel doktoruna sağlık muayenesi olur.</li>
-      <li><strong>Mülakat.</strong> Konsolosluk memuru nişanlıyla ilişki hakkında mülakat yapar ve dilekçe sahibinin Form I-134 mali destek beyanını inceler. 21 yaşından küçük çocuklar K-2 vizesine aynı anda veya K-1 verildikten sonraki bir yıl içinde başvurur.</li>
+      <li><strong>Ulusal Vize Merkezi ve konsolosluk.</strong> Onaylanan dilekçe Ulusal Vize Merkezi'ne (NVC), ardından nişanlının ülkesindeki ABD büyükelçiliği veya konsolosluğuna gider. Nişanlı DS-160 göçmen olmayan vize başvurusunu doldurur, adli sicil kayıtlarını ve nüfus belgelerini toplar ve bir panel doktoruna sağlık muayenesi olur. K-1 başvuru sahiplerinin sosyal medya profillerini herkese açık hale getirmesi de gerekir; çünkü ABD Dışişleri Bakanlığı <a href="https://travel.state.gov/content/travel/en/News/visas-news/announcement-of-expanded-screening-and-vetting-for-visa-applicants.html">çevrimiçi varlıklarını inceler</a>.</li>
+      <li><strong>Mülakat.</strong> Konsolosluk memuru nişanlıyla ilişki hakkında mülakat yapar ve mali destek delillerini, genellikle dilekçe sahibinin Form I-134 beyanını, inceler. 21 yaşından küçük bekar çocuklar K-2 vizesine aynı anda veya daha sonra başvurur; ancak K-2 vizesi, K-1 verildikten sonraki bir yıl içinde düzenlenmiş olmalıdır.</li>
       <li><strong>Giriş ve düğün.</strong> Nişanlı K-1 ile giriş yapar ve çift 90 gün içinde evlenmelidir. K-1 uzatılamaz.</li>
-      <li><strong>Statü düzeltme.</strong> Düğünden sonra Form I-485'i, çalışma izni için Form I-765, önceden seyahat izni (advance parole) için Form I-131 ve Form I-864 mali destek taahhüdüyle birlikte sunarız. Ayrı bir I-130 gerekmez. USCIS biyometri randevusu verir ve genellikle mülakat yapar. Onay tarihinde evlilik iki yıldan yeniyse eş iki yıllık şartlı bir kart alır ve daha sonra Form I-751 sunar.</li>
+      <li><strong>Statü düzeltme.</strong> Düğünden sonra Form I-485'i, Form I-693 sağlık muayenesi (konsolosluk muayenesine göre tamamı veya bir kısmı), çalışma izni için Form I-765, önceden seyahat izni (advance parole) için Form I-131 ve Form I-864 mali destek taahhüdüyle birlikte sunarız. Ayrı bir I-130 gerekmez. USCIS biyometri randevusu verir ve genellikle mülakat yapar. Onay <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">takdire bağlıdır</a>; yani şartları karşılamak tek başına yeterli değildir. Onay tarihinde evlilik iki yıldan yeniyse eş iki yıllık şartlı bir kart alır ve daha sonra Form I-751 sunar.</li>
     </ol>
 
     <h2>Deliller ve belgeler</h2>
@@ -79,10 +80,10 @@ post:
     </ul>
 
     <h2>K-1 statüsünün sınırları</h2>
-    <p>K-1 tek amaçlı bir vizedir. Sahibi öğrenci veya çalışma vizesi gibi başka bir göçmen olmayan statüye geçemez ve I-129F'yi sunan vatandaş dışında hiç kimse üzerinden statü düzeltme yapamaz. Bu, nişanlı daha sonra başka bir ABD vatandaşıyla evlense veya bir iş teklifi alsa bile geçerlidir. Evlilik 90 gün içinde gerçekleşmezse nişanlının ülkeden ayrılması beklenir; kalmaya devam etmek yasa dışı bulunma süresi biriktirir ve başka bir evlilik veya bir işveren üzerinden Amerika Birleşik Devletleri içinden green card'a giden bir yol bırakmaz. 90 gün geçtikten sonra birbiriyle evlenen çiftler, başvuru dilekçe sahibiyle yapılan evliliğe dayandığı için genellikle yine statü düzeltme yapabilir; ancak gecikmenin açıklanması gerekir.</p>
+    <p>K-1 tek amaçlı bir vizedir. Sahibi öğrenci veya çalışma vizesi gibi başka bir göçmen olmayan statüye geçemez ve I-129F'yi sunan vatandaş dışında hiç kimse üzerinden statü düzeltme yapamaz. Bu, nişanlı daha sonra başka bir ABD vatandaşıyla evlense veya bir iş teklifi alsa bile geçerlidir. Evlilik 90 gün içinde gerçekleşmezse nişanlının ülkeden ayrılması beklenir; kalmaya devam etmek yasa dışı bulunma süresi biriktirir ve başka bir evlilik veya bir işveren üzerinden Amerika Birleşik Devletleri içinden green card'a giden bir yol bırakmaz. 90 gün geçtikten sonra birbiriyle evlenen çiftler, herhangi bir başvuru yapmadan önce bir avukata danışmalıdır. K-1 statü düzeltmesi, düğünün 90 gün içinde yapılmasını gerektirir. Düğün daha sonra yapılırsa USCIS, vatandaşın <a href="https://www.uscis.gov/family/family-of-us-citizens/visas-for-fiancees-of-us-citizens">Form I-130 sunabileceğini</a> belirtir; ancak eş bu arada statü dışında kalmıştır ve dosyanın Amerika Birleşik Devletleri içinde tamamlanıp tamamlanamayacağı önce kontrol edilmelidir.</p>
 
     <h2>K-1 mi, CR-1 göçmen vizesi mi?</h2>
-    <p>Yurt dışında evlenebilecek çiftlerin ikinci bir seçeneği vardır: önce evlenmek, Form I-130 sunmak ve CR-1 veya IR-1 göçmen vizesi için konsolosluk işlemlerini tamamlamak. Bu <a href="/tr/practice-area/key-services/marriage-based-green-card">evlilik yoluyla green card</a> yolu, eşi Amerika Birleşik Devletleri'ne daimi oturum sahibi olarak, varışta çalışma izniyle ve ikinci bir başvuruya gerek kalmadan getirir. K-1 çoğu zaman nişanlıyı buraya daha erken getirir ve çiftin Amerika Birleşik Devletleri'nde evlenmesini sağlar; ancak ardından kendi formları, başvuru ücreti ve çalışma izni beklemesi olan ayrı bir statü düzeltme dosyası gelir. Her iki yolu zaman çizelgenize, beklemeyi nerede tercih ettiğinize ve yurt dışında düğün yapmanın pratik olup olmadığına göre karşılaştırırız.</p>
+    <p>Yurt dışında evlenebilecek çiftlerin ikinci bir seçeneği vardır: önce evlenmek, Form I-130 sunmak ve CR-1 veya IR-1 göçmen vizesi için konsolosluk işlemlerini tamamlamak. Bu <a href="/tr/practice-area/key-services/marriage-based-green-card">evlilik yoluyla green card</a> yolu, eşi Amerika Birleşik Devletleri'ne daimi oturum sahibi olarak, varışta çalışma izniyle ve I-485 sunmaya gerek kalmadan getirir; yine de girişte iki yıldan kısa süredir evli olan eş daha sonra Form I-751 sunar. K-1 nişanlıyı buraya daha erken getirebilir ve çiftin Amerika Birleşik Devletleri'nde evlenmesini sağlar; ancak ardından kendi formları, başvuru ücreti ve çalışma izni beklemesi olan ayrı bir statü düzeltme dosyası gelir. Vatandaşlık bu soruyu tek başına belirleyebilir: <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">10998 sayılı Başkanlık Bildirisi (Proclamation 10998)</a>, listelediği ülkelerin vatandaşlarının göçmen olarak girişini şu anda büyük ölçüde askıya almaktadır; bu ülkelerin bazıları için K-1 vizeleri de askıdadır. Ayrıca konsolosluk memurlarının kamu yükü (public charge) değerlendirmelerine ilişkin eğitimi sürerken birçok göçmen vizesi mülakatı Ağustos 2026'dan bu yana gecikmektedir. Her iki yolu zaman çizelgenize, beklemeyi nerede tercih ettiğinize ve yurt dışında düğün yapmanın pratik olup olmadığına göre karşılaştırırız.</p>
 
     <h2>Kaçınmanıza yardımcı olduğumuz yaygın sorunlar</h2>
     <ul>
@@ -90,7 +91,7 @@ post:
       <li>Beyan edilmemiş önceki bir evlilik veya eksik IMBRA beyanı; bu durum ret kararına ve yanlış beyan tespitine yol açabilir.</li>
       <li>Dilekçe sahibi daimi oturum sahibiyken veya çift zaten evliyken K-1'e güvenmek.</li>
       <li>I-485'i evlilik cüzdanı düzenlenmeden önce sunmak ya da düğünden sonra gecikmenin açıklanmasını gerektirecek kadar uzun beklemek.</li>
-      <li>K-1 ile girişten sonra ve önceden seyahat izni onaylanmadan önce yurt dışına seyahat; bu durum eşin Amerika Birleşik Devletleri dışında kalmasına yol açabilir.</li>
+      <li>K-1 ile girişten sonra ve önceden seyahat izni onaylanmadan önce yurt dışına seyahat; bu durum eşin Amerika Birleşik Devletleri dışında kalmasına yol açabilir. Advance parole, 180 günden fazla yasa dışı bulunma biriktirmiş bir eşi korumaz: ülkeden ayrılmak bu izin olsa bile <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">üç veya on yıllık giriş yasağını başlatabilir</a>.</li>
       <li>Yayımlanan işlem sürelerinin çok ötesinde hiçbir işlem yapılmadan bekleyen bir I-129F. <a href="/tr/practice-area/key-services/immigration-mandamus">Göçmenlik mandamus</a> ekibimiz federal mahkemeden karar verilmesinin emredilmesini isteyebilir.</li>
     </ul>
 
@@ -100,7 +101,7 @@ post:
     <h2>Nişanlı ve eş vizeleri hakkında daha fazla bilgi</h2>
     <ul>
       <li><a href="/tr/i-485-formu-nedir-nasil-doldurulur">I-485 formu nedir? Nasıl doldurulur?</a></li>
-      <li><a href="/tr/permanent-resident-green-card-ve-gocmen-vizeleri">Green card ve göçmen vizeleri hakkında temel bilgiler</a></li>
+      <li><a href="/tr/k-1-ve-cr-1-vizesi-farklari">K-1 Nişanlı Vizesi mi, CR-1 Eş Vizesi mi: Hangisi Size Uygun?</a></li>
       <li><a href="/tr/amerika-birlesik-devletlerinde-yesil-kart-almanin-yollari">Amerika'da green card alma yolları</a></li>
     </ul>
 
@@ -124,19 +125,26 @@ faq:
       feragat edebilir; ancak her iki feragat de ayrıntılı delil gerektirir.
   - question: Çocuklarım K-1 vizesiyle benimle gelebilir mi?
     answer: >-
-      Evet. 21 yaşından küçük bekar çocuklarınız aynı mülakatta veya K-1'iniz
-      verildikten sonraki bir yıl içinde K-2 vizesine başvurabilir. I-129F'de
-      listelenmeleri gerekir. Düğünden sonra her K-2 çocuk sizinle birlikte
-      statü düzeltme için kendi Form I-485'ini sunar ve statü düzeltme
-      sırasında çocuğun hâlâ bekar ve 21 yaşından küçük olması gerekir.
+      Evet. 21 yaşından küçük bekar çocuklarınız K-2 vizesine aynı mülakatta
+      veya daha sonra başvurabilir; ancak K-2 vizesi, K-1'iniz verildikten
+      sonraki bir yıl içinde düzenlenmiş olmalıdır. I-129F'de listelenmeleri
+      gerekir. Düğünden sonra her K-2 çocuk sizinle birlikte statü düzeltme için
+      kendi Form I-485'ini sunar ve bekar kalmalıdır. Göçmenlik İtiraz
+      Kurulu'nun (BIA) emsal kararlarına göre, Amerika Birleşik Devletleri'ne
+      kabul edildiğinde 21 yaşından küçük olan çocuk, karardan önce 21 yaşına
+      girdiği için uygunluğunu kaybetmez.
   - question: 90 gün içinde evlenmezsek ne olur?
     answer: >-
       K-1 uzatılamaz. Evlilik gerçekleşmezse nişanlının Amerika Birleşik
       Devletleri'nden ayrılması beklenir; kalmaya devam etmek yasa dışı bulunma
       süresi biriktirir ve nişanlı dilekçe sahibi dışında hiç kimse üzerinden
       statü düzeltme yapamaz. Çift 90 gün geçtikten sonra birbiriyle evlenirse
-      statü düzeltme genellikle yine mümkündür; ancak gecikme açıklanmalı ve
-      belgelenmelidir.
+      olağan K-1 statü düzeltmesi artık açık olmayabilir; çünkü bu yol 90 gün
+      içinde yapılmış bir düğün gerektirir. USCIS, vatandaşın bu durumda Form
+      I-130 sunabileceğini belirtir. Herhangi bir başvuru yapmadan veya ülkeden
+      ayrılmadan önce bir avukata danışın: statü dışında geçen süre başvurunun
+      aleyhine değerlendirilebilir ve 180 günden fazla yasa dışı bulunmanın
+      ardından ayrılmak ülkeye dönüş yasağı başlatır.
   - question: K-1 vizesiyle girdikten sonra çalışabilir miyim?
     answer: >-
       Çoğu durumda hemen değil. K-1 sahibi K-1 statüsüne dayalı çalışma izni
@@ -147,27 +155,30 @@ faq:
   - question: Evlenmek yerine öğrenci veya çalışma vizesine geçebilir miyim?
     answer: >-
       Hayır. K-1 tek amaçlı bir vizedir. Sahibi Amerika Birleşik Devletleri
-      içinde başka bir göçmen olmayan statüye geçemez ve I-129F'yi sunan
-      vatandaşla evlilik dışında hiçbir temelde statü düzeltme yapamaz.
-      Evlenmemeye karar veren ya da bunun yerine okumak veya çalışmak isteyen
-      nişanlı, ülkeden ayrılıp yurt dışındaki bir konsoloslukta uygun vizeye
-      başvurmalıdır.
+      içinde öğrenci, çalışma veya başka bir olağan göçmen olmayan statüye
+      geçemez; farklı bir eş ya da bir işveren üzerinden statü düzeltme de
+      yapamaz. Evlenmemeye karar veren ya da bunun yerine okumak veya çalışmak
+      isteyen nişanlı, ülkeden ayrılıp yurt dışındaki bir konsoloslukta uygun
+      vizeye başvurmalıdır.
   - question: K-1, CR-1 eş vizesinden daha mı hızlı?
     answer: >-
       USCIS ve Dışişleri Bakanlığı'nın yayımladığı güncel işlem sürelerine
-      bağlıdır. K-1 çoğu zaman nişanlıyı Amerika Birleşik Devletleri'ne daha
-      erken getirir; ancak green card ve çalışma izni gelmeden önce ayrı bir
-      statü düzeltme dosyası izler. CR-1 girişten önce daha uzun sürer, ancak eş
-      ikinci bir başvuruya gerek kalmadan daimi oturum sahibi olarak gelir.
+      bağlıdır. K-1 nişanlıyı Amerika Birleşik Devletleri'ne daha erken
+      getirebilir; ancak green card ve çalışma izni gelmeden önce ayrı bir statü
+      düzeltme dosyası izler. CR-1 girişten önce daha uzun sürebilir, ancak eş
+      I-485 sunmaya gerek kalmadan daimi oturum sahibi olarak gelir. Girişte iki
+      yıldan kısa süredir evli olan eş daha sonra Form I-751 sunar. Mevcut giriş
+      kısıtlamaları nedeniyle nişanlının veya eşin vatandaşlığı da önem taşır.
   - question: IMBRA nedir ve dilekçemi nasıl etkiler?
     answer: >-
       Uluslararası Evlilik Aracısı Düzenleme Yasası, ABD vatandaşı dilekçe
-      sahibinin belirli cezai mahkumiyetlerini ve önceki tüm I-129F
-      başvurularını beyan etmesini şart koşar ve bu beyanlar konsoloslukta
-      nişanlıyla paylaşılır. İki veya daha fazla K-1 dilekçesi sunmuş ya da son
-      iki yıl içinde bir dilekçesi onaylanmış olan dilekçe sahibi, başvuru
-      sınırlarından feragat talep etmelidir. Eksik beyanlar ret kararına ve
-      yanlış beyan tespitine yol açabilir.
+      sahibinin belirli cezai mahkumiyetlerini, hakkındaki koruma kararlarını ve
+      önceki tüm I-129F başvurularını beyan etmesini şart koşar ve bu beyanlar
+      konsoloslukta nişanlıyla paylaşılır. Daha önce iki veya daha fazla nişanlı
+      için dilekçe sunmuş ya da onaylanan önceki dilekçesini iki yıldan kısa bir
+      süre önce sunmuş olan dilekçe sahibi, başvuru sınırlarından feragat talep
+      etmelidir. Eksik beyanlar ret kararına ve yanlış beyan tespitine yol
+      açabilir.
 seo:
   title: "K-1 Nişanlı Vizesi Avukatı | I-129F Dilekçe Avukatları"
   description: >-
@@ -193,6 +204,5 @@ seo:
       - /tr/k-1-vizesi-90-gun-evlilik-suresi
       - /tr/k-1-nisanli-vizesi-sartlari
       - /tr/i-485-formu-nedir-nasil-doldurulur
-      - /tr/permanent-resident-green-card-ve-gocmen-vizeleri
       - /tr/amerika-birlesik-devletlerinde-yesil-kart-almanin-yollari
 ---

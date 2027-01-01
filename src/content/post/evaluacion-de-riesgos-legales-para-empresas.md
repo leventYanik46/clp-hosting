@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-12T09:44:34.042-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Evaluación de riesgos legales para empresas: pasos"
   description: >-
@@ -30,7 +31,7 @@ El alcance depende de lo que hace su empresa y de dónde lo hace. Una empresa de
 
 - Entidad y gobierno corporativo: situación de vigencia (good standing), informes anuales, registros en cada estado donde opera, registros de propiedad actualizados y acuerdos operativos o de accionistas firmados.
 - Contratos: sus términos con clientes, los principales acuerdos con proveedores, los arrendamientos y cualquier acuerdo con exclusividad, renovación automática, responsabilidad ilimitada o garantía personal.
-- Empleo: clasificación de trabajadores, prácticas de salarios y horas de trabajo, registros del Formulario I-9, políticas del manual del empleado, cláusulas restrictivas (restrictive covenants) y el estatus migratorio de los trabajadores patrocinados.
+- Empleo: clasificación de trabajadores (un [nuevo criterio federal](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking) se aplica desde el 22 de enero de 2027 conforme a la ley federal de salarios y horas de trabajo, y los criterios estatales siguen vigentes), prácticas de salarios y horas de trabajo, registros del Formulario I-9, políticas del manual del empleado, cláusulas restrictivas (restrictive covenants) y el estatus migratorio de los trabajadores patrocinados.
 - Datos y privacidad: qué datos personales recopila, si su política de privacidad coincide con lo que realmente hace y cómo respondería ante una filtración de datos.
 - Regulación del sector: licencias, permisos y normas de agencias propias de su campo.
 - Propiedad intelectual: quién es dueño del código, la marca y el contenido de los que depende su negocio.
@@ -52,7 +53,7 @@ Cada obligación se compara con la práctica actual. Una brecha puede ser un reg
 Cada brecha se califica en dos ejes: qué tan probable es que cause un problema y cuánto costaría si lo causara, contando multas, daños, negocios perdidos y tiempo de la dirección. Algunos equipos usan un simple mapa de calor. La priorización importa más que el formato, porque convierte una lista larga en un plan.
 
 ### 5. Plan de corrección
-El resultado es un plan priorizado: qué corregir, quién es responsable y para cuándo. Las soluciones rápidas, como presentar un informe anual atrasado o añadir una cláusula de limitación de responsabilidad a su modelo de contrato, van primero. Los proyectos más grandes, como reconstruir un programa de privacidad o reclasificar a contratistas, reciben un cronograma y un presupuesto.
+El resultado es un plan priorizado: qué corregir, quién es responsable y para cuándo. Las soluciones rápidas, como presentar un informe anual atrasado o añadir una cláusula de limitación de responsabilidad a su modelo de contrato, van primero. Los proyectos más grandes, como reconstruir un programa de privacidad, reciben un cronograma y un presupuesto. Los contratistas mal clasificados y las horas extra sin pagar deben figurar entre los primeros puntos, aunque la corrección sea grande, porque lo que usted debe puede crecer con cada nómina.
 
 ## Quién debe realizarla y por qué importa el privilegio
 

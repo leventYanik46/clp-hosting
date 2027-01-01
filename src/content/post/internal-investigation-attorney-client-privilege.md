@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-10-15T11:50:59.734-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Privilege in Internal Investigations: What It Protects"
   description: >-
@@ -29,12 +30,12 @@ Structuring reviews this way is a core part of how our [risk management and lega
 Two separate doctrines are in play.
 
 ### Attorney-client privilege
-For a company, the leading case is Upjohn Co. v. United States, where the Supreme Court held that the privilege can cover communications between company counsel and employees at any level when those employees give counsel information needed to advise the company. That is why interviews conducted by counsel, and counsel's memos reporting legal conclusions, can be privileged.
+For a company, the leading federal case is Upjohn Co. v. United States, where the Supreme Court held that the privilege can cover communications between company counsel and employees at any level when those employees give counsel information needed to advise the company. That is why interviews conducted by counsel, and counsel's memos reporting legal conclusions, can be privileged. Upjohn states the federal rule. When a civil claim rests on state law, [the state's own privilege rules](https://www.law.cornell.edu/rules/fre/rule_501) generally apply, even in federal court, and they can be narrower.
 
 The privilege belongs to the company, not to the employees who were interviewed. The company decides whether to keep it or waive it, including by sharing findings with a regulator.
 
 ### Work product protection
-Documents prepared in anticipation of litigation, by or for a party or its representatives, are protected as work product under Federal Rule of Civil Procedure 26(b)(3) and similar state rules. Counsel's mental impressions and legal theories get the strongest protection. Work product can apply even where privilege does not, for example to materials a consultant prepares at counsel's direction once litigation is reasonably expected.
+Documents prepared in anticipation of litigation, by or for a party or its representatives, are protected as work product under [Federal Rule of Civil Procedure 26(b)(3)](https://www.law.cornell.edu/rules/frcp/rule_26) and similar state rules. The protection is not absolute: a court can order the documents produced if the other side shows a substantial need and cannot get the equivalent another way without undue hardship. Counsel's mental impressions and legal theories get the strongest protection. Work product can apply even where privilege does not, for example to materials a consultant prepares at counsel's direction once litigation is reasonably expected.
 
 What neither doctrine protects is the facts. If an employee tells counsel that invoices were backdated, the company cannot refuse to disclose that the invoices were backdated. It can protect the conversation, not the event.
 
@@ -62,7 +63,7 @@ Most privilege problems come from ordinary behavior:
 - Using the investigation's conclusions as a defense. If the company argues it acted in good faith because of what counsel found, it may have to produce what counsel found.
 - Letting interview notes read like verbatim transcripts. Notes that reflect counsel's analysis are stronger work product than a word-for-word record.
 - Discussing findings in a wide chat channel or email thread that includes people outside the need-to-know group.
-- Sending the report to a regulator without a written agreement about its use. Most federal courts reject the idea that disclosure to the government waives privilege only as to the government, so one disclosure can open the door for private plaintiffs too.
+- Sending the report to a regulator and assuming nobody else can get it. Most federal courts [reject the idea](https://cdn.ca9.uscourts.gov/datastore/opinions/2012/04/17/11-71844.pdf) that disclosure to the government waives privilege only as to the government, so one disclosure can open the door for private plaintiffs too. Do not count on a confidentiality agreement with the agency to prevent that.
 
 ## Practical questions to decide early
 

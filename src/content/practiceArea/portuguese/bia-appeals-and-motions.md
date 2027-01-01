@@ -42,35 +42,36 @@ post:
     <h2>O que um advogado de recursos ao BIA faz por você</h2>
     <ul>
       <li>Obtém a decisão, a gravação da audiência e as provas juntadas, e controla todos os prazos.</li>
-      <li>Protocola o Notice of Appeal, Formulário EOIR-26, com uma exposição das questões específica o bastante para evitar a rejeição sumária.</li>
+      <li>Protocola o Notice of Appeal, Formulário EOIR-26, com a taxa ou um pedido de isenção e uma exposição que mencione cada questão, específica o bastante para evitar a rejeição sumária.</li>
       <li>Examina a transcrição em busca de erros de direito, critérios mal aplicados, conclusões sem apoio nos autos e violações ao devido processo legal, e depois apresenta as razões.</li>
     </ul>
 
     <h2>Recursos ao Conselho de Apelações de Imigração</h2>
     <h3>Prazo, suspensão automática e razões</h3>
-    <p>O Notice of Appeal precisa ser recebido pelo Conselho, e não apenas enviado, em até 30 dias corridos da decisão do juiz de imigração, e você não deve contar com uma prorrogação. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Uma norma de novembro de 2026</a> reduziria esse prazo para 10 dias na maioria dos casos, com exceção de certas decisões de asilo. Um tribunal federal suspendeu essa mudança em 16 de dezembro de 2026, mas ela ainda pode entrar em vigor, por isso recorra o quanto antes. Um recurso tempestivo contra uma ordem de remoção suspende automaticamente a sua execução até que o Conselho decida; o recurso contra a negativa de uma moção de reabertura não suspende. Depois de preparada a transcrição, o Conselho fixa um calendário para as razões: <a href="https://www.law.cornell.edu/cfr/text/8/1003.3">as duas partes apresentam as suas ao mesmo tempo, em até 20 dias</a>, réplicas só são aceitas se o Conselho as pedir e mais prazo só é concedido em circunstâncias excepcionais. O Conselho decide com base nos autos formados perante o juiz e não aceita novas provas em recurso; provas novas exigem uma moção própria, para devolver o caso ao juiz (motion to remand) ou, se o Conselho não a examinar, para reabri-lo.</p>
+    <p>O Notice of Appeal precisa ser recebido pelo Conselho, e não apenas enviado, em até 30 dias corridos da decisão do juiz de imigração, e você não deve contar com uma prorrogação. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Uma norma de novembro de 2026</a> reduziria esse prazo para 10 dias na maioria dos casos, com exceção de certas decisões de asilo, e faria o Conselho rejeitar a maioria dos recursos sem apresentar os fundamentos da decisão, a menos que a maioria de seus membros votasse por admitir o caso. Um tribunal federal suspendeu as duas mudanças em 16 de dezembro de 2026, mas elas ainda podem entrar em vigor, por isso recorra o quanto antes. Um recurso tempestivo contra uma ordem de remoção <a href="https://www.law.cornell.edu/cfr/text/8/1003.6">suspende automaticamente a sua execução</a> até que o Conselho decida; o recurso contra a negativa de uma moção de reabertura não suspende. Depois de preparada a transcrição, o Conselho fixa um calendário para as razões: <a href="https://www.law.cornell.edu/cfr/text/8/1003.3">as duas partes apresentam as suas ao mesmo tempo, em até 20 dias</a>, réplicas só são aceitas se o Conselho as pedir e mais prazo só é concedido em circunstâncias excepcionais. O Conselho decide com base nos autos formados perante o juiz e não aceita novas provas em recurso; provas novas exigem uma moção própria, para devolver o caso ao juiz (motion to remand) ou, se o Conselho não a examinar, para reabri-lo.</p>
     <h3>Critérios de revisão e precedentes</h3>
-    <p>O Conselho revê as conclusões de fato, inclusive sobre credibilidade, apenas em caso de erro evidente (clear error), e revê questões de direito, de discricionariedade e de juízo de forma integral (de novo). Um recurso que argumenta que o juiz deveria ter acreditado em você raramente tem êxito; um recurso baseado em um critério jurídico mal aplicado, em um argumento ignorado ou em uma conclusão sem apoio nos autos tem chance real. As decisões precedentes, proferidas por painéis de três membros, vinculam juízes de imigração e o Departamento de Segurança Interna (DHS) em todo o país, enquanto as decisões não precedentes, muito mais comuns, vinculam apenas as partes.</p>
+    <p>O Conselho revê as conclusões de fato, inclusive sobre credibilidade, apenas em caso de erro evidente (clear error), e revê questões de direito, de discricionariedade e de juízo de forma integral (de novo). Por isso, é difícil ganhar um recurso que apenas argumenta que o juiz deveria ter acreditado em você; um recurso baseado em um critério jurídico mal aplicado, em um argumento ignorado ou em uma conclusão sem apoio nos autos tem fundamento mais sólido. As decisões precedentes, proferidas por painéis de três membros ou pelo Conselho em plenário, vinculam juízes de imigração e o Departamento de Segurança Interna (DHS) em todo o país, enquanto as decisões não precedentes, muito mais comuns, vinculam apenas as partes.</p>
 
     <h2>Moções de reabertura e de reconsideração</h2>
     <h3>Moções de reabertura</h3>
     <p>A moção de reabertura pede ao juiz de imigração, ou ao Conselho, se foi ele quem proferiu a última decisão, que reabra um caso encerrado com base em fatos novos apoiados em provas que antes não estavam disponíveis. A regra geral é uma única moção em até 90 dias da ordem final. As exceções:</p>
     <ul>
-      <li><strong>Ordens in absentia.</strong> Uma ordem proferida porque você não compareceu pode ser anulada por moção apresentada em até 180 dias por circunstâncias excepcionais, ou a qualquer tempo se você não recebeu a notificação adequada ou estava sob custódia. A apresentação dessa moção suspende automaticamente a remoção, mas só até que o juiz a decida. Se o juiz a negar, o recurso ao Conselho não impede a remoção por si só, e é preciso pedir uma suspensão.</li>
-      <li><strong>Mudança nas condições do país.</strong> A moção para pedir ou renovar o pedido de asilo, de suspensão da remoção (withholding of removal) ou de proteção pela Convenção contra a Tortura pode ser apresentada a qualquer tempo se se basear em mudança das condições no país de remoção, demonstrada por provas relevantes que não podiam ter sido apresentadas antes. Nossa equipe de <a href="/pt/practice-area/key-services/affirmative-asylum-applications">asilo</a> prepara esses pedidos.</li>
+      <li><strong>Ordens in absentia.</strong> Uma ordem proferida porque você não compareceu pode ser anulada por moção apresentada em até 180 dias por circunstâncias excepcionais, ou a qualquer tempo se você não recebeu a notificação adequada ou faltou à audiência porque estava sob custódia federal ou estadual. A apresentação dessa moção suspende automaticamente a remoção, mas só até que o juiz a decida. Se o juiz a negar, o recurso ao Conselho não impede a remoção por si só, e é preciso pedir uma suspensão.</li>
+      <li><strong>Violência familiar.</strong> Quem sofreu abuso, ou cujo filho sofreu abuso, por parte de cônjuge, pai ou mãe com cidadania americana ou residência permanente, e pede proteção com base na lei VAWA (Violence Against Women Act), em geral tem um ano a partir da ordem final e precisa estar nos Estados Unidos quando a moção é apresentada.</li>
+      <li><strong>Mudança nas condições do país.</strong> A moção para pedir ou renovar o pedido de asilo, de suspensão de remoção (withholding of removal) ou de proteção pela Convenção contra a Tortura pode ser apresentada a qualquer tempo se se basear em mudança das condições no país de remoção, demonstrada por provas relevantes que não podiam ter sido apresentadas antes. Nossa equipe de <a href="/pt/practice-area/key-services/affirmative-asylum-applications">asilo</a> prepara esses pedidos.</li>
       <li><strong>Moções conjuntas.</strong> A moção apresentada em conjunto com o advogado do DHS não está sujeita aos limites de prazo e de número.</li>
-      <li><strong>Reabertura de ofício (sua sponte).</strong> O juiz e o Conselho tinham até aqui um poder limitado e discricionário de reabrir de ofício em situações excepcionais. <a href="https://www.justice.gov/eoir/media/1477186/dl?inline">Uma decisão do Procurador-Geral (Attorney General) de dezembro de 2026</a> põe esse poder em dúvida, e os tribunais federais têm poder muito restrito para rever a recusa em usá-lo.</li>
+      <li><strong>Reabertura de ofício (sua sponte).</strong> O juiz e o Conselho tinham até aqui um poder limitado e discricionário de reabrir de ofício em situações excepcionais. <a href="https://www.justice.gov/eoir/media/1477186/dl?inline">Uma decisão do Procurador-Geral (Attorney General) de dezembro de 2026</a> considera novamente em vigor regras mais restritivas de 2020, o que põe esse poder em dúvida, e os tribunais federais têm poder muito restrito para rever a recusa em usá-lo.</li>
       <li><strong>Assistência ineficaz de advogado anterior.</strong> Muitos tribunais de apelação têm admitido a suspensão do prazo de 90 dias por equidade (equitable tolling) quando erros do advogado anterior causaram a derrota, desde que cumpridos os requisitos de <em>Matter of Lozada</em> e que o cliente tenha agido com diligência. Em novembro de 2026, <a href="https://www.justice.gov/eoir/media/1473971/dl?inline">o Conselho decidiu</a> que nem ele nem os juízes têm poder para estender prazos por razões de equidade, por isso esse caminho agora é muito menos seguro.</li>
     </ul>
-    <p>Fora do contexto das ordens in absentia, a moção de reabertura não suspende a remoção por si só, por isso apresentamos um pedido de suspensão separado sempre que houver risco de remoção.</p>
+    <p>Fora do contexto das ordens in absentia, a moção de reabertura em geral não suspende a remoção por si só, por isso apresentamos um pedido de suspensão separado sempre que houver risco de remoção.</p>
     <h3>Moções de reconsideração</h3>
     <p>A moção de reconsideração pede ao mesmo órgão que corrija erros de direito ou de fato em sua própria decisão. Ela precisa ser apresentada em até 30 dias, em geral uma única vez, e deve apontar erros específicos, em vez de repetir o argumento ou oferecer provas novas.</p>
 
     <h2>Recursos e moções contra negativas do USCIS</h2>
-    <p>A maioria das negativas de petições e de dispensas pelo USCIS pode ser objeto de recurso ao Administrative Appeals Office pelo Formulário I-290B, em geral em até 30 dias da decisão, ou 33 dias se ela foi enviada pelo correio. O mesmo formulário é usado para uma moção de reabertura ou de reconsideração perante o escritório que negou o caso, e o aviso de negativa indica as opções disponíveis e o prazo exato. Petições familiares pelo Formulário I-130 são objeto de recurso ao Conselho, e não ao AAO, e a negativa de um pedido de ajuste de status em geral não admite recurso, embora o pedido possa ser renovado perante um juiz de imigração. Quando uma negativa está juridicamente errada, uma ação com base na Administrative Procedure Act, por meio da nossa prática de <a href="/pt/practice-area/key-services/immigration-litigation">litígio imigratório</a>, pode ser o melhor caminho.</p>
+    <p>A pessoa ou o empregador que apresentou o caso pode recorrer da maioria das negativas de petições e de dispensas do USCIS ao Administrative Appeals Office pelo Formulário I-290B, em geral em até 30 dias da decisão, ou 33 dias se ela foi enviada pelo correio. Se uma petição de imigrante já aprovada foi revogada, o prazo é de apenas 15 dias, ou 18 se a decisão foi enviada pelo correio. O trabalhador também pode contestar a revogação de um Formulário I-140 se o aviso que o USCIS lhe enviou indicar essa possibilidade. O mesmo formulário e o prazo de 30 dias valem para uma moção de reabertura ou de reconsideração perante o escritório que negou o caso, e o aviso indica as opções disponíveis e o prazo exato. Negativas de petições familiares pelo Formulário I-130 são objeto de recurso ao Conselho, e não ao AAO, pelo Formulário EOIR-29, que é protocolado no USCIS, em geral também em até 30 dias. A negativa de um pedido de ajuste de status em geral não admite recurso, embora a maioria dos solicitantes possa renovar o pedido perante um juiz de imigração se for aberto um processo de remoção. Quando uma negativa está juridicamente errada, uma ação com base na Administrative Procedure Act, por meio da nossa prática de <a href="/pt/practice-area/key-services/immigration-litigation">contencioso migratório</a>, pode ser o melhor caminho. Esse caminho em geral está fechado quando a negativa é de um Formulário I-485: <a href="https://www.govinfo.gov/content/pkg/USCOURTS-ca9-23-35267/pdf/USCOURTS-ca9-23-35267-0.pdf">os tribunais de apelação que atendem Nova York, a Virgínia, Washington, DC e a maior parte do país decidiram</a> que um tribunal distrital não pode revisá-la.</p>
 
     <h2>Petições de revisão na Justiça Federal</h2>
-    <p>Se o Conselho negar o seu recurso, você pode apresentar uma petição de revisão no tribunal de apelação do circuito em que o juiz de imigração concluiu o processo, em até 30 dias da decisão do Conselho. Não conte com a prorrogação desse prazo. Os casos julgados na Virgínia e em Maryland vão para o Quarto Circuito, e os julgados em Nova York, para o Segundo Circuito. O que decide é onde o juiz atuou, e não onde você mora: não há tribunal de imigração no Distrito de Columbia, e os casos de quem mora lá costumam ser julgados na Virgínia. A apresentação não suspende a remoção, por isso apresentamos ao mesmo tempo um pedido de suspensão ao tribunal, tratando da probabilidade de êxito, do dano irreparável, do equilíbrio dos prejuízos e do interesse público. O tribunal revê os autos administrativos e apenas as questões levantadas perante o Conselho. Quando o cliente está detido, nossas práticas de <a href="/pt/practice-area/key-services/habeas-corpus">habeas corpus</a> e de <a href="/pt/practice-area/key-services/immigration-detention-and-bond">detenção e fiança</a> atuam em paralelo ao recurso.</p>
+    <p>Se o Conselho negar o seu recurso, você pode apresentar uma petição de revisão no tribunal de apelação do circuito em que o juiz de imigração concluiu o processo, em até 30 dias da decisão do Conselho. Não conte com a prorrogação desse prazo. Os casos julgados na Virgínia e em Maryland vão para o Quarto Circuito, e os julgados em Nova York, para o Segundo Circuito. O que conta é onde o processo foi concluído, e não onde você mora: não há tribunal de imigração no Distrito de Columbia, e os casos de quem mora lá costumam ser julgados na Virgínia. Se o juiz participou por vídeo a partir de outro estado, peça que o circuito seja verificado logo, porque os tribunais de apelação divergem sobre qual lugar conta. A apresentação não suspende a remoção, por isso apresentamos ao mesmo tempo um pedido de suspensão ao tribunal, tratando da probabilidade de êxito, do dano irreparável, do equilíbrio dos prejuízos e do interesse público. O tribunal revê os autos administrativos e apenas as questões levantadas perante o Conselho. Quando o cliente está detido, nossas práticas de <a href="/pt/practice-area/key-services/habeas-corpus">habeas corpus</a> e de <a href="/pt/practice-area/key-services/immigration-detention-and-bond">detenção e fiança</a> atuam em paralelo ao recurso.</p>
 
     <h2>Pedidos de extinção pelo DHS e arquivamento administrativo</h2>
     <p>Desde 2025, advogados do DHS têm pedido a extinção de processos pendentes para buscar a remoção sumária ou a detenção. Pedir ao juiz que, em vez disso, arquive ou encerre o caso ficou muito mais difícil: em 22 de junho de 2026, um tribunal federal anulou o regulamento de 2024 sobre o arquivamento administrativo (administrative closure) e o encerramento de processos, e os juízes já não têm um poder geral para nenhuma das duas coisas. Uma extinção que deixa você sem foro para pedir alívio deve ser contestada, e a decisão do juiz admite recurso ao Conselho. Confirmamos as regras e a prática vigentes na consulta.</p>
@@ -78,16 +79,16 @@ post:
     <h2>O que fazer imediatamente após uma decisão desfavorável</h2>
     <ol>
       <li>Anote a data exata da decisão e a forma como ela foi entregue.</li>
-      <li>Não saia dos Estados Unidos. A saída é tratada como desistência de um recurso pendente e como execução da ordem.</li>
-      <li>Reúna a decisão, a Notificação para Comparecimento (Notice to Appear), suas provas e o dossiê de qualquer advogado anterior, e peça os registros que faltam por meio da nossa prática de <a href="/pt/practice-area/key-services/foia-requests">FOIA</a>.</li>
-      <li>Comunique qualquer mudança de endereço ao tribunal ou ao Conselho e compareça a todos os agendamentos do Serviço de Imigração e Controle Alfandegário (ICE).</li>
+      <li>Não saia dos Estados Unidos sem antes falar com um advogado. A saída em geral é tratada como desistência de um recurso pendente e como execução da ordem. Se o juiz concedeu a você a saída voluntária (voluntary departure), pergunte de imediato como um recurso afeta a data de saída e a fiança.</li>
+      <li>Reúna a decisão, a Notificação de Comparecimento (Notice to Appear), suas provas e o dossiê de qualquer advogado anterior, e peça os registros que faltam por meio da nossa prática de <a href="/pt/practice-area/key-services/foia-requests">FOIA</a>.</li>
+      <li>Comunique qualquer mudança de endereço ao tribunal ou ao Conselho em até cinco dias, pelo Formulário EOIR-33, e compareça a todos os agendamentos do Serviço de Imigração e Controle Alfandegário (ICE).</li>
     </ol>
 
     <h2>As provas e os autos do recurso</h2>
     <p>Recursos são ganhos ou perdidos com base nos autos formados perante o juiz de imigração. Garantimos que as provas sejam juntadas no prazo, que as objeções constem dos autos, que haja oferta de prova (offer of proof) quando uma prova é excluída, e que as provas sobre as condições do país e os laudos periciais estejam completos antes da audiência individual. Nossa equipe de <a href="/pt/practice-area/key-services/removal-defense">defesa em processos de remoção</a> forma os autos pensando no recurso desde a primeira audiência.</p>
 
     <h2>Por que a Capitol Law Partners</h2>
-    <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e atua em imigração familiar e por emprego, além de direito empresarial. Nossos advogados e equipe trabalham em inglês, turco, espanhol, português e francês. De nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>, conduzimos recursos e moções perante o Conselho em todo o país e petições de revisão no Quarto Circuito, no Segundo Circuito e no Circuito do D.C. Quando o problema é a demora do órgão, e não uma negativa, nossa prática de <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus</a> pode entrar com uma ação para pedir uma decisão.</p>
+    <p><a href="/pt/our-team/cagatay">Cagatay Ersoy</a>, fundador e sócio-gerente da Capitol Law Partners, é formado pela Columbia Law School e atua em imigração familiar e por emprego, além de direito empresarial. Nossos advogados e equipe trabalham em inglês, turco, espanhol, português e francês. De nossos escritórios em <a href="/pt/locations/washington-dc">Washington, DC</a>, <a href="/pt/locations/herndon-va">Herndon, Virgínia</a> e <a href="/pt/locations/new-york">Nova York</a>, conduzimos recursos e moções perante o Conselho em todo o país e petições de revisão no Quarto e no Segundo Circuito. Quando o problema é a demora do órgão, e não uma negativa, nossa prática de <a href="/pt/practice-area/key-services/immigration-mandamus">mandamus</a> pode entrar com uma ação para pedir uma decisão.</p>
 
     <h2>Saiba mais sobre recursos e moções</h2>
     <ul>
@@ -113,31 +114,35 @@ faq:
       Não legalmente, se você recorreu no prazo da própria ordem de remoção:
       esse recurso suspende automaticamente a execução da ordem até que o
       Conselho decida. O recurso contra a negativa de uma moção de reabertura
-      não tem suspensão automática, e é preciso pedi-la ao Conselho. A proteção termina se o recurso for negado ou se você sair dos Estados
-      Unidos, o que é tratado como desistência do recurso. Uma petição de
-      revisão no tribunal federal de apelação não tem suspensão automática, por
-      isso é preciso apresentar um pedido de suspensão separado ao tribunal.
+      não tem suspensão automática, e é preciso pedi-la ao Conselho. A
+      proteção termina se o recurso for negado ou se você sair dos Estados
+      Unidos, o que em geral é tratado como desistência do recurso. Uma
+      petição de revisão no tribunal federal de apelação não tem suspensão
+      automática, por isso é preciso apresentar um pedido de suspensão
+      separado ao tribunal.
   - question: Qual é a diferença entre uma moção de reabertura e uma moção de reconsideração?
     answer: >-
-      A moção de reabertura apresenta fatos novos apoiados em provas que não
-      estavam disponíveis na audiência anterior e, em geral, precisa ser
-      apresentada em até 90 dias da ordem final. A moção de reconsideração
-      sustenta que a própria decisão contém erros de direito ou de fato e
-      precisa ser apresentada em até 30 dias. Normalmente cada uma está
-      limitada a uma única moção, e nenhuma suspende a remoção automaticamente,
-      exceto a moção para anular uma ordem in absentia, cuja suspensão termina
-      quando o juiz a decide.
+      No tribunal de imigração e perante o Conselho, a moção de reabertura
+      apresenta fatos novos apoiados em provas que não estavam disponíveis na
+      audiência anterior e, em geral, precisa ser apresentada em até 90 dias
+      da ordem final. A moção de reconsideração sustenta que a própria decisão
+      contém erros de direito ou de fato e precisa ser apresentada em até 30
+      dias. Normalmente cada uma está limitada a uma única moção, e nenhuma
+      suspende a remoção automaticamente, exceto a moção para anular uma ordem
+      in absentia, cuja suspensão termina quando o juiz a decide. No USCIS, as
+      duas moções devem ser apresentadas em até 30 dias.
   - question: Recebi uma ordem de remoção em uma audiência da qual eu não sabia. A ordem pode ser desfeita?
     answer: >-
-      Ela pode ser desfeita em certas situações. Uma ordem in absentia pode ser anulada por uma moção de
-      reabertura apresentada em até 180 dias se circunstâncias excepcionais,
-      como uma doença grave, impediram o seu comparecimento, ou a qualquer tempo
-      se você não recebeu a notificação adequada da audiência ou estava sob
-      custódia. A notificação
-      enviada ao último endereço que você deu ao governo em geral é considerada
-      adequada. A apresentação da moção suspende automaticamente a remoção até
-      que o juiz a decida. Antes de preparar a moção, analisamos como a
-      notificação foi feita e qual endereço constava dos autos.
+      Ela pode ser desfeita em certas situações. Uma ordem in absentia pode
+      ser anulada por uma moção de reabertura apresentada em até 180 dias se
+      circunstâncias excepcionais, como uma doença grave, impediram o seu
+      comparecimento, ou a qualquer tempo se você não recebeu a notificação
+      adequada da audiência ou faltou a ela porque estava sob custódia federal
+      ou estadual. A notificação enviada ao último endereço que você deu ao
+      governo em geral é considerada adequada. A apresentação da moção
+      suspende automaticamente a remoção até que o juiz a decida. Antes de
+      preparar a moção, analisamos como a notificação foi feita e qual
+      endereço constava dos autos.
   - question: Posso apresentar provas novas no recurso ao BIA?
     answer: >-
       Não. O Conselho decide com base nos autos formados perante o juiz de
@@ -150,22 +155,28 @@ faq:
       aplicável.
   - question: Onde recorro de uma negativa do USCIS?
     answer: >-
-      A maioria das negativas de petições e de dispensas é objeto de recurso ao
-      Administrative Appeals Office pelo Formulário I-290B, em geral em até 30
-      dias da decisão, ou 33 dias se ela foi enviada pelo correio. O mesmo
-      formulário é usado para apresentar uma moção de reabertura ou de
-      reconsideração ao USCIS. Negativas de petições familiares pelo Formulário
-      I-130 são objeto de recurso ao Conselho de Apelações de Imigração, e o seu
-      aviso de negativa indica quais opções se aplicam ao seu caso.
+      A pessoa ou o empregador que apresentou o caso pode recorrer da maioria
+      das negativas de petições e de dispensas ao Administrative Appeals
+      Office pelo Formulário I-290B, em geral em até 30 dias da decisão, ou 33
+      dias se ela foi enviada pelo correio. Se uma petição de imigrante já
+      aprovada foi revogada, o prazo é de apenas 15 dias, ou 18 se a decisão
+      foi enviada pelo correio. O mesmo formulário é usado para apresentar uma
+      moção de reabertura ou de reconsideração ao USCIS. Negativas de petições
+      familiares pelo Formulário I-130 são objeto de recurso ao Conselho de
+      Apelações de Imigração, pelo Formulário EOIR-29, e o seu aviso indica
+      quais opções e qual prazo se aplicam ao seu caso.
   - question: Qual tribunal federal julga minha petição de revisão?
     answer: >-
-      A petição é apresentada no tribunal de apelação do circuito em que o juiz
-      de imigração concluiu o seu processo, em até 30 dias da decisão do
+      A petição é apresentada no tribunal de apelação do circuito em que o
+      juiz de imigração concluiu o seu processo, em até 30 dias da decisão do
       Conselho. Casos julgados na Virgínia e em Maryland vão para o Quarto
       Circuito, e os julgados em Nova York, para o Segundo Circuito. O que
-      decide é o local das audiências, e não a sua casa: os casos de quem mora
-      no Distrito de Columbia costumam ser julgados na Virgínia. Como a apresentação não suspende a
-      remoção, apresentamos um pedido de suspensão junto com a petição.
+      conta é onde o processo foi concluído, e não a sua casa: os casos de
+      quem mora no Distrito de Columbia costumam ser julgados na Virgínia. Se
+      o juiz participou por vídeo a partir de outro estado, peça que o circuito
+      seja verificado logo, porque os tribunais de apelação divergem sobre
+      qual lugar conta. Como a apresentação não suspende a remoção,
+      apresentamos um pedido de suspensão junto com a petição.
   - question: Uma ordem de remoção pode ser reaberta se meu advogado anterior cometeu erros graves?
     answer: >-
       Às vezes. Muitos tribunais de apelação têm admitido a suspensão por

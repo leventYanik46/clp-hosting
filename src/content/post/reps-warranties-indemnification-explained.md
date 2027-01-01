@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-16T16:50:54.154-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Representations and Warranties in M&A Explained"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Representations and warranties in a purchase agreement: what sellers promise, how disclosure schedules qualify them, and how indemnity caps and baskets work.
 ---
-Representations and warranties are the part of a purchase agreement where the seller describes the business in writing and stands behind the description. Indemnification is what happens when a description turns out to be wrong: the seller pays the buyer's loss, within limits the parties negotiate. For a buyer, these two sections are the main protection against problems that diligence did not catch. For a seller, they define how much of the purchase price is still at risk after closing, and for how long. In the [M&A deal work](/practice-area/key-services/mergers-acquisitions-business-transactions) Capitol Law Partners handles, more negotiating hours go into these sections than into the price.
+Representations and warranties are the part of a purchase agreement where the seller describes the business in writing and stands behind the description. Indemnification is what happens when a description turns out to be wrong: the seller pays the buyer's loss, within limits the parties negotiate. For a buyer, these two sections are the main protection against problems that diligence did not catch. For a seller, they define how much of the purchase price is still at risk after closing, and for how long. In many [M&A deals](/practice-area/key-services/mergers-acquisitions-business-transactions), these sections take more negotiating time than the price.
 
 ## What representations and warranties actually say
 
@@ -34,11 +35,11 @@ Each rep is qualified by a disclosure schedule. If the seller has one pending la
 
 Indemnification is the seller's promise to compensate the buyer for losses arising from a breach of a rep, a breach of a covenant, or specific identified matters (an existing lawsuit, a known tax exposure, pre-closing environmental conditions). The negotiated limits are where the real economics sit:
 
-- Survival. How long after closing can the buyer bring a claim? General reps commonly survive for a period measured in months or a few years; fundamental and tax reps often survive much longer, sometimes until the statute of limitations runs.
+- Survival. How long after closing can the buyer bring a claim? General reps commonly survive for a period measured in months or a few years; fundamental and tax reps often survive much longer, sometimes until the statute of limitations runs. If the contract sets no period, the general deadline for contract claims applies: three years in DC, five in Virginia for a signed contract, and [six in New York](https://www.nysenate.gov/legislation/laws/CVP/213). Do not count from the day you discover the problem: in Virginia, for example, the time [runs from the breach](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-230/). The purchase agreement usually cannot extend that deadline in advance in [Virginia](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-232/) or [New York](https://www.nysenate.gov/legislation/laws/GOB/17-103), so a clause that says a rep survives forever promises too much.
 - Basket. A threshold below which the seller does not pay. In a deductible basket, the seller pays only losses above the threshold. In a tipping basket, once losses cross the threshold the seller pays from the first dollar.
 - Cap. The maximum the seller will pay for breaches of general reps, usually a percentage of the purchase price. Fundamental reps are often capped at the full price, and fraud is normally uncapped.
 - Escrow or holdback. A portion of the price held by a third party or withheld by the buyer for the survival period, so the buyer has a source of recovery without suing the seller.
-- Exclusive remedy. A clause stating that indemnification is the buyer's only remedy for breaches, which prevents the buyer from bringing tort claims to escape the cap.
+- Exclusive remedy. A clause stating that indemnification is the buyer's only remedy for breaches, which is meant to keep the buyer from bringing tort claims to escape the cap, usually with an exception for fraud.
 
 Each of these moves against the others. A seller who accepts a lower cap may insist on a deductible basket and a short survival period; a buyer who wants a long survival period may agree to a smaller escrow. The structure of the deal matters too, because a buyer in a stock purchase inherits every liability and will push harder on all of these than a buyer in an asset deal, a distinction covered in our [asset purchase vs stock purchase post](/asset-purchase-vs-stock-purchase).
 
@@ -54,7 +55,7 @@ Knowledge qualifiers limit a rep to what the seller knows, as in a statement tha
 
 ## Representation and warranty insurance
 
-In larger deals, representation and warranty insurance (RWI) replaces much of the seller's indemnity. The buyer buys a policy, the insurer covers losses from breaches above a retention, and the seller's exposure drops to a small escrow or nothing. RWI has moved into smaller deals over the years, and it is worth asking about whenever the seller wants a clean exit and the buyer wants real protection. The policy excludes known issues and certain categories, so specific indemnities for identified problems still have to be negotiated with the seller directly.
+In larger deals, representation and warranty insurance (RWI) replaces much of the seller's indemnity. The buyer buys a policy, the insurer covers losses from breaches above a retention, and the seller's exposure, fraud aside, often drops to a small escrow or nothing. RWI has moved into smaller deals over the years, and it is worth asking about whenever the seller wants a clean exit and the buyer wants real protection. The policy excludes known issues and certain categories, so specific indemnities for identified problems still have to be negotiated with the seller directly.
 
 ## When a claim arises after closing
 
@@ -62,7 +63,7 @@ The agreement sets a procedure: written notice within the survival period, a des
 
 The terms in this section are usually sketched in the letter of intent, as described in our [letter of intent post](/letter-of-intent-business-acquisition), and then expanded in the purchase agreement. A seller who agreed to a cap and basket in the LOI without counsel has given away the negotiation before it began.
 
-If you are negotiating the representations, warranties, or indemnification terms of a purchase agreement, a consultation with Capitol Law Partners can show where the real exposure sits. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are negotiating the representations, warranties, or indemnification terms of a purchase agreement, a consultation at our [New York office](/locations/new-york) can show where the real exposure sits. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

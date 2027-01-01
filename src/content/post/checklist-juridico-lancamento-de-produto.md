@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-10-08T11:56:21.443-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Checklist jurídico para o lançamento de um novo produto"
   description: >-
@@ -26,13 +27,13 @@ Identificar questões de PI, marketing, regulação e contratos antes de um lan�
 
 ## Verifique o nome antes do lançamento de um novo produto
 
-As equipes muitas vezes se apaixonam pelo nome de um produto meses antes de alguém verificá-lo. Uma busca de anterioridade de marca (trademark clearance search) procura marcas registradas e não registradas já existentes que sejam semelhantes no som, na aparência ou no significado e usadas para produtos ou serviços relacionados. Um conflito pode significar mudar a marca depois do lançamento, ou um processo judicial. Depois de liberado o nome, você pode apresentar ao USPTO um pedido de registro de marca nos EUA com base na intenção de uso (intent-to-use) antes que o produto chegue ao mercado, o que garante uma data de prioridade antecipada. Verifique os nomes de domínio e os perfis em redes sociais ao mesmo tempo.
+As equipes muitas vezes se apaixonam pelo nome de um produto meses antes de alguém verificá-lo. Uma busca de anterioridade de marca (trademark clearance search) procura marcas registradas e não registradas já existentes que sejam semelhantes no som, na aparência ou no significado e usadas para produtos ou serviços relacionados. Um conflito pode significar mudar a marca depois do lançamento, ou um processo judicial. Depois de liberado o nome, você pode apresentar ao USPTO um pedido de registro de marca nos EUA com base na intenção de uso (intent-to-use) antes que o produto chegue ao mercado, o que lhe dá uma data de prioridade antecipada quando a marca for registrada. Verifique os nomes de domínio e os perfis em redes sociais ao mesmo tempo.
 
 Se o produto incluir tecnologia ou conteúdo criados por prestadores de serviços, confirme que a empresa é titular deles por meio de cessões por escrito. O software também deve ser revisado em busca de componentes de código aberto cujas licenças possam exigir atribuição ou a divulgação do seu código-fonte.
 
 ## Comprove cada alegação de marketing
 
-Pelo FTC Act, a publicidade deve ser verdadeira e não enganosa, e alegações objetivas precisam ter uma base razoável antes de serem veiculadas. Alegações como clinicamente comprovado, duas vezes mais rápido, ecológico ou Made in USA precisam de respaldo. O padrão Made in USA da FTC, por exemplo, exige que todo ou praticamente todo o produto seja fabricado no país. Alegações comparativas sobre concorrentes também podem gerar ações por publicidade enganosa com base no Lanham Act.
+Pelo FTC Act, a publicidade deve ser verdadeira e não enganosa, e alegações objetivas precisam ter uma base razoável antes de serem veiculadas. Alegações como clinicamente comprovado, duas vezes mais rápido ou Made in USA precisam de respaldo. O padrão Made in USA da FTC, por exemplo, exige que todo ou praticamente todo o produto seja fabricado no país. Não diga apenas que um produto é ecológico: segundo os [Green Guides](https://www.law.cornell.edu/cfr/text/16/260.4) da FTC, uma alegação tão ampla quase nunca pode ser comprovada, então indique o benefício específico. Alegações comparativas sobre concorrentes também podem gerar ações por publicidade enganosa com base no Lanham Act.
 
 Se você trabalha com influenciadores ou depoimentos de clientes, os Endorsement Guides da FTC exigem a divulgação clara de vínculos relevantes, como produtos gratuitos ou pagamento, e os depoimentos que não refletem resultados típicos devem ser devidamente qualificados. Monte um arquivo de comprovação para cada alegação importante antes do lançamento, para poder responder rapidamente a uma contestação.
 
@@ -44,9 +45,9 @@ Alguns produtos precisam de autorização, registro ou testes antes da venda. Ex
 - Produtos de consumo, especialmente os infantis, estão sujeitos às normas e aos testes da Consumer Product Safety Commission.
 - Dispositivos que emitem energia de radiofrequência geralmente precisam de autorização de equipamento da FCC.
 - Produtos financeiros, bebidas alcoólicas, armas de fogo e muitos serviços profissionais exigem licenças estaduais ou federais.
-- Serviços online direcionados a crianças menores de 13 anos devem cumprir a COPPA.
+- Serviços online direcionados a crianças menores de 13 anos, ou que sabem que coletam dados delas, devem cumprir a [COPPA](https://www.law.cornell.edu/cfr/text/16/312.3).
 
-A lei estadual acrescenta outra camada, incluindo leis de proteção ao consumidor, regras de renovação automática para assinaturas (New York tem uma) e leis estaduais de privacidade, como o Virginia Consumer Data Protection Act, que se aplica a empresas que tratam dados pessoais de um grande número de residentes da Virginia.
+A lei estadual acrescenta outra camada, incluindo leis de proteção ao consumidor, regras de renovação automática para assinaturas (New York, a [Virginia](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/) e Washington, DC as têm) e leis estaduais de privacidade, como o Virginia Consumer Data Protection Act, que se aplica a empresas que tratam dados pessoais de um grande número de residentes da Virginia.
 
 ## Atualize os termos com clientes e a política de privacidade
 

@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/neighborhood-aerial.jpg
 publishDate: 2026-10-07T14:11:01.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Triple Net vs Gross Lease: Who Pays What"
   description: >-
@@ -24,9 +25,9 @@ A lower quoted rent can cost more than a higher one, depending on the lease stru
 
 ## What a triple net lease shifts to the tenant
 
-The three "nets" are real estate taxes, property insurance, and operating expenses, usually called common area maintenance or CAM. The tenant pays its pro rata share, calculated from the tenant's square footage divided by the building's rentable area. The landlord estimates the year's expenses in advance, bills them monthly alongside base rent, and reconciles against actual costs after year end, sending the tenant either a bill for the shortfall or a credit for the overpayment.
+The three "nets" are real estate taxes, property insurance, and operating expenses, usually called common area maintenance or CAM. The tenant pays its pro rata share, calculated from the tenant's square footage divided by the building's rentable area. The landlord estimates the year's expenses in advance, bills them monthly alongside base rent, and reconciles against actual costs after year end, sending the tenant either a bill for the shortfall or a credit for the overpayment. In Manhattan south of 96th Street, check the city's [commercial rent tax](https://www.nyc.gov/site/finance/business/business-commercial-rent-tax-crt.page) as well: it can apply once annual rent reaches $250,000, although a credit can spare smaller businesses, and taxes or insurance you pay on the landlord's behalf [count as rent](https://www.nyc.gov/assets/finance/downloads/pdf/commercial_rent/cr-a-instructions-2025-26.pdf).
 
-In a single-tenant building, the lease is often "absolute net," meaning the tenant also handles roof, structure, and capital repairs directly. In a multi-tenant building the landlord performs the work and passes the cost through. Either way, the tenant's total occupancy cost is base rent plus a number that only the landlord controls, which is why the definition of operating expenses is the most heavily negotiated section of a net lease. Our [commercial leasing](/practice-area/key-services/property-acquisitions-leasing-development) work on the tenant side spends more time on that definition than on the rent.
+In a single-tenant building, the lease is often "absolute net," meaning the tenant also handles roof, structure, and capital repairs directly. In a multi-tenant building the landlord performs the work and passes the cost through. Either way, the tenant's total occupancy cost is base rent plus a number that the tenant does not control, which is why the definition of operating expenses is the most heavily negotiated section of a net lease. Our [commercial leasing](/practice-area/key-services/property-acquisitions-leasing-development) work on the tenant side spends more time on that definition than on the rent.
 
 ## How a gross lease works
 
@@ -54,7 +55,7 @@ These are routine requests. A landlord that refuses all of them is telling you s
 
 A net lease suits a tenant that wants a lower base rent, can budget for variable charges, and has the staff to review reconciliations. A gross lease suits a tenant that values a fixed number and is willing to pay a premium for it. A single-tenant occupant of a freestanding building will almost always face a net lease and should treat the condition of the roof, HVAC, and parking lot as part of the rent. Before choosing, read our list of the other [commercial lease terms worth negotiating](/commercial-lease-terms-to-negotiate), because the expense structure interacts with the renewal rent, the improvement allowance, and any [personal guaranty](/personal-guaranty-commercial-lease) the landlord asks for.
 
-If you are comparing lease proposals with different expense structures, a consultation with Capitol Law Partners can put them on the same footing and flag the pass-through language that will cost you later. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are comparing lease proposals with different expense structures, a consultation at our [New York office](/locations/new-york) can put them on the same footing and flag the pass-through language that will cost you later. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

@@ -12,6 +12,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T08:34:20.594-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Contratos com fornecedores: cláusulas de risco a revisar"
   description: >-
@@ -36,13 +37,13 @@ Uma cláusula de limitação de responsabilidade estabelece um teto para quanto 
 
 ## Indenização e seguro
 
-A indenização transfere o custo de reclamações de terceiros. Se o produto do fornecedor infringir a patente de alguém, ou se um funcionário dele ferir um visitante, a cláusula de indenização obriga o fornecedor a defender e a pagar a reclamação. Verifique quem está coberto (você, suas afiliadas, seus diretores), o que aciona a obrigação (negligência, inadimplemento, infração, violação da lei) e como funciona a defesa, incluindo quem escolhe os advogados e quem aprova um acordo.
+A indenização transfere o custo de reclamações de terceiros. Se o produto do fornecedor infringir a patente de alguém, ou se um funcionário dele ferir um visitante, uma cláusula de indenização pode obrigar o fornecedor a assumir a defesa e a pagar a reclamação. Verifique quem está coberto (você, suas afiliadas, seus diretores), o que aciona a obrigação (negligência, inadimplemento, infração, violação da lei) e como funciona a defesa, incluindo quem escolhe os advogados e quem aprova um acordo.
 
 Uma indenização vale apenas o que o fornecedor pode pagar, e é por isso que o seguro importa. Peça comprovação de uma cobertura compatível com o risco: responsabilidade civil geral (general liability), responsabilidade profissional para prestadores de serviços, seguro cibernético (cyber liability) para quem lida com seus dados e seguro de acidentes de trabalho (workers' compensation) para fornecedores cuja equipe trabalha nas suas instalações. Peça para ser incluído como segurado adicional (additional insured) quando fizer sentido e exija aviso caso a cobertura seja cancelada.
 
 ## Segurança de dados, privacidade e direito de auditoria
 
-Se um fornecedor armazena, processa ou pode acessar dados pessoais ou informações comerciais confidenciais, o contrato deve fixar padrões mínimos de segurança, limitar o uso dos seus dados à prestação do serviço, exigir aviso imediato de qualquer incidente de segurança e definir quem conduz e quem paga a resposta ao vazamento. Todos os estados americanos têm uma lei de notificação de vazamento de dados, e o dever de notificar as pessoas afetadas geralmente recai sobre a empresa titular dos dados, e não sobre o fornecedor que os perdeu. O contrato é o meio de recuperar esses custos.
+Se um fornecedor armazena, processa ou pode acessar dados pessoais ou informações comerciais confidenciais, o contrato deve fixar padrões mínimos de segurança, limitar o uso dos seus dados à prestação do serviço, exigir aviso imediato de qualquer incidente de segurança e definir quem conduz e quem paga a resposta ao vazamento. Todos os estados americanos [têm uma lei de notificação de vazamento de dados](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business), e o dever de notificar as pessoas afetadas geralmente recai sobre a empresa dona dos dados, e não sobre o fornecedor que os perdeu. O contrato é o meio de recuperar esses custos.
 
 O direito de auditoria permite verificar o cumprimento por meio de questionários, relatórios de auditoria independente, como o SOC 2, ou revisão presencial no caso de fornecedores de alto risco. Se você atua em um setor regulado, verifique se o seu órgão regulador espera um nível específico de supervisão de fornecedores e garanta que o contrato lhe dê o acesso necessário para exercê-la. Exija que o fornecedor repasse as mesmas obrigações aos seus subcontratados.
 
@@ -65,7 +66,7 @@ Você não precisa renegociar todos os contratos. Classifique os fornecedores pe
 
 Para a redação e a negociação em si, nossos advogados de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) podem revisar o modelo do fornecedor e propor posições alternativas que fechem negócios sem abrir mão das proteções que importam. Uma [avaliação de riscos jurídicos](/pt/avaliacao-de-riscos-juridicos-para-empresas) mais ampla também é uma boa forma de descobrir quais contratos com fornecedores precisam de atenção primeiro.
 
-Se você está prestes a assinar ou renovar um contrato com um fornecedor que envolve seus dados, suas operações ou seus clientes, a Capitol Law Partners pode revisar os termos de risco antes que você se comprometa. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está prestes a assinar ou renovar um contrato com um fornecedor que envolve seus dados, suas operações ou seus clientes, peça ao nosso [escritório de Washington, DC](/pt/locations/washington-dc) que revise os termos de risco antes de se comprometer. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

@@ -36,7 +36,7 @@ post:
   title: "Kardeş Green Card Avukatı: ABD Vatandaşlarının Kardeşleri İçin F4 Avukatları"
   image: ~/assets/images/practice-areas/team-hands-together.jpg
   content: |
-    <p><strong>En az 21 yaşındaki bir ABD vatandaşı, erkek veya kız kardeşi için F4 dördüncü tercih kategorisinde dilekçe verebilir; bu, kardeşler için tek aile yolu ve Vize Bülteni'ne (Visa Bulletin) göre en uzun bekleme süresine sahip kategoridir.</strong> Capitol Law Partners F4 dilekçelerini hazırlar, akrabalık ilişkisini ispatlar, türev eş ve çocukları korur ve dosyayı Ulusal Vize Merkezi (NVC) aşamasında yönetir. <a href="/tr/practice-area/key-services/family-based-immigration">Aile bağlantılı göçmenlik</a> sayfamız diğer aile kategorilerini ele alır.</p>
+    <p><strong>En az 21 yaşındaki bir ABD vatandaşı, erkek veya kız kardeşi için F4 dördüncü tercih kategorisinde dilekçe verebilir; bu, kardeşler için tek aile yoludur ve çoğu ülke için Vize Bülteni'ne (Visa Bulletin) göre en uzun bekleme süresine sahip kategoridir.</strong> Capitol Law Partners F4 dilekçelerini hazırlar, akrabalık ilişkisini ispatlar, türev eş ve çocukları korur ve dosyayı Ulusal Vize Merkezi (NVC) aşamasında yönetir. <a href="/tr/practice-area/key-services/family-based-immigration">Aile bağlantılı göçmenlik</a> sayfamız diğer aile kategorilerini ele alır.</p>
 
     <h2>Kardeş green card avukatı sizin için ne yapar?</h2>
     <ul>
@@ -50,40 +50,40 @@ post:
     <p>Dilekçe sahibi en az 21 yaşında bir ABD vatandaşı olmalıdır; daimi oturum sahibi kardeşi için dilekçe veremez. Her biriniz, Göçmenlik ve Vatandaşlık Kanunu (INA) madde 101(b)(1) uyarınca ortak bir ebeveynin çocuğu olarak nitelendirilmiş olmalıdır:</p>
     <ul>
       <li><strong>Öz kardeşler</strong>, aynı ebeveynlerin adının geçtiği iki doğum belgesiyle ilişkiyi ispatlar.</li>
-      <li><strong>Yarım kardeşler</strong> (anne veya baba bir) uygundur; ortak ebeveyn baba ise ve kardeşlerden biri evlilik dışında doğmuşsa, tanıma (legitimation) veya babayla gerçek bir ilişki olduğuna dair kanıt ekleriz.</li>
-      <li><strong>Üvey kardeşler</strong>, ebeveynlerin evliliği üvey çocuk 18 yaşını doldurmadan önce gerçekleştiyse uygundur.</li>
-      <li><strong>Evlat edinilmiş kardeşler</strong>, evlat edinme evlat edinilen kardeş 16 yaşını doldurmadan önce kesinleştiyse ve iki yıl yasal velayet ile birlikte ikamet varsa uygundur.</li>
+      <li><strong>Yarım kardeşler</strong> (anne veya baba bir) uygundur; ortak ebeveyn baba ise ve kardeşlerden biri evlilik dışında doğmuşsa, nesebin düzeltildiğine (legitimation) veya babayla gerçek bir ilişki olduğuna dair kanıt ekleriz.</li>
+      <li><strong>Üvey kardeşler</strong>, birinizin ebeveyni diğerinin ebeveyniyle evlendiğinde ikinizden en az biri 18 yaşından küçükse uygundur; bu evlilik sona ermişse aranızdaki aile ilişkisinin sürdüğünü de göstermeniz gerekir.</li>
+      <li><strong>Evlat edinilmiş kardeşler</strong>, evlat edinme evlat edinilen kardeş 16 yaşını doldurmadan önce (aynı ebeveynlerin 16 yaşından önce evlat edindiği bir çocuğun öz kardeşi için 18 yaşından önce) kesinleştiyse ve iki yıl yasal velayet ile birlikte ikamet varsa uygundur. Bu kurallara göre evlat edinilmiş bir kişi, biyolojik kardeşi için dilekçe veremez.</li>
     </ul>
     <p>Kardeşiniz evli ve her yaşta olabilir.</p>
 
     <h2>Form I-130 ve öncelik tarihi</h2>
-    <p>Dosya, vatandaşlığınızın kanıtı ve akrabalık ilişkisini gösteren belgelerle birlikte ABD Vatandaşlık ve Göçmenlik Hizmetleri'ne (USCIS) sunulan Form I-130 ile başlar. Alındı tarihi, kardeşinizin sıradaki yeri olan öncelik tarihi olur. USCIS dilekçeyi yalnızca akrabalık ilişkisine dayanarak onaylar; onay, vizeyi mevcut hale getirmez. Onaylanan dilekçe, öncelik tarihi yaklaşana kadar Ulusal Vize Merkezi'nde bekler. Erken başvurun: hiçbir şey öncelik tarihini öne çekemez ve sonradan edinilen eş veya çocuk yine de eklenebilir.</p>
+    <p>Dosya, vatandaşlığınızın kanıtı ve akrabalık ilişkisini gösteren belgelerle birlikte ABD Vatandaşlık ve Göçmenlik Hizmetleri'ne (USCIS) sunulan Form I-130 ile başlar. Alındı tarihi, kardeşinizin sıradaki yeri olan öncelik tarihi olur. USCIS dilekçe hakkında akrabalık ilişkisine bakarak karar verir. Dilekçenin <a href="https://www.uscis.gov/i-130">sunulması da onaylanması da</a> kardeşinize bir göçmenlik statüsü kazandırmaz; onay, vizeyi mevcut hale getirmez. Onaylanan dilekçe, öncelik tarihi yaklaşana kadar Ulusal Vize Merkezi'nde bekler. Erken başvurun: hiçbir şey öncelik tarihini öne çekemez ve sonradan edinilen eş veya çocuk yine de eklenebilir.</p>
 
     <h2>Vize Bülteni'ne göre bekleme</h2>
-    <p>F4 kategorisine her yıl sınırlı sayıda vize ayrılır ve ülke başına bir pay uygulanır. Dışişleri Bakanlığı'nın aylık Vize Bülteni iki tablo içerir: NVC'nin belge toplamaya başlayabileceği Başvuru Tarihleri (Dates for Filing) ve vizenin verilebileceği Nihai İşlem Tarihleri (Final Action Dates). Her ülke için F4 beklemesi yıllarla ölçülür; en uzun süre Meksika, Filipinler, Hindistan ve Çin anakarası vatandaşları bekler.</p>
+    <p>F4 kategorisine her yıl sınırlı sayıda vize ayrılır ve ülke başına bir pay uygulanır. Dışişleri Bakanlığı'nın aylık Vize Bülteni iki tablo içerir: NVC'nin belge toplamaya başlayabileceği Başvuru Tarihleri (Dates for Filing) ve vizenin verilebileceği Nihai İşlem Tarihleri (Final Action Dates). Her ülke için F4 beklemesi yıllarla ölçülür. Belirleyici olan vatandaşlık değil, doğulan ülkedir: <a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html">şu anda en uzun süre</a> Meksika, Hindistan ve Filipinler doğumlular bekler.</p>
 
     <h2>Türev eş ve çocuklar ve Çocuk Statüsünü Koruma Yasası</h2>
-    <p>Kardeşinizin eşi ve 21 yaşından küçük bekar çocukları, ayrı dilekçelere gerek olmadan aynı öncelik tarihiyle türev lehdar olarak ona eşlik eder veya sonradan katılır. Çocuk Statüsünü Koruma Yasası, vize mevcut olduğunda çocuğun yaşından I-130'un beklemede kaldığı süreyi çıkarır; sonuç 21'in altındaysa ve çocuk vizeyi bir yıl içinde talep ederse, çocuk türev lehdar olarak kalır. F4 dilekçeleri çoğu zaman hızlı onaylandığından çıkarılan süre azdır ve bazı çocuklar yaş sınırını aşar. Yaş sınırını aşan F4 türev lehdarı öncelik tarihini koruyamaz ve <a href="/tr/practice-area/key-services/child-green-card">çocuklar için green card</a> sayfamızda açıklandığı gibi, kardeşiniz daimi oturum sahibi olduktan sonra yeni bir F2B dilekçesine ihtiyaç duyar. Evlenen türev çocuk türev statüsünü kalıcı olarak kaybeder.</p>
+    <p>Kardeşinizin eşi ve 21 yaşından küçük bekar çocukları, ayrı dilekçelere gerek olmadan aynı öncelik tarihiyle türev lehtar olarak ona eşlik eder veya sonradan katılır. Çocuk Statüsünü Koruma Yasası, çocuğun, vizenin <a href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa">Nihai İşlem Tarihleri tablosuna</a> göre mevcut olduğu tarihteki yaşından I-130'un beklemede kaldığı süreyi çıkarır; sonuç 21'in altındaysa ve çocuk vizeyi bir yıl içinde talep ederse, çocuk türev lehtar olarak kalır. Çıkarılan süre, vize beklenen yılları değil, yalnızca USCIS'in dilekçeyi onaylamasına kadar geçen süreyi kapsar; bu nedenle bazı çocuklar yaş sınırını aşar. Yaş sınırını aşan F4 türev lehtarı öncelik tarihini koruyamaz ve <a href="/tr/practice-area/key-services/child-green-card">çocuklar için green card</a> sayfamızda açıklandığı gibi, hâlâ bekarsa, kardeşiniz daimi oturum sahibi olduktan sonra yeni bir F2B dilekçesine ihtiyaç duyar. Evlenen türev çocuk türev statüsünü kaybeder ve sonradan boşanmak bu statüyü güvenilir bir şekilde geri getirmez.</p>
 
     <h2>Konsolosluk işlemleri ve statü düzeltme</h2>
     <h3>Ulusal Vize Merkezi üzerinden konsolosluk işlemleri</h3>
-    <p>Kardeşlerin çoğu, tarih güncel hale geldiğinde yurt dışındadır. NVC ücret faturası gönderir; ardından her aile üyesi için DS-260'ı, nüfus belgelerini, adli sicil kayıtlarını ve Form I-864'ünüzü toplar. Dosya tamamlandığında ve Nihai İşlem Tarihine ulaşıldığında NVC, öncesinde bir panel doktoru muayenesi yapılmak üzere büyükelçilik veya konsoloslukta mülakat planlar. <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz Ankara'da mülakata girecek Türk ailelere yardımcı olur.</p>
+    <p>Kardeşlerin çoğu, tarih güncel hale geldiğinde yurt dışındadır. NVC ücret faturası gönderir; ardından her aile üyesi için DS-260'ı, nüfus belgelerini, adli sicil kayıtlarını ve Form I-864'ünüzü toplar. Dosya tamamlandığında ve Nihai İşlem Tarihine ulaşıldığında NVC, öncesinde bir panel doktoru muayenesi yapılmak üzere büyükelçilik veya konsoloslukta mülakat planlar. <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">10998 sayılı Başkanlık Bildirisi (Proclamation 10998)</a>, listelediği ülkelerin vatandaşlarının göçmen olarak girişini şu anda büyük ölçüde askıya almaktadır; ABD vatandaşlarının yakın akrabaları için genel bir istisna yoktur. Ayrıca konsolosluk memurlarının kamu yükü (public charge) eğitimi sürerken birçok göçmen vizesi mülakatı Ağustos 2026'dan bu yana gecikmektedir; bu nedenle konsolosluğun güncel takvimini kontrol edin. <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz Ankara'da mülakata girecek Türk ailelere yardımcı olur.</p>
     <h3>Amerika Birleşik Devletleri içinde statü düzeltme</h3>
-    <p>Öncelik tarihi güncel hale geldiğinde kardeşiniz Amerika Birleşik Devletleri'nde geçerli bir göçmen olmayan statüde bulunuyorsa, bunun yerine USCIS'e Form I-485 sunabiliriz. Tercih kategorisindeki lehdarlar, 245(i) maddesi onları korumadıkça, genellikle statülerini korumuş ve izinsiz çalışmamış olmalıdır. Yakın akraba için affedilen vize aşımı, kardeş için affedilmez.</p>
+    <p>Öncelik tarihi güncel hale geldiğinde kardeşiniz Amerika Birleşik Devletleri'nde yasal statüde, genellikle geçerli bir göçmen olmayan statüde bulunuyorsa, bunun yerine USCIS'e Form I-485 sunabiliriz. Tercih kategorisindeki lehtarlar, 245(i) maddesi onları korumadıkça, genellikle statülerini korumuş ve izinsiz çalışmamış olmalıdır. Bir ABD vatandaşının eşinin veya anne-babasının başvurmasına engel olmayan süre aşımı, kardeşin başvurmasına genellikle engeldir; onay da takdire bağlıdır. 180 günden fazla yasa dışı bulunması (unlawful presence) olan bir kardeş, konsolosluk mülakatı için ülkeden ayrılmadan önce bir avukata danışmalıdır; çünkü ülkeden çıkmak <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">üç veya on yıllık giriş yasağına</a> yol açabilir.</p>
 
     <h2>Dilekçe sahibi vefat ederse</h2>
-    <p>Onaylanmış bir I-130, dilekçe sahibi vefat ettiğinde kendiliğinden hükümsüz kalır; ancak iki araç onu kurtarabilir. Madde 204(l) uyarınca, siz vefat ettiğinizde kardeşiniz veya bir türev lehdar Amerika Birleşik Devletleri'nde yaşıyorduysa ve hâlâ burada yaşıyorsa, USCIS dilekçeyi onaylayabilir veya yeniden yürürlüğe koyabilir. Yurt dışındaki bir kardeş için, aile bağlarını ve mağduriyeti tartan takdire bağlı bir çare olan insani gerekçeyle yeniden yürürlüğe koyma (humanitarian reinstatement) talep ederiz. Her ikisi de I-864 için ikame bir sponsor gerektirir: lehdarın, en az 18 yaşında ABD vatandaşı veya daimi oturum sahibi yakın bir akrabası.</p>
+    <p>Onaylanmış bir I-130, dilekçe sahibi vefat ettiğinde kendiliğinden hükümsüz kalır; ancak iki araç onu kurtarabilir. Madde 204(l) uyarınca, siz vefat ettiğinizde kardeşiniz veya bir türev lehtar Amerika Birleşik Devletleri'nde yaşıyorduysa ve hâlâ burada yaşıyorsa, USCIS beklemedeki dilekçeyi onaylayabilir veya onaylanmış dilekçeyi yeniden yürürlüğe koyabilir. Yurt dışındaki bir kardeş için <a href="https://www.uscis.gov/green-card/green-card-eligibility/humanitarian-reinstatement">insani gerekçeyle yeniden yürürlüğe koyma (humanitarian reinstatement)</a> talep ederiz; aile bağlarını ve mağduriyeti tartan, takdire bağlı bu çareye yalnızca USCIS dilekçeyi vefattan önce onaylamışsa başvurulabilir. Her ikisi de I-864 için ikame bir sponsor gerektirir: lehtarın, en az 18 yaşında ABD vatandaşı veya daimi oturum sahibi yakın bir akrabası.</p>
 
     <h2>Beklerken ne yapmalısınız?</h2>
     <ul>
       <li>Her iki adresi de USCIS ve NVC nezdinde güncel tutun; evlilikleri, boşanmaları, doğumları ve ölümleri bildirin.</li>
       <li>NVC'nin her bildirimine yanıt verin; bildirimden itibaren bir yıl içinde vize takip edilmezse kayıt sonlandırılabilir.</li>
       <li>Pasaportları geçerli tutun, nüfus belgelerini erkenden toplayın ve I-864 için vergi beyannamelerinizi düzenli tutun.</li>
-      <li>Türev çocuklar vize verilmeden önce evlenmemelidir; her turist veya öğrenci vizesi başvurusunda bekleyen dilekçe beyan edilmelidir.</li>
+      <li>Türev çocuklar daimi oturum sahibi olmadan önce evlenmemelidir; her turist veya öğrenci vizesi başvurusunda bekleyen dilekçe beyan edilmelidir.</li>
     </ul>
 
     <h2>Bekleyemeyen kardeşler için alternatifler</h2>
-    <p>Öncelik tarihini korumak için F4 dilekçesini sunun, ancak diğer seçenekleri de değerlendirin. İleri derece veya olağanüstü yetenek sahibi kardeşler, işverene ihtiyaç duymadan <a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 Ulusal Çıkar Muafiyeti (NIW)</a> için uygun olabilir. ABD vatandaşı veya daimi oturum sahibiyle evlenen bir kardeş daha hızlı bir aile kategorisine geçer. Burada okumak isteyen bir kardeş, bekleyen I-130'u beyan ederek ve sonrasında ayrılma niyetini göstererek <a href="/tr/practice-area/key-services/f-1-visa">F-1 öğrenci vizesine</a> başvurabilir. H-1B ve L-1 vizeleri çifte niyete (dual intent) izin verir; bu nedenle bekleyen bir aile dilekçesi bunlara engel değildir.</p>
+    <p>Öncelik tarihini korumak için F4 dilekçesini sunun, ancak diğer seçenekleri de değerlendirin. İleri derece veya olağanüstü yetenek sahibi kardeşler, işverene ihtiyaç duymadan <a href="/tr/practice-area/key-services/eb-2-niw-green-card">EB-2 Ulusal Çıkar Muafiyeti (NIW)</a> için uygun olabilir. ABD vatandaşı veya daimi oturum sahibiyle gerçek bir evlilik yapan kardeş daha hızlı bir aile kategorisine geçer. Burada okumak isteyen bir kardeş, bekleyen I-130'u beyan ederek ve sonrasında ayrılma niyetini göstererek <a href="/tr/practice-area/key-services/f-1-visa">F-1 öğrenci vizesine</a> başvurabilir. H-1B ve L-1 vizeleri çifte niyete (dual intent) izin verir; bu nedenle bekleyen bir aile dilekçesi bunlara engel değildir. Yukarıda anlatılan giriş kısıtlaması, bazı ülkelerin vatandaşları için geçici vizeleri de kapsar.</p>
 
     <h2>Kaçınmanıza yardımcı olduğumuz yaygın sorunlar</h2>
     <ul>
@@ -109,66 +109,80 @@ faq:
     answer: >-
       Hayır. Kardeş için I-130'u yalnızca en az 21 yaşında olan bir ABD
       vatandaşı sunabilir. Daimi oturum sahipleri eşlerine ve bekar
-      çocuklarına sponsor olabilir, ancak kardeşlerine, ebeveynlerine veya evli
-      çocuklarına olamaz. Vatandaşlığa geçmeye yakınsanız, kardeş dilekçesini
-      yemin ettiğiniz gün sunulacak ve kardeşinizin öncelik tarihi mümkün olan
-      en erken tarih olacak şekilde hazırlayabiliriz.
+      çocuklarına sponsor olabilir, ancak kardeşlerine, ebeveynlerine
+      veya evli çocuklarına olamaz. Vatandaşlığa geçmeye yakınsanız,
+      kardeş dilekçesini vatandaş olur olmaz sunulmaya hazır olacak ve
+      kardeşinizin öncelik tarihi mümkün olan en erken tarih olacak
+      şekilde hazırlayabiliriz.
   - question: Kardeş green card'ı ne kadar sürer?
     answer: >-
-      F4 kategorisine her yıl sınırlı sayıda vize ayrılır ve bekleme listesi
-      uzundur; bu nedenle dosya aylarla değil yıllarla ölçülür. Bekleme süresi
-      kardeşinizin doğduğu ülkeye bağlıdır; en uzun süre Meksika, Filipinler,
-      Hindistan ve Çin anakarası vatandaşları bekler. Vize Bülteni'ni her ay
-      takip eder ve Ulusal Vize Merkezi'nin ne zaman belge toplamaya
-      başlayacağını size bildiririz.
+      F4 kategorisine her yıl sınırlı sayıda vize ayrılır ve bekleme
+      listesi uzundur; bu nedenle dosya aylarla değil yıllarla ölçülür.
+      Bekleme süresi kardeşinizin doğduğu ülkeye bağlıdır; şu anda en
+      uzun süre Meksika, Hindistan ve Filipinler doğumlular bekler. Vize
+      Bülteni'ni her ay takip eder ve Ulusal Vize Merkezi'nin muhtemelen
+      ne zaman belge toplamaya başlayacağını size bildiririz.
   - question: Yarım kardeşim veya üvey kız kardeşim benim üzerimden green card alabilir mi?
     answer: >-
-      Evet. Sizinle bir ebeveyni ortak olan yarım kardeş uygundur; ikinizden
-      biri evlilik dışında doğduysa babayla ilişkiye dair ek delil gerekir.
-      Üvey kardeş, üvey ilişkiyi doğuran ebeveynlerinizin evliliği üvey çocuk 18
-      yaşını doldurmadan önce gerçekleştiyse uygundur. Evlat edinilmiş kardeş,
-      evlat edinme, evlat edinilen çocuk için aranan yaş, velayet ve ikamet
+      Evet. Sizinle bir ebeveyni ortak olan yarım kardeş uygundur;
+      ikinizden biri evlilik dışında doğduysa babayla ilişkiye dair ek
+      delil gerekir. Üvey kardeş, birinizin ebeveyni diğerinin
+      ebeveyniyle evlendiğinde ikinizden en az biri 18 yaşından küçükse
+      uygundur; bu evlilik sona ermişse aranızdaki aile ilişkisinin
+      sürdüğünü de göstermeniz gerekir. Evlat edinilmiş kardeş, evlat
+      edinme, evlat edinilen çocuk için aranan yaş, velayet ve ikamet
       şartlarını karşıladıysa uygundur.
   - question: Kardeşimin eşi ve çocukları da gelebilir mi?
     answer: >-
       Evet. Kardeşinizin eşi ve 21 yaşından küçük bekar çocukları aynı dilekçe
-      ve öncelik tarihi üzerinden türev lehdardır ve ayrı I-130'lara ihtiyaçları
+      ve öncelik tarihi üzerinden türev lehtardır ve ayrı I-130'lara ihtiyaçları
       yoktur. Dilekçe sunulduktan sonra edinilen eş veya çocuk, vize
       verilmeden önce eklenebilir. Evlenen ya da Çocuk Statüsünü Koruma Yasası
       kapsamında koruma olmadan 21 yaşına giren çocuk türev statüsünü kaybeder.
   - question: Beklerken kardeşimin çocuğu 21 yaşına girerse ne olur?
     answer: >-
-      Çocuk Statüsünü Koruma Yasası, vizenin mevcut olduğu tarihteki çocuğun
-      yaşından I-130'un onaydan önce beklemede kaldığı süreyi çıkarır. Sonuç
-      21'in altındaysa ve çocuk vizeyi bir yıl içinde talep ederse türev
-      statüsünü korur. Aksi halde çocuk yaş sınırını aşar ve öncelik tarihini
-      koruyamaz; kardeşiniz daimi oturum sahibi olduktan sonra çocuk için F2B
-      kategorisinde dilekçe verebilir.
+      Çocuk Statüsünü Koruma Yasası, vizenin Nihai İşlem Tarihleri
+      tablosuna göre mevcut olduğu tarihteki çocuğun yaşından I-130'un
+      onaydan önce beklemede kaldığı süreyi çıkarır. Sonuç 21'in
+      altındaysa ve çocuk vizeyi bir yıl içinde talep ederse türev
+      statüsünü korur. Aksi halde çocuk yaş sınırını aşar ve öncelik
+      tarihini koruyamaz; çocuk hâlâ bekarsa, kardeşiniz daimi oturum
+      sahibi olduktan sonra onun için F2B kategorisinde dilekçe verebilir.
   - question: Dilekçe beklemedeyken kardeşim Amerika Birleşik Devletleri'ni ziyaret edebilir veya burada okuyabilir mi?
     answer: >-
-      Mümkün olabilir. Bekleyen bir I-130, turist veya öğrenci vizesine hukuki
-      bir engel değildir; ancak göçmen niyetinin delilidir ve konsolosluk
-      memurunun kardeşinizin zamanında ayrılacağına ikna olması gerekir.
-      Dilekçe dürüstçe beyan edilmelidir. Kalma ve statü düzeltme planıyla
-      turist olarak giriş yapmak yanlış beyan sayılabilir; ayrıca kardeş, vize
+      Mümkün olabilir. Bekleyen bir I-130, turist veya öğrenci vizesine
+      hukuki bir engel değildir; ancak göçmen niyetinin delilidir ve
+      konsolosluk memurunun kardeşinizin zamanında ayrılacağına ikna
+      olması gerekir. Dilekçe dürüstçe beyan edilmelidir. Önce
+      kardeşinizin vatandaşlığını kontrol edin; 10998 sayılı Başkanlık
+      Bildirisi şu anda birçok ülke için turist ve öğrenci vizelerini
+      askıya almaktadır. Kalma ve statü düzeltme planıyla turist olarak
+      giriş yapmak yanlış beyan sayılabilir; ayrıca kardeş, kalış
       süresini aştıktan sonra genellikle statü düzeltme yapamaz.
   - question: Kardeşim vizeyi almadan önce vefat edersem dilekçeye ne olur?
     answer: >-
-      Dilekçe kendiliğinden hükümsüz kalır, ancak çoğu zaman kurtarılabilir.
-      Vefat ettiğinizde kardeşiniz veya türev bir aile üyesi Amerika Birleşik
-      Devletleri'nde yaşıyorduysa, madde 204(l) USCIS'in dosyaya devam etmesine
-      imkan tanır. Aksi halde takdire bağlı bir çare olan insani gerekçeyle
-      yeniden yürürlüğe koyma talep ederiz. Her iki yol da Form I-864'ü
-      imzalayacak, lehdarın ABD vatandaşı veya daimi oturum sahibi yakın bir
-      akrabası olan ikame bir sponsor gerektirir.
+      Onaylanmış dilekçe kendiliğinden hükümsüz kalır, ancak bazı
+      durumlarda kurtarılabilir. Vefat ettiğinizde kardeşiniz veya türev
+      bir aile üyesi Amerika Birleşik Devletleri'nde yaşıyorduysa ve
+      hâlâ burada yaşıyorsa, madde 204(l), dilekçe ister beklemede ister
+      onaylanmış olsun, USCIS'in dosyaya devam etmesine imkan tanır.
+      Aksi halde insani gerekçeyle yeniden yürürlüğe koyma talep ederiz;
+      takdire bağlı bu çareye yalnızca USCIS dilekçeyi vefatınızdan önce
+      onaylamışsa başvurulabilir. Her iki yol da Form I-864'ü
+      imzalayacak, lehtarın ABD vatandaşı veya daimi oturum sahibi yakın
+      bir akrabası olan ikame bir sponsor gerektirir.
   - question: Kardeşim konsolosluğa gitmek yerine Amerika Birleşik Devletleri'nde statü düzeltme yapabilir mi?
     answer: >-
-      Yalnızca sınırlı durumlarda. Kardeşiniz, öncelik tarihi güncel hale
-      geldiğinde Amerika Birleşik Devletleri'nde geçerli bir göçmen olmayan
-      statüde bulunmalı, bu statüyü izinsiz çalışmadan korumuş olmalı ve
-      245(i) maddesi uygulanmadıkça herhangi bir engele tabi olmamalıdır. Bu
-      koşullar sağlanırsa USCIS'e Form I-485 sunarız. Aksi halde dosya yurt
-      dışındaki ABD konsolosluğunda tamamlanır.
+      Yalnızca sınırlı durumlarda. Kardeşiniz, öncelik tarihi güncel
+      hale geldiğinde Amerika Birleşik Devletleri'nde yasal statüde,
+      genellikle geçerli bir göçmen olmayan statüde bulunmalı, statüsünü
+      izinsiz çalışmadan korumuş olmalı ve 245(i) maddesi uygulanmadıkça
+      herhangi bir engele tabi olmamalıdır. Bu koşullar sağlanırsa
+      USCIS'e Form I-485 sunarız; onay takdire bağlıdır. Aksi halde
+      dosya yurt dışındaki ABD konsolosluğunda tamamlanır. Kardeşinizin
+      180 günden fazla yasa dışı bulunması varsa, ülkeden ayrılmadan
+      önce mutlaka bir avukata danışın; çünkü çıkış üç veya on yıllık
+      giriş yasağına yol açabilir.
 seo:
   title: "Kardeş Green Card Avukatı | F4 Kardeş Dilekçesi Avukatları"
   description: >-

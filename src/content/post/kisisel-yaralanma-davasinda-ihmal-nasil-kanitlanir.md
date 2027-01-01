@@ -11,6 +11,7 @@ tags:
   - Negligence
 image: ~/assets/images/practice-areas/stethoscope-medical-form.jpg
 publishDate: 2026-10-13T09:07:14.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Kişisel Yaralanma Davasında İhmali Kanıtlamak"
   description: >-
@@ -38,7 +39,7 @@ Zarar, gerçek bir kayıp yaşadığınız anlamına gelir: tıbbi faturalar, ge
 
 [Kişisel yaralanma](/tr/practice-area/personal-injury-law) alanındaki ekibimiz her dosyaya, delilleri bu dört unsurla eşleştirerek başlar; çünkü sigorta hasar uzmanının ve daha sonra jürinin yapacağı da tam olarak budur.
 
-- Özen yükümlülüğü ve ihlal: polis kaza tutanağı, olay raporları, güvenlik kamerası görüntüleri, olay yerinin ve tehlikenin fotoğrafları, tanık beyanları, bakım kayıtları ve davalının uymadığı her türlü yönetmelik veya düzenleme.
+- Özen yükümlülüğü ve ihlal: polis kaza tutanağı (isimler ve olgular için iyi bir kaynaktır, ancak Virginia bunun [duruşmada delil olarak kullanılmasına izin vermez](https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-379/)), olay raporları, güvenlik kamerası görüntüleri, olay yerinin ve tehlikenin fotoğrafları, tanık beyanları, bakım kayıtları ve davalının uymadığı her türlü yönetmelik veya düzenleme.
 - İlliyet bağı: şikâyeti ilk muayenede kayda geçiren tıbbi kayıtlar, görüntüleme sonuçları, tedavi eden hekimin rahatsızlığı olayla ilişkilendiren notları ve gerektiğinde görevlendirilen bir bilirkişi.
 - Zarar: kalem kalem faturalar, maaş bordroları ve işveren yazıları, bir tedavi zaman çizelgesi ve yaralanmanın günlük hayatınızı nasıl değiştirdiğine dair kendi notlarınız.
 
@@ -50,11 +51,11 @@ Zamanlama, içerik kadar önemlidir. Kırık bir merdiven basamağının aynı g
 
 ## Virginia, DC ve New York'ta kusur kuralları
 
-Büromuzun faaliyet gösterdiği yargı bölgelerinden ikisinde, karşı tarafın ihmalini kanıtlamak mücadelenin yalnızca yarısıdır. Virginia ve District of Columbia müterafik kusur (contributory negligence) kuralını uygular: Kendi dikkatsizliğiniz yaralanmaya herhangi bir ölçüde katkıda bulunduysa, savunma tarafı tazminat almanızı tamamen engelleyebilir. New York ise saf karşılaştırmalı kusur (pure comparative negligence) kuralını uygular; bu kural tazminatınızı kusur payınız oranında azaltır ama ortadan kaldırmaz. Bunun pratik sonuçlarını [Virginia ve DC'de müterafik kusurun nasıl işlediğini](/tr/virginia-ve-dcde-muterafik-kusur-kurali) anlattığımız yazımızda açıklıyoruz. Kısacası: Virginia ve DC'de savunma tarafının, kendi ihmalini çürütmeye harcadığı kadar emeği sizin ihmalinizi kanıtlamaya da harcamasını bekleyin.
+Büromuzun faaliyet gösterdiği yargı bölgelerinden ikisinde, karşı tarafın ihmalini kanıtlamak mücadelenin yalnızca yarısıdır. Virginia ve District of Columbia müterafik kusur (contributory negligence) kuralını uygular: Kendi dikkatsizliğiniz yaralanmaya herhangi bir ölçüde katkıda bulunduysa, savunma tarafı tazminat almanızı tamamen engelleyebilir. DC, bir motorlu taşıtın yayaya, bisikletliye veya motosikletliye çarptığı durumlarda daha yumuşak bir kural uygular. New York ise karşılaştırmalı kusur (comparative negligence) kuralını uygular; bu kural tazminatınızı kusur payınız oranında azaltır. Ancak 26 Mayıs 2026'da veya sonrasında açılan trafik kazası yaralanma davalarının çoğunda New York, [kusur payınız dava ettiğiniz kişilerin kusurundan büyükse](https://www.nysenate.gov/legislation/laws/CVP/1411) tazminatı tamamen engeller. Bunun pratik sonuçlarını [Virginia ve DC'de müterafik kusurun nasıl işlediğini](/tr/virginia-ve-dcde-muterafik-kusur-kurali) anlattığımız yazımızda açıklıyoruz. Kısacası: Virginia ve DC'de savunma tarafının, kendi ihmalini çürütmeye harcadığı kadar emeği sizin ihmalinizi kanıtlamaya da harcamasını bekleyin.
 
 ## Kanuna aykırılıktan doğan ihmal ve özel nitelikli davalılar
 
-Bazen özen standardını bir kanun belirler. Bir sürücü sizin gibi kişileri korumak için konmuş bir trafik kuralını ihlal ettiğinde ve bu ihlal, kuralın önlemeyi amaçladığı türden bir zarara yol açtığında, mahkemeler pek çok durumda ihlalin kendisini yükümlülük ihlalinin kanıtı sayar. Buna kanuna aykırılıktan doğan ihmal (negligence per se) denir. Bu kural tek başına davayı kazandırmaz, çünkü illiyet bağı ve zararın yine de kanıtlanması gerekir; ancak ihlal argümanını kolaylaştırır. Trafik kazası davaları çoğu zaman bu noktada belirlenir; polis tutanağına işlenen trafik cezasının bu kadar önemli olmasının nedeni de budur. [Otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) ekibimiz tutanağı tam olarak bu tür ayrıntılar açısından inceler.
+Bazen özen standardını bir kanun belirler. Bir sürücü sizin gibi kişileri korumak için konmuş bir trafik kuralını ihlal ettiğinde ve bu ihlal, kuralın önlemeyi amaçladığı türden bir zarara yol açtığında, mahkemeler pek çok durumda ihlalin kendisini yükümlülük ihlalinin kanıtı sayar. Buna kanuna aykırılıktan doğan ihmal (negligence per se) denir. Bu kural tek başına davayı kazandırmaz, çünkü illiyet bağı ve zararın yine de kanıtlanması gerekir; ancak ihlal argümanını kolaylaştırır. Trafik kazası davaları çoğu zaman bu noktada belirlenir; bu yüzden trafik cezasının nasıl sonuçlandığı önemlidir. Örneğin Virginia'da bir sürücünün trafik cezasında suçunu kabul etmesi, yaralanma davasında [delil olarak kullanılabilir](https://law.lis.virginia.gov/vacode/title8.01/chapter14/section8.01-418/); bu, sizin kabulünüz için de geçerlidir. [Otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) ekibimiz kaza tutanağını ve varsa trafik cezasını tam olarak bu tür ayrıntılar açısından inceler.
 
 Kamu kurumlarına, hastanelere ve ticari taşımacılara karşı açılan davaların her birinin kendine özgü incelikleri vardır; daha kısa bildirim süreleri veya bilirkişi onayı şartları bunlara örnektir. Davalının türünün stratejiyi ilk günden belirlemesinin nedeni de budur.
 
@@ -62,7 +63,7 @@ Kamu kurumlarına, hastanelere ve ticari taşımacılara karşı açılan davala
 
 Olanları hafızanızda tazeyken yazıya dökün. Tanıkların adlarını alın. Zaman içinde değişen yaralarınız da dahil her şeyi fotoğraflayın. Bir doktora görünün ve her belirtiyi anlatın. Her faturayı ve her kaydı saklayın. Ardından, herhangi bir sigorta şirketine kayıt altına alınan bir beyan (recorded statement) vermeden önce hukuki danışmanlık alın; çünkü savunma tarafı, kanıtlayamayacağınız unsuru tam da bu beyanda arayacaktır.
 
-Yaralanmanıza ilişkin olguların bir ihmal talebi oluşturup oluşturmadığından emin değilseniz, Capitol Law Partners ile yapacağınız bir görüşme hangi unsurların sağlam olduğunu ve hangilerinin güçlendirilmesi gerektiğini ortaya koyabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Yaralanmanıza ilişkin olguların bir ihmal talebi oluşturup oluşturmadığından emin değilseniz, [Washington, DC](/tr/locations/washington-dc) veya [New York](/tr/locations/new-york) ofisimizde yapacağınız bir görüşme hangi unsurların sağlam olduğunu ve hangilerinin güçlendirilmesi gerektiğini ortaya koyabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

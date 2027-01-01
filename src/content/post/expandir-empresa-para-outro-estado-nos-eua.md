@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-18T09:24:23.284-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Expandir a empresa para outro estado: passos jurídicos"
   description: >-
@@ -26,9 +27,9 @@ A expansão para vários estados é um projeto frequente da nossa área de [orie
 
 ## Passo 1: decida se precisa se registrar, e como
 
-Cada estado exige que empresas de fora que exercem atividade em seu território se registrem, um processo muitas vezes chamado de foreign qualification. Os estados definem a expressão de maneiras diferentes, e a maioria lista atividades que, isoladamente, não contam, como manter uma conta bancária, defender-se em um processo ou realizar uma transação isolada. Abrir um escritório, contratar funcionários que trabalhem lá ou manter estoque no estado geralmente ultrapassa esse limite.
+Cada estado exige que empresas de fora que exercem atividade em seu território se registrem, um processo muitas vezes chamado de foreign qualification. Os estados definem a expressão de maneiras diferentes, e a maioria lista atividades que, isoladamente, não contam, como manter uma conta bancária, defender-se em um processo ou realizar uma transação isolada. Abrir um escritório ou contratar funcionários que trabalhem lá geralmente ultrapassa esse limite. Manter estoque lá também pode ultrapassá-lo, dependendo do estado.
 
-O registro significa protocolar o pedido no órgão estadual de registro de empresas (na Virginia, a State Corporation Commission; em New York, o Department of State), nomear um agente registrado (registered agent) com endereço no estado e apresentar uma certidão de situação regular (good standing) do estado de origem. Alguns estados acrescentam exigências próprias. New York, por exemplo, exige que LLCs recém-constituídas e recém-registradas publiquem um aviso em jornais dentro de 120 dias, e a falta de publicação pode suspender a autorização da LLC para exercer atividades no estado.
+O registro significa protocolar o pedido no órgão estadual de registro de empresas (na Virginia, a State Corporation Commission; em New York, o Department of State), nomear um agente registrado (registered agent) com endereço no estado (opcional em New York, onde o Secretário de Estado recebe as citações em nome da empresa) e apresentar documentos do estado de origem, geralmente uma certidão de situação regular (good standing). Já a Virginia pede às LLCs cópias certificadas dos seus documentos de constituição. Alguns estados acrescentam exigências próprias. New York, por exemplo, exige que LLCs recém-constituídas e recém-registradas [publiquem um aviso em dois jornais e apresentem a comprovação dentro de 120 dias](https://www.nysenate.gov/legislation/laws/LLC/802). A LLC que perde esse prazo fica com a autorização para exercer atividades no estado suspensa até se regularizar.
 
 Deixar de se registrar tem consequências. Na maioria dos estados, uma empresa não registrada não pode propor uma ação nos tribunais desse estado até se registrar, e pode dever taxas atrasadas e penalidades. Seus contratos geralmente continuam válidos, mas fica mais difícil fazê-los valer.
 
@@ -46,13 +47,13 @@ Ter funcionários ou bens em um estado normalmente cria nexo para fins de impost
 
 ## Passo 3: ajuste as práticas trabalhistas ao novo estado
 
-O direito do trabalho é onde a expansão mais dá errado, porque as regras acompanham o local de trabalho do empregado. Um funcionário remoto que mora em outro estado geralmente está sujeito às regras de salário, licenças e avisos desse estado, mesmo que a sua sede fique em outro lugar.
+O direito do trabalho é onde a expansão mais dá errado, porque as regras acompanham o local de trabalho do empregado. Um funcionário remoto que trabalha a partir de outro estado geralmente está sujeito às regras de salário, licenças e avisos desse estado, mesmo que a sua sede fique em outro lugar.
 
-Revise as regras de salário mínimo e horas extras, licença remunerada por doença, periodicidade de pagamento, prazos para o pagamento final na rescisão, cartazes e avisos obrigatórios e leis de transparência salarial. New York, por exemplo, exige faixas salariais nos anúncios de vagas. As cláusulas restritivas também variam: a Virginia e Washington, DC limitam cláusulas de não concorrência para trabalhadores de menor remuneração, e outros estados vão além. Nosso artigo sobre [os passos jurídicos antes de contratar o primeiro funcionário](/pt/contratar-primeiro-funcionario-nos-eua-passos-legais) trata do básico da integração que se aplica em qualquer novo estado. Atualize o seu manual do funcionário com suplementos estaduais, em vez de depender de uma única política que não se encaixa em lugar nenhum.
+Revise as regras de salário mínimo e horas extras, licença remunerada por doença, periodicidade de pagamento, prazos para o pagamento final na rescisão, cartazes e avisos obrigatórios e leis de transparência salarial. Washington, DC e a Virginia exigem uma faixa salarial em todo anúncio de vaga, e New York a exige a partir de quatro funcionários. As cláusulas restritivas também variam, porque não existe uma proibição federal das cláusulas de não concorrência. DC as proíbe para empregados que ganham menos do que um limite anual, alto o bastante para abranger muitas pessoas bem remuneradas. A [Virginia](https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8/) as proíbe para empregados de menor remuneração, para a maioria de quem tem direito a horas extras e, em contratos novos, para muitos profissionais de saúde licenciados. Alguns estados vão além. Nosso artigo sobre [os passos jurídicos antes de contratar o primeiro funcionário](/pt/contratar-primeiro-funcionario-nos-eua-passos-legais) trata do básico da integração que se aplica em qualquer novo estado. Atualize o seu manual do funcionário com suplementos estaduais, em vez de depender de uma única política que não se encaixa em lugar nenhum.
 
 ## Passo 4: licenças, alvarás e contratos locais
 
-As licenças profissionais e setoriais geralmente são específicas de cada estado. Empreiteiros, prestadores de serviços de saúde, empresas de serviços financeiros e muitos outros negócios precisam de licença em cada estado onde operam. Cidades e condados também podem exigir uma licença geral de funcionamento, aprovação de zoneamento ou um alvará de ocupação para um novo local.
+As licenças profissionais e setoriais geralmente são específicas de cada estado. Empreiteiros, prestadores de serviços de saúde, empresas de serviços financeiros e muitos outros negócios geralmente precisam de licença em cada estado onde operam. Cidades e condados também podem exigir uma licença geral de funcionamento, aprovação de zoneamento ou um alvará de ocupação para um novo local.
 
 Revise os contratos que acompanham a expansão: a locação do escritório (atenção a garantias pessoais e a limites à cessão), os contratos com fornecedores locais e os contratos com clientes que definem a lei aplicável. Nossos advogados de [revisão de contratos e assessoria executiva](/pt/practice-area/key-services/contract-review-and-executive-counsel) podem revisar a locação de um novo local antes que você se comprometa.
 
@@ -60,7 +61,7 @@ Revise os contratos que acompanham a expansão: a locação do escritório (aten
 
 Uma ordem prática é: definir a estrutura, registrar a empresa, abrir as contas fiscais e de folha, contratar os seguros, assinar a locação e, por fim, contratar pessoas. Contratar antes do registro e da configuração da folha é o erro mais comum, porque cria obrigações em um estado onde você ainda não está preparado para cumpri-las. Se você está entrando nos EUA a partir do exterior, e não se expandindo entre estados, veja nosso guia sobre [como estruturar a entrada de uma empresa estrangeira no mercado americano](/pt/empresa-estrangeira-entrada-no-mercado-americano).
 
-Se a sua empresa vai abrir um escritório, contratar funcionários remotos ou vender para um novo estado, a Capitol Law Partners pode mapear os registros e as etapas de compliance na ordem certa. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se a sua empresa vai abrir um escritório, contratar funcionários remotos ou vender para um novo estado, a Capitol Law Partners pode mapear os registros e as etapas de compliance na ordem certa. Leve a lista dos estados e das pessoas que pretende contratar em cada um ao nosso escritório de [Herndon, Virginia](/pt/locations/herndon-va) ou de [New York](/pt/locations/new-york). [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

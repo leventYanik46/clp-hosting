@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-10-11T17:44:59.884-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Letter of Intent in an Acquisition: What Binds"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Is a letter of intent binding? Which LOI terms bind the parties in a business acquisition, what the LOI should cover, and the mistakes that cost sellers money.
 ---
-A letter of intent in a business acquisition is usually described as non-binding, and that is true of the headline terms: price, structure, and the promise to close. But almost every LOI also contains provisions that bind the parties the moment they sign, and courts have enforced promises to negotiate in good faith when the document's language supported them. So the honest answer to whether a letter of intent is binding is that parts of it are, and you choose which parts when you draft it. CLP's [mergers and acquisitions team](/practice-area/key-services/mergers-acquisitions-business-transactions) treats the LOI as the first real negotiation rather than a formality, because the terms set here are hard to move later.
+A letter of intent in a business acquisition is usually described as non-binding, and that is true of the headline terms: price, structure, and the promise to close. But almost every LOI also contains provisions that bind the parties the moment they sign, and courts in some states have enforced promises to negotiate in good faith when the document's language supported them. So the honest answer to whether a letter of intent is binding is that parts of it are, and you choose which parts when you draft it. CLP's [mergers and acquisitions team](/practice-area/key-services/mergers-acquisitions-business-transactions) treats the LOI as the first real negotiation rather than a formality, because the terms set here are hard to move later.
 
 ## Which parts of an LOI bind the parties
 
@@ -34,13 +35,13 @@ A well-drafted LOI says explicitly which sections are binding. The usual list:
 
 Everything else, including price, structure, working capital targets, and closing conditions, is normally labeled non-binding. The parties intend to be bound only by a definitive purchase agreement.
 
-The trap is language that cuts the other way. If the LOI says the parties agree to negotiate in good faith toward a definitive agreement consistent with its terms, some courts have read that as a binding obligation and have awarded damages when one party walked away for reasons unrelated to diligence or used the LOI to re-trade terms. Delaware and New York courts have both enforced good-faith negotiation obligations in the right circumstances. Draft that sentence deliberately or leave it out.
+The trap is language that cuts the other way. If the LOI says the parties agree to negotiate in good faith toward a definitive agreement consistent with its terms, the effect depends on the state whose law applies. Delaware's highest court has enforced such a promise and [allowed damages for the lost deal](https://courts.delaware.gov/opinions/download.aspx?ID=189780) in a case where one side insisted on very different terms and the parties would otherwise have reached an agreement. New York's highest court has [read a duty to negotiate in good faith](https://www.law.cornell.edu/nyctap/I09_0154.htm) into a signed agreement that left later documents open. The Supreme Court of Virginia, by contrast, treats it as [well settled](https://www.vacourts.gov/opinions/opnscvwp/1150522.pdf) that an agreement to negotiate later cannot be enforced, so do not rely on that promise there. Name the governing law, and draft that sentence deliberately or leave it out.
 
 ## What the non-binding terms should still cover
 
 Non-binding does not mean vague. The LOI is the moment when the seller has the most negotiating power: the buyer is enthusiastic, has not yet spent money on diligence, and may be competing with other possible buyers. After exclusivity begins, that power shifts to the buyer. Sellers who leave key economics for the purchase agreement usually get a worse version of them.
 
-So the LOI should state the price and how it is paid: cash at closing, seller financing, rollover equity, and any earnout, with the earnout's metric and period at least sketched. It should state the structure, asset purchase or stock purchase, and who bears the tax cost of that choice; our [asset purchase vs stock purchase](/asset-purchase-vs-stock-purchase) post explains why this belongs in the LOI. It should say whether the price assumes a normalized level of working capital and how the adjustment will work. It should outline any escrow or holdback, the amount and the period. It should sketch the indemnification basics: survival period, cap, and basket. It should name the key employees who must sign employment or consulting agreements as a closing condition. And it should set target dates for diligence completion, signing, and closing.
+So the LOI should state the price and how it is paid: cash at closing, seller financing, rollover equity, and any earnout, with the earnout's metric and period at least sketched. If the buyer will pay with an SBA 7(a) loan, the [lender rules](https://www.sba.gov/document/sop-50-10-lender-development-company-loan-programs) do not allow an earnout. The LOI should also state the structure, asset purchase or stock purchase, and who bears the tax cost of that choice; our [asset purchase vs stock purchase](/asset-purchase-vs-stock-purchase) post explains why this belongs in the LOI. It should say whether the price assumes a normalized level of working capital and how the adjustment will work. It should outline any escrow or holdback, the amount and the period. It should sketch the indemnification basics: survival period, cap, and basket. It should name the key employees who must sign employment or consulting agreements as a closing condition. And it should set target dates for diligence completion, signing, and closing.
 
 An LOI that addresses these in a page or two saves weeks of purchase agreement negotiation, because counsel is documenting agreed terms rather than discovering disagreements.
 
@@ -64,7 +65,7 @@ The fourth is ignoring the LOI's own expiration. Many LOIs lapse automatically o
 
 Once the LOI is signed, the buyer sends a diligence request list and the seller opens a data room. Our [due diligence guide for buyers](/due-diligence-checklist-buying-a-business) describes what that review covers. In parallel, the buyer's counsel drafts the purchase agreement from the LOI's terms. If the LOI was specific, the first draft should look familiar; if it was not, the first draft is where the real negotiation starts, with the seller now locked into exclusivity. Our [contract drafting, review, and negotiation](/practice-area/key-services/contract-drafting-review-negotiation) practice handles both the LOI and the definitive documents so the two stay consistent.
 
-If you have received or are preparing a letter of intent for a business sale or purchase, a consultation with Capitol Law Partners can identify which terms bind you and which ones should be settled now. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you have received or are preparing a letter of intent for a business sale or purchase, a consultation at our [Herndon, Virginia](/locations/herndon-va) or [New York](/locations/new-york) office can identify which terms bind you and which ones should be settled now. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

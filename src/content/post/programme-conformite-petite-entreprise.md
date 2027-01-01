@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-attorney-desk.jpg
 publishDate: 2026-10-03T10:47:04.864-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Programme de conformité en petite entreprise : l'essentiel"
   description: >-
@@ -22,17 +23,17 @@ seo:
 ---
 Le programme de conformité (compliance program) d'une petite entreprise n'exige pas de service de conformité. Il exige un responsable désigné, des règles écrites adaptées à vos risques réels, des formations dont on se souvient, un moyen sûr de signaler les problèmes et l'habitude de corriger ce que vous découvrez. Ce sont les mêmes éléments que les procureurs fédéraux et les régulateurs recherchent dans une grande entreprise. La différence est une question d'échelle : une société de 40 personnes peut les couvrir avec quelques politiques, un dirigeant responsable et une courte formation annuelle.
 
-Pourquoi s'en préoccuper avant que quelque chose ne tourne mal ? Parce qu'un programme qui fonctionne change l'issue le jour où cela arrive. Il détecte les problèmes plus tôt, il constitue une preuve de bonne foi si une agence se manifeste, et il répond aux questions de conformité que les clients, les prêteurs et les investisseurs posent désormais dans leurs questionnaires. Notre [pratique de conformité juridique et de gestion des risques](/fr/practice-area/key-services/risk-management-and-legal-compliance) met en place ces programmes pour les entreprises dont les règles informelles ne suffisent plus.
+Pourquoi s'en préoccuper avant que quelque chose ne tourne mal ? Parce qu'un programme qui fonctionne peut changer l'issue le jour où cela arrive. Il détecte les problèmes plus tôt, il peut servir de preuve de bonne foi si une agence se manifeste, et il répond aux questions de conformité que les clients, les prêteurs et les investisseurs posent désormais dans leurs questionnaires. Notre [pratique de conformité juridique et de gestion des risques](/fr/practice-area/key-services/risk-management-and-legal-compliance) met en place ces programmes pour les entreprises dont les règles informelles ne suffisent plus.
 
 ## Les éléments qu'attendent les lignes directrices fédérales
 
-Le cadre le plus souvent cité est la norme des U.S. Sentencing Guidelines (lignes directrices fédérales en matière de peines) relative à un programme efficace de conformité et d'éthique (section 8B2.1). Elle s'applique formellement lorsqu'une organisation est condamnée pour une infraction fédérale, mais les régulateurs et les grands clients l'utilisent comme référence générale. Concrètement, elle attend :
+Le cadre le plus souvent cité est la norme des U.S. Sentencing Guidelines (lignes directrices fédérales en matière de peines) relative à un programme efficace de conformité et d'éthique ([section 8B2.1](https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-8)). Elle s'applique formellement lorsqu'une organisation est condamnée pour une infraction fédérale, mais les régulateurs et les grands clients l'utilisent comme référence générale. Concrètement, elle attend :
 
 - Des normes et procédures écrites conçues pour prévenir et détecter les comportements fautifs.
 - Une direction qui connaît le programme et le supervise, avec une personne précise chargée de le faire fonctionner au quotidien.
 - Une vigilance raisonnable pour ne pas confier de postes d'autorité à des personnes ayant des antécédents de comportements fautifs.
 - Une formation et une communication adaptées au rôle de chacun.
-- Un suivi et des audits, ainsi qu'un moyen de signaler des préoccupations sans crainte de représailles, y compris de manière anonyme.
+- Un suivi et des audits, ainsi qu'un moyen connu de tous de signaler des préoccupations sans crainte de représailles, qui peut permettre des signalements anonymes ou confidentiels.
 - Une application cohérente, avec des sanctions disciplinaires en cas de violation et une reconnaissance des bons comportements.
 - Un plan de réponse lorsqu'un comportement fautif est découvert, comprenant des changements pour éviter qu'il ne se reproduise.
 
@@ -49,7 +50,7 @@ Choisissez une personne dotée d'une autorité suffisante pour obtenir des répo
 Gardez-les courtes et précises. Un ensemble type pour une entreprise en croissance couvre un code de conduite, la lutte contre le harcèlement et les discriminations, les pratiques en matière de salaires et de durée du travail, la confidentialité et la sécurité des données, les conflits d'intérêts, les cadeaux et les frais, et la conservation des documents. Ajoutez des politiques sectorielles lorsqu'elles s'appliquent : règles anti-rétrocommissions (anti-kickback) dans la santé, contrôle des exportations pour certaines technologies ou intégrité des marchés publics pour les titulaires de contrats publics.
 
 ### Formation
-Une formation courte et adaptée à chaque fonction vaut mieux qu'une longue vidéo annuelle. Les managers doivent savoir comment traiter une plainte. Les commerciaux doivent savoir ce qu'ils peuvent promettre par écrit. Les équipes financières doivent savoir reconnaître une fraude au paiement.
+Une formation courte et adaptée à chaque fonction vaut mieux qu'une longue vidéo annuelle. Certaines formations sont toutefois imposées par la loi : l'État de New York, par exemple, oblige chaque employeur à [former chaque année tous ses salariés](https://www.nysenate.gov/legislation/laws/LAB/201-G) à la prévention du harcèlement sexuel. Les managers doivent savoir comment traiter une plainte. Les commerciaux doivent savoir ce qu'ils peuvent promettre par écrit. Les équipes financières doivent savoir reconnaître une fraude au paiement.
 
 ### Canal de signalement
 Donnez aux salariés un moyen de faire part de leurs préoccupations en dehors de leur ligne hiérarchique, par exemple une adresse e-mail dédiée surveillée par le responsable de la conformité ou un service externe de ligne d'alerte. Indiquez clairement que les représailles sont interdites, et tenez parole. De nombreuses plaintes pour représailles naissent de la réaction d'un manager face à une plainte, et non du problème initial.

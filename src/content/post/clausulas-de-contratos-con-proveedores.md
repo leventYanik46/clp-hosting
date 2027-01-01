@@ -12,6 +12,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T08:34:20.594-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Contratos con proveedores: cláusulas clave antes de firmar"
   description: >-
@@ -36,13 +37,13 @@ Una cláusula de limitación de responsabilidad fija un tope a lo que cualquiera
 
 ## Indemnización y seguros
 
-La indemnización traslada el costo de las reclamaciones de terceros. Si el producto del proveedor infringe la patente de alguien, o uno de sus empleados lesiona a un visitante, una cláusula de indemnización obliga al proveedor a defender y pagar la reclamación. Revise a quién cubre (a usted, a sus afiliadas, a sus directivos), qué activa la obligación (negligencia, incumplimiento, infracción, violación de la ley) y cómo funciona la defensa, incluido quién elige a los abogados y quién aprueba un acuerdo transaccional.
+La indemnización traslada el costo de las reclamaciones de terceros. Si el producto del proveedor infringe la patente de alguien, o uno de sus empleados lesiona a un visitante, una cláusula de indemnización puede obligar al proveedor a defenderle y a pagar la reclamación. Revise a quién cubre (a usted, a sus afiliadas, a sus directivos), qué activa la obligación (negligencia, incumplimiento, infracción, violación de la ley) y cómo funciona la defensa, incluido quién elige a los abogados y quién aprueba un acuerdo transaccional.
 
 Una indemnización vale solo lo que el proveedor pueda pagar, y por eso importan los seguros. Pida constancia de una cobertura acorde con el riesgo: responsabilidad civil general, responsabilidad civil profesional para los prestadores de servicios, seguro de ciberriesgos para cualquiera que maneje sus datos y seguro de accidentes de trabajo (workers' compensation) para los proveedores cuyo personal trabaje en sus instalaciones. Pida que se le incluya como asegurado adicional (additional insured) cuando corresponda y exija que se le notifique si la cobertura se cancela.
 
 ## Seguridad de datos, privacidad y derechos de auditoría
 
-Si un proveedor almacena o procesa datos personales o información confidencial de su negocio, o puede acceder a ellos, el contrato debe fijar estándares mínimos de seguridad, limitar el uso de sus datos a la prestación del servicio, exigir un aviso inmediato ante un incidente de seguridad y definir quién gestiona y paga la respuesta a una filtración. Todos los estados de EE. UU. tienen una ley de notificación de filtraciones de datos, y la obligación de notificar a las personas afectadas suele recaer en la empresa dueña de los datos, no en el proveedor que los perdió. El contrato es la vía para recuperar esos costos.
+Si un proveedor almacena o procesa datos personales o información confidencial de su negocio, o puede acceder a ellos, el contrato debe fijar estándares mínimos de seguridad, limitar el uso de sus datos a la prestación del servicio, exigir un aviso inmediato ante un incidente de seguridad y definir quién gestiona y paga la respuesta a una filtración. Todos los estados de EE. UU. [tienen una ley de notificación de filtraciones de datos](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business), y la obligación de notificar a las personas afectadas suele recaer en la empresa dueña de los datos, no en el proveedor que los perdió. El contrato es la vía para recuperar esos costos.
 
 Los derechos de auditoría le permiten verificar el cumplimiento mediante cuestionarios, informes de auditoría independientes como SOC 2 o revisiones en el sitio para los proveedores de alto riesgo. Si opera en un sector regulado, verifique si su regulador espera un nivel específico de supervisión de proveedores y asegúrese de que el contrato le dé el acceso necesario para ejercerla. Exija que el proveedor traslade las mismas obligaciones a sus subcontratistas.
 
@@ -65,7 +66,7 @@ No necesita renegociar todos los acuerdos. Clasifique a los proveedores según l
 
 Para la redacción y la negociación en sí, nuestros abogados de [revisión de contratos y asesoría ejecutiva](/es/practice-area/key-services/contract-review-and-executive-counsel) pueden hacer observaciones al contrato del proveedor y proponer posiciones alternativas que permitan cerrar el trato sin renunciar a las protecciones importantes. Una [evaluación de riesgos legales](/es/evaluacion-de-riesgos-legales-para-empresas) más amplia también es una buena forma de identificar qué contratos con proveedores necesitan atención primero.
 
-Si está por firmar o renovar un contrato con un proveedor que afecta sus datos, sus operaciones o a sus clientes, Capitol Law Partners puede revisar las cláusulas de riesgo antes de que usted se comprometa. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si está por firmar o renovar un contrato con un proveedor que afecta sus datos, sus operaciones o a sus clientes, pida a nuestra [oficina de Washington, DC](/es/locations/washington-dc) que revise las cláusulas de riesgo antes de comprometerse. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

@@ -12,6 +12,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T08:34:20.594-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Vendor Contract Risk: Clauses to Review Before Signing"
   description: >-
@@ -36,13 +37,13 @@ A limitation of liability clause caps how much either party can recover, usually
 
 ## Indemnification and insurance
 
-Indemnification shifts the cost of third-party claims. If the vendor's product infringes someone's patent, or its employee injures a visitor, an indemnity clause makes the vendor defend and pay the claim. Check who is covered (you, your affiliates, your officers), what triggers the obligation (negligence, breach, infringement, violation of law), and how the defense works, including who picks the lawyers and who approves a settlement.
+Indemnification shifts the cost of third-party claims. If the vendor's product infringes someone's patent, or its employee injures a visitor, an indemnity clause can make the vendor defend and pay the claim. Check who is covered (you, your affiliates, your officers), what triggers the obligation (negligence, breach, infringement, violation of law), and how the defense works, including who picks the lawyers and who approves a settlement.
 
 An indemnity is only worth what the vendor can pay, which is why insurance matters. Ask for proof of coverage that matches the risk: general liability, professional liability for service providers, cyber liability for anyone handling your data, and workers' compensation for vendors whose staff work on your premises. Ask to be named as an additional insured where it fits, and require notice if coverage is canceled.
 
 ## Data security, privacy, and audit rights
 
-If a vendor stores, processes, or can reach personal data or confidential business information, the contract should set minimum security standards, limit use of your data to providing the service, require prompt notice of a security incident, and spell out who handles and pays for breach response. Every U.S. state has a data breach notification law, and the duty to notify affected people usually falls on the business that owns the data, not on the vendor that lost it. The contract is how you recover those costs.
+If a vendor stores, processes, or can reach personal data or confidential business information, the contract should set minimum security standards, limit use of your data to providing the service, require prompt notice of a security incident, and spell out who handles and pays for breach response. Every U.S. state [has a data breach notification law](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business), and the duty to notify affected people usually falls on the business that owns the data, not on the vendor that lost it. The contract is how you recover those costs.
 
 Audit rights let you verify compliance through questionnaires, independent audit reports such as SOC 2, or on-site review for high-risk vendors. If you are in a regulated industry, check whether your regulator expects a specific level of vendor oversight, and make sure the contract gives you the access to provide it. Require the vendor to pass the same obligations down to its subcontractors.
 
@@ -65,7 +66,7 @@ You do not need to renegotiate every agreement. Rank vendors by what a failure w
 
 For the drafting and negotiation itself, our [contract review and executive counsel](/practice-area/key-services/contract-review-and-executive-counsel) attorneys can mark up vendor paper and propose fallback positions that close deals without giving up the protections that matter. A broader [legal risk assessment](/legal-risk-assessment-for-business) is also a good way to find which vendor agreements need attention first.
 
-If you are about to sign or renew a vendor agreement that touches your data, operations, or customers, Capitol Law Partners can review the risk terms before you commit. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are about to sign or renew a vendor agreement that touches your data, operations, or customers, have its risk terms reviewed at our [Washington, DC office](/locations/washington-dc) before you commit. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/neighborhood-aerial.jpg
 publishDate: 2026-10-07T14:11:01.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Locação triple net ou locação bruta: quem paga o quê"
   description: >-
@@ -24,9 +25,9 @@ Um aluguel anunciado mais baixo pode custar mais do que um mais alto, dependendo
 
 ## O que a locação triple net transfere ao locatário
 
-Os três "nets" são os impostos imobiliários, o seguro do imóvel e as despesas operacionais, normalmente chamadas de manutenção das áreas comuns (common area maintenance, ou CAM). O locatário paga a sua quota proporcional, calculada dividindo a metragem do locatário pela área locável do prédio. O locador estima antecipadamente as despesas do ano, cobra mensalmente junto com o aluguel-base e, depois do fim do ano, faz a conciliação com os custos reais, enviando ao locatário uma cobrança pela diferença ou um crédito pelo que foi pago a mais.
+Os três "nets" são os impostos imobiliários, o seguro do imóvel e as despesas operacionais, normalmente chamadas de manutenção das áreas comuns (common area maintenance, ou CAM). O locatário paga a sua quota proporcional, calculada dividindo a metragem do locatário pela área locável do prédio. O locador estima antecipadamente as despesas do ano, cobra mensalmente junto com o aluguel-base e, depois do fim do ano, faz a conciliação com os custos reais, enviando ao locatário uma cobrança pela diferença ou um crédito pelo que foi pago a mais. Em Manhattan, ao sul da 96th Street, verifique também o [imposto municipal sobre aluguéis comerciais (commercial rent tax)](https://www.nyc.gov/site/finance/business/business-commercial-rent-tax-crt.page): ele pode incidir quando o aluguel anual chega a US$ 250.000, embora um crédito possa isentar empresas menores, e os impostos ou o seguro que você paga em nome do locador [contam como aluguel](https://www.nyc.gov/assets/finance/downloads/pdf/commercial_rent/cr-a-instructions-2025-26.pdf).
 
-Em um prédio com um único locatário, o contrato muitas vezes é "absolute net", o que significa que o locatário também cuida diretamente do telhado, da estrutura e dos reparos de capital. Em um prédio com vários locatários, o locador executa os serviços e repassa o custo. De qualquer forma, o custo total de ocupação do locatário é o aluguel-base mais um número que só o locador controla, e é por isso que a definição de despesas operacionais é a seção mais negociada de uma locação net. O nosso trabalho em [aquisições, locação e desenvolvimento de imóveis](/pt/practice-area/key-services/property-acquisitions-leasing-development), do lado do locatário, dedica mais tempo a essa definição do que ao aluguel.
+Em um prédio com um único locatário, o contrato muitas vezes é "absolute net", o que significa que o locatário também cuida diretamente do telhado, da estrutura e dos reparos de capital. Em um prédio com vários locatários, o locador executa os serviços e repassa o custo. De qualquer forma, o custo total de ocupação do locatário é o aluguel-base mais um número que o locatário não controla, e é por isso que a definição de despesas operacionais é a seção mais negociada de uma locação net. O nosso trabalho em [aquisições, locação e desenvolvimento de imóveis](/pt/practice-area/key-services/property-acquisitions-leasing-development), do lado do locatário, dedica mais tempo a essa definição do que ao aluguel.
 
 ## Como funciona a locação bruta
 
@@ -54,7 +55,7 @@ São pedidos rotineiros. Um locador que recusa todos eles está dizendo algo sob
 
 A locação net serve para o locatário que quer um aluguel-base menor, consegue orçar encargos variáveis e tem equipe para revisar as conciliações. A locação bruta serve para o locatário que valoriza um número fixo e está disposto a pagar um prêmio por isso. Quem ocupa sozinho um prédio independente quase sempre vai enfrentar uma locação net e deve tratar o estado do telhado, da climatização (HVAC) e do estacionamento como parte do aluguel. Antes de escolher, leia a nossa lista das outras [cláusulas de locação comercial que vale a pena negociar](/pt/clausulas-de-locacao-comercial-para-negociar), porque a estrutura de despesas interage com o aluguel da renovação, com a verba para benfeitorias e com qualquer [fiança pessoal](/pt/fianca-pessoal-em-locacao-comercial) que o locador peça.
 
-Se você está comparando propostas de locação com estruturas de despesas diferentes, uma consulta com a Capitol Law Partners pode colocá-las na mesma base de comparação e apontar a redação dos repasses que vai custar caro mais tarde. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está comparando propostas de locação com estruturas de despesas diferentes, uma consulta no nosso [escritório de New York](/pt/locations/new-york) pode colocá-las na mesma base de comparação e apontar a redação dos repasses que vai custar caro mais tarde. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

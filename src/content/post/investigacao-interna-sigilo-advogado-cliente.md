@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-10-15T11:50:59.734-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sigilo advogado-cliente em investigações internas"
   description: >-
@@ -29,12 +30,12 @@ Estruturar revisões dessa forma é parte central de como nossa [área de gestã
 Duas doutrinas distintas entram em jogo.
 
 ### Sigilo advogado-cliente
-No caso de uma empresa, o precedente principal é Upjohn Co. v. United States, em que a Suprema Corte decidiu que o sigilo pode abranger comunicações entre os advogados da empresa e funcionários de qualquer nível, quando esses funcionários fornecem ao advogado as informações necessárias para aconselhar a empresa. Por isso, as entrevistas conduzidas pelo advogado e os memorandos em que ele relata conclusões jurídicas podem estar protegidos pelo sigilo.
+No caso de uma empresa, o principal precedente federal é Upjohn Co. v. United States, em que a Suprema Corte decidiu que o sigilo pode abranger comunicações entre os advogados da empresa e funcionários de qualquer nível, quando esses funcionários fornecem ao advogado as informações necessárias para aconselhar a empresa. Por isso, as entrevistas conduzidas pelo advogado e os memorandos em que ele relata conclusões jurídicas podem estar protegidos pelo sigilo. Essa é a regra federal. Quando um pedido em ação civil se baseia em lei estadual, valem em regra [as normas de sigilo do próprio estado](https://www.law.cornell.edu/rules/fre/rule_501), mesmo em tribunal federal, e elas podem ser mais restritas.
 
 O sigilo pertence à empresa, e não aos funcionários entrevistados. É a empresa que decide se o mantém ou se renuncia a ele, inclusive ao compartilhar conclusões com um órgão regulador.
 
 ### Proteção do work product
-Documentos preparados em antecipação a um litígio, por uma parte ou para ela, ou por seus representantes, são protegidos como work product (o produto do trabalho do advogado) pela Federal Rule of Civil Procedure 26(b)(3) e por regras estaduais semelhantes. As impressões mentais e as teses jurídicas do advogado recebem a proteção mais forte. O work product pode se aplicar mesmo onde o sigilo não se aplica, por exemplo a materiais que um consultor prepara sob a orientação do advogado quando já se espera razoavelmente um litígio.
+Documentos preparados em antecipação a um litígio, por uma parte ou para ela, ou por seus representantes, são protegidos como work product (o produto do trabalho do advogado) pela [Federal Rule of Civil Procedure 26(b)(3)](https://www.law.cornell.edu/rules/frcp/rule_26) e por regras estaduais semelhantes. A proteção não é absoluta: o tribunal pode determinar a entrega desses documentos se a parte contrária demonstrar uma necessidade substancial e não puder obter o equivalente por outro meio sem dificuldade excessiva. As impressões mentais e as teses jurídicas do advogado recebem a proteção mais forte. O work product pode se aplicar mesmo onde o sigilo não se aplica, por exemplo a materiais que um consultor prepara sob a orientação do advogado quando já se espera razoavelmente um litígio.
 
 O que nenhuma das duas doutrinas protege são os fatos. Se um funcionário conta ao advogado que faturas foram antedatadas, a empresa não pode se recusar a revelar que as faturas foram antedatadas. Ela pode proteger a conversa, não o acontecimento.
 
@@ -62,7 +63,7 @@ A maioria dos problemas de sigilo vem de comportamentos comuns:
 - Usar as conclusões da investigação como defesa. Se a empresa alega que agiu de boa-fé por causa do que o advogado constatou, pode ter de apresentar o que o advogado constatou.
 - Deixar que as anotações das entrevistas pareçam transcrições literais. Anotações que refletem a análise do advogado são um work product mais forte do que um registro palavra por palavra.
 - Discutir as conclusões em um canal de chat amplo ou em uma troca de e-mails que inclua pessoas de fora do grupo que precisa saber.
-- Enviar o relatório a um órgão regulador sem um acordo escrito sobre o seu uso. A maioria dos tribunais federais rejeita a ideia de que a divulgação ao governo implica renúncia ao sigilo apenas em relação ao governo, de modo que uma única divulgação também pode abrir a porta para autores de ações privadas.
+- Enviar o relatório a um órgão regulador supondo que ninguém mais poderá obtê-lo. A maioria dos tribunais federais [rejeita a ideia](https://cdn.ca9.uscourts.gov/datastore/opinions/2012/04/17/11-71844.pdf) de que a divulgação ao governo implica renúncia ao sigilo apenas em relação ao governo, de modo que uma única divulgação também pode abrir a porta para autores de ações privadas. Não conte com um acordo de confidencialidade com o órgão para evitar isso.
 
 ## Questões práticas para decidir cedo
 

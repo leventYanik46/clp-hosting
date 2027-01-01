@@ -12,6 +12,7 @@ tags:
   - Contracts
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T08:34:20.594-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Tedarikçi Sözleşmesi: İmzadan Önce İncelenecek Maddeler"
   description: >-
@@ -36,13 +37,13 @@ Sorumluluğu sınırlandırma maddesi, taraflardan her birinin talep edebileceğ
 
 ## Tazmin ve sigorta
 
-Tazmin hükmü, üçüncü kişilerden gelen taleplerin maliyetini diğer tarafa aktarır. Tedarikçinin ürünü birinin patentini ihlal ederse ya da çalışanı bir ziyaretçiyi yaralarsa, tazmin maddesi tedarikçiyi bu talebe karşı savunma yapmaya ve bedelini ödemeye zorlar. Kimlerin kapsamda olduğunu (siz, iştirakleriniz, yöneticileriniz), yükümlülüğü neyin tetiklediğini (ihmal, sözleşme ihlali, fikri mülkiyet ihlali, mevzuata aykırılık) ve avukatları kimin seçeceği ile bir sulhü kimin onaylayacağı da dahil olmak üzere savunmanın nasıl yürüyeceğini kontrol edin.
+Tazmin hükmü, üçüncü kişilerden gelen taleplerin maliyetini diğer tarafa aktarır. Tedarikçinin ürünü birinin patentini ihlal ederse ya da çalışanı bir ziyaretçiyi yaralarsa, tazmin maddesi tedarikçiyi bu talebe karşı savunma yapmakla ve bedelini ödemekle yükümlü kılabilir. Kimlerin kapsamda olduğunu (siz, iştirakleriniz, yöneticileriniz), yükümlülüğü neyin tetiklediğini (ihmal, sözleşme ihlali, fikri mülkiyet ihlali, mevzuata aykırılık) ve avukatları kimin seçeceği ile bir sulhü kimin onaylayacağı da dahil olmak üzere savunmanın nasıl yürüyeceğini kontrol edin.
 
 Bir tazmin taahhüdü ancak tedarikçinin ödeyebileceği kadar değerlidir; sigortanın önemi de buradan gelir. Riske uygun teminatın belgelenmesini isteyin: genel sorumluluk sigortası, hizmet sağlayıcılar için mesleki sorumluluk sigortası, verilerinizi işleyen herkes için siber sorumluluk sigortası ve personeli işyerinizde çalışan tedarikçiler için iş kazası sigortası (workers' compensation). Uygun olduğu durumlarda poliçede ek sigortalı (additional insured) olarak gösterilmeyi talep edin ve teminatın iptal edilmesi halinde size bildirim yapılmasını şart koşun.
 
 ## Veri güvenliği, gizlilik ve denetim hakları
 
-Bir tedarikçi kişisel verileri veya gizli ticari bilgileri saklıyor, işliyor ya da bunlara erişebiliyorsa, sözleşme asgari güvenlik standartlarını belirlemeli, verilerinizin kullanımını hizmetin sunulmasıyla sınırlamalı, bir güvenlik olayının derhal bildirilmesini şart koşmalı ve ihlale müdahaleyi kimin yürüteceğini ve masraflarını kimin karşılayacağını açıkça düzenlemelidir. ABD'nin her eyaletinde bir veri ihlali bildirim yasası vardır ve etkilenen kişileri bilgilendirme yükümlülüğü genellikle veriyi kaybeden tedarikçiye değil, verinin sahibi olan işletmeye düşer. Bu maliyetleri geri almanın yolu sözleşmedir.
+Bir tedarikçi kişisel verileri veya gizli ticari bilgileri saklıyor, işliyor ya da bunlara erişebiliyorsa, sözleşme asgari güvenlik standartlarını belirlemeli, verilerinizin kullanımını hizmetin sunulmasıyla sınırlamalı, bir güvenlik olayının derhal bildirilmesini şart koşmalı ve ihlale müdahaleyi kimin yürüteceğini ve masraflarını kimin karşılayacağını açıkça düzenlemelidir. ABD'nin her eyaletinde [bir veri ihlali bildirim yasası vardır](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business) ve etkilenen kişileri bilgilendirme yükümlülüğü genellikle veriyi kaybeden tedarikçiye değil, verinin sahibi olan işletmeye düşer. Bu maliyetleri geri almanın yolu sözleşmedir.
 
 Denetim hakları; soru formları, SOC 2 gibi bağımsız denetim raporları veya yüksek riskli tedarikçiler için yerinde inceleme yoluyla uyumu doğrulamanızı sağlar. Düzenlemeye tabi bir sektördeyseniz, düzenleyici kurumunuzun belirli bir düzeyde tedarikçi gözetimi bekleyip beklemediğini kontrol edin ve sözleşmenin bu gözetimi sağlamanız için gereken erişimi size tanıdığından emin olun. Tedarikçinin aynı yükümlülükleri alt yüklenicilerine de yansıtmasını şart koşun.
 
@@ -65,7 +66,7 @@ Her sözleşmeyi yeniden müzakere etmeniz gerekmez. Tedarikçileri bir aksaklı
 
 Taslak hazırlama ve müzakere sürecinin kendisi için [sözleşme incelemesi ve yönetici danışmanlığı](/tr/practice-area/key-services/contract-review-and-executive-counsel) avukatlarımız tedarikçi sözleşmeleri üzerinde değişiklik önerileri hazırlayabilir ve önemli korumalardan vazgeçmeden anlaşmanın kapanmasını sağlayacak alternatif pozisyonlar önerebilir. Daha kapsamlı bir [hukuki risk değerlendirmesi](/tr/isletmeler-icin-hukuki-risk-degerlendirmesi) de hangi tedarikçi sözleşmelerinin öncelikle ele alınması gerektiğini belirlemenin iyi bir yoludur.
 
-Verilerinizi, operasyonlarınızı veya müşterilerinizi etkileyen bir tedarikçi sözleşmesini imzalamak ya da yenilemek üzereyseniz, Capitol Law Partners taahhüt altına girmeden önce risk hükümlerini inceleyebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Verilerinizi, operasyonlarınızı veya müşterilerinizi etkileyen bir tedarikçi sözleşmesini imzalamak ya da yenilemek üzereyseniz, taahhüt altına girmeden önce risk hükümlerini [Washington, DC ofisimize](/tr/locations/washington-dc) inceletin. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

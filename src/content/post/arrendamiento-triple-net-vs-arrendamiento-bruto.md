@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/neighborhood-aerial.jpg
 publishDate: 2026-10-07T14:11:01.684-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Arrendamiento triple net vs. bruto: quién paga qué"
   description: >-
@@ -24,9 +25,9 @@ Una renta cotizada más baja puede costar más que una más alta, según la estr
 
 ## Qué traslada al inquilino un arrendamiento triple net
 
-Los tres "net" son los impuestos inmobiliarios, el seguro de la propiedad y los gastos operativos, que suelen llamarse mantenimiento de áreas comunes o CAM (common area maintenance). El inquilino paga su parte proporcional, que se calcula dividiendo la superficie que ocupa entre el área rentable del edificio. El arrendador estima por adelantado los gastos del año, los factura mensualmente junto con la renta base y, después del cierre del año, los concilia con los costos reales: le envía al inquilino una factura por la diferencia o un crédito por lo pagado de más.
+Los tres "net" son los impuestos inmobiliarios, el seguro de la propiedad y los gastos operativos, que suelen llamarse mantenimiento de áreas comunes o CAM (common area maintenance). El inquilino paga su parte proporcional, que se calcula dividiendo la superficie que ocupa entre el área rentable del edificio. El arrendador estima por adelantado los gastos del año, los factura mensualmente junto con la renta base y, después del cierre del año, los concilia con los costos reales: le envía al inquilino una factura por la diferencia o un crédito por lo pagado de más. En Manhattan, al sur de la calle 96, revise también el [impuesto municipal sobre la renta comercial (commercial rent tax)](https://www.nyc.gov/site/finance/business/business-commercial-rent-tax-crt.page): puede aplicarse cuando la renta anual llega a $250,000, aunque un crédito puede eximir a los negocios más pequeños, y los impuestos o el seguro que usted paga por cuenta del arrendador [cuentan como renta](https://www.nyc.gov/assets/finance/downloads/pdf/commercial_rent/cr-a-instructions-2025-26.pdf).
 
-En un edificio de un solo inquilino, el arrendamiento suele ser "absolute net", lo que significa que el inquilino también se encarga directamente del techo, la estructura y las reparaciones de capital. En un edificio con varios inquilinos, el arrendador hace las obras y traslada el costo. En cualquier caso, el costo total de ocupación del inquilino es la renta base más una cifra que solo controla el arrendador, y por eso la definición de gastos operativos es la sección más negociada de un arrendamiento net. Cuando asesoramos al inquilino desde nuestra práctica de [adquisiciones, arrendamiento y desarrollo de propiedades](/es/practice-area/key-services/property-acquisitions-leasing-development), dedicamos más tiempo a esa definición que a la renta.
+En un edificio de un solo inquilino, el arrendamiento suele ser "absolute net", lo que significa que el inquilino también se encarga directamente del techo, la estructura y las reparaciones de capital. En un edificio con varios inquilinos, el arrendador hace las obras y traslada el costo. En cualquier caso, el costo total de ocupación del inquilino es la renta base más una cifra que el inquilino no controla, y por eso la definición de gastos operativos es la sección más negociada de un arrendamiento net. Cuando asesoramos al inquilino desde nuestra práctica de [adquisiciones, arrendamiento y desarrollo de propiedades](/es/practice-area/key-services/property-acquisitions-leasing-development), dedicamos más tiempo a esa definición que a la renta.
 
 ## Cómo funciona un arrendamiento bruto
 
@@ -54,7 +55,7 @@ Son solicitudes habituales. Un arrendador que las rechaza todas le está diciend
 
 Un arrendamiento net conviene al inquilino que quiere una renta base más baja, puede presupuestar cargos variables y tiene personal para revisar las conciliaciones. Un arrendamiento bruto conviene al inquilino que valora una cifra fija y está dispuesto a pagar una prima por ella. Quien ocupa como único inquilino un edificio independiente casi siempre tendrá un arrendamiento net y debería considerar el estado del techo, del sistema de climatización (HVAC) y del estacionamiento como parte de la renta. Antes de elegir, lea nuestra lista de las demás [cláusulas del arrendamiento comercial que conviene negociar](/es/clausulas-de-arrendamiento-comercial-a-negociar), porque la estructura de gastos interactúa con la renta de renovación, la asignación para mejoras y cualquier [garantía personal](/es/garantia-personal-en-arrendamiento-comercial) que pida el arrendador.
 
-Si está comparando propuestas de arrendamiento con distintas estructuras de gastos, una consulta con Capitol Law Partners puede ponerlas en igualdad de condiciones y señalar la redacción sobre gastos trasladados que le costará dinero más adelante. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si está comparando propuestas de arrendamiento con distintas estructuras de gastos, una consulta en nuestra [oficina de New York](/es/locations/new-york) puede ponerlas en igualdad de condiciones y señalar la redacción sobre gastos trasladados que le costará dinero más adelante. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

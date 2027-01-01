@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-10-03T15:19:06.577-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ticari Kira Sözleşmesinde Pazarlık Edilecek Şartlar"
   description: >-
@@ -40,18 +41,18 @@ Dar kapsamlı bir izin verilen kullanım maddesi, işinizde bir yön değişikli
 
 ## Devir, alt kiralama ve ayrılma hakkı
 
-Devir maddesi, işletmenizi satıp satamayacağınızı belirler. Kiraya verenin standart formu genellikle onay olmadan devri yasaklar; kiracının düzeltmeleri ise onayın makul olmayan bir şekilde esirgenmeyeceğini, bağlı şirketlere veya işletmenin tamamına ya da esasa ilişkin kısmına sahip olan bir alıcıya yapılan devirlerin onay gerektirmeyeceğini ve kiraya verenin geri alma hakkının (recapture, yani devir talep ettiğinizde mekânı geri alması) sınırlandırılacağını veya kaldırılacağını eklemelidir. Kiraya verene, sizin kiranızın üzerindeki her türlü alt kira gelirinden pay veren kâr paylaşımı maddelerine dikkat edin.
+Devir maddesi, işletmenizi satıp satamayacağınızı belirler. Kiraya verenin standart formu genellikle onay olmadan devri yasaklar; kiracının düzeltmeleri ise onayın makul olmayan bir şekilde esirgenmeyeceğini, bağlı şirketlere veya işletmenin tamamını ya da tamamına yakınını satın alan bir alıcıya yapılan devirlerin onay gerektirmeyeceğini ve kiraya verenin geri alma hakkının (recapture, yani devir talep ettiğinizde mekânı geri alması) sınırlandırılacağını veya kaldırılacağını eklemelidir. Kiraya verene, sizin kiranızın üzerindeki her türlü alt kira gelirinden pay veren kâr paylaşımı maddelerine dikkat edin.
 
 ## Temerrüt, kefalet ve kiraya verenin hakları
 
-Son olarak, temerrüt bölümünü bir gün o durumda olacakmışsınız gibi okuyun. Kiracıya, parasal bir temerrüt, sözleşmede tanımlanan temerrüt haline (event of default) dönüşmeden önce yazılı bildirim ve bir düzeltme süresi (cure period), parasal olmayan temerrütler için daha uzun bir düzeltme süresi tanınmalı ve kiraya verenin mekânı yeniden kiraya vermesinden elde edeceği gelir mahsup edilmeden gelecekteki bütün kiralar muaccel hale getirilmemelidir. Şahsi kefalet (personal guaranty), kiraya verenin yeni bir işletmeden genellikle talep ettiği bir güvencedir ve kapsamı pazarlığa açıktır; [ticari kira sözleşmelerinde şahsi kefalet](/tr/ticari-kira-sozlesmesi-sahsi-kefalet) hakkındaki yazımız, kiraya verenlerin kabul ettiği üst sınırları ve zamanla sona eren kefalet (burn-off) hükümlerini açıklıyor. İmzadan önce iki kalem daha incelenmeyi hak eder:
+Son olarak, temerrüt bölümünü bir gün o durumda olacakmışsınız gibi okuyun. Kiracıya, parasal bir temerrüt, sözleşmede tanımlanan temerrüt haline (event of default) dönüşmeden önce yazılı bildirim ve bir düzeltme süresi (cure period), parasal olmayan temerrütler için daha uzun bir düzeltme süresi tanınmalı ve kiraya verenin mekânı yeniden kiraya vermesinden elde edeceği gelir mahsup edilmeden gelecekteki bütün kiralar muaccel hale getirilmemelidir. Kiraya verenin mekânı yeniden kiraya vermeye çalışma yükümlülüğünü de sözleşmeye yazdırın: [Virginia](https://www.vacourts.gov/static/opinions/opncavwp/0463234.pdf) ve [New York](https://www.law.cornell.edu/nyctap/I95_0280.htm) hukukunda, sözleşmede aksi yazmıyorsa, ticari kiracı erken ayrıldığında kiraya verenin genel olarak yeni kiracı arama yükümlülüğü yoktur. Şahsi kefalet (personal guaranty), kiraya verenin yeni bir işletmeden genellikle talep ettiği bir güvencedir ve kapsamı pazarlığa açıktır; [ticari kira sözleşmelerinde şahsi kefalet](/tr/ticari-kira-sozlesmesi-sahsi-kefalet) hakkındaki yazımız, kiraya verenlerin kabul ettiği üst sınırları ve zamanla sona eren kefalet (burn-off) hükümlerini açıklıyor. İmzadan önce iki kalem daha incelenmeyi hak eder:
 
 - haciz ve cebri satış halinde kira sözleşmenizin sona ermemesi için kiraya verenin kredi vereninden alınacak bir öncelik, kiracılığa dokunmama ve yeni malike tabi olma sözleşmesi (subordination, non-disturbance, and attornment agreement);
 - kaldırılamıyorsa, taşınmayı kiraya verenin masrafıyla ve makul bir bildirim süresiyle denk bir mekâna sınırlayan bir yer değiştirme maddesi.
 
 Süre sonunda tahliye etmeme halinde uygulanacak kira (holdover rent), güvence bedeli şartları ve kiraya verenin mekâna giriş hakkı listeyi tamamlar. Bunların her biri kiraya verenin avukatı için rutin, okumadan imzalayan bir kiracı için ise pahalıdır. [Gayrimenkul sözleşmeleri ve müzakereler](/tr/practice-area/key-services/real-estate-contracts-and-negotiations) ekibimiz, niyet mektubu kesinleşmeden önce, yani kiraya veren hâlâ pazarlık yapmayı beklerken, kiraya verenin formunu bu listeye göre düzeltir.
 
-Ticari bir mekân için standart bir kira sözleşmesi veya niyet mektubu aldıysanız, Capitol Law Partners ile yapacağınız bir görüşme, bağlanmadan önce hangi şartlarda ısrar etmeniz gerektiğini belirlemenize yardımcı olabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Ticari bir mekân için standart bir kira sözleşmesi veya niyet mektubu aldıysanız, [Herndon, Virginia ofisimizde](/tr/locations/herndon-va) yapacağınız bir görüşme, bağlanmadan önce hangi şartlarda ısrar etmeniz gerektiğini belirlemenize yardımcı olabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

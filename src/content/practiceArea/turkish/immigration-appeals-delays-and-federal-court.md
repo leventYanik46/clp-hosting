@@ -43,30 +43,30 @@ post:
       <li><strong><a href="/tr/practice-area/key-services/immigration-mandamus">Göçmenlik mandamus davası</a>.</strong> ABD bölge mahkemesinde açılan ve hâkimden ABD Vatandaşlık ve Göçmenlik Hizmetleri'ne (USCIS), Dışişleri Bakanlığı'na veya bir konsolosluğa makul olmayan süredir bekleyen bir başvuruya karar vermesini emretmesini isteyen dava. Gecikmeyi mahkemelerin uyguladığı ölçütlere göre değerlendirir, yararlı olduğunda dava öncesi ihtarname gönderir ve kurum harekete geçmezse dava açarız.</li>
       <li><strong><a href="/tr/practice-area/key-services/habeas-corpus">Habeas corpus</a>.</strong> 28 U.S.C. 2241 uyarınca federal bir hâkimden göçmenlik gözaltısının hukuka uygun olup olmadığına karar vermesini, değilse serbest bırakılmayı veya adil bir kefalet duruşmasını emretmesini isteyen dilekçe. Kefalet duruşması yapılmadan tutulan, kefaleti reddedilen veya kesinleşmiş karardan sonra aylarca gözaltında kalan kişiler için başvururuz.</li>
       <li><strong><a href="/tr/practice-area/key-services/bia-appeals-and-motions">BIA itirazları ve talepleri</a>.</strong> Göçmenlik hâkimi kararlarına karşı Göçmenlik İtiraz Kurulu'na (BIA) itirazlar, yeniden açma ve yeniden değerlendirme talepleri, USCIS ret kararlarına karşı İdari İtiraz Ofisi'ne (AAO) itirazlar ve federal istinaf mahkemelerinde temyiz başvuruları (petition for review).</li>
-      <li><strong><a href="/tr/practice-area/key-services/immigration-litigation">Göçmenlik davaları</a>.</strong> Ret kararlarına, iptallere ve hukuka aykırı kurum politikalarına karşı Administrative Procedure Act (İdari Usul Kanunu, APA) kapsamında açılan davalar; bunları asıl dilekçe, muafiyet veya mahkeme süreciyle, biri diğerini zayıflatmayacak şekilde koordine ederiz.</li>
+      <li><strong><a href="/tr/practice-area/key-services/immigration-litigation">Göçmenlik davaları</a>.</strong> Ret kararlarına ve hukuka aykırı kurum politikalarına karşı Administrative Procedure Act (İdari Usul Kanunu, APA) kapsamında açılan davalar; bunları asıl dilekçe, muafiyet veya mahkeme süreciyle, biri diğerini zayıflatmayacak şekilde koordine ederiz.</li>
       <li><strong><a href="/tr/practice-area/key-services/foia-requests">FOIA talepleri</a>.</strong> Göçmenlik dosyanız, mahkeme kaydınız ve giriş kayıtlarınız için USCIS, EOIR, CBP, ICE, Dışişleri Bakanlığı ve FBI'a yapılan talepler; sonuçları bir avukat gözüyle okur, karartmalara itiraz eder ve kurum yanıt vermezse dava açarız.</li>
     </ul>
 
     <h2>Sorununuza hangi yol uygun</h2>
     <ul>
-      <li><strong>Dosyanız ilan edilen işlem süresini çok aştı.</strong> Genellikle Administrative Procedure Act kapsamında makul olmayan gecikme talebiyle birlikte açılan bir mandamus davası, bölge mahkemesinden karar için bir süre belirlemesini ister. Green card, vatandaşlık, iltica, çalışma izni ve konsolosluk vize dosyalarının tümü bu kapsama girebilir.</li>
-      <li><strong>Siz veya bir aile üyeniz kefalet duruşması olmadan gözaltındasınız ya da çok uzun süredir tutuluyorsunuz.</strong> Çözüm, kişinin tutulduğu bölgede açılan ve çoğu zaman kefalet talebi ve Kurul'a kefalet itirazıyla birlikte yürütülen bir habeas corpus dilekçesidir.</li>
+      <li><strong>Dosyanız ilan edilen işlem süresini çok aştı.</strong> Genellikle Administrative Procedure Act kapsamında makul olmayan gecikme talebiyle birlikte açılan bir mandamus davası, bölge mahkemesinden karar için bir süre belirlemesini ister. Green card, vatandaşlık, iltica, çalışma izni ve konsolosluk vize dosyaları bu kapsama girebilir, ancak yaşadığınız yer önemlidir. Örneğin Virginia ve Maryland'e bakan Dördüncü Daire, USCIS'in vize numarası bulunmadığı sürece bir I-485 başvurusunu bekletme uygulamasını mahkemelerin denetleyemeyeceğine <a href="https://www.ca4.uscourts.gov/opinions/231799.p.pdf">2025'te hükmetti</a>.</li>
+      <li><strong>Siz veya bir aile üyeniz kefalet duruşması olmadan gözaltındasınız ya da çok uzun süredir tutuluyorsunuz.</strong> Çözüm, kişinin tutulduğu bölgede açılan bir habeas corpus dilekçesidir; o bölgedeki içtihat izin veriyorsa bu dilekçe çoğu zaman kefalet talebi ve Kurul'a kefalet itirazıyla birlikte yürütülür.</li>
       <li><strong>Bir göçmenlik hâkimi aleyhinize karar verdi.</strong> Göçmenlik İtiraz Kurulu'na itiraz edin ya da yeni olgular veya açık bir hata varsa yeniden açma veya yeniden değerlendirme talep edin. Kurul aleyhinize karar verirse, temyiz başvurusu hâkimin bulunduğu dairenin istinaf mahkemesine yapılır.</li>
-      <li><strong>USCIS dilekçenizi veya başvurunuzu reddetti.</strong> Seçenekler; kararı veren ofise yeniden açma veya yeniden değerlendirme talebi, I-290B formuyla İdari İtiraz Ofisi'ne itiraz veya ret kararı hukuki bir hataya dayanıyorsa Administrative Procedure Act kapsamında dava açmaktır. Ret bildirimi hangi seçeneklerin uygulanacağını belirtir.</li>
+      <li><strong>USCIS dilekçenizi veya başvurunuzu reddetti.</strong> Seçenekler; kararı veren ofise yeniden açma veya yeniden değerlendirme talebi, I-290B formuyla İdari İtiraz Ofisi'ne itiraz (reddedilen bir I-130 için bunun yerine EOIR-29 formuyla Kurul'a itiraz) veya ret kararı hukuki bir hataya dayanıyorsa Administrative Procedure Act kapsamında dava açmaktır. Reddedilen bir green card başvurusu (Form I-485) farklıdır: New York, Virginia, Washington, DC ve ülkenin büyük bölümüne bakan istinaf mahkemeleri, bölge mahkemesinin bu kararı denetleyemeyeceğine <a href="https://www.govinfo.gov/content/pkg/USCOURTS-ca9-23-35267/pdf/USCOURTS-ca9-23-35267-0.pdf">hükmetmiştir</a>. Bir vatandaşlık başvurusu (Form N-400) reddedilirse önce 30 gün içinde N-336 formuyla USCIS'ten duruşma talep edilir; USCIS yeniden reddederse bölge mahkemesine başvurmak için 120 gününüz vardır. Ret bildirimi hangi itiraz veya talep yolunun açık olduğunu belirtir.</li>
       <li><strong>Devletin dosyasında ne olduğundan emin değilsiniz.</strong> Bir FOIA talebiyle başlayın. Sonuçlar çoğu zaman diğer her şeyin stratejisini belirler.</li>
     </ul>
 
     <h2>Süreler</h2>
-    <p>Buradaki süreler kısadır ve büyük ölçüde affedici değildir. Kurul'a itirazlar, İdari İtiraz Ofisi'ne itirazlar ve temyiz başvuruları dahil itirazların çoğu karardan itibaren 30 gün içinde yapılmalıdır ve Kurul postaya veriliş tarihini değil, teslim alınma tarihini esas alır. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Kasım 2026 tarihli bir kural</a>, Kurul'a yapılan itirazların çoğunda süreyi 10 güne indirmeyi öngörüyor; federal bir mahkeme bu değişikliği 16 Aralık 2026'da askıya aldı, ancak değişiklik yine de yürürlüğe girebilir, bu nedenle 30. günü beklemeyin. Yeniden değerlendirme talepleri genellikle kesinleşmiş karardan itibaren 30 gün, yeniden açma talepleri ise 90 gün içinde yapılmalıdır; gıyabi kararlar, ülke koşullarındaki değişiklikler ve ortak talepler için istisnalar vardır. Önceki avukatın hataları nedeniyle ek süre elde etmek, Kurul'un Kasım 2026 tarihli bir kararından bu yana çok daha belirsizdir. Mandamus, habeas ve FOIA için benzer bir süre yoktur, ancak gecikme her birini zayıflatır. Aleyhinize bir karar çıktığında günleri karar tarihinden itibaren sayın ve hemen bizi arayın.</p>
+    <p>Buradaki süreler kısadır ve büyük ölçüde affedici değildir. Kurul'a itirazlar, İdari İtiraz Ofisi'ne itirazlar ve temyiz başvuruları dahil itirazların çoğu karardan itibaren 30 gün içinde yapılmalıdır ve Kurul postaya veriliş tarihini değil, teslim alınma tarihini esas alır. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm">Kasım 2026 tarihli bir kural</a>, Kurul'a yapılan itirazların çoğunda süreyi 10 güne indirmeyi öngörüyor; federal bir mahkeme bu değişikliği 16 Aralık 2026'da askıya aldı, ancak değişiklik yine de yürürlüğe girebilir, bu nedenle 30. günü beklemeyin. USCIS onaylanmış bir dilekçenin onayını geri alırsa itiraz süresi yalnızca <a href="https://www.law.cornell.edu/cfr/text/8/205.2">15 gündür</a>. Göçmenlik mahkemesinde ve Kurul önünde yeniden değerlendirme talepleri genellikle kesinleşmiş karardan itibaren 30 gün, yeniden açma talepleri ise 90 gün içinde yapılmalıdır; gıyabi kararlar, ülke koşullarındaki değişiklikler ve ortak talepler için istisnalar vardır. USCIS'e yapılan her iki talep için de süre 30 gündür. Önceki avukatın hataları nedeniyle ek süre elde etmek, Kurul'un Kasım 2026 tarihli bir kararından bu yana çok daha belirsizdir. Mandamus, habeas ve FOIA için benzer bir süre yoktur ve reddedilen bir dilekçeye karşı genellikle <a href="https://www.law.cornell.edu/uscode/text/28/2401">altı yıl</a> içinde dava açılabilir; ancak gecikme her birini zayıflatır. Aleyhinize bir karar çıktığında günleri karar tarihinden itibaren sayın ve hemen bizi arayın.</p>
 
-    <h2>Müvekkillerimizin dava yürüttüğü mahkemeler</h2>
-    <p>Federal davalar yetkili yerde açılır: genellikle yaşadığınız yerde, kurumun işlem yaptığı yerde ya da habeas için kişinin tutulduğu yerde. Müvekkillerimiz en sık Virginia Doğu Bölgesi, Maryland Bölgesi, New York Güney ve Doğu Bölgeleri ile District of Columbia ABD Bölge Mahkemelerinde, temyiz başvurularında ise Dördüncü, İkinci ve D.C. Daireleri istinaf mahkemelerinde yer alır.</p>
+    <h2>Davanızın görülebileceği mahkemeler</h2>
+    <p>Federal davalar yetkili yerde açılır: genellikle yaşadığınız yerde, kurumun işlem yaptığı yerde ya da habeas için kişinin tutulduğu yerde. Ofislerimizin yakınında yaşayanlar için bunlar genellikle Virginia Doğu Bölgesi, Maryland Bölgesi, New York Güney ve Doğu Bölgeleri ile District of Columbia ABD Bölge Mahkemeleridir. Yalnızca USCIS'e karşı açılan bir dava, sırf USCIS federal bir kurum olduğu için Washington, DC'nin yetkisine girmez: <a href="https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-01790/pdf/USCOURTS-dcd-1_25-cv-01790-0.pdf">kurumun merkezi 2020'den beri Maryland'dedir</a>. Temyiz başvuruları, Virginia'daki göçmenlik mahkemelerinin dosyalarında Dördüncü Daire'ye, New York'takilerin dosyalarında ise İkinci Daire'ye yapılır.</p>
 
     <h2>Sizden neye ihtiyacımız var</h2>
     <p>Tüm alındı bildirimlerini, kararı veya ret yazısını zarfıyla birlikte, varsa Mahkemeye Çıkma Bildirimi (Notice to Appear), duruşma bildirimi veya kefalet kararını ve A numaranızı getirin. Gecikme dosyalarında kuruma yaptığınız başvuruları ve varsa Ombudsman veya Kongre dosya numaralarını ekleyin. Gözaltı dosyalarında aile, tutulan kişinin kimlik belgelerini, tesis adını ve topluma bağlılığını gösteren kanıtları toplamalıdır. İtirazlarda önceki avukattan alınacak tam dosya, süre dolmadan meseleleri değerlendirmemizi sağlar. Eksik belgeler olduğunda bir FOIA talebi boşlukları doldurur.</p>
 
     <h2>Gerçekçi beklentiler</h2>
-    <p>Her aracın sınırları vardır ve bunları siz karar vermeden önce açıklarız. Mandamus bir karar doğurur; asıl dosyada gerçek bir sorun varsa bu karar ret olabilir, bu nedenle önce esası inceleriz. Habeas sınır dışı etme dosyasının kendisini değil, gözaltını ele alır. Sınır dışı etme kararına karşı Kurul'a zamanında yapılan itiraz sınır dışı etmeyi otomatik olarak durdurur; ancak reddedilen bir yeniden açma talebine ilişkin itiraz, temyiz başvurusu, gıyabi karar dışındaki yeniden açma talepleri, mandamus davası ve habeas dilekçesi durdurmaz, bu nedenle sınır dışı etme riski olan her durumda ayrıca durdurma talebinde bulunulur. İstinaf ve APA incelemesi mevcut dosya ve daha önce ileri sürülmüş meselelerle sınırlıdır; mahkemeler genellikle kanunun kurumun takdirine bıraktığı kararları denetleyemez. Devletin tutumu esaslı olarak haklı değilse, avukatlık ücretleri Equal Access to Justice Act (Adalete Eşit Erişim Kanunu) kapsamında geri alınabilir.</p>
+    <p>Her aracın sınırları vardır ve bunları siz karar vermeden önce açıklarız. Mandamus onayı değil, yalnızca bir karar verilmesini zorlayabilir; asıl dosyada gerçek bir sorun varsa bu karar ret olabilir, bu nedenle önce esası inceleriz. Habeas sınır dışı etme dosyasının kendisini değil, gözaltını ele alır. Sınır dışı etme kararına karşı Kurul'a zamanında yapılan itiraz sınır dışı etmeyi otomatik olarak durdurur; ancak reddedilen bir yeniden açma talebine ilişkin itiraz, temyiz başvurusu, gıyabi karar dışındaki yeniden açma talepleri, mandamus davası ve habeas dilekçesi durdurmaz, bu nedenle sınır dışı etme riski olan her durumda ayrıca durdurma talebinde bulunulur. Kurul ve federal mahkemeler genellikle mevcut dosya ve daha önce ileri sürülmüş meselelerle sınırlı bir inceleme yapar, İdari İtiraz Ofisi ise yeni delil kabul edebilir; mahkemeler genellikle kanunun kurumun takdirine bıraktığı kararları denetleyemez. Bir mahkeme kararı sizi davayı kazanan taraf hâline getirirse ve devletin tutumu esaslı olarak haklı değilse, avukatlık ücretleri Equal Access to Justice Act (Adalete Eşit Erişim Kanunu) kapsamında geri alınabilir; ancak siz dava açtıktan sonra kurum dosyayı kendiliğinden karara bağlarsa bu genellikle mümkün olmaz.</p>
 
     <h2>Neden Capitol Law Partners</h2>
     <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve göçmenlik uygulamasını federal davacılıkla birleştirir; böylece asıl dosyanızı bilen avukat dava dilekçesini, habeas dilekçesini veya istinaf layihasını da kaleme alır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. Daha geniş <a href="/tr/practice-area/immigration-law">göçmenlik hukuku uygulamamızın</a> bir parçası olarak müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz.</p>
@@ -91,16 +91,20 @@ faq:
       belirlemediğini, sağlık ve refaha verilen zararı, diğer başvuru
       sahiplerine etkisini, söz konusu menfaatleri ve kurumun uygunsuz bir
       davranışı olup olmadığını tartar. Kurumun o form ve ofis için ilan ettiği
-      işlem süresini çok aşmış bir dosya adaydır; gecikmenin yol açtığı ciddi
-      zarar talebi güçlendirir.
+      işlem süresinin aşılması yalnızca bir başlangıçtır: Washington, DC'deki
+      federal hâkimler iki veya üç yıllık gecikmeleri çoğunlukla makul olmayan
+      gecikme saymamıştır. Gecikmenin yol açtığı ciddi bir zarar veya dosyanın
+      sıradan düştüğünü gösteren deliller talebi güçlendirir.
   - question: Devlete dava açmak kurumun dosyamı reddetmesine yol açar mı?
     answer: >-
-      Mahkeme kararı ret değil, karar verilmesini gerektirir ve kurumlar
-      haklarında dava açılmış dosyalara olağan şekilde karar verir. Asıl risk
+      Mahkeme kararı ret değil, karar verilmesini gerektirir ve kurum yine de
+      kanuna ve dosyanızdaki delillere göre karar vermek zorundadır. Asıl risk
       başvurunun kendisindedir: gerçek bir zayıflığı varsa, karar verilmesini
-      zorlamak beklemekten daha erken bir ret doğurabilir. Bu nedenle dava
-      açmadan önce başvurunun esasını inceler ve dava yanlış araçsa bunu size
-      açıkça söyleriz.
+      zorlamak beklemekten daha erken bir ret doğurabilir ve yasal statünüz
+      yokken verilen bir ret genellikle göçmenlik mahkemesi için bir Mahkemeye
+      Çıkma Bildirimine (Notice to Appear) yol açar. Bu nedenle dava açmadan
+      önce başvurunun esasını inceler ve dava yanlış araçsa bunu size açıkça
+      söyleriz.
   - question: Bir göçmenlik hâkimi aleyhime karar verdikten sonra süreler nelerdir?
     answer: >-
       İtiraz Bildirimi (Notice of Appeal), karardan itibaren 30 takvim günü
@@ -124,10 +128,13 @@ faq:
     answer: >-
       Mandamus veya APA davası, yetkili bir bölge mahkemesinde, genellikle
       yaşadığınız yerde veya kurumun işlem yaptığı yerde açılır. Habeas
-      dilekçesi kişinin tutulduğu bölgede verilir. Temyiz başvurusu,
-      göçmenlik hâkiminin dosyayı tamamladığı dairenin istinaf mahkemesine
-      yapılır. Müvekkillerimiz en sık Virginia, Maryland, New York ve District
-      of Columbia federal mahkemelerinde yer alır.
+      dilekçesi kişinin tutulduğu bölgede verilir. Temyiz başvurusu, göçmenlik
+      hâkiminin dosyayı tamamladığı dairenin istinaf mahkemesine yapılır. Hâkim
+      duruşmaya başka bir eyaletten görüntülü bağlandıysa yetkili daireyi
+      erkenden kontrol ettirin; çünkü istinaf mahkemeleri hangi yerin esas
+      alınacağı konusunda farklı görüştedir. Ofislerimizin yakınında yaşayanlar
+      için bunlar genellikle Virginia, Maryland, New York ve District of
+      Columbia federal mahkemeleridir.
   - question: Her şeyden önce FOIA talebinde bulunmalı mıyım?
     answer: >-
       Çoğu zaman evet. USCIS dosyanız, göçmenlik mahkemesi kaydınız ve CBP
@@ -142,10 +149,9 @@ faq:
       Hayır. Göçmenlik İtiraz Kurulu'na ve İdari İtiraz Ofisi'ne itirazlar,
       yeniden açma talepleri ve FOIA talepleri, her yerdeki müvekkiller için
       yürüttüğümüz yazılı başvurulardır. Federal davalar yetkili bir mahkemede
-      açılmalıdır; Virginia, Maryland, New York ve District of Columbia bölge
-      mahkemelerinde ve Dördüncü, İkinci ve D.C. Dairelerinde düzenli olarak
-      yer alırız ve bir dosya gerektirdiğinde diğer federal mahkemelerde de
-      kabul talep edebiliriz.
+      açılmalıdır ve her federal mahkemenin, önünde hangi avukatların görev
+      yapabileceğine dair kendi kuralları vardır; bu nedenle davanızın
+      görüleceği mahkemede hangi avukatımızın görev alacağını bize sorun.
 seo:
   title: "Göçmenlik İtirazları ve Federal Mahkeme Avukatı"
   description: >-

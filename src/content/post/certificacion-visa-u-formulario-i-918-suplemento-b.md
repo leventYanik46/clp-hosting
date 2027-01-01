@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-14T10:51:22.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-918 Suplemento B: cómo obtener la certificación de visa U"
   description: >-
@@ -28,7 +29,7 @@ El funcionario certificador da fe de un conjunto limitado de hechos: que el peti
 
 ## Quién puede firmar la certificación
 
-El reglamento define una agencia certificadora como cualquier agencia federal, estatal, local, tribal o territorial responsable de la detección, la investigación o el procesamiento de una actividad delictiva que califica. Eso incluye departamentos de policía y oficinas del sheriff, fiscalías, jueces y agencias que no son fuerzas del orden tradicionales pero tienen facultades de investigación sobre los delitos enumerados: el Departamento de Trabajo (Department of Labor) y los departamentos de trabajo estatales en casos de servidumbre involuntaria y fraude en la contratación laboral en el extranjero, la Comisión para la Igualdad de Oportunidades en el Empleo (EEOC) en casos de agresión sexual en el lugar de trabajo, y los servicios de protección infantil en casos de abuso de menores. El formulario debe firmarlo el jefe de la agencia o un supervisor al que el jefe haya designado para firmar certificaciones de visa U. Por lo general, el agente de patrulla que tomó la denuncia no puede firmar; la solicitud tiene que llegar al escritorio correcto.
+El reglamento y las instrucciones del formulario definen una agencia certificadora como cualquier agencia federal, estatal, local, tribal o territorial responsable de la detección, la investigación o el procesamiento de una actividad delictiva que califica. Eso incluye departamentos de policía y oficinas del sheriff, fiscalías, jueces y agencias que no son fuerzas del orden tradicionales pero tienen facultades de investigación sobre los delitos enumerados: el Departamento de Trabajo (Department of Labor) y los departamentos de trabajo estatales en casos de servidumbre involuntaria y fraude en la contratación laboral en el extranjero, la Comisión para la Igualdad de Oportunidades en el Empleo (EEOC) en casos de agresión sexual en el lugar de trabajo, y los servicios de protección infantil en casos de abuso de menores. El formulario debe firmarlo [el jefe de la agencia, un supervisor al que el jefe haya designado para firmar certificaciones de visa U, o un juez](https://www.law.cornell.edu/cfr/text/8/214.14). Por lo general, el agente de patrulla que tomó la denuncia no puede firmar; la solicitud tiene que llegar al escritorio correcto.
 
 ## La regla de los seis meses y otras trampas de plazos
 
@@ -48,7 +49,7 @@ El seguimiento forma parte del trabajo. Muchas agencias envían las solicitudes 
 
 ## Cuando la agencia se niega o se demora
 
-No existe una apelación federal contra la negativa de una agencia a certificar, así que la respuesta es buscar otro camino. Es posible que otra agencia haya intervenido en el mismo delito: la fiscalía que presentó los cargos, el juez que dictó una orden de protección o la unidad de servicios de protección infantil que abrió un expediente. Los hechos pueden respaldar otro delito que califica y que investigó otra agencia. Varios estados han aprobado leyes que obligan a las agencias a responder a las solicitudes de certificación dentro de un plazo determinado y limitan los motivos para negarse; verificamos si la agencia se encuentra en uno de esos estados y citamos la ley cuando corresponde. Si todos los certificadores se niegan, es posible que la visa U no esté disponible, pero otras formas de alivio, incluida una [autopetición VAWA](/es/requisitos-autopeticion-vawa-formulario-i-360) cuando el agresor es ciudadano o residente, quizá no requieran ninguna certificación.
+No existe una apelación federal contra la negativa de una agencia a certificar, así que la respuesta es buscar otro camino. Es posible que otra agencia haya intervenido en el mismo delito: la fiscalía que presentó los cargos, el juez que dictó una orden de protección o la unidad de servicios de protección infantil que abrió un expediente. Los hechos pueden respaldar otro delito que califica y que investigó otra agencia. Varios estados han aprobado leyes que obligan a las agencias a responder a las solicitudes de certificación dentro de un plazo determinado. [La de Virginia](https://law.lis.virginia.gov/vacode/title9.1/chapter15/section9.1-1501/) da por lo general 120 días, o 21 días hábiles si la víctima está en proceso de deportación o detenida, y exige una explicación por escrito cuando la agencia se niega. Verificamos si la agencia se encuentra en uno de esos estados y citamos la ley cuando corresponde. Si todos los certificadores se niegan, es posible que la visa U no esté disponible, pero otras formas de alivio, incluida una [autopetición VAWA](/es/requisitos-autopeticion-vawa-formulario-i-360) cuando el agresor es ciudadano o residente, quizá no requieran ninguna certificación.
 
 ## La colaboración continúa después de la firma
 

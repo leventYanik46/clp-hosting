@@ -11,6 +11,7 @@ tags:
   - Damages
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-10-03T10:51:54.946-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Indenização por lesões pessoais: o que pode ser pleiteado"
   description: >-
@@ -32,29 +33,31 @@ Cada item precisa de documentação. Nossa [equipe de direito de lesões pessoai
 
 Os danos não econômicos compensam prejuízos que não têm nota fiscal: dor física, angústia mental, deformidade, transtornos e a perda da capacidade de fazer coisas que você valorizava, de correr a brincar com os netos. Em geral, esse é o maior componente de um pedido por lesão grave e o mais difícil de quantificar. Os jurados ponderam a gravidade da lesão, quanto tempo durou a recuperação, se a condição é permanente e o quanto a pessoa ferida é convincente ao descrever os efeitos no dia a dia. Prontuários médicos, um histórico de tratamento consistente e o testemunho de pessoas que conhecem você contribuem para isso.
 
-Uma diferença entre as jurisdições importa aqui. A Virginia não reconhece o pedido do cônjuge por perda da convivência conjugal, ou seja, a perda de companhia e apoio causada pela lesão do outro cônjuge. O Distrito de Colúmbia e New York admitem esse pedido. Nessas jurisdições, o cônjuge que não se feriu pode ter um pedido próprio.
+New York acrescenta um requisito para acidentes de trânsito. Contra outro motorista, em geral você só pode pedir indenização por dor e sofrimento se tiver uma ["lesão grave" (serious injury)](https://www.nysenate.gov/legislation/laws/ISC/5104) conforme a definição da lei de seguros do estado, e nas ações ajuizadas a partir de 26 de maio de 2026 menos lesões se enquadram nela.
+
+Outra diferença entre as jurisdições importa aqui. A Virginia não reconhece o pedido do cônjuge por perda da convivência conjugal, ou seja, a perda de companhia e apoio causada pela lesão do outro cônjuge. O Distrito de Colúmbia e New York admitem esse pedido. Nessas jurisdições, o cônjuge que não se feriu pode ter um pedido próprio.
 
 ## Danos punitivos e tetos legais
 
-Os danos punitivos (punitive damages) punem em vez de compensar, e só são cabíveis para condutas muito além do descuido comum: um motorista embriagado, uma empresa que sabia de um defeito e mesmo assim enviou o produto, um locador que ignorou avisos repetidos. As três jurisdições os reservam para condutas dolosas, temerárias ou imprudentes (willful, wanton, or reckless). A Virginia limita os danos punitivos a um valor fixado em lei e também limita a indenização total nos casos de erro médico, com um teto que é ajustado ao longo do tempo. New York e DC não impõem um teto geral aos danos compensatórios em casos de lesão. Se houver teto aplicável, ele limita o valor máximo, independentemente de como o júri avalie o dano.
+Os danos punitivos (punitive damages) punem em vez de compensar, e só são cabíveis para condutas muito além do descuido comum: alguns casos de embriaguez ao volante, uma empresa que sabia de um defeito e mesmo assim enviou o produto, um locador que ignorou avisos repetidos. As três jurisdições os reservam para condutas dolosas, temerárias ou imprudentes (willful, wanton, or reckless). A Virginia [limita os danos punitivos a US$ 350.000](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-38.1/) e também limita a indenização total nos casos de erro médico, com um teto que é ajustado ao longo do tempo. New York e DC não impõem um teto geral aos danos compensatórios em casos de lesão. Porém, nas ações por acidente de trânsito ajuizadas a partir de 26 de maio de 2026, New York limita a US$ 100.000 a indenização por dor e sofrimento de certos motoristas que dividem a culpa, como quem dirigia o próprio carro sem seguro ou quem foi condenado por dirigir sob efeito de álcool ou drogas naquele acidente. Se houver teto aplicável, ele limita o valor máximo, independentemente de como o júri avalie o dano.
 
 ## Como a culpa e os gravames alteram o valor da indenização por lesões pessoais
 
-Duas coisas ficam entre o valor dos danos e o dinheiro que você de fato recebe. A primeira é a culpa. Na Virginia e em DC, a negligência contributiva (contributory negligence) pode eliminar totalmente a indenização se você teve parte da culpa; New York, em vez disso, reduz o valor pelo seu percentual de culpa. Provar a negligência da outra parte, tema do nosso artigo sobre [como provar negligência em uma ação de lesões pessoais](/pt/como-provar-negligencia-em-acao-de-lesoes-pessoais), está, portanto, diretamente ligado à questão dos danos.
+Duas coisas ficam entre o valor dos danos e o dinheiro que você de fato recebe. A primeira é a culpa. Na Virginia e em DC, a negligência contributiva (contributory negligence) pode eliminar totalmente a indenização se você teve parte da culpa, embora DC seja menos rigoroso com pedestres, ciclistas e motociclistas atingidos por um veículo automotor. New York reduz o valor pelo seu percentual de culpa, mas, na maioria das ações por lesões em acidentes de trânsito ajuizadas a partir de 26 de maio de 2026, você não recebe nada se [a sua parcela de culpa for maior](https://www.nysenate.gov/legislation/laws/CVP/1411) que a das pessoas que está processando. Provar a negligência da outra parte, tema do nosso artigo sobre [como provar negligência em uma ação de lesões pessoais](/pt/como-provar-negligencia-em-acao-de-lesoes-pessoais), está, portanto, diretamente ligado à questão dos danos.
 
-A segunda são os gravames (liens) e os direitos de reembolso. Planos de saúde, Medicare, Medicaid e planos patrocinados pelo empregador regidos pela ERISA muitas vezes têm direito a ser reembolsados, com recursos do seu acordo, pelo tratamento que cobriram. Prestadores de serviços médicos às vezes registram gravames próprios. Tudo isso precisa ser identificado, conferido e negociado antes de o caso ser encerrado, e um advogado que ignora essas cobranças pode deixar o cliente devendo dinheiro depois do fim do caso.
+A segunda são os gravames (liens) e os direitos de reembolso. Medicare, Medicaid, [planos de saúde de funcionários federais](https://www.law.cornell.edu/cfr/text/5/890.106) e planos de saúde regidos pela ERISA que o empregador custeia com recursos próprios (self-funded) muitas vezes têm direito a ser reembolsados, com recursos do seu acordo, pelo tratamento que cobriram. No seguro de saúde comum, a resposta depende da lei estadual: a Virginia [não permite que a apólice exija esse reembolso](https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3405/) da sua indenização, e New York em geral o afasta quando o caso termina em acordo. Prestadores de serviços médicos às vezes registram gravames próprios. Tudo isso precisa ser identificado, conferido e negociado antes de o caso ser encerrado, e um advogado que ignora essas cobranças pode deixar o cliente devendo dinheiro depois do fim do caso.
 
 - Conte com a redução do valor bruto do acordo pelos honorários advocatícios e pelas custas do caso previstos no contrato de honorários em regime de contingência.
-- Conte com o pagamento, a partir do valor recebido, dos gravames médicos pendentes e dos pedidos de reembolso das seguradoras.
+- Conte com o pagamento, a partir do valor recebido, dos gravames médicos e dos pedidos de reembolso que forem válidos.
 - Conte que o valor líquido, e não o bruto, é o que vai chegar à sua conta.
 
 Uma conversa realista sobre esses descontos deve acontecer no início do caso, não no fim.
 
 ## Quando a lesão resulta em morte
 
-Se a pessoa ferida morre, toda a estrutura dos danos muda. O pedido passa a ser uma ação por morte por negligência (wrongful death), com categorias, beneficiários e limites próprios, que explicamos no nosso artigo sobre [a indenização em casos de morte por negligência](/pt/indenizacao-por-morte-por-negligencia). Os casos de negligência médica também têm regras especiais sobre danos; nossa página de [negligência médica](/pt/practice-area/key-services/medical-negligence) as resume.
+Se a pessoa ferida morre, toda a estrutura dos danos muda. O pedido passa a ser uma ação por morte por negligência (wrongful death), com categorias, beneficiários e limites próprios, que explicamos no nosso artigo sobre [a indenização em casos de morte por negligência](/pt/indenizacao-por-morte-por-negligencia). Em DC e New York, o espólio também pode ter um pedido separado pelo que a pessoa perdeu e sofreu antes da morte. Os casos de negligência médica também têm regras especiais sobre danos; nossa página de [negligência médica](/pt/practice-area/key-services/medical-negligence) as resume.
 
-Se você quer uma estimativa franca de quanto o seu pedido de indenização pode valer, e do que será descontado dele, uma consulta com a Capitol Law Partners pode dar a você o quadro completo. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você quer uma estimativa franca de quanto o seu pedido de indenização pode valer, e do que será descontado dele, uma consulta em nosso [escritório de Herndon, Virginia](/pt/locations/herndon-va) pode dar a você um quadro mais completo. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

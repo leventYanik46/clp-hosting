@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-14T10:51:22.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Formulário I-918, Suplemento B: certificação do visto U"
   description: >-
@@ -28,7 +29,7 @@ A autoridade certificadora atesta um conjunto limitado de fatos: que o peticion�
 
 ## Quem pode assinar a certificação
 
-Os regulamentos definem órgão certificador como qualquer órgão federal, estadual, local, tribal ou territorial responsável pela detecção, investigação ou acusação de atividade criminosa qualificada. Isso inclui delegacias de polícia e xerifes, promotorias, juízes e órgãos que não são forças policiais tradicionais, mas têm competência investigativa sobre crimes listados: o Departamento do Trabalho e os departamentos estaduais do trabalho, para servidão involuntária e fraude na contratação de mão de obra estrangeira; a Comissão de Igualdade de Oportunidades no Emprego (EEOC), para agressão sexual no local de trabalho; e o conselho de proteção à criança (child protective services), para abuso de crianças. O formulário deve ser assinado pelo chefe do órgão ou por um supervisor que o chefe tenha designado para assinar certificações de visto U. O policial de patrulha que registrou a ocorrência normalmente não pode assinar; o pedido precisa chegar à mesa certa.
+Os regulamentos e as instruções do formulário definem órgão certificador como qualquer órgão federal, estadual, local, tribal ou territorial responsável pela detecção, investigação ou acusação de atividade criminosa qualificada. Isso inclui delegacias de polícia e xerifes, promotorias, juízes e órgãos que não são forças policiais tradicionais, mas têm competência investigativa sobre crimes listados: o Departamento do Trabalho e os departamentos estaduais do trabalho, para servidão involuntária e fraude na contratação de mão de obra estrangeira; a Comissão de Igualdade de Oportunidades no Emprego (EEOC), para agressão sexual no local de trabalho; e o conselho de proteção à criança (child protective services), para abuso de crianças. O formulário deve ser assinado [pelo chefe do órgão, por um supervisor que o chefe tenha designado para assinar certificações de visto U ou por um juiz](https://www.law.cornell.edu/cfr/text/8/214.14). O policial de patrulha que registrou a ocorrência normalmente não pode assinar; o pedido precisa chegar à mesa certa.
 
 ## A regra dos seis meses e outras armadilhas de prazo
 
@@ -48,7 +49,7 @@ O acompanhamento faz parte do trabalho. Muitos órgãos encaminham os pedidos a 
 
 ## Quando o órgão recusa ou demora
 
-Não existe recurso federal contra a recusa de um órgão em certificar, então a resposta é encontrar outro caminho. Outro órgão pode ter atuado no mesmo crime: a promotoria que apresentou a acusação, o juiz que concedeu uma medida protetiva ou o conselho de proteção à criança que abriu um procedimento. Os fatos podem sustentar outro crime qualificado, investigado por outro órgão. Vários estados aprovaram leis que obrigam os órgãos a responder aos pedidos de certificação em um prazo determinado e limitam os motivos de recusa; verificamos se o órgão está em um desses estados e citamos a lei quando ela se aplica. Se todos os certificadores recusarem, o visto U pode não estar disponível, mas outras formas de proteção, como a [autopetição VAWA](/pt/requisitos-autopeticao-vawa-formulario-i-360) quando o agressor é cidadão ou residente, podem não exigir certificação alguma.
+Não existe recurso federal contra a recusa de um órgão em certificar, então a resposta é encontrar outro caminho. Outro órgão pode ter atuado no mesmo crime: a promotoria que apresentou a acusação, o juiz que concedeu uma medida protetiva ou o conselho de proteção à criança que abriu um procedimento. Os fatos podem sustentar outro crime qualificado, investigado por outro órgão. Vários estados aprovaram leis que obrigam os órgãos a responder aos pedidos de certificação em um prazo determinado. [A da Virgínia](https://law.lis.virginia.gov/vacode/title9.1/chapter15/section9.1-1501/) dá, em geral, 120 dias, ou 21 dias úteis quando a vítima está em processo de remoção ou detida, e exige uma explicação por escrito quando o órgão recusa. Verificamos se o órgão está em um desses estados e citamos a lei quando ela se aplica. Se todos os certificadores recusarem, o visto U pode não estar disponível, mas outras formas de proteção, como a [autopetição VAWA](/pt/requisitos-autopeticao-vawa-formulario-i-360) quando o agressor é cidadão ou residente, podem não exigir certificação alguma.
 
 ## A colaboração continua depois da assinatura
 

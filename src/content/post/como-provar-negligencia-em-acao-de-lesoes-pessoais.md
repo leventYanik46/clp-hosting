@@ -11,6 +11,7 @@ tags:
   - Negligence
 image: ~/assets/images/practice-areas/stethoscope-medical-form.jpg
 publishDate: 2026-10-13T09:07:14.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Como provar negligência em ação de lesões pessoais"
   description: >-
@@ -38,7 +39,7 @@ Danos significa que você sofreu uma perda real: contas médicas, perda de renda
 
 Nossa [equipe de direito de lesões pessoais](/pt/practice-area/personal-injury-law) começa cada caso mapeando as provas em relação a esses quatro elementos, porque é exatamente isso que o regulador de sinistros e, mais tarde, o júri farão.
 
-- Dever e violação: o boletim de ocorrência policial do acidente, relatórios do incidente, imagens de câmeras de segurança, fotografias do local e do perigo, depoimentos de testemunhas, registros de manutenção e qualquer código ou norma que o réu tenha ignorado.
+- Dever e violação: o boletim de ocorrência policial do acidente (uma boa fonte de nomes e fatos, embora a Virginia [não permita usá-lo como prova no julgamento](https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-379/)), relatórios do incidente, imagens de câmeras de segurança, fotografias do local e do perigo, depoimentos de testemunhas, registros de manutenção e qualquer código ou norma que o réu tenha ignorado.
 - Nexo causal: prontuários médicos que registram a queixa na primeira consulta, exames de imagem, as anotações do médico responsável relacionando a condição ao evento e, quando necessário, um perito contratado.
 - Danos: contas discriminadas, contracheques e cartas do empregador, uma linha do tempo do tratamento e as suas próprias anotações sobre como a lesão mudou o seu dia a dia.
 
@@ -50,11 +51,11 @@ Três padrões aparecem repetidamente. Primeiro, as lacunas no tratamento. Se vo
 
 ## Regras de culpa na Virginia, em DC e em New York
 
-Provar que a outra parte foi negligente é só metade da batalha em duas das jurisdições em que o escritório atua. A Virginia e o Distrito de Colúmbia adotam a negligência contributiva (contributory negligence): se o seu próprio descuido contribuiu para a lesão em qualquer grau, a defesa pode impedir totalmente a sua indenização. New York adota a negligência comparativa pura (pure comparative negligence), que reduz o valor da indenização na proporção da sua parcela de culpa, mas não a elimina. Explicamos as consequências práticas no nosso artigo sobre [como funciona a negligência contributiva na Virginia e em DC](/pt/negligencia-contributiva-na-virginia-e-em-dc). Em resumo: na Virginia e em DC, espere que a defesa se esforce tanto para provar a sua negligência quanto para refutar a dela.
+Provar que a outra parte foi negligente é só metade da batalha em duas das jurisdições em que o escritório atua. A Virginia e o Distrito de Colúmbia adotam a negligência contributiva (contributory negligence): se o seu próprio descuido contribuiu para a lesão em qualquer grau, a defesa pode impedir totalmente a sua indenização. DC aplica uma regra menos rigorosa quando um veículo automotor atinge um pedestre, um ciclista ou um motociclista. New York adota a negligência comparativa (comparative negligence), que reduz o valor da indenização na proporção da sua parcela de culpa. Porém, na maioria das ações por lesões em acidentes de trânsito ajuizadas a partir de 26 de maio de 2026, New York impede qualquer indenização [quando a sua parcela é maior](https://www.nysenate.gov/legislation/laws/CVP/1411) que a das pessoas que você está processando. Explicamos as consequências práticas no nosso artigo sobre [como funciona a negligência contributiva na Virginia e em DC](/pt/negligencia-contributiva-na-virginia-e-em-dc). Em resumo: na Virginia e em DC, espere que a defesa se esforce tanto para provar a sua negligência quanto para refutar a dela.
 
 ## Negligência per se e réus especiais
 
-Às vezes, uma lei define o padrão de cuidado. Quando um motorista viola uma lei de trânsito criada para proteger pessoas como você, e a violação causa o tipo de dano que a lei pretendia evitar, os tribunais, em muitas situações, tratam a própria violação como prova do descumprimento do dever. Isso se chama negligência per se (negligence per se). Ela não ganha o caso sozinha, porque o nexo causal e os danos ainda precisam ser provados, mas simplifica o argumento da violação. Casos de acidentes de trânsito muitas vezes dependem dela, e é por isso que a autuação registrada no boletim de ocorrência importa tanto. Nossa [equipe de acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents) analisa o boletim justamente em busca desse tipo de detalhe.
+Às vezes, uma lei define o padrão de cuidado. Quando um motorista viola uma lei de trânsito criada para proteger pessoas como você, e a violação causa o tipo de dano que a lei pretendia evitar, os tribunais, em muitas situações, tratam a própria violação como prova do descumprimento do dever. Isso se chama negligência per se (negligence per se). Ela não ganha o caso sozinha, porque o nexo causal e os danos ainda precisam ser provados, mas simplifica o argumento da violação. Casos de acidentes de trânsito muitas vezes dependem dela, e por isso importa saber como terminou uma multa de trânsito. Na Virginia, por exemplo, se um motorista se declara culpado da infração, essa declaração [pode ser usada como prova](https://law.lis.virginia.gov/vacode/title8.01/chapter14/section8.01-418/) na ação de lesões, e isso inclui a sua. Nossa [equipe de acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents) analisa o boletim do acidente e eventuais multas justamente em busca desse tipo de detalhe.
 
 Casos contra entes públicos, hospitais e transportadoras comerciais têm, cada um, as suas próprias particularidades, como prazos de notificação mais curtos ou exigências de certificação por perito, e é por isso que o tipo de réu molda a estratégia desde o primeiro dia.
 
@@ -62,7 +63,7 @@ Casos contra entes públicos, hospitais e transportadoras comerciais têm, cada 
 
 Anote o que aconteceu enquanto a memória está fresca. Pegue o nome das testemunhas. Fotografe tudo, inclusive as suas lesões à medida que mudam com o tempo. Vá ao médico e descreva todos os sintomas. Guarde todas as contas e todos os registros. Depois, procure orientação antes de dar um depoimento gravado (recorded statement) à seguradora de quem quer que seja, porque é nesse depoimento que a defesa vai procurar o elemento que você não consegue provar.
 
-Se você não tem certeza de que os fatos da sua lesão configuram uma ação por negligência, uma consulta com a Capitol Law Partners pode mostrar quais elementos estão sólidos e quais precisam de reforço. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você não tem certeza de que os fatos da sua lesão configuram uma ação por negligência, uma consulta em nosso escritório de [Washington, DC](/pt/locations/washington-dc) ou de [New York](/pt/locations/new-york) pode mostrar quais elementos estão sólidos e quais precisam de reforço. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

@@ -11,6 +11,7 @@ tags:
   - IP Strategy
 image: ~/assets/images/practice-areas/business-analytics-laptop.jpg
 publishDate: 2026-09-23T14:09:31.585-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Fikri Mülkiyet Denetimi: Şirketler İçin Kontrol Listesi"
   description: >-
@@ -20,11 +21,11 @@ seo:
   description: >-
     Fikri mülkiyet denetimi: markalar, telif hakları, ticari sırlar ve alan adlarının envanteri, hak zinciri, süreler, lisanslar ve eksiklerin giderilmesi.
 ---
-Çoğu şirket üç soruya hızla cevap veremez: hangi fikri mülkiyete sahibiz, bu varlıklar gerçekten şirket adına mı kayıtlı ve bir sonraki son tarih ne zaman? Fikri mülkiyet denetimi (IP audit) bu soruları yazılı olarak cevaplar. Her varlığın gücüne ilişkin bir hukuki görüş değildir; sırasıyla bir envanter, bir hak sahipliği kontrolü ve bir takvimdir. Yatırımcılar bunu due diligence (hukuki ve mali inceleme) sırasında, alıcılar şirket satın alımı sırasında ister; kimse yapmazsa eksikleri sizin yerinize bir rakip bulur. [Fikri mülkiyet portföy yönetimi](/tr/practice-area/key-services/ip-portfolio-management) ekibimiz her yeni müvekkille denetimi ilk adım olarak yürütür, çünkü sonraki her karar denetimin ortaya koyduklarına dayanır.
+Çoğu şirket üç soruya hızla cevap veremez: hangi fikri mülkiyete sahibiz, bu varlıklar gerçekten şirket adına mı kayıtlı ve bir sonraki son tarih ne zaman? Fikri mülkiyet denetimi (IP audit) bu soruları yazılı olarak cevaplar. Her varlığın gücüne ilişkin bir hukuki görüş değildir; sırasıyla bir envanter, bir hak sahipliği kontrolü ve bir takvimdir. Yatırımcılar bunu due diligence (hukuki ve mali inceleme) sırasında, alıcılar şirket satın alımı sırasında ister; kimse yapmazsa eksikleri sizin yerinize bir rakip bulur. [Fikri mülkiyet portföy yönetimi](/tr/practice-area/key-services/ip-portfolio-management) ekibimiz işe bu denetimle başlar, çünkü sonraki her karar denetimin ortaya koyduklarına dayanır.
 
 ## Fikri mülkiyet denetimi ne zaman maliyetini karşılar
 
-Beş an bu emeğe değer. Bir finansman turundan önce, çünkü veri odasından fikri mülkiyet listesi ve bunların arkasındaki devir sözleşmeleri istenecektir. Bir satış veya birleşmeden önce, çünkü fikri mülkiyet sahipliğine ilişkin beyan ve garantiler, bunları imzalayan kişiler için kişisel risk taşır. Büyük bir lisans veya distribütörlük anlaşmasından önce, çünkü karşı taraf lisansladığınız şeyin sahibi olduğunuzu kontrol edecektir. Yabancı bir pazara girmeden önce, çünkü ilk başvuranın kazandığı ülkeler önce başvuran tarafı ödüllendirir. Ve bir kurucu veya baş geliştirici ayrıldıktan sonra, çünkü o kişi kimse fark etmeden bir şeyin sahipliğini beraberinde götürmüş olabilir.
+Beş an bu emeğe değer. Bir finansman turundan önce, çünkü veri odasından fikri mülkiyet listesi ve bunların arkasındaki devir sözleşmeleri istenecektir. Bir satış veya birleşmeden önce, çünkü fikri mülkiyet sahipliğine ilişkin beyan ve garantiler yanlış çıkarsa bunları veren satıcılar ödeme yapmak zorunda kalabilir. Büyük bir lisans veya distribütörlük anlaşmasından önce, çünkü karşı taraf lisansladığınız şeyin sahibi olduğunuzu kontrol edecektir. Yabancı bir pazara girmeden önce, çünkü ilk başvuranın kazandığı ülkeler önce başvuran tarafı ödüllendirir. Ve bir kurucu veya baş geliştirici ayrıldıktan sonra, çünkü o kişi kimse fark etmeden bir şeyin sahipliğini beraberinde götürmüş olabilir.
 
 ## 1. adım: envanteri oluşturun
 
@@ -40,13 +41,13 @@ Alan adları ve sosyal medya hesapları: her alan adı, kayıt kuruluşu, kayıt
 
 ## 2. adım: sahipliği ve hak zincirini doğrulayın
 
-Denetimlerin sorunları bulduğu yer burasıdır. Her tescildeki kayıtlı sahibi şirketin güncel resmî unvanıyla karşılaştırın. Ardından her varlığın şirkete nasıl geçtiğinin izini sürün. Kurucu, şirketi kurmadan önce markayı kendi adına mı başvurdu? Logoyu serbest çalışan bir tasarımcı mı yaptı ve sözleşme bu hakkı devretti mi? Yazılımın çekirdeğini dışarıdan bir geliştirici mi yazdı ve sözleşmede telif hakkının derhal devrine (present assignment) ilişkin bir hüküm var mı? Şirketin unvanı değişti mi ya da şirket birleşti mi ve bu değişiklik USPTO'ya kaydettirildi mi?
+Denetimlerin sorunları bulduğu yer burasıdır. Her tescildeki kayıtlı sahibi şirketin güncel resmî unvanıyla karşılaştırın. Ardından her varlığın şirkete nasıl geçtiğinin izini sürün. Kurucu, şirketi kurmadan önce marka başvurusunu kendi adına mı yaptı? Logoyu serbest çalışan bir tasarımcı mı yaptı ve sözleşme bu hakkı devretti mi? Yazılımın çekirdeğini dışarıdan bir geliştirici mi yazdı ve sözleşmede telif hakkının derhal devrine (present assignment) ilişkin bir hüküm var mı? Şirketin unvanı değişti mi ya da şirket birleşti mi ve bu değişiklik USPTO'ya kaydettirildi mi?
 
-Hak zincirindeki (chain of title) her kopukluk, bir alıcının fiyata yansıtacağı ve bir karşı tarafın istismar edeceği bir kusurdur. [Şirketinizin fikri mülkiyetinin kime ait olduğu](/tr/fikri-mulkiyet-hak-zinciri-ve-devir-sozlesmeleri) hakkındaki yazımız, bu boşluklara yol açan varsayılan kuralları ve bunların teyit edici devirlerle (confirmatory assignment) nasıl giderileceğini açıklıyor.
+Hak zincirindeki (chain of title) her kopukluk, bir alıcının fiyata yansıtacağı ve bir karşı tarafın istismar edeceği bir kusurdur. [Şirketinizin fikri mülkiyetinin kime ait olduğu](/tr/fikri-mulkiyet-hak-zinciri-ve-devir-sozlesmeleri) hakkındaki yazımız, bu boşluklara yol açan varsayılan kuralları, hangi boşlukların teyit edici bir devirle (confirmatory assignment) giderilebileceğini ve hangilerinin giderilemeyeceğini açıklıyor.
 
 ## 3. adım: süreleri ve durumu kontrol edin
 
-Her marka için Section 8 dönemini, birleşik Section 8 ve 9 yenileme dönemini ve altı aylık ek süreleri kaydedin. Bekleyen her başvuru için açık bir ofis eylemi (office action) süresini ve kullanım niyetine dayalı başvurularda kullanım beyanı (statement of use) süresini kaydedin. Yabancı tesciller için yenileme tarihini ve varsa yerel kullanım şartını kaydedin. Alan adları için bitiş tarihini ve otomatik yenileme durumunu. Ardından her tarihin bir sorumlusu olduğunu ve USPTO yazışma adresinin hâlâ görevde olan bir kişiyi gösterdiğini teyit edin. İşleyiş [fikri mülkiyet süre takibi](/tr/fikri-mulkiyet-sure-takibi-nedir) rehberimizde anlatılıyor; denetimin görevi, takip sisteminde eksik olan tarihleri bulmaktır. Marka tarafında başvuru gerekiyorsa, [marka yenileme ve tescil sürdürme](/tr/practice-area/key-services/trademark-renewal-and-international-registration) ekibimiz işi oradan devralır.
+Her marka için [Section 8 dönemini](https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive), birleşik Section 8 ve 9 yenileme dönemini ve altı aylık ek süreleri kaydedin. Madrid Protokolü yoluyla alınmış bir ABD tescilinde Section 8 yerine Section 71 beyanı sunulur; yenileme ise ayrı bir tarihte Dünya Fikri Mülkiyet Örgütü'ne (WIPO) yapılır. Bekleyen her başvuru için açık bir ofis eylemi (office action) süresini ve kullanım niyetine dayalı başvurularda kullanım beyanı (statement of use) süresini kaydedin. Yabancı tesciller için yenileme tarihini ve varsa yerel kullanım şartını kaydedin. Alan adları için bitiş tarihini ve otomatik yenileme durumunu. Ardından her tarihin bir sorumlusu olduğunu ve USPTO'da kayıtlı marka sahibi ve yazışma e-posta adreslerinin hâlâ görevde olan kişilere ait olduğunu teyit edin. İşleyiş [fikri mülkiyet süre takibi](/tr/fikri-mulkiyet-sure-takibi-nedir) rehberimizde anlatılıyor; denetimin görevi, takip sisteminde eksik olan tarihleri bulmaktır. Marka tarafında başvuru gerekiyorsa, [marka yenileme ve tescil sürdürme](/tr/practice-area/key-services/trademark-renewal-and-international-registration) ekibimiz işi oradan devralır.
 
 ## 4. adım: lisansları ve üçüncü kişi haklarını inceleyin
 

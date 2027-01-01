@@ -11,6 +11,7 @@ tags:
   - IP Strategy
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-10T15:42:40.738-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Contrato de licenciamento de PI: cláusulas essenciais"
   description: >-
@@ -30,7 +31,7 @@ Três limites fazem a maior parte do trabalho. O campo de uso (field of use) res
 
 ## Exclusiva, única ou não exclusiva
 
-Exclusiva significa que o licenciante não vai licenciar mais ninguém e não vai explorar os direitos por conta própria. Única (sole) significa que o licenciante não vai licenciar mais ninguém, mas mantém o direito de concorrer. Não exclusiva significa que o licenciante pode licenciar qualquer pessoa. As palavras são curtas e as consequências são grandes: um licenciado exclusivo geralmente recebe o direito de processar infratores, enquanto um licenciado não exclusivo em geral não recebe.
+Exclusiva geralmente significa que o licenciante não vai licenciar mais ninguém e não vai explorar os direitos por conta própria, mas o contrato deve dizer isso com clareza. Única (sole) significa que o licenciante não vai licenciar mais ninguém, mas mantém o direito de concorrer. Não exclusiva significa que o licenciante pode licenciar qualquer pessoa. As palavras são curtas e as consequências são grandes. O licenciado exclusivo de direitos autorais [pode processar infratores](https://www.law.cornell.edu/uscode/text/17/501) em nome próprio, o licenciado exclusivo de uma patente geralmente precisa incluir o titular da patente na ação, e um licenciado não exclusivo em geral não pode processar ninguém. Além disso, uma licença exclusiva de direitos autorais precisa ser feita [por escrito e assinada pelo titular](https://www.law.cornell.edu/uscode/text/17/204).
 
 A exclusividade deve sempre vir acompanhada de obrigações de desempenho. Royalties mínimos, vendas mínimas, prazos de lançamento ou compromissos de investimento em marketing dão ao licenciante uma saída se o licenciado engavetar os direitos. Sem eles, uma licença exclusiva pode se tornar um ativo morto que o licenciante não consegue recuperar.
 
@@ -42,11 +43,11 @@ A cláusula de relatórios e auditoria garante o cumprimento de tudo isso. O lic
 
 ## Controle de qualidade nas licenças de marca
 
-As licenças de marca trazem uma regra que os outros tipos de PI não têm. O titular que licencia a marca sem controlar a qualidade dos produtos ou serviços licenciados corre o risco de ver reconhecida uma licença sem controle (naked licensing), o que pode levar ao abandono da marca. Por isso, o contrato precisa de padrões de qualidade reais, do direito de inspecionar e aprovar amostras e da possibilidade de rescindir por descumprimento, e o licenciante precisa de fato exercer esses direitos. Nossa página de [serviços de direito marcário](/pt/practice-area/key-services/trademark-law) explica como o uso por um licenciado controlado reverte em benefício do titular.
+As licenças de marca trazem uma regra que os outros tipos de PI não têm. O titular que licencia a marca sem controlar a qualidade dos produtos ou serviços licenciados corre o risco de ver reconhecida uma licença sem controle (naked licensing), o que pode levar ao abandono da marca. Por isso, o contrato precisa de padrões de qualidade reais, do direito de inspecionar e aprovar amostras e da possibilidade de rescindir por descumprimento, e o licenciante precisa de fato exercer esses direitos. Com esse controle, a lei trata o uso pelo licenciado [como uso do próprio titular](https://www.law.cornell.edu/uscode/text/15/1055). Nossa página de [serviços de direito marcário](/pt/practice-area/key-services/trademark-law) explica por que o controle de qualidade também decide quem pode pedir o registro de uma marca.
 
 ## Melhorias e grant-backs
 
-Quem é dono das melhorias que o licenciado faz na tecnologia licenciada? A resposta padrão é o licenciado, porque foi ele quem as criou. Licenciantes costumam pedir um grant-back: uma cessão ou licença das melhorias de volta ao licenciante. Um grant-back não exclusivo é comum e geralmente aceitável. Um grant-back exclusivo, ou a cessão de todas as melhorias, pode levantar questões concorrenciais (antitruste) e vai encontrar resistência de qualquer licenciado experiente. Defina "melhoria" de forma restrita para que a cláusula não alcance produtos do licenciado sem relação com a licença.
+Quem é dono das melhorias que o licenciado faz na tecnologia licenciada? A resposta padrão geralmente é o licenciado, porque foi ele quem as criou. Licenciantes costumam pedir um grant-back: uma cessão ou licença das melhorias de volta ao licenciante. Um grant-back não exclusivo é comum e geralmente aceitável. Um grant-back exclusivo, ou a cessão de todas as melhorias, pode levantar questões concorrenciais (antitruste) e vai encontrar resistência de qualquer licenciado experiente. Defina "melhoria" de forma restrita para que a cláusula não alcance produtos do licenciado sem relação com a licença.
 
 ## Sublicenciamento e cessão
 
@@ -54,11 +55,11 @@ Uma licença que não fala de sublicenciamento geralmente não o permite. Se o l
 
 ## Confidencialidade, defesa dos direitos e rescisão
 
-Licenças que incluem know-how ou software precisam de uma cláusula de confidencialidade com força real, já que a proteção do segredo comercial depende dela. Os limites de um NDA nesse contexto são tratados em nosso artigo sobre [se um NDA sozinho protege segredos comerciais](/pt/nda-protege-segredos-comerciais-limites). A cláusula de defesa dos direitos deve dizer quem pode processar infratores, quem controla o litígio, quem paga e como os valores recuperados são divididos. A rescisão deve cobrir violação com prazo para sanar, insolvência, contestação da validade da PI licenciada e não cumprimento das metas mínimas de desempenho, e deve detalhar o que acontece com estoques, sublicenças e materiais confidenciais quando o contrato termina.
+Licenças que incluem know-how ou software precisam de uma cláusula de confidencialidade com força real, já que a proteção do segredo comercial depende dela. Os limites de um NDA nesse contexto são tratados em nosso artigo sobre [se um NDA sozinho protege segredos comerciais](/pt/nda-protege-segredos-comerciais-limites). A cláusula de defesa dos direitos deve dizer quem pode processar infratores, quem controla o litígio, quem paga e como os valores recuperados são divididos. A rescisão deve cobrir violação com prazo para sanar, insolvência, contestação da validade da PI licenciada e não cumprimento das metas mínimas de desempenho, e deve detalhar o que acontece com estoques, sublicenças e materiais confidenciais quando o contrato termina. Duas dessas hipóteses têm limites. Depois de iniciado um processo de falência nos EUA, uma cláusula que encerra a licença apenas porque o licenciado está insolvente ou pediu falência é [em geral inexequível](https://www.law.cornell.edu/uscode/text/11/365). O mesmo dispositivo prevê uma exceção quando a lei não permite que o licenciado transfira o contrato sem o consentimento do licenciante, como ocorre com muitas licenças de patente não exclusivas, mas os tribunais a interpretam de formas diferentes. Por isso, vincule sua saída também a pagamentos ou marcos não cumpridos e use-a antes do pedido de falência. E, como a Suprema Corte [permite que o licenciado de uma patente conteste a validade dela](https://www.law.cornell.edu/supremecourt/text/395/653), uma cláusula que puna essa contestação pode não se sustentar.
 
 Nenhuma dessas cláusulas é exótica, mas cada uma muda a economia do negócio. Nossa [equipe de redação, revisão e negociação de contratos](/pt/practice-area/key-services/contract-drafting-review-negotiation) redige contratos de licença pelo lado do licenciante ou do licenciado e revisa as minutas que a outra parte envia.
 
-Se você está prestes a licenciar tecnologia, conteúdo ou uma marca, seja concedendo ou recebendo a licença, uma consulta com a Capitol Law Partners pode definir os termos antes da troca da primeira minuta. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está prestes a licenciar tecnologia, conteúdo ou uma marca, seja concedendo ou recebendo a licença, uma consulta no nosso [escritório de Washington, DC](/pt/locations/washington-dc) pode definir os termos antes da troca da primeira minuta. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

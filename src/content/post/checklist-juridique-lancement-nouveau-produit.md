@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-10-08T11:56:21.443-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lancement d'un nouveau produit : la checklist juridique"
   description: >-
@@ -26,13 +27,13 @@ Repérer les enjeux en matière de propriété intellectuelle, de marketing, de 
 
 ## Valider le nom avant le lancement d'un nouveau produit
 
-Les équipes s'attachent souvent à un nom de produit des mois avant que quiconque ne le vérifie. Une recherche d'antériorités de marque (trademark clearance) recense les marques existantes, enregistrées ou non, qui sont similaires sur le plan phonétique, visuel ou intellectuel et utilisées pour des produits ou services apparentés. Un conflit peut signifier un changement de marque après le lancement, ou un procès. Une fois le nom validé, vous pouvez déposer une demande d'enregistrement de marque américaine auprès de l'USPTO sur la base d'une intention d'usage (intent-to-use) avant que le produit n'arrive sur le marché, ce qui vous assure une date de priorité précoce. Vérifiez en même temps les noms de domaine et les identifiants sur les réseaux sociaux.
+Les équipes s'attachent souvent à un nom de produit des mois avant que quiconque ne le vérifie. Une recherche d'antériorités de marque (trademark clearance) recense les marques existantes, enregistrées ou non, qui sont similaires sur le plan phonétique, visuel ou intellectuel et utilisées pour des produits ou services apparentés. Un conflit peut signifier un changement de marque après le lancement, ou un procès. Une fois le nom validé, vous pouvez déposer une demande d'enregistrement de marque américaine auprès de l'USPTO sur la base d'une intention d'usage (intent-to-use) avant que le produit n'arrive sur le marché, ce qui vous donne une date de priorité précoce une fois la marque enregistrée. Vérifiez en même temps les noms de domaine et les identifiants sur les réseaux sociaux.
 
 Si le produit intègre une technologie ou des contenus créés par des prestataires, vérifiez que la société en est propriétaire grâce à des cessions écrites. Les logiciels doivent aussi être examinés pour repérer les composants open source dont les licences pourraient imposer une mention des auteurs ou la divulgation de votre code source.
 
 ## Justifier chaque allégation marketing
 
-En vertu du FTC Act, la publicité doit être véridique et non trompeuse, et les allégations objectives doivent reposer sur un fondement raisonnable avant leur diffusion. Des allégations comme « cliniquement prouvé », « deux fois plus rapide », « écologique » ou « Made in USA » doivent toutes être étayées. La norme Made in USA de la FTC, par exemple, exige que la totalité ou la quasi-totalité du produit soit fabriquée aux États-Unis. Les allégations comparatives visant des concurrents peuvent aussi donner lieu à des actions pour publicité mensongère en vertu du Lanham Act.
+En vertu du FTC Act, la publicité doit être véridique et non trompeuse, et les allégations objectives doivent reposer sur un fondement raisonnable avant leur diffusion. Des allégations comme « cliniquement prouvé », « deux fois plus rapide » ou « Made in USA » doivent toutes être étayées. La norme Made in USA de la FTC, par exemple, exige que la totalité ou la quasi-totalité du produit soit fabriquée aux États-Unis. Ne vous contentez pas de qualifier un produit d'« écologique » : selon les [Green Guides](https://www.law.cornell.edu/cfr/text/16/260.4) de la FTC, une allégation aussi large ne peut presque jamais être justifiée ; indiquez plutôt l'avantage précis. Les allégations comparatives visant des concurrents peuvent aussi donner lieu à des actions pour publicité mensongère en vertu du Lanham Act.
 
 Si vous faites appel à des influenceurs ou à des témoignages de clients, les Endorsement Guides de la FTC exigent une indication claire des liens importants, comme la remise de produits gratuits ou un paiement, et les témoignages non représentatifs doivent être correctement nuancés. Constituez avant le lancement un dossier de justification pour chaque allégation majeure afin de pouvoir répondre rapidement à une contestation.
 
@@ -44,9 +45,9 @@ Certains produits nécessitent une autorisation, un enregistrement ou des tests 
 - Les produits de consommation, en particulier les produits pour enfants, sont soumis aux normes et aux tests de la Consumer Product Safety Commission.
 - Les appareils qui émettent de l'énergie radioélectrique ont généralement besoin d'une autorisation d'équipement de la FCC.
 - Les produits financiers, l'alcool, les armes à feu et de nombreux services professionnels exigent des licences étatiques ou fédérales.
-- Les services en ligne destinés aux enfants de moins de 13 ans doivent respecter la COPPA.
+- Les services en ligne destinés aux enfants de moins de 13 ans, ou qui savent qu'ils collectent leurs données, doivent respecter la [COPPA](https://www.law.cornell.edu/cfr/text/16/312.3).
 
-Le droit des États ajoute un niveau supplémentaire, notamment les lois sur la protection des consommateurs, les règles sur la reconduction automatique des abonnements (New York en a adopté) et les lois étatiques sur la protection des données comme le Virginia Consumer Data Protection Act, qui s'applique aux entreprises traitant les données personnelles d'un grand nombre de résidents de Virginie.
+Le droit des États ajoute un niveau supplémentaire, notamment les lois sur la protection des consommateurs, les règles sur la reconduction automatique des abonnements (New York, la [Virginie](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/) et Washington, DC en ont adopté) et les lois étatiques sur la protection des données comme le Virginia Consumer Data Protection Act, qui s'applique aux entreprises traitant les données personnelles d'un grand nombre de résidents de Virginie.
 
 ## Mettre à jour vos conditions clients et votre politique de confidentialité
 

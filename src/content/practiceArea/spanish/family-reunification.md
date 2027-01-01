@@ -41,14 +41,14 @@ post:
 
     <h2>Qué hace por usted un abogado de reunificación familiar</h2>
     <ul>
-      <li>Trazamos todas las vías abiertas para su familia y confirmamos si algún programa de parole está aceptando casos en este momento.</li>
+      <li>Trazamos todas las vías abiertas para su familia y evaluamos si una solicitud individual de parole es realista.</li>
       <li>Preparamos el Formulario I-130, I-730, I-129F o I-131 que corresponda y el paquete consular que le sigue.</li>
       <li>Llevamos la etapa del Centro Nacional de Visas para que el caso esté completo el día en que la fecha de prioridad lo permita.</li>
       <li>Preparamos a la familia para la entrevista, respondemos cualquier negativa conforme a la sección 221(g) y preparamos cualquier perdón de inadmisibilidad.</li>
     </ul>
 
     <h2>Proceso consular de visas de inmigrante</h2>
-    <p>La vía principal es una visa de inmigrante. Un ciudadano estadounidense o un residente permanente presenta el Formulario I-130; los cónyuges, los hijos solteros menores de 21 años y los padres de ciudadanos estadounidenses no tienen espera, mientras que todas las demás categorías esperan una fecha de prioridad. Después de la aprobación del Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS), el caso pasa al Centro Nacional de Visas:</p>
+    <p>La vía principal es una visa de inmigrante. Un ciudadano estadounidense o un residente permanente presenta el Formulario I-130; los cónyuges y los hijos solteros menores de 21 años de ciudadanos estadounidenses, y los padres de ciudadanos de 21 años o más, no esperan un número de visa, mientras que todas las demás categorías esperan una fecha de prioridad. Después de la aprobación del Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS), el caso pasa al Centro Nacional de Visas:</p>
     <ol>
       <li><strong>Tarifas.</strong> El NVC factura las tarifas de la visa de inmigrante y de la declaración de patrocinio económico.</li>
       <li><strong>DS-260.</strong> Cada miembro de la familia completa en línea la solicitud de visa de inmigrante.</li>
@@ -56,23 +56,24 @@ post:
       <li><strong>Formulario I-864.</strong> El peticionario y cualquier copatrocinador presentan la declaración jurada de patrocinio económico con pruebas fiscales y de ingresos; el patrocinador debe tener su domicilio en Estados Unidos o demostrar un plan para restablecerlo.</li>
       <li><strong>Entrevista.</strong> Cuando el caso está completo y hay un número de visa disponible, el NVC programa la entrevista en la embajada o el consulado, precedida de un examen con un médico del panel; el familiar aprobado entra como residente permanente.</li>
     </ol>
+    <p>Hoy, incluso un caso completo puede toparse con dos obstáculos. La <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamación 10998</a> suspende la mayoría de las entradas como inmigrante de los nacionales de los países que enumera, y las visas K-1 para algunos de ellos, sin una excepción general para los familiares cercanos de ciudadanos estadounidenses. Además, muchas entrevistas de visa de inmigrante se han retrasado desde agosto de 2026 mientras los oficiales consulares completan una capacitación sobre carga pública, así que verifique el calendario actual del consulado.</p>
     <p>Nuestras páginas de <a href="/es/practice-area/key-services/marriage-based-green-card">green card por matrimonio</a> y de green card para <a href="/es/practice-area/key-services/green-card-for-parents">padres</a>, <a href="/es/practice-area/key-services/child-green-card">hijos</a> y <a href="/es/practice-area/key-services/sibling-green-card">hermanos</a> explican cada categoría.</p>
 
     <h2>Reunión posterior (following to join): derivados en casos familiares y de empleo</h2>
-    <p>En las categorías familiares de preferencia y en las basadas en el empleo, el cónyuge y los hijos solteros menores de 21 años del beneficiario principal inmigran como derivados sin una petición propia. Si no viajan con el beneficiario principal, pueden reunirse con él más tarde sin una nueva petición ni una nueva fecha de prioridad, siempre que la relación existiera cuando el beneficiario principal inmigró. Si el beneficiario principal ajustó su estatus aquí, presentamos el Formulario I-824 para que USCIS notifique al consulado.</p>
+    <p>En las categorías familiares de preferencia y en las basadas en el empleo, el cónyuge y los hijos solteros menores de 21 años del beneficiario principal inmigran como derivados sin una petición propia. Si no viajan con el beneficiario principal, pueden reunirse con él más tarde sin una nueva petición ni una nueva fecha de prioridad, siempre que la relación existiera cuando el beneficiario principal inmigró. Sin embargo, deben <a href="https://fam.state.gov/FAM/09FAM/09FAM050201.html">inmigrar antes de que el beneficiario principal se haga ciudadano estadounidense</a>; después, el ciudadano tiene que presentar una nueva petición para ellos. Si el beneficiario principal ajustó su estatus aquí, presentamos el Formulario I-824 para que USCIS notifique al consulado.</p>
 
     <h2>Formulario I-730 para cónyuges e hijos de asilados y refugiados</h2>
-    <p>Un asilado o refugiado puede presentar una petición para su cónyuge y sus hijos solteros menores de 21 años con el Formulario I-730 dentro de los dos años siguientes a la concesión, con una posible extensión por razones humanitarias. La relación debe haber existido en la fecha de la concesión, y la edad del hijo queda fijada en la fecha en que se presentó la solicitud de asilo. No se requiere número de visa ni declaración de patrocinio económico; los familiares reciben el mismo estatus y pueden solicitar la green card después de un año. Nuestras páginas de <a href="/es/practice-area/key-services/affirmative-asylum-applications">asilo afirmativo</a> y de <a href="/es/practice-area/key-services/green-card-through-asylum">green card a través del asilo</a> explican el caso de fondo.</p>
+    <p>Un asilado o refugiado que obtuvo el estatus por su propio caso, y no a través de un familiar, puede presentar una petición para su cónyuge y sus hijos solteros menores de 21 años con el <a href="https://www.uscis.gov/i-730">Formulario I-730</a> dentro de los dos años siguientes a la concesión del asilo o a la admisión como refugiado, con una posible extensión por razones humanitarias. La relación debe haber existido en esa fecha. El hijo de un asilado que era menor de 21 años cuando se presentó la solicitud de asilo puede seguir calificando después de cumplirlos, si es soltero y figuraba en el Formulario I-589 antes de cumplir 21 años y antes de la decisión. No se requiere número de visa ni declaración de patrocinio económico, pero la aprobación de la petición no garantiza que un familiar en el extranjero reciba un documento de viaje. Los familiares reciben el mismo estatus y pueden calificar para la green card si, cuando USCIS decide, tienen un año de presencia física aquí con ese estatus. Nuestras páginas de <a href="/es/practice-area/key-services/affirmative-asylum-applications">asilo afirmativo</a> y de <a href="/es/practice-area/key-services/green-card-through-asylum">green card a través del asilo</a> explican el caso de fondo.</p>
 
     <h2>Parole humanitario y programas de parole de reunificación familiar</h2>
-    <p>El parole permite que una persona entre temporalmente sin visa. No es un estatus y por sí solo no lleva a la green card, pero puede traer a un familiar mientras su caso de visa está pendiente. El parole humanitario individual se solicita con el Formulario I-131, una declaración de sostenimiento económico en el Formulario I-134 y pruebas de una razón humanitaria urgente o de un beneficio público significativo. Es discrecional y se concede con moderación.</p>
-    <p>Los programas de Parole de Reunificación Familiar para cubanos y haitianos permiten que ciertos beneficiarios de peticiones I-130 aprobadas esperen su fecha de prioridad dentro de Estados Unidos, y en 2023 se abrieron procesos similares, por invitación, para nacionales de Colombia, El Salvador, Guatemala, Honduras y Ecuador. En 2025, la administración actual suspendió o puso fin a varios de estos procesos, así que confirmamos la situación de cada programa antes de que una familia dependa de él y preparamos en paralelo el caso de visa de inmigrante.</p>
+    <p>El parole permite que una persona entre temporalmente sin visa. No es un estatus y por sí solo no lleva a la green card, pero puede traer a un familiar mientras su caso de visa está pendiente. El <a href="https://www.uscis.gov/humanitarian/humanitarian_parole">parole humanitario</a> individual se solicita con el Formulario I-131, una declaración de sostenimiento económico en el Formulario I-134 y pruebas de una razón humanitaria urgente o de un beneficio público significativo. Es discrecional y se concede con moderación y, cuando se concede, se debe pagar una tarifa de parole aparte, salvo que se aplique una excepción.</p>
+    <p>Los programas de parole de reunificación familiar están cerrados. El Departamento de Seguridad Nacional (DHS) les puso fin para los nacionales de Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haití y Honduras, y su <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25224.htm">aviso del 11 de diciembre de 2026</a> indica que no se emiten nuevas invitaciones. Quienes ya están aquí bajo uno de estos programas pueden perder su parole 60 días después de un aviso individual, salvo que USCIS haya recibido su Formulario I-485, debidamente presentado, a más tardar el 11 de diciembre de 2026. Por eso preparamos primero el caso de visa de inmigrante y pedimos un parole individual solo cuando una emergencia lo respalda.</p>
 
     <h2>Visas K-1 y K-3</h2>
-    <p>Un ciudadano estadounidense comprometido con alguien en el extranjero puede presentar el Formulario I-129F para una <a href="/es/practice-area/key-services/k-1-fiance-visa">visa de prometido K-1</a>. La pareja debe casarse dentro de los 90 días siguientes a la entrada, y luego el cónyuge ajusta su estatus. Los hijos solteros menores de 21 años del prometido viajan con visas K-2. La visa K-3 para un cónyuge con un I-130 pendiente rara vez se emite, porque una vez que USCIS aprueba el I-130 el caso K-3 se cierra y el cónyuge sigue adelante con la visa de inmigrante.</p>
+    <p>Un ciudadano estadounidense comprometido con alguien en el extranjero puede presentar el Formulario I-129F para una <a href="/es/practice-area/key-services/k-1-fiance-visa">visa de prometido K-1</a>. La pareja debe casarse dentro de los 90 días siguientes a la entrada, y luego el cónyuge presenta el Formulario I-485 para ajustar su estatus. Los hijos solteros menores de 21 años del prometido viajan con visas K-2. La visa K-3 para un cónyuge con un I-130 pendiente rara vez se emite, porque una vez que USCIS aprueba el I-130 la visa K-3 deja de estar disponible y el cónyuge sigue adelante con la visa de inmigrante.</p>
 
     <h2>Presentación directa en el consulado en circunstancias excepcionales</h2>
-    <p>Normalmente el I-130 se presenta ante USCIS. En circunstancias excepcionales, un ciudadano estadounidense puede pedir a la embajada o al consulado que acepte y decida el I-130 localmente. Algunos ejemplos reconocidos son una emergencia militar o médica, una amenaza a la seguridad personal, un hijo a punto de superar el límite de edad, una naturalización reciente en el extranjero y un traslado laboral con poca anticipación. La sede consular puede negarse.</p>
+    <p>Normalmente el I-130 se presenta ante USCIS. En circunstancias excepcionales, un ciudadano estadounidense en el extranjero puede pedir a la embajada o al consulado que acepte y decida localmente el I-130 para su cónyuge, un hijo soltero menor de 21 años o uno de sus padres. Algunos <a href="https://www.uscis.gov/policy-manual/volume-6-part-b-chapter-3">ejemplos reconocidos</a> son una emergencia militar o médica, una amenaza a la seguridad personal, un hijo a punto de superar el límite de edad, la naturalización reciente del peticionario cuando el familiar ya viajó a la entrevista de visa y ahora necesita una nueva petición, y un traslado laboral con poca anticipación. La sede consular puede negarse, y no puede aceptar el caso si ya se presentó ante USCIS un I-130 para el mismo familiar.</p>
 
     <h2>Fechas de prioridad y el Boletín de Visas</h2>
     <p>Las familias en categorías de preferencia esperan una fecha de prioridad, que es la fecha en que USCIS recibió el I-130. El Boletín de Visas mensual publica las Fechas de Acción Final (Final Action Dates), cuando se pueden emitir las visas, y las Fechas para Presentación (Dates for Filing), cuando el NVC puede empezar a recibir documentos. El país de nacimiento importa por los límites por país; a veces puede usarse el país del cónyuge mediante la llamada imputabilidad cruzada (cross-chargeability).</p>
@@ -91,7 +92,7 @@ post:
       <li>Evitar cambios que rompan la elegibilidad, como el matrimonio de un hijo derivado.</li>
       <li>Hacer solo visitas cortas y honestas, declarando la petición; entrar con la intención de quedarse puede considerarse tergiversación.</li>
       <li>Un residente permanente que pasa largos períodos en el extranjero debe obtener primero un <a href="/es/practice-area/key-services/travel-and-reentry-permits">permiso de reingreso</a> para proteger su propio estatus.</li>
-      <li>Si el NVC o el consulado dejan de avanzar, una demanda de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus migratorio</a> puede obligar a que se tome una decisión.</li>
+      <li>Si el NVC o el consulado dejan de avanzar, una demanda de <a href="/es/practice-area/key-services/immigration-mandamus">mandamus migratorio</a> puede pedir a un juez federal que ordene una decisión.</li>
     </ul>
 
     <h2>Problemas comunes que le ayudamos a evitar</h2>
@@ -99,7 +100,7 @@ post:
       <li>Un I-864 rechazado porque el peticionario vive en el extranjero sin un plan para restablecer su domicilio en EE. UU.</li>
       <li>Una negativa conforme a la sección 221(g) por un documento faltante, o un caso atascado en procesamiento administrativo.</li>
       <li>Una causal de inadmisibilidad descubierta en la entrevista que exige un perdón I-601 que debió planificarse antes.</li>
-      <li>Depender de un programa de parole suspendido sin tener en marcha un caso de visa de inmigrante.</li>
+      <li>Depender de un programa de parole que ya terminó sin tener en marcha un caso de visa de inmigrante.</li>
     </ul>
 
     <h2>Por qué Capitol Law Partners</h2>
@@ -121,7 +122,10 @@ faq:
       Nacional de Visas en cuanto se aprueba la petición. Si es residente
       permanente, su cónyuge espera en la categoría F2A a que su fecha de
       prioridad esté vigente. Luego el NVC recibe el DS-260, los documentos
-      civiles y su I-864, y programa la entrevista consular.
+      civiles y su I-864, y programa la entrevista consular. Verifique primero
+      la nacionalidad de su cónyuge: la Proclamación 10998 suspende actualmente
+      la mayoría de las visas de inmigrante para los nacionales de los países
+      que enumera, incluidos los cónyuges.
   - question: ¿Qué hace el Centro Nacional de Visas?
     answer: >-
       El Centro Nacional de Visas es la oficina del Departamento de Estado que
@@ -136,44 +140,55 @@ faq:
       preferencia, su cónyuge y sus hijos solteros menores de 21 años son
       derivados y pueden reunirse con usted más tarde sin una nueva petición ni
       una nueva fecha de prioridad, siempre que la relación existiera cuando
-      usted se convirtió en residente permanente. Si ajustó su estatus en
-      Estados Unidos, presentamos el Formulario I-824 para que USCIS notifique al
+      usted se convirtió en residente permanente y que inmigren antes de que
+      usted se haga ciudadano estadounidense. Si ajustó su estatus en Estados
+      Unidos, presentamos el Formulario I-824 para que USCIS notifique al
       consulado que inicie el trámite para su familia.
   - question: Me concedieron asilo. ¿Cómo traigo a mi familia?
     answer: >-
-      Presente el Formulario I-730 para su cónyuge y para cada hijo soltero menor
-      de 21 años dentro de los dos años siguientes a la concesión de su asilo. La
-      relación debe haber existido cuando se otorgó el asilo, y la edad del hijo
-      queda fijada en la fecha en que usted presentó su solicitud de asilo. No se
-      requiere número de visa ni declaración de patrocinio económico. Después de
-      la aprobación de USCIS, el consulado entrevista a sus familiares y estos
-      viajan a Estados Unidos como asilados derivados.
+      Presente el Formulario I-730 para su cónyuge y para cada hijo soltero
+      menor de 21 años dentro de los dos años siguientes a la concesión de su
+      asilo. La relación debe haber existido cuando se otorgó el asilo. Un hijo
+      que era menor de 21 años cuando usted presentó su solicitud de asilo puede
+      seguir calificando después de cumplirlos, si es soltero y usted lo incluyó
+      en el Formulario I-589 antes de que cumpliera 21 años y antes de la
+      decisión. No se requiere número de visa ni declaración de patrocinio
+      económico. Después de la aprobación de USCIS, el consulado entrevista a
+      los familiares que están en el extranjero y decide sobre sus documentos de
+      viaje; la aprobación de la petición por sí sola no los garantiza. Quienes
+      superan esa revisión entran a Estados Unidos como asilados derivados.
   - question: ¿Todavía existe el parole humanitario?
     answer: >-
       El parole humanitario individual con el Formulario I-131 sigue disponible
       por razones humanitarias urgentes o un beneficio público significativo,
-      pero es discrecional y se concede con moderación. Varios procesos
-      categóricos de parole de reunificación familiar se suspendieron o
-      terminaron en 2025. Como la disponibilidad cambia rápido, confirmamos la
-      situación vigente de cada programa antes de aconsejarle que dependa de él,
-      y tramitamos al mismo tiempo la vía de la visa de inmigrante.
+      pero es discrecional y se concede con moderación, y se debe pagar una
+      tarifa de parole aparte, salvo que se aplique una excepción. Los programas
+      de parole de reunificación familiar están cerrados: el DHS les puso fin
+      para los siete países, y su aviso del 11 de diciembre de 2026 indica que
+      no se emiten nuevas invitaciones. Por eso tramitamos la vía de la visa de
+      inmigrante y añadimos una solicitud de parole solo cuando una emergencia
+      individual la respalda.
   - question: ¿Puedo presentar el I-130 en la embajada de EE. UU. en lugar de ante USCIS?
     answer: >-
-      Solo en circunstancias excepcionales. Un ciudadano estadounidense que vive
-      en el extranjero puede pedir a la embajada o al consulado que acepte el
-      I-130 cuando hay una emergencia militar o médica, una amenaza a la
-      seguridad personal, un hijo a punto de superar el límite de edad, una
-      naturalización reciente en el extranjero o un traslado a Estados Unidos
-      con poca anticipación. La solicitud debe documentarse, y la sede consular
-      puede negarse y enviar la petición a USCIS.
+      Solo en circunstancias excepcionales, y solo para un cónyuge, un hijo
+      soltero menor de 21 años o uno de sus padres. Un ciudadano estadounidense
+      que vive en el extranjero puede pedir a la embajada o al consulado que
+      acepte el I-130 cuando hay una emergencia militar o médica, una amenaza a
+      la seguridad personal, un hijo a punto de superar el límite de edad, una
+      naturalización reciente cuando el familiar ya viajó a la entrevista de
+      visa y ahora necesita una nueva petición, o un traslado a Estados Unidos
+      con poca anticipación. La solicitud debe documentarse. La sede consular
+      puede negarse, y no puede aceptar la petición si ya se presentó ante USCIS
+      un I-130 para ese familiar.
   - question: ¿Puede mi familiar visitar Estados Unidos mientras la visa de inmigrante está pendiente?
     answer: >-
       Es posible, con una visa de turista o mediante un programa de exención de
-      visa, pero la petición pendiente es una prueba de intención de inmigrar y
-      debe declararse. El oficial debe quedar convencido de que su familiar
-      saldrá a tiempo. Entrar con un plan de quedarse y ajustar el estatus puede
-      considerarse tergiversación, lo cual es difícil de perdonar, por eso solo
-      recomendamos a las familias visitas cortas y honestas.
+      visa, salvo que la Proclamación 10998 suspenda las visas de visitante para
+      su nacionalidad. La petición pendiente es una prueba de intención de
+      inmigrar y debe declararse. El oficial debe quedar convencido de que su
+      familiar saldrá a tiempo. Entrar con un plan de quedarse y ajustar el
+      estatus puede considerarse tergiversación, lo cual es difícil de perdonar,
+      por eso solo recomendamos a las familias visitas cortas y honestas.
   - question: ¿Cuál es la diferencia entre las Fechas de Acción Final y las Fechas para Presentación?
     answer: >-
       Ambas tablas aparecen en el Boletín de Visas mensual. La tabla de Fechas

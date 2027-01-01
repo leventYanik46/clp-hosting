@@ -51,19 +51,19 @@ post:
 
     <h2>Um guia das etapas</h2>
     <h3>Manter o status enquanto estiver nos Estados Unidos</h3>
-    <p>A sua estadia autorizada é definida pela data "admit until" do Formulário I-94, e não pelo visto. Protocole qualquer pedido de prorrogação ou mudança de status antes dessa data; um pedido tempestivo mantém você em período de estadia autorizada enquanto o USCIS decide. Trabalhadores com status H-1B, L-1, O-1, E e TN podem continuar trabalhando para o mesmo empregador por até 240 dias após o vencimento do I-94 enquanto uma prorrogação tempestiva estiver pendente, e em geral podem permanecer até 60 dias após o fim de um emprego, ou até a data do I-94, se ela vier antes. Estudantes F-1 têm um período de tolerância de 60 dias após o programa ou o OPT; estudantes J-1 e M-1 têm 30 dias.</p>
+    <p>A sua estadia autorizada é definida pela data "admit until" do Formulário I-94, e não pelo visto; estudantes F-1 e J-1 normalmente são admitidos pela duração do status (duration of status), e não até uma data fixa. Protocole qualquer pedido de prorrogação ou mudança de status antes do fim da estadia autorizada; um pedido tempestivo em geral mantém você em período de estadia autorizada enquanto o USCIS decide. Trabalhadores com status H-1B, L-1, O-1, E e TN podem continuar trabalhando para o mesmo empregador por até 240 dias após o vencimento do I-94 enquanto uma prorrogação tempestiva estiver pendente, e em geral podem permanecer até 60 dias após o fim de um emprego, ou até a data do I-94, se ela vier antes. Estudantes F-1 têm um período de tolerância de 60 dias após concluir o programa ou o OPT; estudantes J-1 e M-1 têm 30 dias.</p>
     <h3>Proteger o green card enquanto estiver no exterior</h3>
-    <p>O green card deixa de ser documento válido de entrada após uma ausência de um ano ou mais, e uma ausência superior a 180 dias permite que a Agência de Alfândega e Proteção de Fronteiras (CBP) questione se você abandonou a residência. Para uma viagem de um ano ou mais, obtenha um re-entry permit antes de partir; o pedido e a coleta de biometria precisam ser feitos nos Estados Unidos. O permit protege contra a alegação de abandono, mas não preserva a residência contínua para fins de naturalização; residentes enviados ao exterior pelo governo dos EUA ou por empregadores americanos qualificados podem protocolar o Formulário N-470 antes da partida para preservá-la.</p>
+    <p>O green card deixa de ser documento válido de entrada após uma ausência de um ano ou mais, e, depois de mais de 180 dias fora, a Agência de Alfândega e Proteção de Fronteiras (CBP) pode tratar você como alguém que pede nova admissão no país. O abandono da residência depende da sua intenção, por isso <a href="https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident">também pode ser levantado depois de uma viagem mais curta</a>. Para uma viagem de um ano ou mais, peça um re-entry permit antes de partir; o pedido e a coleta de biometria precisam ser feitos nos Estados Unidos. Enquanto o permit for válido, a duração da ausência, por si só, não pode ser considerada abandono, mas ele não preserva a residência contínua para fins de naturalização. Residentes enviados ao exterior pelo governo dos EUA ou por empregadores americanos qualificados podem protocolar o <a href="https://www.uscis.gov/n-470">Formulário N-470</a> para preservá-la, e precisam fazer isso antes de completar um ano contínuo no exterior.</p>
     <h3>Tornar-se cidadão</h3>
     <p>A maioria dos residentes permanentes pode protocolar o Formulário N-400 após cinco anos, ou três anos se for casada e viver com um cidadão americano durante todo o período, e até 90 dias antes dessa data. É preciso comprovar residência contínua, presença física durante pelo menos metade do período, bom caráter moral e conhecimento de inglês e de educação cívica, com exceções por idade e deficiência. Os filhos muitas vezes não precisam de pedido algum: pela Child Citizenship Act, a criança com green card que vive nos Estados Unidos sob a guarda legal e física de um pai ou mãe cidadão antes de completar 18 anos torna-se cidadã automaticamente, o que se comprova pelo Formulário N-600 ou por um passaporte.</p>
     <h3>Estudantes e intercambistas</h3>
-    <p>Estudantes M-1 seguem um programa profissionalizante fixo e não podem mudar para o F-1, enquanto estudantes F-1 podem se transferir ou iniciar um novo programa. Intercambistas J-1 cujo programa foi financiado por governo, cuja área consta da lista de habilidades do seu país ou que vieram para residência médica precisam voltar ao país de origem por dois anos antes de mudar de status nos Estados Unidos ou obter um visto H, L ou de imigrante, a menos que obtenham uma dispensa, como uma declaração de não objeção (no-objection statement) ou um pedido de agência governamental interessada.</p>
+    <p>Estudantes M-1 seguem um programa profissionalizante fixo e não podem mudar para o F-1, enquanto estudantes F-1 podem se transferir ou iniciar um novo programa. Intercambistas J-1 cujo programa foi financiado por governo, cuja área consta da lista de habilidades do seu país ou que vieram para residência médica precisam voltar ao país de origem por dois anos antes de mudar para a maioria dos outros status nos Estados Unidos ou obter um green card ou um visto H, L, K ou de imigrante, a menos que obtenham <a href="https://www.uscis.gov/policy-manual/volume-2-part-d-chapter-4">uma dispensa</a>, por exemplo com base em uma declaração de não objeção (no-objection statement, não disponível para médicos em residência) ou em um pedido de agência governamental interessada.</p>
 
     <h2>Erros comuns</h2>
     <ul>
-      <li><strong>Permanecer após uma negativa.</strong> Se a prorrogação ou a mudança for negada depois do vencimento do I-94, a presença ilegal em geral começa no dia seguinte à negativa; mais de 180 dias geram um impedimento de três anos ao sair do país, e um ano gera um impedimento de dez anos.</li>
+      <li><strong>Permanecer após uma negativa.</strong> Se a prorrogação ou a mudança for negada depois do vencimento do I-94, a presença ilegal em geral começa no dia seguinte à negativa; mais de 180 dias geram um impedimento de três anos ao sair do país, e um ano ou mais gera um impedimento de dez anos.</li>
       <li><strong>Viajar sem advance parole.</strong> Sair do país com um I-485 pendente e sem advance parole aprovado em geral significa abandonar o pedido; há exceções para titulares de H-1B, L, K-3 e V que voltam com visto válido. O advance parole não apaga uma permanência além do prazo: desde 14 de agosto de 2026, sair depois de mais de 180 dias de presença ilegal gera o impedimento de três ou de dez anos <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">mesmo com o documento aprovado</a>.</li>
-      <li><strong>Ausências longas antes da naturalização.</strong> Uma viagem de mais de seis meses gera a presunção de interrupção da residência contínua; um ano ou mais a interrompe e reinicia a contagem.</li>
+      <li><strong>Ausências longas antes da naturalização.</strong> Uma viagem de mais de seis meses <a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3">gera a presunção de interrupção da residência contínua</a>; um ano ou mais a interrompe e reinicia a contagem, salvo se um Formulário N-470 aprovado cobrir a ausência.</li>
       <li><strong>Estudar com visto B-2.</strong> O visitante não pode se matricular em um curso até que a mudança para F-1 seja aprovada.</li>
     </ul>
 
@@ -99,32 +99,34 @@ faq:
   - question: O re-entry permit protege meu prazo para a naturalização?
     answer: >-
       Não. O re-entry permit protege contra a conclusão de que você abandonou a
-      residência permanente durante uma viagem longa, mas não preserva a
+      residência permanente só porque a viagem foi longa, mas não preserva a
       residência contínua para a naturalização. Uma ausência de um ano ou mais
-      ainda interrompe a residência contínua, a menos que você tenha obtido a
-      aprovação do Formulário N-470 antes de partir, o que só é possível para
-      certos empregos no exterior. Ausências entre seis meses e um ano criam uma
-      presunção que pode ser afastada com provas.
+      ainda interrompe a residência contínua, a menos que o USCIS aprove o
+      Formulário N-470, que só está disponível para certos empregos no exterior
+      e em geral precisa ser protocolado antes de você completar um ano contínuo
+      fora do país. Ausências entre seis meses e um ano criam uma presunção que
+      pode ser afastada com provas.
   - question: Posso viajar enquanto meu pedido de green card está pendente?
     answer: >-
       Somente com um documento de advance parole aprovado ou, em casos
-      limitados, com status H, L, K-3 ou V válido. Sair do país com o Formulário
-      I-485 pendente, sem um documento aprovado, em geral significa abandonar o
-      pedido; não basta que o I-131 esteja em andamento. O advance parole não
-      protege você dos impedimentos por presença ilegal: desde 14 de agosto de
-      2026, sair depois de mais de 180 dias de presença ilegal gera um
-      impedimento de três ou de dez anos, mesmo com o documento. Quem tem um
-      período assim, uma ordem de remoção ou antecedentes criminais deve
-      submeter a viagem a uma análise antes de comprar a passagem.
+      limitados, com status H-1B, L, K-3 ou V válido (inclusive os familiares).
+      Sair do país com o Formulário I-485 pendente, sem um documento aprovado,
+      em geral significa abandonar o pedido; não basta que o I-131 esteja em
+      andamento. O advance parole não protege você dos impedimentos por presença
+      ilegal: desde 14 de agosto de 2026, sair depois de mais de 180 dias de
+      presença ilegal gera um impedimento de três ou de dez anos, mesmo com o
+      documento. Quem tem um período assim, uma ordem de remoção ou antecedentes
+      criminais deve submeter a viagem a uma análise antes de comprar a
+      passagem.
   - question: O que é a exigência de residência de dois anos do J-1?
     answer: >-
       Pela INA 212(e), certos intercambistas precisam voltar ao país de origem
-      por dois anos após o programa antes de mudar de status nos Estados Unidos
-      ou receber um visto H, L ou de imigrante. A exigência se aplica quando o
-      programa foi financiado pelo governo dos EUA ou do país de origem, quando
-      a área consta da lista de habilidades do país de origem, ou quando o
-      intercambista veio para residência médica. Há dispensas por vários
-      fundamentos.
+      por dois anos após o programa antes de mudar para a maioria dos outros
+      status nos Estados Unidos ou receber um green card ou um visto H, L, K ou
+      de imigrante. A exigência se aplica quando o programa foi financiado pelo
+      governo dos EUA ou do país de origem, quando a área consta da lista de
+      habilidades do país de origem, ou quando o intercambista veio para
+      residência médica. Há dispensas por vários fundamentos.
   - question: Posso estudar com visto B-2 ou enquanto minha mudança para F-1 está pendente?
     answer: >-
       Não. O visitante B-2 não pode se matricular em um curso, e frequentar
@@ -158,10 +160,11 @@ faq:
       O F-1 é para estudos acadêmicos em faculdade, universidade, ensino médio
       ou curso de idiomas e permite transferências, troca de programa e
       treinamento prático por CPT e OPT. O M-1 é para programas
-      profissionalizantes e técnicos, admite você pela duração do programa,
-      permite apenas treinamento prático limitado após a conclusão e não
-      permite a mudança para o status F-1. Ajudamos você a escolher a categoria
-      certa antes que a escola emita o I-20.
+      profissionalizantes e técnicos, admite você pela duração do programa, mas
+      por no máximo um ano de cada vez, permite apenas treinamento prático
+      limitado após a conclusão e não permite a mudança para o status F-1.
+      Ajudamos você a escolher a categoria certa antes que a escola emita o
+      I-20.
 seo:
   title: "Advogado de Cidadania, Status e Viagem | Visão Geral"
   description: >-

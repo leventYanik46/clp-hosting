@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-10-03T15:19:06.577-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Bail commercial : les clauses que le locataire doit négocier"
   description: >-
@@ -44,14 +45,14 @@ La clause de cession détermine si vous pouvez vendre votre entreprise. Le bail 
 
 ## Manquements, caution et recours du bailleur
 
-Enfin, lisez la section sur les manquements comme si vous deviez un jour vous y trouver. Le locataire doit bénéficier d'une mise en demeure écrite et d'un délai de régularisation avant qu'un défaut de paiement ne devienne un cas de défaillance (event of default), d'un délai de régularisation plus long pour les manquements non pécuniaires, et d'aucune exigibilité anticipée de la totalité des loyers à venir sans imputation des sommes que le bailleur tire de la relocation. La caution personnelle (personal guaranty) est la demande habituelle du bailleur face à une jeune entreprise, et sa portée se négocie ; notre article sur [la caution personnelle dans un bail commercial](/fr/caution-personnelle-bail-commercial) décrit les plafonds et les clauses d'extinction progressive (burn-off) que les bailleurs acceptent. Deux autres points méritent un examen avant la signature :
+Enfin, lisez la section sur les manquements comme si vous deviez un jour vous y trouver. Le locataire doit bénéficier d'une mise en demeure écrite et d'un délai de régularisation avant qu'un défaut de paiement ne devienne un cas de défaillance (event of default), d'un délai de régularisation plus long pour les manquements non pécuniaires, et d'aucune exigibilité anticipée de la totalité des loyers à venir sans imputation des sommes que le bailleur tire de la relocation. Demandez aussi une obligation de relouer : en [Virginie](https://www.vacourts.gov/static/opinions/opncavwp/0463234.pdf) comme à [New York](https://www.law.cornell.edu/nyctap/I95_0280.htm), le bailleur n'est en principe pas tenu de chercher un nouveau locataire lorsqu'un locataire commercial part avant le terme, sauf si le bail en dispose autrement. La caution personnelle (personal guaranty) est la demande habituelle du bailleur face à une jeune entreprise, et sa portée se négocie ; notre article sur [la caution personnelle dans un bail commercial](/fr/caution-personnelle-bail-commercial) décrit les plafonds et les clauses d'extinction progressive (burn-off) que les bailleurs acceptent. Deux autres points méritent un examen avant la signature :
 
 - un accord de subordination, de non-trouble et de reconnaissance (subordination, non-disturbance, and attornment agreement) émanant du prêteur du bailleur, afin qu'une saisie ne mette pas fin à votre bail ;
 - une clause de relocalisation qui, si elle ne peut être supprimée, limite les déménagements à des locaux comparables, aux frais du bailleur et moyennant un préavis réel.
 
 Le loyer de maintien dans les lieux après l'expiration du bail (holdover rent), les conditions du dépôt de garantie et le droit d'accès du bailleur complètent la liste. Chacun de ces points est routinier pour l'avocat du bailleur et coûteux pour le locataire qui a signé sans lire. Notre équipe en [contrats et négociations immobilières](/fr/practice-area/key-services/real-estate-contracts-and-negotiations) annote le bail type du bailleur au regard de cette liste avant que la lettre d'intention ne soit définitive, tant que le bailleur s'attend encore à négocier.
 
-Si vous avez reçu un bail type ou une lettre d'intention pour des locaux commerciaux, une consultation avec Capitol Law Partners permet d'identifier les clauses à négocier avant de vous engager. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous avez reçu un bail type ou une lettre d'intention pour des locaux commerciaux, une consultation à notre [bureau de Herndon, en Virginie](/fr/locations/herndon-va), permet d'identifier les clauses à négocier avant de vous engager. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

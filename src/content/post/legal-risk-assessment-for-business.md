@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-12T09:44:34.042-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Legal Risk Assessment for Businesses: Steps and Output"
   description: >-
@@ -30,7 +31,7 @@ The scope depends on what you do and where you do it. A software company selling
 
 - Entity and governance: good standing, annual reports, registrations in each state where you operate, current ownership records, and signed operating or shareholder agreements.
 - Contracts: your customer terms, top vendor agreements, leases, and any agreement with exclusivity, auto-renewal, uncapped liability, or a personal guarantee.
-- Employment: worker classification, wage and hour practices, Form I-9 records, handbook policies, restrictive covenants, and the visa status of sponsored workers.
+- Employment: worker classification (a [new federal test](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking) applies under the federal wage and hour law from January 22, 2027, and state tests still apply), wage and hour practices, Form I-9 records, handbook policies, restrictive covenants, and the visa status of sponsored workers.
 - Data and privacy: what personal data you collect, whether your privacy policy matches what you actually do, and how you would respond to a breach.
 - Industry regulation: licenses, permits, and agency rules specific to your field.
 - Intellectual property: who owns the code, brand, and content your business depends on.
@@ -52,7 +53,7 @@ Each obligation is compared to current practice. A gap might be a missing regist
 Each gap is scored on two axes: how likely it is to cause a problem and how much it would cost if it did, counting fines, damages, lost deals, and management time. Some teams use a simple heat map. The ranking matters more than the format, because it turns a long list into a plan.
 
 ### 5. Remediation plan
-The output is a prioritized plan: what to fix, who owns it, and by when. Quick wins, such as filing a missed annual report or adding a limitation of liability clause to your template, go first. Larger projects, such as rebuilding a privacy program or reclassifying contractors, get a timeline and a budget.
+The output is a prioritized plan: what to fix, who owns it, and by when. Quick wins, such as filing a missed annual report or adding a limitation of liability clause to your template, go first. Larger projects, such as rebuilding a privacy program, get a timeline and a budget. Misclassified contractors and unpaid overtime belong near the top even when the fix is large, because the amount you owe can grow with every payday.
 
 ## Who should run it, and why privilege matters
 

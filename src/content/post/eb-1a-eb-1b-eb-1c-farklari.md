@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/press-camera.jpg
 publishDate: 2026-10-14T08:30:22.857-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1A, EB-1B ve EB-1C: Doğru Kategoriyi Seçmek"
   description: >-
@@ -29,7 +30,7 @@ EB-1A, kendi adınıza başvurabileceğiniz (self-petition) tek EB-1 alt kategor
 
 EB-1B ise bir işveren tarafından dosyalanır: kadrolu (tenured), kadro yolunda (tenure-track) veya buna denk kalıcı bir araştırma pozisyonu teklif eden bir üniversite ya da yükseköğretim kurumu veya araştırma biriminde en az üç tam zamanlı araştırmacı istihdam eden ve alanda belgelenmiş başarıları bulunan özel bir işveren.
 
-EB-1C, en az bir yıldır faaliyette olan ve sizin çalıştığınız yabancı şirketin ana şirketi, bağlı ortaklığı, iştiraki veya şubesi olan bir ABD şirketi tarafından dosyalanır. Nitelikli hiçbir işveren dilekçeyi imzalamayacaksa, yöneticilik sicilinizin gücünden bağımsız olarak tek EB-1 yolunuz EB-1A'dır.
+EB-1C, en az bir yıldır faaliyette olan bir ABD şirketi tarafından dosyalanır; bu şirket yurt dışında çalıştığınız şirketin kendisi, ana şirketi, bağlı ortaklığı veya iştiraki olmalıdır. Yabancı bir şirketin ABD'deki şubesi kendi başına bir ABD tüzel kişisi olmadığı için [dilekçe veremez](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-4). Nitelikli hiçbir işveren dilekçeyi imzalamayacaksa, yöneticilik sicilinizin gücünden bağımsız olarak tek EB-1 yolunuz EB-1A'dır.
 
 ## EB-1A, EB-1B ve EB-1C'de USCIS neyi test eder
 
@@ -43,21 +44,21 @@ Belirli bir akademik alanda seçkin (outstanding) olarak uluslararası düzeyde 
 
 ### EB-1C: şirketler arası ilişki ve görev tanımı
 
-Tanınırlığın hiçbir önemi yoktur. Transferden önceki üç yıl içinde (veya aynı işveren için halihazırda burada çalışıyorsanız Amerika Birleşik Devletleri'ne en son kabulünüzden önceki üç yıl içinde) ilişkili şirket için yurt dışında en az bir yıl yönetici (managerial) veya üst düzey yönetici (executive) sıfatıyla çalışmış olmanız gerekir; ABD'deki pozisyonun da yönetici veya üst düzey yönetici pozisyonu olması gerekir. Dosya organizasyon şemalarına, şirketler arasındaki nitelikli ilişkiye ve görevlerinizin işi kendiniz yapmak yerine gerçekten insanları veya bir işlevi yönetmeye yönelik olup olmadığına dayanır. Kategoriyi [EB-1C green card](/tr/practice-area/key-services/eb-1c-green-card) sayfamız ele alır.
+Tanınırlığın hiçbir önemi yoktur. Dilekçenin dosyalanmasından önceki üç yıl içinde (veya aynı şirket ya da ilişkili bir şirket için halihazırda burada çalışıyorsanız, Amerika Birleşik Devletleri'ne göçmen olmayan statüyle girişinizden önceki üç yıl içinde) ilişkili şirket için yurt dışında en az bir yıl yönetici (managerial) veya üst düzey yönetici (executive) sıfatıyla çalışmış olmanız gerekir; ABD'deki pozisyonun da yönetici veya üst düzey yönetici pozisyonu olması gerekir. Dosya organizasyon şemalarına, şirketler arasındaki nitelikli ilişkiye ve görevlerinizin işi kendiniz yapmak yerine gerçekten insanları veya bir işlevi yönetmeye yönelik olup olmadığına dayanır. Şartları [EB-1C green card](/tr/practice-area/key-services/eb-1c-green-card) sayfamız açıklar.
 
 ## Taşınabilirlik ve işverene bağımlılık
 
 Dilekçe sahiplerinin dengeyi en sık yanlış değerlendirdiği nokta budur.
 
-- Onaylanmış bir EB-1A size aittir. Alanınızda kaldığınız sürece iş değiştirebilir, şehir değiştirebilir veya kendi işinizi yapabilirsiniz.
-- Onaylanmış bir EB-1B veya EB-1C işverene aittir. Onaydan önce işveren dilekçeyi geri çekebilir. Onayın üzerinden 180 gün geçtikten sonra geri çekme artık dilekçeyi otomatik olarak iptal etmez ve öncelik tarihinizi (priority date) korursunuz; ancak Form I-485'iniz en az 180 gündür beklemiyorsa ve yeni iş aynı veya benzer nitelikte değilse, yeni bir işveren green card sürecinizi tamamlamak için bu dilekçeyi kullanamaz.
+- Kendi adınıza sunduğunuz ve onaylanan bir EB-1A dilekçesi size aittir. Alanınızda kaldığınız sürece iş değiştirebilir, şehir değiştirebilir veya kendi işinizi yapabilirsiniz.
+- Onaylanmış bir EB-1B veya EB-1C işverene aittir ve işveren dilekçeyi geri çekebilir. Onaydan sonraki ilk 180 gün içinde yapılan geri çekme, onayı genellikle otomatik olarak iptal eder; daha sonra yapılan geri çekme ise etmez. Her iki durumda da öncelik tarihinizi (priority date) genellikle korursunuz; ancak yeni bir işveren green card sürecinizi tamamlamak için bu dilekçeyi yalnızca Form I-485'iniz en az 180 gündür bekliyorsa ve yeni iş aynı veya benzer nitelikteyse kullanabilir.
 - İşveren tarafından dosyalanan her iki kategori de işverenin öncelik tarihinden itibaren teklif edilen ücreti ödeme gücünü kanıtlamasını gerektirir.
 
 Green card verilmeden önce işveren değiştirmeyi bekliyorsanız bu durum EB-1A'yı veya bir işveren dilekçesini kendi adınıza bir başvuruyla eşleştirmeyi öne çıkarır.
 
 ## Kanıt yükü ve risk
 
-EB-1A'nın ret riski en yüksektir; çünkü nihai esas ölçütü zorludur ve birçok dilekçe sahibi olağanüstü değil yalnızca iyi olan bir sicille başvurur. EB-1B en sık iş teklifi nedeniyle başarısız olur: bitiş tarihi olan bir doktora sonrası görevlendirme veya üç tam zamanlı araştırmacıyı belgeleyemeyen özel bir işveren. EB-1C ise en sık görev tanımı nedeniyle başarısız olur: hiçbir profesyonel personeli denetlemeyen veya gününü operasyonel işlerle geçiren bir yönetici ya da yapısı üst düzey bir yönetici rolünü desteklemeyen küçük bir ABD ofisi. İşin büyük kısmı, doğru kategori için doğru şeyi belgelemektir.
+EB-1A'nın ret riski en yüksektir; çünkü nihai esas ölçütü zorludur ve birçok dilekçe sahibi olağanüstü değil yalnızca iyi olan bir sicille başvurur. EB-1B çoğu zaman iş teklifi nedeniyle başarısız olur: belirli bir tarihte sona ermesi öngörülen bir doktora sonrası görevlendirme veya üç tam zamanlı araştırmacıyı belgeleyemeyen özel bir işveren. EB-1C ise çoğu zaman görev tanımı nedeniyle başarısız olur: personel yönettiği halde denetlediği çalışanlar arasında süpervizör, profesyonel veya yönetici bulunmayan ya da gününü operasyonel işlerle geçiren bir yönetici ya da yapısı üst düzey bir yönetici rolünü desteklemeyen küçük bir ABD ofisi. İşin büyük kısmı, doğru kategori için doğru şeyi belgelemektir.
 
 ## Basit bir karar yolu
 

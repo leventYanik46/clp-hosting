@@ -11,6 +11,7 @@ tags:
   - IP Strategy
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-26T10:06:01.137-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Errores comunes de PI en startups (y cómo corregirlos)"
   description: >-
@@ -26,25 +27,25 @@ Los errores de propiedad intelectual que perjudican a las empresas en etapa temp
 
 ### No firmar una cesión de propiedad intelectual del fundador
 
-El código, los diseños y los planes creados antes de constituir la empresa pertenecen a las personas que los crearon. Si un cofundador se va sin haber cedido ese trabajo a la empresa, más adelante puede reclamar derechos sobre el producto. La solución al constituir la empresa es una cesión de propiedad intelectual del fundador firmada junto con el contrato de compra de acciones. La solución posterior es una cesión confirmatoria, que depende de la cooperación del fundador que se fue y puede tener un costo. Nuestro artículo sobre [quién es dueño de la propiedad intelectual creada por empleados y contratistas](/es/titularidad-propiedad-intelectual-empleados-contratistas) explica las reglas por defecto que se aplican cuando no se firmó nada.
+El código, los diseños y los planes creados antes de constituir la empresa pertenecen normalmente a las personas que los crearon, o al empleador para el que trabajaban en ese momento. Si un cofundador se va sin haber cedido ese trabajo a la empresa, más adelante puede reclamar derechos sobre el producto. La solución al constituir la empresa es una cesión de propiedad intelectual del fundador firmada junto con el contrato de compra de acciones. La solución posterior es una cesión confirmatoria, que depende de la cooperación del fundador que se fue y puede tener un costo. Nuestro artículo sobre [quién es dueño de la propiedad intelectual creada por empleados y contratistas](/es/titularidad-propiedad-intelectual-empleados-contratistas) explica las reglas por defecto que se aplican cuando no se firmó nada.
 
 ### Contratistas sin cláusulas de cesión
 
-Una agencia o un freelancer que desarrolla su aplicación, su logotipo o su sitio web es titular de los derechos de autor, salvo que un acuerdo escrito los transfiera. Una orden de compra y una factura no transfieren nada. Todo contrato con contratistas necesita una cesión de los entregables redactada en tiempo presente, además de una cláusula de confidencialidad. Para el trabajo ya entregado, pida al contratista que firme una breve cesión confirmatoria mientras la relación siga siendo cordial.
+Una agencia o un freelancer que desarrolla su aplicación, su logotipo o su sitio web es titular de los derechos de autor, salvo que un acuerdo escrito y firmado los transfiera. Una orden de compra y una factura no transfieren nada. Todo contrato con contratistas necesita una cesión de los entregables redactada en tiempo presente, además de una cláusula de confidencialidad. Para el trabajo ya entregado, pida al contratista que firme una breve cesión confirmatoria mientras la relación siga siendo cordial.
 
 ## Errores de marca
 
 ### Elegir un nombre sin una búsqueda de disponibilidad
 
-Los fundadores eligen un nombre, compran el dominio, imprimen la mercancía y solo entonces se enteran de que una empresa de un sector cercano tiene un registro federal de algo confusamente similar. El resultado es un cambio de marca forzado cuando la marca ya empezaba a significar algo. Una búsqueda de disponibilidad antes de comprometerse cuesta una fracción de eso. La página de [búsqueda y disponibilidad de marcas](/es/practice-area/key-services/trademark-search-and-clearance) describe lo que abarca una búsqueda bien hecha, más allá de una consulta rápida en la base de datos de la USPTO.
+Los fundadores eligen un nombre, compran el dominio, imprimen la mercancía y solo entonces se enteran de que una empresa de un sector cercano tiene un registro federal de algo confusamente similar. El resultado suele ser un cambio de marca forzado cuando la marca ya empezaba a significar algo. Una búsqueda de disponibilidad antes de comprometerse cuesta una fracción de eso. La página de [búsqueda y disponibilidad de marcas](/es/practice-area/key-services/trademark-search-and-clearance) describe lo que abarca una búsqueda bien hecha, más allá de una consulta rápida en la base de datos de la USPTO.
 
 ### Esperar para presentar la solicitud
 
-En Estados Unidos, los derechos de marca nacen del uso, pero una solicitud federal fija una fecha de prioridad en todo el país y es el documento que piden compradores e inversionistas. Una solicitud basada en la intención de uso (intent-to-use) puede presentarse antes del lanzamiento. Las empresas que esperan hasta después del lanzamiento corren el riesgo de que alguien que vio el anuncio del producto presente la solicitud primero.
+En Estados Unidos, los derechos de marca nacen del uso, pero una solicitud federal fija una fecha de prioridad en todo el país, si la marca llega a registrarse, y es el documento que piden compradores e inversionistas. Una solicitud basada en la intención de uso (intent-to-use) puede presentarse antes del lanzamiento. Las empresas que esperan hasta después del lanzamiento corren el riesgo de que alguien que vio el anuncio del producto presente la solicitud primero.
 
 ### Presentar la solicitud a nombre equivocado
 
-Las solicitudes presentadas a nombre personal de un fundador, de una entidad predecesora o de una matriz en el extranjero generan dudas de titularidad que la debida diligencia señalará. La empresa operativa debe ser la solicitante, y cualquier transferencia debe inscribirse ante la USPTO con una cesión que incluya el prestigio comercial (goodwill).
+Las solicitudes presentadas a nombre personal de un fundador, de una entidad predecesora o de una matriz en el extranjero generan dudas de titularidad que la debida diligencia señalará, y algunas no tienen arreglo. Una solicitud presentada por quien no era titular de la marca en la fecha de presentación [es nula](https://www.govinfo.gov/link/cfr/37/2?sectionnum=71&year=mostrecent), y cederla después a la empresa no la salva. Normalmente, la empresa operativa debe ser la solicitante, porque es la que controla la calidad de lo que se vende con ese nombre. La transferencia posterior de un registro válido debe inscribirse ante la USPTO con una cesión que incluya el prestigio comercial (goodwill). Una solicitud basada en la intención de uso, por lo general, [no puede cederse](https://www.law.cornell.edu/uscode/text/15/1060) antes de presentar la prueba de uso, salvo a un sucesor del negocio del solicitante, y ese negocio ya debe estar en marcha.
 
 ## Errores de software y contenido
 
@@ -54,17 +55,17 @@ Los desarrolladores incorporan bibliotecas sin revisar la licencia. Las licencia
 
 ### No registrar los derechos de autor de los activos principales
 
-Los derechos de autor son automáticos, pero el registro es obligatorio antes de demandar por una obra estadounidense y es la puerta de acceso a los daños legales preestablecidos (statutory damages) y a los honorarios de abogado. Registrar el código principal, el sitio web y el contenido clave en torno al lanzamiento es económico y mantiene abierta la opción de hacer valer los derechos. En el caso del software, las reglas de depósito permiten tachar las partes que son secretos comerciales, como explica nuestro artículo sobre [el registro de derechos de autor para software](/es/registro-de-derechos-de-autor-de-software).
+Los derechos de autor son automáticos, pero la Oficina de Derechos de Autor (Copyright Office) tiene que registrar o rechazar su solicitud antes de que usted pueda demandar ante un tribunal federal por una obra estadounidense. Ante ese tribunal, [los daños legales preestablecidos (statutory damages) y los honorarios de abogado](https://www.law.cornell.edu/uscode/text/17/412) solo están disponibles si registró antes de que comenzara la infracción o dentro de los tres meses siguientes a la primera publicación. Registrar el código principal, el sitio web y el contenido clave en torno al lanzamiento es económico y mantiene abierta la opción de hacer valer los derechos. En el caso del software, las reglas de depósito permiten tachar las partes que son secretos comerciales, como explica nuestro artículo sobre [el registro de derechos de autor para software](/es/registro-de-derechos-de-autor-de-software).
 
 ## Errores de mantenimiento y defensa de derechos
 
 ### Dejar que los registros venzan
 
-Un registro de marca en Estados Unidos requiere una declaración de uso continuado de la Sección 8 entre el quinto y el sexto aniversario, y una renovación combinada de las Secciones 8 y 9 cada diez años. Si se pasa el plazo, el registro se cancela. Anote cada plazo en el calendario el mismo día en que se emite el registro y asigne a una persona como responsable de ese calendario. Nuestra página de [gestión de portafolio de PI](/es/practice-area/key-services/ip-portfolio-management) describe cómo se mantiene ese control de plazos.
+Un registro de marca en Estados Unidos requiere una declaración de uso continuado de la Sección 8 entre el quinto y el sexto aniversario, y una renovación combinada de las Secciones 8 y 9 entre el noveno y el décimo, y después cada diez años. Si deja pasar el plazo y el [periodo de gracia de seis meses](https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive) que le sigue, el registro se cancela o vence. Un registro obtenido por el Protocolo de Madrid se renueva, en cambio, ante la OMPI, con una declaración de uso aparte ante la USPTO. Anote cada plazo en el calendario el mismo día en que se emite el registro y asigne a una persona como responsable de ese calendario. Nuestra página de [gestión de portafolio de PI](/es/practice-area/key-services/ip-portfolio-management) describe cómo se mantiene ese control de plazos.
 
 ### Ignorar una carta de cese y desista
 
-Una carta de reclamación en la bandeja de entrada es fácil de descartar como un farol. Algunas lo son. Muchas son el último paso antes de que se presente una demanda, y el silencio elimina cualquier posibilidad de un resultado negociado. Lea nuestro artículo sobre [qué hacer si recibe una carta de cese y desista](/es/recibi-una-carta-de-cese-y-desista-que-hacer) antes de decidir no hacer nada.
+Una carta de reclamación en la bandeja de entrada es fácil de descartar como un farol. Algunas lo son. Muchas son el último paso antes de que se presente una demanda, y el silencio puede costarle la posibilidad de un resultado negociado. Lea nuestro artículo sobre [qué hacer si recibe una carta de cese y desista](/es/recibi-una-carta-de-cese-y-desista-que-hacer) antes de decidir no hacer nada.
 
 ### Tratar la información confidencial a la ligera
 

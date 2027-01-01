@@ -11,6 +11,7 @@ tags:
   - IP Strategy
 image: ~/assets/images/practice-areas/trademark-on-laptop.jpg
 publishDate: 2026-10-10T15:42:40.738-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "IP Licensing Agreement Terms: Scope, Royalties, Control"
   description: >-
@@ -30,7 +31,7 @@ Three limits do most of the work. Field of use restricts the license to a market
 
 ## Exclusive, sole, or non-exclusive
 
-Exclusive means the licensor will license no one else and will not practice the rights itself. Sole means the licensor will license no one else but keeps the right to compete. Non-exclusive means the licensor may license anyone. The words are short and the consequences are large: an exclusive licensee usually gets the right to sue infringers, while a non-exclusive licensee generally does not.
+Exclusive usually means the licensor will license no one else and will not practice the rights itself, but the contract should say so in plain words. Sole means the licensor will license no one else but keeps the right to compete. Non-exclusive means the licensor may license anyone. The words are short and the consequences are large. An exclusive copyright licensee [can sue infringers](https://www.law.cornell.edu/uscode/text/17/501) in its own name, an exclusive patent licensee usually has to bring the patent owner into the case, and a non-exclusive licensee generally cannot sue at all. An exclusive copyright license also has to be [in writing and signed by the owner](https://www.law.cornell.edu/uscode/text/17/204).
 
 Exclusivity should always be paired with performance obligations. Minimum royalties, minimum sales, launch deadlines, or marketing spend commitments give the licensor a way out if the licensee sits on the rights. Without them, an exclusive license can become a dead asset the licensor cannot reclaim.
 
@@ -42,11 +43,11 @@ The reporting and audit clause enforces all of that. The licensee should deliver
 
 ## Quality control for trademark licenses
 
-Trademark licenses carry a rule the other IP types do not. A trademark owner who licenses the mark without controlling the quality of the licensed goods or services risks a finding of naked licensing, which can result in abandonment of the mark. The agreement therefore needs real quality standards, a right to inspect and approve samples, and the ability to terminate for non-compliance, and the licensor must actually exercise those rights. The [trademark law overview](/practice-area/key-services/trademark-law) page covers how use by a controlled licensee inures to the benefit of the owner.
+Trademark licenses carry a rule the other IP types do not. A trademark owner who licenses the mark without controlling the quality of the licensed goods or services risks a finding of naked licensing, which can result in abandonment of the mark. The agreement therefore needs real quality standards, a right to inspect and approve samples, and the ability to terminate for non-compliance, and the licensor must actually exercise those rights. Under that control, the law treats the licensee's use [as the owner's own](https://www.law.cornell.edu/uscode/text/15/1055). Our [trademark law overview](/practice-area/key-services/trademark-law) explains why control of quality also decides who may file for a mark.
 
 ## Improvements and grant-backs
 
-Who owns improvements the licensee makes to the licensed technology? The default answer is the licensee, because they created them. Licensors often ask for a grant-back: an assignment or license of improvements back to the licensor. A non-exclusive grant-back is common and generally acceptable. An exclusive grant-back or assignment of all improvements can raise antitrust questions and will be resisted by any sophisticated licensee. Define "improvement" narrowly so the clause does not sweep in the licensee's unrelated products.
+Who owns improvements the licensee makes to the licensed technology? The default answer is usually the licensee, because they created them. Licensors often ask for a grant-back: an assignment or license of improvements back to the licensor. A non-exclusive grant-back is common and generally acceptable. An exclusive grant-back or assignment of all improvements can raise antitrust questions and will be resisted by any sophisticated licensee. Define "improvement" narrowly so the clause does not sweep in the licensee's unrelated products.
 
 ## Sublicensing and assignment
 
@@ -54,11 +55,11 @@ A license that is silent on sublicensing usually does not permit it. If the lice
 
 ## Confidentiality, enforcement, and termination
 
-Licenses that include know-how or software need a confidentiality clause with teeth, since trade secret protection depends on it. The limits of an NDA in that setting are covered in our post on [whether an NDA alone protects trade secrets](/nda-trade-secret-protection-limits). Enforcement should state who may sue infringers, who controls the litigation, who pays, and how recoveries are split. Termination should cover breach with a cure period, insolvency, challenge to the licensed IP's validity, and failure to meet performance minimums, and it should spell out what happens to inventory, sublicenses, and confidential materials when the agreement ends.
+Licenses that include know-how or software need a confidentiality clause with teeth, since trade secret protection depends on it. The limits of an NDA in that setting are covered in our post on [whether an NDA alone protects trade secrets](/nda-trade-secret-protection-limits). Enforcement should state who may sue infringers, who controls the litigation, who pays, and how recoveries are split. Termination should cover breach with a cure period, insolvency, challenge to the licensed IP's validity, and failure to meet performance minimums, and it should spell out what happens to inventory, sublicenses, and confidential materials when the agreement ends. Two of these triggers have limits. Once a U.S. bankruptcy case has started, a clause that ends the license only because the licensee is insolvent or has filed for bankruptcy is [generally unenforceable](https://www.law.cornell.edu/uscode/text/11/365). The same section makes an exception when the law does not let the licensee transfer the contract without the licensor's consent, as with many non-exclusive patent licenses, but courts read it differently. So tie your exit to missed payments or milestones too, and use it before a bankruptcy filing. And because the Supreme Court [lets a patent licensee contest the patent](https://www.law.cornell.edu/supremecourt/text/395/653), a clause that punishes a challenge may not hold up.
 
 None of these terms is exotic, but each one changes the economics. Our [contract drafting and negotiation team](/practice-area/key-services/contract-drafting-review-negotiation) drafts license agreements from the licensor's or the licensee's side and reviews drafts the other party sends over.
 
-If you are about to license technology, content, or a brand in or out, a consultation with Capitol Law Partners can set the terms before the first draft is exchanged. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are about to license technology, content, or a brand in or out, a consultation at our [Washington, DC office](/locations/washington-dc) can set the terms before the first draft is exchanged. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

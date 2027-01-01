@@ -12,6 +12,7 @@ tags:
   - Startups
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-09-28T17:41:40.861-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Preparação jurídica antes de captar investimento"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     A preparação jurídica antes de captar investimento: cap table, cessão de PI, registros societários, termos com investidores e o Form D na SEC.
 ---
-A preparação jurídica antes de captar investimento se resume a um teste: quando os advogados de um investidor abrirem o seu data room, vão encontrar uma empresa cuja titularidade, propriedade intelectual e registros correspondem ao que você disse a eles? A maioria dos atrasos em uma rodada seed ou Series A vem de lacunas que teriam sido baratas de corrigir antes: um cofundador que nunca assinou uma cessão de PI, ações emitidas sem aprovação do conselho, um consultor (advisor) a quem se prometeu participação por e-mail ou uma opção tributária que não foi feita a tempo. Corrija esses pontos antes do term sheet, e a due diligence vira uma formalidade, em vez de uma renegociação.
+A preparação jurídica antes de captar investimento se resume a um teste: quando os advogados de um investidor abrirem o seu data room, vão encontrar uma empresa cuja titularidade, propriedade intelectual e registros correspondem ao que você disse a eles? A maioria dos atrasos em uma rodada seed ou Series A vem de lacunas que teriam sido baratas de corrigir antes: um cofundador que nunca assinou uma cessão de PI, ações emitidas sem aprovação do conselho, um consultor (advisor) a quem se prometeu participação por e-mail ou uma opção tributária que não foi feita a tempo. Corrija esses pontos antes do term sheet, e será menos provável que a due diligence acabe em renegociação.
 
 Uma revisão pré-investimento é um dos projetos mais comuns do nosso trabalho de [orientação jurídica estratégica para empresas](/pt/practice-area/key-services/strategic-legal-guidance-for-businesses) com fundadores. Estas são as áreas que ela abrange.
 
@@ -31,7 +32,7 @@ A sua tabela de capitalização (cap table) deve mostrar cada ação, opção, w
 
 - Participação prometida informalmente a primeiros funcionários, consultores ou prestadores de serviços, sem nenhum documento de outorga.
 - Ações de fundadores emitidas sem vesting, que os investidores muitas vezes pedem para incluir.
-- Eleições 83(b) não apresentadas. Um fundador que recebe ações restritas sujeitas a vesting geralmente tem 30 dias a partir da outorga para apresentar uma eleição 83(b) ao IRS. Perder esse prazo pode gerar renda tributável à medida que as ações são adquiridas, e normalmente isso não pode ser corrigido depois.
+- Eleições 83(b) não apresentadas. Um fundador que recebe ações restritas sujeitas a vesting tem 30 dias a partir da transferência das ações para apresentar uma [eleição 83(b)](https://www.law.cornell.edu/cfr/text/26/1.83-2) ao IRS. Perder esse prazo pode gerar renda tributável à medida que as ações são adquiridas, e normalmente isso não pode ser corrigido depois.
 - Opções de compra de ações (stock options) outorgadas sem uma avaliação atual pela Section 409A, o que pode criar problemas tributários para os funcionários que as detêm.
 
 Corrija as promessas informais documentando-as agora, com uma outorga clara ou uma quitação por escrito, em vez de deixá-las aparecer durante a due diligence.
@@ -56,7 +57,7 @@ Permite um número ilimitado de investidores credenciados (accredited investors)
 ### Rule 506(c)
 Permite a oferta pública ampla, como publicações abertas sobre a captação, mas todos os compradores devem ser credenciados, e a empresa deve adotar medidas razoáveis para verificar essa condição.
 
-Em qualquer das duas regras, a empresa apresenta um Form D à SEC dentro de 15 dias após a primeira venda, e a maioria dos estados exige sua própria notificação. As rodadas iniciais muitas vezes usam SAFEs ou notas conversíveis, que adiam a questão do valuation; as rodadas com valuation definido fixam um valor e normalmente trazem assentos no conselho, cláusulas de proteção (protective provisions) e acordos de direitos dos investidores. Entenda como cada instrumento se converte e quanto dilui os fundadores antes de assinar.
+Em qualquer das duas regras, a empresa apresenta um [Form D](https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice) à SEC dentro de 15 dias após a primeira venda, e a maioria dos estados exige sua própria notificação. As rodadas iniciais muitas vezes usam SAFEs ou notas conversíveis, que adiam a questão do valuation; as rodadas com valuation definido fixam um valor e normalmente trazem assentos no conselho, cláusulas de proteção (protective provisions) e acordos de direitos dos investidores. Entenda como cada instrumento se converte e quanto dilui os fundadores antes de assinar.
 
 ## Monte um data room e planeje a negociação
 

@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-10-15T11:50:59.734-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Privilegio abogado-cliente en investigaciones internas"
   description: >-
@@ -29,12 +30,12 @@ Organizar las revisiones de esta manera es una parte central de cómo nuestra pr
 Aquí entran en juego dos doctrinas distintas.
 
 ### Privilegio abogado-cliente
-Para una empresa, el precedente principal es Upjohn Co. v. United States, en el que la Corte Suprema sostuvo que el privilegio puede cubrir las comunicaciones entre los abogados de la empresa y empleados de cualquier nivel cuando esos empleados le dan al abogado información necesaria para asesorar a la empresa. Por eso las entrevistas que realiza el abogado, y los memorandos en los que el abogado expone conclusiones legales, pueden estar protegidos.
+Para una empresa, el principal precedente federal es Upjohn Co. v. United States, en el que la Corte Suprema sostuvo que el privilegio puede cubrir las comunicaciones entre los abogados de la empresa y empleados de cualquier nivel cuando esos empleados le dan al abogado información necesaria para asesorar a la empresa. Por eso las entrevistas que realiza el abogado, y los memorandos en los que el abogado expone conclusiones legales, pueden estar protegidos. Esa es la regla federal. Cuando una reclamación civil se basa en la ley de un estado, por lo general se aplican [las reglas de privilegio de ese estado](https://www.law.cornell.edu/rules/fre/rule_501), incluso en un tribunal federal, y pueden ser más restringidas.
 
 El privilegio le pertenece a la empresa, no a los empleados entrevistados. La empresa decide si lo conserva o renuncia a él, incluso al compartir los hallazgos con un regulador.
 
 ### Protección del producto del trabajo del abogado
-Los documentos preparados en previsión de un litigio, por una de las partes o sus representantes o para ellos, están protegidos como producto del trabajo (work product) según la Regla 26(b)(3) de las Reglas Federales de Procedimiento Civil y normas estatales similares. Las impresiones mentales y las teorías jurídicas del abogado reciben la protección más fuerte. El work product puede aplicarse incluso cuando el privilegio no se aplica, por ejemplo a los materiales que prepara un consultor bajo la dirección del abogado una vez que se prevé razonablemente un litigio.
+Los documentos preparados en previsión de un litigio, por una de las partes o sus representantes o para ellos, están protegidos como producto del trabajo (work product) según la [Regla 26(b)(3) de las Reglas Federales de Procedimiento Civil](https://www.law.cornell.edu/rules/frcp/rule_26) y normas estatales similares. La protección no es absoluta: el tribunal puede ordenar que se entreguen esos documentos si la otra parte demuestra una necesidad sustancial y no puede obtener el equivalente por otra vía sin una dificultad excesiva. Las impresiones mentales y las teorías jurídicas del abogado reciben la protección más fuerte. El work product puede aplicarse incluso cuando el privilegio no se aplica, por ejemplo a los materiales que prepara un consultor bajo la dirección del abogado una vez que se prevé razonablemente un litigio.
 
 Lo que ninguna de las dos doctrinas protege son los hechos. Si un empleado le dice al abogado que se cambiaron las fechas de unas facturas, la empresa no puede negarse a revelar que las facturas tenían fechas alteradas. Puede proteger la conversación, no el hecho.
 
@@ -62,7 +63,7 @@ La mayoría de los problemas de privilegio surgen de conductas comunes:
 - Usar las conclusiones de la investigación como defensa. Si la empresa argumenta que actuó de buena fe por lo que encontró el abogado, puede verse obligada a presentar lo que encontró el abogado.
 - Permitir que las notas de las entrevistas parezcan transcripciones literales. Las notas que reflejan el análisis del abogado son un work product más sólido que un registro palabra por palabra.
 - Comentar los hallazgos en un canal de chat amplio o en una cadena de correos que incluya a personas que no necesitan conocerlos.
-- Enviar el informe a un regulador sin un acuerdo escrito sobre su uso. La mayoría de los tribunales federales rechaza la idea de que la divulgación al gobierno implique renunciar al privilegio solo frente al gobierno, así que una sola divulgación puede abrirles la puerta también a los demandantes privados.
+- Enviar el informe a un regulador dando por hecho que nadie más podrá obtenerlo. La mayoría de los tribunales federales [rechaza la idea](https://cdn.ca9.uscourts.gov/datastore/opinions/2012/04/17/11-71844.pdf) de que la divulgación al gobierno implique renunciar al privilegio solo frente al gobierno, así que una sola divulgación puede abrirles la puerta también a los demandantes privados. No confíe en que un acuerdo de confidencialidad con la agencia lo evite.
 
 ## Preguntas prácticas que conviene decidir pronto
 

@@ -12,6 +12,7 @@ tags:
   - Startups
 image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
 publishDate: 2026-09-28T17:41:40.861-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Yatırım Almadan Önce Hukuki Hazırlık: Kontrol Listesi"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     Yatırım almadan önce startup'lar için hukuki hazırlık: sermaye tablosu, fikri mülkiyet devirleri, kurumsal kayıtlar, yatırımcı koşulları ve Form D.
 ---
-Yatırım almadan önce yapılacak hukuki hazırlık tek bir sınava indirgenebilir: yatırımcının avukatları sanal veri odanızı (data room) açtığında, sahiplik yapısı, fikri mülkiyeti ve kayıtları onlara anlattıklarınızla örtüşen bir şirket mi bulacaklar? Seed veya Series A turlarındaki gecikmelerin çoğu, daha önce düzeltilmesi ucuz olan eksikliklerden kaynaklanır: hiçbir zaman fikri mülkiyet devri imzalamamış bir kurucu ortak, yönetim kurulu onayı olmadan çıkarılmış hisseler, bir e-postada hisse vaat edilmiş bir danışman ya da kaçırılmış bir vergi tercihi. Bunları term sheet'ten önce düzeltirseniz, due diligence (hukuki ve mali inceleme) yeniden müzakereye dönüşmek yerine bir formaliteye dönüşür.
+Yatırım almadan önce yapılacak hukuki hazırlık tek bir sınava indirgenebilir: yatırımcının avukatları sanal veri odanızı (data room) açtığında, sahiplik yapısı, fikri mülkiyeti ve kayıtları onlara anlattıklarınızla örtüşen bir şirket mi bulacaklar? Seed veya Series A turlarındaki gecikmelerin çoğu, daha önce düzeltilmesi ucuz olan eksikliklerden kaynaklanır: hiçbir zaman fikri mülkiyet devri imzalamamış bir kurucu ortak, yönetim kurulu onayı olmadan çıkarılmış hisseler, bir e-postada hisse vaat edilmiş bir danışman ya da kaçırılmış bir vergi tercihi. Bunları term sheet'ten önce düzeltirseniz, due diligence (hukuki ve mali inceleme) sürecinin yeniden müzakereye dönüşme ihtimali azalır.
 
 Finansman öncesi inceleme, [işletmeler için stratejik hukuki rehberlik](/tr/practice-area/key-services/strategic-legal-guidance-for-businesses) kapsamında kurucularla yürüttüğümüz en yaygın projelerden biridir. İncelemenin kapsadığı alanlar şunlardır.
 
@@ -31,7 +32,7 @@ Sermaye tablonuz (cap table) her hisseyi, opsiyonu, varantı, SAFE'i ve paya dö
 
 - İlk çalışanlara, danışmanlara veya serbest yüklenicilere gayriresmî olarak vaat edilmiş, hiçbir tahsis belgesi bulunmayan hisseler.
 - Vesting (hak kazanımı) takvimi olmadan çıkarılmış kurucu hisseleri; yatırımcılar bunun eklenmesini sıklıkla ister.
-- Yapılmamış 83(b) tercihleri. Vesting takvimine bağlı kısıtlı hisse alan bir kurucunun, IRS'e 83(b) tercihi bildirmek için genellikle tahsisten itibaren 30 günü vardır. Bu sürenin kaçırılması, hisseler kazanıldıkça vergiye tabi gelir doğurabilir ve bu durum genellikle sonradan düzeltilemez.
+- Yapılmamış 83(b) tercihleri. Vesting takvimine bağlı kısıtlı hisse alan bir kurucunun, IRS'e [83(b) tercihi](https://www.law.cornell.edu/cfr/text/26/1.83-2) bildirmek için hisselerin devrinden itibaren 30 günü vardır. Bu sürenin kaçırılması, hisseler kazanıldıkça vergiye tabi gelir doğurabilir ve bu durum genellikle sonradan düzeltilemez.
 - Güncel bir Section 409A değerlemesi olmadan verilmiş hisse opsiyonları; bunlar opsiyonları elinde tutan çalışanlar için vergi sorunları yaratabilir.
 
 Gayriresmî vaatlerin due diligence sırasında ortaya çıkmasına izin vermek yerine, bunları net bir tahsis belgesi ya da yazılı bir ibraname ile şimdi belgeleyerek düzeltin.
@@ -56,7 +57,7 @@ Sınırsız sayıda nitelikli yatırımcıya (accredited investor) ve nitelikli 
 ### Rule 506(c)
 Yatırım turu hakkında kamuya açık paylaşımlar gibi genel çağrılara izin verir; ancak her alıcının nitelikli yatırımcı olması gerekir ve şirketin bu statüyü doğrulamak için makul adımlar atması zorunludur.
 
-Her iki kuralda da şirket ilk satıştan sonraki 15 gün içinde SEC'e Form D sunar; eyaletlerin çoğu da kendi bildirim başvurusunu ister. İlk turlarda değerleme sorusunu erteleyen SAFE'ler veya paya dönüştürülebilir borç senetleri sıkça kullanılır; değerleme yapılan turlar ise bir değerleme belirler ve genellikle yönetim kurulu koltukları, koruyucu hükümler ve yatırımcı hakları sözleşmeleri getirir. İmzalamadan önce her aracın nasıl paya dönüştüğünü ve kurucuların payını ne kadar sulandırdığını anlayın.
+Her iki kuralda da şirket ilk satıştan sonraki 15 gün içinde SEC'e [Form D](https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice) sunar; eyaletlerin çoğu da kendi bildirim başvurusunu ister. İlk turlarda değerleme sorusunu erteleyen SAFE'ler veya paya dönüştürülebilir borç senetleri sıkça kullanılır; değerleme yapılan turlar ise bir değerleme belirler ve genellikle yönetim kurulu koltukları, koruyucu hükümler ve yatırımcı hakları sözleşmeleri getirir. İmzalamadan önce her aracın nasıl paya dönüştüğünü ve kurucuların payını ne kadar sulandırdığını anlayın.
 
 ## Bir veri odası oluşturun ve müzakereyi planlayın
 

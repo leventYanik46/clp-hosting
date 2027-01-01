@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-12T15:59:38.863-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-2 ou L-1A para expandir nos EUA: qual visto escolher?"
   description: >-
@@ -24,19 +25,19 @@ A dúvida entre E-2 ou L-1A surge sempre que uma empresa ou um fundador estrange
 
 ## O que cada visto exige
 
-O E-2 exige que você, e pelo menos 50% da participação societária da empresa americana, tenham a nacionalidade de um país com tratado qualificado. A empresa precisa receber um investimento substancial, comprometido e sujeito a risco, precisa ser um negócio real e em operação que não seja marginal, e você precisa vir para desenvolvê-la e dirigi-la. Não se exige trabalho prévio no exterior. Funcionários com a mesma nacionalidade do tratado podem acompanhar você em funções executivas, de supervisão ou essenciais.
+O E-2 exige que você, e pelo menos 50% da participação societária da empresa americana, tenham a nacionalidade do mesmo país, um país com [tratado qualificado](https://fam.state.gov/FAM/09FAM/09FAM040209.html#M402_9_10). A empresa precisa receber um investimento substancial, comprometido e sujeito a risco, precisa ser um negócio real e em operação que não seja marginal, e você precisa vir para desenvolvê-la e dirigi-la. Não se exige trabalho prévio no exterior. Funcionários com a mesma nacionalidade do tratado podem acompanhar você em funções executivas, de supervisão ou essenciais.
 
-O L-1A exige uma relação de controladora, subsidiária, afiliada ou filial entre o empregador estrangeiro e a empresa americana. O transferido precisa ter trabalhado para a empresa estrangeira por pelo menos um ano contínuo nos três anos anteriores à petição, em função executiva, gerencial ou de conhecimento especializado (specialized knowledge), e precisa ocupar uma função executiva ou gerencial nos Estados Unidos. A nacionalidade não importa, e não há patamar de investimento. O empregador protocola o Formulário I-129 no USCIS. A nossa [visão geral dos vistos de investidor e de tratado](/pt/practice-area/key-services/investor-and-treaty-visas) coloca os dois ao lado das outras vias.
+O L-1A exige uma relação de controladora, subsidiária, afiliada ou filial entre o empregador estrangeiro e a empresa americana. O transferido precisa ter trabalhado para a empresa estrangeira por pelo menos um ano contínuo nos três anos anteriores à petição, em função executiva, gerencial ou de conhecimento especializado (specialized knowledge), embora para um novo escritório só conte o trabalho executivo ou gerencial, e precisa ocupar uma função executiva ou gerencial nos Estados Unidos. Não se exige a nacionalidade de um país com tratado (embora uma [proclamação presidencial](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) suspenda vistos para nacionais de determinados países), e não há patamar de investimento. O empregador protocola o Formulário I-129 no USCIS. A nossa [visão geral dos vistos de investidor e de tratado](/pt/practice-area/key-services/investor-and-treaty-visas) coloca os dois ao lado das outras vias.
 
 ## O problema do novo escritório
 
-Para uma empresa que abre a sua primeira unidade nos EUA, o L-1A tem um conjunto especial de regras de novo escritório (new office). A aprovação inicial é limitada a um ano. A empresa precisa mostrar que já garantiu instalações físicas e que a operação nos EUA vai sustentar um cargo executivo ou gerencial dentro desse primeiro ano. Na prorrogação, o USCIS procura funcionários reais, receita real e um gerente que gerencia, em vez de executar o trabalho do dia a dia. Muitas prorrogações de novo escritório recebem pedidos de provas adicionais (Requests for Evidence, RFEs) exatamente nesse ponto.
+Para uma empresa que abre a sua primeira unidade nos EUA, o L-1A tem um conjunto especial de regras de novo escritório (new office). A aprovação inicial é limitada a um ano. [A empresa precisa mostrar](https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager) que já garantiu instalações físicas, que o transferido passou o ano no exterior como executivo ou gerente e que a operação nos EUA vai sustentar um cargo executivo ou gerencial dentro desse primeiro ano. Na prorrogação, o USCIS procura funcionários reais, receita real e um gerente que gerencia, em vez de executar o trabalho do dia a dia. Uma prorrogação pode fracassar exatamente nesse ponto, e o USCIS pode [negá-la sem pedir antes](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) as provas que faltam.
 
-O E-2 não tem um teste equivalente de um ano. Um novo negócio E-2 precisa estar operando ou prestes a operar, e o plano de negócios precisa mostrar crescimento além da marginalidade, em geral dentro de cinco anos. Cada admissão dura dois anos. Para um fundador que constrói o negócio aos poucos, esse prazo mais longo pode fazer uma diferença real. O nosso guia sobre [o que o plano de negócios do E-2 precisa incluir](/pt/plano-de-negocios-visto-e-2) explica como esse crescimento é demonstrado.
+O E-2 não tem um teste equivalente de um ano. Um novo negócio E-2 precisa estar operando ou prestes a operar, e o plano de negócios precisa mostrar crescimento além da marginalidade, em geral dentro de cinco anos. Cada admissão é de até dois anos. Para um fundador que constrói o negócio aos poucos, esse prazo mais longo pode fazer uma diferença real. O nosso guia sobre [o que o plano de negócios do E-2 precisa incluir](/pt/plano-de-negocios-visto-e-2) explica como esse crescimento é demonstrado.
 
 ## Duração, renovações e intenção
 
-O L-1A tem um limite rígido: sete anos no total em status L-1A. O E-2 não tem limite; você pode renovar enquanto o negócio se qualificar.
+O L-1A tem um limite rígido: sete anos no total, e o tempo anterior de trabalho em status L-1B ou H também conta. O E-2 não tem limite; você pode renovar enquanto o negócio se qualificar.
 
 As regras de intenção funcionam ao contrário. O L-1 é um visto de dupla intenção (dual intent), então protocolar uma petição de green card não compromete o seu status. O E-2 exige a intenção de sair do país quando o status terminar. Isso não impede um pedido de green card, mas exige um planejamento mais cuidadoso dos pedidos e das viagens.
 
@@ -46,9 +47,9 @@ Os dois vistos permitem que o cônjuge trabalhe em decorrência do status, com u
 
 ## Vias para o green card
 
-O L-1A se alinha diretamente ao green card EB-1C para gerentes e executivos de multinacionais. Os requisitos são quase idênticos, não se exige certificação trabalhista, e a dupla intenção torna a transição tranquila. Para muitas empresas, só isso já decide a questão. A nossa página do [visto L-1A de transferência intraempresa](/pt/practice-area/key-services/l-1a-visa) trata dessa combinação.
+O L-1A se alinha diretamente ao green card EB-1C para gerentes e executivos de multinacionais. Os requisitos são semelhantes, embora o EB-1C sempre exija um ano executivo ou gerencial no exterior e uma empresa americana com pelo menos um ano de atividade (a filial de uma empresa estrangeira nos EUA não pode protocolar a petição). Não se exige certificação trabalhista, e a dupla intenção permite buscar o green card enquanto você tem status L-1A. Para muitas empresas, só isso já decide a questão. Ainda assim, a aprovação é discricionária, e um [memorando do USCIS de maio de 2026](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) diz que um status de dupla intenção não basta por si só. A nossa página do [visto L-1A de transferência intraempresa](/pt/practice-area/key-services/l-1a-visa) trata dessa combinação.
 
-Um titular de E-2 também pode chegar ao EB-1C se a empresa americana for relacionada a uma empresa estrangeira na qual o investidor trabalhou como gerente. Caso contrário, os investidores E-2 normalmente recorrem ao EB-2 National Interest Waiver ou ao EB-5.
+Um titular de E-2 também pode chegar ao EB-1C se a empresa americana for relacionada a uma empresa estrangeira na qual o investidor trabalhou como executivo ou gerente por pelo menos um ano nos três anos anteriores à vinda para os Estados Unidos. Caso contrário, os investidores E-2 normalmente recorrem ao EB-2 National Interest Waiver ou ao EB-5.
 
 ## E-2 ou L-1A: qual combina com a sua expansão
 

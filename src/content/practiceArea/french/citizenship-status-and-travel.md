@@ -52,19 +52,19 @@ post:
 
     <h2>Guide des étapes</h2>
     <h3>Conserver son statut aux États-Unis</h3>
-    <p>La durée de votre séjour autorisé est fixée par la date « admit until » inscrite sur le formulaire I-94, et non par votre visa. Déposez toute demande de prolongation ou de changement de statut avant cette date ; un dépôt dans les délais vous maintient dans une période de séjour autorisé pendant que l'USCIS statue. Les travailleurs en statut H-1B, L-1, O-1, E et TN peuvent continuer à travailler pour le même employeur jusqu'à 240 jours après l'expiration de l'I-94 tant qu'une prolongation déposée à temps est en cours, et peuvent en général rester jusqu'à 60 jours après la fin d'un emploi, ou jusqu'à la date de l'I-94 si elle est plus proche. Les étudiants F-1 disposent d'un délai de grâce de 60 jours après leur programme ou leur OPT ; les étudiants J-1 et M-1 de 30 jours.</p>
+    <p>La durée de votre séjour autorisé est fixée par la date « admit until » inscrite sur le formulaire I-94, et non par votre visa ; les étudiants F-1 et J-1 sont normalement admis pour la « durée du statut » (duration of status), et non jusqu'à une date fixe. Déposez toute demande de prolongation ou de changement de statut avant la fin de votre séjour autorisé ; un dépôt dans les délais vous maintient en général dans une période de séjour autorisé pendant que l'USCIS statue. Les travailleurs en statut H-1B, L-1, O-1, E et TN peuvent continuer à travailler pour le même employeur jusqu'à 240 jours après l'expiration de l'I-94 tant qu'une prolongation déposée à temps est en cours, et peuvent en général rester jusqu'à 60 jours après la fin d'un emploi, ou jusqu'à la date de l'I-94 si elle est plus proche. Les étudiants F-1 disposent d'un délai de grâce de 60 jours après avoir terminé leur programme ou leur OPT ; les étudiants J-1 et M-1 de 30 jours.</p>
     <h3>Protéger sa carte verte à l'étranger</h3>
-    <p>La carte verte n'est plus un document d'entrée valable après une absence d'un an ou plus, et une absence de plus de 180 jours permet au Service des douanes et de la protection des frontières (CBP) de se demander si vous avez abandonné votre résidence. Pour un séjour d'un an ou plus à l'étranger, obtenez un permis de retour avant de partir ; vous devez déposer la demande et effectuer la prise de données biométriques aux États-Unis. Le permis protège contre l'abandon de la résidence, mais pas la résidence continue exigée pour la naturalisation ; les résidents envoyés à l'étranger par le gouvernement américain ou par certains employeurs américains admissibles peuvent déposer le formulaire N-470 avant leur départ pour la préserver.</p>
+    <p>La carte verte n'est plus un document d'entrée valable après une absence d'un an ou plus, et, après plus de 180 jours d'absence, le Service des douanes et de la protection des frontières (CBP) peut vous traiter comme une personne qui demande de nouveau son admission. L'abandon de la résidence dépend de votre intention : il <a href="https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident">peut donc être invoqué même après un voyage plus court</a>. Pour un séjour d'un an ou plus à l'étranger, demandez un permis de retour avant de partir ; vous devez déposer la demande et effectuer la prise de données biométriques aux États-Unis. Tant que le permis est valable, la seule durée de votre absence ne peut pas constituer un abandon, mais il ne préserve pas la résidence continue exigée pour la naturalisation. Les résidents envoyés à l'étranger par le gouvernement américain ou par certains employeurs américains admissibles peuvent déposer le <a href="https://www.uscis.gov/n-470">formulaire N-470</a> pour la préserver, et doivent le faire avant d'avoir passé une année continue à l'étranger.</p>
     <h3>Devenir citoyen</h3>
     <p>La plupart des résidents permanents peuvent déposer le formulaire N-400 après cinq ans, ou trois ans s'ils sont mariés à un citoyen américain et vivent avec lui pendant toute cette période, et jusqu'à 90 jours avant cet anniversaire. Vous devez démontrer une résidence continue, une présence physique pendant au moins la moitié de la période, une bonne moralité ainsi que la maîtrise de l'anglais et des connaissances civiques, sous réserve d'exceptions liées à l'âge et au handicap. Les enfants n'ont souvent aucune demande à faire : en vertu du Child Citizenship Act, l'enfant titulaire d'une carte verte qui vit aux États-Unis sous la garde légale et physique d'un parent citoyen avant ses 18 ans devient automatiquement citoyen, ce qui est attesté par le formulaire N-600 ou par un passeport.</p>
     <h3>Étudiants et visiteurs d'échange</h3>
-    <p>Les étudiants M-1 suivent un programme professionnel déterminé et ne peuvent pas passer au F-1, alors que les étudiants F-1 peuvent changer d'établissement ou commencer un nouveau programme. Les visiteurs d'échange J-1 dont le programme a été financé par un gouvernement, dont le domaine figure sur la liste des compétences de leur pays, ou qui sont venus pour une formation médicale de troisième cycle doivent rentrer dans leur pays pendant deux ans avant de pouvoir changer de statut aux États-Unis ou obtenir un visa H, L ou d'immigrant, sauf s'ils obtiennent une dérogation, par exemple une déclaration de non-objection ou une demande d'une agence gouvernementale intéressée.</p>
+    <p>Les étudiants M-1 suivent un programme professionnel déterminé et ne peuvent pas passer au F-1, alors que les étudiants F-1 peuvent changer d'établissement ou commencer un nouveau programme. Les visiteurs d'échange J-1 dont le programme a été financé par un gouvernement, dont le domaine figure sur la liste des compétences de leur pays, ou qui sont venus pour une formation médicale de troisième cycle doivent rentrer dans leur pays pendant deux ans avant de pouvoir passer à la plupart des autres statuts aux États-Unis ou obtenir une carte verte ou un visa H, L, K ou d'immigrant, sauf s'ils obtiennent <a href="https://www.uscis.gov/policy-manual/volume-2-part-d-chapter-4">une dérogation</a>, par exemple grâce à une déclaration de non-objection (exclue pour les médecins en formation) ou à une demande d'une agence gouvernementale intéressée.</p>
 
     <h2>Erreurs fréquentes</h2>
     <ul>
-      <li><strong>Rester après un refus.</strong> Si une prolongation ou un changement est refusé après l'expiration de l'I-94, la présence irrégulière (unlawful presence) commence en général à courir le lendemain du refus ; plus de 180 jours entraînent une interdiction de trois ans au départ, et un an une interdiction de dix ans.</li>
+      <li><strong>Rester après un refus.</strong> Si une prolongation ou un changement est refusé après l'expiration de l'I-94, la présence irrégulière (unlawful presence) commence en général à courir le lendemain du refus ; plus de 180 jours entraînent une interdiction de trois ans au départ, et un an ou plus une interdiction de dix ans.</li>
       <li><strong>Voyager sans advance parole.</strong> Quitter le pays avec une demande I-485 en cours et sans advance parole approuvé vaut en général abandon de la demande ; des exceptions existent pour les titulaires d'un statut H-1B, L, K-3 ou V qui reviennent avec un visa valide. L'advance parole n'efface pas un dépassement de séjour : depuis le 14 août 2026, partir après plus de 180 jours de présence irrégulière entraîne l'interdiction de trois ou de dix ans <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">même avec un document approuvé</a>.</li>
-      <li><strong>Longues absences avant la naturalisation.</strong> Un séjour de plus de six mois à l'étranger est présumé interrompre la résidence continue ; un an ou plus l'interrompt et fait repartir le délai à zéro.</li>
+      <li><strong>Longues absences avant la naturalisation.</strong> Un séjour de plus de six mois à l'étranger est <a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3">présumé interrompre la résidence continue</a> ; un an ou plus l'interrompt et fait repartir le délai à zéro, sauf si un formulaire N-470 approuvé couvre l'absence.</li>
       <li><strong>Étudier avec un visa B-2.</strong> Un visiteur ne peut pas s'inscrire à un programme d'études tant que le changement vers le F-1 n'est pas approuvé.</li>
     </ul>
 
@@ -97,34 +97,37 @@ faq:
   - question: Un permis de retour protège-t-il mon délai de naturalisation ?
     answer: >-
       Non. Un permis de retour vous protège contre une conclusion d'abandon de
-      la résidence permanente lors d'un long séjour à l'étranger, mais il ne
-      préserve pas la résidence continue exigée pour la naturalisation. Une
-      absence d'un an ou plus interrompt toujours la résidence continue, sauf
-      si vous avez obtenu l'approbation du formulaire N-470 avant votre départ,
-      ce qui n'est possible que pour certains emplois à l'étranger. Une absence
-      comprise entre six mois et un an crée une présomption que vous pouvez
-      réfuter.
+      la résidence permanente fondée sur la seule durée d'un séjour à
+      l'étranger, mais il ne préserve pas la résidence continue exigée pour la
+      naturalisation. Une absence d'un an ou plus interrompt toujours la
+      résidence continue, sauf si l'USCIS approuve le formulaire N-470, qui
+      n'est ouvert que pour certains emplois à l'étranger et doit en général
+      être déposé avant que vous ayez passé une année continue hors du pays. Une
+      absence comprise entre six mois et un an crée une présomption que vous
+      pouvez réfuter.
   - question: Puis-je voyager pendant l'examen de ma demande de carte verte ?
     answer: >-
       Uniquement avec un document d'advance parole approuvé ou, dans des cas
-      limités, un statut H, L, K-3 ou V valide. Quitter le pays pendant l'examen
-      du formulaire I-485 sans document approuvé vaut en général abandon de la
-      demande ; un I-131 en cours d'examen ne suffit pas. L'advance parole ne
-      vous protège pas des interdictions pour présence irrégulière : depuis le
-      14 août 2026, partir après plus de 180 jours de présence irrégulière
-      entraîne une interdiction de trois ou de dix ans, même avec le document.
-      Toute personne ayant une telle période, une mesure d'expulsion ou un
-      casier judiciaire devrait faire examiner son voyage avant de réserver.
+      limités, un statut H-1B, L, K-3 ou V valide (membres de la famille
+      compris). Quitter le pays pendant l'examen du formulaire I-485 sans
+      document approuvé vaut en général abandon de la demande ; un I-131 en
+      cours d'examen ne suffit pas. L'advance parole ne vous protège pas des
+      interdictions pour présence irrégulière : depuis le 14 août 2026, partir
+      après plus de 180 jours de présence irrégulière entraîne une interdiction
+      de trois ou de dix ans, même avec le document. Toute personne ayant une
+      telle période, une mesure d'expulsion ou un casier judiciaire devrait
+      faire examiner son voyage avant de réserver.
   - question: Qu'est-ce que l'obligation de résidence de deux ans du visa J-1 ?
     answer: >-
       En vertu de l'article 212(e) de l'INA, certains visiteurs d'échange
       doivent retourner dans leur pays d'origine pendant deux ans après leur
-      programme avant de pouvoir changer de statut aux États-Unis ou obtenir un
-      visa H, L ou d'immigrant. Cette obligation s'applique lorsque le
-      programme a été financé par le gouvernement américain ou celui du pays
-      d'origine, lorsque le domaine figure sur la liste des compétences du pays
-      d'origine, ou lorsque le visiteur est venu pour une formation médicale de
-      troisième cycle. Des dérogations sont possibles pour plusieurs motifs.
+      programme avant de pouvoir passer à la plupart des autres statuts aux
+      États-Unis ou obtenir une carte verte ou un visa H, L, K ou d'immigrant.
+      Cette obligation s'applique lorsque le programme a été financé par le
+      gouvernement américain ou celui du pays d'origine, lorsque le domaine
+      figure sur la liste des compétences du pays d'origine, ou lorsque le
+      visiteur est venu pour une formation médicale de troisième cycle. Des
+      dérogations sont possibles pour plusieurs motifs.
   - question: Puis-je étudier avec un visa B-2 ou pendant l'examen de mon passage au F-1 ?
     answer: >-
       Non. Un visiteur B-2 ne peut pas s'inscrire à un programme d'études, et
@@ -160,13 +163,13 @@ faq:
   - question: Quelle est la différence entre les visas F-1 et M-1 ?
     answer: >-
       Le F-1 concerne les études universitaires ou générales dans une
-      université, un lycée ou un programme de langue, et permet les
-      transferts, les changements de programme et les stages pratiques CPT et
-      OPT. Le M-1 concerne les formations professionnelles et techniques, vous
-      admet pour la durée du programme, n'autorise qu'un stage pratique limité
-      après la formation et ne permet pas de passer au statut F-1. Nous vous
-      aidons à choisir la bonne catégorie avant que l'établissement émette le
-      formulaire I-20.
+      université, un lycée ou un programme de langue, et permet les transferts,
+      les changements de programme et les stages pratiques CPT et OPT. Le M-1
+      concerne les formations professionnelles et techniques, vous admet pour la
+      durée du programme, mais pour un an au maximum à la fois, n'autorise qu'un
+      stage pratique limité après la formation et ne permet pas de passer au
+      statut F-1. Nous vous aidons à choisir la bonne catégorie avant que
+      l'établissement émette le formulaire I-20.
 seo:
   title: "Avocat citoyenneté, statut et voyages | Vue d'ensemble"
   description: >-

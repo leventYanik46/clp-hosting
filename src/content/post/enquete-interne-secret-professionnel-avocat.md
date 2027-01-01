@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-10-15T11:50:59.734-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Enquête interne : ce que protège le secret professionnel"
   description: >-
@@ -29,12 +30,12 @@ Organiser les revues de cette manière est au cœur de la façon dont notre [pra
 Deux règles distinctes entrent en jeu.
 
 ### Le secret professionnel avocat-client
-Pour une entreprise, l'arrêt de référence est Upjohn Co. v. United States, dans lequel la Cour suprême a jugé que le secret peut couvrir les communications entre l'avocat de l'entreprise et des salariés de tout niveau lorsque ces salariés fournissent à l'avocat les informations dont il a besoin pour conseiller l'entreprise. C'est pourquoi les entretiens menés par l'avocat, et les notes dans lesquelles il expose ses conclusions juridiques, peuvent être couverts par le secret.
+Pour une entreprise, l'arrêt fédéral de référence est Upjohn Co. v. United States, dans lequel la Cour suprême a jugé que le secret peut couvrir les communications entre l'avocat de l'entreprise et des salariés de tout niveau lorsque ces salariés fournissent à l'avocat les informations dont il a besoin pour conseiller l'entreprise. C'est pourquoi les entretiens menés par l'avocat, et les notes dans lesquelles il expose ses conclusions juridiques, peuvent être couverts par le secret. C'est la règle fédérale. Lorsqu'une demande civile repose sur le droit d'un État, ce sont en principe [les règles de cet État sur le secret professionnel](https://www.law.cornell.edu/rules/fre/rule_501) qui s'appliquent, même devant un tribunal fédéral, et elles peuvent être plus étroites.
 
 Le secret appartient à l'entreprise, et non aux salariés interrogés. C'est l'entreprise qui décide de le conserver ou d'y renoncer, y compris en communiquant ses conclusions à un régulateur.
 
 ### La protection du work product
-Les documents préparés en prévision d'un litige, par une partie ou ses représentants ou pour leur compte, sont protégés au titre du work product par la règle 26(b)(3) des Federal Rules of Civil Procedure (règles fédérales de procédure civile) et par des règles étatiques similaires. Les impressions personnelles et les théories juridiques de l'avocat bénéficient de la protection la plus forte. Le work product peut s'appliquer même lorsque le secret professionnel ne s'applique pas, par exemple aux documents qu'un consultant prépare sur instruction de l'avocat une fois qu'un litige est raisonnablement prévisible.
+Les documents préparés en prévision d'un litige, par une partie ou ses représentants ou pour leur compte, sont protégés au titre du work product par la [règle 26(b)(3) des Federal Rules of Civil Procedure](https://www.law.cornell.edu/rules/frcp/rule_26) (règles fédérales de procédure civile) et par des règles étatiques similaires. Cette protection n'est pas absolue : le tribunal peut ordonner la communication de ces documents si la partie adverse démontre un besoin substantiel et ne peut pas obtenir l'équivalent par un autre moyen sans difficulté excessive. Les impressions personnelles et les théories juridiques de l'avocat bénéficient de la protection la plus forte. Le work product peut s'appliquer même lorsque le secret professionnel ne s'applique pas, par exemple aux documents qu'un consultant prépare sur instruction de l'avocat une fois qu'un litige est raisonnablement prévisible.
 
 Ce qu'aucune de ces deux règles ne protège, ce sont les faits. Si un salarié dit à l'avocat que des factures ont été antidatées, l'entreprise ne peut pas refuser de révéler que les factures ont été antidatées. Elle peut protéger la conversation, pas l'événement.
 
@@ -62,7 +63,7 @@ La plupart des problèmes de secret professionnel viennent de comportements ordi
 - Invoquer les conclusions de l'enquête comme moyen de défense. Si l'entreprise soutient avoir agi de bonne foi en raison de ce que l'avocat a constaté, elle peut être tenue de produire ce que l'avocat a constaté.
 - Laisser les notes d'entretien ressembler à des transcriptions mot pour mot. Des notes qui reflètent l'analyse de l'avocat constituent un work product plus solide qu'un compte rendu littéral.
 - Discuter des conclusions dans un large canal de messagerie ou un fil d'e-mails qui inclut des personnes extérieures au cercle de ceux qui ont besoin de savoir.
-- Envoyer le rapport à un régulateur sans accord écrit sur son utilisation. La plupart des tribunaux fédéraux rejettent l'idée qu'une divulgation aux autorités ne fasse perdre le secret qu'à l'égard de ces autorités, de sorte qu'une seule divulgation peut aussi ouvrir la porte aux demandeurs privés.
+- Envoyer le rapport à un régulateur en pensant que personne d'autre ne pourra l'obtenir. La plupart des tribunaux fédéraux [rejettent l'idée](https://cdn.ca9.uscourts.gov/datastore/opinions/2012/04/17/11-71844.pdf) qu'une divulgation aux autorités ne fasse perdre le secret qu'à l'égard de ces autorités, de sorte qu'une seule divulgation peut aussi ouvrir la porte aux demandeurs privés. Ne comptez pas sur un accord de confidentialité avec l'autorité concernée pour l'éviter.
 
 ## Les questions pratiques à trancher tôt
 

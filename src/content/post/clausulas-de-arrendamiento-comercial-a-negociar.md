@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-10-03T15:19:06.577-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cláusulas del arrendamiento comercial que debe negociar"
   description: >-
@@ -44,14 +45,14 @@ La cláusula de cesión decide si usted puede vender su negocio. El modelo del a
 
 ## Incumplimiento, garantía y recursos del arrendador
 
-Por último, lea la sección de incumplimiento como si algún día fuera a estar en ella. El inquilino debería tener un aviso por escrito y un plazo de subsanación antes de que un incumplimiento de pago se convierta en un supuesto de incumplimiento (event of default), un plazo de subsanación más largo para los incumplimientos que no son de pago, y ninguna aceleración de toda la renta futura sin un crédito por lo que el arrendador obtenga al volver a arrendar el local. La garantía personal es lo que el arrendador suele pedir a un negocio nuevo, y su alcance es negociable; nuestra nota sobre [las garantías personales en los arrendamientos comerciales](/es/garantia-personal-en-arrendamiento-comercial) describe los topes y las cláusulas de extinción progresiva (burn-off) que los arrendadores aceptan. Hay dos puntos más que conviene revisar antes de firmar:
+Por último, lea la sección de incumplimiento como si algún día fuera a estar en ella. El inquilino debería tener un aviso por escrito y un plazo de subsanación antes de que un incumplimiento de pago se convierta en un supuesto de incumplimiento (event of default), un plazo de subsanación más largo para los incumplimientos que no son de pago, y ninguna aceleración de toda la renta futura sin un crédito por lo que el arrendador obtenga al volver a arrendar el local. Pida también que el arrendador quede obligado a buscar un nuevo inquilino: en [Virginia](https://www.vacourts.gov/static/opinions/opncavwp/0463234.pdf) y en [New York](https://www.law.cornell.edu/nyctap/I95_0280.htm), por regla general no tiene ese deber cuando un inquilino comercial se va antes de tiempo, salvo que el arrendamiento diga otra cosa. La garantía personal es lo que el arrendador suele pedir a un negocio nuevo, y su alcance es negociable; nuestra nota sobre [las garantías personales en los arrendamientos comerciales](/es/garantia-personal-en-arrendamiento-comercial) describe los topes y las cláusulas de extinción progresiva (burn-off) que los arrendadores aceptan. Hay dos puntos más que conviene revisar antes de firmar:
 
 - un acuerdo de subordinación, no perturbación y reconocimiento (subordination, non-disturbance, and attornment agreement) con el prestamista del arrendador, para que una ejecución hipotecaria no ponga fin a su arrendamiento;
 - una cláusula de reubicación que, si no puede eliminarse, limite los traslados a un espacio comparable, a cargo del arrendador y con un aviso razonable.
 
 Completan la lista la renta por permanencia después del vencimiento (holdover), las condiciones del depósito de garantía y el derecho del arrendador a ingresar al local. Cada uno de estos puntos es rutina para los abogados del arrendador y sale caro al inquilino que firmó sin leer. Nuestro equipo de [contratos y negociaciones inmobiliarias](/es/practice-area/key-services/real-estate-contracts-and-negotiations) marca los cambios al modelo del arrendador con esta lista antes de que la carta de intención quede definitiva, mientras el arrendador todavía espera negociar.
 
-Si recibió un modelo de arrendamiento o una carta de intención para un local comercial, una consulta con Capitol Law Partners puede identificar en qué cláusulas insistir antes de comprometerse. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si recibió un modelo de arrendamiento o una carta de intención para un local comercial, una consulta en nuestra [oficina de Herndon, Virginia](/es/locations/herndon-va) puede identificar en qué cláusulas insistir antes de comprometerse. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

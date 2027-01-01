@@ -11,6 +11,7 @@ tags:
   - General Counsel
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-10-08T11:56:21.443-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "New Product Launch Legal Checklist for Businesses"
   description: >-
@@ -26,13 +27,13 @@ Issue-spotting across IP, marketing, regulation, and contracts before a launch i
 
 ## Clear the name before a new product launch
 
-Teams often fall in love with a product name months before anyone checks it. A trademark clearance search looks for existing registered and unregistered marks that are similar in sound, appearance, or meaning and used for related goods or services. A conflict can mean rebranding after launch, or a lawsuit. Once the name is cleared, you can file a U.S. trademark application with the USPTO on an intent-to-use basis before the product reaches the market, which secures an early priority date. Check domain names and social media handles at the same time.
+Teams often fall in love with a product name months before anyone checks it. A trademark clearance search looks for existing registered and unregistered marks that are similar in sound, appearance, or meaning and used for related goods or services. A conflict can mean rebranding after launch, or a lawsuit. Once the name is cleared, you can file a U.S. trademark application with the USPTO on an intent-to-use basis before the product reaches the market, which gives you an early priority date once the mark registers. Check domain names and social media handles at the same time.
 
 If the product includes technology or content created by contractors, confirm the company owns it through written assignments. Software should also be reviewed for open-source components whose licenses could require attribution or disclosure of your source code.
 
 ## Back up every marketing claim
 
-Under the FTC Act, advertising must be truthful and not misleading, and objective claims need a reasonable basis before they run. Claims like clinically proven, twice as fast, eco-friendly, or Made in USA all need support. The FTC's Made in USA standard, for example, requires that all or virtually all of the product be made domestically. Comparative claims about competitors can also draw false advertising suits under the Lanham Act.
+Under the FTC Act, advertising must be truthful and not misleading, and objective claims need a reasonable basis before they run. Claims like clinically proven, twice as fast, or Made in USA all need support. The FTC's Made in USA standard, for example, requires that all or virtually all of the product be made domestically. Do not simply call a product eco-friendly: under the FTC's [Green Guides](https://www.law.cornell.edu/cfr/text/16/260.4), a claim that broad can hardly ever be substantiated, so name the specific benefit instead. Comparative claims about competitors can also draw false advertising suits under the Lanham Act.
 
 If you use influencers or customer testimonials, the FTC's Endorsement Guides require clear disclosure of material connections, such as free products or payment, and testimonials that are not typical must be properly qualified. Build a substantiation file for each major claim before launch so you can answer a challenge quickly.
 
@@ -44,9 +45,9 @@ Some products need permission, registration, or testing before sale. Examples:
 - Consumer products, especially children's products, are subject to Consumer Product Safety Commission standards and testing.
 - Devices that emit radio frequency energy generally need FCC equipment authorization.
 - Financial products, alcohol, firearms, and many professional services require state or federal licenses.
-- Online services directed to children under 13 must comply with COPPA.
+- Online services directed to children under 13, or that know they collect data from them, must comply with [COPPA](https://www.law.cornell.edu/cfr/text/16/312.3).
 
-State law adds another layer, including consumer protection statutes, automatic renewal rules for subscriptions (New York has one), and state privacy laws such as the Virginia Consumer Data Protection Act, which applies to companies that handle personal data on a large number of Virginia residents.
+State law adds another layer, including consumer protection statutes, automatic renewal rules for subscriptions (New York, [Virginia](https://law.lis.virginia.gov/vacodefull/title59.1/chapter17.8/), and Washington, DC all have them), and state privacy laws such as the Virginia Consumer Data Protection Act, which applies to companies that handle personal data on a large number of Virginia residents.
 
 ## Update your customer terms and privacy policy
 

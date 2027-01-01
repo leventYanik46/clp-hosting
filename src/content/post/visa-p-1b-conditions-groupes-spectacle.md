@@ -11,6 +11,7 @@ tags:
   - P Visa
 image: ~/assets/images/practice-areas/passport-entertainment-magazine.jpg
 publishDate: 2026-09-19T08:34:26.963-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Visa P-1B pour groupes : la règle des 75 % et les critères"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Visa P-1B pour groupes, troupes et cirques : reconnaissance internationale, règle des 75 % sur un an, dispenses, critères et limites pour les solistes.
 ---
-La catégorie P-1B s'adresse aux groupes de spectacle qui se produisent en tant qu'ensemble, et elle n'est pas ouverte aux artistes solo. En vertu du 8 CFR 214.2(p)(4)(iii), le groupe doit être reconnu internationalement comme remarquable dans sa discipline sur une période durable et significative, et au moins 75 % de ses membres doivent en faire partie depuis au moins un an. Ces deux règles, ainsi que les critères de preuve présentés ci-dessous, constituent l'essentiel des conditions du visa P-1B pour les groupes de musique, les orchestres, les compagnies de danse, les troupes de théâtre et les cirques. Notre page consacrée au [visa P-1 pour les groupes de spectacle et les athlètes](/fr/practice-area/key-services/p-1-visa) explique comment nous préparons ces pétitions ; cet article expose ce que vérifie l'USCIS.
+La catégorie P-1B s'adresse aux groupes de spectacle qui se produisent en tant qu'ensemble, et elle n'est pas ouverte aux artistes solo. En vertu du [8 CFR 214.2(p)(4)(iii)](https://www.law.cornell.edu/cfr/text/8/214.2), le groupe doit être reconnu internationalement comme remarquable dans sa discipline sur une période durable et significative, et au moins 75 % de ses membres doivent en faire partie depuis au moins un an. Ces deux règles, ainsi que les critères de preuve présentés ci-dessous, constituent l'essentiel des conditions du visa P-1B pour les groupes de musique, les orchestres, les compagnies de danse et les troupes de théâtre. Les cirques suivent une règle plus souple, expliquée plus bas. Notre page consacrée au [visa P-1 pour les groupes de spectacle et les athlètes](/fr/practice-area/key-services/p-1-visa) explique comment nous préparons ces pétitions ; cet article expose ce que vérifie l'USCIS.
 
 ## C'est le groupe, et non l'individu, qui doit être reconnu
 
 Le statut P-1B est accordé au groupe sur la base de sa réputation internationale. La réglementation prévoit que les artistes individuels ne peuvent pas obtenir la classification P-1 pour se produire séparément et indépendamment d'un groupe. Il en découle deux conséquences. Un chanteur célèbre ne porte pas à lui seul un groupe dont la réputation propre n'est pas documentée : la presse, les prix et les engagements doivent concerner le groupe. Et un artiste solo, aussi connu soit-il, doit emprunter une autre voie, généralement le [visa O-1B pour les artistes](/fr/practice-area/key-services/o-1b-visa), qui évalue la personne selon le critère de la distinction.
 
-Le groupe doit également exister et se produire régulièrement depuis au moins un an. Pour un « supergroupe » récemment formé par des musiciens confirmés, ce délai court à partir de la date à laquelle le groupe lui-même a commencé à se produire.
+Le groupe doit également exister et se produire régulièrement depuis au moins un an. Pour un « supergroupe » récemment formé par des musiciens confirmés, ce délai court à partir de la date à laquelle le groupe lui-même a commencé à se produire. Les engagements aux États-Unis doivent en outre exiger un groupe reconnu internationalement : les salles et les événements comptent donc autant que le groupe.
 
 ## La règle des 75 % sur un an et ses exceptions
 
@@ -34,7 +35,7 @@ Au moins 75 % des membres doivent entretenir avec le groupe une relation durable
 
 La règle prévoit trois soupapes :
 
-- Le personnel de cirque est dispensé de la condition d'un an s'il se produit au sein d'un cirque, ou fait partie intégrante et essentielle de son spectacle, et si le cirque lui-même est reconnu à l'échelle nationale comme remarquable sur une période durable et significative.
+- Le personnel de cirque est dispensé à la fois de la condition d'un an et de celle de la reconnaissance internationale s'il se produit au sein d'un cirque, ou fait partie intégrante et essentielle de son spectacle, et si le cirque qu'il rejoint est reconnu à l'échelle nationale comme remarquable sur une période durable et significative.
 - L'USCIS peut lever la condition d'un an pour une personne qui remplace un membre essentiel en raison d'une maladie ou d'autres circonstances imprévues et impérieuses, ou qui renforce le groupe en tenant un rôle essentiel.
 - L'USCIS peut lever la condition de reconnaissance internationale pour un groupe reconnu à l'échelle nationale comme remarquable sur une période durable et significative, lorsque des circonstances particulières, comme un accès limité aux médias ou la situation géographique, expliquent l'absence de couverture internationale.
 
@@ -49,13 +50,13 @@ Le groupe remplit les conditions par une nomination à des prix ou récompenses 
 3. Le groupe s'est produit, et se produira, en tant que groupe de premier plan ou vedette pour des organisations et des établissements à la réputation distinguée.
 4. Le groupe affiche d'importants succès commerciaux ou salués par la critique, attestés par les audiences, la position dans le domaine, les recettes en salle, les ventes de disques ou de vidéos et d'autres réalisations rapportées par de grands médias.
 5. Le groupe a obtenu une reconnaissance significative de la part d'organisations, de critiques, d'agences gouvernementales ou d'autres experts reconnus, dans des témoignages qui démontrent l'autorité de leur auteur.
-6. Le groupe a perçu, et percevra, un cachet élevé ou une autre rémunération substantielle par rapport à d'autres groupes dans une situation comparable.
+6. Le groupe a perçu, ou percevra, un cachet élevé ou une autre rémunération substantielle par rapport à d'autres groupes dans une situation comparable.
 
 Plusieurs critères regardent vers l'avenir autant que vers le passé (« s'est produit, et se produira ») : les engagements à venir aux États-Unis constituent donc eux-mêmes des preuves lorsque les salles et les festivals ont une réputation documentée. Le travail de collecte des documents est proche de celui d'un dossier O-1B, et notre [liste des preuves O-1B pour les musiciens et les acteurs](/fr/visa-o-1b-preuves-musiciens-acteurs) est un guide utile pour prouver la réputation des salles, l'audience de la presse et la rémunération.
 
 ## Les modalités de la pétition P-1B pour les groupes en tournée
 
-Une seule pétition peut couvrir l'ensemble du groupe ; elle est déposée par un employeur américain, un organisme parrain américain, un agent américain, ou un employeur étranger agissant par l'intermédiaire d'un agent américain. Une tournée exige un itinéraire qui précise les dates et les salles, ainsi que la copie des contrats ou un résumé des conditions. La pétition doit comprendre une consultation de l'organisation syndicale appropriée, comme l'American Federation of Musicians pour les groupes musicaux. L'équipe technique et les autres membres du personnel de soutien ont besoin de leur propre pétition P-1S. L'approbation P-1B couvre la durée nécessaire à la réalisation de l'événement, dans la limite d'un an. Notre article sur [les étapes de la pétition de visa P-1](/fr/visa-p-1-etapes-de-la-petition) détaille la marche à suivre.
+Une seule pétition peut couvrir l'ensemble du groupe, jusqu'à 25 membres nommément désignés (un orchestre ou une compagnie plus grande en nécessite plusieurs) ; elle est déposée par un employeur américain, un organisme parrain américain, un agent américain, ou un employeur étranger agissant par l'intermédiaire d'un agent américain. Une tournée exige un itinéraire qui précise les dates et les salles, ainsi que la copie des contrats ou un résumé des conditions. La pétition doit comprendre une consultation de l'organisation syndicale appropriée, comme l'American Federation of Musicians pour les groupes musicaux. L'équipe technique et les autres membres du personnel de soutien ont besoin de leur propre pétition P-1S. L'approbation P-1B couvre la durée nécessaire à la réalisation de l'événement, dans la limite d'un an. Notre article sur [les étapes de la pétition de visa P-1](/fr/visa-p-1-etapes-de-la-petition) détaille la marche à suivre.
 
 ## Les raisons fréquentes d'échec des pétitions de groupe
 

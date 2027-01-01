@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/civil-liberties-inscription.jpg
 publishDate: 2026-09-26T12:25:41.028-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "SIJS Eyalet Mahkemesi Kararı: Gerekli Üç Tespit"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     SIJS eyalet mahkemesi kararında üç tespit gerekir: bağımlılık veya velayet, yeniden birleşmenin imkânsızlığı ve üstün yarar. Her biri ne içermeli, neden önemli?
 ---
-Eyalet mahkemesi kararı, her Özel Göçmen Çocuk Statüsü (Special Immigrant Juvenile Status, SIJS) davasının temelidir. USCIS bir çocuğun velayetinin kimde olması gerektiğine karar vermez ve hakimin delillere ilişkin değerlendirmesini sorgulamaz. USCIS'in yaptığı, SIJS eyalet mahkemesi kararını okuyarak yetkili bir mahkemenin üç belirli tespit yaptığını, her tespitin mahkemenin gerçekten incelediği olgusal bir temele dayandığını ve davanın yapay bir göçmenlik avantajı yaratmak için değil, çocuğu korumak için açıldığını teyit etmektir. Tespitlerden biri eksik olan veya olgulara yer vermeden yalnızca sonuçları belirten bir karar, SIJS dilekçesinin Ek Delil Talebi (Request for Evidence) almasının en yaygın nedenidir.
+Eyalet mahkemesi kararı, her Özel Göçmen Çocuk Statüsü (Special Immigrant Juvenile Status, SIJS) davasının temelidir. USCIS bir çocuğun velayetinin kimde olması gerektiğine karar vermez, ancak hakimin tespitlerini olduğu gibi kabul de etmez. USCIS'in yaptığı, SIJS eyalet mahkemesi kararını ve dosyanın geri kalanını okuyarak yetkili bir mahkemenin üç belirli tespit yaptığını, her tespitin mahkemenin gerçekten incelediği olgusal bir temele dayandığını ve davanın yapay bir göçmenlik avantajı yaratmak için değil, çocuğu korumak için açıldığını teyit etmektir. Tespitlerden biri eksik olan veya olgulara yer vermeden yalnızca sonuçları belirten bir karar, Ek Delil Talebine (Request for Evidence) veya redde yol açabilir.
 
 ## SIJS eyalet mahkemesi kararını hangi mahkemeler verebilir
 
@@ -30,7 +31,7 @@ Dava türünün seçimi önemlidir, çünkü her birinin kendi yaş sınırı ve
 
 ## Birinci tespit: bağımlılık veya velayete yerleştirme
 
-Karar ya çocuğu mahkemeye bağımlı ilan etmeli ya da çocuğu bir eyalet kurumunun veya dairesinin ya da eyalet veya mahkeme tarafından atanan bir kişi veya kuruluşun velayetine vermelidir. Bir büyükanneyi vasi olarak atamak bu şartı karşılar. Ebeveynlerden birine tek başına velayet verilmesi de, bu karar mahkemeden çıktığı sürece şartı karşılar. Şartı karşılamayan şey ise hiçbir hakimin onaylamadığı özel bir düzenleme veya çocuğun nerede yaşadığını yalnızca kayda geçiren bir karardır.
+Karar ya çocuğu mahkemeye bağımlı ilan etmeli ya da çocuğu bir eyalet kurumunun veya dairesinin ya da eyalet veya mahkeme tarafından atanan bir kişi veya kuruluşun velayetine vermelidir. Bir büyükanneyi vasi olarak atamak genellikle bu şartı karşılar. Ebeveynlerden birine tek başına velayet verilmesi de, eyalet hukuku buna izin veriyorsa ve karar mahkemeden çıkmışsa şartı karşılayabilir. Şartı karşılamayan şey ise hiçbir hakimin onaylamadığı özel bir düzenleme veya çocuğun nerede yaşadığını yalnızca kayda geçiren bir karardır.
 
 ## İkinci tespit: ebeveynle yeniden bir araya gelmek mümkün değildir
 
@@ -44,11 +45,11 @@ Son tespit, çocuğun kendisinin veya ebeveyninin vatandaşı olduğu ülkeye ya
 
 ## Olgular neden etiketlerden daha önemlidir
 
-USCIS muvafakati (consent), iyi kaleme alınmış kararların bile takıldığı aşamadır. USCIS, mahkeme kararının esas olarak istismar, ihmal veya terkten korunmak amacıyla talep edildiğini kabul etmek zorundadır ve mahkemenin her tespit için makul bir olgusal temele sahip olup olmadığını inceler. USCIS delilleri yeniden tartmaz, ancak delillerin var olduğunu görmesi gerekir. İzlediğimiz pratik kural şudur: önerilen karar kısa bir gerekçeli karar gibi okunmalıdır; her tespit, dayandığı eyalet kanun hükmü ve bir paragraf olgu. Hakimin önünde bulunan dilekçeyi veya talebi, beyanları ve ekleri de dosyaya ekleriz; böylece federal dosya eyalet dosyasının aynası olur. Bir kararda olgular eksik olduğunda çözüm genellikle eyalet mahkemesinden değiştirilmiş veya ek bir karar talep etmektir ve bu, çocuğun belki de sahip olmadığı bir zaman gerektirir.
+USCIS muvafakati (consent), iyi kaleme alınmış kararların bile takıldığı aşamadır. Talep gerçek ve iyi niyetli (bona fide) olmalıdır: istismar, ihmal veya terkten korunma, mahkeme kararının istenmesinin başlıca nedenlerinden biri olmalı ve dosya her tespit için makul bir olgusal temel göstermelidir. 20 Kasım 2026'dan bu yana [USCIS politikası](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJIntegrity.pdf) memurlara muvafakat konusunda eyalet mahkemesinin görüşünü esas almamalarını söylüyor. Memurlar mahkeme dosyasını diğer resmî kayıtlarla karşılaştırır, tutarsızlık arar ve çocuğu ebeveynlerden birinin terk ettiği iddialarını daha sıkı inceler. İzlediğimiz pratik kural şudur: önerilen karar kısa bir gerekçeli karar gibi okunmalıdır; her tespit, dayandığı eyalet kanun hükmü ve bir paragraf olgu. Hakimin önünde bulunan dilekçeyi veya talebi, beyanları ve ekleri de dosyaya ekleriz; böylece federal dosya eyalet dosyasının aynası olur. Bir kararda olgular eksik olduğunda çözüm genellikle eyalet mahkemesinden değiştirilmiş veya ek bir karar talep etmektir ve bu, çocuğun belki de sahip olmadığı bir zaman gerektirir.
 
 ## Zamanlama, tebligat ve sonraki adım
 
-Yurt dışında yaşayan veya bulunamayan bir ebeveyne tebligat yapmak, çoğu zaman eyalet davasının en yavaş kısmıdır. Mahkemeler ilanen tebligat dahil alternatif tebligat yöntemlerine izin verir, ancak her yöntemin kendi bekleme süresi vardır ve tebligat tamamlanmadan duruşma yapılamaz. Karar genellikle I-360 dosyalandığında yürürlükte olmak zorunda olduğundan ve bazı mahkemeler çocuk 18 yaşına girdiğinde yetkisini kaybettiğinden, eyalet davasını aile bizimle çalışmaya başladığı hafta açar ve dava sürerken federal dilekçeyi hazırlarız. [SIJS için Form I-360 dosyalama](/tr/form-i-360-sijs-dilekcesi-nasil-dosyalanir) rehberimiz kararın bittiği yerden devam eder; [SIJS'e kimlerin uygun olduğuna](/tr/sijs-ozel-gocmen-cocuk-statusu-sartlari) ilişkin genel bakışımız ise kararla birlikte işleyen uygunluk kurallarını ele alır.
+Yurt dışında yaşayan veya bulunamayan bir ebeveyne tebligat yapmak, çoğu zaman eyalet davasının en yavaş kısmıdır. Mahkemeler ilanen tebligat dahil alternatif tebligat yöntemlerine izin verir, ancak her yöntemin kendi bekleme süresi vardır ve tebligat tamamlanmadan duruşma yapılamaz. Karar genellikle hem I-360 dosyalandığında hem de karara bağlandığında yürürlükte olmak zorunda olduğundan ve bazı mahkemeler çocuk 18 yaşına girdiğinde yetkisini kaybettiğinden, eyalet davasını aile bizimle çalışmaya başladığı hafta açar ve dava sürerken federal dilekçeyi hazırlarız. [SIJS için Form I-360 dosyalama](/tr/form-i-360-sijs-dilekcesi-nasil-dosyalanir) rehberimiz kararın bittiği yerden devam eder; [SIJS'e kimlerin uygun olduğuna](/tr/sijs-ozel-gocmen-cocuk-statusu-sartlari) ilişkin genel bakışımız ise kararla birlikte işleyen uygunluk kurallarını ele alır.
 
 Bakımınızdaki bir çocuğun SIJS tespitleri içeren bir vesayet veya velayet kararına ihtiyacı varsa, bu kararın nasıl kaleme alındığı federal davayı yıllarca etkileyecektir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

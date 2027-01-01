@@ -50,19 +50,19 @@ post:
 
     <h2>Aşamalara göre rehber</h2>
     <h3>Amerika Birleşik Devletleri'ndeyken statüyü korumak</h3>
-    <p>İzin verilen kalış süreniz vizenize göre değil, I-94 formundaki "admit-until" (kalış bitiş) tarihine göre belirlenir. Her türlü süre uzatımı veya statü değişikliği başvurusunu bu tarihten önce yapın; zamanında yapılan başvuru, USCIS karar verirken sizi izinli kalış süresi içinde tutar. H-1B, L-1, O-1, E ve TN statüsündeki çalışanlar, zamanında yapılmış bir uzatma başvurusu beklerken I-94 süresi dolduktan sonra 240 güne kadar aynı işveren için çalışmaya devam edebilir ve iş sona erdikten sonra genellikle 60 güne kadar, I-94 tarihi daha önce doluyorsa o tarihe kadar ülkede kalabilir. F-1 öğrencilerinin programları veya OPT sonrasında 60 günlük ek süresi vardır; J-1 ve M-1 öğrencilerinin ise 30 günü vardır.</p>
+    <p>İzin verilen kalış süreniz vizenize göre değil, I-94 formundaki "admit-until" (kalış bitiş) tarihine göre belirlenir; F-1 ve J-1 öğrencileri ise normalde belirli bir tarihe kadar değil, statü süresince (duration of status) kabul edilir. Her türlü süre uzatımı veya statü değişikliği başvurusunu izinli kalış süreniz bitmeden yapın; zamanında yapılan başvuru, USCIS karar verirken sizi genellikle izinli kalış süresi içinde tutar. H-1B, L-1, O-1, E ve TN statüsündeki çalışanlar, zamanında yapılmış bir uzatma başvurusu beklerken I-94 süresi dolduktan sonra 240 güne kadar aynı işveren için çalışmaya devam edebilir ve iş sona erdikten sonra genellikle 60 güne kadar, I-94 tarihi daha önce doluyorsa o tarihe kadar ülkede kalabilir. F-1 öğrencilerinin, programlarını veya OPT'yi tamamladıktan sonra 60 günlük ek süresi vardır; J-1 ve M-1 öğrencilerinin ise 30 günü vardır.</p>
     <h3>Yurt dışındayken green card'ı korumak</h3>
-    <p>Bir yıl veya daha uzun bir yokluktan sonra green card geçerli bir giriş belgesi değildir; 180 günü aşan bir yokluk ise ABD Gümrük ve Sınır Koruma'nın (CBP) ikametinizden vazgeçip vazgeçmediğinizi sorgulamasına imkân verir. Bir yıl veya daha uzun sürecek bir seyahat için ayrılmadan önce yeniden giriş izni alın; başvuruyu Amerika Birleşik Devletleri'nde yapmanız ve biyometrik işlemleri burada tamamlamanız gerekir. Bu izin ikametten vazgeçme iddiasına karşı koruma sağlar, ancak vatandaşlığa geçiş için gereken kesintisiz ikameti korumaz; ABD hükümeti veya belirli Amerikan işverenleri tarafından yurt dışına gönderilen mukimler, ayrılmadan önce N-470 formu ile kesintisiz ikametlerini koruyabilir.</p>
+    <p>Bir yıl veya daha uzun bir yokluktan sonra green card geçerli bir giriş belgesi değildir; 180 günü aşan bir yokluktan sonra ise ABD Gümrük ve Sınır Koruma (CBP) sizi ülkeye yeniden kabul edilmek için başvuran biri sayabilir. İkametten vazgeçme, niyetinize göre değerlendirilir; bu nedenle <a href="https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident">daha kısa bir seyahatten sonra da gündeme gelebilir</a>. Bir yıl veya daha uzun sürecek bir seyahat için ayrılmadan önce yeniden giriş izni başvurusu yapın; başvuruyu Amerika Birleşik Devletleri'nde yapmanız ve biyometrik işlemleri burada tamamlamanız gerekir. İzin geçerli olduğu sürece, yalnızca yokluğunuzun uzunluğu nedeniyle ikametinizden vazgeçmiş sayılmazsınız; ancak bu izin vatandaşlığa geçiş için gereken kesintisiz ikameti korumaz. ABD hükümeti veya belirli Amerikan işverenleri tarafından yurt dışına gönderilen mukimler, kesintisiz ikametlerini <a href="https://www.uscis.gov/n-470">N-470 formu</a> ile koruyabilir; bu formu yurt dışında kesintisiz bir yılı doldurmadan vermeleri gerekir.</p>
     <h3>Vatandaş olmak</h3>
     <p>Daimi mukimlerin çoğu beş yıl sonra, ya da bu süre boyunca bir ABD vatandaşıyla evli olup birlikte yaşıyorlarsa üç yıl sonra N-400 formunu verebilir; başvuru bu yıldönümünden 90 gün öncesine kadar yapılabilir. Kesintisiz ikamet, sürenin en az yarısı kadar fiziksel bulunma, iyi ahlaki karakter ve İngilizce ile yurttaşlık bilgisi şartlarını karşılamanız gerekir; yaş ve engellilik istisnaları saklıdır. Çocukların çoğu zaman başvuru yapmasına gerek yoktur: Child Citizenship Act (Çocuk Vatandaşlığı Yasası) uyarınca, 18 yaşından önce green card sahibi olan ve Amerika Birleşik Devletleri'nde vatandaş bir ebeveynin yasal ve fiili velayetinde yaşayan çocuk otomatik olarak vatandaş olur; bu durum N-600 formu veya pasaportla belgelenir.</p>
     <h3>Öğrenciler ve değişim ziyaretçileri</h3>
-    <p>M-1 öğrencileri sabit bir mesleki programa bağlıdır ve F-1'e geçemez; F-1 öğrencileri ise okul değiştirebilir veya yeni bir programa başlayabilir. Programı hükümet tarafından finanse edilen, alanı kendi ülkesinin beceri listesinde yer alan ya da uzmanlık düzeyinde tıp eğitimi için gelen J-1 değişim ziyaretçileri, ülkeye itiraz etmeme beyanı (no-objection statement) veya ilgili bir hükümet kurumunun talebi gibi bir muafiyet almadıkça, Amerika Birleşik Devletleri'nde statü değiştirmeden ya da H, L veya göçmen vizesi almadan önce iki yıl ülkelerine dönmek zorundadır.</p>
+    <p>M-1 öğrencileri sabit bir mesleki programa bağlıdır ve F-1'e geçemez; F-1 öğrencileri ise okul değiştirebilir veya yeni bir programa başlayabilir. Programı hükümet tarafından finanse edilen, alanı kendi ülkesinin beceri listesinde yer alan ya da uzmanlık düzeyinde tıp eğitimi için gelen J-1 değişim ziyaretçileri, <a href="https://www.uscis.gov/policy-manual/volume-2-part-d-chapter-4">muafiyet</a> almadıkça, Amerika Birleşik Devletleri'nde başka statülerin çoğuna geçmeden ya da green card veya H, L, K ya da göçmen vizesi almadan önce iki yıl ülkelerine dönmek zorundadır. Muafiyet, örneğin ülkenin itiraz etmeme beyanına (no-objection statement; uzmanlık eğitimi için gelen hekimlere açık değildir) veya ilgili bir ABD hükümet kurumunun talebine dayanabilir.</p>
 
     <h2>Sık yapılan hatalar</h2>
     <ul>
       <li><strong>Ret kararından sonra ülkede kalmak.</strong> I-94 süresi dolduktan sonra bir uzatma veya statü değişikliği reddedilirse, yasa dışı bulunma genellikle ret tarihinden sonraki gün işlemeye başlar; 180 günü aşan yasa dışı bulunma, ülkeden çıkışta üç yıllık, bir yıl veya daha fazlası ise on yıllık giriş yasağına yol açar.</li>
       <li><strong>Advance parole olmadan seyahat etmek.</strong> Bekleyen bir I-485 başvurusu varken onaylanmış advance parole olmadan yurt dışına çıkmak, genellikle başvurudan vazgeçmiş sayılmanıza yol açar; geçerli bir vizeyle dönen H-1B, L, K-3 ve V sahipleri için istisnalar vardır. Advance parole süre aşımını ortadan kaldırmaz: 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ülkeden ayrılmak, <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">onaylanmış belgeyle bile</a> üç veya on yıllık giriş yasağına yol açar.</li>
-      <li><strong>Vatandaşlık öncesi uzun yurt dışı kalışları.</strong> Altı aydan uzun bir seyahatin kesintisiz ikameti bozduğu varsayılır; bir yıl veya daha uzun bir yokluk ise ikameti kesin olarak bozar ve süre baştan başlar.</li>
+      <li><strong>Vatandaşlık öncesi uzun yurt dışı kalışları.</strong> Altı aydan uzun bir seyahatin <a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3">kesintisiz ikameti bozduğu varsayılır</a>; bir yıl veya daha uzun bir yokluk ise, onaylanmış bir N-470 formu kapsamında değilse, ikameti kesin olarak bozar ve süre baştan başlar.</li>
       <li><strong>B-2 vizesiyle eğitim almak.</strong> Ziyaretçiler, F-1'e geçiş onaylanana kadar bir eğitim programına kaydolamaz.</li>
     </ul>
 
@@ -77,7 +77,7 @@ post:
     <p>Pasaportunuzu, vizelerinizi ve I-94 kayıtlarınızı, önceki onay bildirimlerini, I-20 veya DS-2019 formunu, green card'ınızı, tarihli yurt dışı seyahat listenizi, vergi beyannamelerinizi, varsa adli sicil kayıtlarınızı ve vatandaşlık iddiaları için doğum ve vatandaşlık belgelerini getirin.</p>
 
     <h2>Neden Capitol Law Partners</h2>
-    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve iş hukukunun yanı sıra aile ve istihdama dayalı göçmenlik alanlarında çalışır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. Müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki bir konsolosluktan vize başvurusu yapan müvekkillere destek olur.</p>
+    <p>Capitol Law Partners'ın kurucusu ve yönetici ortağı <a href="/tr/our-team/cagatay">Çağatay Ersoy</a>, Columbia Law School mezunudur ve ticaret hukukunun yanı sıra aile ve istihdama dayalı göçmenlik alanlarında çalışır. Avukatlarımız ve ekibimiz İngilizce, Türkçe, İspanyolca, Portekizce ve Fransızca hizmet verir. Müvekkillerimize <a href="/tr/locations/washington-dc">Washington, DC</a>, <a href="/tr/locations/herndon-va">Herndon, Virginia</a> ve <a href="/tr/locations/new-york">New York</a> ofislerimizden hizmet veriyoruz; <a href="/tr/locations/istanbul">İstanbul</a> ofisimiz ise yurt dışındaki bir konsolosluktan vize başvurusu yapan müvekkillere destek olur.</p>
 
     <h2>Daha fazla bilgi</h2>
     <ul>
@@ -98,33 +98,36 @@ faq:
       karşılamanız gerekir; yaş ve engelliliğe dayalı istisnalar vardır.
   - question: Yeniden giriş izni vatandaşlık sürecimi korur mu?
     answer: >-
-      Hayır. Yeniden giriş izni, uzun bir seyahat sırasında daimi ikametinizden
-      vazgeçtiğiniz yönünde bir tespite karşı koruma sağlar, ancak vatandaşlığa
-      geçiş için gereken kesintisiz ikameti korumaz. Ayrılmadan önce yalnızca
-      belirli yurt dışı istihdam durumlarında verilebilen N-470 formu onayı
-      almadıysanız, bir yıl veya daha uzun bir yokluk yine kesintisiz ikameti
-      bozar. Altı ay ile bir yıl arasındaki yokluklar ise çürütülebilir bir
-      karine oluşturur.
+      Hayır. Yeniden giriş izni, yalnızca seyahatiniz uzun sürdüğü için daimi
+      ikametinizden vazgeçtiğiniz yönünde bir tespite karşı koruma sağlar, ancak
+      vatandaşlığa geçiş için gereken kesintisiz ikameti korumaz. USCIS N-470
+      formunuzu onaylamadıkça, bir yıl veya daha uzun bir yokluk yine kesintisiz
+      ikameti bozar. Bu form yalnızca belirli yurt dışı istihdam durumlarında
+      kullanılabilir ve genellikle yurt dışında kesintisiz bir yılı doldurmadan
+      verilmesi gerekir. Altı ay ile bir yıl arasındaki yokluklar ise
+      çürütülebilir bir karine oluşturur.
   - question: Green card başvurum beklerken seyahat edebilir miyim?
     answer: >-
       Yalnızca onaylanmış bir advance parole belgesiyle veya sınırlı durumlarda
-      geçerli H, L, K-3 ya da V statüsüyle. I-485 formu beklerken onaylanmış bir
-      belge olmadan ülkeden ayrılmak genellikle başvurudan vazgeçilmiş
-      sayılmasına yol açar; I-131 başvurusunun beklemede olması yeterli
-      değildir. Advance parole sizi yasa dışı bulunma yasaklarından korumaz: 14
-      Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından
-      ayrılmak, belgeyle bile üç veya on yıllık giriş yasağına yol açar. Böyle
-      bir dönemi, sınır dışı etme kararı veya adli sicil kaydı olan herkes bilet
-      almadan önce seyahatini bir avukata incelettirmelidir.
+      geçerli H-1B, L, K-3 ya da V statüsüyle (aile üyeleri dahil). I-485 formu
+      beklerken onaylanmış bir belge olmadan ülkeden ayrılmak genellikle
+      başvurudan vazgeçilmiş sayılmasına yol açar; I-131 başvurusunun beklemede
+      olması yeterli değildir. Advance parole sizi yasa dışı bulunma
+      yasaklarından korumaz: 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa
+      dışı bulunmanın ardından ayrılmak, belgeyle bile üç veya on yıllık giriş
+      yasağına yol açar. Böyle bir dönemi, sınır dışı etme kararı veya adli
+      sicil kaydı olan herkes bilet almadan önce seyahatini bir avukata
+      incelettirmelidir.
   - question: J-1 iki yıllık ülkeye dönüş şartı nedir?
     answer: >-
       INA 212(e) uyarınca bazı değişim ziyaretçileri, Amerika Birleşik
-      Devletleri'nde statü değiştirmeden veya H, L ya da göçmen vizesi almadan
-      önce program bitiminde iki yıl kendi ülkelerine dönmek zorundadır. Bu
-      şart; program ABD hükümeti veya kendi ülkesinin hükümeti tarafından
-      finanse edildiğinde, alan kendi ülkesinin beceri listesinde yer aldığında
-      ya da ziyaretçi uzmanlık düzeyinde tıp eğitimi için geldiğinde uygulanır.
-      Çeşitli gerekçelerle muafiyet alınabilir.
+      Devletleri'nde başka statülerin çoğuna geçmeden ya da green card veya H,
+      L, K ya da göçmen vizesi almadan önce program bitiminde iki yıl kendi
+      ülkelerine dönmek zorundadır. Bu şart; program ABD hükümeti veya kendi
+      ülkesinin hükümeti tarafından finanse edildiğinde, alan kendi ülkesinin
+      beceri listesinde yer aldığında ya da ziyaretçi uzmanlık düzeyinde tıp
+      eğitimi için geldiğinde uygulanır. Çeşitli gerekçelerle muafiyet
+      alınabilir.
   - question: B-2 vizesiyle veya F-1'e geçişim beklerken okuyabilir miyim?
     answer: >-
       Hayır. B-2 ziyaretçisi bir eğitim programına kaydolamaz; USCIS F-1'e
@@ -158,9 +161,10 @@ faq:
       F-1 vizesi kolej, üniversite, lise veya dil programında akademik eğitim
       içindir; okul ve program değişikliğine, CPT ve OPT yoluyla pratik eğitime
       izin verir. M-1 vizesi mesleki ve teknik programlar içindir; program
-      süresince kabul sağlar, tamamlandıktan sonra yalnızca sınırlı pratik
-      eğitime izin verir ve F-1 statüsüne geçişe izin vermez. Okul I-20
-      düzenlemeden önce doğru kategoriyi seçmenize yardımcı oluruz.
+      süresince, ancak bir seferde en fazla bir yıl için kabul sağlar,
+      tamamlandıktan sonra yalnızca sınırlı pratik eğitime izin verir ve F-1
+      statüsüne geçişe izin vermez. Okul I-20 düzenlemeden önce doğru kategoriyi
+      seçmenize yardımcı oluruz.
 seo:
   title: "Vatandaşlık, Statü ve Seyahat Avukatı | Genel Bakış"
   description: >-

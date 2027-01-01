@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/press-camera.jpg
 publishDate: 2026-10-14T08:30:22.857-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-1A, EB-1B ou EB-1C: como escolher a categoria certa"
   description: >-
@@ -29,7 +30,7 @@ O EB-1A é a única subcategoria do EB-1 que você pode protocolar por conta pr�
 
 O EB-1B é protocolado por um empregador: uma universidade ou instituição de ensino superior que ofereça um cargo de docente efetivo ou em trilha de efetivação (tenure ou tenure-track) ou um cargo permanente de pesquisa equivalente, ou um empregador privado cujo departamento de pesquisa empregue pelo menos três pesquisadores em tempo integral e tenha conquistas documentadas na área.
 
-O EB-1C é protocolado por uma empresa americana que esteja em atividade há pelo menos um ano e seja controladora, subsidiária, afiliada ou filial da empresa estrangeira em que você trabalhou. Se nenhum empregador qualificado assinar, o EB-1A é o seu único caminho dentro do EB-1, por mais forte que seja o seu histórico de gestão.
+O EB-1C é protocolado por uma empresa americana que esteja em atividade há pelo menos um ano e seja a mesma empresa para a qual você trabalhou no exterior, ou a controladora, uma subsidiária ou uma afiliada dela. A filial nos EUA de uma empresa estrangeira [não pode protocolar](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-4), porque não é uma pessoa jurídica americana própria. Se nenhum empregador qualificado assinar, o EB-1A é o seu único caminho dentro do EB-1, por mais forte que seja o seu histórico de gestão.
 
 ## O que o USCIS avalia no EB-1A, no EB-1B e no EB-1C
 
@@ -43,21 +44,21 @@ Você precisa ser reconhecido internacionalmente como de destaque em uma área a
 
 ### EB-1C: relação societária e funções
 
-O reconhecimento é irrelevante. Você precisa ter trabalhado no exterior para a empresa relacionada em função gerencial ou executiva por pelo menos um ano nos três anos anteriores à transferência (ou anteriores à sua admissão mais recente nos Estados Unidos, se já trabalha aqui para o mesmo empregador), e o cargo nos EUA também precisa ser gerencial ou executivo. O caso depende dos organogramas, da relação qualificada entre as entidades e de as suas funções serem de fato a gestão de pessoas ou de uma função da empresa, e não a execução do trabalho por você mesmo. A página do [green card EB-1C para gerentes e executivos de multinacionais](/pt/practice-area/key-services/eb-1c-green-card) trata da categoria.
+O reconhecimento é irrelevante. Você precisa ter trabalhado no exterior para a empresa relacionada em função gerencial ou executiva por pelo menos um ano nos três anos anteriores ao protocolo da petição (ou anteriores à sua entrada nos Estados Unidos como não imigrante, se já trabalha aqui para a mesma empresa ou uma empresa relacionada), e o cargo nos EUA também precisa ser gerencial ou executivo. O caso depende dos organogramas, da relação qualificada entre as entidades e de as suas funções serem de fato a gestão de pessoas ou de uma função da empresa, e não a execução do trabalho por você mesmo. Nossa página do [green card EB-1C para gerentes e executivos de multinacionais](/pt/practice-area/key-services/eb-1c-green-card) explica os requisitos.
 
 ## Portabilidade e dependência do empregador
 
 É aqui que os peticionários mais costumam avaliar mal as contrapartidas.
 
-- Um EB-1A aprovado pertence a você. Você pode mudar de emprego, mudar de cidade ou trabalhar por conta própria, desde que continue na sua área.
-- Um EB-1B ou EB-1C aprovado pertence ao empregador. Antes da aprovação, o empregador pode retirá-lo. Depois de 180 dias da aprovação, uma retirada já não o revoga automaticamente e você mantém a data de prioridade, mas um novo empregador não pode usá-lo para concluir o seu green card, a menos que o seu Formulário I-485 esteja pendente há pelo menos 180 dias e o novo emprego seja igual ou semelhante.
+- Uma autopetição EB-1A aprovada pertence a você. Você pode mudar de emprego, mudar de cidade ou trabalhar por conta própria, desde que continue na sua área.
+- Um EB-1B ou EB-1C aprovado pertence ao empregador, que pode retirá-lo. Uma retirada nos primeiros 180 dias após a aprovação em geral o revoga automaticamente; uma retirada posterior, não. Nos dois casos, você em geral mantém a data de prioridade, mas um novo empregador não pode usar a petição para concluir o seu green card, a menos que o seu Formulário I-485 esteja pendente há pelo menos 180 dias e o novo emprego seja igual ou semelhante.
 - As duas categorias protocoladas por empregador exigem que ele comprove capacidade de pagar o salário oferecido desde a data de prioridade.
 
 Se você espera mudar de empregador antes de o green card ser emitido, isso pesa a favor do EB-1A ou da combinação de uma petição do empregador com uma autopetição.
 
 ## Ônus da prova e risco
 
-O EB-1A tem o maior risco de negativa, porque o padrão da análise final de mérito é exigente e porque muitos peticionários protocolam com um histórico bom, e não extraordinário. O EB-1B fracassa com mais frequência na oferta de emprego: um contrato de pós-doutorado com data de término, ou um empregador privado que não consegue documentar três pesquisadores em tempo integral. O EB-1C fracassa com mais frequência nas funções: um gerente que não supervisiona nenhum profissional ou que passa o dia em tarefas operacionais, ou um pequeno escritório nos EUA cuja estrutura não sustenta uma função executiva. Documentar a coisa certa para a categoria certa é a maior parte do trabalho.
+O EB-1A tem o maior risco de negativa, porque o padrão da análise final de mérito é exigente e porque muitos peticionários protocolam com um histórico bom, e não extraordinário. O EB-1B muitas vezes fracassa na oferta de emprego: um contrato de pós-doutorado previsto para terminar em uma data fixa, ou um empregador privado que não consegue documentar três pesquisadores em tempo integral. O EB-1C muitas vezes fracassa nas funções: um gerente de pessoas que não supervisiona supervisores, profissionais nem gerentes, um gerente que passa o dia em tarefas operacionais, ou um pequeno escritório nos EUA cuja estrutura não sustenta uma função executiva. Documentar a coisa certa para a categoria certa é a maior parte do trabalho.
 
 ## Um caminho simples para decidir
 

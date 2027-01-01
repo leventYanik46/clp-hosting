@@ -11,6 +11,7 @@ tags:
   - P Visa
 image: ~/assets/images/practice-areas/press-camera.jpg
 publishDate: 2026-10-10T16:49:05.552-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "P-3 ve O-1B Vizesi: Geleneksel ve Halk Sanatçıları"
   description: >-
@@ -24,7 +25,7 @@ ABD'de bir angajmanı olan geleneksel bir müzisyen, dansçı veya zanaatkârın
 
 ## Her kategori neyi sınar
 
-[Kültürel olarak benzersiz programlar için P-3 vizesi](/tr/practice-area/key-services/p-3-visa), kültürel olarak benzersiz, yani belirli bir ülkeye, etnik kökene, dine, kabileye veya başka bir topluluğa özgü bir tarz, yöntem veya araç içeren bir programda sahne almak, ders vermek veya koçluk yapmak üzere gelen sanatçıları ve sahne sanatçılarını kapsar. Deliller özgünlüğe ilişkin uzman beyanlarından ve form hakkındaki yayımlanmış materyallerden gelir. Sanatçının kişisel şöhreti büyük ölçüde konu dışıdır.
+[Kültürel olarak benzersiz programlar için P-3 vizesi](/tr/practice-area/key-services/p-3-visa), kültürel olarak benzersiz, yani belirli bir ülkeye, etnik kökene, dine, kabileye veya başka bir topluluğa özgü bir tarz, yöntem veya araç içeren bir programda sahne almak, ders vermek veya koçluk yapmak üzere gelen sanatçıları ve sahne sanatçılarını kapsar. Deliller özgünlüğe ilişkin uzman beyanlarından ve sanatçının kendi çalışmasına dair yayımlanmış eleştirilerden gelir. Sanatçının kişisel şöhreti büyük ölçüde konu dışıdır.
 
 [O-1B vizesi](/tr/practice-area/key-services/o-1b-visa), düzenlemelerin seçkinlik olarak tanımladığı sanatta olağanüstü yeteneğe sahip bireyleri kapsar: olağan düzeyin önemli ölçüde üzerinde bir beceri ve tanınırlıkla ortaya konan ve kişiyi alanında ünlü, önde gelen veya iyi tanınan biri yapan yüksek bir başarı düzeyi. Deliller şu tür kriterlerden gelir: seçkin prodüksiyonlarda başrol veya baş oyunculuk, eleştiriler yoluyla ulusal veya uluslararası tanınırlık, büyük ticari başarı veya eleştirmenlerce övülen başarı geçmişi, kuruluşlardan ve uzmanlardan önemli takdir, başkalarına kıyasla yüksek ücret ya da önemli bir ödüle aday gösterilme. Sanatın arkasındaki gelenek konu dışıdır; önemli olan tanınırlıktır.
 
@@ -36,12 +37,12 @@ Sanatçı, türü ne olursa olsun uluslararası turnelere çıkmış, önemli ya
 
 ## P-3 ve O-1B vizesi arasındaki pratik farklar
 
-- Kalış süresi: P-3, programı tamamlamak için gereken süre için ve en fazla bir yıl olmak üzere onaylanır; birer yıllık uzatmalar mümkündür. O-1B, etkinlik veya faaliyet için gereken süre için ve en fazla üç yıl olmak üzere onaylanır; uzatmalar birer yıllık dönemler halinde yapılır. Uzun bir misafir sanatçı programı ya da ABD'de süregelen işleri olan bir sanatçı, yalnızca bu nedenle çoğu zaman O-1B'yi tercih eder.
-- Gruplar: P-3 grupları tek bir dilekçede kapsar. O-1B bireysel bir sınıflandırmadır; bu nedenle bir grubun her üyesinin kendi dosyasına ihtiyacı vardır, ancak destek personeli O-2 ile gelebilir.
-- Program kısıtlamaları: Her P-3 etkinliği kültürel olarak benzersiz olmalıdır. O-1B sanatçısı, ana akım konserler dahil, dilekçenin kapsadığı yetenek alanındaki her angajmanı kabul edebilir.
-- Danışma görüşü: Her ikisi de uygun bir işçi örgütünden yazılı bir danışma görüşü (advisory opinion) gerektirir (O-1B için bazı durumlarda ayrıca bir yapımcı/işveren örgütünden (management organization) de). Sendikanın yanıt süresi her ikisinde de aynı darboğazdır.
+- Kalış süresi: P-3, programı tamamlamak için gereken süre için ve en fazla bir yıl olmak üzere onaylanır; en fazla birer yıllık uzatmalar mümkündür. O-1B, etkinlik veya faaliyet için gereken süre için ve en fazla üç yıl olmak üzere onaylanır; aynı etkinliği tamamlamak için uzatmalar en fazla birer yıllık dönemler halinde yapılır. Uzun bir misafir sanatçı programı ya da ABD'de süregelen işleri olan bir sanatçı, yalnızca bu nedenle çoğu zaman O-1B'yi tercih eder.
+- Gruplar: P-3, bir grubu adları belirtilen en fazla 25 kişiyle tek bir dilekçede kapsar. O-1B bireysel bir sınıflandırmadır; bu nedenle bir grubun her üyesinin kendi dosyasına ihtiyacı vardır, ancak destek personeli O-2 ile gelebilir.
+- Program kısıtlamaları: Her P-3 etkinliği kültürel olarak benzersiz olmalıdır. O-1B dilekçesi ana akım konserleri de kapsayabilir ve dilekçe sahibi, O-1 düzeyinde bir sanatçı gerektiren [yeni angajmanları](https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-individuals-with-extraordinary-ability-or-achievement/o-nonimmigrant-classifications-question-and-answers) yeni bir başvuru yapmadan ekleyebilir. Ancak sanatçı başka bir yerde kendiliğinden iş kabul edemez: başka bir işveren için genellikle önce yeni veya değiştirilmiş bir dilekçenin onaylanması gerekir.
+- Danışma görüşü: Her ikisi de yazılı bir danışma görüşü (advisory opinion) gerektirir, ancak kaynak aynı değildir. P-3 için görüş bir işçi örgütünden gelir. Sanat alanındaki O-1B için görüş, bir sendika da olabilen bir meslektaş grubundan (peer group) veya alanda uzmanlığı olan bir kişiden gelebilir; film ve televizyon işlerinde hem bir sendikanın hem de bir yapımcı/işveren örgütünün (management organization) görüşü gerekir. Görüşü beklemek her ikisinde de bir darboğaz olabilir.
 - Ders verme: P-3 ders vermeyi ve koçluğu açıkça kapsar. O-1B kapsamındaki işin olağanüstü yetenek alanına uyması gerekir; bu genellikle sanatçının pratiğiyle bağlantılı ustalık sınıflarına izin verir, ancak dilekçe performans etrafında kurgulanır.
-- Uzun vadeli planlar: İkisi de göçmen kategorisi değildir, ancak bir O-1B geçmişi EB-1A green card kriterleriyle büyük ölçüde örtüşür; dolayısıyla deliller iki işe birden yarar. Bir P-3 dosyası bu kadar doğrudan aktarılamaz.
+- Uzun vadeli planlar: İkisi de göçmen kategorisi değildir. P-3, sanatçının yurt dışında terk etme niyetinde olmadığı bir ikametgâhı olmasını şart koşar; O-1B'de bu şart yoktur. Bir O-1B geçmişi bir EB-1A green card dilekçesini de destekleyebilir; yine de EB-1A seçkinlikten fazlasını arar. Bir P-3 dosyası bu kadar doğrudan aktarılamaz.
 
 ## Değerlendirilmesi gereken iki başka yol
 
@@ -49,7 +50,7 @@ Sanatçılar uluslararası tanınırlığa sahip, köklü bir grupsa ve ortada b
 
 ## Nasıl karar verilir
 
-Üç soru sorun. Akademisyenler veya kıdemli icracılar, formun belirli bir topluluğa ait olduğunu ve bu sanatçının o formun özgün bir icracısı olduğunu inandırıcı biçimde ifade edebilir mi? Cevap evetse P-3 büyük olasılıkla mümkündür ve belgelenmesi genellikle daha hızlıdır. Sanatçının, bir memuru seçkinliğe ikna edecek bir tanınırlık, eleştiri, büyük mekân ve ödül geçmişi var mı? Cevap evetse O-1B mümkündür ve daha fazla esneklik ile daha uzun bir kalış süresi sağlar. İkisi de varsa angajmana göre seçin: kısa bir geleneksel turne P-3'ü, uzun süreli veya karma bir ABD kariyeri O-1B'yi öne çıkarır. Hiçbiri yoksa dürüst cevap, sanatçının henüz ikisine de hazır olmadığı ve önce geçmişini oluşturması gerektiğidir.
+Üç soru sorun. Akademisyenler veya kıdemli icracılar, formun belirli bir topluluğa ait olduğunu ve bu sanatçının o formun özgün bir icracısı olduğunu inandırıcı biçimde ifade edebilir mi? Cevap evetse P-3 büyük olasılıkla mümkündür ve belgelenmesi daha hızlı olabilir. Sanatçının, bir memuru seçkinliğe ikna edecek bir tanınırlık, eleştiri, büyük mekân ve ödül geçmişi var mı? Cevap evetse O-1B büyük olasılıkla mümkündür ve daha fazla esneklik ile daha uzun bir kalış süresi sağlar. İkisi de varsa angajmana göre seçin: kısa bir geleneksel turne P-3'ü, uzun süreli veya karma bir ABD kariyeri O-1B'yi öne çıkarır. Hiçbiri yoksa dürüst cevap, sanatçının henüz ikisine de hazır olmadığı ve önce geçmişini oluşturması gerektiğidir.
 
 Yaklaşan bir angajman için P-3 ile O-1B'yi tartıyorsanız, Capitol Law Partners ile yapacağınız bir görüşme, bir dilekçeye girişmeden önce delilleri her iki standarda göre sınayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

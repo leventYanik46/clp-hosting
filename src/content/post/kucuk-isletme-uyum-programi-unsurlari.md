@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-attorney-desk.jpg
 publishDate: 2026-10-03T10:47:04.864-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Küçük İşletme Uyum Programı: Temel Unsurlar"
   description: >-
@@ -22,17 +23,17 @@ seo:
 ---
 Küçük işletmeler için bir uyum programı (compliance program) kurmak, bir uyum departmanı gerektirmez. Gereken; adı belirlenmiş bir sorumlu, gerçek risklerinize yönelik yazılı kurallar, insanların akılda tuttuğu eğitimler, sorunları dile getirmenin güvenli bir yolu ve bulduğunuz sorunları düzeltme alışkanlığıdır. Bunlar, federal savcıların ve düzenleyici kurumların büyük bir şirkette aradığı unsurların aynısıdır. Fark ölçektedir: 40 kişilik bir şirket bu unsurları birkaç politika, hesap verebilir tek bir yönetici ve kısa yıllık eğitimlerle karşılayabilir.
 
-Ortada bir sorun yokken neden uğraşmalı? Çünkü işleyen bir program, bir sorun çıktığında sonucu değiştirir. Sorunları daha erken yakalar, bir kurum kapınızı çaldığında iyi niyetinizin kanıtı olur ve müşterilerin, kredi verenlerin ve yatırımcıların artık soru formlarına koyduğu uyum sorularını yanıtlar. [Hukuki uyum ve risk yönetimi ekibimiz](/tr/practice-area/key-services/risk-management-and-legal-compliance), gayriresmî kuralların artık yetmediği şirketler için bu programları kurar.
+Ortada bir sorun yokken neden uğraşmalı? Çünkü işleyen bir program, bir sorun çıktığında sonucu değiştirebilir. Sorunları daha erken yakalar, bir kurum kapınızı çaldığında iyi niyetinizin kanıtı olabilir ve müşterilerin, kredi verenlerin ve yatırımcıların artık soru formlarına koyduğu uyum sorularını yanıtlar. [Hukuki uyum ve risk yönetimi ekibimiz](/tr/practice-area/key-services/risk-management-and-legal-compliance), gayriresmî kuralların artık yetmediği şirketler için bu programları kurar.
 
 ## Federal yönergelerin bir uyum programından beklediği unsurlar
 
-En sık atıf yapılan çerçeve, ABD Ceza Belirleme Yönergeleri'nin (U.S. Sentencing Guidelines) etkili bir uyum ve etik programına ilişkin standardıdır (Section 8B2.1). Bu standart resmi olarak bir kuruluşa federal bir suç nedeniyle ceza verilirken uygulanır; ancak düzenleyici kurumlar ve büyük müşteriler onu genel bir ölçüt olarak benimser. Basitçe ifade etmek gerekirse şunları bekler:
+En sık atıf yapılan çerçeve, ABD Ceza Belirleme Yönergeleri'nin (U.S. Sentencing Guidelines) etkili bir uyum ve etik programına ilişkin standardıdır ([Section 8B2.1](https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-8)). Bu standart resmi olarak bir kuruluşa federal bir suç nedeniyle ceza verilirken uygulanır; ancak düzenleyici kurumlar ve büyük müşteriler onu genel bir ölçüt olarak benimser. Basitçe ifade etmek gerekirse şunları bekler:
 
 - Usulsüzlükleri önlemek ve tespit etmek için tasarlanmış yazılı standartlar ve prosedürler.
 - Programı bilen ve denetleyen bir yönetim ile programı günlük olarak yürütmekten sorumlu belirli bir kişi.
 - Geçmişinde usulsüzlük bulunan kişileri yetki sahibi pozisyonlara getirmemek için makul özen.
 - Her kişinin rolüne uygun eğitim ve iletişim.
-- İzleme ve denetimin yanı sıra endişelerin misilleme korkusu olmadan, isimsiz olarak da bildirilebileceği bir yol.
+- İzleme ve denetimin yanı sıra, endişelerin misilleme korkusu olmadan iletilebildiği, herkesçe bilinen ve isimsiz ya da gizli bildirime de olanak tanıyabilen bir yol.
 - İhlallere disiplin yaptırımı, doğru davranışa ise takdir içeren tutarlı bir uygulama.
 - Usulsüzlük tespit edildiğinde, tekrarını önleyecek değişiklikleri de içeren bir müdahale planı.
 
@@ -49,7 +50,7 @@ Her departmandan yanıt alabilecek yetkiye sahip bir kişi seçin. Küçük bir 
 Politikaları kısa ve somut tutun. Büyüyen bir işletme için tipik bir politika seti; davranış kurallarını, taciz ve ayrımcılıkla mücadeleyi, ücret ve çalışma saati uygulamalarını, veri gizliliği ve güvenliğini, çıkar çatışmalarını, hediye ve harcamaları ve kayıtların saklanmasını kapsar. Uygulanabildiği yerlerde sektöre özgü politikalar ekleyin: sağlık sektöründe yönlendirme karşılığı menfaat yasağı (anti-kickback) kuralları, belirli teknolojiler için ihracat kontrolleri ya da kamu yüklenicileri için ihale dürüstlüğü kuralları.
 
 ### Eğitim
-Kısa ve role özgü eğitimler, uzun bir yıllık videodan daha etkilidir. Yöneticilerin bir şikâyeti nasıl ele alacaklarını bilmeleri gerekir. Satış personelinin yazılı olarak neyi vaat edebileceğini bilmesi gerekir. Finans personelinin ödeme dolandırıcılığını fark edebilmesi gerekir.
+Kısa ve role özgü eğitimler, uzun bir yıllık videodan daha etkilidir. Yine de bazı eğitimler yasal zorunluluktur: örneğin New York eyaleti her işvereni, [tüm çalışanlarına her yıl](https://www.nysenate.gov/legislation/laws/LAB/201-G) cinsel tacizin önlenmesi konusunda eğitim vermekle yükümlü tutar. Yöneticilerin bir şikâyeti nasıl ele alacaklarını bilmeleri gerekir. Satış personelinin yazılı olarak neyi vaat edebileceğini bilmesi gerekir. Finans personelinin ödeme dolandırıcılığını fark edebilmesi gerekir.
 
 ### Bildirim kanalı
 Çalışanlara, endişelerini bağlı oldukları hiyerarşinin dışında dile getirebilecekleri bir yol sunun; örneğin uyum sorumlusunun takip ettiği özel bir e-posta adresi ya da dışarıdan sağlanan bir ihbar hattı hizmeti. Misillemenin yasak olduğunu açıkça belirtin ve bunun arkasında durun. Misilleme iddialarının çoğu asıl sorundan değil, bir yöneticinin bir şikâyete verdiği tepkiden doğar.

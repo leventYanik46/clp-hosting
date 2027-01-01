@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-12T09:44:34.042-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Hukuki Risk Değerlendirmesi: İşletmeler İçin Adımlar"
   description: >-
@@ -30,7 +31,7 @@ Kapsam, ne iş yaptığınıza ve bunu nerede yaptığınıza bağlıdır. Hasta
 
 - Şirket yapısı ve yönetişim: şirketin faal ve yükümlülüklerini yerine getirmiş durumda olması (good standing), yıllık raporlar, faaliyet gösterdiğiniz her eyaletteki kayıtlar, güncel ortaklık kayıtları ve imzalı işletme (operating) ya da pay sahipleri sözleşmeleri.
 - Sözleşmeler: müşteri koşullarınız, en önemli tedarikçi sözleşmeleriniz, kira sözleşmeleri ve münhasırlık, otomatik yenileme, sınırsız sorumluluk ya da şahsi kefalet içeren her türlü sözleşme.
-- İstihdam: çalışanların sınıflandırılması, ücret ve çalışma saati uygulamaları, Form I-9 kayıtları, personel el kitabındaki politikalar, rekabet yasağı gibi kısıtlayıcı hükümler ve sponsor olunan çalışanların vize durumu.
+- İstihdam: çalışanların sınıflandırılması (federal ücret ve çalışma saati yasası bakımından 22 Ocak 2027'den itibaren [yeni bir federal ölçüt](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking) uygulanır, eyalet ölçütleri de geçerli kalır), ücret ve çalışma saati uygulamaları, Form I-9 kayıtları, personel el kitabındaki politikalar, rekabet yasağı gibi kısıtlayıcı hükümler ve sponsor olunan çalışanların vize durumu.
 - Veri ve gizlilik: hangi kişisel verileri topladığınız, gizlilik politikanızın fiilen yaptıklarınızla örtüşüp örtüşmediği ve bir veri ihlaline nasıl yanıt vereceğiniz.
 - Sektörel düzenlemeler: alanınıza özgü lisanslar, izinler ve kurum kuralları.
 - Fikri mülkiyet: işletmenizin dayandığı yazılım kodunun, markanın ve içeriğin kime ait olduğu.
@@ -52,7 +53,7 @@ Her yükümlülük mevcut uygulamayla karşılaştırılır. Eksiklik; yapılmam
 Her eksiklik iki eksende puanlanır: bir soruna yol açma olasılığı ve yol açarsa para cezaları, tazminatlar, kaçırılan anlaşmalar ve yönetimin harcadığı zaman dahil ne kadara mal olacağı. Bazı ekipler basit bir ısı haritası kullanır. Sıralama, biçimden daha önemlidir; çünkü uzun bir listeyi bir plana dönüştüren odur.
 
 ### 5. İyileştirme planı
-Çıktı, öncelik sırasına konmuş bir plandır: neyin düzeltileceği, sorumlusunun kim olduğu ve hangi tarihe kadar tamamlanacağı. Kaçırılmış bir yıllık raporun sunulması veya standart sözleşmenize bir sorumluluk sınırlaması maddesi eklenmesi gibi hızlı kazanımlar önce gelir. Bir gizlilik programının yeniden kurulması ya da serbest yüklenicilerin yeniden sınıflandırılması gibi daha büyük projeler için bir zaman çizelgesi ve bütçe belirlenir.
+Çıktı, öncelik sırasına konmuş bir plandır: neyin düzeltileceği, sorumlusunun kim olduğu ve hangi tarihe kadar tamamlanacağı. Kaçırılmış bir yıllık raporun sunulması veya standart sözleşmenize bir sorumluluk sınırlaması maddesi eklenmesi gibi hızlı kazanımlar önce gelir. Bir gizlilik programının yeniden kurulması gibi daha büyük projeler için bir zaman çizelgesi ve bütçe belirlenir. Yanlış sınıflandırılmış serbest yükleniciler ve ödenmemiş fazla mesai ise, düzeltilmesi kapsamlı olsa bile listenin üst sıralarında yer almalıdır; çünkü borçlu olduğunuz tutar her ödeme döneminde büyüyebilir.
 
 ## Değerlendirmeyi kim yürütmeli ve avukat-müvekkil gizliliği neden önemli
 

@@ -12,6 +12,7 @@ tags:
   - K-1
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-10-10T14:33:19.220-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "K-1 ou CR-1 : visa de fiancé(e) ou visa de conjoint ?"
   description: >-
@@ -21,7 +22,7 @@ seo:
   description: >-
     K-1 ou CR-1 : ce qui distingue le visa de fiancé(e) du visa de conjoint en ordre des étapes, travail à l'arrivée, voyages, coût et faits qui tranchent.
 ---
-Un citoyen américain fiancé à une personne vivant à l'étranger dispose de deux moyens de la faire venir de façon permanente. Le visa de fiancé(e) K-1 fait d'abord entrer le fiancé ou la fiancée aux États-Unis ; le couple se marie dans les 90 jours et le nouveau conjoint demande une green card depuis le territoire. Le visa de conjoint CR-1 inverse l'ordre : le couple se marie d'abord, là où il le peut, le citoyen dépose le formulaire I-130, et le conjoint entre aux États-Unis en tant que résident permanent. Le choix entre K-1 ou CR-1 dépend de l'endroit où vous pouvez vous marier, du délai dans lequel le fiancé ou la fiancée doit pouvoir travailler, de l'importance que vous accordez à la seconde demande et du passé migratoire du fiancé ou de la fiancée.
+Un citoyen américain fiancé à une personne vivant à l'étranger dispose de deux moyens de la faire venir de façon permanente. Le visa de fiancé(e) K-1 fait d'abord entrer le fiancé ou la fiancée aux États-Unis ; le couple se marie dans les 90 jours et le nouveau conjoint demande une green card depuis le territoire. Le visa de conjoint CR-1 inverse l'ordre : le couple se marie d'abord, là où il le peut, le citoyen dépose le formulaire I-130, et le conjoint entre aux États-Unis en tant que résident permanent. Le choix entre K-1 ou CR-1 dépend de l'endroit où vous pouvez vous marier, du délai dans lequel le fiancé ou la fiancée doit pouvoir travailler, de l'importance que vous accordez à la seconde demande, ainsi que de la nationalité et du passé migratoire du fiancé ou de la fiancée.
 
 ## K-1 ou CR-1 : ce qu'implique chaque voie
 
@@ -31,17 +32,17 @@ Le CR-1 commence par un mariage et le formulaire I-130. Après l'approbation de 
 
 ## Les points forts du K-1
 
-Se marier aux États-Unis. Certains couples ne peuvent pas se marier à l'étranger : le pays du fiancé ou de la fiancée ne reconnaît pas leur mariage, le citoyen ne peut pas voyager, ou les familles se trouvent ici. Le K-1 est la seule voie qui permet de célébrer le mariage aux États-Unis sans que le fiancé ou la fiancée entre avec un visa de visiteur dans l'intention de rester, ce qui expose à une constatation de fausse déclaration.
+Se marier aux États-Unis. Certains couples ne peuvent pas se marier à l'étranger : le pays du fiancé ou de la fiancée ne reconnaît pas leur mariage, le citoyen ne peut pas voyager, ou les familles se trouvent ici. Le K-1 est la voie conçue pour un mariage aux États-Unis suivi d'une vie ici. Un visa de visiteur ne le remplace pas : il [ne permet de se marier ici que si le visiteur repart ensuite](https://fam.state.gov/FAM/09FAM/09FAM050207.html), et entrer avec ce visa dans l'intention de rester expose à une constatation de fausse déclaration.
 
-Une arrivée souvent plus rapide. Le K-1 fait fréquemment venir le fiancé ou la fiancée aux États-Unis plus tôt que le CR-1 ne fait venir un conjoint, car la voie du visa d'immigrant ajoute l'étape du NVC et un examen consulaire plus long. Que ce soit vrai à un moment donné dépend des délais de traitement actuels de l'USCIS et des consulats, que les deux administrations publient.
+Une arrivée parfois plus rapide. Le K-1 peut faire venir le fiancé ou la fiancée aux États-Unis plus tôt que le CR-1 ne fait venir un conjoint, car la voie du visa d'immigrant ajoute la collecte des documents au NVC. Que ce soit vrai à un moment donné dépend des délais de traitement actuels de l'USCIS et des consulats, que les deux administrations publient.
 
-Éprouver la relation sur place. Certains couples veulent vivre dans le même pays avant de se marier. Le K-1 le permet, dans la limite des 90 jours.
+Du temps ensemble avant le mariage. Certains couples veulent vivre dans le même pays avant de se marier. Le K-1 le permet, dans la limite des 90 jours, à condition que les deux partenaires aient déjà l'intention de se marier au moment du dépôt de la pétition et de la délivrance du visa.
 
 ## Les points forts du CR-1
 
-Le statut dès l'arrivée. Le conjoint CR-1 est résident permanent dès le jour de son entrée. Il peut travailler immédiatement, obtenir un numéro de sécurité sociale (Social Security number), voyager et signer un bail avec des documents de résident. Le conjoint K-1 arrive avec une admission de 90 jours, ne peut pas travailler avant la délivrance du permis de travail lié à l'ajustement, et ne peut pas quitter le pays avant l'approbation de l'advance parole.
+Le statut dès l'arrivée. Le conjoint CR-1 est résident permanent dès le jour de son entrée. Il peut travailler immédiatement, obtenir un numéro de sécurité sociale (Social Security number), voyager et signer un bail avec des documents de résident. Le conjoint K-1 arrive avec une admission de 90 jours, ne peut généralement pas travailler avant la délivrance du permis de travail lié à l'ajustement, et ne doit pas quitter le pays avant l'approbation de l'advance parole.
 
-Une seule demande, une seule série de frais. Le CR-1 est un dossier unique ; le K-1 en comprend deux, chacun avec ses propres frais de l'USCIS et son propre entretien. Pour les couples au budget serré, la différence est réelle.
+Un dossier au lieu de deux. Le CR-1 comporte des frais à l'USCIS et au département d'État, mais aucun I-485 ; le K-1 comprend deux dossiers, chacun avec ses propres frais et, en général, son propre entretien. Pour les couples au budget serré, la différence est réelle.
 
 Moins de pièges. Le K-1 est un visa à objet unique aux contours rigides : le délai de 90 jours, aucune prolongation, aucun changement de statut, et un ajustement possible uniquement par l'intermédiaire du pétitionnaire. Les conséquences lorsque le mariage n'a pas lieu sont décrites dans [ce qui se passe si vous ne vous mariez pas dans les 90 jours](/fr/visa-k-1-delai-de-90-jours-mariage). Un conjoint CR-1 n'est soumis à aucune de ces contraintes.
 
@@ -49,15 +50,17 @@ Moins de pièges. Le K-1 est un visa à objet unique aux contours rigides : le d
 
 Un pétitionnaire résident permanent n'a pas accès au K-1 ; le couple doit se marier et déposer un I-130 dans la catégorie F2A.
 
-Un fiancé ou une fiancée qui a un dépassement de séjour antérieur, un casier judiciaire ou une ancienne fausse déclaration fait l'objet d'un examen d'admissibilité quelle que soit la voie. Lorsqu'une dérogation est possible, elle est appréciée selon le critère des difficultés applicable aux immigrants dans les deux cas, mais le moment de la procédure où elle est tranchée diffère, de même que la solution de repli en cas de refus. Nous examinons ce point avant de recommander une voie.
+La nationalité du fiancé ou de la fiancée peut trancher la question. La [proclamation 10998](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) suspend actuellement la plupart des entrées d'immigrants pour les ressortissants des pays qu'elle énumère, ainsi que les visas K-1 pour certains de ces pays. De nombreux entretiens de visa d'immigrant ont aussi été retardés depuis août 2026, le temps que les agents consulaires achèvent une formation sur la charge publique (public charge), ce qui touche le CR-1.
 
-Un couple déjà marié n'a pas accès au K-1. Un visa de conjoint K-3 existe sur le papier pour les couples mariés qui attendent un I-130, mais en pratique l'I-130 est généralement approuvé avant que le K-3 puisse être utile, et le département d'État clôt alors le dossier K-3.
+Un fiancé ou une fiancée qui a un dépassement de séjour antérieur, un casier judiciaire ou une ancienne fausse déclaration fait l'objet d'un examen d'admissibilité quelle que soit la voie. Lorsqu'une dérogation est possible, elle est appréciée selon les règles de dérogation applicables aux immigrants dans les deux cas, mais le moment de la procédure où elle est tranchée diffère, de même que la solution de repli en cas de refus. Nous examinons ce point avant de recommander une voie.
 
-Un citoyen dont les revenus sont inférieurs au seuil de l'I-864 doit régler cette question avant de choisir l'une ou l'autre voie, car la déclaration de prise en charge est exigée lors de l'entretien CR-1 puis à nouveau lors de l'ajustement K-1, et un garant conjoint doit être trouvé à l'avance.
+Un couple déjà marié n'a pas accès au K-1. Un visa de conjoint K-3 existe sur le papier pour les couples mariés qui attendent un I-130, mais il est rarement utile : une fois l'I-130 approuvé, le consulat ne délivre plus le K-3 et le couple poursuit avec le visa d'immigrant.
+
+Un citoyen dont les revenus sont inférieurs au seuil de l'I-864 doit régler cette question avant de choisir l'une ou l'autre voie, car la déclaration de prise en charge est exigée lors de l'entretien CR-1 puis à nouveau lors de l'ajustement K-1, et un garant conjoint ou des actifs suffisants doivent être prévus à l'avance.
 
 ## Une méthode pratique pour décider
 
-Posez-vous trois questions, dans l'ordre. Pouvez-vous vous marier à l'étranger, et êtes-vous prêts à le faire ? Si ce n'est pas le cas, le K-1 est votre voie. Si oui, la personne devra-t-elle travailler ou voyager peu après son arrivée ? Si c'est le cas, le CR-1 est plus avantageux. Si aucun de ces éléments n'est déterminant, comparez les délais de traitement actuels de l'I-129F et de l'I-130 ainsi que les disponibilités d'entretien du consulat, et choisissez la voie qui vous permettra de vivre ensemble, avec un statut, le plus tôt possible. Quelle que soit votre décision, nous préparons le dossier de sorte que rien ne soit à refaire à l'étape suivante.
+Posez-vous trois questions, dans l'ordre. Pouvez-vous vous marier à l'étranger, et êtes-vous prêts à le faire ? Si ce n'est pas le cas, le K-1 est généralement votre voie. Si oui, la personne devra-t-elle travailler ou voyager peu après son arrivée ? Si c'est le cas, le CR-1 est plus avantageux. Si aucun de ces éléments n'est déterminant, comparez les délais de traitement actuels de l'I-129F et de l'I-130 ainsi que les disponibilités d'entretien du consulat, et choisissez la voie qui vous permettra de vivre ensemble, avec un statut, le plus tôt possible. Quelle que soit votre décision, nous préparons le dossier en pensant déjà à l'étape suivante.
 
 Si vous êtes fiancé(e) à une personne vivant à l'étranger et hésitez entre un visa de fiancé(e) et un mariage préalable, une consultation avec Capitol Law Partners permet de comparer les deux voies au regard de votre calendrier. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

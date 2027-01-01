@@ -42,31 +42,31 @@ post:
     <h2>O que um advogado de imigração humanitária faz por você</h2>
     <ul>
       <li>Identifica todas as formas de proteção para as quais você pode se qualificar e escolhe a combinação mais sólida.</li>
-      <li>Obtém a certificação ou declaração policial de que o caso precisa, inclusive de órgãos pouco familiarizados com os formulários.</li>
+      <li>Solicita a certificação ou declaração policial de que o caso precisa, inclusive de órgãos pouco familiarizados com os formulários.</li>
       <li>Redige sua declaração pessoal de modo a comprovar cada requisito legal sem obrigar você a reviver mais do que o necessário.</li>
       <li>Prepara os pedidos de perdão de inadmissibilidade, de autorização de trabalho e o ajuste de status que vem depois.</li>
     </ul>
 
     <h2>O visto U para vítimas de crimes</h2>
     <p>O visto U se destina a vítimas de um crime qualificado cometido nos Estados Unidos que sofreram abuso físico ou psicológico substancial em consequência dele, têm informações sobre o crime e colaboraram, colaboram ou provavelmente colaborarão com as autoridades. Entre os crimes qualificados estão violência doméstica, agressão sexual, lesão corporal grave, sequestro, extorsão e tráfico de pessoas, entre outros.</p>
-    <p>A petição é apresentada no <strong>Formulário I-918</strong> com o <strong>Suplemento B</strong>, uma certificação assinada nos seis meses anteriores ao protocolo por uma delegacia de polícia, promotoria, juiz ou outro órgão com competência investigativa ou acusatória, como um órgão trabalhista ou o conselho de proteção à criança (child protective services). Quem certifica não é obrigado a assinar, por isso preparamos o pedido com cuidado.</p>
-    <p>O Congresso limita os vistos U principais a 10.000 por ano fiscal, e o número de petições apresentadas é muito maior que esse teto. Petições aprováveis entram em uma lista de espera, e o Serviço de Cidadania e Imigração dos EUA (USCIS) aplica a <strong>determinação de boa-fé (bona fide determination)</strong>: com a petição, o Suplemento B, a declaração pessoal e a biometria completos, o USCIS pode conceder ação diferida (deferred action) e autorização de trabalho enquanto o caso aguarda. Cônjuge, filhos e, para peticionários menores de 21 anos, pais e irmãos solteiros menores de 18 podem ser incluídos no <strong>Suplemento A</strong>. A maioria das causas de inadmissibilidade, incluindo entrada irregular e permanência ilegal, pode ser perdoada no <strong>Formulário I-192</strong> no interesse público ou nacional. Depois de três anos de presença física contínua com status U, você pode pedir o green card com base na INA 245(m), desde que não tenha se recusado sem motivo razoável a colaborar com as autoridades.</p>
+    <p>A petição é apresentada no <strong>Formulário I-918</strong> com o <strong>Suplemento B</strong>, uma certificação assinada <a href="https://www.law.cornell.edu/cfr/text/8/214.14">nos seis meses anteriores ao protocolo</a> por uma delegacia de polícia, promotoria, juiz ou outro órgão com competência investigativa ou acusatória, como um órgão trabalhista ou o conselho de proteção à criança (child protective services). Quem certifica não é obrigado a assinar, por isso preparamos o pedido com cuidado.</p>
+    <p>O Congresso limita os vistos U principais a 10.000 por ano fiscal, e o número de petições apresentadas é muito maior que esse teto. Petições aprováveis entram em uma lista de espera, e o Serviço de Cidadania e Imigração dos EUA (USCIS) aplica a <strong>determinação de boa-fé (bona fide determination)</strong>: com a petição, o Suplemento B, a declaração pessoal e a biometria completos, o USCIS pode conceder ação diferida (deferred action) e autorização de trabalho enquanto o caso aguarda. Cônjuge, filhos e, para peticionários menores de 21 anos, pais e irmãos solteiros menores de 18 podem ser incluídos no <strong>Suplemento A</strong>. A maioria das causas de inadmissibilidade, incluindo entrada irregular e permanência ilegal, pode ser perdoada no <strong>Formulário I-192</strong> no interesse público ou nacional. Depois de três anos de presença física contínua com status U, você pode pedir o green card com base na INA 245(m), desde que não tenha se recusado sem motivo razoável a colaborar com as autoridades; a aprovação é discricionária.</p>
 
     <h2>O visto T para sobreviventes de tráfico de pessoas</h2>
-    <p>O status T se destina a vítimas de uma forma grave de tráfico de pessoas, ou seja, tráfico para exploração sexual ou trabalho forçado mediante força, fraude ou coação, que estão fisicamente presentes nos Estados Unidos por causa do tráfico e sofreriam dificuldade extrema, com dano incomum e grave, se fossem deportadas. O pedido é apresentado no <strong>Formulário I-914</strong>. Você precisa ter atendido a qualquer solicitação razoável das autoridades para colaborar com a investigação ou a acusação, mas uma <strong>exceção por trauma</strong> protege quem não pode colaborar por causa de trauma físico ou psicológico, e menores de 18 anos estão dispensados. Uma declaração policial no Suplemento B ajuda, mas não é obrigatória. Os familiares fazem o pedido no Suplemento A. Depois de três anos com status T, ou antes se a investigação ou a acusação estiver concluída, você pode ajustar para a residência permanente.</p>
+    <p>O status T se destina a vítimas de uma forma grave de tráfico de pessoas, ou seja, tráfico para exploração sexual ou trabalho forçado mediante força, fraude ou coação (no tráfico sexual de menores de 18 anos, nenhum desses meios é exigido), que estão fisicamente presentes nos Estados Unidos por causa do tráfico e sofreriam dificuldade extrema, com dano incomum e grave, se fossem deportadas. O pedido é apresentado no <strong>Formulário I-914</strong>. Você precisa ter denunciado o tráfico a um órgão de aplicação da lei e <a href="https://www.law.cornell.edu/cfr/text/8/214.208">atendido a qualquer solicitação razoável</a> de colaborar com a investigação ou a acusação, mas uma <strong>exceção por trauma</strong> protege quem não pode colaborar por causa de trauma físico ou psicológico, e quem tinha menos de 18 anos quando o tráfico aconteceu está dispensado. Uma declaração policial no Suplemento B ajuda, mas não é obrigatória. Os familiares fazem o pedido no Suplemento A. Depois de três anos com status T, ou antes se a investigação ou a acusação estiver concluída, você pode pedir o ajuste para a residência permanente.</p>
 
     <h2>Autopetições VAWA no Formulário I-360</h2>
-    <p>A Lei de Violência contra a Mulher (VAWA) permite que certos familiares de cidadãos americanos e residentes permanentes, vítimas de abuso, façam a petição por si mesmos, sem o conhecimento nem a participação do agressor, e protege homens e mulheres igualmente. Você pode fazer a autopetição como cônjuge ou ex-cônjuge de um cidadão ou residente agressor (o divórcio precisa estar ligado ao abuso e a petição deve ser apresentada em até dois anos), como filho solteiro de um cidadão ou residente agressor, ou como pai ou mãe de um filho cidadão americano agressor com 21 anos ou mais. É preciso demonstrar <strong>agressão ou crueldade extrema</strong>, o que inclui abuso psicológico e financeiro, além da violência física; que você morou com o agressor em algum momento; um <strong>casamento de boa-fé</strong>, nos casos entre cônjuges; e <strong>bons antecedentes morais (good moral character)</strong>.</p>
-    <p>Pelo <strong>8 U.S.C. 1367</strong>, o Departamento de Segurança Interna (DHS) não pode tomar uma decisão desfavorável com base em informações fornecidas apenas pelo agressor nem revelar informações sobre o seu caso, salvo exceções restritas. Uma <strong>determinação prima facie</strong> do USCIS dá acesso a certos benefícios públicos enquanto a petição está pendente. Aprovado o I-360, cônjuges, filhos e pais de cidadãos americanos podem protocolar o Formulário I-485 imediatamente ou em conjunto, enquanto parentes de residentes permanentes recebem ação diferida e autorização de trabalho até haver número de visto disponível. Autopeticionários VAWA estão dispensados da exigência de admissão legal para o ajuste, então pessoas que <strong>entraram sem inspeção</strong> podem obter o green card dentro dos Estados Unidos.</p>
+    <p>A Lei de Violência contra a Mulher (VAWA) permite que certos familiares de cidadãos americanos e residentes permanentes, vítimas de abuso, façam a petição por si mesmos, sem o conhecimento nem a participação do agressor, e protege homens e mulheres igualmente. Você pode fazer a autopetição como cônjuge ou ex-cônjuge de um cidadão ou residente agressor (o divórcio precisa estar ligado ao abuso e a petição deve ser apresentada em até dois anos), como filho solteiro de um cidadão ou residente agressor, ou como pai ou mãe de um filho cidadão americano agressor com 21 anos ou mais. É preciso demonstrar <strong>agressão ou crueldade extrema</strong>, o que inclui abuso psicológico e sexual, além da violência física, e pode incluir o controle do seu dinheiro como parte de um padrão mais amplo; que você <a href="https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-2">morou com o agressor durante a relação</a> (no caso de cônjuge, durante o casamento); um <strong>casamento de boa-fé</strong>, nos casos entre cônjuges; e <strong>bons antecedentes morais (good moral character)</strong>.</p>
+    <p>Pelo <strong>8 U.S.C. 1367</strong>, o Departamento de Segurança Interna (DHS) não pode revelar informações sobre o seu caso, salvo exceções restritas, nem considerar você inadmissível ou deportável com base em informações fornecidas apenas pelo agressor, a menos que você tenha sido condenado por certos crimes. Desde dezembro de 2025, o USCIS <a href="https://www.uscis.gov/policy-manual/volume-1-part-a-chapter-7">interpreta essa segunda regra de forma restrita</a>: pode levar em conta as informações do agressor quando decide o próprio I-360, por isso as suas provas precisam responder a elas. Uma <strong>determinação prima facie</strong> do USCIS pode dar acesso a certos benefícios públicos a cônjuges e filhos enquanto a petição está pendente. Cônjuges, filhos e pais de cidadãos americanos podem protocolar o Formulário I-485 junto com o I-360 ou depois. Parentes de residentes permanentes esperam um número de visto; aprovado o I-360, podem receber autorização de trabalho, e o USCIS avalia a ação diferida caso a caso. Autopeticionários VAWA estão dispensados da exigência de admissão legal para o ajuste, então pessoas que <strong>entraram sem inspeção</strong> podem pedir o green card dentro dos Estados Unidos. A aprovação é discricionária.</p>
 
     <h2>Cancelamento de remoção VAWA</h2>
-    <p>No tribunal de imigração, o cancelamento de remoção VAWA previsto na INA 240A(b)(2) é uma defesa à parte. Exige agressão ou crueldade extrema por parte de cônjuge ou genitor cidadão ou residente, três anos de presença física contínua, bons antecedentes morais, ausência de condenações impeditivas e dificuldade extrema para você, seu filho ou seu pai ou mãe. Ao contrário do cancelamento comum, a entrega da Notificação de Comparecimento (Notice to Appear) não interrompe a contagem dos três anos. O juiz de imigração decide o pedido, que muitas vezes apresentamos junto com um I-360 no USCIS.</p>
+    <p>No tribunal de imigração, o cancelamento de remoção VAWA previsto na INA 240A(b)(2) é uma defesa à parte. Exige agressão ou crueldade extrema por parte de cônjuge ou genitor cidadão ou residente, três anos de presença física contínua, bons antecedentes morais, ausência de condenações impeditivas e dificuldade extrema para você, seu filho ou seu pai ou mãe. Ao contrário do cancelamento comum, a entrega da Notificação de Comparecimento (Notice to Appear) não interrompe a contagem dos três anos. O juiz de imigração decide o pedido, que pode tramitar junto com um I-360 no USCIS.</p>
 
     <h2>Status de Proteção Temporária e parole humanitário</h2>
-    <p>O <strong>Status de Proteção Temporária (TPS)</strong> protege nacionais de países designados contra a deportação e concede autorização de trabalho enquanto durar a designação. O <strong>parole humanitário</strong> previsto na INA 212(d)(5) permite a entrada temporária por razões humanitárias urgentes ou benefício público significativo. As designações de países e os programas de parole mudaram bastante em 2025, com vários encerramentos contestados na Justiça Federal, por isso confirmamos a disponibilidade atual para a sua nacionalidade antes que você conte com qualquer um deles.</p>
+    <p>O <strong>Status de Proteção Temporária (TPS)</strong> protege nacionais de países designados contra a deportação e concede autorização de trabalho enquanto durar a designação. O <strong>parole humanitário</strong> previsto na INA 212(d)(5) permite a entrada temporária por razões humanitárias urgentes ou benefício público significativo. A maioria das designações de países terminou em 2025 e 2026, e o <a href="https://www.uscis.gov/humanitarian/temporary-protected-status">USCIS publica a lista dos países que continuam designados</a>. Os programas de parole de reunificação familiar também terminaram, de modo que os pedidos de parole são decididos um a um; por isso confirmamos o que está disponível para a sua nacionalidade antes que você conte com qualquer um dos dois.</p>
 
     <h2>Como esses casos se relacionam com o processo de remoção</h2>
-    <p>Quem decide as petições I-918, I-914 e I-360 é o USCIS, e não o juiz de imigração; por isso, quem está em <a href="/pt/practice-area/key-services/removal-defense">processo de remoção</a> protocola no USCIS e pede ao tribunal o adiamento ou o arquivamento administrativo. A decisão do Conselho de Apelações de Imigração (BIA) em <em>Matter of Sanchez Sosa</em> estabelece os critérios para adiamentos com base em uma petição U pendente, e os regulamentos consideram cancelada de pleno direito a ordem final de remoção quando o status U ou T é concedido. Para clientes detidos, buscamos a soltura por meio da nossa atuação em <a href="/pt/practice-area/key-services/immigration-detention-and-bond">detenção e fiança</a>. As prioridades de fiscalização mudaram em 2025, e um pedido pendente não impede a detenção com segurança.</p>
+    <p>Quem decide as petições I-918, I-914 e I-360 é o USCIS, e não o juiz de imigração; por isso, quem está em <a href="/pt/practice-area/key-services/removal-defense">processo de remoção</a> protocola no USCIS e pode pedir ao tribunal um adiamento. Hoje é mais difícil consegui-lo: em <a href="https://www.justice.gov/eoir/media/1466591/dl?inline"><em>Matter of L. Ramirez</em></a> (16 de outubro de 2026), o Conselho de Apelações de Imigração (BIA) revogou <em>Matter of Sanchez Sosa</em> e decidiu que uma petição U pendente não cria nenhuma presunção a favor do adiamento e que não há justa causa para esperar quando o visto ainda está distante. Além disso, os juízes não têm mais um poder geral de arquivar casos administrativamente. Por isso, o caso no tribunal precisa de defesa própria, como o cancelamento VAWA ou o asilo. Quando o status U ou T é concedido, a ordem de remoção emitida pelo DHS é considerada cancelada, mas a ordem emitida por um juiz de imigração ou pelo BIA continua valendo até que uma moção de reabertura seja deferida. Para clientes detidos, buscamos a soltura por meio da nossa atuação em <a href="/pt/practice-area/key-services/immigration-detention-and-bond">detenção e fiança</a>. Em maio de 2026, um tribunal federal suspendeu a orientação do ICE de 2025 sobre a detenção e a remoção de pessoas com casos U, T ou VAWA pendentes; o governo recorreu, e um pedido pendente não é garantia contra a detenção nem contra a remoção.</p>
 
     <h2>Provas e documentos</h2>
     <ul>
@@ -80,7 +80,7 @@ post:
     <ul>
       <li>Órgãos que recusam ou atrasam a certificação; explicamos a lei e buscamos outra autoridade certificadora.</li>
       <li>Antecedentes criminais ou ordens de remoção anteriores que exigem um perdão ou uma moção antes de o caso avançar.</li>
-      <li>Anos de espera sem autorização de trabalho, enfrentados com pedidos de determinação de boa-fé e, quando a demora se torna irrazoável, com uma ação de mandamus na Justiça Federal.</li>
+      <li>Anos de espera sem autorização de trabalho, enfrentados com uma petição completa o bastante para uma determinação de boa-fé e, quando a demora se torna irrazoável, com uma ação de mandamus na Justiça Federal.</li>
     </ul>
 
     <h2>Por que a Capitol Law Partners</h2>
@@ -98,11 +98,14 @@ faq:
     answer: >-
       Sim. Os três programas estão abertos a quem entrou sem inspeção, ficou
       além do prazo do visto ou nunca foi admitido. Requerentes de U e T podem
-      obter perdão para a maioria das causas de inadmissibilidade, incluindo
-      entrada irregular e permanência ilegal, no Formulário I-192.
+      pedir ao USCIS o perdão da maioria das causas de inadmissibilidade,
+      incluindo entrada irregular e permanência ilegal, no Formulário I-192; no
+      visto T, a causa em geral precisa estar ligada ao tráfico.
       Autopeticionários VAWA estão dispensados da exigência de admissão legal
-      quando pedem o green card mais tarde, então podem ajustar o status dentro
-      dos Estados Unidos mesmo após uma entrada irregular.
+      quando pedem o green card mais tarde, então podem fazer o pedido dentro
+      dos Estados Unidos mesmo após uma entrada irregular. Peça uma análise do
+      caso antes de protocolar: uma negativa pode levar a uma Notificação de
+      Comparecimento (Notice to Appear) no tribunal de imigração.
   - question: Quem pode assinar a certificação do visto U no Formulário I-918, Suplemento B?
     answer: >-
       Qualquer órgão federal, estadual, local, tribal ou territorial responsável
@@ -123,13 +126,16 @@ faq:
       semelhante. Confirmamos a prática atual de processamento na sua consulta.
   - question: Meu agressor vai descobrir que apresentei uma autopetição VAWA?
     answer: >-
-      Não por meio do governo. Pelo 8 U.S.C. 1367, o DHS, o Departamento de
-      Justiça e o Departamento de Estado não podem revelar informações sobre um
-      requerente de VAWA, U ou T a ninguém, incluindo o agressor, salvo exceções
-      restritas, e não podem tomar uma decisão migratória desfavorável com base
-      em informações vindas apenas do agressor. Você não precisa da colaboração,
-      da assinatura nem do conhecimento do agressor, e as notificações são
-      enviadas ao endereço que você escolher.
+      A lei proíbe o governo de contar a ele. Pelo 8 U.S.C. 1367, o DHS, o
+      Departamento de Justiça e o Departamento de Estado não podem revelar
+      informações sobre um requerente de VAWA, U ou T a ninguém, incluindo o
+      agressor, salvo exceções restritas. Você não precisa da colaboração, da
+      assinatura nem do conhecimento do agressor, e as notificações são enviadas
+      ao endereço que você escolher. Uma proteção ficou mais restrita em
+      dezembro de 2025: informações vindas apenas do agressor continuam não
+      podendo ser usadas para considerar você inadmissível ou deportável, a
+      menos que você tenha sido condenado por certos crimes, mas o USCIS agora
+      pode levá-las em conta quando decide a petição.
   - question: Posso apresentar uma autopetição VAWA depois do divórcio?
     answer: >-
       Você pode fazer a autopetição em até dois anos após o divórcio, se ele
@@ -141,13 +147,14 @@ faq:
       Casar-se novamente antes da aprovação é motivo de negativa.
   - question: Preciso colaborar com as autoridades para obter o visto T?
     answer: >-
-      Você precisa atender a qualquer solicitação razoável das autoridades para
-      ajudar na investigação ou na acusação do tráfico. Não é exigido que um
-      inquérito seja aberto nem que uma certificação seja assinada. Menores de
-      18 anos estão dispensados, assim como quem não pode colaborar por causa de
-      trauma físico ou psicológico, o que documentamos com provas médicas ou
-      psicológicas. Uma declaração policial no Suplemento B ajuda, mas é
-      opcional.
+      Sim, a menos que esteja dispensado. Você precisa ter denunciado o tráfico
+      a um órgão de aplicação da lei e atendido a qualquer solicitação razoável
+      de ajudar na investigação ou na acusação. Não é exigido que um inquérito
+      seja aberto nem que uma certificação seja assinada. Está dispensado quem
+      tinha menos de 18 anos quando qualquer parte do tráfico aconteceu, assim
+      como quem não pode colaborar por causa de trauma físico ou psicológico, o
+      que documentamos com provas médicas ou psicológicas. Uma declaração
+      policial no Suplemento B ajuda, mas é opcional.
   - question: Meus familiares podem obter status junto comigo?
     answer: >-
       Sim. Peticionários principais de U e T menores de 21 anos podem incluir
@@ -155,18 +162,24 @@ faq:
       21 anos ou mais podem incluir cônjuge e filhos. Requerentes de T também
       podem incluir certos parentes que correm perigo atual de retaliação. O
       cônjuge que faz autopetição VAWA pode incluir filhos solteiros menores de
-      21 anos como derivados. Os familiares fazem o pedido no Suplemento A do
-      I-918 ou do I-914 e recebem autorização de trabalho e um caminho para o
-      green card.
+      21 anos como derivados. Os familiares de peticionários principais de U e T
+      fazem o pedido no Suplemento A do I-918 ou do I-914; os filhos de um
+      autopeticionário VAWA são incluídos no I-360. Se o pedido for aprovado,
+      eles podem receber autorização de trabalho e, mais tarde, pedir o green
+      card.
   - question: Estou em processo de remoção ou tenho uma ordem de remoção. Ainda posso fazer o pedido?
     answer: >-
       Sim. O USCIS decide as petições de U, T e VAWA mesmo quando você está no
-      tribunal de imigração, e pedimos ao juiz o adiamento ou o arquivamento
-      administrativo enquanto o USCIS analisa. O cancelamento de remoção VAWA é
-      uma defesa à parte que o juiz pode conceder. Os regulamentos determinam
-      que a ordem final de remoção é considerada cancelada de pleno direito
-      quando o status U ou T é concedido, e podemos pedir ao ICE a suspensão da
-      deportação enquanto o caso está pendente.
+      tribunal de imigração. Podemos pedir ao juiz um adiamento, mas desde
+      outubro de 2026 uma petição U pendente não cria nenhuma presunção a favor
+      dele, então o caso no tribunal precisa de defesa própria. O cancelamento
+      de remoção VAWA é uma defesa que o juiz pode conceder. Se o status U ou T
+      for concedido, a ordem de remoção emitida pelo DHS é considerada
+      cancelada, enquanto a ordem emitida por um juiz de imigração exige uma
+      moção de reabertura. Apresentar uma petição U não impede a remoção, mas
+      podemos pedir ao ICE a suspensão da remoção; um pedido T que o USCIS
+      considera de boa-fé suspende automaticamente a execução de uma ordem
+      final.
 seo:
   title: "Advogado de Visto U, VAWA e Visto T | Proteção Humanitária"
   description: >-

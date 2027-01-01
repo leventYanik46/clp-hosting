@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-16T16:50:54.154-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Şirket Satın Almada Beyan ve Garantiler Rehberi"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Satın alma sözleşmesinde beyan ve garantiler: satıcı neyi taahhüt eder, açıklama cetvelleri bunları nasıl sınırlar, tazminat üst sınırı ve eşikler nasıl işler.
 ---
-Beyan ve garantiler (representations and warranties), satın alma sözleşmesinin satıcının işletmeyi yazılı olarak tarif ettiği ve bu tarifin arkasında durduğu bölümüdür. Tazmin yükümlülüğü (indemnification) ise bir tarifin yanlış çıkması halinde devreye girer: satıcı, tarafların müzakere ettiği sınırlar içinde alıcının zararını öder. Alıcı açısından bu iki bölüm, inceleme sırasında yakalanamayan sorunlara karşı başlıca korumadır. Satıcı açısından ise satış bedelinin ne kadarının kapanıştan sonra da risk altında kalacağını ve bunun ne kadar süreceğini belirler. Capitol Law Partners'ın yürüttüğü [birleşme ve satın alma işlemlerinde](/tr/practice-area/key-services/mergers-acquisitions-business-transactions), bu bölümlere fiyattan daha fazla müzakere saati harcanır.
+Beyan ve garantiler (representations and warranties), satın alma sözleşmesinin satıcının işletmeyi yazılı olarak tarif ettiği ve bu tarifin arkasında durduğu bölümüdür. Tazmin yükümlülüğü (indemnification) ise bir tarifin yanlış çıkması halinde devreye girer: satıcı, tarafların müzakere ettiği sınırlar içinde alıcının zararını öder. Alıcı açısından bu iki bölüm, inceleme sırasında yakalanamayan sorunlara karşı başlıca korumadır. Satıcı açısından ise satış bedelinin ne kadarının kapanıştan sonra da risk altında kalacağını ve bunun ne kadar süreceğini belirler. Pek çok [birleşme ve satın alma işleminde](/tr/practice-area/key-services/mergers-acquisitions-business-transactions) bu bölümlerin müzakeresi fiyattan daha fazla zaman alır.
 
 ## Beyan ve garantiler gerçekte ne söyler
 
@@ -34,11 +35,11 @@ Her beyan bir açıklama cetveliyle (disclosure schedule) sınırlandırılır. 
 
 Tazmin yükümlülüğü, satıcının bir beyana aykırılıktan, bir taahhüde aykırılıktan veya önceden belirlenmiş özel hususlardan (mevcut bir dava, bilinen bir vergi riski, kapanış öncesine ait çevre koşulları) doğan zararlar için alıcıyı tazmin etme taahhüdüdür. Gerçek ekonomik denge, müzakere edilen sınırlarda yatar:
 
-- Geçerlilik süresi (survival). Alıcı kapanıştan sonra ne kadar süre içinde talepte bulunabilir? Genel beyanlar genellikle aylarla veya birkaç yılla ölçülen bir süre geçerli kalır; temel beyanlar ve vergi beyanları çoğu zaman çok daha uzun süre, bazen zamanaşımı dolana kadar geçerli kalır.
+- Geçerlilik süresi (survival). Alıcı kapanıştan sonra ne kadar süre içinde talepte bulunabilir? Genel beyanlar genellikle aylarla veya birkaç yılla ölçülen bir süre geçerli kalır; temel beyanlar ve vergi beyanları çoğu zaman çok daha uzun süre, bazen zamanaşımı dolana kadar geçerli kalır. Sözleşmede süre belirtilmemişse sözleşmeden doğan talepler için genel zamanaşımı süresi uygulanır: Washington, DC'de üç yıl, Virginia'da imzalı sözleşmeler için beş yıl, [New York'ta altı yıl](https://www.nysenate.gov/legislation/laws/CVP/213). Süreyi sorunu fark ettiğiniz günden başlatmayın: örneğin Virginia'da süre [sözleşmeye aykırılık anından itibaren işler](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-230/). Satın alma sözleşmesi bu süreyi [Virginia](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-232/) ve [New York](https://www.nysenate.gov/legislation/laws/GOB/17-103) hukukunda genellikle önceden uzatamaz; bu nedenle bir beyanın süresiz geçerli kalacağını söyleyen hüküm fazlasını vaat eder.
 - Eşik (basket). Satıcının altında kalan zararları ödemediği sınırdır. Muafiyet tipi eşikte (deductible basket) satıcı yalnızca eşiği aşan zararları öder. İlk dolardan geçerli eşikte (tipping basket) ise zararlar eşiği aştığı anda satıcı ilk dolardan itibaren ödeme yapar.
 - Üst sınır (cap). Satıcının genel beyanlara aykırılık için ödeyeceği azami tutardır ve genellikle satış bedelinin bir yüzdesi olarak belirlenir. Temel beyanlar için üst sınır çoğu zaman satış bedelinin tamamıdır; hile ise normalde herhangi bir üst sınıra tabi değildir.
 - Emanet (escrow) veya alıkoyma (holdback). Satış bedelinin bir kısmı geçerlilik süresi boyunca üçüncü bir kişide tutulur veya alıcı tarafından alıkonulur; böylece alıcı, satıcıya dava açmadan başvurabileceği bir tahsil kaynağına sahip olur.
-- Münhasır çare (exclusive remedy). Tazmin yükümlülüğünün, aykırılıklar için alıcının tek çaresi olduğunu belirten bir hükümdür; alıcının üst sınırdan kaçmak için haksız fiil talepleri ileri sürmesini engeller.
+- Münhasır çare (exclusive remedy). Tazmin yükümlülüğünün, aykırılıklar için alıcının tek çaresi olduğunu belirten bir hükümdür; alıcının üst sınırdan kaçmak için haksız fiil talepleri ileri sürmesini engellemeyi amaçlar ve genellikle hile için bir istisna içerir.
 
 Bu unsurların her biri diğerlerine karşı hareket eder. Daha düşük bir üst sınırı kabul eden satıcı, muafiyet tipi bir eşik ve kısa bir geçerlilik süresi isteyebilir; uzun bir geçerlilik süresi isteyen alıcı ise daha küçük bir emanet tutarına razı olabilir. İşlem yapısı da önemlidir: hisse alımında alıcı her borcu devraldığı için bu unsurların tamamında, varlık alımındaki bir alıcıya göre daha fazla bastırır; bu ayrımı [varlık alımı ile hisse alımı yazımızda](/tr/varlik-alimi-ve-hisse-alimi-farki) ele alıyoruz.
 
@@ -54,7 +55,7 @@ Bilgi kayıtları (knowledge qualifiers), bir beyanı satıcının bildikleriyle
 
 ## Beyan ve garanti sigortası
 
-Daha büyük işlemlerde beyan ve garanti sigortası (representation and warranty insurance, RWI), satıcının tazmin yükümlülüğünün büyük kısmının yerini alır. Poliçeyi alıcı satın alır, sigortacı belirli bir muafiyet tutarını (retention) aşan aykırılık zararlarını karşılar ve satıcının riski küçük bir emanet tutarına iner ya da tamamen ortadan kalkar. RWI yıllar içinde daha küçük işlemlere de yayıldı; satıcının temiz bir çıkış, alıcının da gerçek bir koruma istediği her durumda sorulmaya değer. Poliçe bilinen sorunları ve belirli kategorileri kapsam dışında tutar; bu nedenle tespit edilmiş sorunlara ilişkin özel tazminat hükümlerinin yine de doğrudan satıcıyla müzakere edilmesi gerekir.
+Daha büyük işlemlerde beyan ve garanti sigortası (representation and warranty insurance, RWI), satıcının tazmin yükümlülüğünün büyük kısmının yerini alır. Poliçeyi alıcı satın alır, sigortacı belirli bir muafiyet tutarını (retention) aşan aykırılık zararlarını karşılar ve hile hali dışında satıcının riski çoğu zaman küçük bir emanet tutarına iner ya da tamamen ortadan kalkar. RWI yıllar içinde daha küçük işlemlere de yayıldı; satıcının temiz bir çıkış, alıcının da gerçek bir koruma istediği her durumda sorulmaya değer. Poliçe bilinen sorunları ve belirli kategorileri kapsam dışında tutar; bu nedenle tespit edilmiş sorunlara ilişkin özel tazminat hükümlerinin yine de doğrudan satıcıyla müzakere edilmesi gerekir.
 
 ## Kapanıştan sonra bir talep doğduğunda
 
@@ -62,7 +63,7 @@ Sözleşme bir usul öngörür: geçerlilik süresi içinde yazılı bildirim, t
 
 Bu bölümdeki şartlar genellikle [niyet mektubu yazımızda](/tr/niyet-mektubu-baglayici-mi-sirket-satin-alma) anlatıldığı gibi niyet mektubunda ana hatlarıyla belirlenir, ardından satın alma sözleşmesinde genişletilir. LOI'de avukat desteği olmadan bir üst sınır ve eşik kabul eden satıcı, müzakereyi daha başlamadan kaybetmiş olur.
 
-Bir satın alma sözleşmesinin beyan, garanti veya tazminat şartlarını müzakere ediyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede gerçek riskin nerede olduğunu gösterebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Bir satın alma sözleşmesinin beyan, garanti veya tazminat şartlarını müzakere ediyorsanız, [New York ofisimizde](/tr/locations/new-york) yapacağınız bir görüşmede gerçek riskin nerede olduğunu gösterebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

@@ -55,17 +55,18 @@ post:
       <li><strong>Both free to marry.</strong> Any prior marriage of either partner must have ended by divorce, annulment or death, with documents to prove it.</li>
       <li><strong>Genuine intent to marry within 90 days of entry.</strong> The relationship must be real and the plan to marry concrete. Both partners sign statements of intent.</li>
       <li><strong>In-person meeting within the two years before filing.</strong> The couple must have met face to face at least once in that window; online contact alone does not count. USCIS can waive the requirement if meeting would violate strict and long-established customs of the foreign fiancé's culture, or would cause extreme hardship to the U.S. citizen.</li>
-      <li><strong>IMBRA disclosures.</strong> The International Marriage Broker Regulation Act requires the petitioner to disclose certain criminal convictions and any prior I-129F filings. A petitioner who has filed two or more K-1 petitions, or had one approved within the past two years, needs a waiver of the filing limits.</li>
+      <li><strong>IMBRA disclosures.</strong> The International Marriage Broker Regulation Act requires the petitioner to disclose certain criminal convictions and protection orders and any prior I-129F filings. A petitioner who has already filed for two or more fiancés, or whose earlier approved petition was filed less than two years ago, needs a waiver of the filing limits.</li>
+      <li><strong>No conviction for an offense against a minor.</strong> A petitioner convicted of a <a href="https://www.uscis.gov/policy-manual/volume-6-part-c-chapter-1">specified offense against a minor</a> cannot sponsor a fiancé unless USCIS finds that he or she poses no risk to the fiancé.</li>
     </ul>
     <p>Same-sex couples qualify on the same terms, including when the fiancé's home country does not recognize the relationship, because the marriage will take place in the United States.</p>
 
     <h2>Process and timeline</h2>
     <ol>
       <li><strong>Form I-129F.</strong> The citizen files the petition with USCIS with evidence of the relationship, the meeting and the intent to marry. Processing times are published by USCIS and vary; we track the case and escalate if it stalls.</li>
-      <li><strong>National Visa Center and consulate.</strong> The approved petition goes to the NVC and then to the U.S. embassy or consulate in the fiancé's country. The fiancé completes the DS-160 nonimmigrant visa application, gathers police certificates and civil documents, and completes the medical exam with a panel physician.</li>
-      <li><strong>Interview.</strong> The consular officer interviews the fiancé about the relationship and reviews the petitioner's Form I-134 declaration of financial support. Children under 21 apply for K-2 visas at the same time or within one year after the K-1 is issued.</li>
+      <li><strong>National Visa Center and consulate.</strong> The approved petition goes to the NVC and then to the U.S. embassy or consulate in the fiancé's country. The fiancé completes the DS-160 nonimmigrant visa application, gathers police certificates and civil documents, and completes the medical exam with a panel physician. K-1 applicants must also set their social media profiles to public, because the State Department <a href="https://travel.state.gov/content/travel/en/News/visas-news/announcement-of-expanded-screening-and-vetting-for-visa-applicants.html">reviews their online presence</a>.</li>
+      <li><strong>Interview.</strong> The consular officer interviews the fiancé about the relationship and reviews the evidence of financial support, usually the petitioner's Form I-134 declaration. Unmarried children under 21 apply for K-2 visas at the same time or later, but a K-2 visa must be issued within one year after the K-1.</li>
       <li><strong>Entry and wedding.</strong> The fiancé enters on the K-1 and the couple must marry within 90 days. The K-1 cannot be extended.</li>
-      <li><strong>Adjustment of status.</strong> After the wedding we file Form I-485 with Form I-765 for a work permit, Form I-131 for advance parole and the Form I-864 affidavit of support. No separate I-130 is needed. USCIS schedules biometrics and usually an interview. If the marriage is under two years old at approval, the spouse receives a conditional two-year card and later files Form I-751.</li>
+      <li><strong>Adjustment of status.</strong> After the wedding we file Form I-485 with the medical exam on Form I-693 (in full or in part, depending on the consular exam), Form I-765 for a work permit, Form I-131 for advance parole and the Form I-864 affidavit of support. No separate I-130 is needed. USCIS schedules biometrics and usually an interview. Approval is <a href="https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf">discretionary</a>, so meeting the conditions is not enough by itself. If the marriage is under two years old at approval, the spouse receives a conditional two-year card and later files Form I-751.</li>
     </ol>
 
     <h2>Evidence and documents</h2>
@@ -80,10 +81,10 @@ post:
     </ul>
 
     <h2>Limits of K-1 status</h2>
-    <p>The K-1 is a single-purpose visa. The holder cannot change to another nonimmigrant status, such as a student or work visa, and cannot adjust status through anyone other than the citizen who filed the I-129F. This is true even if the fiancé later marries a different U.S. citizen or receives a job offer. If the marriage does not take place within 90 days, the fiancé is expected to depart; staying accrues unlawful presence and leaves no path to a green card from inside the United States through another marriage or an employer. Couples who marry each other after the 90 days have passed can usually still adjust, because the application rests on the marriage to the petitioner, but the delay must be explained.</p>
+    <p>The K-1 is a single-purpose visa. The holder cannot change to another nonimmigrant status, such as a student or work visa, and cannot adjust status through anyone other than the citizen who filed the I-129F. This is true even if the fiancé later marries a different U.S. citizen or receives a job offer. If the marriage does not take place within 90 days, the fiancé is expected to depart; staying accrues unlawful presence and leaves no path to a green card from inside the United States through another marriage or an employer. Couples who marry each other after the 90 days have passed should see a lawyer before filing anything. The K-1 adjustment requires a wedding within the 90 days; after a late one, USCIS says the citizen <a href="https://www.uscis.gov/family/family-of-us-citizens/visas-for-fiancees-of-us-citizens">may file Form I-130</a>, but the spouse has been out of status in the meantime, and whether the case can still be finished in the United States has to be checked first.</p>
 
     <h2>K-1 or a CR-1 immigrant visa?</h2>
-    <p>Couples who can marry abroad have a second option: marry first, file Form I-130, and complete consular processing for a CR-1 or IR-1 immigrant visa. That <a href="/practice-area/key-services/marriage-based-green-card">marriage-based green card</a> route brings the spouse into the United States as a permanent resident, with work authorization on arrival and no second application. The K-1 often brings the fiancé here sooner and lets the couple marry in the United States, but it is followed by a separate adjustment case with its own forms, filing fee and wait for the work permit. We compare both paths against your timeline, where you prefer to wait and whether a wedding abroad is practical.</p>
+    <p>Couples who can marry abroad have a second option: marry first, file Form I-130, and complete consular processing for a CR-1 or IR-1 immigrant visa. That <a href="/practice-area/key-services/marriage-based-green-card">marriage-based green card</a> route brings the spouse into the United States as a permanent resident, with work authorization on arrival and no I-485 to file, although a spouse married less than two years at entry still files Form I-751 later. The K-1 can bring the fiancé here sooner and lets the couple marry in the United States, but it is followed by a separate adjustment case with its own forms, filing fee and wait for the work permit. Nationality can decide the question: <a href="https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm">Proclamation 10998</a> currently suspends most immigrant entry for nationals of the countries it lists, and K-1 visas for some of them. Many immigrant visa interviews have also been delayed since August 2026 while consular officers complete public charge training. We compare both paths against your timeline, where you prefer to wait and whether a wedding abroad is practical.</p>
 
     <h2>Common problems we help you avoid</h2>
     <ul>
@@ -91,7 +92,7 @@ post:
       <li>An undisclosed prior marriage or an incomplete IMBRA disclosure, which can lead to denial and a misrepresentation finding.</li>
       <li>Relying on the K-1 when the petitioner is a permanent resident, or when the couple is already married.</li>
       <li>Filing the I-485 before the marriage certificate is issued, or waiting so long after the wedding that the delay needs explaining.</li>
-      <li>Travel abroad after entry on the K-1 and before advance parole is approved, which can leave the spouse stranded outside the United States.</li>
+      <li>Travel abroad after entry on the K-1 and before advance parole is approved, which can leave the spouse stranded outside the United States. Advance parole does not help a spouse with more than 180 days of unlawful presence: leaving <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">can trigger a three- or ten-year bar</a> even with it.</li>
       <li>An I-129F that sits far beyond posted processing times with no action. Our <a href="/practice-area/key-services/immigration-mandamus">immigration mandamus</a> team can ask a federal court to compel a decision.</li>
     </ul>
 
@@ -101,7 +102,7 @@ post:
     <h2>Learn more about fiancé and spousal visas</h2>
     <ul>
       <li><a href="/what-is-form-i-485-how-to-complete-step-by-step">What is Form I-485? How to complete it step by step</a></li>
-      <li><a href="/permanent-resident-green-card-and-immigrant-visas">Permanent resident cards and immigrant visas explained</a></li>
+      <li><a href="/k-1-vs-cr-1-spousal-visa">K-1 fiancé visa or CR-1 spousal visa: which fits your case?</a></li>
       <li><a href="/ways-to-get-a-green-card-in-the-united-states">Ways to get a green card in the United States</a></li>
     </ul>
 
@@ -126,19 +127,25 @@ faq:
       evidence.
   - question: Can my children come with me on a K-1 visa?
     answer: >-
-      Yes. Your unmarried children under 21 can apply for K-2 visas, either at
-      the same interview or within one year after your K-1 is issued. They must
-      be listed on the I-129F. After the wedding, each K-2 child files their own
-      Form I-485 to adjust status along with you, and the child must still be
-      unmarried and under 21 at the time of adjustment.
+      Yes. Your unmarried children under 21 can apply for K-2 visas at the same
+      interview or later, but a K-2 visa must be issued within one year after
+      your K-1. They must be listed on the I-129F. After the wedding, each K-2
+      child files their own Form I-485 to adjust status along with you and must
+      still be unmarried. Under Board of Immigration Appeals precedent, a child
+      who was under 21 when admitted to the United States does not lose
+      eligibility by turning 21 before the decision.
   - question: What happens if we do not marry within 90 days?
     answer: >-
       The K-1 cannot be extended. If the marriage does not take place, the
       fiancé is expected to leave the United States; staying accrues unlawful
       presence, and the fiancé cannot adjust status through anyone other than
       the petitioner. If the couple marries each other after the 90 days have
-      passed, adjustment is usually still possible, but the delay must be
-      explained and documented.
+      passed, the usual K-1 adjustment may no longer be open, because it
+      requires a wedding within the 90 days. USCIS says the citizen may then
+      file Form I-130. See a lawyer before filing anything or leaving the
+      country: the time out of status can count against the application, and
+      leaving after more than 180 days of unlawful presence triggers a reentry
+      bar.
   - question: Can I work after entering on a K-1 visa?
     answer: >-
       Not right away in most cases. A K-1 holder may apply for a work permit
@@ -149,27 +156,30 @@ faq:
       wait.
   - question: Can I switch to a student or work visa instead of marrying?
     answer: >-
-      No. The K-1 is a single-purpose visa. Its holder cannot change to another
-      nonimmigrant status inside the United States and cannot adjust status on
-      any basis other than marriage to the citizen who filed the I-129F. A
-      fiancé who decides not to marry, or who wants to study or work instead,
+      No. The K-1 is a single-purpose visa. Its holder cannot change to a
+      student, work or other ordinary nonimmigrant status inside the United
+      States and cannot adjust status through a different spouse or an employer.
+      A fiancé who decides not to marry, or who wants to study or work instead,
       must depart and apply for the appropriate visa at a consulate abroad.
   - question: Is the K-1 faster than a CR-1 spousal visa?
     answer: >-
       It depends on current processing times, which USCIS and the Department of
-      State publish. The K-1 often brings the fiancé to the United States
-      sooner, but it is followed by a separate adjustment of status case before
-      the green card and work permit arrive. The CR-1 takes longer before entry,
-      but the spouse arrives as a permanent resident with no second application.
+      State publish. The K-1 can bring the fiancé to the United States sooner,
+      but it is followed by a separate adjustment of status case before the
+      green card and work permit arrive. The CR-1 can take longer before entry,
+      but the spouse arrives as a permanent resident with no I-485 to file. A
+      spouse married less than two years at entry files Form I-751 later. Under
+      the current entry restrictions, the nationality of the fiancé or spouse
+      matters too.
   - question: What is IMBRA and how does it affect my petition?
     answer: >-
       The International Marriage Broker Regulation Act requires the U.S. citizen
-      petitioner to disclose certain criminal convictions and any previous
-      I-129F filings, and those disclosures are shared with the fiancé at the
-      consulate. A petitioner who has filed two or more K-1 petitions, or had
-      one approved within the past two years, must request a waiver of the
-      filing limits. Omissions can result in denial and a misrepresentation
-      finding.
+      petitioner to disclose certain criminal convictions and protection orders
+      and any previous I-129F filings, and that information is shared with the
+      fiancé at the consulate. A petitioner who has already filed for two or
+      more fiancés, or whose earlier approved petition was filed less than two
+      years ago, must request a waiver of the filing limits. Omissions can
+      result in denial and a misrepresentation finding.
 seo:
   title: "K-1 Fiancé Visa Attorney | I-129F Petition Lawyers"
   description: >-
@@ -195,6 +205,5 @@ seo:
       - /k-1-visa-90-day-marriage-deadline
       - /k-1-visa-requirements-who-qualifies
       - /what-is-form-i-485-how-to-complete-step-by-step
-      - /permanent-resident-green-card-and-immigrant-visas
       - /ways-to-get-a-green-card-in-the-united-states
 ---

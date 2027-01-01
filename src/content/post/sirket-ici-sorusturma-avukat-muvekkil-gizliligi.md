@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/attorney-laptop-gavel.jpg
 publishDate: 2026-10-15T11:50:59.734-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Şirket İçi Soruşturmada Avukat-Müvekkil Gizliliği"
   description: >-
@@ -29,12 +30,12 @@ Avukat-müvekkil gizliliği (attorney-client privilege) bir şirket içi soruşt
 Burada iki ayrı doktrin devreye girer.
 
 ### Avukat-müvekkil gizliliği
-Şirketler açısından emsal karar Upjohn Co. v. United States davasıdır. Yüksek Mahkeme (Supreme Court) bu kararda, çalışanlar şirkete danışmanlık verebilmesi için avukata gerekli bilgileri sağladığında, gizliliğin şirket avukatı ile her kademedeki çalışanlar arasındaki iletişimleri kapsayabileceğine hükmetmiştir. Avukatın yaptığı görüşmelerin ve avukatın hukuki sonuçları aktaran notlarının gizlilik kapsamında olabilmesinin nedeni budur.
+Şirketler açısından federal düzeydeki emsal karar Upjohn Co. v. United States davasıdır. Yüksek Mahkeme (Supreme Court) bu kararda, çalışanlar şirkete danışmanlık verebilmesi için avukata gerekli bilgileri sağladığında, gizliliğin şirket avukatı ile her kademedeki çalışanlar arasındaki iletişimleri kapsayabileceğine hükmetmiştir. Avukatın yaptığı görüşmelerin ve avukatın hukuki sonuçları aktaran notlarının gizlilik kapsamında olabilmesinin nedeni budur. Bu, federal kuraldır. Bir hukuk davasındaki talep eyalet hukukuna dayanıyorsa, dava federal mahkemede görülse bile kural olarak [o eyaletin kendi gizlilik kuralları](https://www.law.cornell.edu/rules/fre/rule_501) uygulanır ve bu kurallar daha dar olabilir.
 
 Gizlilik hakkı, görüşülen çalışanlara değil şirkete aittir. Bulguları bir düzenleyici kurumla paylaşmak da dahil olmak üzere bu hakkı korumaya veya ondan feragat etmeye şirket karar verir.
 
 ### Çalışma ürünü koruması (work product)
-Bir dava öngörülerek bir taraf veya temsilcileri tarafından ya da onlar için hazırlanan belgeler, Federal Rule of Civil Procedure 26(b)(3) ve benzer eyalet kuralları uyarınca çalışma ürünü olarak korunur. En güçlü koruma, avukatın zihinsel izlenimlerine ve hukuki teorilerine tanınır. Çalışma ürünü koruması, gizliliğin uygulanmadığı durumlarda bile geçerli olabilir; örneğin bir davanın makul olarak beklendiği andan itibaren bir danışmanın avukatın yönlendirmesiyle hazırladığı materyaller için.
+Bir dava öngörülerek bir taraf veya temsilcileri tarafından ya da onlar için hazırlanan belgeler, [Federal Rule of Civil Procedure 26(b)(3)](https://www.law.cornell.edu/rules/frcp/rule_26) ve benzer eyalet kuralları uyarınca çalışma ürünü olarak korunur. Bu koruma mutlak değildir: karşı taraf önemli bir ihtiyacı bulunduğunu ve eşdeğerini başka bir yoldan aşırı güçlük çekmeden elde edemeyeceğini gösterirse, mahkeme bu belgelerin verilmesine karar verebilir. En güçlü koruma, avukatın zihinsel izlenimlerine ve hukuki teorilerine tanınır. Çalışma ürünü koruması, gizliliğin uygulanmadığı durumlarda bile geçerli olabilir; örneğin bir davanın makul olarak beklendiği andan itibaren bir danışmanın avukatın yönlendirmesiyle hazırladığı materyaller için.
 
 Bu iki doktrinden hiçbiri olguları korumaz. Bir çalışan avukata faturaların geriye tarihli düzenlendiğini söylerse, şirket faturaların geriye tarihli düzenlendiğini açıklamayı reddedemez. Korunabilen olay değil, konuşmadır.
 
@@ -62,7 +63,7 @@ Gizlilikle ilgili sorunların çoğu sıradan davranışlardan kaynaklanır:
 - Soruşturmanın sonuçlarını bir savunma olarak kullanmak. Şirket, avukatın bulgularına dayanarak iyi niyetle hareket ettiğini savunursa, avukatın bulgularını ibraz etmek zorunda kalabilir.
 - Görüşme notlarının kelimesi kelimesine bir tutanak gibi okunmasına izin vermek. Avukatın analizini yansıtan notlar, birebir bir kayda göre daha güçlü bir çalışma ürünüdür.
 - Bulguları, bilmesi gerekenler dışındaki kişileri de içeren geniş bir sohbet kanalında veya e-posta zincirinde tartışmak.
-- Raporu, kullanımına ilişkin yazılı bir anlaşma olmadan bir düzenleyici kuruma göndermek. Federal mahkemelerin çoğu, devlete yapılan açıklamanın gizlilikten yalnızca devlete karşı feragat anlamına geldiği görüşünü reddeder; dolayısıyla tek bir açıklama özel davacılara da kapıyı açabilir.
+- Raporu, başka kimsenin elde edemeyeceğini varsayarak bir düzenleyici kuruma göndermek. Federal mahkemelerin çoğu, devlete yapılan açıklamanın gizlilikten yalnızca devlete karşı feragat anlamına geldiği [görüşünü reddeder](https://cdn.ca9.uscourts.gov/datastore/opinions/2012/04/17/11-71844.pdf); dolayısıyla tek bir açıklama özel davacılara da kapıyı açabilir. Kurumla yapılacak bir gizlilik anlaşmasının bunu önleyeceğine güvenmeyin.
 
 ## Erken karar verilmesi gereken pratik sorular
 

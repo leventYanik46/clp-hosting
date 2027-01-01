@@ -11,6 +11,7 @@ tags:
   - M&A
 image: ~/assets/images/practice-areas/leadership-tiles.jpg
 publishDate: 2026-09-16T16:50:54.154-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Déclarations et garanties en M&A : explications"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Déclarations et garanties dans un contrat d'acquisition : ce que promet le vendeur, rôle des annexes de divulgation, plafonds et franchises d'indemnisation.
 ---
-Les déclarations et garanties (representations and warranties) sont la partie du contrat d'acquisition dans laquelle le vendeur décrit l'entreprise par écrit et se porte garant de cette description. L'indemnisation (indemnification) intervient lorsqu'une description se révèle inexacte : le vendeur paie la perte de l'acheteur, dans les limites négociées par les parties. Pour un acheteur, ces deux sections constituent la principale protection contre les problèmes que la diligence n'a pas détectés. Pour un vendeur, elles déterminent quelle part du prix de cession reste exposée après la clôture, et pendant combien de temps. Dans les opérations de [fusions, acquisitions et transactions commerciales](/fr/practice-area/key-services/mergers-acquisitions-business-transactions) que traite Capitol Law Partners, ces sections absorbent plus d'heures de négociation que le prix.
+Les déclarations et garanties (representations and warranties) sont la partie du contrat d'acquisition dans laquelle le vendeur décrit l'entreprise par écrit et se porte garant de cette description. L'indemnisation (indemnification) intervient lorsqu'une description se révèle inexacte : le vendeur paie la perte de l'acheteur, dans les limites négociées par les parties. Pour un acheteur, ces deux sections constituent la principale protection contre les problèmes que la diligence n'a pas détectés. Pour un vendeur, elles déterminent quelle part du prix de cession reste exposée après la clôture, et pendant combien de temps. Dans de nombreuses opérations de [fusions, acquisitions et transactions commerciales](/fr/practice-area/key-services/mergers-acquisitions-business-transactions), ces sections demandent plus de temps de négociation que le prix.
 
 ## Ce que disent réellement les déclarations et garanties
 
@@ -34,11 +35,11 @@ Chaque déclaration est nuancée par une annexe de divulgation (disclosure sched
 
 L'indemnisation est la promesse du vendeur de dédommager l'acheteur des pertes résultant de la violation d'une déclaration, de la violation d'un engagement (covenant) ou de points spécifiques déjà identifiés (un procès en cours, un risque fiscal connu, une situation environnementale antérieure à la clôture). C'est dans les limites négociées que se joue la véritable économie de l'opération :
 
-- La durée de survie (survival). Combien de temps après la clôture l'acheteur peut-il présenter une réclamation ? Les déclarations générales survivent couramment pendant une période exprimée en mois ou en quelques années ; les déclarations fondamentales et fiscales survivent souvent beaucoup plus longtemps, parfois jusqu'à l'expiration du délai de prescription.
+- La durée de survie (survival). Combien de temps après la clôture l'acheteur peut-il présenter une réclamation ? Les déclarations générales survivent couramment pendant une période exprimée en mois ou en quelques années ; les déclarations fondamentales et fiscales survivent souvent beaucoup plus longtemps, parfois jusqu'à l'expiration du délai de prescription. Si le contrat ne fixe aucune durée, le délai général des actions contractuelles s'applique : trois ans à Washington, DC, cinq ans en Virginie pour un contrat signé et [six ans à New York](https://www.nysenate.gov/legislation/laws/CVP/213). Ne comptez pas à partir du jour où vous découvrez le problème : en Virginie, par exemple, le délai [court à compter de la violation](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-230/). Le contrat d'acquisition ne peut généralement pas prolonger ce délai à l'avance en [Virginie](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-232/) ni à [New York](https://www.nysenate.gov/legislation/laws/GOB/17-103) ; une clause selon laquelle une déclaration survit indéfiniment promet donc trop.
 - La franchise (basket). Un seuil en dessous duquel le vendeur ne paie pas. Avec une franchise déductible (deductible basket), le vendeur ne paie que les pertes qui dépassent le seuil. Avec une franchise à seuil de déclenchement (tipping basket), dès que les pertes franchissent le seuil, le vendeur paie à partir du premier dollar.
 - Le plafond (cap). Le montant maximal que le vendeur paiera au titre des violations des déclarations générales, généralement un pourcentage du prix d'acquisition. Les déclarations fondamentales sont souvent plafonnées au prix total, et la fraude n'est normalement soumise à aucun plafond.
 - Le séquestre ou la retenue sur le prix (escrow ou holdback). Une partie du prix est détenue par un tiers ou retenue par l'acheteur pendant la durée de survie, afin que l'acheteur dispose d'une source de recouvrement sans avoir à poursuivre le vendeur.
-- Le recours exclusif (exclusive remedy). Une clause qui fait de l'indemnisation le seul recours de l'acheteur en cas de violation, ce qui l'empêche d'engager une action en responsabilité délictuelle (tort) pour échapper au plafond.
+- Le recours exclusif (exclusive remedy). Une clause qui fait de l'indemnisation le seul recours de l'acheteur en cas de violation, ce qui vise à l'empêcher d'engager une action en responsabilité délictuelle (tort) pour échapper au plafond, généralement avec une exception en cas de fraude.
 
 Chacun de ces éléments se négocie en fonction des autres. Un vendeur qui accepte un plafond plus bas peut exiger une franchise déductible et une durée de survie courte ; un acheteur qui veut une longue durée de survie peut accepter un séquestre plus modeste. La structure de l'opération compte aussi, car l'acheteur dans un achat d'actions hérite de tous les passifs et poussera plus fort sur chacun de ces points que l'acheteur dans un achat d'actifs, une distinction expliquée dans notre article [achat d'actifs ou achat d'actions](/fr/achat-dactifs-ou-achat-dactions).
 
@@ -54,7 +55,7 @@ Les réserves de connaissance (knowledge qualifiers) limitent une déclaration �
 
 ## L'assurance de déclarations et garanties
 
-Dans les opérations de plus grande taille, l'assurance de déclarations et garanties (representation and warranty insurance, ou RWI) remplace une grande partie de l'indemnisation due par le vendeur. L'acheteur souscrit une police, l'assureur couvre les pertes résultant des violations au-delà d'une rétention, et l'exposition du vendeur se réduit à un petit séquestre, voire à rien. Au fil des années, la RWI a gagné des opérations plus modestes, et la question mérite d'être posée chaque fois que le vendeur souhaite une sortie nette et que l'acheteur veut une protection réelle. La police exclut les problèmes connus et certaines catégories de risques ; les indemnisations spécifiques couvrant les problèmes identifiés doivent donc toujours être négociées directement avec le vendeur.
+Dans les opérations de plus grande taille, l'assurance de déclarations et garanties (representation and warranty insurance, ou RWI) remplace une grande partie de l'indemnisation due par le vendeur. L'acheteur souscrit une police, l'assureur couvre les pertes résultant des violations au-delà d'une rétention, et l'exposition du vendeur, hors fraude, se réduit souvent à un petit séquestre, voire à rien. Au fil des années, la RWI a gagné des opérations plus modestes, et la question mérite d'être posée chaque fois que le vendeur souhaite une sortie nette et que l'acheteur veut une protection réelle. La police exclut les problèmes connus et certaines catégories de risques ; les indemnisations spécifiques couvrant les problèmes identifiés doivent donc toujours être négociées directement avec le vendeur.
 
 ## Lorsqu'une réclamation survient après la clôture
 
@@ -62,7 +63,7 @@ Le contrat fixe une procédure : une notification écrite dans le délai de surv
 
 Les conditions évoquées dans cette partie sont généralement esquissées dans la lettre d'intention, comme l'explique notre [article sur la lettre d'intention](/fr/lettre-dintention-acquisition-valeur-juridique), puis développées dans le contrat d'acquisition. Un vendeur qui a accepté un plafond et une franchise dans la LOI sans avocat a cédé la négociation avant même qu'elle ne commence.
 
-Si vous négociez les déclarations, les garanties ou les clauses d'indemnisation d'un contrat d'acquisition, une consultation avec Capitol Law Partners permet de montrer où se situe l'exposition réelle. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous négociez les déclarations, les garanties ou les clauses d'indemnisation d'un contrat d'acquisition, une consultation à notre [bureau de New York](/fr/locations/new-york) permet de montrer où se situe l'exposition réelle. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

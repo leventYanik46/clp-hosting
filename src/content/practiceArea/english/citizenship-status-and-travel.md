@@ -51,19 +51,19 @@ post:
 
     <h2>A guide to the stages</h2>
     <h3>Keeping status while in the United States</h3>
-    <p>Your authorized stay is set by the admit-until date on Form I-94, not by your visa. File any extension or change of status before that date; a timely filing keeps you in a period of authorized stay while USCIS decides. Workers in H-1B, L-1, O-1, E and TN status may keep working for the same employer for up to 240 days after the I-94 expires while a timely extension is pending, and may generally remain for up to 60 days after a job ends, or until the I-94 date if that comes first. F-1 students have a 60-day grace period after their program or OPT; J-1 and M-1 students have 30 days.</p>
+    <p>Your authorized stay is set by the admit-until date on Form I-94, not by your visa; F-1 and J-1 students are normally admitted for "duration of status" instead of a date. File any extension or change of status before your authorized stay ends; a timely filing generally keeps you in a period of authorized stay while USCIS decides. Workers in H-1B, L-1, O-1, E and TN status may keep working for the same employer for up to 240 days after the I-94 expires while a timely extension is pending, and may generally remain for up to 60 days after a job ends, or until the I-94 date if that comes first. F-1 students have a 60-day grace period after completing their program or OPT; J-1 and M-1 students have 30 days.</p>
     <h3>Protecting a green card while abroad</h3>
-    <p>A green card is not a valid entry document after an absence of a year or more, and an absence over 180 days lets CBP question whether you abandoned your residence. For a trip of a year or longer, obtain a re-entry permit before leaving; you must file and complete biometrics in the United States. A permit guards against abandonment but not continuous residence for naturalization; residents sent abroad by the U.S. government or qualifying American employers can file Form N-470 before departure to preserve it.</p>
+    <p>A green card is not a valid entry document after an absence of a year or more, and after more than 180 days away CBP may treat you as applying for admission again. Abandonment turns on your intent, so it <a href="https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident">can be raised after a shorter trip too</a>. For a trip of a year or longer, apply for a re-entry permit before leaving; you must file and complete biometrics in the United States. While a permit is valid, the length of your absence alone cannot count as abandonment, but it does not preserve continuous residence for naturalization. Residents sent abroad by the U.S. government or by qualifying American employers can file <a href="https://www.uscis.gov/n-470">Form N-470</a> to preserve it, and must do so before they have been abroad for one continuous year.</p>
     <h3>Becoming a citizen</h3>
     <p>Most permanent residents may file Form N-400 after five years, or three years if married to and living with a U.S. citizen throughout, and up to 90 days before that anniversary. You must show continuous residence, physical presence for at least half the period, good moral character, and English and civics ability, subject to age and disability exceptions. Children often need no application: under the Child Citizenship Act, a child with a green card living in the United States in the legal and physical custody of a citizen parent before turning 18 becomes a citizen automatically, documented on Form N-600 or a passport.</p>
     <h3>Students and exchange visitors</h3>
-    <p>M-1 students follow a fixed vocational program and cannot change to F-1, while F-1 students may transfer or begin a new program. J-1 exchange visitors whose program was government funded, whose field is on the skills list for their country, or who came for graduate medical training must return home for two years before they can change status in the United States or obtain an H, L or immigrant visa, unless they obtain a waiver such as a no-objection statement or an interested government agency request.</p>
+    <p>M-1 students follow a fixed vocational program and cannot change to F-1, while F-1 students may transfer or begin a new program. J-1 exchange visitors whose program was government funded, whose field is on the skills list for their country, or who came for graduate medical training must return home for two years before they can change to most other statuses in the United States or obtain a green card or an H, L, K or immigrant visa, unless they obtain <a href="https://www.uscis.gov/policy-manual/volume-2-part-d-chapter-4">a waiver</a>, for example through a no-objection statement (not open to physicians in training) or an interested government agency request.</p>
 
     <h2>Common mistakes</h2>
     <ul>
-      <li><strong>Staying after a denial.</strong> If an extension or change is denied after the I-94 has expired, unlawful presence generally begins the day after the denial; more than 180 days triggers a three-year bar on departure and one year a ten-year bar.</li>
+      <li><strong>Staying after a denial.</strong> If an extension or change is denied after the I-94 has expired, unlawful presence generally begins the day after the denial; more than 180 days triggers a three-year bar on departure and one year or more a ten-year bar.</li>
       <li><strong>Traveling without advance parole.</strong> Leaving with a pending I-485 and no approved advance parole usually abandons the application; H-1B, L, K-3 and V holders who return on a valid visa have exceptions. Advance parole does not cure an overstay: since August 14, 2026, leaving after more than 180 days of unlawful presence triggers the three-year or ten-year bar <a href="https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility">even with an approved document</a>.</li>
-      <li><strong>Long absences before naturalization.</strong> A trip of more than six months is presumed to break continuous residence; a year or more breaks it and restarts the clock.</li>
+      <li><strong>Long absences before naturalization.</strong> A trip of more than six months is <a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3">presumed to break continuous residence</a>; a year or more breaks it and restarts the clock, unless an approved Form N-470 covers the absence.</li>
       <li><strong>Studying on a B-2.</strong> A visitor may not enroll in a course of study until a change to F-1 is approved.</li>
     </ul>
 
@@ -101,30 +101,32 @@ faq:
   - question: Does a re-entry permit protect my naturalization timeline?
     answer: >-
       No. A re-entry permit protects against a finding that you abandoned your
-      permanent residence during a long trip, but it does not preserve
+      permanent residence only because a trip was long, but it does not preserve
       continuous residence for naturalization. An absence of a year or more
-      still breaks continuous residence unless you obtained approval of Form
-      N-470 before leaving, which is available only for certain employment
-      abroad. Absences between six months and a year create a presumption you
-      can rebut.
+      still breaks continuous residence unless USCIS approves Form N-470, which
+      is available only for certain employment abroad and generally must be
+      filed before you have been abroad for one continuous year. Absences
+      between six months and a year create a presumption you can rebut.
   - question: Can I travel while my green card application is pending?
     answer: >-
       Only with an approved advance parole document or, in limited cases, valid
-      H, L, K-3 or V status. Leaving while Form I-485 is pending without an
-      approved document usually abandons the application; a pending I-131 is not
-      enough. Advance parole does not protect you from the unlawful presence
-      bars: since August 14, 2026, leaving after more than 180 days of unlawful
-      presence triggers a three-year or ten-year bar, even with the document.
-      Anyone with such a period, a removal order or a criminal record should
-      have the trip reviewed before booking.
+      H-1B, L, K-3 or V status (family members included). Leaving while Form
+      I-485 is pending without an approved document usually abandons the
+      application; a pending I-131 is not enough. Advance parole does not
+      protect you from the unlawful presence bars: since August 14, 2026,
+      leaving after more than 180 days of unlawful presence triggers a
+      three-year or ten-year bar, even with the document. Anyone with such a
+      period, a removal order or a criminal record should have the trip reviewed
+      before booking.
   - question: What is the J-1 two-year home residency requirement?
     answer: >-
       Under INA 212(e), certain exchange visitors must return to their home
-      country for two years after the program before they can change status in
-      the United States or receive an H, L or immigrant visa. It applies when
-      the program was funded by the U.S. or home government, when the field is
-      on the skills list for the home country, or when the visitor came for
-      graduate medical training. Waivers are available on several grounds.
+      country for two years after the program before they can change to most
+      other statuses in the United States or receive a green card or an H, L, K
+      or immigrant visa. It applies when the program was funded by the U.S. or
+      home government, when the field is on the skills list for the home
+      country, or when the visitor came for graduate medical training. Waivers
+      are available on several grounds.
   - question: Can I study on a B-2 visa or while my change to F-1 is pending?
     answer: >-
       No. A B-2 visitor may not enroll in a course of study, and attending
@@ -157,10 +159,10 @@ faq:
       The F-1 is for academic study at a college, university, high school or
       language program and allows transfers, program changes and practical
       training through CPT and OPT. The M-1 is for vocational and technical
-      programs, admits you for the length of the program, allows only limited
-      practical training after completion, and does not permit a change to F-1
-      status. We help you choose the right category before the school issues
-      the I-20.
+      programs, admits you for the length of the program but no more than one
+      year at a time, allows only limited practical training after completion,
+      and does not permit a change to F-1 status. We help you choose the right
+      category before the school issues the I-20.
 seo:
   title: "Citizenship, Status & Travel Attorney | Overview"
   description: >-

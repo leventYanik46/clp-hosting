@@ -11,6 +11,7 @@ tags:
   - Negligence
 image: ~/assets/images/practice-areas/stethoscope-medical-form.jpg
 publishDate: 2026-10-13T09:07:14.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Prouver la négligence en préjudice corporel"
   description: >-
@@ -38,7 +39,7 @@ Le préjudice signifie que vous avez subi une perte réelle : frais médicaux, p
 
 Notre [pratique en préjudice corporel](/fr/practice-area/personal-injury-law) commence chaque dossier en confrontant les preuves à ces quatre éléments, car c'est exactement ce que feront le gestionnaire de sinistre puis, plus tard, le jury.
 
-- Obligation de diligence et manquement : le rapport de police sur l'accident, les rapports d'incident, les images de vidéosurveillance, les photographies des lieux et du danger, les déclarations des témoins, les registres d'entretien et toute norme ou réglementation que le défendeur a ignorée.
+- Obligation de diligence et manquement : le rapport de police sur l'accident (une bonne source de noms et de faits, même si la Virginie [n'admet pas ce rapport comme preuve au procès](https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-379/)), les rapports d'incident, les images de vidéosurveillance, les photographies des lieux et du danger, les déclarations des témoins, les registres d'entretien et toute norme ou réglementation que le défendeur a ignorée.
 - Lien de causalité : les dossiers médicaux qui consignent la plainte dès la première consultation, l'imagerie, les notes du médecin traitant qui relient l'affection à l'événement et, si nécessaire, un expert mandaté.
 - Préjudice : les factures détaillées, les bulletins de salaire et les attestations de l'employeur, la chronologie des soins et vos propres notes sur la façon dont la blessure a changé votre quotidien.
 
@@ -50,11 +51,11 @@ Trois schémas reviennent régulièrement. Premièrement, les interruptions de s
 
 ## Les règles de responsabilité en Virginie, à DC et à New York
 
-Prouver la négligence de la partie adverse ne représente que la moitié du combat dans deux des juridictions où le cabinet exerce. La Virginie et le District de Columbia appliquent la règle de la négligence contributive (contributory negligence) : si votre propre imprudence a contribué à la blessure, à quelque degré que ce soit, la défense peut faire obstacle à toute indemnisation. New York applique la négligence comparative pure (pure comparative negligence), qui réduit votre indemnisation à proportion de votre part de responsabilité sans la supprimer. Nous expliquons les conséquences pratiques dans notre article sur [le fonctionnement de la négligence contributive en Virginie et à DC](/fr/negligence-contributive-virginie-et-dc). En résumé : en Virginie et à DC, attendez-vous à ce que la défense consacre autant d'efforts à prouver votre négligence qu'à réfuter la sienne.
+Prouver la négligence de la partie adverse ne représente que la moitié du combat dans deux des juridictions où le cabinet exerce. La Virginie et le District de Columbia appliquent la règle de la négligence contributive (contributory negligence) : si votre propre imprudence a contribué à la blessure, à quelque degré que ce soit, la défense peut faire obstacle à toute indemnisation. DC applique une règle moins sévère lorsqu'un véhicule à moteur heurte un piéton, un cycliste ou un motocycliste. New York applique la négligence comparative (comparative negligence), qui réduit votre indemnisation à proportion de votre part de responsabilité. Toutefois, dans la plupart des actions pour blessures dans un accident de la route introduites à compter du 26 mai 2026, New York exclut toute indemnisation [lorsque votre part est supérieure](https://www.nysenate.gov/legislation/laws/CVP/1411) à celle des personnes que vous poursuivez. Nous expliquons les conséquences pratiques dans notre article sur [le fonctionnement de la négligence contributive en Virginie et à DC](/fr/negligence-contributive-virginie-et-dc). En résumé : en Virginie et à DC, attendez-vous à ce que la défense consacre autant d'efforts à prouver votre négligence qu'à réfuter la sienne.
 
 ## La négligence per se et les défendeurs particuliers
 
-Il arrive qu'une loi fixe elle-même la norme de prudence. Lorsqu'un conducteur enfreint une règle de circulation destinée à protéger des personnes comme vous, et que cette infraction cause le type de dommage que la règle visait à prévenir, les tribunaux considèrent dans de nombreuses situations que l'infraction prouve à elle seule le manquement. C'est ce qu'on appelle la négligence per se (negligence per se). Elle ne suffit pas à gagner le procès, car le lien de causalité et le préjudice doivent encore être prouvés, mais elle simplifie la démonstration du manquement. Les dossiers d'accidents de la route en dépendent souvent, d'où l'importance de la contravention mentionnée dans le rapport de police. Notre [équipe spécialisée dans les accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents) examine le rapport précisément pour ce type de détail.
+Il arrive qu'une loi fixe elle-même la norme de prudence. Lorsqu'un conducteur enfreint une règle de circulation destinée à protéger des personnes comme vous, et que cette infraction cause le type de dommage que la règle visait à prévenir, les tribunaux considèrent dans de nombreuses situations que l'infraction prouve à elle seule le manquement. C'est ce qu'on appelle la négligence per se (negligence per se). Elle ne suffit pas à gagner le procès, car le lien de causalité et le préjudice doivent encore être prouvés, mais elle simplifie la démonstration du manquement. Les dossiers d'accidents de la route en dépendent souvent, et l'issue d'une contravention compte donc beaucoup. En Virginie, par exemple, si un conducteur plaide coupable pour l'infraction, ce plaidoyer [peut servir de preuve](https://law.lis.virginia.gov/vacode/title8.01/chapter14/section8.01-418/) dans l'affaire de préjudice corporel, et cela vaut aussi pour le vôtre. Notre [équipe chargée des accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents) examine le rapport d'accident et toute contravention précisément pour ce type de détail.
 
 Les actions contre des entités publiques, des hôpitaux et des transporteurs commerciaux comportent chacune leurs particularités, comme des délais de notification plus courts ou des exigences de certification par un expert, et c'est pourquoi la nature du défendeur oriente la stratégie dès le premier jour.
 
@@ -62,7 +63,7 @@ Les actions contre des entités publiques, des hôpitaux et des transporteurs co
 
 Notez ce qui s'est passé tant que vos souvenirs sont frais. Relevez le nom des témoins. Photographiez tout, y compris vos blessures au fil de leur évolution. Consultez un médecin et décrivez chaque symptôme. Conservez chaque facture et chaque document. Puis demandez conseil avant de faire une déclaration enregistrée auprès d'un assureur, quel qu'il soit, car c'est dans cette déclaration que la défense cherchera l'élément que vous ne pourrez pas prouver.
 
-Si vous ne savez pas si les faits à l'origine de votre blessure suffisent à fonder une action pour négligence, une consultation avec Capitol Law Partners permet de déterminer quels éléments sont solides et lesquels doivent être renforcés. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous ne savez pas si les faits à l'origine de votre blessure suffisent à fonder une action pour négligence, une consultation à notre bureau de [Washington, DC](/fr/locations/washington-dc) ou de [New York](/fr/locations/new-york) permet de déterminer quels éléments sont solides et lesquels doivent être renforcés. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

@@ -11,6 +11,7 @@ tags:
   - Investor Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-12T15:59:38.863-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "E-2 vs L-1A for U.S. Expansion: Which Visa Fits?"
   description: >-
@@ -24,19 +25,19 @@ The E-2 vs L-1A question comes up whenever a foreign company or founder opens a 
 
 ## What each visa requires
 
-The E-2 requires that you, and at least 50 percent of the U.S. company's ownership, hold the nationality of a country with a qualifying treaty. The company must receive a substantial investment that is committed and at risk, it must be a real operating business that is not marginal, and you must be coming to develop and direct it. No prior employment abroad is required. Employees who share the treaty nationality can join you in executive, supervisory, or essential roles.
+The E-2 requires that you, and at least 50 percent of the U.S. company's ownership, hold the nationality of the same country, one with a [qualifying treaty](https://fam.state.gov/FAM/09FAM/09FAM040209.html#M402_9_10). The company must receive a substantial investment that is committed and at risk, it must be a real operating business that is not marginal, and you must be coming to develop and direct it. No prior employment abroad is required. Employees who share the treaty nationality can join you in executive, supervisory, or essential roles.
 
-The L-1A requires a parent, subsidiary, affiliate, or branch relationship between the foreign employer and the U.S. company. The transferee must have worked for the foreign company for at least one continuous year within the three years before the petition, in an executive, managerial, or specialized knowledge capacity, and must fill an executive or managerial role in the United States. Nationality does not matter, and there is no investment threshold. The employer files Form I-129 with USCIS. Our [investor and treaty visa overview](/practice-area/key-services/investor-and-treaty-visas) places both alongside the other routes.
+The L-1A requires a parent, subsidiary, affiliate, or branch relationship between the foreign employer and the U.S. company. The transferee must have worked for the foreign company for at least one continuous year within the three years before the petition, in an executive, managerial, or specialized knowledge capacity (for a new office, only executive or managerial work counts), and must fill an executive or managerial role in the United States. No treaty nationality is needed (although a [presidential proclamation](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm) suspends visas for nationals of certain countries), and there is no investment threshold. The employer files Form I-129 with USCIS. Our [investor and treaty visa overview](/practice-area/key-services/investor-and-treaty-visas) places both alongside the other routes.
 
 ## The new office problem
 
-For a company opening its first U.S. location, the L-1A has a special set of new office rules. The initial approval is limited to one year. The company must show it has secured physical premises, and that the U.S. operation will support an executive or managerial position within that first year. At the extension, USCIS looks for real staff, real revenue, and a manager who manages rather than performs the day-to-day work. Many new office extensions draw Requests for Evidence on exactly that point.
+For a company opening its first U.S. location, the L-1A has a special set of new office rules. The initial approval is limited to one year. [The company must show](https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager) that it has secured physical premises, that the transferee spent the year abroad as an executive or manager, and that the U.S. operation will support an executive or managerial position within that first year. At the extension, USCIS looks for real staff, real revenue, and a manager who manages rather than performs the day-to-day work. An extension can fail on exactly that point, and USCIS may [deny it without first asking](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards) for missing evidence.
 
-The E-2 has no equivalent one-year test. A new E-2 business must be operating or about to operate, and the business plan has to show growth beyond marginality, generally within five years. Each admission lasts two years. For a founder building slowly, that longer runway can make a real difference. Our guide to [what an E-2 business plan should include](/e-2-visa-business-plan-requirements) explains how that growth is shown.
+The E-2 has no equivalent one-year test. A new E-2 business must be operating or about to operate, and the business plan has to show growth beyond marginality, generally within five years. Each admission is for up to two years. For a founder building slowly, that longer runway can make a real difference. Our guide to [what an E-2 business plan should include](/e-2-visa-business-plan-requirements) explains how that growth is shown.
 
 ## Duration, renewals, and intent
 
-The L-1A has a hard limit: seven years total in L-1A status. The E-2 has no cap; you can renew as long as the business qualifies.
+The L-1A has a hard limit: seven years in total, and earlier time working in L-1B or H status counts toward it. The E-2 has no cap; you can renew as long as the business qualifies.
 
 The intent rules run the other way. The L-1 is a dual intent visa, so filing a green card petition does not undermine your status. The E-2 requires an intent to depart when status ends. That does not prevent a green card case, but it requires more careful timing of filings and travel.
 
@@ -46,9 +47,9 @@ Both visas let spouses work incident to status, with the I-94 annotated to show 
 
 ## Green card paths
 
-The L-1A lines up directly with the EB-1C green card for multinational managers and executives. The requirements are close to identical, no labor certification is needed, and dual intent makes the transition smooth. For many companies, that alone decides the question. Our [L-1A intracompany transfer visa](/practice-area/key-services/l-1a-visa) page covers that pairing.
+The L-1A lines up directly with the EB-1C green card for multinational managers and executives. The requirements are similar, although the EB-1C always needs an executive or managerial year abroad and a U.S. company that has done business for at least a year (a foreign company's U.S. branch cannot file). No labor certification is needed, and dual intent lets you pursue the green card while you hold L-1A status. For many companies, that decides the question. Approval is still discretionary, though, and a [May 2026 USCIS memo](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) says that holding a dual intent status is not enough alone. Our [L-1A intracompany transfer visa](/practice-area/key-services/l-1a-visa) page covers that pairing.
 
-An E-2 holder can also reach the EB-1C if the U.S. company is related to a foreign company where the investor worked as a manager. Otherwise, E-2 investors usually look to the EB-2 National Interest Waiver or the EB-5.
+An E-2 holder can also reach the EB-1C if the U.S. company is related to a foreign company where the investor worked as an executive or manager for at least one year in the three years before coming to the United States. Otherwise, E-2 investors usually look to the EB-2 National Interest Waiver or the EB-5.
 
 ## E-2 or L-1A: which fits your expansion
 

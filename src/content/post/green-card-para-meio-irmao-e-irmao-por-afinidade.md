@@ -12,6 +12,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/ellis-island-hall-flag.jpg
 publishDate: 2026-10-11T13:11:35.676-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green Card para Meio-Irmão e Irmão por Afinidade: Regras"
   description: >-
@@ -29,27 +30,27 @@ A seção 203(a)(4) da INA concede a quarta preferência familiar aos irmãos e 
 
 ## Green card para meio-irmão: um genitor em comum
 
-O caso de green card para meio-irmão é simples quando o genitor em comum é a mãe. Duas certidões de nascimento com o nome da mesma mulher provam o vínculo, e o USCIS não precisa de mais nada sobre a filiação.
+O caso de green card para meio-irmão é mais simples quando o genitor em comum é a mãe. Duas certidões de nascimento com o nome da mesma mulher provam o vínculo, e o USCIS em geral não precisa de mais nada sobre a filiação.
 
-Quando o genitor em comum é o pai, cada um de vocês precisa se qualificar como filho dele. O filho nascido dentro do casamento com ele se qualifica automaticamente, então inclua a certidão de casamento dele com cada mãe e os registros de divórcio ou óbito que mostram que os casamentos terminaram em sequência. O filho nascido fora do casamento só se qualifica se o pai o legitimou antes dos 18 anos ou se existiu uma relação genuína de pai e filho (bona fide) antes de o filho completar 21 anos: sustento financeiro, moradia em comum, correspondência, o nome do pai em registros escolares ou médicos. Se um de vocês nasceu fora do casamento e essas provas são fracas, a petição emperra. Um exame de DNA entre os dois irmãos pode provar o pai em comum quando os documentos não conseguem, e os consulados às vezes o sugerem por iniciativa própria.
+Quando o genitor em comum é o pai, cada um de vocês precisa se qualificar como filho dele. O filho nascido dentro do casamento com ele se qualifica automaticamente, então inclua a certidão de casamento dele com cada mãe e os registros de divórcio ou óbito que mostram que os casamentos terminaram em sequência. O filho nascido fora do casamento só se qualifica se o pai o legitimou antes dos 18 anos ou se existiu uma relação genuína de pai e filho (bona fide) antes de o filho completar 21 anos: sustento financeiro, moradia em comum, correspondência, o nome do pai em registros escolares ou médicos. Se um de vocês nasceu fora do casamento e essas provas são fracas, o USCIS pode negar a petição. Quando os documentos não bastam para comprovar o vínculo biológico, os oficiais que pedem mais provas agora devem [sugerir um exame de DNA](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-DNAEvidence.pdf), que é voluntário. Um resultado compatível não substitui o resto: para o filho nascido fora do casamento que não foi legitimado, [o regulamento](https://www.law.cornell.edu/cfr/text/8/204.2) exige uma relação real de pai e filho, não apenas o vínculo biológico.
 
 ## Irmãos por afinidade: a regra do casamento antes dos 18 anos
 
-Irmãos por afinidade não têm nenhum laço de sangue. O vínculo é um casamento: o seu genitor se casou com o genitor do seu irmão por afinidade, o que fez dele enteado do seu genitor. Pela seção 101(b)(1)(B), o enteado só conta como filho se o casamento ocorreu antes de ele completar 18 anos. Assim, a petição de green card para irmão por afinidade funciona quando o casamento aconteceu antes do aniversário de 18 anos do seu irmão por afinidade (a idade do peticionário no casamento é irrelevante, porque o peticionário é filho biológico do genitor em comum). As provas são a certidão de casamento dos pais, a prova de que os casamentos anteriores de cada genitor terminaram e as duas certidões de nascimento.
+Irmãos por afinidade não têm nenhum laço de sangue. O vínculo é um casamento: o seu genitor se casou com o genitor do seu irmão por afinidade, o que fez de cada um de vocês enteado do genitor do outro. Pela seção 101(b)(1)(B), o enteado só conta como filho se o casamento ocorreu antes de ele completar 18 anos. Assim, a petição de green card para irmão por afinidade funciona quando pelo menos um de vocês tinha menos de 18 anos no dia do casamento: essa pessoa conta como filho do genitor biológico do outro, e assim vocês dois têm um genitor em comum nos termos da lei. As provas são a certidão de casamento dos pais, a prova de que os casamentos anteriores de cada genitor terminaram e as duas certidões de nascimento.
 
-Se os pais se divorciaram depois, ou se o genitor em comum faleceu, o vínculo por afinidade não termina necessariamente. O BIA reconhece que o vínculo entre irmãos por afinidade pode continuar quando a relação familiar de fato continuou, e o USCIS examina a história real. Reúna provas de contato contínuo antes do protocolo. A mesma regra rege as petições para enteados, que tratamos em nosso artigo sobre [como patrocinar o green card de um enteado](/pt/green-card-para-enteado-requisitos).
+Se o casamento terminou depois por divórcio ou morte, o vínculo por afinidade não termina necessariamente. O BIA [decidiu](https://www.justice.gov/sites/default/files/eoir/legacy/2012/08/14/2882.pdf) que irmãos por afinidade continuam a se qualificar se a relação familiar entre eles de fato continuou, e o USCIS examina a história real. Reúna provas de contato contínuo antes do protocolo. A mesma regra rege as petições para enteados, que tratamos em nosso artigo sobre [como patrocinar o green card de um enteado](/pt/green-card-para-enteado-requisitos).
 
 ## Irmãos adotivos
 
 O irmão adotivo se qualifica se a adoção cumpriu as regras para filho adotivo: adoção concluída antes de a criança completar 16 anos (ou antes dos 18 anos, no caso do irmão biológico de uma criança adotada antes dos 16 pelos mesmos pais), mais dois anos de guarda legal e dois anos de convivência com o genitor adotivo. A sentença, uma decisão de guarda e registros de residência, como matrícula escolar ou contratos de locação, sustentam o caso.
 
-A adoção também muda o lado biológico da família. A lei retira dos pais biológicos os benefícios imigratórios obtidos por meio de um filho adotado, e petições entre um filho adotado e seus irmãos biológicos levantam questões que merecem uma análise cuidadosa antes de qualquer protocolo.
+A adoção também muda o lado biológico da família. A lei retira dos pais biológicos os benefícios imigratórios obtidos por meio de um filho adotado, e o BIA [decidiu](https://www.justice.gov/sites/default/files/eoir/legacy/2014/07/25/3351.pdf) que quem se qualificou como filho adotado segundo essas regras não pode fazer a petição para um irmão biológico. Se é o irmão biológico que quer fazer a petição para o adotado, peça uma análise do caso antes de qualquer protocolo.
 
 ## Problemas de prova e como resolvê-los
 
 - Nomes diferentes entre certidões: acrescente certidões de casamento, ordens judiciais ou declarações juramentadas explicativas e peça ao registro civil uma certidão retificada, se houver.
 - Certidão de nascimento registrada anos depois: combine-a com provas secundárias produzidas na época (registros de batismo, escolares ou médicos) e uma declaração de inexistência se o registro original não tiver o assento.
-- Pai não indicado na certidão de nascimento: registros de legitimação, reconhecimento de paternidade, provas do vínculo ou exame de DNA.
+- Pai não indicado na certidão de nascimento: registros de legitimação, reconhecimento de paternidade ou provas da relação, com exame de DNA como reforço.
 - Vários casamentos do genitor em comum: todas as sentenças de divórcio e certidões de óbito, em ordem, para que o USCIS veja que cada casamento era válido.
 - Registros de países em que a Reciprocity Schedule do Departamento de Estado indica que as certidões não são confiáveis: espere um exame mais rigoroso e apresente as provas secundárias desde o início.
 

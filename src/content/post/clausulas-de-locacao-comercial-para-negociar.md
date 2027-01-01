@@ -11,6 +11,7 @@ tags:
   - Commercial Real Estate
 image: ~/assets/images/practice-areas/keys-in-door.jpg
 publishDate: 2026-10-03T15:19:06.577-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Locação comercial: cláusulas que o locatário deve negociar"
   description: >-
@@ -44,14 +45,14 @@ A cláusula de cessão decide se você pode vender o seu negócio. O formulário
 
 ## Inadimplemento, fiança e os remédios do locador
 
-Por fim, leia a seção de inadimplemento como se um dia você fosse estar nela. O locatário deve receber notificação por escrito e ter um prazo para sanar a falha antes que um inadimplemento financeiro se torne um evento de inadimplemento, um prazo maior para inadimplementos não financeiros e nenhum vencimento antecipado de todos os aluguéis futuros sem crédito pelo que o locador obtiver com uma nova locação. A fiança pessoal (personal guaranty) é o pedido habitual do locador a um negócio novo, e o seu alcance é negociável; o nosso texto sobre [fiança pessoal em locação comercial](/pt/fianca-pessoal-em-locacao-comercial) descreve os tetos e as cláusulas de redução progressiva (burn-off) que os locadores aceitam. Mais dois itens merecem atenção antes da assinatura:
+Por fim, leia a seção de inadimplemento como se um dia você fosse estar nela. O locatário deve receber notificação por escrito e ter um prazo para sanar a falha antes que um inadimplemento financeiro se torne um evento de inadimplemento, um prazo maior para inadimplementos não financeiros e nenhum vencimento antecipado de todos os aluguéis futuros sem crédito pelo que o locador obtiver com uma nova locação. Peça também que o locador fique obrigado a procurar um novo locatário: na [Virginia](https://www.vacourts.gov/static/opinions/opncavwp/0463234.pdf) e em [New York](https://www.law.cornell.edu/nyctap/I95_0280.htm), em regra ele não tem esse dever quando um locatário comercial sai antes do prazo, salvo se o contrato disser o contrário. A fiança pessoal (personal guaranty) é o pedido habitual do locador a um negócio novo, e o seu alcance é negociável; o nosso texto sobre [fiança pessoal em locação comercial](/pt/fianca-pessoal-em-locacao-comercial) descreve os tetos e as cláusulas de redução progressiva (burn-off) que os locadores aceitam. Mais dois itens merecem atenção antes da assinatura:
 
 - um acordo de subordinação, não perturbação e reconhecimento (subordination, non-disturbance, and attornment agreement) com o credor do locador, para que uma execução hipotecária não extinga o seu contrato;
 - uma cláusula de realocação que, se não puder ser excluída, limite as mudanças a espaços equivalentes, por conta do locador e com aviso prévio adequado.
 
 O aluguel por permanência após o término do contrato (holdover), as condições da caução e o direito do locador de entrar no imóvel completam a lista. Cada um desses pontos é rotina para o advogado do locador e sai caro para o locatário que assinou sem ler. A nossa equipe de [contratos e negociações imobiliárias](/pt/practice-area/key-services/real-estate-contracts-and-negotiations) revisa o formulário do locador com base nesta lista antes de a LOI ser finalizada, enquanto o locador ainda espera negociar.
 
-Se você recebeu um contrato padrão ou uma carta de intenção para um espaço comercial, uma consulta com a Capitol Law Partners pode identificar quais cláusulas pressionar antes de você se comprometer. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você recebeu um contrato padrão ou uma carta de intenção para um espaço comercial, uma consulta no nosso [escritório de Herndon, Virginia](/pt/locations/herndon-va) pode identificar quais cláusulas pressionar antes de você se comprometer. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

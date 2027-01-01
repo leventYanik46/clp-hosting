@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-12T09:44:34.042-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Avaliação de riscos jurídicos: etapas e resultados"
   description: >-
@@ -30,7 +31,7 @@ O escopo depende do que você faz e de onde faz. Uma empresa de software que ven
 
 - Pessoa jurídica e governança: situação regular (good standing), relatórios anuais, registros em cada estado onde você opera, registros atualizados de participação societária e acordos operacionais (operating agreements) ou acordos de acionistas assinados.
 - Contratos: seus termos com clientes, os principais contratos com fornecedores, locações e qualquer contrato com exclusividade, renovação automática, responsabilidade ilimitada ou garantia pessoal.
-- Trabalhista: classificação dos trabalhadores, práticas de salário e jornada (wage and hour), registros do Formulário I-9, políticas do manual do funcionário, cláusulas restritivas (restrictive covenants) e o status de visto dos trabalhadores patrocinados.
+- Trabalhista: classificação dos trabalhadores (um [novo teste federal](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking) vale para a lei federal de salário e jornada a partir de 22 de janeiro de 2027, e os testes estaduais continuam valendo), práticas de salário e jornada (wage and hour), registros do Formulário I-9, políticas do manual do funcionário, cláusulas restritivas (restrictive covenants) e o status de visto dos trabalhadores patrocinados.
 - Dados e privacidade: quais dados pessoais você coleta, se a sua política de privacidade corresponde ao que você realmente faz e como você responderia a um vazamento de dados.
 - Regulação setorial: licenças, alvarás e normas de órgãos reguladores específicas da sua área.
 - Propriedade intelectual: quem é o titular do código, da marca e do conteúdo de que o seu negócio depende.
@@ -52,7 +53,7 @@ Cada obrigação é comparada com a prática atual. Uma lacuna pode ser um regis
 Cada lacuna recebe uma pontuação em dois eixos: a probabilidade de causar um problema e quanto custaria se causasse, somando multas, indenizações, negócios perdidos e tempo da gestão. Algumas equipes usam um mapa de calor simples. A classificação importa mais do que o formato, porque transforma uma lista longa em um plano.
 
 ### 5. Plano de correção
-O resultado é um plano priorizado: o que corrigir, quem é o responsável e até quando. As vitórias rápidas, como entregar um relatório anual atrasado ou incluir uma cláusula de limitação de responsabilidade no seu modelo de contrato, vêm primeiro. Projetos maiores, como reconstruir um programa de privacidade ou reclassificar prestadores de serviços, recebem um cronograma e um orçamento.
+O resultado é um plano priorizado: o que corrigir, quem é o responsável e até quando. As vitórias rápidas, como entregar um relatório anual atrasado ou incluir uma cláusula de limitação de responsabilidade no seu modelo de contrato, vêm primeiro. Projetos maiores, como reconstruir um programa de privacidade, recebem um cronograma e um orçamento. Prestadores de serviços classificados incorretamente e horas extras não pagas devem ficar perto do topo da lista, mesmo que a correção seja grande, porque o valor que você deve pode crescer a cada folha de pagamento.
 
 ## Quem deve conduzir a avaliação e por que o sigilo importa
 

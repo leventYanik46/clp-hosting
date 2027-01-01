@@ -11,6 +11,7 @@ tags:
   - Negligence
 image: ~/assets/images/practice-areas/stethoscope-medical-form.jpg
 publishDate: 2026-10-13T09:07:14.892-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Proving Negligence in a Personal Injury Claim"
   description: >-
@@ -38,7 +39,7 @@ Damages means you suffered a real loss: medical bills, lost income, pain, or a l
 
 Our [personal injury practice](/practice-area/personal-injury-law) starts every case by mapping the evidence against these four elements, because that is exactly what the adjuster and, later, the jury will do.
 
-- Duty and breach: the police crash report, incident reports, surveillance footage, photographs of the scene and the hazard, witness statements, maintenance logs, and any code or regulation the defendant ignored.
+- Duty and breach: the police crash report (a good source of names and facts, although Virginia [does not allow it as evidence at trial](https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-379/)), incident reports, surveillance footage, photographs of the scene and the hazard, witness statements, maintenance logs, and any code or regulation the defendant ignored.
 - Causation: medical records that document the complaint on the first visit, imaging, the treating physician's notes linking the condition to the event, and, when needed, a retained expert.
 - Damages: itemized bills, pay stubs and employer letters, a treatment timeline, and your own notes on how the injury changed daily life.
 
@@ -50,11 +51,11 @@ Three patterns show up repeatedly. First, gaps in treatment. If you waited a mon
 
 ## Fault rules in Virginia, DC, and New York
 
-Proving the other side was negligent is only half the fight in two of the firm's jurisdictions. Virginia and the District of Columbia follow contributory negligence: if your own carelessness contributed to the injury in any degree, the defense can bar your recovery entirely. New York follows pure comparative negligence, which reduces your award by your share of fault but does not eliminate it. We explain the practical consequences in our post on [how contributory negligence works in Virginia and DC](/contributory-negligence-virginia-dc-explained). The short version: in Virginia and DC, expect the defense to put as much effort into proving your negligence as into disproving its own.
+Proving the other side was negligent is only half the fight in two of the firm's jurisdictions. Virginia and the District of Columbia follow contributory negligence: if your own carelessness contributed to the injury in any degree, the defense can bar your recovery entirely. DC applies a milder rule when a motor vehicle hits someone on foot, on a bicycle, or on a motorcycle. New York follows comparative negligence, which reduces your award by your share of fault. In most car-crash injury suits started on or after May 26, 2026, however, New York bars recovery [when your share is greater](https://www.nysenate.gov/legislation/laws/CVP/1411) than that of the people you are suing. We explain the practical consequences in our post on [how contributory negligence works in Virginia and DC](/contributory-negligence-virginia-dc-explained). The short version: in Virginia and DC, expect the defense to put as much effort into proving your negligence as into disproving its own.
 
 ## Negligence per se and special defendants
 
-Sometimes a statute sets the standard of care. When a driver violates a traffic law designed to protect people like you, and the violation causes the kind of harm the law was meant to prevent, courts in many situations treat the violation itself as proof of breach. This is called negligence per se. It does not win the case by itself, because causation and damages still have to be proved, but it simplifies the breach argument. Crash cases often turn on it, which is why the citation on the police report matters so much. Our [car, truck, and motorcycle accident team](/practice-area/key-services/car-truck-and-motorcycle-accidents) reviews the report for exactly this kind of detail.
+Sometimes a statute sets the standard of care. When a driver violates a traffic law designed to protect people like you, and the violation causes the kind of harm the law was meant to prevent, courts in many situations treat the violation itself as proof of breach. This is called negligence per se. It does not win the case by itself, because causation and damages still have to be proved, but it simplifies the breach argument. Crash cases often turn on it, so it matters how a traffic ticket ended. In Virginia, for example, a driver's guilty plea to the ticket [can be used as evidence](https://law.lis.virginia.gov/vacode/title8.01/chapter14/section8.01-418/) in the injury case, and that includes yours. Our [car, truck, and motorcycle accident team](/practice-area/key-services/car-truck-and-motorcycle-accidents) reviews the crash report and any ticket for exactly this kind of detail.
 
 Cases against government entities, hospitals, and commercial carriers each have their own wrinkles, such as shorter notice deadlines or expert certification requirements, which is why the type of defendant shapes the strategy from day one.
 
@@ -62,7 +63,7 @@ Cases against government entities, hospitals, and commercial carriers each have 
 
 Write down what happened while it is fresh. Get the names of witnesses. Photograph everything, including your injuries as they change over time. See a doctor and describe every symptom. Keep every bill and every record. Then get advice before you give a recorded statement to anyone's insurer, because that statement is where the defense will look for the element you cannot prove.
 
-If you are unsure whether the facts of your injury add up to a negligence claim, a consultation with Capitol Law Partners can tell you which elements are solid and which need work. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If you are unsure whether the facts of your injury add up to a negligence claim, a consultation at our [Washington, DC](/locations/washington-dc) or [New York](/locations/new-york) office can tell you which elements are solid and which need work. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

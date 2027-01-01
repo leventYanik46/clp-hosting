@@ -11,6 +11,7 @@ tags:
   - IP Strategy
 image: ~/assets/images/practice-areas/gavel-scales-law-book.jpg
 publishDate: 2026-09-26T10:06:01.137-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Erreurs de PI fréquentes des startups et leurs solutions"
   description: >-
@@ -26,25 +27,25 @@ Les erreurs de propriété intellectuelle qui pénalisent les jeunes entreprises
 
 ### Aucune cession de PI par les fondateurs
 
-Le code, les maquettes et les plans créés avant la constitution de la société appartiennent aux personnes qui les ont créés. Si un cofondateur part sans avoir cédé ce travail à la société, il peut ensuite revendiquer des droits sur le produit. La solution, à la constitution, est une cession de PI par les fondateurs signée en même temps que le contrat de souscription d'actions (stock purchase agreement). Plus tard, la solution est une cession confirmative, qui dépend de la coopération du fondateur parti et peut avoir un prix. Notre article sur [la titularité de la PI créée par les salariés et les prestataires](/fr/qui-detient-propriete-intellectuelle-salaries-prestataires) présente les règles par défaut qui s'appliquent lorsque rien n'a été signé.
+Le code, les maquettes et les plans créés avant la constitution de la société appartiennent généralement aux personnes qui les ont créés, ou à l'employeur pour lequel elles travaillaient à ce moment-là. Si un cofondateur part sans avoir cédé ce travail à la société, il peut ensuite revendiquer des droits sur le produit. La solution, à la constitution, est une cession de PI par les fondateurs signée en même temps que le contrat de souscription d'actions (stock purchase agreement). Plus tard, la solution est une cession confirmative, qui dépend de la coopération du fondateur parti et peut avoir un prix. Notre article sur [la titularité de la PI créée par les salariés et les prestataires](/fr/qui-detient-propriete-intellectuelle-salaries-prestataires) présente les règles par défaut qui s'appliquent lorsque rien n'a été signé.
 
 ### Des prestataires sans clause de cession
 
-Une agence ou un freelance qui développe votre application, votre logo ou votre site web est titulaire du droit d'auteur, sauf si un accord écrit le transfère. Un bon de commande et une facture ne transfèrent rien. Chaque contrat de prestation doit comporter une cession des livrables rédigée au présent ainsi qu'une clause de confidentialité. Pour les travaux passés, demandez au prestataire de signer une courte cession confirmative tant que la relation est encore cordiale.
+Une agence ou un freelance qui développe votre application, votre logo ou votre site web est titulaire du droit d'auteur, sauf si un accord écrit et signé le transfère. Un bon de commande et une facture ne transfèrent rien. Chaque contrat de prestation doit comporter une cession des livrables rédigée au présent ainsi qu'une clause de confidentialité. Pour les travaux passés, demandez au prestataire de signer une courte cession confirmative tant que la relation est encore cordiale.
 
 ## Les erreurs de marque
 
 ### Choisir un nom sans recherche d'antériorités
 
-Les fondateurs choisissent un nom, achètent le nom de domaine, font imprimer les produits dérivés, et n'apprennent qu'ensuite qu'une société d'un secteur voisin détient un enregistrement fédéral pour un signe similaire au point de prêter à confusion. Résultat : un changement de marque forcé, alors que la marque commençait à signifier quelque chose. Une recherche d'antériorités avant de s'engager coûte une fraction de ce prix. La page consacrée à la [recherche d'antériorités et à l'avis de disponibilité de marque](/fr/practice-area/key-services/trademark-search-and-clearance) décrit ce que couvre une recherche sérieuse, au-delà d'une rapide consultation de la base de données de l'USPTO.
+Les fondateurs choisissent un nom, achètent le nom de domaine, font imprimer les produits dérivés, et n'apprennent qu'ensuite qu'une société d'un secteur voisin détient un enregistrement fédéral pour un signe similaire au point de prêter à confusion. Résultat, bien souvent : un changement de marque forcé, alors que la marque commençait à signifier quelque chose. Une recherche d'antériorités avant de s'engager coûte une fraction de ce prix. La page consacrée à la [recherche d'antériorités et à l'avis de disponibilité de marque](/fr/practice-area/key-services/trademark-search-and-clearance) décrit ce que couvre une recherche sérieuse, au-delà d'une rapide consultation de la base de données de l'USPTO.
 
 ### Tarder à déposer
 
-Aux États-Unis, les droits de marque naissent de l'usage, mais une demande fédérale fixe une date de priorité valable sur tout le territoire et constitue le document que demandent acquéreurs et investisseurs. Une demande fondée sur l'intention d'usage (intent-to-use) peut être déposée avant le lancement. Les entreprises qui attendent après le lancement risquent de se faire devancer par quelqu'un qui a vu l'annonce du produit.
+Aux États-Unis, les droits de marque naissent de l'usage, mais une demande fédérale fixe une date de priorité valable sur tout le territoire, si la marque est finalement enregistrée, et constitue le document que demandent acquéreurs et investisseurs. Une demande fondée sur l'intention d'usage (intent-to-use) peut être déposée avant le lancement. Les entreprises qui attendent après le lancement risquent de se faire devancer par quelqu'un qui a vu l'annonce du produit.
 
 ### Déposer au mauvais nom
 
-Les demandes déposées au nom personnel d'un fondateur, d'une entité antérieure ou d'une société mère étrangère soulèvent des questions de titularité que la due diligence relèvera. La société exploitante doit être le déposant, et tout transfert doit être inscrit auprès de l'USPTO, avec une cession de la clientèle attachée à la marque (goodwill).
+Les demandes déposées au nom personnel d'un fondateur, d'une entité antérieure ou d'une société mère étrangère soulèvent des questions de titularité que la due diligence relèvera, et certaines ne peuvent pas être réparées. Une demande déposée par une personne qui n'était pas titulaire de la marque à la date du dépôt [est nulle](https://www.govinfo.gov/link/cfr/37/2?sectionnum=71&year=mostrecent), et la céder ensuite à la société ne la sauve pas. La société exploitante doit normalement être le déposant, car c'est elle qui contrôle la qualité de ce qui est vendu sous ce nom. Le transfert ultérieur d'un enregistrement valable doit être inscrit auprès de l'USPTO, avec une cession de la clientèle attachée à la marque (goodwill). Une demande fondée sur l'intention d'usage [ne peut généralement pas être cédée](https://www.law.cornell.edu/uscode/text/15/1060) avant le dépôt de la preuve d'usage, sauf à un successeur de l'activité du déposant, et cette activité doit déjà être en cours.
 
 ## Les erreurs liées aux logiciels et aux contenus
 
@@ -54,17 +55,17 @@ Les développeurs intègrent des bibliothèques sans vérifier la licence. Les l
 
 ### Ne pas enregistrer le droit d'auteur sur les actifs essentiels
 
-Le droit d'auteur (copyright) est automatique, mais l'enregistrement est obligatoire avant d'agir en justice pour une œuvre américaine et ouvre l'accès aux dommages-intérêts légaux (statutory damages) et au remboursement des honoraires d'avocat. Enregistrer la base de code principale, le site web et les contenus clés autour du lancement coûte peu et préserve la possibilité d'agir. Pour les logiciels, les règles de dépôt permettent d'occulter les parties relevant du secret des affaires, comme l'explique notre article sur [l'enregistrement du droit d'auteur pour un logiciel](/fr/enregistrement-droit-auteur-logiciel).
+Le droit d'auteur (copyright) est automatique, mais le Copyright Office doit avoir enregistré ou refusé votre demande avant que vous puissiez agir devant un tribunal fédéral pour une œuvre américaine. Devant ce tribunal, [les dommages-intérêts légaux (statutory damages) et le remboursement des honoraires d'avocat](https://www.law.cornell.edu/uscode/text/17/412) ne sont accessibles que si vous avez enregistré l'œuvre avant le début de la contrefaçon ou dans les trois mois suivant la première publication. Enregistrer la base de code principale, le site web et les contenus clés autour du lancement coûte peu et préserve la possibilité d'agir. Pour les logiciels, les règles de dépôt permettent d'occulter les parties relevant du secret des affaires, comme l'explique notre article sur [l'enregistrement du droit d'auteur pour un logiciel](/fr/enregistrement-droit-auteur-logiciel).
 
 ## Les erreurs de maintien et de défense des droits
 
 ### Laisser expirer les enregistrements
 
-Un enregistrement de marque américain exige une déclaration d'usage continu au titre de la Section 8 entre le cinquième et le sixième anniversaire, puis un renouvellement combiné au titre des Sections 8 et 9 tous les dix ans. Si vous manquez le délai, l'enregistrement est radié. Inscrivez chaque échéance au calendrier le jour où l'enregistrement est délivré, et désignez une personne responsable de ce calendrier. Notre page consacrée à la [gestion de portefeuille de PI](/fr/practice-area/key-services/ip-portfolio-management) décrit la manière dont ce suivi des échéances est assuré.
+Un enregistrement de marque américain exige une déclaration d'usage continu au titre de la Section 8 entre le cinquième et le sixième anniversaire, puis un renouvellement combiné au titre des Sections 8 et 9 entre le neuvième et le dixième anniversaire, et ensuite tous les dix ans. Si vous manquez ce délai et le [délai de grâce de six mois](https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive) qui le suit, l'enregistrement est radié ou expire. Un enregistrement obtenu par le Protocole de Madrid se renouvelle, lui, auprès de l'OMPI, avec une déclaration d'usage distincte auprès de l'USPTO. Inscrivez chaque échéance au calendrier le jour où l'enregistrement est délivré, et désignez une personne responsable de ce calendrier. Notre page consacrée à la [gestion de portefeuille de PI](/fr/practice-area/key-services/ip-portfolio-management) décrit la manière dont ce suivi des échéances est assuré.
 
 ### Ignorer une mise en demeure
 
-Une lettre de mise en demeure (cease and desist letter) dans la boîte de réception est facile à balayer comme un coup de bluff. Certaines le sont. Beaucoup constituent la dernière étape avant le dépôt d'une plainte, et le silence supprime toute chance d'une issue négociée. Lisez notre article sur [ce qu'il faut faire après avoir reçu une mise en demeure](/fr/recu-une-mise-en-demeure-que-faire) avant de décider de ne rien faire.
+Une lettre de mise en demeure (cease and desist letter) dans la boîte de réception est facile à balayer comme un coup de bluff. Certaines le sont. Beaucoup constituent la dernière étape avant l'introduction d'une action en justice, et le silence peut vous faire perdre la chance d'une issue négociée. Lisez notre article sur [ce qu'il faut faire après avoir reçu une mise en demeure](/fr/recu-une-mise-en-demeure-que-faire) avant de décider de ne rien faire.
 
 ### Traiter les informations confidentielles à la légère
 

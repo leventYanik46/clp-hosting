@@ -11,6 +11,7 @@ tags:
   - Humanitarian Relief
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-14T10:51:22.081-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Form I-918 Supplement B: U Vizesi Tasdik Belgesi Rehberi"
   description: >-
@@ -28,7 +29,7 @@ Tasdik yetkilisi sınırlı sayıda olguyu doğrular: dilekçe sahibinin nitelik
 
 ## Tasdik belgesini kimler imzalayabilir
 
-Düzenlemeler, tasdik eden kurumu (certifying agency), nitelikli suç faaliyetinin tespiti, soruşturulması veya kovuşturulmasından sorumlu her türlü federal, eyalet, yerel, kabile veya bölge (territorial) kurumu olarak tanımlar. Buna polis teşkilatları ve şerifler, savcılıklar, hakimler ve geleneksel kolluk kurumu olmamakla birlikte listelenen suçlar üzerinde soruşturma yetkisine sahip kurumlar dahildir: zorla çalıştırma ve yabancı işgücü sözleşmelerinde dolandırıcılık için Çalışma Bakanlığı (Department of Labor) ve eyalet çalışma daireleri, işyerinde cinsel saldırı için Eşit İstihdam Fırsatı Komisyonu (Equal Employment Opportunity Commission) ve çocuk istismarı için çocuk koruma hizmetleri (child protective services). Form, kurumun başı veya kurum başının U vizesi tasdik belgelerini imzalamak üzere görevlendirdiği bir amir tarafından imzalanmalıdır. Tutanağı tutan devriye polisi genellikle imzalayamaz; talebin doğru masaya ulaşması gerekir.
+Düzenlemeler ve form talimatları, tasdik eden kurumu (certifying agency), nitelikli suç faaliyetinin tespiti, soruşturulması veya kovuşturulmasından sorumlu her türlü federal, eyalet, yerel, kabile veya bölge (territorial) kurumu olarak tanımlar. Buna polis teşkilatları ve şerifler, savcılıklar, hakimler ve geleneksel kolluk kurumu olmamakla birlikte listelenen suçlar üzerinde soruşturma yetkisine sahip kurumlar dahildir: zorla çalıştırma ve yabancı işgücü sözleşmelerinde dolandırıcılık için Çalışma Bakanlığı (Department of Labor) ve eyalet çalışma daireleri, işyerinde cinsel saldırı için Eşit İstihdam Fırsatı Komisyonu (Equal Employment Opportunity Commission) ve çocuk istismarı için çocuk koruma hizmetleri (child protective services). Form, [kurumun başı, kurum başının U vizesi tasdik belgelerini imzalamak üzere görevlendirdiği bir amir veya bir hakim](https://www.law.cornell.edu/cfr/text/8/214.14) tarafından imzalanmalıdır. Tutanağı tutan devriye polisi genellikle imzalayamaz; talebin doğru masaya ulaşması gerekir.
 
 ## Altı ay kuralı ve diğer zamanlama tuzakları
 
@@ -48,7 +49,7 @@ Takip de işin bir parçasıdır. Birçok kurum talepleri tek bir koordinatöre 
 
 ## Kurum reddettiğinde veya geciktirdiğinde
 
-Bir kurumun tasdik etmeyi reddetmesine karşı federal bir itiraz yolu yoktur; bu nedenle yapılacak şey başka bir yol bulmaktır. Aynı suçta başka bir kurum da yer almış olabilir: suçlamayı yapan savcılık, koruma kararı veren hakim veya dosya açan çocuk koruma birimi. Olgular, başka bir kurumun soruşturduğu farklı bir nitelikli suçu da destekleyebilir. Birçok eyalet, kurumların tasdik taleplerine belirli bir süre içinde yanıt vermesini zorunlu kılan ve ret gerekçelerini sınırlayan yasalar çıkarmıştır; kurumun böyle bir eyalette olup olmadığını kontrol eder ve uygulanabildiğinde bu yasaya atıf yaparız. Tüm tasdik makamları reddederse U vizesi mümkün olmayabilir, ancak istismarcının ABD vatandaşı veya daimi oturum sahibi olduğu durumlarda [VAWA kapsamında kendi adına başvuru](/tr/vawa-kendi-adina-basvuru-sartlari) dahil başka koruma yolları hiçbir tasdik belgesi gerektirmeyebilir.
+Bir kurumun tasdik etmeyi reddetmesine karşı federal bir itiraz yolu yoktur; bu nedenle yapılacak şey başka bir yol bulmaktır. Aynı suçta başka bir kurum da yer almış olabilir: suçlamayı yapan savcılık, koruma kararı veren hakim veya dosya açan çocuk koruma birimi. Olgular, başka bir kurumun soruşturduğu farklı bir nitelikli suçu da destekleyebilir. Bazı eyaletler, kurumların tasdik taleplerine belirli bir süre içinde yanıt vermesini zorunlu kılan yasalar çıkarmıştır. [Virginia yasası](https://law.lis.virginia.gov/vacode/title9.1/chapter15/section9.1-1501/) genel olarak 120 gün, mağdur sınır dışı etme sürecindeyse veya gözaltındaysa 21 iş günü süre tanır ve ret hâlinde yazılı açıklama yapılmasını gerektirir. Kurumun böyle bir eyalette olup olmadığını kontrol eder ve uygulanabildiğinde bu yasaya atıf yaparız. Tüm tasdik makamları reddederse U vizesi mümkün olmayabilir, ancak istismarcının ABD vatandaşı veya daimi oturum sahibi olduğu durumlarda [VAWA kapsamında kendi adına başvuru](/tr/vawa-kendi-adina-basvuru-sartlari) dahil başka koruma yolları hiçbir tasdik belgesi gerektirmeyebilir.
 
 ## Yardımcı olma yükümlülüğü imzadan sonra da sürer
 

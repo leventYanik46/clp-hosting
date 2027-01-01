@@ -11,6 +11,7 @@ tags:
   - Compliance
 image: ~/assets/images/practice-areas/scales-attorney-desk.jpg
 publishDate: 2026-10-03T10:47:04.864-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Programa de cumplimiento para pequeñas empresas: claves"
   description: >-
@@ -22,21 +23,21 @@ seo:
 ---
 Un programa de cumplimiento para pequeñas empresas no necesita un departamento de cumplimiento. Necesita un responsable designado, reglas escritas para sus riesgos reales, una capacitación que la gente recuerde, una forma segura de plantear problemas y la costumbre de corregir lo que se encuentra. Son las mismas piezas que los fiscales federales y los reguladores buscan en una empresa grande. La diferencia es la escala: una empresa de 40 personas puede cubrirlas con unas cuantas políticas, un gerente que rinda cuentas y una capacitación anual breve.
 
-¿Por qué ocuparse de esto antes de que algo salga mal? Porque un programa que funciona cambia el resultado cuando algo sí sale mal. Detecta los problemas antes, sirve como prueba de buena fe si una agencia toca a la puerta y responde las preguntas sobre cumplimiento que clientes, prestamistas e inversionistas ahora incluyen en sus cuestionarios. Nuestra práctica de [cumplimiento legal y gestión de riesgos](/es/practice-area/key-services/risk-management-and-legal-compliance) diseña estos programas para empresas que ya superaron la etapa de las reglas informales.
+¿Por qué ocuparse de esto antes de que algo salga mal? Porque un programa que funciona puede cambiar el resultado cuando algo sí sale mal. Detecta los problemas antes, puede servir como prueba de buena fe si una agencia toca a la puerta y responde las preguntas sobre cumplimiento que clientes, prestamistas e inversionistas ahora incluyen en sus cuestionarios. Nuestra práctica de [cumplimiento legal y gestión de riesgos](/es/practice-area/key-services/risk-management-and-legal-compliance) diseña estos programas para empresas que ya superaron la etapa de las reglas informales.
 
 ## Los elementos que esperan las pautas federales
 
-El marco más citado es el estándar de las Pautas Federales de Sentencia (U.S. Sentencing Guidelines) para un programa eficaz de cumplimiento y ética (Sección 8B2.1). Formalmente se aplica cuando una organización recibe una sentencia por un delito federal, pero los reguladores y los clientes grandes lo toman como referencia general. En términos sencillos, espera:
+El marco más citado es el estándar de las Pautas Federales de Sentencia (U.S. Sentencing Guidelines) para un programa eficaz de cumplimiento y ética ([Sección 8B2.1](https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-8)). Formalmente se aplica cuando una organización recibe una sentencia por un delito federal, pero los reguladores y los clientes grandes lo toman como referencia general. En términos sencillos, espera:
 
 - Normas y procedimientos escritos diseñados para prevenir y detectar conductas indebidas.
 - Una dirección que conozca el programa y lo supervise, con una persona específica encargada de gestionarlo en el día a día.
 - Un cuidado razonable para no colocar en puestos de autoridad a personas con antecedentes de conducta indebida.
 - Capacitación y comunicación adecuadas al rol de cada persona.
-- Monitoreo y auditoría, además de una forma de reportar inquietudes sin temor a represalias, incluso de manera anónima.
+- Monitoreo y auditoría, además de una vía conocida por todos para reportar inquietudes sin temor a represalias, que puede admitir reportes anónimos o confidenciales.
 - Una aplicación coherente de las reglas, con sanciones disciplinarias por las infracciones y reconocimiento por actuar correctamente.
 - Un plan de respuesta cuando se detecta una conducta indebida, que incluya cambios para evitar que se repita.
 
-Las pautas también exigen evaluaciones de riesgo periódicas, para que el programa siga los riesgos que usted realmente tiene. Cuando el Departamento de Justicia evalúa el programa de una empresa, se hace tres preguntas: ¿está bien diseñado?, ¿tiene la autoridad y los recursos para funcionar?, ¿funciona en la práctica? Una pequeña empresa puede responder que sí a las tres sin un gran presupuesto.
+Las pautas también prevén evaluaciones de riesgo periódicas, para que el programa siga los riesgos que usted realmente tiene. Cuando el Departamento de Justicia evalúa el programa de una empresa, se hace tres preguntas: ¿está bien diseñado?, ¿tiene la autoridad y los recursos para funcionar?, ¿funciona en la práctica? Una pequeña empresa puede responder que sí a las tres sin un gran presupuesto.
 
 ## Cómo dimensionar un programa de cumplimiento según su riesgo
 
@@ -49,7 +50,7 @@ Elija a una persona con la autoridad suficiente para obtener respuestas de todos
 Que sean breves y específicas. Un conjunto típico para una empresa en crecimiento abarca un código de conducta, prevención del acoso y la discriminación, prácticas de salarios y horas de trabajo, privacidad y seguridad de los datos, conflictos de interés, regalos y gastos, y conservación de registros. Añada políticas propias del sector cuando correspondan: normas contra sobornos y comisiones ilícitas (anti-kickback) en el sector salud, controles de exportación para ciertas tecnologías o integridad en la contratación pública para los contratistas del gobierno.
 
 ### Capacitación
-Una capacitación breve y específica para cada rol funciona mejor que un video anual largo. Los gerentes deben saber cómo manejar una queja. El personal de ventas debe saber qué puede prometer por escrito. El personal de finanzas debe reconocer un fraude en los pagos.
+Una capacitación breve y específica para cada rol funciona mejor que un video anual largo. Aun así, algunas capacitaciones son obligatorias por ley: el estado de New York, por ejemplo, obliga a todo empleador a [capacitar cada año a todos sus empleados](https://www.nysenate.gov/legislation/laws/LAB/201-G) en la prevención del acoso sexual. Los gerentes deben saber cómo manejar una queja. El personal de ventas debe saber qué puede prometer por escrito. El personal de finanzas debe reconocer un fraude en los pagos.
 
 ### Canal de denuncias
 Ofrezca a los empleados una forma de plantear inquietudes fuera de su cadena de mando, como una dirección de correo electrónico dedicada que revise el responsable de cumplimiento o un servicio externo de línea de denuncias. Deje claro que las represalias están prohibidas, y cúmplalo. Muchas reclamaciones por represalias surgen de cómo reaccionó un gerente ante una queja, no del problema original.
