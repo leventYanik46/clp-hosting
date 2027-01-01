@@ -21,9 +21,9 @@ contactForm:
     ETA-9089 başvuruları, EB-2 ve EB-3 kategorilerinde I-140 dilekçeleri, statü
     düzeltme ve geçici işçi vizeleri.
   googleReview:
-    label: Google Yorumları
-    rating: 5
-    count: 97
+    label: Google Yorumları, Herndon ofisi
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

@@ -22,9 +22,9 @@ contactForm:
     personnes détenues par l'ICE sans audience de caution, à qui la caution a
     été refusée, ou détenues trop longtemps après une décision définitive.
   googleReview:
-    label: Avis Google
-    rating: 5
-    count: 97
+    label: Avis Google, bureau de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

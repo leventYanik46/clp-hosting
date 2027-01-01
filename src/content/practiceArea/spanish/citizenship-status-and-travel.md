@@ -21,9 +21,9 @@ contactForm:
     el I-539, documentos de viaje y permisos de reingreso con el I-131, y casos
     de estudiantes y visitantes de intercambio F-1, J-1 y M-1.
   googleReview:
-    label: Reseñas de Google
-    rating: 5
-    count: 97
+    label: Reseñas de Google, oficina de Herndon
+    rating: '4.9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

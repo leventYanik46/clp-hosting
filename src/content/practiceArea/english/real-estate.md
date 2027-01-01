@@ -20,9 +20,9 @@ contactForm:
     Contracts, closings, leases, development and co-ownership in Washington, DC,
     Virginia and New York, for owners who live here and owners who live abroad.
   googleReview:
-    label: Google Reviews
-    rating: 5
-    count: 97
+    label: Google Reviews, Herndon office
+    rating: '4.9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

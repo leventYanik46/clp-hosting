@@ -21,9 +21,9 @@ contactForm:
     embajada, prórrogas anuales y cambios de estatus para profesionales de Chile
     y Singapur y para los empleadores estadounidenses que los contratan.
   googleReview:
-    label: Reseñas de Google
-    rating: 5
-    count: 97
+    label: Reseñas de Google, oficina de Herndon
+    rating: '4.9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

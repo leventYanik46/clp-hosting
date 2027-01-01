@@ -20,9 +20,9 @@ contactForm:
     Decisões do tribunal estadual, petições I-360, opções durante a espera
     na categoria EB-4 e ajuste de status para Imigrantes Juvenis Especiais.
   googleReview:
-    label: Avaliações do Google
-    rating: 5
-    count: 97
+    label: Avaliações do Google, escritório de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

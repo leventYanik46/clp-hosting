@@ -24,9 +24,9 @@ contactForm:
   disclaimer: En soumettant ce formulaire, vous acceptez la collecte de données.
   description: Notre équipe répond généralement sous 24 heures ouvrables.
   googleReview:
-    label: Avis Google
-    rating: 5
-    count: 97
+    label: Avis Google, bureau de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   infoTitle: Avocat en droit d’auteur

@@ -22,9 +22,9 @@ contactForm:
     blanket L, pedidos de provas adicionais, prorrogações e a passagem para o
     L-1A ou para o green card.
   googleReview:
-    label: Avaliações do Google
-    rating: 5
-    count: 97
+    label: Avaliações do Google, escritório de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

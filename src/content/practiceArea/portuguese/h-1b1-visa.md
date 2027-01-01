@@ -21,9 +21,9 @@ contactForm:
     na embaixada, prorrogações anuais e mudanças de status para profissionais do
     Chile e de Cingapura e para os empregadores dos EUA que os contratam.
   googleReview:
-    label: Avaliações do Google
-    rating: 5
-    count: 97
+    label: Avaliações do Google, escritório de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

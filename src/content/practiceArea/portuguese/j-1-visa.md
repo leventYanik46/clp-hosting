@@ -22,9 +22,9 @@ contactForm:
     Formulários DS-3035 e I-612, casos Conrad 30 para médicos e o protocolo de
     H-1B, O-1 ou green card que vem depois da dispensa.
   googleReview:
-    label: Avaliações do Google
-    rating: 5
-    count: 97
+    label: Avaliações do Google, escritório de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

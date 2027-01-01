@@ -20,9 +20,9 @@ contactForm:
     başvuruları, Form I-360 ile VAWA kapsamında kendi adına başvurular, feragatler,
     çalışma izni ve statü düzeltme.
   googleReview:
-    label: Google Yorumları
-    rating: 5
-    count: 97
+    label: Google Yorumları, Herndon ofisi
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

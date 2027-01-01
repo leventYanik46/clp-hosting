@@ -21,9 +21,9 @@ contactForm:
     çalışma sözleşmeleri, DS-160 formları ve mülakat hazırlığı; ABD'de medya
     kuruluşu değiştirenler için Form I-539 başvuruları.
   googleReview:
-    label: Google Yorumları
-    rating: 5
-    count: 97
+    label: Google Yorumları, Herndon ofisi
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

@@ -20,9 +20,9 @@ contactForm:
     I-130 petitions for children, stepchildren and adopted children, CSPA age-out
     planning, derivative children, adjustment of status and consular processing.
   googleReview:
-    label: Google Reviews
-    rating: 5
-    count: 97
+    label: Google Reviews, Herndon office
+    rating: '4.9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:

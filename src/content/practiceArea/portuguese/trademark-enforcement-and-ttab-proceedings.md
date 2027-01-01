@@ -21,9 +21,9 @@ contactForm:
     notificações extrajudiciais, reclamações UDRP, remoção de anúncios em
     plataformas e litígios com base no Lanham Act para titulares de marcas.
   googleReview:
-    label: Avaliações do Google
-    rating: 5
-    count: 97
+    label: Avaliações do Google, escritório de Herndon
+    rating: '4,9'
+    count: 164
     url: >-
       https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd?sa=X&ved=1t:2428&ictx=111
   inputs:
