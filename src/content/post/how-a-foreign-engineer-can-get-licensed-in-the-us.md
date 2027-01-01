@@ -5,7 +5,7 @@ excerpt: >-
   evaluation, two exams and about four years of experience. This guide explains
   each step, the rules in DC, Virginia and New York, and the visas that let you
   work in the meantime.
-category: Immigration & Professional Licensing
+category: Business Immigration Law
 lang: en
 translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: h-1b-visa

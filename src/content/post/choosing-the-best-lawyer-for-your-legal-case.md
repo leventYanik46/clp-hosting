@@ -4,7 +4,7 @@ excerpt: >-
   Narrow the field by type of case and license, look up each lawyer's official
   record, then compare plans and written fee terms. Here is how to do each step
   in DC, Virginia, and New York.
-category: Legal Advice
+category: "General Counsel & Advisory"
 service: general-counsel-services
 image: /images/ctbl.jpg
 imageWidth: 5913

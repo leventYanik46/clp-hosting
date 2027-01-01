@@ -5,7 +5,7 @@ excerpt: >-
   permanently in the United States through family, employment, investment, or
   special immigration pathways. Understanding visa types and legal requirements
   is critical for a successful application.
-category: Green Card
+category: Immigration Law
 lang: en
 translationGroup: permanent-resident-green-card-and-immigrant-visas
 service: immigration-law

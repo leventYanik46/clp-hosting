@@ -4,7 +4,7 @@ excerpt: >-
   Green card'ın üç ana yolu aile, çalışma ve Çeşitlilik Vizesi çekilişidir. Kimin
   başvurabildiği, hangi formun kullanıldığı ve çekilişin neden şu anda kapalı
   olduğu bu yazıda.
-category: Green Card
+category: Immigration Law
 lang: tr
 service: immigration-law
 tags:

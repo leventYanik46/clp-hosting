@@ -4,7 +4,7 @@ excerpt: >-
   To enlist you need U.S. citizenship or a green card, the right age, a diploma
   or GED and a passing ASVAB score. Here are the limits for each branch, and how
   military service can lead to U.S. citizenship for a permanent resident.
-category: Citizenship & Military Service
+category: Immigration Law
 service: citizenship-and-naturalization
 image: /images/htbs.jpg
 imageWidth: 6000

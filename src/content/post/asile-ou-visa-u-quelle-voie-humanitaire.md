@@ -10,7 +10,7 @@ tags:
   - Immigration
   - Asylum
   - U Visa
-image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-10-10T10:37:03.081-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

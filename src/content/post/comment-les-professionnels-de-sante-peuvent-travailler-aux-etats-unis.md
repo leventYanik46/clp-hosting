@@ -5,7 +5,7 @@ excerpt: >-
   l'étranger doivent souvent combiner équivalence de diplôme, licence
   professionnelle, parrainage d'employeur et bon visa américain. Ce guide
   présente les principales étapes à anticiper.
-category: Immigration
+category: Business Immigration Law
 lang: fr
 translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law

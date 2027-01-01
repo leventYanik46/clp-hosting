@@ -5,7 +5,7 @@ excerpt: >-
   turismo, atención médica y ciertas actividades breves. Sin embargo, no autoriza
   empleo, estudios de tiempo completo ni residencia permanente, por lo que es
   clave conocer sus límites antes de viajar.
-category: Visa y Green Card
+category: Immigration Law
 lang: es
 translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 service: immigration-law

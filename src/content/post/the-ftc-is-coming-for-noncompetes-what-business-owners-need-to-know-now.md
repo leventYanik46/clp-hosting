@@ -2,7 +2,7 @@
 title: "Are Noncompetes Still Legal? The FTC, DC, Virginia and New York Rules"
 excerpt: >-
   There is no federal ban on noncompetes. The FTC now acts against single companies, while DC, Virginia and New York each set their own limits.
-category: Business Law
+category: "Corporate & Business Law"
 lang: en
 service: business-corporate-law
 tags:

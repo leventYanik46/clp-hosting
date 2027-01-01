@@ -4,7 +4,7 @@ excerpt: >-
   How sibling, parent and child petitions differ, the Form I-130 mistakes that
   cost families time, and what happens at the National Visa Center before the
   interview.
-category: 'Immigration '
+category: Immigration Law
 lang: en
 translationGroup: bringing-your-family-to-the-us-immigration-process
 service: family-based-immigration

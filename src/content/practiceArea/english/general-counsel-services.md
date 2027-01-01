@@ -36,7 +36,7 @@ contactForm:
   description: Our team typically responds within 24 business hours.
 post:
   title: "Outside General Counsel Services: A Legal Department by the Month"
-  image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+  image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
   content: |
     <p><strong>Outside general counsel services</strong> give your company a legal department without a lawyer on the payroll. You send contracts, hiring questions, letters and filings to the same people every month, and they already know what you signed last year. The arrangement suits a business that needs a lawyer several times a month but could not keep one busy all day. Capitol Law Partners offers it to companies in Washington, DC, Virginia and New York, including U.S. subsidiaries of groups based abroad, under a scope agreed in writing.</p>
 

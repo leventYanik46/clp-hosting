@@ -4,7 +4,7 @@ excerpt: >-
   Green card sahipleri ne zaman Amerikan vatandaşlığına başvurabilir? Süre,
   seyahat, iyi ahlaki karakter ve sınav şartlarını, 2026 değişikliklerini ve
   Form N-400 sürecini adım adım açıklıyoruz.
-category: Amerika Vizesi
+category: Immigration Law
 lang: tr
 service: citizenship-and-naturalization
 image: /images/family-based-attorney.jpg

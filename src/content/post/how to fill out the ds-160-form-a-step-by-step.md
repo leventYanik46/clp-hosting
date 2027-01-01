@@ -1,7 +1,7 @@
 ---
 title: "How to Fill Out the DS-160 Form, Step by Step"
 excerpt: "Form DS-160 is the online application for a temporary U.S. visa. Here is what each page asks, where people slip, and how to fix a mistake after you have submitted it."
-category: Form Guide
+category: Immigration Law
 service: immigration-law
 image: /images/ds-160-form-full-out.jpg
 imageWidth: 6000

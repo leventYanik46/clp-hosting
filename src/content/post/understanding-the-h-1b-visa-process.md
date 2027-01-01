@@ -2,7 +2,7 @@
 title: "The H-1B Visa Process Step by Step, With the New Rules"
 excerpt: >-
   Your employer registers you in March, files Form I-129 from April 1, and you can start on October 1 at the earliest. Here is each step, with the main rules that changed in 2025 and 2026.
-category: Visa
+category: Business Immigration Law
 service: h-1b-visa
 image: /images/understanding-the-h-1b-visa-process.jpg
 imageWidth: 6000

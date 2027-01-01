@@ -36,7 +36,7 @@ contactForm:
   description: Nossa equipe normalmente responde em até 24 horas úteis.
 post:
   title: "Advogado de Contratos Comerciais: Redação, Revisão e Negociação de Termos Exequíveis"
-  image: ~/assets/images/practice-areas/contract-review-table.jpg
+  image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
   content: |
     <p>Um <strong>advogado de contratos comerciais</strong> redige o seu contrato ou lê o que você recebeu, diz quais cláusulas podem custar mais do que o negócio vale e negocia com a outra parte até que você possa assinar. Você precisa de um quando há um documento de verdade na mesa: o modelo de um fornecedor, um contrato-quadro de serviços (master services agreement), uma subcontratação, uma licença de software. A Capitol Law Partners faz esse trabalho para empresas segundo as leis de Washington, DC, da Virgínia e de Nova York.</p>
 

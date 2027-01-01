@@ -4,7 +4,7 @@ excerpt: >-
   What you can do after a U.S. visa denial depends on the section of law in
   your refusal letter. Here is what 214(b), 221(g) and 212(a) mean, when you
   can apply again, and why most consular refusals have no appeal.
-category: US Visa Denials, Refusals & Rejections
+category: Immigration Law
 service: immigration-litigation
 tags:
   - visa rejections

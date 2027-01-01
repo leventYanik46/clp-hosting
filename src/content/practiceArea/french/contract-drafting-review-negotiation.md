@@ -35,7 +35,7 @@ contactForm:
   description: Notre équipe répond généralement sous 24 heures ouvrables.
 post:
   title: "Avocat en contrats commerciaux : rédaction, révision et négociation de clauses exécutoires"
-  image: ~/assets/images/practice-areas/contract-review-table.jpg
+  image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
   content: |
     <p>Dans la <strong>rédaction et la négociation de contrats commerciaux</strong>, l’avocat prépare votre contrat ou lit celui que vous avez reçu, vous dit quelles clauses pourraient coûter plus que ne vaut l’affaire, puis négocie avec l’autre partie jusqu’à ce que vous puissiez signer. Il vous en faut un dès qu’un vrai document est sur la table : le contrat type d’un fournisseur, un contrat-cadre de services, un contrat de sous-traitance, une licence de logiciel. Capitol Law Partners fait ce travail pour des entreprises selon le droit de Washington, DC, de Virginie et de New York.</p>
 

@@ -4,7 +4,7 @@ excerpt: >-
   Algumas rotas para o Green Card são muito mais rápidas do que outras. Este
   guia compara casamento com cidadão americano, familiares imediatos, EB-1A,
   EB-2 NIW e outras estratégias para residência permanente.
-category: Green Card
+category: Business Immigration Law
 tags:
   - Green Card
   - processo rápido de Green Card

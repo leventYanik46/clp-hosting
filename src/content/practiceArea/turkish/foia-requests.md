@@ -34,7 +34,7 @@ contactForm:
   description: Ekibimiz genellikle 24 iş saati içinde yanıt verir.
 post:
   title: "Göçmenlik FOIA Avukatı: USCIS, ICE, CBP ve EOIR Kayıtları"
-  image: ~/assets/images/practice-areas/immigration-newspaper.jpg
+  image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
   content: |
     <p><strong>Yeni bir başvuru yapmadan, bir sınır dışı etme dosyasında savunma yapmadan veya vatandaşlığa başvurmadan önce devletin hakkınızda tam olarak neye sahip olduğunu bilmeniz gerekir; bunu öğrenmenin yolu Bilgi Edinme Özgürlüğü Kanunu (Freedom of Information Act, FOIA) kapsamında bir taleptir.</strong> Capitol Law Partners; ABD Vatandaşlık ve Göçmenlik Hizmetleri (USCIS), Göçmenlik Mahkemeleri İdaresi (EOIR), ABD Gümrük ve Sınır Koruma (CBP), ABD Göçmenlik ve Gümrük Muhafaza (ICE), Dışişleri Bakanlığı ve FBI'a yapılan FOIA taleplerini hazırlar ve takip eder, sonuçları bir avukat gözüyle okur ve bir kurum yanıt vermediğinde federal mahkemede dava açar.</p>
 

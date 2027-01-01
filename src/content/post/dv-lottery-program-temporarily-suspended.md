@@ -4,7 +4,7 @@ excerpt: >-
   The green card lottery still exists in law, but registration for DV-2027 has
   not opened and the court orders to open it are on hold. What was paused, what
   has ended, and what to do while you wait.
-category: USA News
+category: Immigration Law
 lang: en
 service: immigration-law
 image: /images/trump-2546104_1280.jpg

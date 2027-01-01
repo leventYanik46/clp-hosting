@@ -6,7 +6,7 @@ excerpt: >-
   authorization while a decision is pending, and common questions. It also
   covers removal risks, the evidence to send with the form, and the value of
   early case strategy in protection-based claims.
-category: Removal Asylum
+category: Immigration Law
 service: affirmative-asylum-applications
 image: /images/removalasylum.jpg
 imageWidth: 6912

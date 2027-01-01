@@ -36,7 +36,7 @@ contactForm:
   description: Notre équipe répond généralement sous 24 heures ouvrables.
 post:
   title: "Avocat en propriété intellectuelle : quel droit protège votre création aux États-Unis ?"
-  image: ~/assets/images/ip-law.jpg
+  image: ~/assets/images/practice-areas/books-and-notebook.jpg
   content: |
     <p>Aux États-Unis, le droit de la propriété intellectuelle (PI) protège quatre choses différentes : une marque, une œuvre de l’esprit, un secret des affaires et une invention. Chacune a ses règles et ses délais, et la plupart des produits ont besoin de plusieurs protections. Un <strong>avocat en propriété intellectuelle à Washington, DC</strong> détermine quel droit couvre ce que vous avez créé, veille à ce que ce droit soit au nom de votre société et intervient lorsque quelqu’un vous copie ou vous accuse de l’avoir copié. Capitol Law Partners le fait pour les marques, les droits d’auteur et les secrets des affaires. Nous ne déposons pas de demandes de brevet, et cette page vous indique à quel moment il vous faut quelqu’un qui le fait.</p>
 

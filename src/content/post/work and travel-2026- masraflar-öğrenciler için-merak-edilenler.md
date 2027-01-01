@@ -6,7 +6,7 @@ excerpt: >-
   programlarından biridir. Bu rehberde başvuru şartlarından vize sürecine, iş
   bulma ipuçlarından gider–gelir dengesine kadar öğrencilerin en çok merak
   ettiği konular uzman bakışıyla ele alınıyor. 
-category: Work and Travel
+category: Immigration Law
 lang: tr
 translationGroup: work-and-travel-2026-expenses-things-students-want-to-know
 service: j-1-visa

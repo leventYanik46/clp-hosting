@@ -9,7 +9,7 @@ service: eb-5-green-card
 tags:
   - Immigration
   - EB-5
-image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
+image: ~/assets/images/practice-areas/manhattan-skyline-sunset.jpg
 publishDate: 2026-09-27T17:05:19.336-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

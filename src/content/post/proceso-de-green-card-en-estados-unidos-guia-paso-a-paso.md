@@ -5,7 +5,7 @@ excerpt: >-
   presentar la petición correcta, esperar disponibilidad de visa y completar el
   trámite final dentro o fuera del país. Comprender cada etapa ayuda a reducir
   errores, demoras y decisiones migratorias incorrectas.
-category: Proceso de Green Card
+category: Immigration Law
 lang: es
 translationGroup: understanding-the-u-s-green-card-process-a-step-by-step-guide
 service: immigration-law

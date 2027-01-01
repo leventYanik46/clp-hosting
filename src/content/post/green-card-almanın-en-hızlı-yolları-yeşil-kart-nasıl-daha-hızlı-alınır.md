@@ -5,7 +5,7 @@ excerpt: >-
   derecede hızlı veya herkes için geçerli değildir. Hızlı ve etkili bir süreç
   için yöntemleri sizinle birlikte gözden geçiriyoruz. En uygun stratejiyi
   belirlemek için bir göçmenlik avukatına danışmak çok önemlidir..
-category: Green Card
+category: Immigration Law
 lang: tr
 translationGroup: the-fastest-ways-to-get-a-green-card-in-the-u-s
 service: immigration-law

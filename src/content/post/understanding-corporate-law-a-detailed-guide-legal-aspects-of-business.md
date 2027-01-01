@@ -4,7 +4,7 @@ excerpt: >-
   Corporate law is the set of mostly state rules on how a corporation is formed,
   run, sold, and closed. Here is what it covers, and where Delaware, DC,
   Virginia, and New York part ways.
-category: Business Law
+category: "Corporate & Business Law"
 service: business-corporate-law
 image: /images/company.jpg
 imageWidth: 5184

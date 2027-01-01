@@ -91,7 +91,7 @@ post:
     <ul>
       <li><a href="/how-long-does-perm-take-2026">How long does PERM take?</a></li>
       <li><a href="/how-much-does-perm-cost">How much does PERM labor certification cost, and who pays?</a></li>
-      <li><a href="/employment-based-green-cards-guide">Employment-based green cards: a guide for employers and workers</a></li>
+      <li><a href="/employment-based-green-cards-guide">Employment-Based Green Cards: EB-1, EB-2, EB-3 and EB-5 Compared</a></li>
     </ul>
 
     <h2>Start sponsoring your employee</h2>

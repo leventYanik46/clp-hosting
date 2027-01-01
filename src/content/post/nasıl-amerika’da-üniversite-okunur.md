@@ -4,7 +4,7 @@ excerpt: >-
   Amerika'da üniversite okumak isteyenler için kabul şartları, sınavlar,
   başvuru takvimi, I-20 ve F-1 vizesi adımları. Okurken çalışma kurallarını ve
   YÖK denkliğini de anlatıyoruz.
-category: Amerika'da Eğitim
+category: Immigration Law
 lang: tr
 service: f-1-visa
 image: /images/amerika-da-nasıl-üniversite-okunur-.jpg

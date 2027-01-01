@@ -94,7 +94,7 @@ post:
     <h2>En savoir plus</h2>
     <ul>
       <li><a href="/fr/processus-du-visa-h-1b-aux-etats-unis">Visa H-1B aux États-Unis : calendrier et étapes</a></li>
-      <li><a href="/fr/visas-b1-b2-aux-etats-unis-ce-que-vous-pouvez-ou-non-faire">Ce que vous pouvez faire avec un visa B1/B2</a></li>
+      <li><a href="/fr/visas-b1-b2-aux-etats-unis-ce-que-vous-pouvez-ou-non-faire">Visas B1/B2 aux États-Unis : ce que vous pouvez ou non faire</a></li>
     </ul>
 
     <h2>Parlez à un avocat en changement de statut</h2>

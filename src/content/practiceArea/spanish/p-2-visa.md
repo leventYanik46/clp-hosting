@@ -36,7 +36,7 @@ contactForm:
   description: Nuestro equipo normalmente responde dentro de las 24 horas hábiles.
 post:
   title: "Abogado de Visa P-2: Artistas y Grupos en un Programa de Intercambio"
-  image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+  image: ~/assets/images/practice-areas/manhattan-skyline-sunset.jpg
   content: |
     <p>La visa P-2 permite que un artista o profesional del entretenimiento, solo o en un grupo, actúe en Estados Unidos dentro de un intercambio entre una organización estadounidense y otra del extranjero. Nadie mide su fama. Lo que el gobierno mide es el intercambio: artistas similares que viajan en ambas direcciones, en condiciones similares, con el respaldo de un sindicato estadounidense. Un <strong>abogado de visa P-2</strong> de Capitol Law Partners verifica si algún programa ya reconocido por el Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS) lo cubre a usted, redacta el acuerdo si ninguno lo hace y prepara las peticiones para los artistas y su equipo técnico.</p>
 

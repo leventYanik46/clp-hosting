@@ -9,7 +9,7 @@ service: contract-review-and-executive-counsel
 tags:
   - Business law
   - Contracts
-image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
 publishDate: 2026-09-09T09:30:22.143-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

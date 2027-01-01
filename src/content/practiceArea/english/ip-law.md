@@ -36,7 +36,7 @@ contactForm:
   description: Our team typically responds within 24 business hours.
 post:
   title: "Intellectual Property Lawyer in Washington, DC: Which Right Protects Your Work?"
-  image: ~/assets/images/ip-law.jpg
+  image: ~/assets/images/practice-areas/books-and-notebook.jpg
   content: |
     <p>Intellectual property law protects four different things: a brand, a creative work, a business secret and an invention. Each has its own rules and deadlines, and most products need more than one. An <strong>intellectual property lawyer in Washington, DC</strong> sorts out which right covers what you made, puts it in your company's name, and responds when someone copies you or says you copied them. Capitol Law Partners does this for trademarks, copyrights and trade secrets. We do not file patent applications, and this page shows when you need someone who does.</p>
 

@@ -5,7 +5,7 @@ excerpt: >-
   residencia, inglés y buen carácter moral. Esta guía resume las reglas
   principales, el Formulario N-400, la entrevista y el examen cívico para
   solicitantes con nacionalidad europea u otras trayectorias internacionales.
-category: Ciudadanía de la UE
+category: Immigration Law
 lang: es
 translationGroup: path-to-us-citizenship-requirements-for-eu-citizenship
 service: citizenship-and-naturalization

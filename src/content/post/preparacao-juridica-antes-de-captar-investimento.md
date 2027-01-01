@@ -10,7 +10,7 @@ tags:
   - Business law
   - General Counsel
   - Startups
-image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
 publishDate: 2026-09-28T17:41:40.861-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

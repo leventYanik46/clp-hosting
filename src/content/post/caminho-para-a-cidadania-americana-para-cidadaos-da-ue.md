@@ -4,7 +4,7 @@ excerpt: >-
   A naturalização nos Estados Unidos exige idade mínima, residência, inglês,
   bom caráter moral e aprovação na entrevista e no teste cívico. Este guia
   resume as regras principais para candidatos com trajetória internacional.
-category: Cidadania da UE
+category: Immigration Law
 lang: pt
 translationGroup: path-to-us-citizenship-requirements-for-eu-citizenship
 service: citizenship-and-naturalization

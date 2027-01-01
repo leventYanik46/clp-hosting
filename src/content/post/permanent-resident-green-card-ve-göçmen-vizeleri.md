@@ -5,7 +5,7 @@ excerpt: >-
   kalıcı olarak yaşamasına ve çalışmasına olanak tanır. Aile, çalışma, yatırım
   ve özel kategoriler üzerinden ilerleyen bu süreçlerde, doğru bilgilendirme ve
   hukuki destek başvurunun başarısı açısından kritik öneme sahiptir.
-category: Green Card
+category: Immigration Law
 lang: tr
 translationGroup: permanent-resident-green-card-and-immigrant-visas
 service: immigration-law

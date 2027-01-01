@@ -4,7 +4,7 @@ excerpt: >-
   Match your name, logo, content, know-how and inventions to the right
   protection. This guide shows what has to be registered, how to register a
   trademark, and which dates matter when you launch.
-category: Intellectual Property Law
+category: Intellectual Property
 service: trademark-and-intellectual-property-registration
 image: /images/intellectual-property.jpg
 imageWidth: 5000

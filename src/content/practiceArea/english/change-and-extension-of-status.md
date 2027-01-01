@@ -91,7 +91,7 @@ post:
 
     <h2>Learn more</h2>
     <ul>
-      <li><a href="/understanding-the-h-1b-visa-process">Understanding the H-1B visa process</a></li>
+      <li><a href="/understanding-the-h-1b-visa-process">The H-1B Visa Process Step by Step, With the New Rules</a></li>
       <li><a href="/j-1-visa-exchange-visitor-program-update-2025">J-1 exchange visitor program: 2025 update</a></li>
       <li><a href="/my-visa-application-was-denied-what-should-i-do">My visa application was denied. What should I do?</a></li>
     </ul>

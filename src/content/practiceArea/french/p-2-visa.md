@@ -37,7 +37,7 @@ contactForm:
   description: Notre équipe répond généralement sous 24 heures ouvrables.
 post:
   title: "Avocat visa P-2 : artistes et groupes dans un programme d’échange"
-  image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+  image: ~/assets/images/practice-areas/manhattan-skyline-sunset.jpg
   content: |
     <p>Le visa P-2 permet à un artiste ou à un professionnel du spectacle, seul ou en groupe, de se produire aux États-Unis dans le cadre d’un échange entre une organisation américaine et une organisation étrangère. Personne ne mesure votre notoriété. Ce que l’administration mesure, c’est l’échange : des artistes similaires qui circulent dans les deux sens, à des conditions similaires, avec l’appui d’un syndicat américain. Un <strong>avocat visa P-2</strong> de Capitol Law Partners vérifie si vous relevez d’un programme que les services américains de la citoyenneté et de l’immigration (USCIS) reconnaissent déjà, rédige l’accord si aucun ne vous couvre, et prépare les pétitions pour les artistes et leur équipe technique.</p>
 

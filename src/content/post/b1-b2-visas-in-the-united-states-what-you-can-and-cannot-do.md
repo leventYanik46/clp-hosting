@@ -2,7 +2,7 @@
 title: "B1/B2 Visas in the United States: What You Can and Cannot Do"
 excerpt: >-
   A B1/B2 visa covers meetings, tourism, family visits and medical care. It does not cover work, a degree or running a business. Here is where the lines are and what crossing one costs.
-category: Green Card
+category: Immigration Law
 service: immigration-law
 image: /images/b1-b2visa.jpg
 imageWidth: 1280

@@ -95,9 +95,9 @@ post:
 
     <h2>Learn more about the H-1B visa</h2>
     <ul>
-      <li><a href="/understanding-the-h-1b-visa-process">Understanding the H-1B visa process</a></li>
+      <li><a href="/understanding-the-h-1b-visa-process">The H-1B Visa Process Step by Step, With the New Rules</a></li>
       <li><a href="/h-1b-cap-exempt-employers">Which employers are H-1B cap-exempt?</a></li>
-      <li><a href="/can-you-change-h-1b-to-green-card">Can you change from H-1B to a green card?</a></li>
+      <li><a href="/can-you-change-h-1b-to-green-card">How to Go From an H-1B to a Green Card</a></li>
     </ul>
 
     <h2>Start your H-1B case</h2>

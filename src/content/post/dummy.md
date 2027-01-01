@@ -5,7 +5,7 @@ excerpt: >-
   Learn how to navigate the EB-2 National Interest Waiver process, including
   eligibility criteria and application steps for permanent residency.
 image: ''
-category: Immigration
+category: Immigration Law
 tags:
   - EB-2
   - NIW

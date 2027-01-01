@@ -34,7 +34,7 @@ contactForm:
   description: Our team typically responds within 24 business hours.
 post:
   title: "Contract Negotiation Services: Drafting, Review and Terms You Can Enforce"
-  image: ~/assets/images/practice-areas/contract-review-table.jpg
+  image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
   content: |
     <p>With <strong>contract negotiation services</strong>, a lawyer drafts your agreement or reads the one you were sent, tells you which clauses could cost more than the deal is worth, and bargains with the other side until you can sign. You need them once a real document is on the table: a vendor's form, a master services agreement, a subcontract, a software license. Capitol Law Partners does this work for companies under the laws of Washington, DC, Virginia and New York.</p>
 

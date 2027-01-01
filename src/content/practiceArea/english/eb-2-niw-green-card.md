@@ -111,7 +111,7 @@ post:
     <ul>
       <li><a href="/eb-1a-vs-eb-2-niw-comparison">EB-1A vs EB-2 NIW: which self-petition fits your record?</a></li>
       <li><a href="/eb-2-niw-evidence-examples">EB-2 NIW evidence examples: what to file for each prong</a></li>
-      <li><a href="/self-petition-green-card-without-employer">Can you self-petition a green card without an employer?</a></li>
+      <li><a href="/self-petition-green-card-without-employer">Can You Self-Petition for a Green Card Without an Employer?</a></li>
       <li><a href="/what-is-an-eb-2-visa-application-process-and-timeline">What is an EB-2 visa? Process and timeline</a></li>
     </ul>
 

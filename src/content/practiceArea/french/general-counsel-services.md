@@ -36,7 +36,7 @@ contactForm:
   description: Notre équipe répond généralement sous 24 heures ouvrables.
 post:
   title: "Conseil juridique externe : un service juridique au mois pour votre entreprise"
-  image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+  image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
   content: |
     <p>Un <strong>conseil juridique externe</strong> (outside general counsel) donne à votre entreprise un service juridique sans avocat salarié. Chaque mois, vous envoyez contrats, questions d’embauche, courriers et formalités aux mêmes personnes, qui savent déjà ce que vous avez signé l’an dernier. La formule convient à une entreprise qui a besoin d’un avocat plusieurs fois par mois, mais n’aurait pas de quoi l’occuper toute la journée. Capitol Law Partners la propose aux sociétés de Washington, DC, de Virginie et de New York, y compris aux filiales américaines de groupes établis à l’étranger, dans un périmètre convenu par écrit.</p>
 

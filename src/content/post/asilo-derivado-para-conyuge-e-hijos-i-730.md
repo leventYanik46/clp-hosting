@@ -10,7 +10,7 @@ tags:
   - Immigration
   - Asylum
   - Family
-image: ~/assets/images/practice-areas/immigration-newspaper.jpg
+image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-10-14T11:30:37.333-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

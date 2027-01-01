@@ -6,7 +6,7 @@ excerpt: >-
   The system is often confusing and subject to change, which makes professional
   guidance essential. Capitol Law Partners provides trusted immigration
   representation, ensuring compliance, clarity, and strong advocacy.
-category: 'Immigration '
+category: Immigration Law
 service: immigration-law
 image: /images/immigraiton-law.jpg
 imageWidth: 5760

@@ -5,7 +5,7 @@ excerpt: >-
   apresentar a petição adequada, acompanhar disponibilidade de visto e concluir
   a etapa final com documentação completa. Este guia resume cada fase do
   processo.
-category: Processo do Green Card
+category: Immigration Law
 lang: pt
 translationGroup: understanding-the-u-s-green-card-process-a-step-by-step-guide
 service: immigration-law

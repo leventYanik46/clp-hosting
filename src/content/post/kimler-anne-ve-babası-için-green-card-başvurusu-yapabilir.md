@@ -4,7 +4,7 @@ excerpt: >-
   Amerika’da yaşayan ve vatandaşlık almış birçok kişinin aklındaki en önemli
   sorulardan biri, Anne ve babam için Green Card başvurusu yapabilir miyim?
   Başvuru Yapmak İçin Gerekli Şartlar..
-category: Green Card
+category: Immigration Law
 lang: tr
 translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents

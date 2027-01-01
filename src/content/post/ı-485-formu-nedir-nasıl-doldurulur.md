@@ -8,7 +8,7 @@ excerpt: >-
   veya önceki göçmenlik başvurularınızı açıklama zorunluluğunu vurgulamaktadır.
   Ayrıca destekleyici belgeler, sık yapılan hatalar ve statü değişikliği
   başvurusunda gecikmeye yol açabilecek riskler hakkında da yol gösterir.
-category: Form Kılavuzu
+category: Immigration Law
 lang: tr
 translationGroup: what-is-form-i-485-how-to-complete-step-by-step
 service: family-based-immigration

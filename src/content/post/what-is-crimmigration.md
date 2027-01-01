@@ -5,7 +5,7 @@ excerpt: >-
   consequences for non-citizens facing charges. At Capitol Law Partners, we
   guide clients through both systems, protecting immigration status, avoiding
   deportation, and securing future opportunities.
-category: İmmigration
+category: Immigration Law
 service: removal-defense
 image: /images/usa.jpg
 imageWidth: 4722

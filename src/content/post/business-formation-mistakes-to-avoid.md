@@ -9,7 +9,7 @@ service: business-formation-structuring
 tags:
   - Business law
   - Business Formation
-image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
+image: ~/assets/images/practice-areas/books-and-notebook.jpg
 publishDate: 2026-10-11T11:54:02.095-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

@@ -9,7 +9,7 @@ service: contract-drafting-review-negotiation
 tags:
   - Business law
   - Contracts
-image: ~/assets/images/practice-areas/contract-review-table.jpg
+image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
 publishDate: 2026-10-14T13:54:07.343-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

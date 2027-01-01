@@ -36,7 +36,7 @@ contactForm:
   description: Nuestro equipo normalmente responde dentro de las 24 horas hábiles.
 post:
   title: "Asesoría Legal Externa para Empresas: Su Departamento Legal, Mes a Mes"
-  image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+  image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
   content: |
     <p>La <strong>asesoría legal externa para empresas</strong> (outside general counsel) le da a su compañía un departamento legal sin un abogado en la nómina. Cada mes usted envía contratos, preguntas sobre personal, cartas y trámites a las mismas personas, que ya saben qué firmó usted el año pasado. Este modelo conviene a un negocio que necesita un abogado varias veces al mes, pero que no tendría trabajo para mantenerlo ocupado todo el día. Capitol Law Partners lo ofrece a empresas en Washington, DC, Virginia y Nueva York, incluidas las subsidiarias estadounidenses de grupos con sede en el extranjero, con un alcance acordado por escrito.</p>
 

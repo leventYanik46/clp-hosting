@@ -4,7 +4,7 @@ excerpt: >-
   A writ of mandamus is a federal court order that makes USCIS decide a case it
   has delayed too long. Here is when a delay is unreasonable, how the lawsuit
   runs, and what the order cannot do.
-category: Writ of Mandamus
+category: Immigration Law
 lang: en
 service: immigration-mandamus
 image: /images/pexels-sora-shimazaki-5668473.jpg

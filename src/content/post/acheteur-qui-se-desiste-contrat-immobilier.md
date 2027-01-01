@@ -9,7 +9,7 @@ service: real-estate-contracts-and-negotiations
 tags:
   - Real Estate
   - Real Estate Contracts
-image: ~/assets/images/practice-areas/contract-review-table.jpg
+image: ~/assets/images/practice-areas/real-estate-contract-signing.jpg
 publishDate: 2026-09-24T12:51:42.160-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

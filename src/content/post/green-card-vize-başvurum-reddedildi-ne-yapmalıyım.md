@@ -1,7 +1,7 @@
 ---
 title: Green Card - Vize Başvurum Reddedildi Ne Yapmalıyım?
 excerpt: ' ABD vizesinin reddedilmesi, göçmenlik yolculuğunuzun sonu anlamına gelmez. Başvurunuz reddedildikten sonra atmanız gereken adımları, ret gerekçesini nasıl analiz edeceğinizi, hangi belgeleri güçlendirmeniz gerektiğini ve Washington, D.C. ile New York''taki Capitol Law Partners avukatlarının yeniden başvuru veya itiraz sürecinde size nasıl rehberlik edebileceğini öğrenin.'
-category: ABD Vize Reddi, Reddetme ve İade
+category: Immigration Law
 lang: tr
 translationGroup: my-visa-application-was-denied-what-should-i-do
 service: immigration-law

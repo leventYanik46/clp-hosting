@@ -4,7 +4,7 @@ excerpt: >-
   Learn how affirmative asylum works in the United States, who may qualify,
   what Form I-589 requires, which evidence strengthens a case, and how USCIS
   interviews, deadlines, and legal strategy affect asylum approval.
-category: Affirmative Asylum
+category: Immigration Law
 lang: en
 service: affirmative-asylum-applications
 tags:

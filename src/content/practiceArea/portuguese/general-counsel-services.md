@@ -36,7 +36,7 @@ contactForm:
   description: Nossa equipe normalmente responde em até 24 horas úteis.
 post:
   title: "Consultoria Jurídica Externa: Um Departamento Jurídico Mês a Mês"
-  image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+  image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
   content: |
     <p>A <strong>consultoria jurídica externa</strong> (outside general counsel) dá à sua empresa um departamento jurídico sem um advogado na folha de pagamento. Todo mês, você envia contratos, dúvidas sobre contratação de pessoal, cartas e documentos a protocolar às mesmas pessoas, e elas já sabem o que você assinou no ano passado. O modelo serve para a empresa que precisa de um advogado várias vezes por mês, mas não teria trabalho para ocupá-lo o dia inteiro. A Capitol Law Partners presta esse serviço a empresas em Washington, DC, na Virgínia e em Nova York, inclusive a subsidiárias americanas de grupos com sede no exterior, com um escopo combinado por escrito.</p>
 

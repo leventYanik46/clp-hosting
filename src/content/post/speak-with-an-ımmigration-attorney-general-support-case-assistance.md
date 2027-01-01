@@ -6,7 +6,7 @@ excerpt: >-
   green card petitions to deportation defense and naturalization, our attorneys
   provide personalized guidance to help clients achieve their immigration goals
   with confidence.
-category: Law Partner
+category: Immigration Law
 service: immigration-law
 image: /images/general-suppoırt.jpg
 imageWidth: 4290

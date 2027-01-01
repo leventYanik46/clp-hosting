@@ -6,7 +6,7 @@ excerpt: >-
   requirements, and lengthy backlogs. Capitol Law Partners provides experienced
   legal guidance to help families avoid pitfalls, expedite cases, and achieve
   reunification with confidence. 
-category: 'Immigration '
+category: Immigration Law
 service: family-based-immigration
 image: /images/family-based-attorney.jpg
 imageWidth: 5472

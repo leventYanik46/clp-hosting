@@ -8,7 +8,7 @@ excerpt: >-
   Law Partners, our immigration attorneys guide clients through every stage with
   precision and care, from eligibility review and filing strategy to interview
   preparation and final approval planning.
-category: 'Green Card Process '
+category: Immigration Law
 service: immigration-law
 image: /images/img_1324.jpeg
 imageWidth: 4040

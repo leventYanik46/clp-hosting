@@ -36,7 +36,7 @@ contactForm:
   description: Nuestro equipo normalmente responde dentro de las 24 horas hábiles.
 post:
   title: "Abogado de Propiedad Intelectual: Qué Derecho Protege su Obra"
-  image: ~/assets/images/ip-law.jpg
+  image: ~/assets/images/practice-areas/books-and-notebook.jpg
   content: |
     <p>La propiedad intelectual protege cuatro cosas distintas: una marca, una obra creativa, un secreto del negocio y una invención. Cada una tiene sus propias reglas y plazos, y la mayoría de los productos necesita más de una protección. Un <strong>abogado de propiedad intelectual en Washington, DC</strong> determina qué derecho cubre lo que usted creó, lo pone a nombre de su empresa y responde cuando alguien copia su trabajo o afirma que usted copió el suyo. Capitol Law Partners hace este trabajo en marcas, derechos de autor y secretos comerciales. No presentamos solicitudes de patente, y esta página le muestra cuándo necesita a alguien que lo haga.</p>
 

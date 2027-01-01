@@ -9,7 +9,7 @@ excerpt: >-
   tactics, and unlicensed "consultants." At Capitol Law Partners, we combine
   expert legal strategy with a transparent, client-first approach, so you get the
   clarity and guidance you need from day one...
-category: 'Immigration '
+category: Immigration Law
 service: immigration-law
 image: /images/immigrationlaw.jpg
 imageWidth: 5120

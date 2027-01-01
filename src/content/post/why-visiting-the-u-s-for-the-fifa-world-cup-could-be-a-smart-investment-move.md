@@ -3,7 +3,7 @@ title: Why Visiting the U.S. for the FIFA World Cup Could Be a Smart Investment 
 excerpt: FIFA World Cup is not just about football. For many, it is
   entertainment. But for entrepreneurs and investors, it can also be a strategic
   opportunity to explore the U.S. market in a real and practical way.
-category: FIFA WORLD CUP
+category: Business Immigration Law
 lang: en
 service: investor-and-treaty-visas
 tags:

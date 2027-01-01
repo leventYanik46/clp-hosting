@@ -75,7 +75,7 @@ post:
     <h2>Learn more</h2>
     <ul>
       <li><a href="/mandamus-vs-congressional-inquiry">Mandamus vs. congressional inquiry vs. Ombudsman: which gets results?</a></li>
-      <li><a href="/what-is-a-writ-of-mandamus">What is a writ of mandamus?</a></li>
+      <li><a href="/what-is-a-writ-of-mandamus">What Is a Writ of Mandamus in a USCIS Case?</a></li>
       <li><a href="/removal-proceedings">Removal proceedings explained</a></li>
     </ul>
 

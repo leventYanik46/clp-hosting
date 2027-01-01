@@ -34,7 +34,7 @@ contactForm:
   description: Ekibimiz genellikle 24 iş saati içinde yanıt verir.
 post:
   title: "P-2 Vizesi Avukatı: Değişim Programıyla Gelen Sanatçılar ve Gruplar İçin"
-  image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+  image: ~/assets/images/practice-areas/manhattan-skyline-sunset.jpg
   content: |
     <p>P-2 vizesi, bir sanatçının veya sahne sanatçısının, tek başına ya da bir grupla, ABD'deki bir kuruluş ile yurt dışındaki bir kuruluş arasındaki karşılıklı değişim (reciprocal exchange) kapsamında ABD'de sahne almasını sağlar. Kimse şöhretinizi ölçmez. Devletin ölçtüğü, değişimin kendisidir: her iki yönde, benzer şartlarla giden denk sanatçılar ve bunun arkasında duran bir ABD sendikası. Capitol Law Partners'ta bir <strong>P-2 vizesi avukatı</strong>, ABD Vatandaşlık ve Göçmenlik Hizmetleri'nin (USCIS) zaten tanıdığı bir programın sizi kapsayıp kapsamadığını kontrol eder, kapsayan bir program yoksa anlaşmayı hazırlar ve sanatçılar ile ekipleri için dilekçeleri düzenler.</p>
 

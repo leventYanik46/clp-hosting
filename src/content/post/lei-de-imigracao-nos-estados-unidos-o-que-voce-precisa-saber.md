@@ -4,7 +4,7 @@ excerpt: >-
   A lei de imigração americana afeta famílias, empresas, estudantes e
   profissionais em temas como vistos, Green Card, asilo e naturalização. Este
   guia resume as rotas mais comuns e os desafios que exigem orientação legal.
-category: Imigração
+category: Immigration Law
 lang: pt
 translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
 service: immigration-law

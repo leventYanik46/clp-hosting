@@ -35,7 +35,7 @@ contactForm:
   description: Ekibimiz genellikle 24 iş saati içinde yanıt verir.
 post:
   title: "Fikri Mülkiyet Avukatı: Ürettiğinizi Hangi Hak Korur?"
-  image: ~/assets/images/ip-law.jpg
+  image: ~/assets/images/practice-areas/books-and-notebook.jpg
   content: |
     <p>ABD'de fikri mülkiyet hukuku dört farklı şeyi korur: markayı, yaratıcı eseri, ticari sırrı ve buluşu. Her birinin kendi kuralları ve süreleri vardır; ürünlerin çoğu da birden fazla hakka ihtiyaç duyar. <strong>Washington, DC'deki bir fikri mülkiyet avukatı</strong>, ürettiğinizi hangi hakkın koruduğunu belirler, bu hakkın şirketinizin adına olmasını sağlar; biri sizi kopyaladığında veya sizin onu kopyaladığınızı öne sürdüğünde yanıt verir. Capitol Law Partners bunu markalar, telif hakları ve ticari sırlar için yapar. Patent başvurusu yapmıyoruz; bu sayfa, patent başvurusu yapan birine ne zaman ihtiyacınız olduğunu da gösteriyor.</p>
 

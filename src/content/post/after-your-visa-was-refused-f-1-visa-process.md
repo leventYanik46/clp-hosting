@@ -6,7 +6,7 @@ excerpt: >-
   denial. It also explains what applicants can do after a refusal, how to
   prepare for reapplication, and which supporting documents may reduce future
   student visa risks.
-category: Visa Refused
+category: Immigration Law
 lang: en
 service: f-1-visa
 tags:

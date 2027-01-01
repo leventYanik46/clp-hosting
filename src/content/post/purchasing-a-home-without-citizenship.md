@@ -1,7 +1,7 @@
 ---
 title: "Can a Foreigner Buy a House in the USA Without Citizenship?"
 excerpt: "You can buy a home in the United States without citizenship, a green card or a visa. This guide covers the states that restrict some buyers, loans without a Social Security number, and the taxes a foreign owner pays."
-category: Real Estate Law
+category: Real Estate
 lang: en
 service: real-estate
 tags:

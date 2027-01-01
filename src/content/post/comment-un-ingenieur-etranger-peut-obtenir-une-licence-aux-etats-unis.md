@@ -5,7 +5,7 @@ excerpt: >-
   diplômes, passer les examens FE et PE, satisfaire aux exigences des conseils
   d'État et coordonner leur stratégie migratoire avec leur projet de licence
   professionnelle. Cette vue d'ensemble résume les étapes essentielles.
-category: Immigration et licence professionnelle
+category: Business Immigration Law
 lang: fr
 translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: business-employment-immigration-solutions

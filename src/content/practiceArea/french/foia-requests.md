@@ -36,7 +36,7 @@ contactForm:
   description: Notre équipe répond généralement sous 24 heures ouvrables.
 post:
   title: "Avocat FOIA en immigration : obtenir vos dossiers USCIS, ICE, CBP et EOIR"
-  image: ~/assets/images/practice-areas/immigration-newspaper.jpg
+  image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
   content: |
     <p><strong>Avant de déposer une nouvelle demande, de vous défendre dans une procédure d'expulsion ou de demander la citoyenneté, vous devez savoir exactement ce que l'administration détient déjà sur vous, et une demande fondée sur le Freedom of Information Act (FOIA, loi sur la liberté d'information) est le moyen de le découvrir.</strong> Capitol Law Partners prépare et suit les demandes FOIA adressées aux Services de citoyenneté et d'immigration des États-Unis (USCIS), au Bureau exécutif de révision des dossiers d'immigration (EOIR), au Service des douanes et de la protection des frontières (CBP), au Service de l'immigration et des douanes (ICE), au Département d'État et au FBI, analyse les résultats avec un regard d'avocat, et saisit les tribunaux fédéraux lorsqu'une administration ne répond pas.</p>
 

@@ -10,7 +10,7 @@ excerpt: >-
   your embassy interview. Whether you're just beginning or nearing the end of
   your journey, this guide helps ensure you stay informed, organized, and ready
   for every stage of the process. 
-category: 'Immigration '
+category: Immigration Law
 service: family-reunification
 tags:
   - Green card

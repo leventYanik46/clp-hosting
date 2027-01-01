@@ -6,7 +6,7 @@ excerpt: >-
   strict requirement to enter information exactly as shown on your passport, use
   only English letters, and disclose any additional citizenships or prior
   immigration filings. 
-category: Form Guide
+category: Immigration Law
 lang: en
 translationGroup: what-is-form-i-485-how-to-complete-step-by-step
 service: family-based-immigration

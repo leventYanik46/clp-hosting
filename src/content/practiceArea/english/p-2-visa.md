@@ -35,7 +35,7 @@ contactForm:
   description: Our team typically responds within 24 business hours.
 post:
   title: P-2 Visa Lawyer for Artists and Groups on an Exchange Program
-  image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+  image: ~/assets/images/practice-areas/manhattan-skyline-sunset.jpg
   content: |
     <p>A P-2 visa lets an artist or entertainer, alone or in a group, perform in the United States under an exchange between an American organization and one abroad. Nobody measures your fame. The government measures the exchange: similar artists going in both directions, on similar terms, with an American labor union behind it. A <strong>P-2 visa lawyer</strong> at Capitol Law Partners checks whether a program USCIS already recognizes covers you, drafts the agreement if none does, and prepares the petitions for the performers and their crew.</p>
 

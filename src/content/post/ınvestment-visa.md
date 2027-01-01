@@ -2,7 +2,7 @@
 title: "U.S. Investment Visa: Which Routes Lead to Residence?"
 excerpt: >-
   Only the EB-5 gives you a green card because you invested. The E-2, L-1A and E-1 let you live in the United States while you run a business. How each one works, and where the Gold Card stands.
-category: Investment Visa
+category: Business Immigration Law
 service: e-2-visa
 image: /images/pexels-ekaterinabelinskaya-4922356.jpg
 imageWidth: 1060

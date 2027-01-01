@@ -5,7 +5,7 @@ excerpt: >-
   yakınlarına, şartları taşıyan çalışanlara, yatırımcılara ve bazı özel
   gruplara verilir. Bu grupları, göçmen olmayan vize türleriyle farkını ve
   Türkiye'den başvurunun nasıl ilerlediğini açıklıyoruz.
-category: Green Card
+category: Immigration Law
 lang: tr
 service: immigration-law
 tags:

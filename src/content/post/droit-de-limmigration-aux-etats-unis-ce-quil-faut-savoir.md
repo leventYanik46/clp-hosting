@@ -5,7 +5,7 @@ excerpt: >-
   étudiants et les professionnels. Entre visas temporaires, Green Card,
   naturalisation et voies humanitaires, il est essentiel de comprendre les
   catégories principales, les délais et les risques procéduraux.
-category: Immigration
+category: Immigration Law
 lang: fr
 translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
 service: immigration-law

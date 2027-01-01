@@ -35,7 +35,7 @@ contactForm:
   description: Nuestro equipo normalmente responde dentro de las 24 horas hábiles.
 post:
   title: "Redacción y Negociación de Contratos: Revisión y Cláusulas que Puede Hacer Cumplir"
-  image: ~/assets/images/practice-areas/contract-review-table.jpg
+  image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
   content: |
     <p>En la <strong>redacción y negociación de contratos</strong>, un abogado redacta su acuerdo o lee el que le enviaron, le dice qué cláusulas podrían costarle más de lo que vale el negocio y negocia con la otra parte hasta que usted pueda firmar. Necesita este servicio cuando ya hay un documento real sobre la mesa: el modelo de un proveedor, un contrato marco de servicios (master services agreement, MSA), un subcontrato, una licencia de software. Capitol Law Partners hace este trabajo para empresas según las leyes de Washington, DC, Virginia y Nueva York.</p>
 

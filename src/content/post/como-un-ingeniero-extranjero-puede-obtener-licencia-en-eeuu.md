@@ -5,7 +5,7 @@ excerpt: >-
   credenciales, exámenes, experiencia profesional y requisitos estatales antes
   de obtener una licencia. Esta guía explica los pasos más importantes y cómo
   coordinar la estrategia de licenciamiento con el estatus migratorio correcto.
-category: Inmigración y licencias profesionales
+category: Business Immigration Law
 lang: es
 translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: business-employment-immigration-solutions

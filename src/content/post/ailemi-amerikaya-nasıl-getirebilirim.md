@@ -4,7 +4,7 @@ excerpt: >-
   Kardeş, ebeveyn ve çocuk başvuruları arasındaki farkları, Form I-130'da
   ailelere zaman kaybettiren hataları ve mülakattan önce Ulusal Vize Merkezi'nde
   neler olduğunu açıklıyoruz.
-category: Green Card Başvurusu
+category: Immigration Law
 lang: tr
 translationGroup: bringing-your-family-to-the-us-immigration-process
 service: family-based-immigration

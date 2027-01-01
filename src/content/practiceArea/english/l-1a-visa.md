@@ -94,8 +94,8 @@ post:
 
     <h2>Learn more about the L-1A visa</h2>
     <ul>
-      <li><a href="/l-1-visa-guide-transfers">L-1 visa guide: transferring employees to a U.S. office</a></li>
-      <li><a href="/l-1a-vs-l-1b-comparison">L-1A vs L-1B: which intracompany transfer visa fits your role?</a></li>
+      <li><a href="/l-1-visa-guide-transfers">L-1 Visa Guide: How to Transfer Employees to a U.S. Office</a></li>
+      <li><a href="/l-1a-vs-l-1b-comparison">L-1A vs L-1B: What Is the Difference, and Which One Fits?</a></li>
       <li><a href="/new-office-l-1a-petition-requirements">How does a new office L-1A petition work?</a></li>
     </ul>
 

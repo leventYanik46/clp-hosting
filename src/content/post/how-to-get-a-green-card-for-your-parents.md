@@ -4,7 +4,7 @@ excerpt: >-
   One of the most important questions on the minds of many people living in and
   holding American citizenship is: Can I apply for a Green Card for my parents?
   Application Requirements...
-category: Green Card
+category: Immigration Law
 lang: en
 translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents

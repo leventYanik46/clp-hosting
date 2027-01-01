@@ -10,7 +10,7 @@ tags:
   - Business law
   - Contracts
   - Executive Counsel
-image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
+image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
 publishDate: 2026-10-08T12:11:52.141-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

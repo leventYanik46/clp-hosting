@@ -1,7 +1,7 @@
 ---
 title: 'Amerika’da Çalışma İzni Nasıl Alınır? Hangi Vize Gerekiyor?'
 excerpt: "Amerika'da çalışma izni; bir çalışma vizesi, çalışma izni kartı (EAD) veya green card ile alınır. H-1B, L-1, O-1, E-1, E-2 ve EB yollarının kimlere uyduğunu, şartlarını ve gereken belgeleri karşılaştırıyoruz."
-category: Vize & Green Card
+category: Business Immigration Law
 lang: tr
 service: business-employment-immigration-solutions
 image: /images/amerika-da-nasil-calisma-vizesi-alinir.jpeg

@@ -4,7 +4,7 @@ excerpt: >-
   Amerika'da kalıcı oturma izni green card ile alınır. Aile, iş, yatırım,
   çekiliş ve iltica yollarını, her birinde başvuruyu kimin yaptığını ve ret
   sonrasında neler yapılabileceğini anlatıyoruz.
-category: Amerika'da Oturma İzni
+category: Immigration Law
 lang: tr
 service: immigration-law
 tags:

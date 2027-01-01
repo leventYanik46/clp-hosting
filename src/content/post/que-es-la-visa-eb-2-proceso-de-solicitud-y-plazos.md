@@ -5,7 +5,7 @@ excerpt: >-
   destacadas solicitar residencia permanente en Estados Unidos. El proceso puede
   incluir certificación laboral, petición I-140, boletín de visas y trámite
   consular o ajuste de estatus, según la categoría aplicable.
-category: Visas de inmigrante
+category: Business Immigration Law
 lang: es
 translationGroup: what-is-an-eb-2-visa-application-process-and-timeline
 service: business-employment-immigration-solutions

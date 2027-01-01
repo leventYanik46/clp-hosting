@@ -4,7 +4,7 @@ excerpt: >-
   U.S. law protects four types of intellectual property: copyrights, trademarks,
   patents and trade secrets. This guide compares what each one covers, how you
   get it, how long it lasts and where to register it.
-category: Intellectual Property Law
+category: Intellectual Property
 service: trademark-and-intellectual-property-registration
 tags:
   - Property Right for Business

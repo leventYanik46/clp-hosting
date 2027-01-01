@@ -4,7 +4,7 @@ excerpt: >-
   Engenheiros formados fora dos Estados Unidos normalmente precisam passar por
   avaliação de credenciais, exames, experiência profissional e requisitos
   estaduais antes de obter licença. Este guia resume as principais etapas.
-category: Imigração e licenciamento profissional
+category: Business Immigration Law
 lang: pt
 translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: business-employment-immigration-solutions

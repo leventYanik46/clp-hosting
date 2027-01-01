@@ -6,7 +6,7 @@ excerpt: >-
   fuera de Estados Unidos. También es importante considerar tiempos, impuestos,
   restricciones de viaje y si la residencia permanente realmente es la mejor
   opción para la familia.
-category: Green Card
+category: Immigration Law
 lang: es
 translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents

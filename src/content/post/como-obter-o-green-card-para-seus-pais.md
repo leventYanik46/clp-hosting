@@ -4,7 +4,7 @@ excerpt: >-
   Cidadãos americanos com 21 anos ou mais podem pedir Green Card para os pais,
   mas o processo varia conforme eles estejam nos Estados Unidos ou no exterior.
   Este guia explica requisitos, etapas e considerações práticas antes do pedido.
-category: Green Card
+category: Immigration Law
 lang: pt
 translationGroup: how-to-get-a-green-card-for-your-parents
 service: green-card-for-parents

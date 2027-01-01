@@ -4,7 +4,7 @@ excerpt: >-
   Green card başvurusu ya aile, işveren veya kendi adınıza verilen bir dilekçeyle
   ya da Çeşitlilik Vizesi (DV) çekilişiyle yapılır. DV-2027 kaydının son durumu,
   katılım şartları, pasaport ve fotoğraf kuralları ile çekiliş dışındaki yollar.
-category: Green Card Başvurusu
+category: Immigration Law
 lang: tr
 service: immigration-law
 tags:

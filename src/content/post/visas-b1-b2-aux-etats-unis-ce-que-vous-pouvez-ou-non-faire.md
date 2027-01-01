@@ -6,7 +6,7 @@ excerpt: >-
   durée. En revanche, il n'autorise ni le travail, ni les études à temps plein,
   ni une installation permanente. Comprendre ces limites aide à éviter des
   erreurs qui peuvent nuire à de futures demandes de visa.
-category: Visa et Green Card
+category: Immigration Law
 lang: fr
 translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 service: immigration-law

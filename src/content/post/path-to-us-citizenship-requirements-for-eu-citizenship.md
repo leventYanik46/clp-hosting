@@ -4,7 +4,7 @@ excerpt: >-
   A citizen of an EU country needs a green card, five years of residence (three
   if married to a U.S. citizen) and Form N-400. Whether you keep your first
   citizenship depends on your own country's law, not on U.S. law.
-category: EU Citizenship
+category: Immigration Law
 service: citizenship-and-naturalization
 image: /images/law.jpg
 imageWidth: 1060

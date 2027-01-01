@@ -4,7 +4,7 @@ excerpt: >-
   Who may legally give immigration advice in the United States, how to check a
   lawyer or accredited representative in the official records, what to ask, and
   how to change lawyers while your case is pending.
-category: Legal Advice
+category: Immigration Law
 service: immigration-law
 image: /images/legal-advisor.jpg
 imageWidth: 5945

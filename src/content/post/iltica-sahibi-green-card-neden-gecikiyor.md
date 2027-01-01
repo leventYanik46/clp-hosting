@@ -10,7 +10,7 @@ tags:
   - Immigration
   - Asylum
   - Green Card
-image: ~/assets/images/practice-areas/immigration-newspaper.jpg
+image: ~/assets/images/practice-areas/statue-of-liberty.jpg
 publishDate: 2026-09-09T15:32:04.937-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

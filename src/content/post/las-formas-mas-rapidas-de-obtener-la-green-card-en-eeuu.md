@@ -5,7 +5,7 @@ excerpt: >-
   compara opciones como matrimonio con ciudadano estadounidense, familiares
   inmediatos, EB-1A, EB-2 NIW y asilo, y explica qué factores aceleran o frenan
   cada proceso.
-category: Green Card
+category: Business Immigration Law
 tags:
   - Green Card
   - proceso rápido de Green Card

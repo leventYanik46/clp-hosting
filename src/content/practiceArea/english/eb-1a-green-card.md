@@ -105,7 +105,7 @@ post:
     <ul>
       <li><a href="/eb-1a-evidence-checklist">EB-1A evidence checklist: what to gather before you file</a></li>
       <li><a href="/eb-1a-final-merits-determination">What is the final merits determination in an EB-1A case?</a></li>
-      <li><a href="/self-petition-green-card-without-employer">Can you self-petition a green card without an employer?</a></li>
+      <li><a href="/self-petition-green-card-without-employer">Can You Self-Petition for a Green Card Without an Employer?</a></li>
     </ul>
 
     <h2>Start your EB-1A case</h2>

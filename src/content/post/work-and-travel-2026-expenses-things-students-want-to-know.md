@@ -7,7 +7,7 @@ excerpt: >-
   most curious about, from application requirements to the visa process,
   job-hunting tips, and balancing expenses and income, all from an expert
   perspective. 
-category: Work and Travel
+category: Immigration Law
 lang: en
 translationGroup: work-and-travel-2026-expenses-things-students-want-to-know
 service: j-1-visa

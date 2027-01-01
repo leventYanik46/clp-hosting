@@ -4,7 +4,7 @@ excerpt: >-
   USCIS has released updated October 2025 I-130 processing times. Find out how
   long approvals take, what’s causing delays, where the backlog stands, and how
   families can better prepare petitions, evidence, and timeline expectations.
-category: i-130
+category: Immigration Law
 service: family-based-immigration
 image: /images/what-is-form-i-.jpg
 imageWidth: 6016

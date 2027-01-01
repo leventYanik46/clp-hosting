@@ -10,7 +10,7 @@ tags:
   - Immigration
   - Asylum
   - Green Card
-image: ~/assets/images/practice-areas/migration-letter-tiles.jpg
+image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
 publishDate: 2026-10-04T12:56:00.780-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

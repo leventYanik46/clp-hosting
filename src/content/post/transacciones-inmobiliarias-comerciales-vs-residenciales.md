@@ -9,7 +9,7 @@ service: guidance-in-commercial-and-residential-real-estate-transactions
 tags:
   - Real Estate
   - Commercial Real Estate
-image: ~/assets/images/practice-areas/contract-review-table.jpg
+image: ~/assets/images/practice-areas/neighborhood-aerial.jpg
 publishDate: 2026-10-17T16:00:25.365-04:00
 metadata:
   title: "Transacciones inmobiliarias comerciales vs. residenciales"

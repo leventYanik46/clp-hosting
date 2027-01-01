@@ -5,7 +5,7 @@ excerpt: >-
   tratamento médico. No entanto, não autoriza trabalho nem estudo em tempo
   integral. Este guia explica as atividades permitidas, as restrições
   principais e os riscos de uso inadequado.
-category: Green Card
+category: Immigration Law
 lang: pt
 translationGroup: b1-b2-visas-in-the-united-states-what-you-can-and-cannot-do
 service: immigration-law

@@ -4,7 +4,7 @@ excerpt: >-
   A Texas will needs two witnesses, not a notary. Here is what a notary adds,
   who can act as one, when your own handwriting is enough, and what Texas does
   with a will from another state or country.
-category: Valid Will
+category: "Trusts & Estates"
 service: wills-trusts-probate-administration
 tags:
   - make a will

@@ -3,7 +3,7 @@ title: What Is an EB-2 Visa? Application Process and Timeline
 excerpt: >-
   Who qualifies for an EB-2 green card, how the process runs with an employer or
   with a National Interest Waiver, and what decides how long it takes.
-category: Immigrant Visas
+category: Business Immigration Law
 service: business-employment-immigration-solutions
 image: /images/pexels-travis-saylor-271738-951382.jpg
 imageWidth: 6000

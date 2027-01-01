@@ -59,6 +59,19 @@ const files = walkFiles(contentDir).sort((a, b) => a.localeCompare(b));
 const errors = [];
 const translationGroups = new Map();
 const SEO_OPTIONAL_PREFIXES = ['src/content/announcement/', 'src/content/note/'];
+// The blog uses these eight categories in every language (names per language: src/data/categoryNames.ts).
+// Another name still builds, but it makes an extra, nearly empty category page.
+const SHARED_CATEGORIES = new Set([
+  'Immigration Law',
+  'Business Immigration Law',
+  'Intellectual Property',
+  'Corporate & Business Law',
+  'Personal Injury Law',
+  'Trusts & Estates',
+  'Real Estate',
+  'General Counsel & Advisory',
+]);
+const otherCategories = [];
 
 for (const filePath of files) {
   const raw = fs.readFileSync(filePath, 'utf8');
@@ -184,6 +197,10 @@ for (const filePath of files) {
       errors.push(`${relPath}: post is missing metadata.description`);
     }
 
+    if (data?.draft !== true && data?.category && !SHARED_CATEGORIES.has(String(data.category).trim())) {
+      otherCategories.push(`${relPath}: ${data.category}`);
+    }
+
     if (path.basename(filePath).toLowerCase() === 'dummy.md' && data?.draft !== true) {
       errors.push(`${relPath}: dummy post must be draft: true`);
     }
@@ -195,6 +212,11 @@ if (errors.length > 0) {
   errors.forEach((error) => console.error(`- ${error}`));
   console.error(`\nTotal issues: ${errors.length}`);
   process.exit(1);
+}
+
+if (otherCategories.length > 0) {
+  console.warn(`\nWarning: ${otherCategories.length} post(s) use a category outside the eight shared ones:`);
+  otherCategories.slice(0, 20).forEach((line) => console.warn(`- ${line}`));
 }
 
 for (const [group, members] of translationGroups) {

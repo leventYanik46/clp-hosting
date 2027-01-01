@@ -5,7 +5,7 @@ excerpt: >-
   the M-1 Visa an Immigrant Visa? Difference Between M-1 and F-1 Visas. What Is
   Form I-20? M-1 Visa and Green Card. The guide also covers vocational school
   eligibility, financial proof, interview preparation, and status limitations.
-category: 'Visa & Green Card '
+category: Immigration Law
 lang: en
 service: m-1-visa
 image: /images/amerika-da-nasil-calisma-vizesi-alinir.jpeg

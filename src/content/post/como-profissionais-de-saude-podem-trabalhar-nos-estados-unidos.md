@@ -4,7 +4,7 @@ excerpt: >-
   Médicos, enfermeiros e outros profissionais de saúde precisam validar
   credenciais, cumprir exames e obter o visto correto para trabalhar nos
   Estados Unidos. Este guia resume as etapas mais importantes.
-category: Imigração
+category: Business Immigration Law
 lang: pt
 translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law

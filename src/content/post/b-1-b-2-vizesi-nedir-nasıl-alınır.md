@@ -5,7 +5,7 @@ excerpt: >-
   Capitol Law Partners, başvuru sahiplerinin güçlü davalar hazırlamasına,
   hatalardan kaçınmasına ve seyahat ihtiyaçları için sorunsuz giriş yapmasına
   yardımcı olur. 
-category: Green Card
+category: Immigration Law
 lang: tr
 translationGroup: understanding-the-b-1-b-2-visitor-visa
 service: immigration-law

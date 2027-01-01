@@ -35,7 +35,7 @@ contactForm:
   description: Our team typically responds within 24 business hours.
 post:
   title: "Immigration FOIA Attorney: USCIS, ICE, CBP and EOIR Records Lawyers"
-  image: ~/assets/images/practice-areas/immigration-newspaper.jpg
+  image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
   content: |
     <p><strong>Before you file a new application, defend a removal case or apply for citizenship, you need to know exactly what the government already has on you, and a Freedom of Information Act request is how you find out.</strong> Capitol Law Partners prepares and tracks FOIA requests to USCIS, EOIR, CBP, ICE, the Department of State and the FBI, reads the results with a lawyer's eye, and sues in federal court when an agency does not respond.</p>
 

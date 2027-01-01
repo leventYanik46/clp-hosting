@@ -1,7 +1,7 @@
 ---
 title: 'How Healthcare Professionals Can Work in the U.S.: Visas and Licenses'
 excerpt: 'A foreign nurse, doctor or therapist needs a state license and a visa that fits the job. This guide shows both for each profession and explains which step comes first.'
-category: 'Immigration '
+category: Business Immigration Law
 lang: en
 translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law

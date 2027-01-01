@@ -5,7 +5,7 @@ excerpt: >-
   especializados que desean trabajar en Estados Unidos. Comprender el calendario
   anual, el registro en línea, la lotería, la petición I-129 y el inicio del
   empleo es clave para evitar errores y perder oportunidades.
-category: Visa
+category: Business Immigration Law
 lang: es
 translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa

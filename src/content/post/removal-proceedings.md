@@ -4,7 +4,7 @@ excerpt: >-
   Learn what removal proceedings are, how immigration court hearings work, what
   defenses may be available, and why early legal preparation can affect bond,
   deportation risk, case strategy, and long-term immigration options.
-category: Removal Proceedings
+category: Immigration Law
 service: removal-defense
 tags:
   - law

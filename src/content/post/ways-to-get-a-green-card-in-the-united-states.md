@@ -1,7 +1,7 @@
 ---
 title: "Ways to Get a Green Card in the United States "
 excerpt: ' There are multiple ways to get a Green Card: family sponsorship (parents, siblings, fiancé(e)/spouse), employment-based visas (EB categories), the Diversity Visa Lottery, and other special programs. Capitol Law Partners helps clients choose the best path and provides legal support to achieve permanent residency. '
-category: Green Card
+category: Immigration Law
 lang: en
 translationGroup: ways-to-get-a-green-card-in-the-united-states
 service: immigration-law

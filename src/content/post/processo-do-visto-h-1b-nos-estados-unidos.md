@@ -4,7 +4,7 @@ excerpt: >-
   O visto H-1B segue um calendário anual rigoroso, com preparação prévia,
   registro na loteria, protocolo da petição e fase final de emissão ou mudança
   de status. Este guia resume as datas principais e os erros mais comuns.
-category: Visa
+category: Business Immigration Law
 lang: pt
 translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa

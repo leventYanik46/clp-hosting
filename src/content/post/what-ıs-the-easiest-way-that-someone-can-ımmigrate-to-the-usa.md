@@ -5,7 +5,7 @@ excerpt: >-
   visas leading to H-1B and green cards, the E-2 investor visa for
   entrepreneurs, and the EB-2 NIW for skilled professionals. Your best option
   depends on age, education, funds, and career goals.
-category: 'Immigration '
+category: Business Immigration Law
 service: eb-2-niw-green-card
 image: /images/immigration-easiest-way.jpg
 imageWidth: 3999

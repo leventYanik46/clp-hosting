@@ -5,7 +5,7 @@ excerpt: >-
   credenciales, cumplir exámenes y obtener la visa adecuada para trabajar en
   Estados Unidos. Esta guía resume equivalencias, licencias estatales y opciones
   migratorias frecuentes.
-category: Inmigración
+category: Business Immigration Law
 lang: es
 translationGroup: how-healthcare-professionals-can-work-in-the-u-s
 service: immigration-law

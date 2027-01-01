@@ -34,7 +34,7 @@ contactForm:
   description: Ekibimiz genellikle 24 iş saati içinde yanıt verir.
 post:
   title: "Dış Hukuk Müşavirliği Hizmetleri: Şirketinize Aylık Hukuk Departmanı"
-  image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+  image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
   content: |
     <p><strong>Dış hukuk müşavirliği (outside general counsel)</strong>, bordronuza bir avukat eklemeden şirketinize bir hukuk departmanı kazandırır. Sözleşmeleri, işe alım sorularını, gelen yazıları ve resmî bildirimleri her ay aynı kişilere gönderirsiniz; onlar geçen yıl neyi imzaladığınızı zaten bilir. Bu düzen, ayda birkaç kez avukata ihtiyaç duyan ama bir avukatı bütün gün meşgul edecek kadar işi olmayan şirketlere uygundur. Capitol Law Partners bu genel hukuk müşavirliği hizmetini, kapsamı yazılı olarak kararlaştırarak Washington, DC, Virginia ve New York'taki şirketlere sunar. Merkezi yurt dışında bulunan grupların ABD'deki bağlı ortaklıkları da buna dahildir.</p>
 

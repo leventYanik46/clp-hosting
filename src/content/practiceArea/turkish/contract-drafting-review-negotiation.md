@@ -33,7 +33,7 @@ contactForm:
   description: Ekibimiz genellikle 24 iş saati içinde yanıt verir.
 post:
   title: "Sözleşme Hazırlama ve Müzakere: Taslak, İnceleme ve Uygulanabilir Şartlar"
-  image: ~/assets/images/practice-areas/contract-review-table.jpg
+  image: ~/assets/images/practice-areas/two-people-reviewing-pages.jpg
   content: |
     <p><strong>Sözleşme hazırlama ve müzakere</strong> hizmetinde bir avukat sözleşmenizi yazar veya size gönderilen sözleşmeyi okur, hangi maddelerin size işin değerinden pahalıya mal olabileceğini söyler ve siz imza atabilecek duruma gelene kadar karşı tarafla pazarlık eder. Bu hizmete, masada gerçek bir belge olduğunda ihtiyaç duyarsınız: bir tedarikçinin matbu sözleşmesi, bir çerçeve hizmet sözleşmesi (master services agreement, MSA), bir taşeron sözleşmesi, bir yazılım lisansı. Capitol Law Partners bu işi şirketler için Washington, DC, Virginia ve New York hukukuna göre yapar.</p>
 

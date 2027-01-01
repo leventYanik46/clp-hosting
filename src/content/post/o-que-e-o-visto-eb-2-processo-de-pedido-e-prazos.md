@@ -5,7 +5,7 @@ excerpt: >-
   qualificação à residência permanente nos Estados Unidos. Este guia explica as
   etapas do processo, a data de prioridade, o Visa Bulletin e os prazos mais
   comuns.
-category: Vistos de imigrante
+category: Business Immigration Law
 lang: pt
 translationGroup: what-is-an-eb-2-visa-application-process-and-timeline
 service: business-employment-immigration-solutions

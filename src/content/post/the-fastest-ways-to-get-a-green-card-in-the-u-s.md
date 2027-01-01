@@ -5,7 +5,7 @@ excerpt: >-
   are equally fast or applicable to everyone. We are reviewing the methods with
   you for a fast and effective process. It is very important to consult an
   immigration lawyer to determine the most suitable strategy.
-category: Green Card
+category: Business Immigration Law
 service: eb-2-niw-green-card
 tags:
   - greencard

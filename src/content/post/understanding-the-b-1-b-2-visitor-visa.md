@@ -2,7 +2,7 @@
 title: "B-1/B-2 Visitor Visa: Who Needs One, How to Apply, How Long You Can Stay"
 excerpt: >-
   Who needs a B-1/B-2 visitor visa and who can use ESTA, how the application and interview work, who must post a visa bond, and why your I-94 date controls your stay.
-category: Green Card
+category: Immigration Law
 service: immigration-law
 image: /images/visa.jpg
 imageWidth: 6186

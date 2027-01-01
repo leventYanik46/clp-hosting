@@ -5,7 +5,7 @@ excerpt: >-
   inscription à la loterie, dépôt de pétition et phase finale de visa ou de
   changement de statut. Ce résumé aide les employeurs et les professionnels à
   anticiper les dates clés et les erreurs fréquentes.
-category: Visa
+category: Business Immigration Law
 lang: fr
 translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa

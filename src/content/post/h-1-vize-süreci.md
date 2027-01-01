@@ -4,7 +4,7 @@ excerpt: >-
   H-1B vize sürecine ilişkin uzman rehberi; yıllık takvim, kura sistemi, dilekçe
   başvurusu ve başvuru sahipleri ile işverenler için önemli hazırlık ipuçlarını
   içermektedir.
-category: 'Visa & Green Card '
+category: Business Immigration Law
 lang: tr
 translationGroup: understanding-the-h-1b-visa-process
 service: h-1b-visa

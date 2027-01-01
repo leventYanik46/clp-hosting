@@ -9,7 +9,7 @@ service: contract-drafting-review-negotiation
 tags:
   - Business law
   - Contracts
-image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+image: ~/assets/images/practice-areas/papers-in-open-folder.jpg
 publishDate: 2026-10-13T15:30:02.757-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

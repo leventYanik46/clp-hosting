@@ -5,7 +5,7 @@ excerpt: >-
   başlıkta topladık: vize türü, form ve belgeler, eski retler, süreler ve
   mülakat. Ret hâlinde ne yapılacağını ve ne zaman avukata danışmanız
   gerektiğini de bulacaksınız.
-category: Göçmenlik Hukuku
+category: Immigration Law
 lang: tr
 service: immigration-law
 image: /images/grencardusway.jpg

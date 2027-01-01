@@ -5,7 +5,7 @@ excerpt: >-
   estudiantes y profesionales. Desde visas y Green Cards hasta naturalización y
   alivio humanitario, esta guía resume las rutas más comunes, los desafíos más
   frecuentes y la importancia de una estrategia legal adecuada.
-category: Inmigración
+category: Immigration Law
 lang: es
 translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
 service: immigration-law

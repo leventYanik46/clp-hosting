@@ -5,7 +5,7 @@ excerpt: >-
   First, you need to find a job offer from an American company. The process then
   consists of three stages: the PERM application, the I-140 application, and the
   I-485 application.
-category: Green Card
+category: Immigration Law
 service: immigration-law
 image: /images/pexels-travis-saylor-271738-951382.jpg
 imageWidth: 6000

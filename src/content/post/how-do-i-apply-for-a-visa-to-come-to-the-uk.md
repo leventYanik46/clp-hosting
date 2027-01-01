@@ -7,7 +7,7 @@ excerpt: >-
   which visas you can apply for as a visitor, student, worker, or family member,
   the application requirements, and important points to consider, including
   supporting documents, timelines, and common reasons for refusal.
-category: Visa Application
+category: Immigration Law
 service: immigration-law
 tags:
   - UK

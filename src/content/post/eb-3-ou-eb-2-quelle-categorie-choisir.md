@@ -9,7 +9,7 @@ service: eb-3-green-card
 tags:
   - Immigration
   - Green Card
-image: ~/assets/images/practice-areas/counsel-handshake-certificate.jpg
+image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
 publishDate: 2026-09-24T15:19:44.762-04:00
 metadata:
   title: "EB-3 ou EB-2 : conditions, attente et downgrade"

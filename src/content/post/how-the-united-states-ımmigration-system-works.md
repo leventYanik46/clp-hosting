@@ -6,7 +6,7 @@ excerpt: >-
   individuals and businesses gain practical strategies to navigate legal
   requirements, avoid pitfalls, and achieve successful outcomes in their
   immigration journey. 
-category: 'Immigration '
+category: Immigration Law
 service: immigration-law
 image: /images/imig.law.jpg
 imageWidth: 4152

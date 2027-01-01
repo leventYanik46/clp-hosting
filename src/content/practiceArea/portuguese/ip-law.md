@@ -36,7 +36,7 @@ contactForm:
   description: Nossa equipe normalmente responde em até 24 horas úteis.
 post:
   title: "Advogado de Propriedade Intelectual em Washington, DC: Qual Direito Protege a Sua Criação?"
-  image: ~/assets/images/ip-law.jpg
+  image: ~/assets/images/practice-areas/books-and-notebook.jpg
   content: |
     <p>A propriedade intelectual protege quatro coisas diferentes: uma marca, uma obra criativa, um segredo de negócio e uma invenção. Cada uma tem as suas próprias regras e prazos, e a maioria dos produtos precisa de mais de uma proteção. Um <strong>advogado de propriedade intelectual em Washington, DC</strong> identifica qual direito cobre o que você criou, coloca esse direito em nome da sua empresa e age quando alguém copia a sua criação ou acusa você de copiar. A Capitol Law Partners faz isso para marcas, direitos autorais e segredos comerciais. Não depositamos pedidos de patente, e esta página mostra quando você precisa de alguém que faça isso.</p>
 

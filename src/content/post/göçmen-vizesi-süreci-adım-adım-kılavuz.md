@@ -10,7 +10,7 @@ excerpt: >-
   büyükelçilik mülakatına nasıl hazırlanacağınızı da öğreneceksiniz. Sürecin
   başlangıcında veya sonuna yaklaşmış olsanız da, bu kılavuz sürecin her
   aşamasında bilgili, organize ve hazır olmanızı sağlar.
-category: 'Immigration '
+category: Immigration Law
 lang: tr
 translationGroup: u-s-visas-immigrant-visa-process-a-step-by-step-guide
 service: immigration-law

@@ -13,7 +13,6 @@ import {
   TAG_BASE,
   getPermalink,
 } from './permalinks';
-import { shouldGenerateBlogCategoryRoute } from './archiveRoutes';
 import { groupTranslations, withTranslations } from './translations';
 import { supportedLang } from '~/utils/lib/languageParser';
 import config from '~/config/config.json';
@@ -389,8 +388,6 @@ export const getStaticPathsBlogCategory = async ({ paginate }: { paginate: Pagin
     const langCodes = Array.from(new Set(categoryPosts.flatMap((post) => getPostLanguageCodes(post))));
 
     return langCodes.flatMap((code) => {
-      if (!shouldGenerateBlogCategoryRoute(categorySlug, code)) return [];
-
       const filtered = categoryPosts.filter((post) => getPostLanguageCodes(post).includes(code));
       if (filtered.length === 0) return [];
 
@@ -478,9 +475,7 @@ export const getBlogLanguageCodesForCategoryPage = async (categorySlug: string, 
   const posts = await fetchPosts();
   const categoryPosts = posts.filter((post) => post.category?.slug === categorySlug);
   const countsByLanguage = getLanguageCounts(categoryPosts);
-  return getLanguageCodesForPage(countsByLanguage, pageNumber).filter((languageCode) =>
-    shouldGenerateBlogCategoryRoute(categorySlug, languageCode)
-  );
+  return getLanguageCodesForPage(countsByLanguage, pageNumber);
 };
 
 export const getBlogLanguageCodesForTagPage = async (tagSlug: string, pageNumber = 1): Promise<string[]> => {

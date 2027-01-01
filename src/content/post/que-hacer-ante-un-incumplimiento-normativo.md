@@ -9,7 +9,7 @@ service: risk-management-and-legal-compliance
 tags:
   - Business law
   - Compliance
-image: ~/assets/images/practice-areas/legal-advisor-handshake.jpg
+image: ~/assets/images/practice-areas/lawyer-reading-at-desk.jpg
 publishDate: 2026-09-08T11:20:10.766-04:00
 updateDate: 2027-01-01T00:00:00.000Z
 metadata:

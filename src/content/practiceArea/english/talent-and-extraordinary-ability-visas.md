@@ -82,7 +82,7 @@ post:
 
     <h2>Learn more</h2>
     <ul>
-      <li><a href="/self-petition-green-card-without-employer">Can you self-petition a green card without an employer?</a></li>
+      <li><a href="/self-petition-green-card-without-employer">Can You Self-Petition for a Green Card Without an Employer?</a></li>
       <li><a href="/eb-1a-evidence-checklist">EB-1A evidence checklist: what to gather before you file</a></li>
       <li><a href="/can-startup-founder-get-o-1-visa">Can a startup founder get an O-1 visa?</a></li>
     </ul>

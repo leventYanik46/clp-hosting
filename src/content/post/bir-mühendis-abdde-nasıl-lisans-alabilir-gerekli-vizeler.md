@@ -10,7 +10,7 @@ excerpt: >-
   lisansına uygun ve kolay bir yol sunar. Rehber, lisans planlaması ile
   göçmenlik stratejisinin birlikte değerlendirilmesinin neden önemli olduğunu
   da açıklar.
-category: Göçmenlik ve Mesleki Lisanslama
+category: Business Immigration Law
 lang: tr
 translationGroup: how-a-foreign-engineer-can-get-licensed-in-the-us
 service: h-1b-visa
