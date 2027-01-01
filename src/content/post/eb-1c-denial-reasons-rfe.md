@@ -61,7 +61,7 @@ The employer can file Form I-290B to appeal to the Administrative Appeals Office
 
 ### Change routes
 
-If the facts make the EB-1C a poor fit, a PERM-based EB-2 or EB-3 petition or an EB-2 national interest waiver may work. Our guide on [how to sponsor an employee for a green card](/how-to-sponsor-employee-green-card) explains the PERM route.
+If the facts make the EB-1C a poor fit, a PERM-based EB-2 or EB-3 petition or an EB-2 national interest waiver may work. Our guide on [how to sponsor an employee for a green card](/practice-area/key-services/business-employment-immigration-solutions) explains the PERM route.
 
 ## What a denial means for current status
 

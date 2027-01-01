@@ -188,12 +188,12 @@
 
 [[redirects]]
   from = "/category/estate-planning"
-  to   = "/what-is-estate-planning-in-the-us"
+  to   = "/practice-area/estate-planning"
   status = 301
 
 [[redirects]]
   from = "/category/estate-planning/"
-  to   = "/what-is-estate-planning-in-the-us"
+  to   = "/practice-area/estate-planning"
   status = 301
 
 [[redirects]]
@@ -258,12 +258,12 @@
 
 [[redirects]]
   from = "/category/immigration-mandamus-lawsuits"
-  to   = "/immigration-mandamus-lawsuits"
+  to   = "/practice-area/key-services/immigration-mandamus"
   status = 301
 
 [[redirects]]
   from = "/category/immigration-mandamus-lawsuits/"
-  to   = "/immigration-mandamus-lawsuits"
+  to   = "/practice-area/key-services/immigration-mandamus"
   status = 301
 
 [[redirects]]
@@ -954,7 +954,7 @@
 
 [[redirects]]
   from = "/chamber-of-commerce-sues-over-trumps-new-100,000-dollar-H-1B-visa-fee"
-  to   = "/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2"
+  to   = "/understanding-the-h-1b-visa-process"
   status = 301
 
 # Former staff bio pages → the team page
@@ -1077,3 +1077,139 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable, no-transform"
     Vary = "Accept"
+
+# Older posts that were merged into a stronger page (January 2027)
+[[redirects]]
+  from = "/what-is-corporate-law"
+  to   = "/understanding-corporate-law-a-detailed-guide-legal-aspects-of-business"
+  status = 301
+
+[[redirects]]
+  from = "/immigration-mandamus-lawsuits"
+  to   = "/practice-area/key-services/immigration-mandamus"
+  status = 301
+
+[[redirects]]
+  from = "/file-eb-1a-without-job-offer"
+  to   = "/self-petition-green-card-without-employer"
+  status = 301
+
+[[redirects]]
+  from = "/how-can-you-get-legal-advice-for-your-case"
+  to   = "/choosing-the-best-lawyer-for-your-legal-case"
+  status = 301
+
+[[redirects]]
+  from = "/us-h-1b-visa-overhaul-h-1b-visa-changes-faq"
+  to   = "/understanding-the-h-1b-visa-process"
+  status = 301
+
+[[redirects]]
+  from = "/chamber-of-commerce-sues-over-trumps-new-100-000-h-1b-visa-fee-2"
+  to   = "/understanding-the-h-1b-visa-process"
+  status = 301
+
+[[redirects]]
+  from = "/h-1b-visa-for-employers"
+  to   = "/understanding-the-h-1b-visa-process"
+  status = 301
+
+[[redirects]]
+  from = "/h-1b-premium-processing-2026"
+  to   = "/understanding-the-h-1b-visa-process"
+  status = 301
+
+[[redirects]]
+  from = "/h-1b-lawyer-washington-dc"
+  to   = "/practice-area/key-services/h-1b-visa"
+  status = 301
+
+[[redirects]]
+  from = "/o-1-visa-extraordinary-ability"
+  to   = "/how-to-prove-extraordinary-ability-o-1"
+  status = 301
+
+[[redirects]]
+  from = "/immigration-legal-support-washington-new-york-virginia"
+  to   = "/practice-area/immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/intellectual-property-law"
+  to   = "/practice-area/ip-law"
+  status = 301
+
+[[redirects]]
+  from = "/intellectual-property-law-in-the-u-s"
+  to   = "/practice-area/ip-law"
+  status = 301
+
+[[redirects]]
+  from = "/real-estate-law-in-u-s-a"
+  to   = "/practice-area/real-estate"
+  status = 301
+
+[[redirects]]
+  from = "/business-immigration"
+  to   = "/practice-area/key-services/business-immigration"
+  status = 301
+
+[[redirects]]
+  from = "/business-immigration-lawyer-virginia"
+  to   = "/locations/herndon-va"
+  status = 301
+
+[[redirects]]
+  from = "/businnes-litigation"
+  to   = "/practice-area/key-services/commercial-litigation-dispute-resolution"
+  status = 301
+
+[[redirects]]
+  from = "/what-is-estate-planning-in-the-us"
+  to   = "/practice-area/estate-planning"
+  status = 301
+
+[[redirects]]
+  from = "/eb-1a-visa-do-you-qualify"
+  to   = "/practice-area/key-services/eb-1a-green-card"
+  status = 301
+
+[[redirects]]
+  from = "/eb-1c-multinational-manager-requirements"
+  to   = "/practice-area/key-services/eb-1c-green-card"
+  status = 301
+
+[[redirects]]
+  from = "/eb-2-niw-eligibility-three-prongs"
+  to   = "/practice-area/key-services/eb-2-niw-green-card"
+  status = 301
+
+[[redirects]]
+  from = "/eb-3-visa-what-is-the-eb-3-visa"
+  to   = "/practice-area/key-services/eb-3-green-card"
+  status = 301
+
+[[redirects]]
+  from = "/perm-labor-certification-process"
+  to   = "/practice-area/key-services/business-employment-immigration-solutions"
+  status = 301
+
+[[redirects]]
+  from = "/how-to-sponsor-employee-green-card"
+  to   = "/practice-area/key-services/business-employment-immigration-solutions"
+  status = 301
+
+[[redirects]]
+  from = "/student-visa-attorney"
+  to   = "/practice-area/key-services/f-1-visa"
+  status = 301
+
+[[redirects]]
+  from = "/u-s-immigration-update-2025-how-proposed-rules-affect-f-1-students-and-scholars"
+  to   = "/practice-area/key-services/f-1-visa"
+  status = 301
+
+[[redirects]]
+  from = "/navigating-eb-1"
+  to   = "/practice-area/key-services/eb-1-green-card"
+  status = 301

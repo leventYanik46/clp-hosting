@@ -71,7 +71,7 @@ A letter of instruction is not a legal document. It lists accounts, passwords, a
 
 ## How the documents fit together
 
-The will handles probate assets and names fiduciaries. The trust, if you have one, holds the assets you want to keep out of court. The powers of attorney cover the years before death. Beneficiary forms move the accounts the will cannot reach. When these pieces are drafted at the same time, by the same person, they agree with each other. When they are collected over twenty years from different sources, they contradict each other, and the contradiction usually surfaces after you can no longer fix it. Our overview of [estate planning in the United States](/what-is-estate-planning-in-the-us) explains the role of each tool in more depth.
+The will handles probate assets and names fiduciaries. The trust, if you have one, holds the assets you want to keep out of court. The powers of attorney cover the years before death. Beneficiary forms move the accounts the will cannot reach. When these pieces are drafted at the same time, by the same person, they agree with each other. When they are collected over twenty years from different sources, they contradict each other, and the contradiction usually surfaces after you can no longer fix it. Our overview of [estate planning in the United States](/practice-area/estate-planning) explains the role of each tool in more depth.
 
 If your estate plan stops at a will, a consultation with Capitol Law Partners can identify which documents you are missing and in what order to add them. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

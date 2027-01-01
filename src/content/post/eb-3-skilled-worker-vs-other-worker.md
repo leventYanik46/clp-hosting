@@ -46,7 +46,7 @@ The key difference is the wait. By statute, other workers share a separate, smal
 
 ## Why the job description decides the category
 
-The PERM application must state the job's actual minimum requirements. The employer cannot tailor them to fit one worker, and requirements that go beyond what is normal for the occupation need a documented business necessity. Those stated requirements then fix the category the I-140 can be filed in. Our walkthrough of the [PERM labor certification process](/perm-labor-certification-process) covers how the job description is set.
+The PERM application must state the job's actual minimum requirements. The employer cannot tailor them to fit one worker, and requirements that go beyond what is normal for the occupation need a documented business necessity. Those stated requirements then fix the category the I-140 can be filed in. Our walkthrough of the [PERM labor certification process](/practice-area/key-services/business-employment-immigration-solutions) covers how the job description is set.
 
 That has two practical effects. First, the employer and the worker should agree on the category before recruitment starts, because changing the requirements later means a new PERM. Second, a job written at the skilled worker level supports an EB-3 skilled worker petition even if the worker has a doctorate; the extra education does not move the case into EB-2.
 

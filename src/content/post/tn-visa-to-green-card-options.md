@@ -32,7 +32,7 @@ There is no rule that a PERM labor certification or an I-140 petition automatica
 
 ## Route one: employer sponsorship through PERM
 
-The most common route for TN holders is employer sponsorship. The employer gets a prevailing wage determination, recruits to test the labor market, files Form ETA-9089 with the Department of Labor, then files Form I-140 with USCIS. When your priority date is current under the Visa Bulletin, you file Form I-485. Our [PERM labor certification process guide](/perm-labor-certification-process) covers each step, and our [employer-sponsored green card](/practice-area/key-services/business-employment-immigration-solutions) practice runs these cases for TN employers.
+The most common route for TN holders is employer sponsorship. The employer gets a prevailing wage determination, recruits to test the labor market, files Form ETA-9089 with the Department of Labor, then files Form I-140 with USCIS. When your priority date is current under the Visa Bulletin, you file Form I-485. Our [PERM labor certification process guide](/practice-area/key-services/business-employment-immigration-solutions) covers each step, and our [employer-sponsored green card](/practice-area/key-services/business-employment-immigration-solutions) practice runs these cases for TN employers.
 
 The PERM stage is usually the longest. During that time, renew your TN before the PERM is filed if a renewal is due soon, and keep international travel to what you need. Some TN holders choose to extend through a USCIS filing rather than at the border during this period.
 

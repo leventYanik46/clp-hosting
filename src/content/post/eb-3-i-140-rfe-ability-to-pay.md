@@ -44,7 +44,7 @@ USCIS compares the I-140 with the certified ETA-9089 line by line. Problems aris
 
 Timing matters too. The I-140 must be filed within 180 days of PERM certification. A petition filed later has no valid labor certification behind it.
 
-After a merger or acquisition, a new company can continue a pending case as a successor in interest, but it must show it took over the relevant business and that the predecessor could pay the wage up to the transfer date. Corporate deals should include immigration review for that reason. Our post on [how to sponsor an employee for a green card](/how-to-sponsor-employee-green-card) covers the employer's obligations more broadly.
+After a merger or acquisition, a new company can continue a pending case as a successor in interest, but it must show it took over the relevant business and that the predecessor could pay the wage up to the transfer date. Corporate deals should include immigration review for that reason. Our post on [how to sponsor an employee for a green card](/practice-area/key-services/business-employment-immigration-solutions) covers the employer's obligations more broadly.
 
 ## Responding to an EB-3 I-140 RFE or notice of intent to deny
 

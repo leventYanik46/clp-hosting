@@ -26,7 +26,7 @@ An O-1 visa is temporary. It is granted for up to three years at first and then 
 
 ## Filing an immigrant petition does not jeopardize the O-1
 
-Most temporary visas require nonimmigrant intent, and a pending green card case can complicate extensions and consular visits. The O-1 is treated differently. Under 8 CFR 214.2(o)(13), the approval of a permanent labor certification or the filing of an immigrant petition is not, by itself, a basis to deny an O-1 petition, an extension or a change of status. The O-1 is not formally a dual-intent visa like the H-1B, so you should still be prepared to show that you will comply with the terms of the O-1 when you apply for a visa at a consulate, but filing an I-140 while in O-1 status is routine. Our post on [proving extraordinary ability for the O-1](/o-1-visa-extraordinary-ability) covers the standard you have already met.
+Most temporary visas require nonimmigrant intent, and a pending green card case can complicate extensions and consular visits. The O-1 is treated differently. Under 8 CFR 214.2(o)(13), the approval of a permanent labor certification or the filing of an immigrant petition is not, by itself, a basis to deny an O-1 petition, an extension or a change of status. The O-1 is not formally a dual-intent visa like the H-1B, so you should still be prepared to show that you will comply with the terms of the O-1 when you apply for a visa at a consulate, but filing an I-140 while in O-1 status is routine. Our post on [proving extraordinary ability for the O-1](/how-to-prove-extraordinary-ability-o-1) covers the standard you have already met.
 
 ## Three green card routes from O-1 to green card
 

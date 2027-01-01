@@ -42,7 +42,7 @@ The rules on how it arises differ. In New York, a deed to a married couple is pr
 
 ## Entities and trusts as alternatives
 
-Co-owners of investment property often skip all three forms and take title in an LLC, which replaces the deed language with an operating agreement that sets ownership percentages, management, and exit terms. Our discussion of [buying property through an LLC](/buying-property-through-an-llc) covers the financing and tax tradeoffs. Owners focused on avoiding probate while keeping full control during life often use a revocable living trust instead of adding a child to the deed; the [estate planning](/practice-area/estate-planning) side of our practice coordinates that with the deed, and our overview of [what estate planning covers in the U.S.](/what-is-estate-planning-in-the-us) explains where real property fits.
+Co-owners of investment property often skip all three forms and take title in an LLC, which replaces the deed language with an operating agreement that sets ownership percentages, management, and exit terms. Our discussion of [buying property through an LLC](/buying-property-through-an-llc) covers the financing and tax tradeoffs. Owners focused on avoiding probate while keeping full control during life often use a revocable living trust instead of adding a child to the deed; the [estate planning](/practice-area/estate-planning) side of our practice coordinates that with the deed, and our overview of [what estate planning covers in the U.S.](/practice-area/estate-planning) explains where real property fits.
 
 ## Changing how you hold title
 

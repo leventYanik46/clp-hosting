@@ -53,7 +53,7 @@ A representative payee, appointed by the Social Security Administration, manages
 
 Even well-planned families end up filing a petition in a few situations. The person refused to sign anything while they could, or signed documents after capacity was already in doubt, inviting a challenge. The agent or trustee is the problem, and only a court can remove them and recover what was taken. There is an asset outside the trust that the power of attorney does not reach, or an institution that will not accept it. A lawsuit or settlement requires a court-appointed fiduciary. Or the family is so divided that the agent cannot act without being sued, and a court-supervised conservator is the only arrangement everyone will tolerate.
 
-In those cases the planning still helps: a nomination clause tells the court who should serve, and a trust that holds most assets keeps the conservatorship small. The threshold the court applies is explained in [what a conservatorship is and when one is needed](/what-is-conservatorship-when-needed), and the broader document set is covered in our guide to [estate planning in the United States](/what-is-estate-planning-in-the-us).
+In those cases the planning still helps: a nomination clause tells the court who should serve, and a trust that holds most assets keeps the conservatorship small. The threshold the court applies is explained in [what a conservatorship is and when one is needed](/what-is-conservatorship-when-needed), and the broader document set is covered in our guide to [estate planning in the United States](/practice-area/estate-planning).
 
 ## The gate is capacity
 

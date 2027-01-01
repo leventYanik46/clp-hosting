@@ -32,7 +32,7 @@ Confirm at this point that the worker already meets every requirement. Experienc
 
 The employer requests a prevailing wage determination from the Department of Labor on Form ETA-9141. The offered wage must be at least that figure. The employer then runs the recruitment the PERM rules require: a job order with the state workforce agency, newspaper advertising, and additional recruitment steps for professional positions. After a mandatory waiting period and a review of every applicant, the employer files Form ETA-9089.
 
-The PERM filing date becomes the worker's priority date, the place in line that matters for the rest of the case. The Department of Labor may certify, deny, or audit the application. Our walkthrough of the [PERM labor certification process](/perm-labor-certification-process) covers each recruitment step in detail.
+The PERM filing date becomes the worker's priority date, the place in line that matters for the rest of the case. The Department of Labor may certify, deny, or audit the application. Our walkthrough of the [PERM labor certification process](/practice-area/key-services/business-employment-immigration-solutions) covers each recruitment step in detail.
 
 ## Step 3: File Form I-140 with USCIS
 

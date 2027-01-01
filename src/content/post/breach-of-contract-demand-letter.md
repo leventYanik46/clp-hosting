@@ -71,7 +71,7 @@ Contracts for the sale of goods generally fall under the Uniform Commercial Code
 
 Most recipients respond in one of four ways: they pay or perform, they propose a negotiation, they dispute the claim with their own version of events, or they ignore the letter. Each response tells you something. A detailed denial previews their defenses. Silence past the deadline is your cue to decide whether to file, start the contract's dispute process, or reassess.
 
-Before you escalate, get your own house in order. Put a [litigation hold](/litigation-hold-notice-for-businesses) in place for your team, gather the documents that prove performance and damages, and confirm who at your company can speak to the facts. Our earlier overview of [the business litigation process](/businnes-litigation) walks through what follows if the dispute goes to court.
+Before you escalate, get your own house in order. Put a [litigation hold](/litigation-hold-notice-for-businesses) in place for your team, gather the documents that prove performance and damages, and confirm who at your company can speak to the facts. Our earlier overview of [the business litigation process](/practice-area/key-services/commercial-litigation-dispute-resolution) walks through what follows if the dispute goes to court.
 
 Sometimes the letter is the wrong first step. If the relationship has value, a call between decision-makers may resolve the issue faster, with the letter held in reserve. If the other side may move assets or destroy evidence, counsel may advise going straight to court.
 

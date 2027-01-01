@@ -53,7 +53,7 @@ Arbitration is private, but private is not the same as confidential. Unless the 
 
 ## When court is still the better forum
 
-Litigation makes sense when you want a jury, when you want a full right of appeal, or when your position depends on public precedent. Court can also be better when you need fast emergency relief, or when the dispute involves several parties who did not all sign the same agreement and cannot be forced into one arbitration. Many arbitration rules now provide for emergency arbitrators, but a court order is still the familiar tool for freezing a situation quickly. Our [business litigation overview](/businnes-litigation) describes the court process from filing to trial.
+Litigation makes sense when you want a jury, when you want a full right of appeal, or when your position depends on public precedent. Court can also be better when you need fast emergency relief, or when the dispute involves several parties who did not all sign the same agreement and cannot be forced into one arbitration. Many arbitration rules now provide for emergency arbitrators, but a court order is still the familiar tool for freezing a situation quickly. Our [business litigation overview](/practice-area/key-services/commercial-litigation-dispute-resolution) describes the court process from filing to trial.
 
 ## Drafting the clause for your next contract
 
