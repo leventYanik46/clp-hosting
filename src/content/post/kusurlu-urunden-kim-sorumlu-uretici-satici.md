@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-10-06T13:53:07.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Kusurlu Üründen Kim Sorumludur? Tüm Dağıtım Zinciri"
   description: >-
@@ -48,7 +49,7 @@ Bu alandaki hukuk daha az yerleşiktir. Üçüncü taraf satıcıların ürünle
 
 ## Kusurlu üründen kimin sorumlu olduğuna ve davanın nerede açılacağına karar vermek
 
-Her davalıya, seçtiğiniz mahkemede ulaşılabilmesi gerekir; bu da davalının nerede faaliyet gösterdiğine ve ürünün nerede satıldığına veya nerede zarara yol açtığına bağlıdır. Her biri için aynı süre geçerlidir: Yaralanma talebi için Virginia'da iki yıl, DC ve New York'ta üç yıl; garanti talebi için ise teslimden itibaren dört yıl. Çok sayıda kullanıcının yaralandığı kitlesel ürünler bazen birleştirilmiş federal davalarda görülür ve bu da sürecin hızını ve stratejiyi değiştirir. Bir geri çağırma varsa, bu geri çağırma çoğu zaman üreticinin kendisinin sorumlu gördüğü tarafları ortaya koyar; bunu [ürün geri çağırmasının ürünün kusurlu olduğunu kanıtlayıp kanıtlamadığını](/tr/urun-geri-cagirma-kusuru-kanitlar-mi) anlattığımız yazıda ele alıyoruz. Araç parçalarındaki arızalar, [otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) alanındaki çalışmalarımızla örtüşür.
+Her davalıya, seçtiğiniz mahkemede ulaşılabilmesi gerekir; bu da davalının nerede faaliyet gösterdiğine ve ürünün nerede satıldığına veya nerede zarara yol açtığına bağlıdır. Yaralanma talebi için her biri bakımından aynı süre geçerlidir: Virginia'da iki yıl, DC ve New York'ta üç yıl. DC ve New York'ta garanti talebinin teslimden itibaren işleyen dört yıllık kendi süresi vardır. Virginia'da ise böyle değildir: [İki yıllık yaralanma süresi](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), yaralanmadan doğan garanti taleplerini de kapsar. Çok sayıda kullanıcının yaralandığı kitlesel ürünler bazen birleştirilmiş federal davalarda görülür ve bu da sürecin hızını ve stratejiyi değiştirir. Bir geri çağırma bildirimi varsa, bu bildirim genellikle üreticinin, ithalatçının ve başlıca perakendecilerin adını verir. Bunun neyi kanıtladığını, [ürün geri çağırmasının ürünün kusurlu olduğunu kanıtlayıp kanıtlamadığını](/tr/urun-geri-cagirma-kusuru-kanitlar-mi) anlattığımız yazıda ele alıyoruz. Araç parçalarındaki arızalar, [otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) alanındaki çalışmalarımızla örtüşür.
 
 Bir ürün nedeniyle yaralandıysanız Capitol Law Partners ile yapacağınız bir görüşmede zincirde sorumlu olabilecek her şirketi ve bunlardan hangilerinin peşine düşmeye değer olduğunu belirleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

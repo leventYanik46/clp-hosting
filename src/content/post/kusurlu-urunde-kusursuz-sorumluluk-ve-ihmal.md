@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-09-18T15:43:05.354-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ürün Sorumluluğunda Kusursuz Sorumluluk ve İhmal Farkı"
   description: >-
@@ -38,7 +39,7 @@ Bu daha fazla emek gerektirir, ancak aynı zamanda daha ikna edicidir. Bir üret
 
 Her mal satışı, satılabilirliğe ilişkin zımni bir garanti (implied warranty of merchantability), yani ürünün olağan amacına uygun olduğu garantisini taşır; bazen de satıcının bildiği belirli bir amaca uygunluğa ilişkin zımni bir garanti söz konusudur. Açık garantiler ise ambalajdaki ve reklamlardaki beyanlardan doğar. Olağan kullanım sırasında kullanıcısını yaralayan bir ürün, neredeyse tanımı gereği satılabilir nitelikte değildir.
 
-Garanti taleplerinin kendine özgü kuralları vardır. Zamanaşımı süresi yaralanma tarihinden değil, teslim tarihinden itibaren dört yıldır; dolayısıyla beş yıl önce satın alınan bir ürün için kişisel yaralanma talebi devam ederken garanti talebi düşmüş olabilir. Alıcı, ihlali fark ettikten sonra makul bir süre içinde satıcıya bildirmek zorundadır. Bir zamanlar garanti taleplerini doğrudan alıcıyla sınırlayan sözleşme ilişkisi (privity) şartları, kişisel yaralanmalar bakımından Virginia'da ve başka yerlerde yasayla gevşetilmiştir; bu nedenle üründen zarar gören bir aile üyesi veya olayın yakınında bulunan biri genellikle dava açabilir.
+Garanti taleplerinin kendine özgü kuralları vardır. DC ve New York'ta zamanaşımı süresi yaralanma tarihinden değil, teslim tarihinden itibaren dört yıldır; dolayısıyla beş yıl önce satın alınan bir ürün için kişisel yaralanma talebi devam ederken garanti talebi düşmüş olabilir. Virginia bir yaralanma için bu dört yılı tanımaz: Garanti talepleri dahil, [ürün davalarına iki yıllık yaralanma süresi uygulanır](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/). Alıcı, ihlali fark ettikten veya fark etmesi gerektiği andan sonra makul bir süre içinde satıcıya bildirmek zorundadır. Bir zamanlar garanti taleplerini doğrudan alıcıyla sınırlayan sözleşme ilişkisi (privity) şartları yasalarla gevşetilmiştir. Virginia ve New York'ta yaralanan kişi, satıcı onun ürünü kullanmasını veya üründen etkilenmesini bekleyebilecek durumdaysa dava açabilir. DC'nin garanti kanunu alıcının ailesini, ev halkını ve konuklarını kapsar; bu nedenle orada diğer kişiler genellikle kusursuz sorumluluğa veya ihmale dayanır.
 
 ## Virginia neden farklıdır
 

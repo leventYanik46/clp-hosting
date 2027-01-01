@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-09-18T15:43:05.354-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Responsabilidad objetiva o negligencia en casos de productos"
   description: >-
@@ -38,7 +39,7 @@ Eso implica más trabajo, y también resulta más persuasivo. Un jurado que escu
 
 Toda venta de bienes conlleva una garantía implícita de comerciabilidad (implied warranty of merchantability), es decir, que el producto sirve para su uso ordinario, y a veces una garantía implícita de idoneidad para un fin particular que el vendedor conocía. Las garantías expresas surgen de las declaraciones en el empaque y en la publicidad. Un producto que lesiona a un usuario durante un uso ordinario, casi por definición, no es comerciable.
 
-Las reclamaciones por garantía tienen sus propias reglas. El plazo de prescripción es de cuatro años desde la fecha de entrega y no desde la lesión, así que un producto comprado hace cinco años puede haber perdido su reclamación por garantía mientras la reclamación por lesiones personales sigue viva. El comprador debe notificar el incumplimiento al vendedor dentro de un plazo razonable después de descubrirlo. Los requisitos de relación contractual directa (privity) que antes limitaban las reclamaciones por garantía al comprador directo se han flexibilizado por ley en Virginia y en otros lugares para las lesiones personales, de modo que un familiar o un tercero lesionado por el producto normalmente puede demandar.
+Las reclamaciones por garantía tienen sus propias reglas. En DC y New York, el plazo de prescripción es de cuatro años desde la fecha de entrega y no desde la lesión, así que un producto comprado hace cinco años puede haber perdido su reclamación por garantía mientras la reclamación por lesiones personales sigue viva. Virginia no concede esos cuatro años para una lesión: [el plazo de dos años por lesiones se aplica a los casos de productos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), incluidas las reclamaciones por garantía. El comprador debe notificar el incumplimiento al vendedor dentro de un plazo razonable después de descubrirlo o de cuando debió descubrirlo. Las leyes han flexibilizado los requisitos de relación contractual directa (privity) que antes limitaban las reclamaciones por garantía al comprador directo. En Virginia y New York, una persona lesionada puede demandar si el vendedor podía prever que ella usaría el producto o se vería afectada por él. La ley de garantías de DC cubre a la familia, a las personas del hogar y a los invitados del comprador, así que allí los demás normalmente se apoyan en la responsabilidad objetiva o en la negligencia.
 
 ## Por qué Virginia es diferente
 

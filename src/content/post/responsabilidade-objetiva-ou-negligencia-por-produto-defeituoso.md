@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-09-18T15:43:05.354-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Responsabilidade objetiva ou negligência: produto defeituoso"
   description: >-
@@ -38,7 +39,7 @@ Isso dá mais trabalho, e também convence mais. Um júri que ouve que um fabric
 
 Toda venda de mercadorias traz uma garantia implícita de comerciabilidade (implied warranty of merchantability), o que significa que o produto é adequado à sua finalidade normal, e às vezes uma garantia implícita de adequação a uma finalidade específica de que o vendedor tinha conhecimento. As garantias expressas surgem de afirmações feitas na embalagem e na publicidade. Um produto que fere o usuário durante o uso normal, quase por definição, não é comerciável.
 
-As ações por garantia têm regras próprias. O prazo prescricional é de quatro anos contados da data da entrega, e não da lesão, então um produto comprado há cinco anos pode ter perdido a ação por garantia enquanto a ação por lesões pessoais continua viva. O comprador precisa avisar o vendedor sobre a violação dentro de um prazo razoável após descobri-la. As exigências de relação contratual direta (privity), que antes limitavam as ações por garantia ao comprador direto, foram flexibilizadas por lei na Virginia e em outros lugares para lesões pessoais, então um familiar ou um terceiro ferido pelo produto geralmente pode processar.
+As ações por garantia têm regras próprias. Em DC e em New York, o prazo prescricional é de quatro anos contados da data da entrega, e não da lesão, então um produto comprado há cinco anos pode ter perdido a ação por garantia enquanto a ação por lesões pessoais continua viva. A Virginia não concede esses quatro anos para uma lesão: [o prazo de dois anos por lesão vale para os casos de produtos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), inclusive as ações por garantia. O comprador precisa avisar o vendedor sobre a violação dentro de um prazo razoável após descobri-la, ou após o momento em que deveria tê-la descoberto. As leis flexibilizaram as exigências de relação contratual direta (privity), que antes limitavam as ações por garantia ao comprador direto. Na Virginia e em New York, a pessoa ferida pode processar se o vendedor podia esperar que ela usasse o produto ou fosse afetada por ele. A lei de garantias de DC cobre a família, as pessoas da casa e os convidados do comprador, então lá os demais geralmente se apoiam na responsabilidade objetiva ou na negligência.
 
 ## Por que a Virginia é diferente
 

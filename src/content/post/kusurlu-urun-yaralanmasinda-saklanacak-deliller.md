@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T16:43:07.699-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Kusurlu Ürün Yaralanması: Neyi Saklamalı, Kime Bildirmeli"
   description: >-
@@ -55,7 +56,7 @@ Aynı yükümlülük sizin için de geçerlidir. Davalı eninde sonunda ürünü
 
 ## Kusurlu ürün yaralanması talebinde süreler
 
-Kişisel yaralanma talebi Virginia'da iki yıl, DC ve New York'ta üç yıl içinde açılmalıdır. Virginia'da temel yol olan garanti ihlali talebinin ise yaralanma tarihinden değil, ürünün teslim edildiği tarihten itibaren işleyen ayrı bir dört yıllık süresi vardır; bu nedenle daha eski bir ürünün garanti süresi çoktan dolmuş olabilir. Yaralanma işte meydana geldiyse iş kazası tazminatı sistemi (workers' compensation) işvereni kapsar, ancak üreticiye karşı ürün talebi yoluna başvurmak mümkün olmaya devam eder. Ürün bir araçsa talep, [otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) alanındaki çalışmalarımızla örtüşür.
+Kişisel yaralanma talebi, genel kural olarak Virginia'da iki yıl, DC ve New York'ta üç yıl içinde açılmalıdır. Virginia'da önemli bir yol olan garanti ihlali talebi orada size ek süre kazandırmaz: Garanti talepleri dahil, [ürün davalarına iki yıllık yaralanma süresi uygulanır](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/). DC ve New York'ta ise garanti talebinin, yaralanma tarihinden değil, ürünün teslim edildiği tarihten itibaren işleyen ayrı bir dört yıllık süresi vardır; bu nedenle daha eski bir üründe bu süre çoktan dolmuş olabilir. Yaralanan kişi hayatını kaybettiyse, haksız ölüm (wrongful death) talebinin süresi üç yerde de ölümden itibaren iki yıldır. Yaralanma işte meydana geldiyse işverene karşı talep iş kazası tazminatı sistemi (workers' compensation) kapsamındadır, ancak üreticiye karşı ürün talebi yoluna başvurmak mümkün olmaya devam eder. New York ve DC'de, iş kazası tazminatı kararını izleyen aylar içinde (New York'ta ayrıca yaralanmadan itibaren bir yıl içinde) dava açmadıysanız bu dava hakkı iş kazası sigortacısına veya işverene geçebilir; bu yüzden erken danışın. Ürün bir araçsa talep, [otomobil, kamyon ve motosiklet kazaları](/tr/practice-area/key-services/car-truck-and-motorcycle-accidents) alanındaki çalışmalarımızla örtüşür.
 
 Bir ürün size veya bir aile üyenize zarar verdiyse Capitol Law Partners ile yapacağınız bir görüşmede, deliller yer değiştirmeden ürünü güvence altına alabilir ve delil koruma yazılarını gönderebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

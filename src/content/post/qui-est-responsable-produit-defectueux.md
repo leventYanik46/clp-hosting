@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-10-06T13:53:07.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Produit défectueux : qui est responsable dans la chaîne ?"
   description: >-
@@ -48,7 +49,7 @@ Si une machine défectueuse vous a blessé au travail, l'assurance accidents du 
 
 ## Déterminer qui est responsable d'un produit défectueux et où agir
 
-Chaque défendeur doit pouvoir être attrait devant le tribunal que vous choisissez, ce qui dépend du lieu où il exerce ses activités et du lieu où le produit a été vendu ou a causé la blessure. Le même délai de prescription s'applique à chacun : deux ans en Virginie et trois ans à DC et à New York pour l'action pour préjudice corporel, quatre ans à compter de la livraison pour la garantie. Les produits de grande consommation qui ont blessé de nombreux utilisateurs aboutissent parfois à des procédures fédérales regroupées, ce qui modifie le rythme et la stratégie. Un rappel, s'il en existe un, identifie souvent les parties que le fabricant lui-même considère comme responsables, comme nous l'expliquons dans [un rappel de produit prouve-t-il que le produit était défectueux](/fr/rappel-de-produit-preuve-du-defaut). Les défaillances de composants de véhicules recoupent notre pratique [accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents).
+Chaque défendeur doit pouvoir être attrait devant le tribunal que vous choisissez, ce qui dépend du lieu où il exerce ses activités et du lieu où le produit a été vendu ou a causé la blessure. Pour l'action pour préjudice corporel, le même délai de prescription s'applique à chacun : deux ans en Virginie et trois ans à DC et à New York. À DC et à New York, l'action en garantie a son propre délai de quatre ans à compter de la livraison. Ce n'est pas le cas en Virginie : [le délai de deux ans pour les blessures](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) y couvre aussi les actions en garantie nées d'une blessure. Les produits de grande consommation qui ont blessé de nombreux utilisateurs aboutissent parfois à des procédures fédérales regroupées, ce qui modifie le rythme et la stratégie. L'avis de rappel, s'il en existe un, nomme en général le fabricant, l'importateur et les principaux détaillants. Ce que cet avis prouve est expliqué dans [un rappel de produit prouve-t-il que le produit était défectueux](/fr/rappel-de-produit-preuve-du-defaut). Les défaillances de composants de véhicules recoupent notre pratique [accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Si un produit vous a blessé, une consultation avec Capitol Law Partners permet d'identifier chaque entreprise de la chaîne susceptible d'être responsable et celles qu'il vaut la peine de poursuivre. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

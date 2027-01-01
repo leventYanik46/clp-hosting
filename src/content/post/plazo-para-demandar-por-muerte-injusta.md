@@ -11,6 +11,7 @@ tags:
   - Wrongful Death
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-10T11:55:55.417-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Plazo de prescripción por muerte injusta: VA, DC, NY"
   description: >-
@@ -46,7 +47,7 @@ Las reglas generales sobre los plazos para lesiones, incluidos los períodos de 
 
 ## Lo que no detiene el plazo
 
-Las familias a menudo suponen que un proceso penal pendiente contra el conductor culpable, una negociación en curso con la aseguradora o una investigación policial suspenden el plazo civil. Ninguno lo hace. La reclamación civil y el proceso penal avanzan por vías separadas, y la demanda civil puede presentarse mientras el proceso penal está pendiente. Por lo general, la suspensión del plazo (tolling) por minoría de edad no se aplica a la acción por muerte injusta en sí, porque la acción pertenece al representante personal, no a los hijos beneficiarios. De la misma forma, la incapacidad de un beneficiario no extiende el plazo del representante.
+Las familias a menudo suponen que una negociación en curso con la aseguradora o una investigación policial suspenden el plazo civil. Ninguna lo hace. El proceso penal es distinto, y la regla depende del lugar. En Virginia, [el plazo se detiene mientras está pendiente un proceso penal por los mismos hechos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-229/). En New York, el representante tiene al menos un año desde que termina el caso penal contra el mismo demandado. En DC, la ley no da tiempo adicional. No confíe en una prórroga sin que un abogado haga el cálculo, porque la demanda civil también puede presentarse mientras el proceso penal está pendiente. Por lo general, la suspensión del plazo (tolling) por minoría de edad no se aplica a la acción por muerte injusta en sí, porque la acción pertenece al representante personal, no a los hijos beneficiarios. De la misma forma, la incapacidad de un beneficiario no extiende el plazo del representante.
 
 ## Por qué presentar pronto importa más allá del plazo
 

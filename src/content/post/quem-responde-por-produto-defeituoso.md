@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-10-06T13:53:07.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Quem responde por produto defeituoso? Toda a cadeia de venda"
   description: >-
@@ -48,7 +49,7 @@ Se uma máquina defeituosa feriu você no trabalho, o seguro de acidentes de tra
 
 ## Como decidir quem responde por produto defeituoso e onde processar
 
-Cada réu precisa poder ser alcançado no tribunal que você escolher, o que depende de onde ele faz negócios e de onde o produto foi vendido ou causou a lesão. Todos têm o mesmo prazo prescricional: dois anos na Virginia e três anos em DC e em New York para a ação por lesão, e quatro anos a partir da entrega para a ação por garantia. Produtos de mercado de massa com muitos usuários feridos às vezes acabam em processos federais consolidados, o que muda o ritmo e a estratégia. Um recall, se houver, muitas vezes identifica as partes que o próprio fabricante considera responsáveis, como explicado em [o recall prova que o produto era defeituoso](/pt/recall-de-produto-prova-defeito). As falhas de componentes de veículos se sobrepõem à nossa área de [acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents).
+Cada réu precisa poder ser alcançado no tribunal que você escolher, o que depende de onde ele faz negócios e de onde o produto foi vendido ou causou a lesão. Para a ação por lesão, todos têm o mesmo prazo prescricional: dois anos na Virginia e três anos em DC e em New York. Em DC e em New York, a ação por garantia tem um prazo próprio de quatro anos a partir da entrega. Na Virginia não é assim: [o prazo de dois anos por lesão](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) abrange também as ações por garantia decorrentes de uma lesão. Produtos de mercado de massa com muitos usuários feridos às vezes acabam em processos federais consolidados, o que muda o ritmo e a estratégia. O aviso de recall, se houver, normalmente cita o fabricante, o importador e as principais lojas. O que esse aviso prova é explicado em [o recall prova que o produto era defeituoso](/pt/recall-de-produto-prova-defeito). As falhas de componentes de veículos se sobrepõem à nossa área de [acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Se um produto feriu você, uma consulta com a Capitol Law Partners pode identificar todas as empresas da cadeia que podem ser responsáveis e quais delas vale a pena acionar. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T16:43:07.699-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lesión por producto defectuoso: qué guardar y a quién avisar"
   description: >-
@@ -55,7 +56,7 @@ El mismo deber recae sobre usted. El demandado tarde o temprano exigirá inspecc
 
 ## Plazos para una reclamación por lesión por producto defectuoso
 
-Una reclamación por lesiones personales debe presentarse dentro de dos años en Virginia y de tres años en DC y New York. Una reclamación por incumplimiento de garantía, que es la vía principal en Virginia, tiene un plazo aparte de cuatro años que corre desde la fecha en que se entregó el producto, no desde la lesión, así que un producto más antiguo puede tener un plazo de garantía que ya venció. Si la lesión ocurrió en el trabajo, la compensación laboral (workers' compensation) cubre la parte del empleador, pero la reclamación por el producto contra el fabricante sigue disponible. Si el producto era un vehículo, la reclamación se superpone con nuestra área de [accidentes de auto, camión y motocicleta](/es/practice-area/key-services/car-truck-and-motorcycle-accidents).
+Por regla general, una reclamación por lesiones personales debe presentarse dentro de dos años en Virginia y de tres años en DC y New York. Una reclamación por incumplimiento de garantía, una vía importante en Virginia, no le da más tiempo allí: [el plazo de dos años por lesiones se aplica a los casos de productos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), garantía incluida. En DC y New York, la reclamación por garantía tiene un plazo aparte de cuatro años que corre desde la fecha en que se entregó el producto, no desde la lesión, así que con un producto más antiguo puede haber vencido ya. Si la persona falleció, el plazo para la reclamación por muerte injusta (wrongful death) es de dos años desde el fallecimiento en los tres lugares. Si la lesión ocurrió en el trabajo, la compensación laboral (workers' compensation) es la reclamación contra el empleador, pero la reclamación por el producto contra el fabricante sigue disponible. En New York y DC, el derecho a presentarla puede pasar a la aseguradora de compensación laboral o al empleador si usted no ha demandado en los meses siguientes a una resolución que concede la compensación (en New York, también dentro del año siguiente a la lesión), así que busque asesoría pronto. Si el producto era un vehículo, la reclamación se superpone con nuestra área de [accidentes de auto, camión y motocicleta](/es/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Si un producto lo lesionó a usted o a un familiar, una consulta con Capitol Law Partners puede asegurar el producto y enviar las cartas de preservación antes de que las pruebas cambien de manos. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

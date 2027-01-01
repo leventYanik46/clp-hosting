@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T16:43:07.699-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Blessure par produit défectueux : que garder, qui prévenir"
   description: >-
@@ -55,7 +56,7 @@ La même obligation s'impose à vous. Le défendeur finira par exiger d'examiner
 
 ## Les délais d'une action pour blessure causée par un produit défectueux
 
-Une action pour préjudice corporel doit être engagée dans un délai de deux ans en Virginie et de trois ans à DC et à New York. Une action pour manquement à la garantie (breach of warranty), qui est la voie principale en Virginie, est soumise à un délai distinct de quatre ans qui court à compter de la livraison du produit, et non de la blessure : un produit plus ancien peut donc avoir un délai de garantie déjà expiré. Si la blessure est survenue au travail, l'assurance accidents du travail (workers' compensation) couvre l'employeur, mais une action contre le fabricant au titre du produit reste possible. Si le produit était un véhicule, la demande recoupe notre pratique [accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents).
+En règle générale, une action pour préjudice corporel doit être engagée dans un délai de deux ans en Virginie et de trois ans à DC et à New York. Une action pour manquement à la garantie (breach of warranty), voie importante en Virginie, ne vous y donne pas plus de temps : [le délai de deux ans pour les blessures s'applique aux affaires de produits](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), garantie comprise. À DC et à New York, l'action en garantie est soumise à un délai distinct de quatre ans qui court à compter de la livraison du produit, et non de la blessure : pour un produit plus ancien, il peut donc être déjà expiré. Si la personne est décédée, le délai de l'action pour décès injustifié (wrongful death) est de deux ans à compter du décès dans les trois juridictions. Si la blessure est survenue au travail, l'assurance accidents du travail (workers' compensation) est le recours contre l'employeur, mais une action contre le fabricant au titre du produit reste possible. À New York et à DC, le droit d'engager cette action peut passer à l'assureur accidents du travail ou à l'employeur si vous n'avez pas agi dans les mois suivant une décision d'indemnisation (à New York, également dans l'année suivant la blessure) : prenez donc conseil rapidement. Si le produit était un véhicule, la demande recoupe notre pratique [accidents de voiture, de camion et de moto](/fr/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Si un produit vous a blessé, vous ou un membre de votre famille, une consultation avec Capitol Law Partners permet de mettre le produit en sécurité et d'envoyer les lettres de conservation avant que les preuves ne bougent. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

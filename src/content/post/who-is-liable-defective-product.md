@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-10-06T13:53:07.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Who Is Liable for a Defective Product? The Full Chain"
   description: >-
@@ -48,7 +49,7 @@ If a defective machine injured you at work, workers' compensation is your only c
 
 ## Deciding who is liable for a defective product and where to sue
 
-Each defendant has to be reachable in the court you choose, which depends on where it does business and where the product was sold or caused injury. Each one gets the same limitations period: two years in Virginia and three in DC and New York for the injury claim, four years from delivery for warranty. Mass-market products with many injured users sometimes end up in consolidated federal proceedings, which changes the pace and the strategy. A recall, if one exists, often identifies the parties the manufacturer itself considers responsible, as covered in [does a product recall prove the product was defective](/does-product-recall-prove-defect). Vehicle component failures overlap with our [car, truck, and motorcycle accident](/practice-area/key-services/car-truck-and-motorcycle-accidents) practice.
+Each defendant has to be reachable in the court you choose, which depends on where it does business and where the product was sold or caused injury. The limitations period for the injury claim is the same for each of them: two years in Virginia and three in DC and New York. In DC and New York, a warranty claim has its own period of four years from delivery. In Virginia it does not: [the two-year injury deadline](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) covers warranty claims for an injury too. Mass-market products with many injured users sometimes end up in consolidated federal proceedings, which changes the pace and the strategy. A recall notice, if there is one, usually names the manufacturer, the importer, and the main retailers. What it proves is covered in [does a product recall prove the product was defective](/does-product-recall-prove-defect). Vehicle component failures overlap with our [car, truck, and motorcycle accident](/practice-area/key-services/car-truck-and-motorcycle-accidents) practice.
 
 If a product injured you, a consultation with Capitol Law Partners can identify every company in the chain that may be liable and which ones are worth pursuing. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

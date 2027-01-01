@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T16:43:07.699-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lesão por produto defeituoso: o que guardar e a quem avisar"
   description: >-
@@ -55,7 +56,7 @@ O mesmo dever recai sobre você. O réu vai acabar exigindo a inspeção do prod
 
 ## Prazos de uma ação por lesão por produto defeituoso
 
-A ação por lesões pessoais deve ser ajuizada em até dois anos na Virginia e em até três anos em DC e em New York. A ação por violação de garantia, que é o principal caminho na Virginia, tem um prazo separado de quatro anos contado da data em que o produto foi entregue, e não da lesão, então um produto mais antigo pode ter um prazo de garantia que já venceu. Se a lesão aconteceu no trabalho, o seguro de acidentes de trabalho (workers' compensation) cobre o empregador, mas a ação por produto contra o fabricante continua disponível. Se o produto era um veículo, o pedido se sobrepõe à nossa área de [acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents).
+Em regra, a ação por lesões pessoais deve ser ajuizada em até dois anos na Virginia e em até três anos em DC e em New York. A ação por violação de garantia, um caminho importante na Virginia, não dá a você mais tempo lá: [o prazo de dois anos por lesão vale para os casos de produtos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), inclusive os que se baseiam em garantia. Em DC e em New York, a ação por garantia tem um prazo separado de quatro anos contado da data em que o produto foi entregue, e não da lesão, então, para um produto mais antigo, ele pode já ter vencido. Se a pessoa morreu, o prazo da ação por morte (wrongful death) é de dois anos a partir da morte nos três lugares. Se a lesão aconteceu no trabalho, o seguro de acidentes de trabalho (workers' compensation) é a via contra o empregador, mas a ação por produto contra o fabricante continua disponível. Em New York e em DC, o direito de propor essa ação pode passar à seguradora de acidentes de trabalho ou ao empregador se você não tiver processado nos meses seguintes à concessão do benefício (em New York, também em até um ano após a lesão), por isso procure orientação cedo. Se o produto era um veículo, o pedido se sobrepõe à nossa área de [acidentes de carro, caminhão e motocicleta](/pt/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Se um produto feriu você ou alguém da sua família, uma consulta com a Capitol Law Partners pode garantir a guarda do produto e o envio das cartas de preservação antes que as provas se percam. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

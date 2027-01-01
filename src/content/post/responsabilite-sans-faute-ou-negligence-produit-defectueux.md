@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-09-18T15:43:05.354-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Responsabilité sans faute ou négligence : produit défectueux"
   description: >-
@@ -38,7 +39,7 @@ C'est plus de travail, mais c'est aussi plus convaincant. Un jury qui apprend qu
 
 Toute vente de marchandises comporte une garantie implicite de qualité marchande (implied warranty of merchantability), qui signifie que le produit est propre à son usage ordinaire, et parfois une garantie implicite d'adéquation à un usage particulier dont le vendeur avait connaissance. Les garanties expresses naissent des mentions figurant sur l'emballage et dans la publicité. Un produit qui blesse un utilisateur lors d'un usage ordinaire n'est, presque par définition, pas de qualité marchande.
 
-Les actions en garantie obéissent à leurs propres règles. Le délai de prescription est de quatre ans à compter de la livraison, et non de la blessure : un produit acheté il y a cinq ans peut donc avoir perdu son action en garantie alors que l'action pour préjudice corporel reste ouverte. L'acheteur doit notifier le manquement au vendeur dans un délai raisonnable après l'avoir découvert. Les exigences de lien contractuel direct (privity), qui limitaient autrefois les actions en garantie à l'acheteur direct, ont été assouplies par la loi en Virginie et ailleurs pour les préjudices corporels : un membre de la famille ou un tiers blessé par le produit peut donc généralement agir.
+Les actions en garantie obéissent à leurs propres règles. À DC et à New York, le délai de prescription est de quatre ans à compter de la livraison, et non de la blessure : un produit acheté il y a cinq ans peut donc avoir perdu son action en garantie alors que l'action pour préjudice corporel reste ouverte. La Virginie n'accorde pas ces quatre ans pour une blessure : [le délai de deux ans pour les blessures s'applique aux affaires de produits](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), actions en garantie comprises. L'acheteur doit notifier le manquement au vendeur dans un délai raisonnable après l'avoir découvert ou après le moment où il aurait dû le découvrir. Les lois ont assoupli les exigences de lien contractuel direct (privity) qui limitaient autrefois les actions en garantie à l'acheteur direct. En Virginie et à New York, une personne blessée peut agir si le vendeur pouvait s'attendre à ce qu'elle utilise le produit ou soit exposée à ses effets. La loi de DC sur la garantie couvre la famille, les membres du foyer et les invités de l'acheteur : les autres personnes s'y appuient donc généralement sur la responsabilité sans faute ou la négligence.
 
 ## Pourquoi la Virginie fait exception
 

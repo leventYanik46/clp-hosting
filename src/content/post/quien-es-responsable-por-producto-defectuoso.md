@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/city-skyline-night.jpg
 publishDate: 2026-10-06T13:53:07.383-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Producto defectuoso: quién es responsable en toda la cadena"
   description: >-
@@ -48,7 +49,7 @@ Si una máquina defectuosa lo lesionó en el trabajo, la compensación laboral (
 
 ## Cómo decidir quién es responsable por un producto defectuoso y dónde demandar
 
-Cada demandado tiene que estar al alcance del tribunal que usted elija, lo que depende de dónde hace negocios y de dónde se vendió el producto o causó la lesión. A todos se les aplica el mismo plazo de prescripción: dos años en Virginia y tres en DC y New York para la reclamación por la lesión, y cuatro años desde la entrega para la garantía. Los productos de consumo masivo con muchos usuarios lesionados a veces terminan en procedimientos federales consolidados, lo que cambia el ritmo y la estrategia. Si existe un retiro del mercado (recall), a menudo identifica a las partes que el propio fabricante considera responsables, como explicamos en [si un retiro del mercado prueba que el producto era defectuoso](/es/retiro-del-mercado-prueba-defecto-producto). Las fallas de componentes de vehículos se cruzan con nuestra área de [accidentes de auto, camión y motocicleta](/es/practice-area/key-services/car-truck-and-motorcycle-accidents).
+Cada demandado tiene que estar al alcance del tribunal que usted elija, lo que depende de dónde hace negocios y de dónde se vendió el producto o causó la lesión. Para la reclamación por la lesión, a todos se les aplica el mismo plazo de prescripción: dos años en Virginia y tres en DC y New York. En DC y New York, la reclamación por garantía tiene su propio plazo de cuatro años desde la entrega. En Virginia no es así: [el plazo de dos años por lesiones](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) abarca también las reclamaciones por garantía derivadas de una lesión. Los productos de consumo masivo con muchos usuarios lesionados a veces terminan en procedimientos federales consolidados, lo que cambia el ritmo y la estrategia. Si existe un aviso de retiro del mercado (recall), normalmente nombra al fabricante, al importador y a los principales minoristas. Lo que ese aviso prueba se explica en [si un retiro del mercado prueba que el producto era defectuoso](/es/retiro-del-mercado-prueba-defecto-producto). Las fallas de componentes de vehículos se cruzan con nuestra área de [accidentes de auto, camión y motocicleta](/es/practice-area/key-services/car-truck-and-motorcycle-accidents).
 
 Si un producto lo lesionó, una consulta con Capitol Law Partners puede identificar a cada empresa de la cadena que podría ser responsable y cuáles conviene demandar. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/scales-of-justice-grey.jpg
 publishDate: 2026-09-18T15:43:05.354-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Strict Liability vs Negligence in Product Liability Cases"
   description: >-
@@ -38,7 +39,7 @@ That is more work, and it is also more persuasive. A jury that hears a manufactu
 
 Every sale of goods carries an implied warranty of merchantability, meaning the product is fit for its ordinary purpose, and sometimes an implied warranty of fitness for a particular purpose the seller knew about. Express warranties arise from statements on packaging and in advertising. A product that injures a user during ordinary use is, almost by definition, not merchantable.
 
-Warranty claims have their own rules. The limitations period is four years from the date of delivery rather than from the injury, so a product bought five years ago may have lost its warranty claim while the personal injury claim remains alive. The buyer must notify the seller of the breach within a reasonable time after discovering it. Privity requirements that once limited warranty claims to the direct buyer have been relaxed by statute in Virginia and elsewhere for personal injuries, so a family member or bystander injured by the product can usually sue.
+Warranty claims have their own rules. In DC and New York, the limitations period is four years from the date of delivery rather than from the injury, so a product bought five years ago may have lost its warranty claim while the personal injury claim remains alive. Virginia does not allow those four years for an injury: [the two-year injury deadline applies to product cases](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), warranty claims included. The buyer must notify the seller of the breach within a reasonable time after discovering it, or after the buyer should have discovered it. Statutes have relaxed the privity requirements that once limited warranty claims to the direct buyer. In Virginia and New York, an injured person can sue if the seller could expect that person to use the product or be affected by it. DC's warranty statute covers the buyer's family, household, and guests, so others there usually rely on strict liability or negligence.
 
 ## Why Virginia is different
 

@@ -11,6 +11,7 @@ tags:
   - Wrongful Death
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-10T11:55:55.417-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Wrongful Death Statute of Limitations: VA, DC, NY"
   description: >-
@@ -46,7 +47,7 @@ The general rules for injury deadlines, including government notice periods, are
 
 ## What does not pause the clock
 
-Families often assume that a pending criminal prosecution of the at-fault driver, an ongoing insurance negotiation, or a police investigation pauses the civil deadline. None of them does. The civil claim and the criminal case run on separate tracks, and the civil lawsuit can be filed while the criminal case is pending. Tolling for minors generally does not apply to the wrongful death claim itself, because the claim belongs to the personal representative, not to the child beneficiaries. Incapacity of a beneficiary likewise does not extend the representative's deadline.
+Families often assume that an ongoing insurance negotiation or a police investigation pauses the civil deadline. Neither does. A criminal prosecution is different, and the rule depends on the place. In Virginia, [the clock stops while a prosecution based on the same facts is pending](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-229/). In New York, the representative has at least one year after the criminal case against the same defendant ends. In DC, the statute gives no extra time. Do not rely on an extension without a lawyer's calculation, because the civil lawsuit can also be filed while the criminal case is pending. Tolling for minors generally does not apply to the wrongful death claim itself, because the claim belongs to the personal representative, not to the child beneficiaries. Incapacity of a beneficiary likewise does not extend the representative's deadline.
 
 ## Why filing early matters beyond the deadline
 

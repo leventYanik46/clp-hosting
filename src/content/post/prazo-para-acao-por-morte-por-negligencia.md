@@ -11,6 +11,7 @@ tags:
   - Wrongful Death
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-10T11:55:55.417-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Prazo prescricional por morte por negligência: VA, DC e NY"
   description: >-
@@ -46,7 +47,7 @@ As regras gerais sobre prazos em casos de lesão, incluindo os prazos de notific
 
 ## O que não suspende a contagem
 
-As famílias muitas vezes presumem que um processo criminal em andamento contra o motorista culpado, uma negociação com a seguradora ou uma investigação policial suspendem o prazo cível. Nenhum deles suspende. A ação cível e o processo criminal seguem trilhos separados, e a ação cível pode ser ajuizada enquanto o processo criminal está em andamento. A suspensão do prazo para menores de idade (tolling) em geral não se aplica à própria ação por morte por negligência, porque a ação pertence ao representante do espólio, e não aos filhos beneficiários. Da mesma forma, a incapacidade de um beneficiário não prorroga o prazo do representante.
+As famílias muitas vezes presumem que uma negociação com a seguradora ou uma investigação policial suspendem o prazo cível. Nenhuma delas suspende. O processo criminal é diferente, e a regra depende do lugar. Na Virginia, [o prazo para de correr enquanto está pendente um processo criminal sobre os mesmos fatos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-229/). Em New York, o representante tem pelo menos um ano depois do fim do processo criminal contra o mesmo réu. Em DC, a lei não dá tempo extra. Não conte com uma prorrogação sem que um advogado faça o cálculo, porque a ação cível também pode ser ajuizada enquanto o processo criminal está em andamento. A suspensão do prazo para menores de idade (tolling) em geral não se aplica à própria ação por morte por negligência, porque a ação pertence ao representante do espólio, e não aos filhos beneficiários. Da mesma forma, a incapacidade de um beneficiário não prorroga o prazo do representante.
 
 ## Por que ajuizar cedo importa além do prazo
 

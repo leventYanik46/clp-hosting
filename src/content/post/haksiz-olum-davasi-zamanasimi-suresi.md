@@ -11,6 +11,7 @@ tags:
   - Wrongful Death
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-10T11:55:55.417-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Haksız Ölüm Davasında Zamanaşımı Süresi: VA, DC, NY"
   description: >-
@@ -46,7 +47,7 @@ Kamu kurumlarına bildirim süreleri de dahil olmak üzere yaralanma davalarına
 
 ## Süreyi durdurmayan durumlar
 
-Aileler çoğu zaman kusurlu sürücü hakkında devam eden bir ceza kovuşturmasının, süren bir sigorta pazarlığının veya bir polis soruşturmasının hukuk davası süresini durdurduğunu varsayar. Bunların hiçbiri süreyi durdurmaz. Hukuk davası ile ceza davası ayrı yollarda ilerler ve ceza davası devam ederken hukuk davası açılabilir. Küçükler için sürenin durması (tolling) kuralı, genellikle haksız ölüm talebinin kendisine uygulanmaz; çünkü talep çocuk lehtarlara değil tereke temsilcisine aittir. Bir lehtarın ehliyetsizliği de aynı şekilde temsilcinin süresini uzatmaz.
+Aileler çoğu zaman süren bir sigorta pazarlığının veya bir polis soruşturmasının hukuk davası süresini durdurduğunu varsayar. İkisi de durdurmaz. Ceza davası ise farklıdır ve kural yere göre değişir. Virginia'da [aynı olaya dayanan ceza davası sürerken süre durur](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-229/). New York'ta temsilcinin, aynı davalıya karşı açılan ceza davası sona erdikten sonra en az bir yılı vardır. DC'de ise kanun ek süre tanımaz. Bir avukata hesaplatmadan ek süreye güvenmeyin; hukuk davası, ceza davası devam ederken de açılabilir. Küçükler için sürenin durması (tolling) kuralı, genellikle haksız ölüm talebinin kendisine uygulanmaz; çünkü talep çocuk lehtarlara değil tereke temsilcisine aittir. Bir lehtarın ehliyetsizliği de aynı şekilde temsilcinin süresini uzatmaz.
 
 ## Erken dava açmak süreden öte neden önemlidir
 

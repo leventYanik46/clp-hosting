@@ -11,6 +11,7 @@ tags:
   - Product Liability
 image: ~/assets/images/practice-areas/reviewing-clipboard.jpg
 publishDate: 2026-10-16T16:43:07.699-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Defective Product Injury: What to Keep and Who to Tell"
   description: >-
@@ -55,7 +56,7 @@ The same duty runs to you. The defendant will eventually demand to inspect the p
 
 ## Deadlines for a defective product injury claim
 
-A personal injury claim must be filed within two years in Virginia and three years in DC and New York. A breach of warranty claim, which is the main route in Virginia, has a separate four-year limit that runs from the date the product was delivered, not from the injury, so an older product can have a warranty deadline that has already passed. If the injury happened at work, workers' compensation covers the employer, but a product claim against the manufacturer remains available. If the product was a vehicle, the claim overlaps with our [car, truck, and motorcycle accident](/practice-area/key-services/car-truck-and-motorcycle-accidents) practice.
+A personal injury claim must generally be filed within two years in Virginia and three years in DC and New York. A breach of warranty claim, an important route in Virginia, gives you no extra time there: [the two-year injury deadline applies to product cases](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), warranty included. In DC and New York, a warranty claim has a separate four-year limit that runs from the date the product was delivered, not from the injury, so for an older product it may already have passed. If the person died, the deadline for a wrongful death claim is two years from the death in all three places. If the injury happened at work, workers' compensation is the claim against the employer, but a product claim against the manufacturer remains available. In New York and DC, the right to bring it can pass to the compensation carrier or the employer if you have not sued within months of a compensation award (in New York, also within one year of the injury), so get advice early. If the product was a vehicle, the claim overlaps with our [car, truck, and motorcycle accident](/practice-area/key-services/car-truck-and-motorcycle-accidents) practice.
 
 If a product injured you or a family member, a consultation with Capitol Law Partners can secure the product and send the preservation letters before the evidence moves. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

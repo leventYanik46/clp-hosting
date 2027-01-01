@@ -11,6 +11,7 @@ tags:
   - Wrongful Death
 image: ~/assets/images/practice-areas/flag-courthouse-columns.jpg
 publishDate: 2026-09-10T11:55:55.417-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Délai de prescription décès injustifié : VA, DC, NY"
   description: >-
@@ -46,7 +47,7 @@ Les règles générales relatives aux délais en matière de préjudice corporel
 
 ## Ce qui n'arrête pas le délai
 
-Les familles supposent souvent que des poursuites pénales en cours contre le conducteur responsable, une négociation avec l'assureur ou une enquête de police suspendent le délai civil. Aucune ne le fait. L'action civile et l'affaire pénale suivent des voies distinctes, et l'action civile peut être intentée pendant que l'affaire pénale est en cours. La suspension (tolling) prévue pour les mineurs ne s'applique généralement pas à l'action pour décès injustifié elle-même, car l'action appartient au représentant successoral, et non aux enfants bénéficiaires. De même, l'incapacité d'un bénéficiaire ne prolonge pas le délai du représentant.
+Les familles supposent souvent qu'une négociation avec l'assureur ou une enquête de police suspend le délai civil. Ce n'est pas le cas. Les poursuites pénales sont différentes, et la règle dépend du lieu. En Virginie, [le délai cesse de courir tant que des poursuites pénales fondées sur les mêmes faits sont en cours](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-229/). À New York, le représentant dispose d'au moins un an après la fin de l'affaire pénale contre le même défendeur. À DC, la loi n'accorde pas de délai supplémentaire. Ne comptez pas sur une prolongation sans le calcul d'un avocat, car l'action civile peut aussi être intentée pendant que l'affaire pénale est en cours. La suspension (tolling) prévue pour les mineurs ne s'applique généralement pas à l'action pour décès injustifié elle-même, car l'action appartient au représentant successoral, et non aux enfants bénéficiaires. De même, l'incapacité d'un bénéficiaire ne prolonge pas le délai du représentant.
 
 ## Pourquoi agir tôt compte au-delà du délai
 
