@@ -1248,3 +1248,88 @@
   from = "/navigating-eb-1"
   to   = "/practice-area/key-services/eb-1-green-card"
   status = 301
+
+[[redirects]]
+  from = "/blog/79"
+  to   = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/80"
+  to   = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/81"
+  to   = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/82"
+  to   = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/tag/businessimmigration"
+  to   = "/category/business-immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/business-law/10"
+  to   = "/tag/business-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/eb-3"
+  to   = "/category/business-immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/eb3-visa"
+  to   = "/category/business-immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/green-card/9"
+  to   = "/tag/green-card"
+  status = 301
+
+[[redirects]]
+  from = "/tag/immigration/43"
+  to   = "/tag/immigration"
+  status = 301
+
+[[redirects]]
+  from = "/tag/immigration/44"
+  to   = "/tag/immigration"
+  status = 301
+
+[[redirects]]
+  from = "/tag/immigrationlaw"
+  to   = "/category/immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/immigrationmandamuslawsuit"
+  to   = "/practice-area/key-services/immigration-mandamus"
+  status = 301
+
+[[redirects]]
+  from = "/tag/intellectual-property-law"
+  to   = "/category/intellectual-property"
+  status = 301
+
+[[redirects]]
+  from = "/tag/mandamuslawyerusa"
+  to   = "/practice-area/key-services/immigration-mandamus"
+  status = 301
+
+[[redirects]]
+  from = "/tag/permanent-residency"
+  to   = "/category/immigration-law"
+  status = 301
+
+[[redirects]]
+  from = "/tag/usciswaitingperiod"
+  to   = "/category/immigration-law"
+  status = 301
