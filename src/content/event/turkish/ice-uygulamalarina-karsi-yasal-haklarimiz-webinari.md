@@ -3,8 +3,8 @@ title: "ICE Uygulamalarına Karşı Yasal Haklarımız | Know Your Rights"
 excerpt: Capitol Law Partners avukatlarından Esra Nur'un sunumuyla ICE uygulamaları karşısındaki yasal haklarımızı ele alacağımız ücretsiz ve canlı Türkçe webinarımıza katılın.
 lang: tr
 translationGroup: know-your-rights-ice-webinar
-image: ~/assets/images/webinar-esra-wide.png
-detailImage: ~/assets/images/webinar-esra-wide.png
+image: ~/assets/images/webinar-esra-wide.jpg
+detailImage: ~/assets/images/webinar-esra-wide.jpg
 category: Webinar
 tags:
   - Yasal Haklarımız

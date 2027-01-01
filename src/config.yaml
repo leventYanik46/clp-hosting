@@ -17,7 +17,7 @@ metadata:
   openGraph:
     site_name: Capitol Law Partners
     images:
-      - url: '~/assets/images/high-resolution-photo-of-us-capitol-l-sm.png'
+      - url: '~/assets/images/high-resolution-photo-of-us-capitol-l-sm.jpg'
         width: 1200
         height: 628
     type: website

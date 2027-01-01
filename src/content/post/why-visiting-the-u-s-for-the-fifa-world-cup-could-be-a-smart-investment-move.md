@@ -9,7 +9,7 @@ service: investor-and-treaty-visas
 tags:
   - fifa world cup
   - USA
-image: /images/gemini_generated_image_giyi6rgiyi6rgiyi.png
+image: /images/gemini_generated_image_giyi6rgiyi6rgiyi.jpg
 imageWidth: 1408
 imageHeight: 768
 publishDate: 2026-04-13T20:49:40.000Z
