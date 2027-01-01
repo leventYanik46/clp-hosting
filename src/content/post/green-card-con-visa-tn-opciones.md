@@ -26,7 +26,7 @@ Sí, puede obtener una green card mientras tiene una visa TN, y muchos profesion
 
 ## Por qué importa la intención temporal
 
-Para recibir el estatus TN, debe demostrar que su estancia en Estados Unidos es temporal. No se exige mantener un domicilio en el extranjero, pero un oficial que crea que usted tiene la intención de quedarse de forma permanente puede negarle la admisión o una extensión. Un caso de green card es, por definición, evidencia de la intención de quedarse.
+Para recibir el estatus TN, debe demostrar que su estancia en Estados Unidos es temporal. Un oficial que crea que usted tiene la intención de quedarse de forma permanente puede negarle la admisión o una extensión. Un caso de green card es, por definición, evidencia de la intención de quedarse.
 
 Ninguna regla establece que una certificación laboral PERM o una petición I-140 pongan fin automáticamente a la elegibilidad para la TN. En la práctica, el riesgo aumenta con cada etapa: es bajo cuando el empleador solo está preparando el PERM, mayor una vez aprobado el I-140 y máximo después de presentar la solicitud de ajuste de estatus (adjustment of status) en el Formulario I-485. El riesgo también se concentra en los cruces fronterizos y en las renovaciones de la TN, donde un oficial de CBP o un funcionario consular decide la cuestión en pocos minutos. Nuestro equipo de [visa de trabajo TN](/es/practice-area/key-services/tn-visa) planifica la secuencia para que esos momentos lleguen antes de los trámites más riesgosos, no después.
 

@@ -26,7 +26,7 @@ Yes, you can get a green card while on a TN visa, and many Canadian and Mexican 
 
 ## Why temporary intent matters
 
-To receive TN status, you must show that your stay in the United States is temporary. There is no requirement to keep a home abroad, but an officer who believes you intend to stay permanently can refuse admission or an extension. A green card case is, by definition, evidence of an intent to stay.
+To receive TN status, you must show that your stay in the United States is temporary. An officer who believes you intend to stay permanently can refuse admission or an extension. A green card case is, by definition, evidence of an intent to stay.
 
 There is no rule that a PERM labor certification or an I-140 petition automatically ends TN eligibility. In practice, the risk rises with each stage: low when the employer is only preparing the PERM, higher once an I-140 is approved, and highest after the I-485 adjustment application is filed. The risk is also concentrated at border crossings and TN renewals, where a CBP or consular officer decides the question in a few minutes. Our [TN work visa](/practice-area/key-services/tn-visa) team plans the sequence so those moments come before the riskiest filings, not after.
 

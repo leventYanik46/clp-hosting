@@ -21,7 +21,7 @@ seo:
   description: >-
     İltica mülakatından sonra USCIS onay verebilir, mahkemeye sevk edebilir veya ret niyeti bildirimi gönderebilir. Her sonucun anlamı ve sonraki adımınız.
 ---
-İltica mülakatından sonra USCIS'in davanızı sonuçlandırmasının üç yolu vardır: iltica kararı, göçmenlik mahkemesine sevk veya ret niyeti bildirimi (notice of intent to deny). Son ikisinden hangisini alacağınız, memurun talebi ne kadar zayıf bulduğuna değil, hâlâ yasal bir statüye sahip olup olmadığınıza bağlıdır. Karar mülakat odasında açıklanmaz. Çoğu dosyada kararı teslim almak için iltica ofisine yeniden gidersiniz, diğerlerinde karar postayla gelir; bekleme süresi ise güvenlik taramalarına ve amir incelemesine bağlı olarak kısa veya uzun olabilir. [Olumlu iltica (Form I-589) ekibimiz](/tr/practice-area/key-services/affirmative-asylum-applications), müvekkillerini mülakattan önce üç sonuca da hazırlar, çünkü her birinin sonraki adımı farklıdır ve bazılarının süreleri günlerle ölçülür.
+İltica mülakatından sonra USCIS'in davanızı sonuçlandırmasının üç yolu vardır: iltica kararı, göçmenlik mahkemesine sevk veya ret niyeti bildirimi (notice of intent to deny). Son ikisinden hangisini alacağınız, memurun talebi ne kadar zayıf bulduğuna değil, hâlâ yasal bir statüye sahip olup olmadığınıza bağlıdır. Karar mülakat odasında açıklanmaz. Çoğu dosyada kararı teslim almak için iltica ofisine yeniden gidersiniz, diğerlerinde karar postayla gelir; bekleme süresi ise güvenlik taramalarına ve amir incelemesine bağlı olarak kısa veya uzun olabilir. [Doğrudan iltica (Form I-589) ekibimiz](/tr/practice-area/key-services/affirmative-asylum-applications), müvekkillerini mülakattan önce üç sonuca da hazırlar, çünkü her birinin sonraki adımı farklıdır ve bazılarının süreleri günlerle ölçülür.
 
 ## İltica mülakatından sonraki bekleme süreci
 
@@ -62,4 +62,4 @@ Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık ni
 
 *Av. Sena Şahin. Bireyler, aileler ve işletme sahipleri için açık ve net hukuki rehberlik.*
 
-*Bu konuda yardıma mı ihtiyacınız var? [Olumlu iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*
+*Bu konuda yardıma mı ihtiyacınız var? [Doğrudan iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

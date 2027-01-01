@@ -26,7 +26,7 @@ Evet, TN vizesindeyken green card alabilirsiniz ve birçok Kanadalı ve Meksikal
 
 ## Geçici niyet neden önemlidir
 
-TN statüsü almak için Amerika Birleşik Devletleri'ndeki kalışınızın geçici olduğunu göstermeniz gerekir. Yurt dışında bir konut tutma şartı yoktur, ancak kalıcı olarak kalmak niyetinde olduğunuza inanan bir memur girişinizi veya uzatma talebinizi reddedebilir. Bir green card dosyası, tanımı gereği kalma niyetinin bir kanıtıdır.
+TN statüsü almak için Amerika Birleşik Devletleri'ndeki kalışınızın geçici olduğunu göstermeniz gerekir. Kalıcı olarak kalmak niyetinde olduğunuza inanan bir memur girişinizi veya uzatma talebinizi reddedebilir. Bir green card dosyası, tanımı gereği kalma niyetinin bir kanıtıdır.
 
 PERM işgücü sertifikasının (labor certification) veya I-140 dilekçesinin TN uygunluğunu otomatik olarak sona erdirdiğine dair bir kural yoktur. Uygulamada risk her aşamada artar: işveren yalnızca PERM'i hazırlarken düşüktür, I-140 onaylandığında daha yüksektir ve I-485 statü düzeltmesi (adjustment of status) başvurusu sunulduktan sonra en yüksek seviyededir. Risk ayrıca, bir CBP veya konsolosluk memurunun soruyu birkaç dakika içinde karara bağladığı sınır geçişlerinde ve TN yenilemelerinde yoğunlaşır. [TN çalışma vizesi](/tr/practice-area/key-services/tn-visa) ekibimiz sıralamayı, bu anların en riskli başvurulardan sonra değil önce gelmesini sağlayacak şekilde planlar.
 

@@ -42,7 +42,7 @@ Amerika Birleşik Devletleri'nde yasal statüdeyseniz ve vize numarası mevcutsa
 
 ## Amerika Birleşik Devletleri dışında: konsolosluk işlemleri
 
-Yurt dışındaysanız veya konsolosluk işlemlerini seçtiyseniz, onaylanan dilekçe Ulusal Vize Merkezi'ne gönderilir. Göçmen vizesi ücretlerini öder, Form DS-260'ı ve medeni hal belgelerini (doğum belgesi, evlilik cüzdanı, adli sicil kayıtları vb.) sunar ve belirlenen konsoloslukta mülakat için beklersiniz. Göçmen vizesini alır, Amerika Birleşik Devletleri'ne giriş yaparsınız ve green card kabulünüzden sonra basılır. İstanbul ofisimiz bölgedeki konsolosluklarda işlem gören müvekkillere destek verir; [göçmenlik hukuku](/tr/practice-area/immigration-law) sayfamız da büromuzun konsolosluk çalışmalarını genel olarak anlatır.
+Yurt dışındaysanız veya konsolosluk işlemlerini seçtiyseniz, onaylanan dilekçe Ulusal Vize Merkezi'ne gönderilir. Göçmen vizesi ücretlerini öder, Form DS-260'ı ve medeni hal belgelerini (doğum belgesi, evlilik cüzdanı, adli sicil kayıtları vb.) sunar ve belirlenen konsoloslukta mülakat için beklersiniz. Göçmen vizesini alır, Amerika Birleşik Devletleri'ne giriş yaparsınız ve green card kabulünüzden sonra basılır. [Göçmenlik hukuku](/tr/practice-area/immigration-law) sayfamız büromuzun konsolosluk çalışmalarını genel olarak anlatır.
 
 ## Onaydan sonra iş değiştirmek
 

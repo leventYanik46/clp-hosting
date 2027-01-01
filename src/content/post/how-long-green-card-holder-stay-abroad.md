@@ -11,6 +11,7 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/globe-on-suitcase.jpg
 publishDate: 2026-09-09T15:26:14.550-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "How Long Can a Green Card Holder Stay Abroad?"
   description: >-
@@ -34,7 +35,7 @@ Days are evidence, not the test. Abandonment turns on whether you left with the 
 
 ## What CBP can do at the airport
 
-An officer who suspects abandonment can question you, examine your phone and documents, and ask you to sign Form I-407, the record of abandonment of lawful permanent resident status. Signing is voluntary. You are entitled to refuse, keep your card, and ask to see an immigration judge. If you refuse, CBP may admit you anyway, or it may issue a Notice to Appear and let you in pending a hearing. Only an immigration judge can find that you abandoned residence, and in that hearing the government bears the burden of proving abandonment by clear, unequivocal and convincing evidence. Residents who sign the I-407 under pressure give that protection away in a few seconds. If you have been handed the form, ask for time, and contact our [removal defense](/practice-area/key-services/removal-defense) team before the hearing.
+An officer who suspects abandonment can question you, examine your phone and documents, and ask you to sign Form I-407, the record of abandonment of lawful permanent resident status. Signing is voluntary. You are entitled to refuse, keep your card, and ask to see an immigration judge. If you refuse, CBP may admit you anyway, or it may issue a Notice to Appear and let you in pending a hearing. The judge then decides whether you abandoned residence, and in that hearing the government bears the burden of proving abandonment by clear and convincing evidence. Residents who sign the I-407 under pressure give that protection away in a few seconds. If you have been handed the form, ask for time, and contact our [removal defense](/practice-area/key-services/removal-defense) team before the hearing.
 
 ## The tax trap
 

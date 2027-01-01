@@ -42,7 +42,7 @@ Dos advertencias. Si tiene estatus H-1B o L-1, seguir trabajando con ese estatus
 
 ## Fuera de Estados Unidos: procesamiento consular
 
-Si está en el extranjero, o eligió el procesamiento consular, la petición aprobada pasa al Centro Nacional de Visas. Usted paga las tarifas de la visa de inmigrante, presenta el Formulario DS-260 y los documentos civiles (acta de nacimiento, acta de matrimonio, certificados de antecedentes penales, etc.) y espera una entrevista en el consulado designado. Recibe una visa de inmigrante, ingresa a Estados Unidos y la green card se emite después de la admisión. Nuestra oficina de Estambul apoya a los clientes que tramitan en consulados de la región, y nuestra página de [derecho migratorio](/es/practice-area/immigration-law) describe en general el trabajo consular de la firma.
+Si está en el extranjero, o eligió el procesamiento consular, la petición aprobada pasa al Centro Nacional de Visas. Usted paga las tarifas de la visa de inmigrante, presenta el Formulario DS-260 y los documentos civiles (acta de nacimiento, acta de matrimonio, certificados de antecedentes penales, etc.) y espera una entrevista en el consulado designado. Recibe una visa de inmigrante, ingresa a Estados Unidos y la green card se emite después de la admisión. Nuestra página de [derecho migratorio](/es/practice-area/immigration-law) describe en general el trabajo consular de la firma.
 
 ## Cambio de empleo después de la aprobación
 

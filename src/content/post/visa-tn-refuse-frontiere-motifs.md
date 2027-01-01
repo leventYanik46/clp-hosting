@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-10-13T16:07:46.488-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Visa TN refusé à la frontière : causes et étapes suivantes"
   description: >-
@@ -24,13 +25,13 @@ Lorsqu'un visa TN est refusé à la frontière, la raison habituelle est que l'a
 
 ## Le poste ne correspond pas à la profession
 
-Les agents du service des douanes et de la protection des frontières (CBP) confrontent la lettre de l'employeur à la profession TN qu'elle désigne. Si les fonctions évoquent un autre métier, l'agent refusera, même lorsque le demandeur est très qualifié. Notre [liste des professions du visa TN et de leurs exigences](/fr/visa-tn-liste-professions-eligibles) montre à quel point certaines catégories sont étroites, et notre équipe consacrée au [visa de travail TN](/fr/practice-area/key-services/tn-visa) rédige la lettre pour qu'elle corresponde à la catégorie avant votre passage à la frontière.
+Les agents du service des douanes et de la protection des frontières (CBP) confrontent la lettre de l'employeur à la profession TN qu'elle désigne. Si les fonctions évoquent un autre métier, l'agent refusera, même lorsque le demandeur est très qualifié. Notre [liste des professions du visa TN et de leurs exigences](/fr/visa-tn-liste-professions-eligibles) montre à quel point certaines catégories sont étroites, et notre page sur le [visa de travail TN](/fr/practice-area/key-services/tn-visa) explique ce que la lettre doit établir.
 
 Les catégories qui donnent lieu au plus grand nombre de refus sont celles d'analyste de systèmes informatiques, de consultant en gestion, de technicien scientifique et d'ingénieur. Pour chacune, la lettre doit décrire des fonctions de niveau professionnel conformes à la définition de la catégorie. Un poste de développement logiciel consacré pour l'essentiel à la programmation ne doit pas être présenté comme un poste d'analyse de systèmes. Un technicien doit appuyer directement des professionnels d'une discipline de la liste. Un ingénieur doit réellement accomplir un travail d'ingénierie, et non de coordination de projets ou de vente.
 
 ## Des diplômes qui ne correspondent pas
 
-Le demandeur doit remplir l'exigence précise de diplôme ou de permis d'exercice de la profession invoquée, et le diplôme doit relever d'un domaine lié au poste. Un diplôme d'école de commerce à l'appui d'un TN d'ingénieur ne fonctionnera pas. Un diplôme en trois ans obtenu hors d'Amérique du Nord peut ne pas équivaloir à un bachelor's degree américain, et les agents peuvent exiger une évaluation des diplômes pour le prouver. Les professions qui exigent un permis d'exercice, comme les soins infirmiers, nécessitent ce permis et, pour les professionnels de santé, un certificat de travailleur de la santé (health care worker certificate).
+Le demandeur doit remplir l'exigence précise de diplôme ou de permis d'exercice de la profession invoquée, et le diplôme doit relever d'un domaine lié au poste. Un diplôme d'école de commerce à l'appui d'un TN d'ingénieur ne fonctionnera pas. Un diplôme en trois ans obtenu hors d'Amérique du Nord peut ne pas équivaloir à un bachelor's degree américain, et un diplôme obtenu hors des États-Unis, du Canada et du Mexique [doit être accompagné d'une évaluation des diplômes](https://www.law.cornell.edu/cfr/text/8/214.6). Les professions qui exigent un permis d'exercice, comme les soins infirmiers, nécessitent ce permis et, pour les professionnels de santé, un certificat de travailleur de la santé (health care worker certificate).
 
 Apportez les originaux de votre diplôme et de vos relevés de notes, l'évaluation si votre diplôme a été obtenu dans un autre pays, et tout permis d'exercice. L'absence des originaux est l'une des raisons de refus les plus simples, et l'une des plus faciles à éviter.
 
@@ -46,7 +47,7 @@ Parmi les autres motifs figurent le travail indépendant ou un emploi au sein d'
 
 - L'agent refuse le TN et vous retirez votre demande d'admission. C'est l'issue la plus fréquente, et elle n'entraîne aucune interdiction de retour.
 - L'agent reporte le contrôle (deferred inspection) et vous demande de revenir avec des documents supplémentaires.
-- Dans les cas graves, par exemple en cas de constat de fausse déclaration ou d'absence de documents en règle, l'agent peut ordonner une expulsion accélérée (expedited removal), qui entraîne une interdiction de retour de cinq ans.
+- Dans les cas graves, par exemple en cas de constat de fausse déclaration ou d'absence de documents en règle, l'agent peut ordonner une expulsion accélérée (expedited removal), qui entraîne une interdiction de retour d'au moins cinq ans. Un constat de fausse déclaration intentionnelle constitue en outre [un motif d'inadmissibilité distinct](https://www.law.cornell.edu/uscode/text/8/1182), sans date de fin, et il faut une dérogation (waiver) pour le lever.
 
 Pour les demandeurs mexicains, un refus au consulat est souvent prononcé au titre de l'article 214(b), ce qui signifie que l'agent n'a pas été convaincu que vous remplissiez les conditions, ou au titre de l'article 221(g) lorsque des documents manquent. Chaque refus est enregistré. Se présenter à un autre point d'entrée ne l'efface pas, et vous devez vous attendre à être interrogé à ce sujet lors de votre prochaine demande.
 

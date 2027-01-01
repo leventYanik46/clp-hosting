@@ -11,6 +11,7 @@ tags:
   - Exchange Visitor
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-29T13:55:13.689-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mudança de status de J-1 para H-1B: prazos e barreiras"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Mudança de status de J-1 para H-1B: o impedimento da 212(e), a armadilha do período de tolerância de 30 dias, o calendário do cap e quando o consulado é melhor.
 ---
-Você pode fazer a mudança de status (change of status) de J-1 para H-1B dentro dos Estados Unidos, mas apenas se duas condições forem atendidas: você não está sujeito à exigência de residência de dois anos no país de origem (ou já tem uma dispensa aprovada), e o seu status J-1 ainda está válido no dia em que o USCIS decide a petição. A segunda condição pega mais gente do que a primeira. Um programa J-1 que termina em junho e uma data de início do H-1B em 1º de outubro deixam uma lacuna que o período de tolerância de 30 dias não cobre, e o USCIS não aprova a mudança de status de quem está fora de status no momento da decisão.
+Você pode fazer a mudança de status (change of status) de J-1 para H-1B dentro dos Estados Unidos, mas apenas se duas condições forem atendidas: você não está sujeito à exigência de residência de dois anos no país de origem (ou já tem uma dispensa aprovada), e o seu status J-1 [não venceu quando a petição é protocolada](https://www.law.cornell.edu/cfr/text/8/248.1) e cobre você até que o status H-1B possa começar. A segunda condição pega mais gente do que a primeira. Um programa J-1 que termina em junho e uma data de início do H-1B em 1º de outubro deixam uma lacuna que o período de tolerância de 30 dias não cobre. Uma lacuna assim geralmente exige um protocolo próprio do Formulário I-539 para cobri-la. Sem isso, o USCIS pode aprovar a petição, mas negar a mudança de status, e você teria de pedir o visto em um consulado no exterior.
 
 ## A barreira da Seção 212(e)
 
@@ -38,7 +39,7 @@ As opções de ponte, em ordem aproximada de preferência:
 - Mudar para outro status para o qual você se qualifique, como F-1 para um curso ou B-2 para aguardar a data de início do H-1B, e depois mudar desse status para H-1B. O USCIS vê com ceticismo uma ponte para B-2 quando o objetivo declarado é esperar pelo trabalho, então o pedido precisa ser verdadeiro e bem documentado.
 - Sair do país e fazer o processamento consular do H-1B. Isso evita totalmente a lacuna de status e é o caminho padrão para quem está sujeito à 212(e) e obtém a dispensa no fim do ciclo.
 
-O período de tolerância de 30 dias após um programa J-1 não é um status para fins de mudança de status. Você pode permanecer no país durante esse período, mas não pode trabalhar, e uma petição decidida depois do seu término será aprovada apenas para notificação consular, e não como mudança de status. Ajustar a petição sujeita ao cap para que a data de término do J-1 caia depois de 1º de outubro resolve a maior parte disso, o que pode significar pedir ao patrocinador que prorrogue o DS-2019 por alguns meses.
+O período de tolerância de 30 dias após um programa J-1 não resolve o problema de 1º de outubro. Você pode permanecer no país durante esse período, mas não pode trabalhar, e ele é curto demais para chegar a 1º de outubro a partir de um programa que termina na primavera ou no início do verão do hemisfério norte. Se nada cobrir a lacuna, o USCIS pode aprovar a petição apenas para notificação consular, e não como mudança de status. Ajustar a petição sujeita ao cap para que a data de término do J-1 caia depois de 1º de outubro resolve a maior parte disso, o que pode significar pedir ao patrocinador que prorrogue o DS-2019 por alguns meses.
 
 ## Empregadores isentos do cap mudam a conta
 

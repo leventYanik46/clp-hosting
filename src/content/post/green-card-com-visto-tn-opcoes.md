@@ -26,7 +26,7 @@ Sim, é possível obter o green card com visto TN, e muitos profissionais canade
 
 ## Por que a intenção temporária importa
 
-Para receber o status TN, você precisa demonstrar que a sua estadia nos Estados Unidos é temporária. Não há exigência de manter residência no exterior, mas um oficial que acredite que você pretende ficar permanentemente pode recusar a admissão ou a prorrogação. Um caso de green card é, por definição, uma prova da intenção de ficar.
+Para receber o status TN, você precisa demonstrar que a sua estadia nos Estados Unidos é temporária. Um oficial que acredite que você pretende ficar permanentemente pode recusar a admissão ou a prorrogação. Um caso de green card é, por definição, uma prova da intenção de ficar.
 
 Não existe regra segundo a qual uma certificação trabalhista PERM ou uma petição I-140 encerre automaticamente a elegibilidade para o TN. Na prática, o risco aumenta a cada etapa: é baixo quando o empregador está apenas preparando o PERM, maior depois que o I-140 é aprovado e máximo depois que o pedido de ajuste de status (adjustment of status) no I-485 é protocolado. O risco também se concentra nas travessias de fronteira e nas renovações do TN, quando um oficial do CBP ou do consulado decide a questão em poucos minutos. Nossa equipe de [visto de trabalho TN](/pt/practice-area/key-services/tn-visa) planeja a sequência para que esses momentos aconteçam antes dos protocolos mais arriscados, e não depois.
 

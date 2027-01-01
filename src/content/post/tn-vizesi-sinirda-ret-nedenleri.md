@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-10-13T16:07:46.488-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "TN Vizesi Sınırda Reddedildi: Nedenler ve Sonraki Adımlar"
   description: >-
@@ -24,13 +25,13 @@ TN vizesi sınırda reddedildiğinde olağan neden, memurun ABD'deki işin iddia
 
 ## İş, meslekle örtüşmüyor
 
-CBP memurları işverenin mektubunu, mektupta belirtilen TN mesleğiyle karşılaştırarak okur. Görevler farklı bir iş gibi görünüyorsa memur, başvuru sahibi son derece nitelikli olsa bile başvuruyu reddeder. [TN vizesi meslekleri ve şartları](/tr/tn-vizesi-meslek-listesi) listemiz bazı kategorilerin ne kadar dar olduğunu gösterir; [TN çalışma vizesi](/tr/practice-area/key-services/tn-visa) ekibimiz de mektubu siz sınıra ulaşmadan önce kategoriye uygun şekilde hazırlar.
+CBP memurları işverenin mektubunu, mektupta belirtilen TN mesleğiyle karşılaştırarak okur. Görevler farklı bir iş gibi görünüyorsa memur, başvuru sahibi son derece nitelikli olsa bile başvuruyu reddeder. [TN vizesi meslekleri ve şartları](/tr/tn-vizesi-meslek-listesi) listemiz bazı kategorilerin ne kadar dar olduğunu gösterir; [TN çalışma vizesi](/tr/practice-area/key-services/tn-visa) sayfamız da mektubun neleri göstermesi gerektiğini açıklar.
 
 En çok ret alan kategoriler bilgisayar sistemleri analisti, yönetim danışmanı, bilimsel teknisyen ve mühendistir. Her biri için mektup, kategorinin tanımına uyan görevleri profesyonel düzeyde anlatmalıdır. Büyük ölçüde programlamadan oluşan bir yazılım görevi sistem analizi olarak sunulmamalıdır. Bir teknisyen, listedeki bir disiplindeki profesyonellere doğrudan destek vererek çalışmalıdır. Bir mühendis proje koordinasyonu veya satış değil, fiilen mühendislik yapmalıdır.
 
 ## Mesleğe uymayan belgeler ve nitelikler
 
-Başvuru sahibi, iddia edilen meslek için belirlenmiş diploma veya lisans şartını karşılamalıdır ve diploma işle ilgili bir alanda olmalıdır. Mühendis kategorisindeki bir TN başvurusunu işletme diplomasıyla desteklemek işe yaramaz. Kuzey Amerika dışından alınmış üç yıllık bir diploma ABD lisans derecesine denk olmayabilir ve memurlar bunu kanıtlamak için bir diploma denklik değerlendirmesi (credential evaluation) isteyebilir. Hemşirelik gibi lisans gerektiren meslekler için lisans ve sağlık çalışanları için ayrıca bir sağlık çalışanı sertifikası gerekir.
+Başvuru sahibi, iddia edilen meslek için belirlenmiş diploma veya lisans şartını karşılamalıdır ve diploma işle ilgili bir alanda olmalıdır. Mühendis kategorisindeki bir TN başvurusunu işletme diplomasıyla desteklemek işe yaramaz. Kuzey Amerika dışından alınmış üç yıllık bir diploma ABD lisans derecesine denk olmayabilir ve ABD, Kanada ve Meksika dışından alınan diplomalarla birlikte [bir diploma denklik değerlendirmesi (credential evaluation) sunulması zorunludur](https://www.law.cornell.edu/cfr/text/8/214.6). Hemşirelik gibi lisans gerektiren meslekler için lisans ve sağlık çalışanları için ayrıca bir sağlık çalışanı sertifikası gerekir.
 
 Diplomanızın ve not dökümünüzün asıllarını, diplomanız başka bir ülkedense denklik değerlendirmesini ve varsa lisansınızı yanınızda getirin. Eksik asıl belgeler, ret kararlarının en basit ve önlenmesi en kolay nedenlerinden biridir.
 
@@ -46,7 +47,7 @@ Bir giriş noktasında ret genellikle üç biçimden birini alır:
 
 - Memur TN başvurusunu reddeder ve siz giriş başvurunuzu geri çekersiniz. Bu en yaygın sonuçtur ve geri dönüş yasağı doğurmaz.
 - Memur denetimi erteler (deferred inspection) ve ek belgelerle geri gelmenizi ister.
-- Yanlış beyan veya uygun belgelerin bulunmadığı tespiti gibi ciddi durumlarda memur, beş yıllık geri dönüş yasağı doğuran hızlandırılmış sınır dışı etme (expedited removal) kararı verebilir.
+- Yanlış beyan veya uygun belgelerin bulunmadığı tespiti gibi ciddi durumlarda memur, en az beş yıllık geri dönüş yasağı doğuran hızlandırılmış sınır dışı etme (expedited removal) kararı verebilir. Kasıtlı yanlış beyan tespiti ayrıca süresi olmayan [ayrı bir kabul edilemezlik gerekçesidir](https://www.law.cornell.edu/uscode/text/8/1182) ve bunu aşmak için bir muafiyet (waiver) gerekir.
 
 Meksikalı başvuru sahipleri için konsoloslukta verilen ret kararı çoğu zaman, memurun uygun olduğunuza ikna olmadığı anlamına gelen 214(b) maddesine veya belgeler eksik olduğunda 221(g) maddesine dayanır. Her ret kaydedilir. Farklı bir giriş noktasında başvurmak bu kaydı silmez ve bir sonraki başvurunuzda bununla ilgili sorular beklemelisiniz. [Vize başvurusu reddedildikten sonra neler yapılabileceğini](/tr/green-card-vize-basvurum-reddedildi-ne-yapmaliyim) anlatan yazımız daha geniş seçenekleri ele alır.
 

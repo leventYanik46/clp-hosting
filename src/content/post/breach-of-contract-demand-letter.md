@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-07T14:45:42.069-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Breach of Contract Demand Letter: What to Include"
   description: >-
@@ -53,29 +54,29 @@ A clear structure works best:
 
 ## What to leave out
 
-Overstatement hurts you later. Do not claim damages you cannot support, accuse the other side of fraud without a basis, or threaten criminal charges to pressure a payment; ethics rules in many jurisdictions restrict lawyers from that tactic, and it can expose the sender to liability. Avoid admissions about your own performance problems.
+Overstatement hurts you later. Do not claim damages you cannot support, accuse the other side of fraud without a basis, or threaten criminal charges to pressure a payment; ethics rules in many jurisdictions restrict lawyers from that tactic, and the threat can itself be a crime, for example [blackmail in DC](https://code.dccouncil.gov/us/dc/council/code/sections/22-3252) or extortion in New York. Avoid admissions about your own performance problems.
 
-If you want to propose a compromise number, consider doing it in a separate settlement communication. Federal Rule of Evidence 408 and similar state rules generally keep settlement offers out of evidence when offered to prove liability or the amount of a claim, but they do not shield underlying facts just because those facts appear in a settlement letter.
+If you want to propose a compromise number, consider doing it in a separate settlement communication. Federal Rule of Evidence 408 and similar state rules generally keep settlement offers out of evidence when offered to prove liability or the amount of a disputed claim, but they do not shield underlying facts just because those facts appear in a settlement letter.
 
 ## Watch the limitation period
 
 A demand letter does not stop the statute of limitations. If the deadline to sue is close, you may need to file first and negotiate after. In the firm's jurisdictions, the general periods for breach of contract are:
 
-- Virginia: five years for a written contract and three years for an unwritten one.
-- Washington, DC: three years.
-- New York: six years.
+- Virginia: [five years](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) for a written contract signed by the party you want to sue (or its agent), and three years for one that is unwritten or that they did not sign.
+- Washington, DC: [three years](https://code.dccouncil.gov/us/dc/council/code/sections/12-301), or 12 if the contract is under seal.
+- New York: [six years](https://www.nysenate.gov/legislation/laws/CVP/213), but a claim that arose elsewhere must usually also be on time there, unless it arose in favor of a New York resident.
 
-Contracts for the sale of goods generally fall under the Uniform Commercial Code's four-year period, and some contracts shorten the time to bring claims. When the clock starts can also be disputed. Treat these numbers as a starting point and confirm the rule for your specific agreement.
+Contracts for the sale of goods generally fall under the Uniform Commercial Code's four-year period, and some contracts shorten the time to bring claims. The clock normally starts at the breach, not on the day you discover it, though the exact date can be disputed. Treat these numbers as a starting point and confirm the rule for your specific agreement.
 
 ## What happens after you send it
 
 Most recipients respond in one of four ways: they pay or perform, they propose a negotiation, they dispute the claim with their own version of events, or they ignore the letter. Each response tells you something. A detailed denial previews their defenses. Silence past the deadline is your cue to decide whether to file, start the contract's dispute process, or reassess.
 
-Before you escalate, get your own house in order. Put a [litigation hold](/litigation-hold-notice-for-businesses) in place for your team, gather the documents that prove performance and damages, and confirm who at your company can speak to the facts. Our earlier overview of [the business litigation process](/practice-area/key-services/commercial-litigation-dispute-resolution) walks through what follows if the dispute goes to court.
+Before you escalate, get your own house in order. Put a [litigation hold](/litigation-hold-notice-for-businesses) in place for your team, gather the documents that prove performance and damages, and confirm who at your company can speak to the facts. Our page on [commercial litigation](/practice-area/key-services/commercial-litigation-dispute-resolution) explains which court takes the case in each place and how a judgment is collected.
 
 Sometimes the letter is the wrong first step. If the relationship has value, a call between decision-makers may resolve the issue faster, with the letter held in reserve. If the other side may move assets or destroy evidence, counsel may advise going straight to court.
 
-If another business has broken its contract with you and you want a demand letter that protects your position, Capitol Law Partners can review the agreement and draft it with you. [Schedule a consultation](https://capitollawpartners.com/schedule).
+If another business has broken its contract with you and you want a demand letter that protects your position, a consultation at our [Washington, DC](/locations/washington-dc) or [Herndon, Virginia](/locations/herndon-va) office can cover the agreement, the deadline to sue, and the wording of the letter. [Schedule a consultation](https://capitollawpartners.com/schedule).
 
 This article is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by this communication.
 

@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-07T14:45:42.069-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Carta de demanda por incumplimiento de contrato: contenido"
   description: >-
@@ -53,19 +54,19 @@ Una estructura clara funciona mejor:
 
 ## Qué dejar fuera
 
-Exagerar le perjudica más adelante. No reclame daños que no pueda respaldar, no acuse a la otra parte de fraude sin fundamento ni amenace con denuncias penales para presionar un pago; las normas de ética de muchas jurisdicciones restringen a los abogados el uso de esa táctica, y puede exponer al remitente a responsabilidad. Evite admitir problemas en su propio cumplimiento.
+Exagerar le perjudica más adelante. No reclame daños que no pueda respaldar, no acuse a la otra parte de fraude sin fundamento ni amenace con denuncias penales para presionar un pago; las normas de ética de muchas jurisdicciones restringen a los abogados el uso de esa táctica, y la amenaza puede ser en sí misma un delito, por ejemplo [chantaje (blackmail) en DC](https://code.dccouncil.gov/us/dc/council/code/sections/22-3252) o extorsión en New York. Evite admitir problemas en su propio cumplimiento.
 
-Si quiere proponer una cifra de transacción, considere hacerlo en una comunicación de negociación separada. La Regla 408 de las Reglas Federales de Prueba (Federal Rule of Evidence 408) y normas estatales similares generalmente impiden usar las ofertas de transacción como prueba cuando se presentan para demostrar la responsabilidad o el monto de una reclamación, pero no protegen los hechos subyacentes solo porque aparezcan en una carta de negociación.
+Si quiere proponer una cifra de transacción, considere hacerlo en una comunicación de negociación separada. La Regla 408 de las Reglas Federales de Prueba (Federal Rule of Evidence 408) y normas estatales similares generalmente impiden usar las ofertas de transacción como prueba cuando se presentan para demostrar la responsabilidad o el monto de una reclamación en disputa, pero no protegen los hechos subyacentes solo porque aparezcan en una carta de negociación.
 
 ## Atención al plazo de prescripción
 
 Una carta de demanda no detiene el plazo de prescripción (statute of limitations). Si la fecha límite para demandar está cerca, quizá deba presentar la demanda primero y negociar después. En las jurisdicciones de la firma, los plazos generales para el incumplimiento de contrato son:
 
-- Virginia: cinco años para un contrato escrito y tres años para uno no escrito.
-- Washington, DC: tres años.
-- New York: seis años.
+- Virginia: [cinco años](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) si el contrato consta por escrito y está firmado por la parte a la que quiere demandar (o por su representante), y tres años si no consta por escrito o si esa parte no lo firmó.
+- Washington, DC: [tres años](https://code.dccouncil.gov/us/dc/council/code/sections/12-301), o 12 si el contrato lleva sello formal (under seal).
+- New York: [seis años](https://www.nysenate.gov/legislation/laws/CVP/213), pero una reclamación surgida en otro lugar por lo general también debe estar en plazo allí, salvo que haya surgido a favor de un residente de New York.
 
-Los contratos de compraventa de mercaderías generalmente se rigen por el plazo de cuatro años del Código Comercial Uniforme (Uniform Commercial Code), y algunos contratos acortan el tiempo para presentar reclamaciones. El momento en que empieza a correr el plazo también puede ser objeto de disputa. Tome estas cifras como punto de partida y confirme la regla aplicable a su contrato específico.
+Los contratos de compraventa de mercaderías generalmente se rigen por el plazo de cuatro años del Código Comercial Uniforme (Uniform Commercial Code), y algunos contratos acortan el tiempo para presentar reclamaciones. El plazo normalmente corre desde el incumplimiento, no desde el día en que usted lo descubre, aunque la fecha exacta puede ser objeto de disputa. Tome estas cifras como punto de partida y confirme la regla aplicable a su contrato específico.
 
 ## Qué ocurre después de enviarla
 
@@ -75,7 +76,7 @@ Antes de escalar el conflicto, ponga en orden su propia casa. Implemente una [or
 
 A veces la carta no es el primer paso adecuado. Si la relación tiene valor, una llamada entre quienes toman las decisiones puede resolver el asunto más rápido, con la carta en reserva. Si la otra parte podría trasladar sus bienes o destruir pruebas, el abogado puede recomendar acudir directamente a los tribunales.
 
-Si otra empresa incumplió su contrato con usted y quiere una carta de demanda que proteja su posición, Capitol Law Partners puede revisar el contrato y redactarla con usted. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si otra empresa incumplió su contrato con usted y quiere una carta de demanda que proteja su posición, una consulta en nuestra oficina de [Washington, DC](/es/locations/washington-dc) o de [Herndon, Virginia](/es/locations/herndon-va) puede abarcar el contrato, el plazo para demandar y la redacción de la carta. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

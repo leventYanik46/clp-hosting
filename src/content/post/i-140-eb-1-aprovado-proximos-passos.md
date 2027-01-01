@@ -42,7 +42,7 @@ Dois cuidados. Se você tem status H-1B ou L-1, continuar trabalhando com base n
 
 ## Fora dos Estados Unidos: o processamento consular
 
-Se você está no exterior, ou escolheu o processamento consular, a petição aprovada segue para o National Visa Center. Você paga as taxas do visto de imigrante, envia o Formulário DS-260 e os documentos civis (certidão de nascimento, certidão de casamento, atestados de antecedentes criminais e outros) e aguarda a entrevista no consulado designado. Você recebe um visto de imigrante, entra nos Estados Unidos, e o green card é emitido depois da admissão. Nosso escritório de Istambul atende clientes cujos processos tramitam em consulados da região, e a nossa página de [direito de imigração](/pt/practice-area/immigration-law) descreve de forma geral o trabalho consular do escritório.
+Se você está no exterior, ou escolheu o processamento consular, a petição aprovada segue para o National Visa Center. Você paga as taxas do visto de imigrante, envia o Formulário DS-260 e os documentos civis (certidão de nascimento, certidão de casamento, atestados de antecedentes criminais e outros) e aguarda a entrevista no consulado designado. Você recebe um visto de imigrante, entra nos Estados Unidos, e o green card é emitido depois da admissão. A nossa página de [direito de imigração](/pt/practice-area/immigration-law) descreve de forma geral o trabalho consular do escritório.
 
 ## Mudar de emprego depois da aprovação
 

@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/startup-team-planning.jpg
 publishDate: 2026-09-10T09:23:52.311-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "TN Visa Professions List: USMCA Categories Explained"
   description: >-
@@ -37,7 +38,7 @@ A few categories accept experience in place of, or in addition to, a degree. Com
 
 The scientific technician or technologist category is different. It needs theoretical knowledge in a listed discipline, such as chemistry, biology, engineering or physics, and the job must be in direct support of professionals in that discipline. A lab technician working alone, without a supporting relationship to a chemist or engineer, does not fit.
 
-Degrees from outside Canada, Mexico and the United States can count, but you should bring a credential evaluation showing U.S. equivalency.
+Degrees from outside Canada, Mexico and the United States can count, but [the TN regulation](https://www.law.cornell.edu/cfr/text/8/214.6) requires an evaluation by a credential evaluation service with them.
 
 ## The job must match the profession
 

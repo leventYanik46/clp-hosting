@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-26T14:27:13.424-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Expiration de l'I-94 ou du visa : quelle date compte ?"
   description: >-
@@ -34,7 +35,7 @@ Le CBP a cessé il y a des années de délivrer des cartes I-94 papier dans les 
 
 ## La durée du statut pour les étudiants et les visiteurs d'échange
 
-Les non-immigrants F-1 et J-1 sont admis pour la durée du statut (duration of status), mentionnée sur l'I-94 par la formule D/S au lieu d'une date. Votre séjour dure alors aussi longtemps que vous respectez les conditions de votre programme, plus un délai de grâce : 60 jours pour les étudiants F-1 après la fin du programme ou de l'OPT postérieur aux études, et 30 jours pour les visiteurs d'échange J-1. Les dates qui comptent figurent sur votre formulaire I-20 ou DS-2019, et votre établissement ou votre organisme parrain doit les prolonger avant leur échéance. Les étudiants M-1, en revanche, reçoivent une date fixe liée à leur programme. À la date de rédaction, le DHS a proposé de remplacer la durée du statut par des périodes d'admission fixes : vérifiez donc la règle en vigueur avant de vous fier à la mention D/S. Les étudiants qui comparent les catégories trouveront les différences dans notre article sur les [visas F-1, J-1 et M-1](/fr/visa-etudiant-f1-j1-m1-differences), et notre page [visa F-1](/fr/practice-area/key-services/f-1-visa) présente notre accompagnement pour cette catégorie de visa étudiant.
+Les non-immigrants F-1 et J-1 sont admis pour la durée du statut (duration of status), mentionnée sur l'I-94 par la formule D/S au lieu d'une date. Votre séjour dure alors aussi longtemps que vous respectez les conditions de votre programme, plus un délai de grâce : 60 jours pour les étudiants F-1 après la fin du programme ou de l'OPT postérieur aux études, et 30 jours pour les visiteurs d'échange J-1. Les dates qui comptent figurent sur votre formulaire I-20 ou DS-2019, et votre établissement ou votre organisme parrain doit les prolonger avant leur échéance. Les étudiants M-1, en revanche, reçoivent une date fixe liée à leur programme. Une règle du DHS de 2026 devait remplacer la durée du statut par des périodes d'admission fixes, mais un tribunal fédéral l'a [annulée le 16 novembre 2026](https://www.ice.gov/sevis/whats-new). Fin décembre 2026, un appel restait possible : vérifiez donc la règle en vigueur avant de vous fier à la mention D/S. Les étudiants qui comparent les catégories trouveront les différences dans notre article sur les [visas F-1, J-1 et M-1](/fr/visa-etudiant-f1-j1-m1-differences), et notre page [visa F-1](/fr/practice-area/key-services/f-1-visa) présente notre accompagnement pour cette catégorie de visa étudiant.
 
 ## Ce qui se passe si vous restez après l'expiration de l'I-94
 

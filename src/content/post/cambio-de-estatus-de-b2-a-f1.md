@@ -25,7 +25,7 @@ Un visitante B-2 no puede asistir a una sola clase hasta que USCIS apruebe el ca
 
 ## Quién puede presentar la solicitud desde dentro de Estados Unidos
 
-Usted debe haber sido admitido como visitante B-2, no con el Programa de Exención de Visa, porque quienes entran con ese programa no pueden cambiar a estatus de estudiante. Su I-94 debe seguir vigente el día en que USCIS recibe la solicitud, y usted debe haber mantenido el estatus B-2 entretanto: nada de trabajo ni de clases. Los visitantes cuya visa fue anotada en el consulado como "estudiante potencial" (prospective student) lo tienen más fácil, porque la anotación demuestra que el oficial consular ya conocía el plan. Nuestra práctica de [cambio de estatus y extensiones con el I-539](/es/practice-area/key-services/change-and-extension-of-status) revisa primero el registro de entrada, ya que una admisión que ya está comprometida no se arregla con una solicitud bien preparada.
+Usted debe haber sido admitido como visitante B-2, no con el Programa de Exención de Visa, porque quienes entran con ese programa no pueden cambiar a estatus de estudiante. Su I-94 debe seguir vigente el día en que USCIS recibe la solicitud, y usted debe haber mantenido el estatus B-2 entretanto: nada de trabajo ni de clases. Nuestra práctica de [cambio de estatus y extensiones con el I-539](/es/practice-area/key-services/change-and-extension-of-status) revisa primero el registro de entrada, ya que una admisión que ya está comprometida no se arregla con una solicitud bien preparada.
 
 ## El cambio de estatus de B-2 a F-1, paso a paso
 

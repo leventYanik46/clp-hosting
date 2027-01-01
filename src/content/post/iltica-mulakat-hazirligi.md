@@ -1,7 +1,7 @@
 ---
 title: "İltica Mülakatına Hazırlık: USCIS Ne Sorar ve Nasıl Yanıtlanır"
 excerpt: >-
-  Olumlu iltica mülakatında neler beklenir, memurların sık sorduğu sorular ve inandırıcı bir anlatım nasıl sunulur.
+  Doğrudan iltica mülakatında neler beklenir, memurların sık sorduğu sorular ve inandırıcı bir anlatım nasıl sunulur.
 category: Immigration Law
 lang: tr
 translationGroup: asylum-interview-preparation
@@ -23,7 +23,7 @@ seo:
 ---
 ## İltica Mülakatında Neler Olur
 
-Olumlu iltica mülakatı davanızdaki merkezi olaydır. USCIS iltica memurunun talebinizi değerlendirdiği, güvenilirliğinizi ölçtüğü ve bir amirin denetimine tabi olarak iltica verilip verilmeyeceğine karar verdiği yerdir. Hazırlık sonucu doğrudan etkiler.
+Doğrudan iltica mülakatı davanızdaki merkezi olaydır. USCIS iltica memurunun talebinizi değerlendirdiği, güvenilirliğinizi ölçtüğü ve bir amirin denetimine tabi olarak iltica verilip verilmeyeceğine karar verdiği yerdir. Hazırlık sonucu doğrudan etkiler.
 
 Her dosyada mülakat yapılmaz. 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e, örneğin geç yapılmış başvurularda, dosyayı mülakat yapmadan göçmenlik mahkemesine sevk etme imkânı veriyor. Bu yüzden kanıtlarınızı formla birlikte sunun.
 

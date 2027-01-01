@@ -11,6 +11,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-19T10:52:33.731-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "RFE sur l'I-140 EB-3 : capacité de payer et expérience"
   description: >-
@@ -34,7 +35,7 @@ Deux situations piègent souvent les employeurs. Une société qui parraine de n
 
 Le travailleur doit avoir rempli chacune des exigences du poste certifié à la date de priorité. L'expérience se prouve généralement au moyen de lettres d'anciens employeurs. Une attestation exploitable indique le nom et l'adresse de l'employeur, le nom et la fonction de son auteur, l'intitulé du poste du travailleur, les dates d'emploi, le caractère à temps plein ou non du travail, et une description précise des fonctions.
 
-Les attestations faibles que nous voyons le plus souvent omettent les dates ou les horaires, décrivent les fonctions trop vaguement pour correspondre à la demande PERM, émanent d'un collègue plutôt que d'un supérieur ou du service des ressources humaines, ou portent sur une expérience acquise après le dépôt de la demande PERM. Les anciens employeurs qui ont fermé ou refusent de coopérer posent un problème distinct ; des preuves secondaires comme des bulletins de paie, des documents fiscaux, des contrats et des déclarations d'anciens collègues peuvent aider, accompagnées d'une explication sur l'impossibilité d'obtenir l'attestation principale.
+Les attestations faibles omettent les dates ou les horaires, décrivent les fonctions trop vaguement pour correspondre à la demande PERM, émanent d'un collègue plutôt que d'un supérieur ou du service des ressources humaines, ou portent sur une expérience acquise après le dépôt de la demande PERM. Les anciens employeurs qui ont fermé ou refusent de coopérer posent un problème distinct ; des preuves secondaires comme des bulletins de paie, des documents fiscaux, des contrats et des déclarations d'anciens collègues peuvent aider, accompagnées d'une explication sur l'impossibilité d'obtenir l'attestation principale.
 
 L'expérience acquise auprès de l'employeur qui parraine constitue un autre piège. Elle ne peut généralement pas compter, sauf si le poste antérieur était sensiblement différent de celui proposé.
 
@@ -54,7 +55,7 @@ Un avis d'intention de refus (notice of intent to deny, NOID) est plus grave et 
 
 ## Si l'I-140 est refusée
 
-L'employeur peut déposer une requête en réouverture ou en réexamen, ou un recours devant l'Administrative Appeals Office (AAO), au moyen du formulaire I-290B, généralement dans les 30 jours suivant la décision. Dans certains cas, déposer une nouvelle I-140 est plus rapide, si la certification de travail peut encore la fonder. Une I-140 refusée ne préserve pas la date de priorité du travailleur, ce qui est une raison de plus de réussir le premier dépôt. Pour l'enchaînement complet des étapes, consultez notre article sur [la procédure de green card EB-3](/fr/procedure-green-card-eb-3-etapes) et, pour le volet employeur du parrainage, notre page consacrée aux [solutions d'immigration d'affaires et d'emploi](/fr/practice-area/key-services/business-employment-immigration-solutions).
+L'employeur peut déposer une requête en réouverture ou en réexamen, ou un recours devant l'Administrative Appeals Office (AAO), au moyen du formulaire I-290B, généralement dans les 30 jours suivant la décision. Dans certains cas, déposer une nouvelle I-140 est plus rapide, si la certification de travail peut encore la fonder. Une nouvelle I-140 fondée sur la même certification de travail conserve la même date de priorité, [le jour où le ministère du Travail a accepté la demande de certification](https://www.law.cornell.edu/cfr/text/8/204.5). Si la certification ne peut plus servir, une nouvelle entraîne une date nouvelle et plus tardive, ce qui est une raison de plus de réussir le premier dépôt. Pour l'enchaînement complet des étapes, consultez notre article sur [la procédure de green card EB-3](/fr/procedure-green-card-eb-3-etapes) et, pour le volet employeur du parrainage, notre page consacrée aux [solutions d'immigration d'affaires et d'emploi](/fr/practice-area/key-services/business-employment-immigration-solutions).
 
 Si votre I-140 EB-3 a fait l'objet d'une RFE ou si vous souhaitez faire vérifier le dossier avant de le déposer, une consultation avec Capitol Law Partners permet d'examiner les preuves de capacité de payer et d'expérience. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 

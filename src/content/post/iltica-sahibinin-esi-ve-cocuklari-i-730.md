@@ -60,7 +60,7 @@ Türev statü sizin korkunuza bağlı değildir. Sizin üzerinizden statü düze
 - I-589, I-730 ve akrabanın kendi mülakatı arasında tutarsız aile bilgileri. Her tarih ve isim birbiriyle örtüşmelidir.
 - I-730 işlemleri sürerken akrabanın, konsolosluğun kendisine hâlâ ulaşıp ulaşamayacağını kontrol etmeden üçüncü bir ülkeye seyahat etmesi.
 
-Ebeveynler, evli çocuklar ve kardeşler gibi türev lehtar tanımına uymayan aile üyelerine, siz ABD vatandaşı olduktan sonra [aile temelli göçmenlik](/tr/practice-area/key-services/family-based-immigration) yoluyla ulaşılabilir; iltica sahiplerinin green card tarihinin bir yıl geriye götürülmesi de bu bekleme süresini kısaltır. Şu anda bir I-589 hazırlıyorsanız, bağımlı aile üyelerinin mülakat sürecinden sizinle birlikte nasıl geçeceğini [olumlu iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) ekibimizle önceden planlayabilirsiniz.
+Ebeveynler, evli çocuklar ve kardeşler gibi türev lehtar tanımına uymayan aile üyelerine, siz ABD vatandaşı olduktan sonra [aile temelli göçmenlik](/tr/practice-area/key-services/family-based-immigration) yoluyla ulaşılabilir; iltica sahiplerinin green card tarihinin bir yıl geriye götürülmesi de bu bekleme süresini kısaltır. Şu anda bir I-589 hazırlıyorsanız, bağımlı aile üyelerinin mülakat sürecinden sizinle birlikte nasıl geçeceğini [doğrudan iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) ekibimizle önceden planlayabilirsiniz.
 
 Eşiniz veya çocuklarınız ABD'de ya da yurt dışında iltica dosyanızın sonucunu bekliyorsa, Capitol Law Partners ile yapacağınız bir görüşmede kimin uygun olduğunu ve ilk olarak neyin dosyalanması gerektiğini netleştirebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

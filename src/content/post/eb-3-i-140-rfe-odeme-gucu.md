@@ -11,6 +11,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-19T10:52:33.731-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-3 I-140 RFE: Ödeme Gücü ve Deneyim Kanıtı"
   description: >-
@@ -34,7 +35,7 @@ USCIS ödeme gücünü (ability to pay) genellikle belirli bir sırayla inceler.
 
 Çalışan, onaylanan işin her şartını öncelik tarihi itibarıyla karşılamış olmalıdır. Deneyim genellikle eski işverenlerden alınan yazılarla kanıtlanır. Kullanılabilir bir yazı, işverenin adını ve adresini, yazıyı yazan kişinin adını ve unvanını, çalışanın iş unvanını, çalışma tarihlerini, işin tam zamanlı olup olmadığını ve görevlerin somut bir tanımını içerir.
 
-En sık gördüğümüz zayıf yazılarda tarihler veya çalışma saatleri eksiktir, görevler PERM ile eşleşemeyecek kadar belirsiz tarif edilmiştir, yazı bir amir veya insan kaynakları yerine bir iş arkadaşından gelmiştir ya da PERM dosyalandıktan sonra kazanılan deneyimi kapsar. Kapanmış veya işbirliği yapmayan eski işverenler ayrı bir sorundur; asıl yazının neden temin edilemediğine dair bir açıklamayla birlikte maaş bordroları, vergi kayıtları, sözleşmeler ve eski meslektaşların beyanları gibi ikincil deliller yardımcı olabilir.
+Zayıf yazılarda tarihler veya çalışma saatleri eksiktir, görevler PERM ile eşleşemeyecek kadar belirsiz tarif edilmiştir, yazı bir amir veya insan kaynakları yerine bir iş arkadaşından gelmiştir ya da PERM dosyalandıktan sonra kazanılan deneyimi kapsar. Kapanmış veya işbirliği yapmayan eski işverenler ayrı bir sorundur; asıl yazının neden temin edilemediğine dair bir açıklamayla birlikte maaş bordroları, vergi kayıtları, sözleşmeler ve eski meslektaşların beyanları gibi ikincil deliller yardımcı olabilir.
 
 Sponsor işverende kazanılan deneyim de bir başka tuzaktır. Önceki rol teklif edilen işten esaslı biçimde farklı olmadıkça bu deneyim genellikle sayılamaz.
 
@@ -54,7 +55,7 @@ Ret niyeti bildirimi (Notice of Intent to Deny, NOID) daha ciddidir ve daha az s
 
 ## I-140 reddedilirse
 
-İşveren, genellikle karardan itibaren 30 gün içinde Form I-290B ile yeniden açma veya yeniden değerlendirme talebinde bulunabilir ya da İdari İtiraz Ofisi'ne (Administrative Appeals Office) itiraz edebilir. Bazı durumlarda, iş gücü sertifikası hâlâ buna dayanak olabiliyorsa, yeni bir I-140 dosyalamak daha hızlıdır. Reddedilen bir I-140 çalışanın öncelik tarihini korumaz; bu da ilk başvuruyu doğru yapmak için bir neden daha sunar. Aşamaların tam sırası için [adım adım EB-3 süreci](/tr/eb-3-green-card-sureci-adim-adim) yazımıza, sponsorluğun işveren tarafı için de [iş ve istihdam göçmenliği](/tr/practice-area/key-services/business-employment-immigration-solutions) sayfamıza bakın.
+İşveren, genellikle karardan itibaren 30 gün içinde Form I-290B ile yeniden açma veya yeniden değerlendirme talebinde bulunabilir ya da İdari İtiraz Ofisi'ne (Administrative Appeals Office) itiraz edebilir. Bazı durumlarda, iş gücü sertifikası hâlâ buna dayanak olabiliyorsa, yeni bir I-140 dosyalamak daha hızlıdır. Aynı iş gücü sertifikasına dayanan yeni bir I-140 aynı öncelik tarihini korur; bu tarih, [Çalışma Bakanlığı'nın sertifika başvurusunu kabul ettiği gündür](https://www.law.cornell.edu/cfr/text/8/204.5). Sertifika artık kullanılamıyorsa yeni bir sertifika yeni ve daha geç bir tarih getirir; bu da ilk başvuruyu doğru yapmak için bir neden daha sunar. Aşamaların tam sırası için [adım adım EB-3 süreci](/tr/eb-3-green-card-sureci-adim-adim) yazımıza, sponsorluğun işveren tarafı için de [iş ve istihdam göçmenliği](/tr/practice-area/key-services/business-employment-immigration-solutions) sayfamıza bakın.
 
 EB-3 I-140 dilekçeniz RFE aldıysa veya dosyanın sunulmadan önce kontrol edilmesini istiyorsanız, Capitol Law Partners ile yapacağınız bir görüşmede ödeme gücü ve deneyim delillerini inceleyebiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 

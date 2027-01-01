@@ -31,7 +31,7 @@ Appeals of custody and bond decisions follow the same 30-day rule but run on a s
 
 ## Appeals from USCIS: Form I-290B and the 33-day mail rule
 
-When USCIS denies a petition or application, the denial notice says whether you may appeal to the Administrative Appeals Office or only file a motion. Either way, Form I-290B is due within 30 days of the decision, or 33 days if the decision was mailed to you. Not every USCIS denial goes to the AAO. A denied Form I-130 family petition, for example, is appealed to the Board on Form EOIR-29, again within 30 days. The same I-290B deadline governs a motion to reopen or a motion to reconsider filed with USCIS. [Whether to file an I-290B or go to federal court](/i-290b-appeal-vs-federal-lawsuit) is a separate question, but both decisions have to be made inside that first month.
+When USCIS denies a petition or application, the denial notice says whether you may appeal to the Administrative Appeals Office or only file a motion. Either way, Form I-290B is due within 30 days of the decision, or 33 days if the decision was mailed to you. Not every USCIS denial goes to the AAO. A denied Form I-130 family petition, for example, is appealed to the Board on Form EOIR-29, again within 30 days. One deadline is much shorter: if USCIS revokes an approved immigrant petition, the appeal is due [within 15 days](https://www.law.cornell.edu/cfr/text/8/205.2), or 18 if the decision was mailed. The usual I-290B deadline governs a motion to reopen or a motion to reconsider filed with USCIS. [Whether to file an I-290B or go to federal court](/i-290b-appeal-vs-federal-lawsuit) is a separate question, but both decisions have to be made inside that first month.
 
 ## Motions in immigration court or at the Board
 

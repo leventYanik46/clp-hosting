@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-23T10:45:40.952-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Ticari Uyuşmazlıklarda Arabuluculuk mu Tahkim mi?"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Ticari uyuşmazlıklarda arabuluculuk mu tahkim mi: maliyet, hız, gizlilik, itiraz hakları ve şirketiniz için mahkemenin hâlâ daha iyi olduğu durumlar.
 ---
-Arabuluculuk (mediation) ve tahkim (arbitration) davaya alternatif iki yoldur; ancak birbirinin tam tersi şekilde işlerler. Arabuluculukta tarafsız bir kişi tarafların müzakere etmesine yardımcı olur ve iki taraf da kabul etmedikçe hiçbir şeye karar verilmez. Tahkimde ise özel bir hakem veya hakem heyeti delilleri dinler ve mahkemelerin tenfiz edeceği, nadiren bozacağı bağlayıcı bir karar verir. Dolayısıyla bir ticari uyuşmazlıkta arabuluculuk mu tahkim mi sorusu aslında bir kontrol tercihidir: arabuluculuk sonucu sizin elinizde tutar, tahkim ise sonucu kararına kolayca itiraz edemeyeceğiniz bir karar vericiye bırakır.
+Arabuluculuk (mediation) ve tahkim (arbitration) davaya alternatif iki yoldur; ancak birbirinin tam tersi şekilde işlerler. Arabuluculukta tarafsız bir kişi tarafların müzakere etmesine yardımcı olur ve iki taraf da kabul etmedikçe hiçbir şeye karar verilmez. Tahkimde ise özel bir hakem veya hakem heyeti delilleri dinler ve mahkemelerin genellikle tenfiz ettiği ve nadiren bozduğu bağlayıcı bir karar verir. Dolayısıyla bir ticari uyuşmazlıkta arabuluculuk mu tahkim mi sorusu aslında bir kontrol tercihidir: arabuluculuk sonucu sizin elinizde tutar, tahkim ise sonucu kararına kolayca itiraz edemeyeceğiniz bir karar vericiye bırakır.
 
 Çoğu zaman sıfırdan seçim yapma imkânınız olmaz; çünkü sözleşmeniz zaten bunlardan birini veya ikisini birden zorunlu kılar. Önce uyuşmazlık çözümü maddesini okuyun, ardından stratejiyi düşünün. [Ticari dava ve uyuşmazlık çözümü](/tr/practice-area/key-services/commercial-litigation-dispute-resolution) avukatlarımız şirketleri arabuluculukta, tahkimde ve mahkemede temsil eder; bu nedenle tavsiyelerimiz herhangi bir yargı yerine doğru eğilim taşımaz.
 
 ## Arabuluculuk nasıl işler
 
-Çoğu zaman emekli bir hâkim veya deneyimli bir ticaret hukukçusu olan arabulucu, genellikle her tarafın ayrı bir odada bulunduğu tam günlük bir oturumda iki tarafla da görüşür. Arabulucu teklifleri taraflar arasında taşır, her iki tarafın varsayımlarını sınar ve tarafların gereğinden az önemsiyor olabileceği riskleri gösterir. Bir anlaşmaya varırsanız, bu anlaşma diğer tüm sözleşmeler gibi uygulanabilir bir sulh sözleşmesine dönüştürülür. Varamazsanız, dava açma veya tahkime gitme özgürlüğünüz devam eder.
+Çoğu zaman emekli bir hâkim veya deneyimli bir ticaret hukukçusu olan arabulucu, genellikle her tarafın ayrı bir odada bulunduğu tam günlük bir oturumda iki tarafla da görüşür. Arabulucu teklifleri taraflar arasında taşır, her iki tarafın varsayımlarını sınar ve tarafların gereğinden az önemsiyor olabileceği riskleri gösterir. Bir anlaşmaya varırsanız, bu anlaşma imzalandığında diğer tüm sözleşmeler gibi uygulanabilir olan bir sulh sözleşmesine dönüştürülür. Varamazsanız, dava açma süresi dolmadığı sürece dava açma veya tahkime gitme özgürlüğünüz devam eder; görüşmeler bu süreyi normalde durdurmaz.
 
 Arabuluculuk kısa sürdüğü için görece ucuzdur ve taraflar genellikle arabulucunun ücretini paylaşır. Söyledikleriniz arabuluculuk kuralları, kanunlar veya arabuluculuk sözleşmesinin kendisi uyarınca genellikle gizlidir; ancak bu korumanın kapsamı yargı bölgesine göre değişir, bu yüzden oturumdan önce teyit edin.
 
@@ -34,9 +35,9 @@ Arabuluculuk, iki tarafın da uzlaşmak için bir nedeni olduğunda en iyi sonuc
 
 ## Tahkim nasıl işler
 
-Tahkim özel bir yargılamadır. Taraflar, sözleşmelerinde veya bir uyuşmazlık çıktıktan sonra, taleplerini genellikle American Arbitration Association veya JAMS gibi bir kurumun kuralları çerçevesinde bir hakeme götürmeyi kabul eder. Süreç yazılı talepleri, sınırlı belge değişimini, bir duruşmada tanık dinlenmesini ve yazılı bir hakem kararını içerir.
+Tahkim özel bir yargılamadır. Taraflar, sözleşmelerinde veya bir uyuşmazlık çıktıktan sonra, taleplerini genellikle American Arbitration Association veya JAMS gibi bir kurumun kuralları çerçevesinde bir hakeme götürmeyi kabul eder. Süreç genellikle yazılı talepleri, sınırlı belge değişimini, bir duruşmada tanık dinlenmesini ve yazılı bir hakem kararını içerir.
 
-Federal Arbitration Act ticari tahkim anlaşmalarının çoğunu uygulanabilir kılar ve mahkemeler bir hakem kararını yalnızca hile, açık taraflılık ya da hakemin yetkisini aşması gibi dar gerekçelerle iptal edebilir. Hakemin hukuki bir hata yapması genellikle yeterli değildir. Bu kesinlik hem tahkimin temel özelliği hem de temel riskidir.
+Federal Arbitration Act ticari tahkim anlaşmalarının çoğunu uygulanabilir kılar ve bu kanun uyarınca mahkemeler bir hakem kararını yalnızca hile, açık taraflılık ya da hakemin yetkisini aşması gibi [dar gerekçelerle](https://www.law.cornell.edu/uscode/text/9/10) iptal edebilir. Hakemin hukuki bir hata yapması genellikle yeterli değildir. Bu kesinlik hem tahkimin temel özelliği hem de temel riskidir. Süreler de kısadır: federal kanuna göre iptal talebi, karardan itibaren [üç ay içinde](https://www.law.cornell.edu/uscode/text/9/12) karşı tarafa tebliğ edilmelidir; DC, Virginia ve New York kanunlarına göre ise mahkemeye başvurmak için genellikle 90 gününüz vardır.
 
 Tahkim her zaman mahkemeden ucuz değildir. Taraflar hakemlere saatlik veya günlük ücret, kuruma da idari ücret öder; bunlar mahkemenin talep etmediği masraflardır. Tasarruf, taraflar ve hakem bu düzeni koruduğu takdirde, daha dar kapsamlı delil keşfinden (discovery) ve daha hızlı bir takvimden gelir.
 
@@ -61,7 +62,7 @@ Yargı yerini düşünmenin en iyi zamanı, ortada henüz bir uyuşmazlık yokke
 
 Bir uyuşmazlık zaten kapıdaysa, iyi hazırlanmış bir [sözleşme ihlali ihtarnamesi](/tr/sozlesme-ihlali-ihtarnamesi-nasil-yazilir) olguları ve rakamları önceden masaya koyarak çoğu zaman verimli bir arabuluculuğun zeminini hazırlar.
 
-Bir ticari uyuşmazlık için arabuluculuk, tahkim ve mahkeme arasında karar vermeye çalışıyorsanız, Capitol Law Partners sözleşmenizi inceleyip hedeflerinize uygun yargı yerini önerebilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Bir ticari uyuşmazlık için arabuluculuk, tahkim ve mahkeme arasında karar vermeye çalışıyorsanız, [New York ofisimizde](/tr/locations/new-york) yapacağınız bir görüşmede sözleşmenizin ne öngördüğünü ve hedeflerinize hangi yargı yerinin uyduğunu ele alabiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

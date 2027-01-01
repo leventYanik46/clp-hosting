@@ -42,7 +42,7 @@ Deux mises en garde. Si vous détenez un statut H-1B ou L-1, continuer à travai
 
 ## À l'étranger : la procédure consulaire
 
-Si vous êtes à l'étranger, ou si vous avez choisi la procédure consulaire, la pétition approuvée est transmise au National Visa Center. Vous payez les frais de visa d'immigrant, déposez le formulaire DS-260 et les documents d'état civil (acte de naissance, acte de mariage, extraits de casier judiciaire, etc.), puis attendez un entretien au consulat désigné. Vous recevez un visa d'immigrant, entrez aux États-Unis, et la green card est produite après votre admission. Notre bureau d'Istanbul accompagne les clients dont le dossier est traité dans les consulats de la région, et notre page consacrée au [droit de l'immigration](/fr/practice-area/immigration-law) décrit plus largement le travail consulaire du cabinet.
+Si vous êtes à l'étranger, ou si vous avez choisi la procédure consulaire, la pétition approuvée est transmise au National Visa Center. Vous payez les frais de visa d'immigrant, déposez le formulaire DS-260 et les documents d'état civil (acte de naissance, acte de mariage, extraits de casier judiciaire, etc.), puis attendez un entretien au consulat désigné. Vous recevez un visa d'immigrant, entrez aux États-Unis, et la green card est produite après votre admission. Notre page consacrée au [droit de l'immigration](/fr/practice-area/immigration-law) décrit plus largement le travail consulaire du cabinet.
 
 ## Changer d'emploi après l'approbation
 

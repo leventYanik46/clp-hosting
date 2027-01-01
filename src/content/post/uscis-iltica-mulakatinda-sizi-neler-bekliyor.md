@@ -21,7 +21,7 @@ seo:
   description: >-
     İltica mülakatı çekişmeli değildir ama belirleyicidir. Memurun soruları, tercüman kuralı, yanınızda getirecekleriniz ve I-589 ile tutarlı kalmanın yolu.
 ---
-İltica mülakatı, bir USCIS memurunun talebinizi yemin altında sizden dinlediği ve dosyanızdaki her şeyle karşılaştırarak sınadığı tek fırsattır. Mülakat çekişmeli değildir (non-adversarial), yani hiçbir devlet avukatı sizi çapraz sorguya tabi tutmaz; ancak belirleyicidir: belirsiz geçen, Form I-589'unuzla çelişen veya hazırlıksız girilen bir mülakat davayı göçmenlik mahkemesine gönderir. [Olumlu iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) uygulamamız, mülakat hazırlığını sonradan akla gelen bir ayrıntı olarak değil, başvurunun ikinci yarısı olarak görür. Aşağıda mülakat gününün nasıl geçtiğini ve buna nasıl hazırlanacağınızı anlatıyoruz.
+İltica mülakatı, bir USCIS memurunun talebinizi yemin altında sizden dinlediği ve dosyanızdaki her şeyle karşılaştırarak sınadığı tek fırsattır. Mülakat çekişmeli değildir (non-adversarial), yani hiçbir devlet avukatı sizi çapraz sorguya tabi tutmaz; ancak belirleyicidir: belirsiz geçen, Form I-589'unuzla çelişen veya hazırlıksız girilen bir mülakat davayı göçmenlik mahkemesine gönderir. [Doğrudan iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) uygulamamız, mülakat hazırlığını sonradan akla gelen bir ayrıntı olarak değil, başvurunun ikinci yarısı olarak görür. Aşağıda mülakat gününün nasıl geçtiğini ve buna nasıl hazırlanacağınızı anlatıyoruz.
 
 ## İltica mülakatından önce
 
@@ -68,4 +68,4 @@ Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık ni
 
 *Av. Sena Şahin. Bireyler, aileler ve işletme sahipleri için açık ve net hukuki rehberlik.*
 
-*Bu konuda yardıma mı ihtiyacınız var? [Form I-589 ile olumlu iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*
+*Bu konuda yardıma mı ihtiyacınız var? [Form I-589 ile doğrudan iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

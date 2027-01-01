@@ -68,4 +68,4 @@ Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık ni
 
 *Av. Sena Şahin. Bireyler, aileler ve işletme sahipleri için açık ve net hukuki rehberlik.*
 
-*Bu konuda yardıma mı ihtiyacınız var? [Olumlu iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*
+*Bu konuda yardıma mı ihtiyacınız var? [Doğrudan iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

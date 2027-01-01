@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-26T14:27:13.424-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-94 Süresi ve Vize Süresi: Kalışınızı Hangisi Belirler"
   description: >-
@@ -34,7 +35,7 @@ CBP, havalimanlarında kâğıt I-94 kartı düzenlemeyi yıllar önce bıraktı
 
 ## Öğrenciler ve değişim ziyaretçileri için statü süresince kalış
 
-F-1 ve J-1 göçmen olmayan statüsündeki kişiler, statü süresince (duration of status) kabul edilir; bu, I-94'te bir tarih yerine D/S olarak yazılır. Bu durumda kalışınız, programınızın şartlarına uyduğunuz sürece ve buna ek bir süreyle devam eder: F-1 öğrencileri için program veya mezuniyet sonrası OPT bittikten sonra 60 gün, J-1 değişim ziyaretçileri için 30 gün. Önemli tarihler Form I-20 veya DS-2019 üzerindedir ve okulunuz ya da sponsorunuz bu tarihler geçmeden onları uzatmalıdır. M-1 öğrencileri ise aksine, programlarına bağlı sabit bir tarih alır. Bu yazının yazıldığı tarih itibarıyla DHS, statü süresince kalışın yerine sabit kabul sürelerinin getirilmesini önermiştir; bu nedenle D/S'ye güvenmeden önce güncel kuralı kontrol edin. Kategorileri karşılaştıran öğrenciler farkları [F-1, J-1 ve M-1 vizeleri](/tr/f1-j1-m1-ogrenci-vizesi-farklari) hakkındaki yazımızda görebilir; [F-1 vizesi](/tr/practice-area/key-services/f-1-visa) sayfamız ise statünün korunmasına ilişkin kuralları ayrıntılı olarak ele alır.
+F-1 ve J-1 göçmen olmayan statüsündeki kişiler, statü süresince (duration of status) kabul edilir; bu, I-94'te bir tarih yerine D/S olarak yazılır. Bu durumda kalışınız, programınızın şartlarına uyduğunuz sürece ve buna ek bir süreyle devam eder: F-1 öğrencileri için program veya mezuniyet sonrası OPT bittikten sonra 60 gün, J-1 değişim ziyaretçileri için 30 gün. Önemli tarihler Form I-20 veya DS-2019 üzerindedir ve okulunuz ya da sponsorunuz bu tarihler geçmeden onları uzatmalıdır. M-1 öğrencileri ise aksine, programlarına bağlı sabit bir tarih alır. DHS'nin 2026 tarihli bir kuralı, statü süresince kalışın yerine sabit kabul süreleri getirecekti, ancak bir federal mahkeme bu kuralı [16 Kasım 2026'da iptal etti](https://www.ice.gov/sevis/whats-new). Aralık 2026 sonunda temyiz yolu hâlâ açıktı; bu nedenle D/S'ye güvenmeden önce güncel kuralı kontrol edin. Kategorileri karşılaştıran öğrenciler farkları [F-1, J-1 ve M-1 vizeleri](/tr/f1-j1-m1-ogrenci-vizesi-farklari) hakkındaki yazımızda görebilir; [F-1 vizesi](/tr/practice-area/key-services/f-1-visa) sayfamız ise statünün korunmasına ilişkin kuralları ayrıntılı olarak ele alır.
 
 ## I-94 tarihini aşarsanız ne olur
 

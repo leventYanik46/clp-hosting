@@ -26,7 +26,7 @@ Oui, vous pouvez obtenir une green card en étant titulaire d'un visa TN, et de 
 
 ## Pourquoi l'intention temporaire compte
 
-Pour obtenir le statut TN, vous devez démontrer que votre séjour aux États-Unis est temporaire. Vous n'êtes pas tenu de conserver un domicile à l'étranger, mais un agent qui estime que vous avez l'intention de rester durablement peut refuser votre admission ou votre prolongation. Or un dossier de green card constitue, par définition, la preuve d'une intention de rester.
+Pour obtenir le statut TN, vous devez démontrer que votre séjour aux États-Unis est temporaire. Un agent qui estime que vous avez l'intention de rester durablement peut refuser votre admission ou votre prolongation. Or un dossier de green card constitue, par définition, la preuve d'une intention de rester.
 
 Aucune règle ne prévoit qu'une certification de travail PERM (PERM labor certification) ou une pétition I-140 mette automatiquement fin à l'admissibilité au TN. En pratique, le risque augmente à chaque étape : il est faible lorsque l'employeur ne fait que préparer la procédure PERM, plus élevé une fois l'I-140 approuvée, et maximal après le dépôt de la demande d'ajustement de statut (adjustment of status) sur formulaire I-485. Le risque se concentre aussi lors des passages de frontière et des renouvellements du TN, où un agent du CBP ou un agent consulaire tranche la question en quelques minutes. Notre équipe consacrée au [visa de travail TN](/fr/practice-area/key-services/tn-visa) organise la séquence pour que ces moments interviennent avant les dépôts les plus risqués, et non après.
 

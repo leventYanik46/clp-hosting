@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/startup-team-planning.jpg
 publishDate: 2026-09-10T09:23:52.311-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Lista de profissões do visto TN: categorias do USMCA"
   description: >-
@@ -37,7 +38,7 @@ Algumas categorias aceitam experiência no lugar do diploma, ou em complemento a
 
 A categoria de técnico ou tecnólogo científico é diferente. Ela exige conhecimento teórico em uma disciplina listada, como química, biologia, engenharia ou física, e o trabalho precisa ser de apoio direto a profissionais dessa disciplina. Um técnico de laboratório que trabalha sozinho, sem uma relação de apoio a um químico ou engenheiro, não se encaixa.
 
-Diplomas obtidos fora do Canadá, do México e dos Estados Unidos podem ser aceitos, mas você deve levar uma avaliação de credenciais (credential evaluation) que demonstre a equivalência americana.
+Diplomas obtidos fora do Canadá, do México e dos Estados Unidos podem ser aceitos, mas [o regulamento do TN](https://www.law.cornell.edu/cfr/text/8/214.6) exige que venham acompanhados de uma avaliação (credential evaluation) feita por um serviço de avaliação de credenciais.
 
 ## O cargo precisa corresponder à profissão
 

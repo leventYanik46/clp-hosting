@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/startup-team-planning.jpg
 publishDate: 2026-09-10T09:23:52.311-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Profesiones de la visa TN: categorías del T-MEC (USMCA)"
   description: >-
@@ -37,7 +38,7 @@ Algunas categorías aceptan experiencia en lugar del título, o además de él. 
 
 La categoría de técnico o tecnólogo científico es distinta. Exige conocimientos teóricos en una disciplina de la lista, como química, biología, ingeniería o física, y el trabajo debe consistir en apoyo directo a profesionales de esa disciplina. Un técnico de laboratorio que trabaja solo, sin una relación de apoyo con un químico o un ingeniero, no encaja.
 
-Los títulos obtenidos fuera de Canadá, México y Estados Unidos pueden contar, pero conviene llevar una evaluación de credenciales que muestre su equivalencia en Estados Unidos.
+Los títulos obtenidos fuera de Canadá, México y Estados Unidos pueden contar, pero [el reglamento TN](https://www.law.cornell.edu/cfr/text/8/214.6) exige acompañarlos de una evaluación hecha por un servicio de evaluación de credenciales.
 
 ## El puesto debe corresponder a la profesión
 

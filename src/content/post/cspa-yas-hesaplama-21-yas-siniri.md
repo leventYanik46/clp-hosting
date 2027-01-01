@@ -12,6 +12,7 @@ tags:
   - CSPA
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-09-30T17:23:33.485-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "CSPA Yaş Hesaplaması: 21 Yaş Sınırına Takılmamak"
   description: >-
@@ -33,11 +34,11 @@ ABD vatandaşının 21 yaşından küçük bekâr çocuğu için kural basittir.
 
 Diğer herkes için yasa bir formül öngörür. Çocuğun vizenin mevcut hale geldiği tarihteki yaşını alın. Dilekçenin teslim tarihinden onay tarihine kadar beklemede kaldığı gün sayısını çıkarın. Sonuç 21'in altındaysa ve çocuk bir yıl içinde daimi oturumu "edinmeyi talep ederse" (seek to acquire) çocuk korunur.
 
-Formül; daimi oturum sahiplerinin F2A kategorisindeki çocuklarını, F2B, F3 ve F4 aile dosyalarındaki türev lehtar (derivative) çocukları, istihdama dayalı dosyalardaki türev lehtar çocukları ve çeşitlilik vizesi (diversity visa) türev lehtarlarını kapsar. Kısa bir örnek: öncelik tarihinin (priority date) güncel hale geldiği ayın ilk günü bir çocuk 21 yaş 4 aylıktır. I-130 onaylanmadan önce dokuz ay beklemede kalmıştır. CSPA yaşı 20 yaş 7 aydır; dolayısıyla bir yıllık adım atıldığı sürece çocuk şartları karşılar. Beklemenin uzun olduğu ve dilekçenin çoğu zaman bir iki yıl içinde onaylandığı kardeş dosyalarında çıkarılan süre genellikle kısadır ve birçok çocuk yaş sınırını aşar (aging out); [kardeş green card dosyasındaki türev lehtarlar](/tr/kardes-green-card-basvurusunda-es-ve-cocuklar) hakkındaki yazımıza bakın.
+Formül; daimi oturum sahiplerinin F2A kategorisindeki çocuklarını, F2B, F3 ve F4 aile dosyalarındaki türev lehtar (derivative) çocukları, istihdama dayalı dosyalardaki türev lehtar çocukları ve çeşitlilik vizesi (diversity visa) türev lehtarlarını kapsar. Kısa bir örnek: öncelik tarihinin (priority date) güncel hale geldiği ayın ilk günü bir çocuk 21 yaş 4 aylıktır. I-130 onaylanmadan önce dokuz ay beklemede kalmıştır. CSPA yaşı 20 yaş 7 aydır; dolayısıyla bir yıllık adım atıldığı sürece çocuk şartları karşılar. Kardeş dosyalarında bekleme uzundur, ancak yalnızca USCIS'in dilekçeyi onaylaması için geçen süre çıkarılır; bu nedenle birçok çocuk yaş sınırını aşar (aging out); [kardeş green card dosyasındaki türev lehtarlar](/tr/kardes-green-card-basvurusunda-es-ve-cocuklar) hakkındaki yazımıza bakın.
 
 ### Hangi Vize Bülteni tablosu esas alınır
 
-"Vizenin mevcut hale gelmesi", iki tarihten daha geç olanıdır: dilekçenin onay tarihi ve Vize Bülteni'nin (Visa Bulletin) öncelik tarihini güncel gösterdiği ayın ilk günü. USCIS, 2023'ün başından bu yana, statü düzeltmesi (adjustment of status) başvurucularının Başvuru Tarihleri (Dates for Filing) tablosunu kullanmasına izin verdiği aylarda bu başvurucular için o tabloyu esas almaktadır; bu da çocuklara biraz daha erken bir mevcudiyet tarihi ve daha iyi bir sonuç sağlar. Konsolosluk dosyalarında Dışişleri Bakanlığı (Department of State) genellikle Nihai İşlem Tarihleri (Final Action Dates) tablosunu esas almıştır. İki kurum aynı çocuk için farklı sonuçlara varabileceğinden, çocuğun dosyayı nerede tamamladığı önem taşıyabilir. Bu nedenle bir çocuğun CSPA yaşını hesaplarken, dosyayı yürüten kurumun hangi tabloyu esas aldığını kontrol etmek gerekir.
+"Vizenin mevcut hale gelmesi", iki tarihten daha geç olanıdır: dilekçenin onay tarihi ve Vize Bülteni'ndeki (Visa Bulletin) [Nihai İşlem Tarihleri (Final Action Dates) tablosunun](https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa) öncelik tarihini güncel gösterdiği ayın ilk günü. USCIS, kural olarak 15 Ağustos 2025'ten itibaren sunulan I-485 başvurularında bu tabloyu esas alır; Dışişleri Bakanlığı (Department of State) da konsolosluk dosyalarında aynı tabloyu kullanır. 2023'ün başından bu tarihe kadar USCIS bazı aylarda Başvuru Tarihleri (Dates for Filing) tablosunu kullanıyordu; bu nedenle eski bilgiler ve hesaplama araçları, çocuğunuzun gerçekte alacağından daha iyi bir sonuç gösterebilir. Başvuru Tarihleri tablosuna dayanarak erken başvurmak çocuğun yaşını dondurmaz.
 
 ## Bir yıllık edinme talebi süresi
 

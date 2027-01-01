@@ -25,7 +25,7 @@ Un visiteur B-2 ne peut pas assister à un seul cours tant que l'USCIS n'a pas a
 
 ## Qui peut faire la demande depuis les États-Unis
 
-Vous devez avoir été admis en tant que visiteur B-2, et non dans le cadre du Programme d'exemption de visa (Visa Waiver Program), car les personnes entrées sous ce programme ne peuvent pas passer au statut d'étudiant. Votre I-94 doit encore être valable le jour où l'USCIS reçoit la demande, et vous devez avoir conservé votre statut B-2 entre-temps : aucun travail, aucun cours. Les visiteurs dont le visa porte la mention « prospective student » apposée par le consulat sont dans une position plus favorable, car cette mention montre que l'agent consulaire connaissait déjà leur projet. Notre pratique en [changement de statut et prolongation de séjour sur formulaire I-539](/fr/practice-area/key-services/change-and-extension-of-status) examine d'abord le relevé d'entrée, car une admission déjà compromise ne peut pas être rattrapée par une demande bien préparée.
+Vous devez avoir été admis en tant que visiteur B-2, et non dans le cadre du Programme d'exemption de visa (Visa Waiver Program), car les personnes entrées sous ce programme ne peuvent pas passer au statut d'étudiant. Votre I-94 doit encore être valable le jour où l'USCIS reçoit la demande, et vous devez avoir conservé votre statut B-2 entre-temps : aucun travail, aucun cours. Notre pratique en [changement de statut et prolongation de séjour sur formulaire I-539](/fr/practice-area/key-services/change-and-extension-of-status) examine d'abord le relevé d'entrée, car une admission déjà compromise ne peut pas être rattrapée par une demande bien préparée.
 
 ## Le changement de statut B-2 vers F-1, étape par étape
 

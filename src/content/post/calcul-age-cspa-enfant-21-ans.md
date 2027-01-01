@@ -12,6 +12,7 @@ tags:
   - CSPA
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-09-30T17:23:33.485-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Calcul de l'âge CSPA : éviter le dépassement d'âge"
   description: >-
@@ -33,11 +34,11 @@ Un second gel s'applique lorsqu'un parent résident permanent se fait naturalise
 
 Pour tous les autres, la loi prévoit une formule. Prenez l'âge de l'enfant à la date à laquelle un visa est devenu disponible. Soustrayez le nombre de jours pendant lesquels la pétition était en attente, de la date de réception à la date d'approbation. Si le résultat est inférieur à 21 ans, l'enfant est protégé, à condition de « chercher à obtenir » (seek to acquire) la résidence permanente dans un délai d'un an.
 
-La formule s'applique aux enfants F2A de résidents permanents, aux enfants dérivés des dossiers familiaux F2B, F3 et F4, aux enfants dérivés des dossiers professionnels et aux dérivés de la loterie de visas de diversité (diversity visa). Un court exemple chiffré : un enfant a 21 ans et 4 mois le premier jour du mois où la date de priorité devient à jour. L'I-130 était en attente depuis neuf mois avant son approbation. L'âge CSPA est de 20 ans et 7 mois : l'enfant remplit donc les conditions, pourvu que la démarche du délai d'un an soit accomplie. Dans un dossier de frère ou sœur, où l'attente est longue et où la pétition est souvent approuvée en un ou deux ans, la soustraction est généralement faible et de nombreux enfants dépassent la limite d'âge ; consultez notre article sur [les bénéficiaires dérivés d'une green card pour frère ou sœur](/fr/green-card-frere-soeur-conjoint-enfants-derives).
+La formule s'applique aux enfants F2A de résidents permanents, aux enfants dérivés des dossiers familiaux F2B, F3 et F4, aux enfants dérivés des dossiers professionnels et aux dérivés de la loterie de visas de diversité (diversity visa). Un court exemple chiffré : un enfant a 21 ans et 4 mois le premier jour du mois où la date de priorité devient à jour. L'I-130 était en attente depuis neuf mois avant son approbation. L'âge CSPA est de 20 ans et 7 mois : l'enfant remplit donc les conditions, pourvu que la démarche du délai d'un an soit accomplie. Dans un dossier de frère ou sœur, l'attente est longue, mais seul le temps mis par l'USCIS pour approuver la pétition est soustrait : de nombreux enfants dépassent donc la limite d'âge ; consultez notre article sur [les bénéficiaires dérivés d'une green card pour frère ou sœur](/fr/green-card-frere-soeur-conjoint-enfants-derives).
 
 ### Quel tableau du Visa Bulletin compte
 
-Le moment où « un visa est devenu disponible » correspond à la plus tardive de deux dates : la date d'approbation de la pétition et le premier jour du mois au cours duquel le Visa Bulletin indique que la date de priorité est à jour. Depuis début 2023, l'USCIS utilise le tableau Dates for Filing pour les demandeurs d'ajustement les mois où il les autorise à utiliser ce tableau, ce qui donne aux enfants une date de disponibilité légèrement plus précoce et un meilleur résultat. Pour les dossiers consulaires, le département d'État s'est en général référé au tableau Final Action Dates. Comme les deux administrations peuvent aboutir à des résultats différents pour un même enfant, le lieu où l'enfant termine son dossier peut avoir son importance.
+Le moment où « un visa est devenu disponible » correspond à la plus tardive de deux dates : la date d'approbation de la pétition et le premier jour du mois au cours duquel le [tableau Final Action Dates](https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa) du Visa Bulletin indique que la date de priorité est à jour. L'USCIS suit ce tableau, en règle générale, pour les demandes I-485 déposées depuis le 15 août 2025, et le département d'État le suit pour les dossiers consulaires. De début 2023 jusqu'à cette date, l'USCIS utilisait certains mois le tableau Dates for Filing : des conseils et des calculateurs plus anciens peuvent donc afficher un résultat plus favorable que celui que votre enfant obtiendra. Un dépôt anticipé fondé sur le tableau Dates for Filing ne fige pas l'âge de l'enfant.
 
 ## Le délai d'un an pour chercher à obtenir la résidence
 

@@ -25,7 +25,7 @@ O visitante B-2 não pode assistir a uma única aula até que o USCIS aprove a m
 
 ## Quem pode fazer o pedido de dentro dos Estados Unidos
 
-Você precisa ter sido admitido como visitante B-2, e não pelo Visa Waiver Program, porque quem entra pelo Visa Waiver não pode mudar para o status de estudante. O seu I-94 ainda precisa estar válido no dia em que o USCIS receber o pedido, e você precisa ter mantido o status B-2 nesse meio-tempo: sem trabalho e sem aulas. Visitantes cujo visto recebeu a anotação "prospective student" no consulado têm mais facilidade, porque a anotação mostra que o oficial consular já sabia do plano. A nossa equipe de [mudança de status e prorrogação pelo I-539](/pt/practice-area/key-services/change-and-extension-of-status) analisa primeiro o registro de entrada, já que uma admissão que já está comprometida não pode ser corrigida por um pedido bem preparado.
+Você precisa ter sido admitido como visitante B-2, e não pelo Visa Waiver Program, porque quem entra pelo Visa Waiver não pode mudar para o status de estudante. O seu I-94 ainda precisa estar válido no dia em que o USCIS receber o pedido, e você precisa ter mantido o status B-2 nesse meio-tempo: sem trabalho e sem aulas. A nossa equipe de [mudança de status e prorrogação pelo I-539](/pt/practice-area/key-services/change-and-extension-of-status) analisa primeiro o registro de entrada, já que uma admissão que já está comprometida não pode ser corrigida por um pedido bem preparado.
 
 ## A mudança de status de B-2 para F-1, passo a passo
 

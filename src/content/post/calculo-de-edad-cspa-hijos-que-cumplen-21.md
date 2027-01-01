@@ -12,6 +12,7 @@ tags:
   - CSPA
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-09-30T17:23:33.485-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cálculo de edad de la CSPA: cómo evitar el aging out"
   description: >-
@@ -33,11 +34,11 @@ Una segunda congelación se aplica cuando un padre residente permanente se natur
 
 Para todos los demás, la ley establece una fórmula. Tome la edad del hijo en la fecha en que la visa quedó disponible. Réstele el número de días que la petición estuvo pendiente, desde la fecha de recepción hasta la fecha de aprobación. Si el resultado es menor de 21, el hijo está protegido, siempre que "procure obtener" (seek to acquire) la residencia permanente dentro de un año.
 
-La fórmula abarca a los hijos F2A de residentes permanentes, a los hijos derivados en casos familiares F2B, F3 y F4, a los hijos derivados en casos basados en el empleo y a los derivados de la visa de diversidad. Un ejemplo breve: un hijo tiene 21 años y 4 meses el primer día del mes en que la fecha de prioridad (priority date) queda vigente. El I-130 estuvo pendiente nueve meses antes de su aprobación. La edad según la CSPA es de 20 años y 7 meses, así que el hijo califica, siempre que dé el paso exigido dentro del año. En un caso de hermanos, en el que la espera es larga y la petición a menudo se aprueba en uno o dos años, la resta suele ser pequeña y muchos hijos superan el límite de edad (age out); consulte nuestro artículo sobre [los beneficiarios derivados en un caso de green card para hermanos](/es/derivados-green-card-para-hermanos-conyuge-e-hijos).
+La fórmula abarca a los hijos F2A de residentes permanentes, a los hijos derivados en casos familiares F2B, F3 y F4, a los hijos derivados en casos basados en el empleo y a los derivados de la visa de diversidad. Un ejemplo breve: un hijo tiene 21 años y 4 meses el primer día del mes en que la fecha de prioridad (priority date) queda vigente. El I-130 estuvo pendiente nueve meses antes de su aprobación. La edad según la CSPA es de 20 años y 7 meses, así que el hijo califica, siempre que dé el paso exigido dentro del año. En un caso de hermanos la espera es larga, pero solo se resta el tiempo que USCIS tardó en aprobar la petición, así que muchos hijos superan el límite de edad (age out); consulte nuestro artículo sobre [los beneficiarios derivados en un caso de green card para hermanos](/es/derivados-green-card-para-hermanos-conyuge-e-hijos).
 
 ### Qué tabla del Boletín de Visas cuenta
 
-"La visa quedó disponible" corresponde a la más tardía de dos fechas: la fecha de aprobación de la petición y el primer día del mes en que el Boletín de Visas (Visa Bulletin) muestra la fecha de prioridad como vigente. Desde principios de 2023, USCIS utiliza la tabla de Fechas para Presentación (Dates for Filing) para los solicitantes de ajuste en los meses en que les permite usar esa tabla, lo que da a los hijos una fecha de disponibilidad algo anterior y un mejor resultado. En los casos consulares, el Departamento de Estado por lo general se ha basado en la tabla de Fechas de Acción Final (Final Action Dates). Como las dos agencias pueden llegar a resultados distintos para el mismo hijo, el lugar donde el hijo completa el caso puede importar. Por eso, en cada caso hay que verificar qué tabla aplica la agencia que lo tramita.
+"La visa quedó disponible" corresponde a la más tardía de dos fechas: la fecha de aprobación de la petición y el primer día del mes en que la [tabla de Fechas de Acción Final (Final Action Dates)](https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa) del Boletín de Visas (Visa Bulletin) muestra la fecha de prioridad como vigente. USCIS sigue esa tabla, por regla general, para las solicitudes I-485 presentadas desde el 15 de agosto de 2025, y el Departamento de Estado la sigue en los casos consulares. Desde principios de 2023 hasta esa fecha, USCIS usó algunos meses la tabla de Fechas para Presentación (Dates for Filing), así que los consejos y las calculadoras más antiguos pueden mostrar un resultado mejor que el que obtendrá su hijo. Presentar antes con la tabla de Fechas para Presentación no congela la edad del hijo.
 
 ## El plazo de un año para procurar la residencia
 

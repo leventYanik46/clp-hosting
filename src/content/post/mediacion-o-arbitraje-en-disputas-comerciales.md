@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-23T10:45:40.952-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mediación o arbitraje en disputas comerciales"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Mediación o arbitraje en disputas comerciales: costo, rapidez, confidencialidad, apelación y cuándo un tribunal sigue siendo el mejor foro para su empresa.
 ---
-La mediación y el arbitraje son alternativas a una demanda judicial, pero funcionan de maneras opuestas. En la mediación, un tercero neutral ayuda a las partes a negociar, y no se decide nada a menos que ambas estén de acuerdo. En el arbitraje, un árbitro privado o un tribunal arbitral escucha las pruebas y dicta un laudo vinculante que los tribunales hacen cumplir y que rara vez anulan. Por eso, elegir entre mediación o arbitraje para una disputa comercial es en realidad una elección sobre el control: la mediación mantiene el resultado en sus manos, mientras que el arbitraje se lo entrega a alguien cuya decisión usted no puede apelar con facilidad.
+La mediación y el arbitraje son alternativas a una demanda judicial, pero funcionan de maneras opuestas. En la mediación, un tercero neutral ayuda a las partes a negociar, y no se decide nada a menos que ambas estén de acuerdo. En el arbitraje, un árbitro privado o un tribunal arbitral escucha las pruebas y dicta un laudo vinculante que los tribunales por lo general hacen cumplir y que rara vez anulan. Por eso, elegir entre mediación o arbitraje para una disputa comercial es en realidad una elección sobre el control: la mediación mantiene el resultado en sus manos, mientras que el arbitraje se lo entrega a alguien cuya decisión usted no puede apelar con facilidad.
 
 Muchas veces no puede elegir desde cero, porque su contrato ya exige una de las dos vías, o ambas. Lea primero la cláusula de resolución de disputas y después piense en la estrategia. Nuestros abogados de [litigios comerciales y resolución de disputas](/es/practice-area/key-services/commercial-litigation-dispute-resolution) representan a empresas en mediaciones, arbitrajes y tribunales, así que nuestra asesoría no se inclina hacia ningún foro en particular.
 
 ## Cómo funciona la mediación
 
-Un mediador, a menudo un juez jubilado o un abogado de negocios con experiencia, se reúne con ambas partes, normalmente en una sesión de un día completo en la que cada parte ocupa una sala distinta. El mediador lleva las ofertas de un lado a otro, pone a prueba los supuestos de cada parte y señala los riesgos que cada una podría estar subestimando. Si llegan a un acuerdo, este se plasma en un acuerdo transaccional que se puede hacer cumplir como cualquier otro contrato. Si no lo logran, siguen siendo libres de litigar o de acudir al arbitraje.
+Un mediador, a menudo un juez jubilado o un abogado de negocios con experiencia, se reúne con ambas partes, normalmente en una sesión de un día completo en la que cada parte ocupa una sala distinta. El mediador lleva las ofertas de un lado a otro, pone a prueba los supuestos de cada parte y señala los riesgos que cada una podría estar subestimando. Si llegan a un acuerdo, este se plasma en un acuerdo transaccional que, una vez firmado, se puede hacer cumplir como cualquier otro contrato. Si no lo logran, siguen siendo libres de litigar o de acudir al arbitraje, siempre que no haya vencido el plazo para demandar: las conversaciones normalmente no detienen ese plazo.
 
 La mediación es relativamente económica porque es breve, y las partes suelen repartirse los honorarios del mediador. Lo que se dice en ella normalmente es confidencial según las reglas de mediación, la ley o el propio acuerdo de mediación, aunque el alcance de esa protección varía según la jurisdicción, así que confírmelo antes de la sesión.
 
@@ -34,9 +35,9 @@ La mediación funciona mejor cuando ambas partes tienen un motivo para llegar a 
 
 ## Cómo funciona el arbitraje
 
-El arbitraje es un juicio privado. Las partes acuerdan, en su contrato o después de que surge la disputa, someter sus reclamaciones a un árbitro, normalmente según las reglas de una institución como la American Arbitration Association o JAMS. El proceso incluye demandas escritas, un intercambio limitado de documentos, declaraciones de testigos en una audiencia y un laudo por escrito.
+El arbitraje es un juicio privado. Las partes acuerdan, en su contrato o después de que surge la disputa, someter sus reclamaciones a un árbitro, normalmente según las reglas de una institución como la American Arbitration Association o JAMS. El proceso suele incluir demandas escritas, un intercambio limitado de documentos, declaraciones de testigos en una audiencia y un laudo por escrito.
 
-La Ley Federal de Arbitraje (Federal Arbitration Act) hace exigibles la mayoría de los acuerdos de arbitraje comercial, y los tribunales solo pueden anular un laudo por motivos limitados, como fraude, parcialidad manifiesta o un árbitro que se excedió en sus facultades. Un error jurídico del árbitro normalmente no basta. Ese carácter definitivo es a la vez la principal ventaja y el principal riesgo.
+La Ley Federal de Arbitraje (Federal Arbitration Act) hace exigibles la mayoría de los acuerdos de arbitraje comercial, y, conforme a esa ley, los tribunales solo pueden anular un laudo por [motivos limitados](https://www.law.cornell.edu/uscode/text/9/10), como fraude, parcialidad manifiesta o un árbitro que se excedió en sus facultades. Un error jurídico del árbitro normalmente no basta. Ese carácter definitivo es a la vez la principal ventaja y el principal riesgo. Los plazos también son cortos: según la ley federal, la impugnación debe notificarse a la otra parte dentro de los [tres meses](https://www.law.cornell.edu/uscode/text/9/12) siguientes al laudo, y según las leyes de DC, Virginia y New York usted tiene por lo general 90 días para acudir al tribunal.
 
 El arbitraje no siempre es más barato que un tribunal. Las partes pagan a los árbitros por hora o por día y pagan tasas administrativas a la institución, costos que un tribunal no cobra. El ahorro proviene de una etapa de descubrimiento (discovery) más acotada y de un calendario más rápido, siempre que las partes y el árbitro lo mantengan así.
 
@@ -61,7 +62,7 @@ El mejor momento para pensar en el foro es antes de que exista una disputa. Una 
 
 Si ya se está gestando una disputa, una [carta de demanda por incumplimiento de contrato](/es/carta-de-demanda-por-incumplimiento-de-contrato) bien redactada suele preparar el terreno para una mediación productiva, porque pone primero sobre la mesa los hechos y las cifras.
 
-Si está decidiendo entre mediación, arbitraje o un tribunal para una disputa comercial, Capitol Law Partners puede revisar su contrato y recomendarle el foro que mejor se ajuste a sus objetivos. [Programe una consulta](https://capitollawpartners.com/es/schedule).
+Si está decidiendo entre mediación, arbitraje o un tribunal para una disputa comercial, una consulta en nuestra [oficina de New York](/es/locations/new-york) puede abarcar lo que exige su contrato y qué foro se ajusta a sus objetivos. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 
 Este artículo tiene únicamente fines informativos y no constituye asesoramiento legal. Esta comunicación no establece una relación abogado-cliente.
 

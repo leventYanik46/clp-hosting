@@ -42,7 +42,7 @@ Two cautions. If you hold H-1B or L-1 status, continuing to work on that status 
 
 ## Outside the United States: consular processing
 
-If you are abroad, or chose consular processing, the approved petition moves to the National Visa Center. You pay the immigrant visa fees, submit Form DS-260 and the civil documents (birth certificate, marriage certificate, police certificates and so on), and wait for an interview at the designated consulate. You receive an immigrant visa, enter the United States, and the green card is produced after admission. Our Istanbul office supports clients processing at consulates in the region, and our [immigration law](/practice-area/immigration-law) hub describes the firm's consular work generally.
+If you are abroad, or chose consular processing, the approved petition moves to the National Visa Center. You pay the immigrant visa fees, submit Form DS-260 and the civil documents (birth certificate, marriage certificate, police certificates and so on), and wait for an interview at the designated consulate. You receive an immigrant visa, enter the United States, and the green card is produced after admission. Our [immigration law](/practice-area/immigration-law) hub describes the firm's consular work generally.
 
 ## Changing jobs after approval
 

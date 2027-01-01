@@ -11,6 +11,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-19T10:52:33.731-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "EB-3 I-140 RFE: Ability to Pay and Experience Proof"
   description: >-
@@ -34,7 +35,7 @@ Two situations trip employers up often. A company that sponsors many workers mus
 
 The worker must have met every requirement of the certified job by the priority date. Experience is usually proven by letters from former employers. A usable letter states the employer's name and address, the writer's name and title, the worker's job title, the dates of employment, whether the work was full time, and a specific description of the duties.
 
-The weak letters we see most often are missing dates or hours, describe duties too vaguely to match the PERM, come from a coworker rather than a supervisor or HR, or cover experience gained after the PERM was filed. Former employers that have closed or will not cooperate are a separate problem; secondary evidence such as pay slips, tax records, contracts, and statements from former colleagues may help, with an explanation of why the primary letter is unavailable.
+Weak letters are missing dates or hours, describe duties too vaguely to match the PERM, come from a coworker rather than a supervisor or HR, or cover experience gained after the PERM was filed. Former employers that have closed or will not cooperate are a separate problem; secondary evidence such as pay slips, tax records, contracts, and statements from former colleagues may help, with an explanation of why the primary letter is unavailable.
 
 Experience gained with the sponsoring employer is another trap. It usually cannot count unless the earlier role was substantially different from the job being offered.
 
@@ -44,7 +45,7 @@ USCIS compares the I-140 with the certified ETA-9089 line by line. Problems aris
 
 Timing matters too. The I-140 must be filed within 180 days of PERM certification. A petition filed later has no valid labor certification behind it.
 
-After a merger or acquisition, a new company can continue a pending case as a successor in interest, but it must show it took over the relevant business and that the predecessor could pay the wage up to the transfer date. Corporate deals should include immigration review for that reason. Our post on [how to sponsor an employee for a green card](/practice-area/key-services/business-employment-immigration-solutions) covers the employer's obligations more broadly.
+After a merger or acquisition, a new company can continue a pending case as a successor in interest, but it must show it took over the relevant business and that the predecessor could pay the wage up to the transfer date. Corporate deals should include immigration review for that reason. Our page on [sponsoring an employee for a green card](/practice-area/key-services/business-employment-immigration-solutions) covers the employer's obligations more broadly.
 
 ## Responding to an EB-3 I-140 RFE or notice of intent to deny
 
@@ -54,7 +55,7 @@ A notice of intent to deny is more serious and gives less time. Treat it as a fi
 
 ## If the I-140 is denied
 
-The employer can file a motion to reopen or reconsider, or an appeal to the Administrative Appeals Office, on Form I-290B, generally within 30 days of the decision. In some cases, filing a new I-140 is faster, if the labor certification can still support one. A denied I-140 does not preserve the worker's priority date, which is one more reason to get the first filing right. For the full sequence of stages, see our [EB-3 process step by step](/eb-3-green-card-process-steps), and for the employer side of sponsorship our [business and employment immigration](/practice-area/key-services/business-employment-immigration-solutions) page.
+The employer can file a motion to reopen or reconsider, or an appeal to the Administrative Appeals Office, on Form I-290B, generally within 30 days of the decision. In some cases, filing a new I-140 is faster, if the labor certification can still support one. A new I-140 on the same labor certification keeps the same priority date, [the day the Labor Department accepted the certification application](https://www.law.cornell.edu/cfr/text/8/204.5). If the certification can no longer be used, a new one brings a new, later date, which is one more reason to get the first filing right. For the full sequence of stages, see our [EB-3 process step by step](/eb-3-green-card-process-steps), and for the employer side of sponsorship our [business and employment immigration](/practice-area/key-services/business-employment-immigration-solutions) page.
 
 If your EB-3 I-140 has drawn an RFE or you want the file checked before you submit it, a consultation with Capitol Law Partners can review the ability-to-pay and experience evidence. [Schedule a consultation](https://capitollawpartners.com/schedule).
 

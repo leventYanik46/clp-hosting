@@ -11,6 +11,7 @@ tags:
   - Exchange Visitor
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-29T13:55:13.689-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Changement de statut J-1 vers H-1B : délais et obstacles"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Changement de statut J-1 vers H-1B : l'obstacle 212(e), le piège du délai de grâce de 30 jours, le calendrier du quota et quand préférer la voie consulaire.
 ---
-Vous pouvez passer du statut J-1 au statut H-1B aux États-Unis, mais seulement si deux conditions sont réunies : vous n'êtes pas soumis à l'obligation de résidence de deux ans dans le pays d'origine (ou vous disposez déjà d'une dérogation approuvée), et votre statut J-1 est toujours valide le jour où l'USCIS statue sur la pétition. C'est la seconde condition qui piège le plus de monde. Un programme J-1 qui se termine en juin et une date de début H-1B fixée au 1er octobre laissent un vide que le délai de grâce de 30 jours ne couvre pas, et l'USCIS n'approuvera pas un changement de statut (change of status) pour une personne qui se trouve hors statut au moment de la décision.
+Vous pouvez passer du statut J-1 au statut H-1B aux États-Unis, mais seulement si deux conditions sont réunies : vous n'êtes pas soumis à l'obligation de résidence de deux ans dans le pays d'origine (ou vous disposez déjà d'une dérogation approuvée), et votre statut J-1 [n'a pas expiré au moment du dépôt de la pétition](https://www.law.cornell.edu/cfr/text/8/248.1) et vous couvre jusqu'à ce que le statut H-1B puisse commencer. C'est la seconde condition qui piège le plus de monde. Un programme J-1 qui se termine en juin et une date de début H-1B fixée au 1er octobre laissent un vide que le délai de grâce de 30 jours ne couvre pas. Un tel vide exige en général son propre dépôt du formulaire I-539 pour être comblé. Sans cela, l'USCIS peut approuver la pétition mais refuser le changement de statut (change of status), et vous devriez demander le visa dans un consulat à l'étranger.
 
 ## Le verrou de la section 212(e)
 
@@ -38,7 +39,7 @@ Les solutions de transition, à peu près par ordre de préférence :
 - Passer à un autre statut auquel vous avez droit, comme le F-1 pour un programme diplômant ou le B-2 pour attendre la date de début du H-1B, puis passer au H-1B depuis ce statut. L'USCIS voit d'un œil sceptique une transition par le B-2 lorsque le but déclaré est d'attendre un emploi ; la demande doit donc être sincère et bien documentée.
 - Quitter le pays et obtenir le H-1B par la procédure consulaire. Cette option évite entièrement le vide de statut, et c'est la voie habituelle pour toute personne soumise à la section 212(e) qui obtient une dérogation tard dans le cycle.
 
-Le délai de grâce de 30 jours qui suit un programme J-1 n'est pas un statut aux fins d'un changement de statut. Vous pouvez rester dans le pays pendant cette période, mais vous ne pouvez pas travailler, et une pétition tranchée après son expiration ne sera approuvée qu'avec notification au consulat, et non comme changement de statut. Calibrer la pétition soumise au quota de sorte que la date de fin du J-1 tombe après le 1er octobre résout l'essentiel du problème, ce qui peut impliquer de demander au sponsor de prolonger le DS-2019 de quelques mois.
+Le délai de grâce de 30 jours qui suit un programme J-1 ne résout pas le problème du 1er octobre. Vous pouvez rester dans le pays pendant cette période, mais vous ne pouvez pas travailler, et il est trop court pour aller jusqu'au 1er octobre quand le programme se termine au printemps ou au début de l'été. Si rien ne comble le vide, l'USCIS peut n'approuver la pétition qu'avec notification au consulat, et non comme changement de statut. Calibrer la pétition soumise au quota de sorte que la date de fin du J-1 tombe après le 1er octobre résout l'essentiel du problème, ce qui peut impliquer de demander au sponsor de prolonger le DS-2019 de quelques mois.
 
 ## Les employeurs exemptés du quota changent la donne
 

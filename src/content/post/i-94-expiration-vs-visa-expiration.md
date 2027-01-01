@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-26T14:27:13.424-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "I-94 vs Visa Expiration: Which Date Controls Your Stay"
   description: >-
@@ -34,7 +35,7 @@ CBP stopped issuing paper I-94 cards at airports years ago. Your record lives on
 
 ## Duration of status for students and exchange visitors
 
-F-1 and J-1 nonimmigrants are admitted for duration of status, written on the I-94 as D/S rather than a date. Your stay then lasts as long as you follow the terms of your program, plus a grace period: 60 days for F-1 students after the program or post-completion OPT ends, and 30 days for J-1 exchange visitors. The dates that matter are on your Form I-20 or DS-2019, and your school or sponsor must extend them before they pass. M-1 students, by contrast, receive a fixed date tied to their program. As of this writing DHS has proposed replacing duration of status with fixed admission periods, so check the current rule before relying on D/S. Students comparing categories can see the differences in our post on [F-1, J-1 and M-1 visas](/student-visa-comparison-f1-j1-m1), and the [F-1 visa](/practice-area/key-services/f-1-visa) page covers the maintenance rules in detail.
+F-1 and J-1 nonimmigrants are admitted for duration of status, written on the I-94 as D/S rather than a date. Your stay then lasts as long as you follow the terms of your program, plus a grace period: 60 days for F-1 students after the program or post-completion OPT ends, and 30 days for J-1 exchange visitors. The dates that matter are on your Form I-20 or DS-2019, and your school or sponsor must extend them before they pass. M-1 students, by contrast, receive a fixed date tied to their program. A 2026 DHS rule would have replaced duration of status with fixed admission periods, but a federal court [vacated it on November 16, 2026](https://www.ice.gov/sevis/whats-new). In late December 2026 an appeal was still possible, so check the current rule before relying on D/S. Students comparing categories can see the differences in our post on [F-1, J-1 and M-1 visas](/student-visa-comparison-f1-j1-m1), and the [F-1 visa](/practice-area/key-services/f-1-visa) page covers the maintenance rules in detail.
 
 ## What happens if you stay past the I-94 date
 

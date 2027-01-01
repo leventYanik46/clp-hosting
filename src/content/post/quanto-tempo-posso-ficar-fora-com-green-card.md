@@ -11,6 +11,7 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/globe-on-suitcase.jpg
 publishDate: 2026-09-09T15:26:14.550-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Quanto Tempo Quem Tem Green Card Pode Ficar Fora dos EUA"
   description: >-
@@ -34,7 +35,7 @@ Os dias são prova, e não o teste em si. O abandono depende de você ter saído
 
 ## O que a CBP pode fazer no aeroporto
 
-O oficial que suspeita de abandono pode interrogar você, examinar o seu celular e os seus documentos e pedir que você assine o Formulário I-407, o registro de abandono do status de residente permanente legal. Assinar é voluntário. Você tem o direito de recusar, ficar com o seu green card e pedir para ser ouvido por um juiz de imigração. Se você recusar, a CBP pode admiti-lo mesmo assim, ou pode emitir uma Notificação para Comparecimento (Notice to Appear) e deixá-lo entrar enquanto aguarda a audiência. Só um juiz de imigração pode concluir que você abandonou a residência, e nessa audiência o governo tem o ônus de provar o abandono com provas claras, inequívocas e convincentes. Residentes que assinam o I-407 sob pressão abrem mão dessa proteção em poucos segundos. Se lhe entregarem o formulário, peça tempo e procure a nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) antes da audiência.
+O oficial que suspeita de abandono pode interrogar você, examinar o seu celular e os seus documentos e pedir que você assine o Formulário I-407, o registro de abandono do status de residente permanente legal. Assinar é voluntário. Você tem o direito de recusar, ficar com o seu green card e pedir para ser ouvido por um juiz de imigração. Se você recusar, a CBP pode admiti-lo mesmo assim, ou pode emitir uma Notificação para Comparecimento (Notice to Appear) e deixá-lo entrar enquanto aguarda a audiência. O juiz decide então se você abandonou a residência, e nessa audiência o governo tem o ônus de provar o abandono com provas claras e convincentes. Residentes que assinam o I-407 sob pressão abrem mão dessa proteção em poucos segundos. Se lhe entregarem o formulário, peça tempo e procure a nossa equipe de [defesa em processos de remoção](/pt/practice-area/key-services/removal-defense) antes da audiência.
 
 ## A armadilha do imposto de renda
 

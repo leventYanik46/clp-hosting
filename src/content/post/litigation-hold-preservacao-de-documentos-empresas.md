@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-09-21T16:59:33.146-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Litigation hold: quando e como a empresa deve emitir"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Quando a empresa deve emitir um litigation hold, quais dados ele abrange, do e-mail ao chat e ao celular, e como evitar sanções por destruição de provas.
 ---
-Uma empresa deve emitir um litigation hold (aviso de preservação de documentos) assim que puder razoavelmente prever uma ação judicial ou uma investigação governamental, e não quando a petição inicial chegar. Esse gatilho costuma vir mais cedo do que se imagina: uma carta de cobrança, uma ameaça crível de um cliente ou de um ex-funcionário, uma intimação (subpoena) de um órgão público ou uma descoberta interna que torne provável uma reclamação. A partir desse ponto, a empresa precisa adotar medidas razoáveis para preservar documentos e dados relevantes, e um aviso escrito de litigation hold é a forma padrão de demonstrar que fez isso.
+O dever de preservar provas nasce assim que a empresa pode razoavelmente prever uma ação judicial ou uma investigação governamental, e não quando a petição inicial chega, e é nesse momento que o litigation hold (aviso de preservação de documentos) deve ser emitido. Esse gatilho costuma vir mais cedo do que se imagina: uma carta de cobrança, uma ameaça crível de um cliente ou de um ex-funcionário, uma intimação (subpoena) de um órgão público ou uma descoberta interna que torne provável uma reclamação. A partir desse ponto, a empresa precisa adotar medidas razoáveis para preservar documentos e dados relevantes, e um aviso escrito de litigation hold é a forma padrão de demonstrar que fez isso.
 
-O que está em jogo é real. Pela Federal Rule of Civil Procedure 37(e), se informações armazenadas eletronicamente que deveriam ter sido preservadas se perdem porque uma parte não adotou medidas razoáveis, o tribunal pode determinar providências para remediar o prejuízo causado à outra parte. Se o tribunal concluir que a parte agiu com a intenção de privar a outra das informações, pode instruir o júri a presumir que as informações perdidas eram desfavoráveis ou até proferir julgamento contra ela. Os tribunais estaduais têm suas próprias regras sobre destruição de provas (spoliation), com consequências semelhantes. A preservação é uma das primeiras questões de que nossa [equipe de contencioso comercial](/pt/practice-area/key-services/commercial-litigation-dispute-resolution) trata quando um cliente liga por causa de uma disputa.
+O que está em jogo é real. Pela [Federal Rule of Civil Procedure 37(e)](https://www.law.cornell.edu/rules/frcp/rule_37), se informações armazenadas eletronicamente que deveriam ter sido preservadas se perdem porque uma parte não adotou medidas razoáveis, e não podem ser restauradas nem substituídas, o tribunal pode determinar providências para remediar o prejuízo causado à outra parte. Se o tribunal concluir que a parte agiu com a intenção de privar a outra das informações, pode instruir o júri a presumir que as informações perdidas eram desfavoráveis ou até extinguir a ação ou proferir uma sentença à revelia (default judgment). Os tribunais estaduais têm suas próprias regras sobre destruição de provas (spoliation), e algumas são mais rigorosas: [a lei da Virginia](https://law.lis.virginia.gov/vacode/title8.01/chapter13/section8.01-379.2:1/) abrange todo tipo de prova e permite as medidas mais severas também em caso de conduta temerária (reckless). A preservação é uma das primeiras questões em qualquer disputa empresarial, e nossa [equipe de contencioso comercial](/pt/practice-area/key-services/commercial-litigation-dispute-resolution) pode ajudar você a organizá-la.
 
 ## O que desencadeia o dever de preservar
 
-A pergunta é se o litígio era razoavelmente previsível, com base no que a empresa sabia na época. Gatilhos comuns incluem:
+A pergunta é se o litígio era razoavelmente previsível, com base no que a empresa sabia, ou de que tinha sido avisada, na época. Gatilhos comuns incluem:
 
 - Uma carta de cobrança ou uma carta de advogado ameaçando uma ação.
 - Uma reclamação interna formal sobre discriminação, assédio ou salários, especialmente se mencionar um advogado ou um órgão público.
@@ -72,7 +73,7 @@ Um litigation hold também não é motivo para guardar tudo para sempre. Uma pol
 
 A preservação corre em paralelo com a revisão do contrato e a avaliação da pretensão. Se você é a parte que envia a cobrança, emita primeiro o seu próprio aviso; nosso artigo sobre [o que deve conter uma carta de cobrança por quebra de contrato](/pt/carta-de-cobranca-por-quebra-de-contrato) trata da carta em si. Se a disputa nasceu de um problema interno, veja [o que fazer depois de descobrir uma violação de compliance](/pt/o-que-fazer-apos-descobrir-violacao-de-compliance), porque o dever de preservar pode surgir durante a revisão interna. Empresas que querem uma política permanente de retenção e um procedimento de preservação podem criá-los com nossa área de [gestão de riscos e conformidade legal](/pt/practice-area/key-services/risk-management-and-legal-compliance).
 
-Se a sua empresa recebeu uma cobrança, uma intimação ou uma ameaça de ação e precisa implementar um litigation hold rapidamente, a Capitol Law Partners pode definir o alcance e orientar a sua equipe em cada etapa. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se a sua empresa recebeu uma cobrança, uma intimação ou uma ameaça de ação e precisa implementar um litigation hold rapidamente, uma consulta no nosso [escritório de Herndon, Virginia](/pt/locations/herndon-va) pode definir o alcance e os primeiros passos para a sua equipe. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

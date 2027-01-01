@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/startup-team-planning.jpg
 publishDate: 2026-09-10T09:23:52.311-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Visa TN : la liste des professions de l'ACEUM"
   description: >-
@@ -37,7 +38,7 @@ Quelques catégories acceptent l'expérience à la place d'un diplôme, ou en co
 
 La catégorie des techniciens ou technologues scientifiques est différente. Elle exige des connaissances théoriques dans une discipline de la liste, comme la chimie, la biologie, l'ingénierie ou la physique, et le poste doit consister à appuyer directement des professionnels de cette discipline. Un technicien de laboratoire qui travaille seul, sans lien d'appui avec un chimiste ou un ingénieur, ne remplit pas les conditions.
 
-Les diplômes obtenus hors du Canada, du Mexique et des États-Unis peuvent être pris en compte, mais vous devriez présenter une évaluation des diplômes qui établit leur équivalence américaine.
+Les diplômes obtenus hors du Canada, du Mexique et des États-Unis peuvent être pris en compte, mais [le règlement TN](https://www.law.cornell.edu/cfr/text/8/214.6) exige d'y joindre une évaluation établie par un service spécialisé dans l'évaluation des diplômes étrangers.
 
 ## Le poste doit correspondre à la profession
 

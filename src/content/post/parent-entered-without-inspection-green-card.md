@@ -28,7 +28,7 @@ Sometimes, but not the way most families expect. A parent who crossed the border
 
 Adjustment of status requires that the applicant was inspected and admitted or paroled. Immediate relatives are excused from the overstay and unauthorized-work bars, which is why a parent who came on a visitor visa and stayed can still apply to adjust, as explained in [adjustment of status for parents](/adjustment-of-status-for-parents). They are not excused from the admission requirement. A parent who was never inspected has no admission, and unless section 245(i) applies, the I-485 is denied on that ground alone.
 
-That leaves consular processing. The Form I-130 is filed and approved in the normal way, since the petition tests only the relationship. The problem comes at the next step. A person who leaves the United States after more than 180 days of unlawful presence is [barred from returning for three years; after a year or more, for ten](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Nearly every parent in this situation faces the ten-year bar the moment they depart for the interview. Our [green card for parents](/practice-area/key-services/green-card-for-parents) practice does not file the I-130 in these cases until the family understands what happens after approval.
+That leaves consular processing. The Form I-130 is filed and approved in the normal way, since the petition tests only the relationship. The problem comes at the next step. A person who leaves the United States after more than 180 days of unlawful presence is [barred from returning for three years; after a year or more, for ten](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Nearly every parent in this situation faces the ten-year bar the moment they depart for the interview. Before anyone files the I-130, the family should understand what happens after approval. Our [green card for parents](/practice-area/key-services/green-card-for-parents) page explains the steps.
 
 ## The I-601A problem for parents
 
@@ -40,7 +40,7 @@ In practice this means the waiver is available only when your parent has a spous
 
 Some parents can apply to adjust despite the entry. Section 245(i) allows adjustment, on payment of a penalty fee and as a matter of discretion, for a person who was the beneficiary of an immigrant visa petition or labor certification filed on or before April 30, 2001, provided the filing was approvable when filed and, for filings after January 14, 1998, the main beneficiary of that filing was physically present in the United States on December 21, 2000. The old petition does not have to have succeeded; it has to have been [properly filed, well founded when it was filed and not frivolous](https://www.uscis.gov/policy-manual/volume-7-part-c-chapter-2).
 
-Families often do not know that such a filing exists. A petition by a sibling in the 1990s, a labor certification by a former employer, or a petition filed for your parent's spouse that listed your parent as a derivative can all qualify. We ask every parent in this situation about old filings, and we request records from USCIS when memory is uncertain.
+Families often do not know that such a filing exists. A petition by a sibling in the 1990s, a labor certification by a former employer, or a petition filed for your parent's spouse that listed your parent as a derivative can all qualify. Ask your parent about old filings, and request the records from USCIS when memory is uncertain.
 
 ## Parole and other lawful entries
 

@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/law-letter-tiles.jpg
 publishDate: 2026-09-21T16:59:33.146-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Litigation hold : quand et comment conserver les preuves"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Quand une entreprise doit émettre un litigation hold, quelles données il couvre, des e-mails aux messageries et téléphones, et comment éviter les sanctions.
 ---
-Une entreprise doit émettre un litigation hold (obligation de conservation des preuves) dès qu'elle peut raisonnablement anticiper un procès ou une enquête des autorités, et non lorsque l'assignation arrive. Cet élément déclencheur survient souvent plus tôt qu'on ne le pense : une mise en demeure, une menace crédible d'un client ou d'un ancien salarié, une assignation à produire (subpoena) émanant d'une agence, ou une découverte interne qui rend une réclamation probable. À partir de ce moment, l'entreprise doit prendre des mesures raisonnables pour conserver les documents et données pertinents, et un avis écrit de conservation des preuves est le moyen habituel de démontrer qu'elle l'a fait.
+L'obligation de conserver les preuves naît dès que l'entreprise peut raisonnablement anticiper un procès ou une enquête des autorités, et non lorsque l'assignation arrive, et c'est à ce moment qu'un litigation hold (avis de conservation des preuves) doit être émis. Cet élément déclencheur survient souvent plus tôt qu'on ne le pense : une mise en demeure, une menace crédible d'un client ou d'un ancien salarié, une assignation à produire (subpoena) émanant d'une agence, ou une découverte interne qui rend une réclamation probable. À partir de ce moment, l'entreprise doit prendre des mesures raisonnables pour conserver les documents et données pertinents, et un avis écrit de conservation des preuves est le moyen habituel de démontrer qu'elle l'a fait.
 
-Les enjeux sont réels. En vertu de la règle 37(e) des Federal Rules of Civil Procedure, si des informations stockées électroniquement qui auraient dû être conservées sont perdues parce qu'une partie n'a pas pris de mesures raisonnables, le tribunal peut ordonner des mesures pour remédier au préjudice subi par l'autre partie. S'il constate que la partie a agi dans l'intention de priver l'autre partie de ces informations, il peut demander au jury de présumer que les informations perdues lui étaient défavorables, voire statuer directement contre elle. Les tribunaux des États appliquent leurs propres règles en matière de destruction de preuves (spoliation), avec des conséquences similaires. La conservation des preuves est l'une des premières questions que traite notre [équipe de contentieux commercial](/fr/practice-area/key-services/commercial-litigation-dispute-resolution) lorsqu'un client nous appelle au sujet d'un litige.
+Les enjeux sont réels. En vertu de la [règle 37(e) des Federal Rules of Civil Procedure](https://www.law.cornell.edu/rules/frcp/rule_37), si des informations stockées électroniquement qui auraient dû être conservées sont perdues parce qu'une partie n'a pas pris de mesures raisonnables, et ne peuvent être ni restaurées ni remplacées, le tribunal peut ordonner des mesures pour remédier au préjudice subi par l'autre partie. S'il constate que la partie a agi dans l'intention de priver l'autre partie de ces informations, il peut demander au jury de présumer que les informations perdues lui étaient défavorables, voire rejeter la demande ou rendre un jugement par défaut (default judgment). Les tribunaux des États appliquent leurs propres règles en matière de destruction de preuves (spoliation), et certaines sont plus strictes : [la loi de Virginie](https://law.lis.virginia.gov/vacode/title8.01/chapter13/section8.01-379.2:1/) couvre toutes les formes de preuve et permet les mesures les plus sévères également en cas de comportement téméraire (reckless). La conservation des preuves est l'une des premières questions de tout litige commercial, et notre [équipe de contentieux commercial](/fr/practice-area/key-services/commercial-litigation-dispute-resolution) peut vous aider à l'organiser.
 
 ## Ce qui déclenche l'obligation de conservation
 
-La question est de savoir si un litige est raisonnablement prévisible, au regard de ce que l'entreprise savait à l'époque. Les éléments déclencheurs courants sont notamment :
+La question est de savoir si un litige est raisonnablement prévisible, au regard de ce que l'entreprise savait, ou de ce dont elle avait été avertie, à l'époque. Les éléments déclencheurs courants sont notamment :
 
 - Une mise en demeure ou une lettre d'avocat menaçant d'une réclamation.
 - Une plainte interne formelle pour discrimination, harcèlement ou salaires, surtout si elle mentionne un avocat ou une agence.
@@ -72,7 +73,7 @@ Un litigation hold n'est pas non plus une raison de tout conserver indéfiniment
 
 La conservation des preuves avance en parallèle de l'examen du contrat et de l'évaluation de la réclamation. Si c'est vous qui envoyez la mise en demeure, émettez d'abord votre propre litigation hold ; notre article sur [le contenu d'une lettre de mise en demeure pour rupture de contrat](/fr/lettre-mise-en-demeure-rupture-contrat) traite de la lettre elle-même. Si le litige est né d'un problème interne, consultez [ce qu'il faut faire après avoir découvert un manquement à la conformité](/fr/manquement-conformite-entreprise-que-faire), car l'obligation de conservation peut naître pendant la revue interne. Les entreprises qui souhaitent une politique de conservation permanente et une procédure de litigation hold peuvent les mettre en place avec notre pratique de [gestion des risques et de conformité juridique](/fr/practice-area/key-services/risk-management-and-legal-compliance).
 
-Si votre entreprise a reçu une mise en demeure, une assignation à produire ou une menace de poursuites et doit mettre en place rapidement un litigation hold, Capitol Law Partners peut en définir la portée et guider votre équipe. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si votre entreprise a reçu une mise en demeure, une assignation à produire ou une menace de poursuites et doit mettre en place rapidement un litigation hold, une consultation à notre [bureau de Herndon, en Virginie](/fr/locations/herndon-va), permet d'en définir la portée et les premières étapes pour votre équipe. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

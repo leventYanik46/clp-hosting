@@ -12,6 +12,7 @@ image: /images/amerika-da-nasil-calisma-vizesi-alinir.jpeg
 imageWidth: 1024
 imageHeight: 684
 publishDate: 2025-12-21T20:59:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/what-is-the-m-1-visa-step-by-step
   description: >-
@@ -161,7 +162,7 @@ Form I-20 is a mandatory official document issued by the vocational institution.
 
 ## English Language Requirement
 
-Unlike the F-1 visa, English proficiency is a required condition for the M-1 visa.
+M-1 applicants need [enough English for the course](https://www.law.cornell.edu/cfr/text/22/41.61), unless the school offers the English lessons they need. The same rule applies to most F-1 students.
 
 Applicants must demonstrate sufficient English ability to:
 
@@ -175,7 +176,7 @@ Fluency is not required, but functional comprehension is expected.
 
 ## Visa Application Timeline
 
-* Applicants may apply up to 120 days before the program start date
+* Consulates differ on how early they accept an application, so check the embassy's own page
 * Entry to the U.S. is allowed up to 30 days before the program begins
 
 * Applications can be made:
@@ -228,7 +229,9 @@ During this grace period, individuals may prepare to depart the U.S.
 
   Cannot work
 
-  Children may attend school
+  Children may attend elementary and secondary school full time
+
+  Spouses and children may [study part time](https://www.law.cornell.edu/cfr/text/8/214.2) at a certified school
 
 
 * M-2 status duration matches the M-1 holder’s status
@@ -236,22 +239,22 @@ During this grace period, individuals may prepare to depart the U.S.
 
 ## Work Authorization Under M-1 Status
 
-The M-1 visa does not automatically grant work authorization.
+M-1 students may not work during the program, on campus or off.
 
-However, limited work opportunities may exist:
+The only exception is [practical training after the course](https://www.law.cornell.edu/cfr/text/8/214.2):
 
-* On-campus employment
+* It must be related to the vocational program
 
-* Work related to the vocational program
+* The school must recommend it, and USCIS must approve Form I-765 first
 
-* Strict hour and eligibility limitations apply
+* The application has to be filed before the program ends
 
 
 M-1 students:
 
 * Cannot work freely
 
-* Cannot participate in CPT or OPT programs
+* Cannot use CPT or OPT, which are F-1 programs
 
 * Are limited compared to F-1 students
 

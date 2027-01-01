@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/scales-and-laptop.jpg
 publishDate: 2026-09-11T10:05:57.941-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Conflito entre sócios: buyout, mediação ou tribunal"
   description: >-
@@ -22,7 +23,7 @@ seo:
 ---
 A maioria dos conflitos entre sócios termina de uma de três formas: um sócio compra a participação do outro (buyout), os sócios negociam uma separação ou a venda da empresa, ou um tribunal decide. Qual caminho é realista depende principalmente de documentos assinados muito antes de a briga começar: o acordo operacional (operating agreement) de uma LLC, o acordo de acionistas e o estatuto (bylaws) de uma corporation, ou o contrato de sociedade (partnership agreement). Antes que alguém troque senhas ou movimente dinheiro, leia esses documentos, porque agir fora deles é uma das formas mais rápidas de transformar um desentendimento em um processo que você perde.
 
-Nossos advogados de [contencioso comercial e resolução de disputas](/pt/practice-area/key-services/commercial-litigation-dispute-resolution) atuam em conflitos entre sócios, acionistas e membros de LLC, desde a primeira negociação até o julgamento. As mesmas perguntas surgem em quase todos os casos.
+Nossos advogados de [contencioso comercial e resolução de disputas](/pt/practice-area/key-services/commercial-litigation-dispute-resolution) atuam em conflitos entre sócios, acionistas e membros de LLC, desde a primeira negociação até o julgamento. Esses conflitos costumam girar em torno das mesmas perguntas.
 
 ## Comece pelos documentos societários
 
@@ -43,12 +44,12 @@ Na maioria das empresas de capital fechado, as pessoas que administram a empresa
 
 Os sócios também costumam ter o direito legal de examinar os livros e os registros da empresa para uma finalidade legítima. Se você foi impedido de acessar informações financeiras, um pedido escrito de acesso aos registros muitas vezes é o primeiro passo formal, e uma recusa pode fundamentar uma ordem judicial.
 
-As pretensões em um conflito entre sócios são de dois tipos. As pretensões diretas pertencem a você pessoalmente, como o descumprimento de uma obrigação de compra devida a você. As pretensões derivadas (derivative claims) pertencem à empresa, como no caso de um sócio que desvia recursos da empresa, e geralmente precisam ser propostas em nome da empresa, muitas vezes depois de primeiro exigir que a própria empresa aja. A distinção afeta quem recebe a indenização e quais etapas processuais vêm primeiro.
+As pretensões em um conflito entre sócios são de dois tipos. As pretensões diretas pertencem a você pessoalmente, como o descumprimento de uma obrigação de compra devida a você. As pretensões derivadas (derivative claims) pertencem à empresa, como no caso de um sócio que desvia recursos da empresa, e geralmente precisam ser propostas em nome da empresa, muitas vezes depois de primeiro exigir que a própria empresa aja. Em uma LLC da Virginia, isso significa uma exigência por escrito e, normalmente, [uma espera de 90 dias](https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1042/) antes de entrar com a ação. A distinção afeta quem recebe a indenização e quais etapas processuais vêm primeiro.
 
 ## Caminhos realistas para resolver um conflito entre sócios
 
 ### Compra negociada da participação
-É o resultado mais comum. A parte difícil é o preço. Chegar a um acordo sobre o método de avaliação e sobre um avaliador independente muitas vezes rende mais do que discutir um número. As condições de pagamento também importam: o vendedor que financia parte do preço quer garantias, e o comprador quer proteção contra passivos que apareçam depois.
+É um resultado comum. A parte difícil é o preço. Chegar a um acordo sobre o método de avaliação e sobre um avaliador independente muitas vezes rende mais do que discutir um número. As condições de pagamento também importam: o vendedor que financia parte do preço quer garantias, e o comprador quer proteção contra passivos que apareçam depois.
 
 ### Mediação
 Um mediador pode ser especialmente útil entre sócios, porque a história pessoal muitas vezes bloqueia uma negociação racional. Nosso artigo que compara [mediação e arbitragem em disputas empresariais](/pt/mediacao-ou-arbitragem-em-disputas-empresariais) explica como cada processo funciona.
@@ -57,7 +58,11 @@ Um mediador pode ser especialmente útil entre sócios, porque a história pesso
 Pretensões por violação de dever fiduciário, por descumprimento do acordo operacional ou de prestação de contas (accounting) podem ser propostas em juízo, ou em arbitragem se o acordo assim exigir. Muitos desses casos terminam em acordo quando a produção de provas (discovery) coloca os registros financeiros na mesa.
 
 ### Dissolução judicial
-Como último recurso, um sócio pode pedir a um tribunal que dissolva a empresa. As leis de LLC da Virginia, de Washington, DC, e de New York permitem que um tribunal determine a dissolução quando não for razoavelmente viável continuar o negócio de acordo com seus documentos societários, e as leis sobre corporations oferecem remédios semelhantes para impasse ou má conduta. Os tribunais tratam a dissolução como medida drástica, e a perspectiva dela muitas vezes empurra as partes para uma compra da participação.
+Como último recurso, um sócio pode pedir a um tribunal que dissolva a empresa. As leis de LLC da Virginia, de Washington, DC, e de New York permitem que um tribunal determine a dissolução quando não for razoavelmente viável continuar o negócio de acordo com seus documentos societários. Para uma LLC constituída na Virginia ou em New York, esse é o único fundamento. Em uma LLC de DC, um membro também pode acionar o tribunal quando quem controla a empresa age de forma ilegal ou fraudulenta, ou o oprime e prejudica diretamente, e o juiz [pode determinar um remédio diferente da dissolução](https://code.dccouncil.gov/us/dc/council/code/sections/29-807.01).
+
+As leis sobre corporations oferecem remédios semelhantes, com seus próprios limites mínimos. Em uma corporation de capital fechado constituída em DC ou na [Virginia](https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-747/), qualquer acionista pode pedir a dissolução por impasse, opressão ou dilapidação de ativos. Em New York são necessários [20 por cento dos votos](https://www.nysenate.gov/legislation/laws/BSC/1104-A) em caso de opressão ou dilapidação e, em geral, metade em caso de impasse. A empresa ou os demais sócios normalmente podem responder a um pedido por opressão optando por comprar suas ações pelo valor justo (fair value), por isso só entre com o pedido se você puder aceitar que comprem a sua parte.
+
+Os tribunais tratam a dissolução como medida drástica, e a perspectiva dela muitas vezes empurra as partes para uma compra da participação.
 
 ## Proteja o negócio enquanto resolve o conflito
 
@@ -65,7 +70,7 @@ Os conflitos podem destruir o valor pelo qual os dois sócios estão brigando. C
 
 O momento também importa. As pretensões contra um sócio estão sujeitas a prazos prescricionais, e esperar que a relação melhore pode custar seus remédios jurídicos. Uma breve revisão dos seus acordos e dos fatos logo no início geralmente esclarece qual caminho faz sentido.
 
-Se você está em conflito com um sócio e quer entender suas opções antes de agir, a Capitol Law Partners pode revisar seus acordos e traçar um caminho para a solução. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está em conflito com um sócio e quer entender suas opções antes de agir, uma consulta no nosso escritório de [New York](/pt/locations/new-york) ou de [Washington, DC](/pt/locations/washington-dc) pode abranger seus acordos e os caminhos realistas para uma solução. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

@@ -7,6 +7,7 @@ image: /images/clp-kullanılmamış.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-09-06T15:02:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/j-1-visa-exchange-visitor-program-update-2025
   description: >-
@@ -42,7 +43,7 @@ Sponsorship is an important element of the J-1 visa. Independent applications ar
 
 
 
-Applicants must also register with SEVIS (Student and Exchange Visitor Information System) and pay the I-901 fee ($220) to ensure compliance. 
+Applicants must also register with SEVIS (Student and Exchange Visitor Information System) and pay the I-901 fee to ensure compliance. 
 
 SEVIS is an electronic tracking system used by the U.S. government to monitor all exchange visitors. 
 

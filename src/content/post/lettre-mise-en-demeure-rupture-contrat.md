@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-07T14:45:42.069-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mise en demeure pour rupture de contrat : que mentionner"
   description: >-
@@ -53,19 +54,19 @@ Une structure claire fonctionne le mieux :
 
 ## Ce qu'il faut laisser de côté
 
-L'exagération vous nuit plus tard. Ne réclamez pas un préjudice que vous ne pouvez pas justifier, n'accusez pas l'autre partie de fraude sans fondement et ne la menacez pas de poursuites pénales pour obtenir un paiement ; dans de nombreuses juridictions, les règles déontologiques interdisent cette tactique aux avocats, et elle peut engager la responsabilité de l'expéditeur. Évitez tout aveu sur vos propres difficultés d'exécution.
+L'exagération vous nuit plus tard. Ne réclamez pas un préjudice que vous ne pouvez pas justifier, n'accusez pas l'autre partie de fraude sans fondement et ne la menacez pas de poursuites pénales pour obtenir un paiement ; dans de nombreuses juridictions, les règles déontologiques limitent le recours des avocats à cette tactique, et la menace peut constituer en elle-même une infraction pénale, par exemple [un chantage (blackmail) à DC](https://code.dccouncil.gov/us/dc/council/code/sections/22-3252) ou une extorsion à New York. Évitez tout aveu sur vos propres difficultés d'exécution.
 
-Si vous souhaitez proposer un montant de compromis, envisagez de le faire dans une communication transactionnelle distincte. La règle 408 des Federal Rules of Evidence et les règles étatiques similaires écartent en général les offres transactionnelles des débats lorsqu'elles sont produites pour établir la responsabilité ou le montant d'une réclamation, mais elles ne protègent pas les faits sous-jacents au seul motif qu'ils figurent dans une lettre transactionnelle.
+Si vous souhaitez proposer un montant de compromis, envisagez de le faire dans une communication transactionnelle distincte. La règle 408 des Federal Rules of Evidence et les règles étatiques similaires écartent en général les offres transactionnelles des débats lorsqu'elles sont produites pour établir la responsabilité ou le montant d'une réclamation contestée, mais elles ne protègent pas les faits sous-jacents au seul motif qu'ils figurent dans une lettre transactionnelle.
 
 ## Surveillez le délai de prescription
 
 Une mise en demeure n'interrompt pas le délai de prescription (statute of limitations). Si la date limite pour agir approche, vous devrez peut-être introduire l'action d'abord et négocier ensuite. Dans les juridictions où intervient le cabinet, les délais généraux applicables à la rupture de contrat sont les suivants :
 
-- Virginie : cinq ans pour un contrat écrit et trois ans pour un contrat non écrit.
-- Washington, DC : trois ans.
-- New York : six ans.
+- Virginie : [cinq ans](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) si le contrat est écrit et signé par la partie que vous voulez poursuivre (ou par son représentant), et trois ans s'il n'est pas écrit ou si cette partie ne l'a pas signé.
+- Washington, DC : [trois ans](https://code.dccouncil.gov/us/dc/council/code/sections/12-301), ou 12 ans si le contrat est revêtu d'un sceau (under seal).
+- New York : [six ans](https://www.nysenate.gov/legislation/laws/CVP/213), mais une demande née ailleurs doit généralement aussi être dans les délais là-bas, sauf si elle est née au profit d'un résident de New York.
 
-Les contrats de vente de marchandises relèvent généralement du délai de quatre ans prévu par l'Uniform Commercial Code, et certains contrats raccourcissent le délai pour agir. Le point de départ du délai peut aussi être contesté. Considérez ces chiffres comme une première indication et vérifiez la règle applicable à votre contrat.
+Les contrats de vente de marchandises relèvent généralement du délai de quatre ans prévu par l'Uniform Commercial Code, et certains contrats raccourcissent le délai pour agir. Le délai court normalement à compter du manquement, et non du jour où vous le découvrez, même si la date exacte peut être contestée. Considérez ces chiffres comme une première indication et vérifiez la règle applicable à votre contrat.
 
 ## Ce qui se passe après l'envoi
 
@@ -75,7 +76,7 @@ Avant de passer à l'étape suivante, mettez de l'ordre dans vos propres affaire
 
 Parfois, la lettre n'est pas la bonne première étape. Si la relation a de la valeur, un appel entre décideurs peut régler la question plus vite, la lettre étant gardée en réserve. Si l'autre partie risque de déplacer des actifs ou de détruire des preuves, l'avocat peut conseiller de saisir directement le tribunal.
 
-Si une autre entreprise n'a pas respecté le contrat qui vous lie et que vous souhaitez une mise en demeure qui protège votre position, Capitol Law Partners peut examiner le contrat et la rédiger avec vous. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si une autre entreprise n'a pas respecté le contrat qui vous lie et que vous souhaitez une mise en demeure qui protège votre position, une consultation à notre bureau de [Washington, DC](/fr/locations/washington-dc) ou de [Herndon, en Virginie](/fr/locations/herndon-va), permet d'examiner le contrat, le délai pour agir et la rédaction de la lettre. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

@@ -11,6 +11,7 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/globe-on-suitcase.jpg
 publishDate: 2026-09-09T15:26:14.550-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "¿Cuánto tiempo puede estar fuera de EE. UU. con green card?"
   description: >-
@@ -34,7 +35,7 @@ Los días son evidencia, no la prueba en sí. El abandono depende de si usted sa
 
 ## Lo que puede hacer la CBP en el aeropuerto
 
-Un oficial que sospecha abandono puede interrogarlo, examinar su teléfono y sus documentos y pedirle que firme el Formulario I-407, el registro de abandono del estatus de residente permanente legal. Firmarlo es voluntario. Usted tiene derecho a negarse, conservar su tarjeta y pedir que lo vea un juez de inmigración. Si se niega, la CBP puede admitirlo de todos modos, o puede emitir un Aviso de Comparecencia (Notice to Appear) y dejarlo entrar a la espera de una audiencia. Solo un juez de inmigración puede determinar que usted abandonó su residencia, y en esa audiencia el gobierno tiene la carga de probar el abandono con evidencia clara, inequívoca y convincente. Los residentes que firman el I-407 bajo presión renuncian a esa protección en unos segundos. Si le entregan el formulario, pida tiempo y comuníquese con nuestro equipo de [defensa contra la deportación](/es/practice-area/key-services/removal-defense) antes de la audiencia.
+Un oficial que sospecha abandono puede interrogarlo, examinar su teléfono y sus documentos y pedirle que firme el Formulario I-407, el registro de abandono del estatus de residente permanente legal. Firmarlo es voluntario. Usted tiene derecho a negarse, conservar su tarjeta y pedir que lo vea un juez de inmigración. Si se niega, la CBP puede admitirlo de todos modos, o puede emitir un Aviso de Comparecencia (Notice to Appear) y dejarlo entrar a la espera de una audiencia. El juez decide entonces si usted abandonó su residencia, y en esa audiencia el gobierno tiene la carga de probar el abandono con evidencia clara y convincente. Los residentes que firman el I-407 bajo presión renuncian a esa protección en unos segundos. Si le entregan el formulario, pida tiempo y comuníquese con nuestro equipo de [defensa contra la deportación](/es/practice-area/key-services/removal-defense) antes de la audiencia.
 
 ## La trampa de los impuestos
 

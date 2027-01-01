@@ -11,6 +11,7 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/globe-on-suitcase.jpg
 publishDate: 2026-09-09T15:26:14.550-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green card : combien de temps rester à l'étranger ?"
   description: >-
@@ -34,7 +35,7 @@ Le nombre de jours est un élément de preuve, pas le critère. L'abandon dépen
 
 ## Ce que le CBP peut faire à l'aéroport
 
-Un agent qui soupçonne un abandon peut vous interroger, examiner votre téléphone et vos documents, et vous demander de signer le formulaire I-407, la déclaration d'abandon du statut de résident permanent légal. La signature est volontaire. Vous avez le droit de refuser, de garder votre carte et de demander à comparaître devant un juge de l'immigration. Si vous refusez, le CBP peut tout de même vous admettre, ou vous délivrer une convocation devant le juge de l'immigration (Notice to Appear) et vous laisser entrer en attendant l'audience. Seul un juge de l'immigration peut constater que vous avez abandonné votre résidence, et lors de cette audience, c'est au gouvernement qu'il incombe de prouver l'abandon par des preuves claires, sans équivoque et convaincantes. Les résidents qui signent l'I-407 sous la pression abandonnent cette protection en quelques secondes. Si l'on vous présente ce formulaire, demandez du temps et contactez notre équipe de [défense contre l'expulsion](/fr/practice-area/key-services/removal-defense) avant l'audience.
+Un agent qui soupçonne un abandon peut vous interroger, examiner votre téléphone et vos documents, et vous demander de signer le formulaire I-407, la déclaration d'abandon du statut de résident permanent légal. La signature est volontaire. Vous avez le droit de refuser, de garder votre carte et de demander à comparaître devant un juge de l'immigration. Si vous refusez, le CBP peut tout de même vous admettre, ou vous délivrer une convocation devant le juge de l'immigration (Notice to Appear) et vous laisser entrer en attendant l'audience. Le juge décide alors si vous avez abandonné votre résidence, et lors de cette audience, c'est au gouvernement qu'il incombe de prouver l'abandon par des preuves claires et convaincantes. Les résidents qui signent l'I-407 sous la pression abandonnent cette protection en quelques secondes. Si l'on vous présente ce formulaire, demandez du temps et contactez notre équipe de [défense contre l'expulsion](/fr/practice-area/key-services/removal-defense) avant l'audience.
 
 ## Le piège fiscal
 

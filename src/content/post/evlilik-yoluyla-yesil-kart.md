@@ -1,7 +1,7 @@
 ---
 title: "Evlilik Yoluyla Green Card: Başvurudan Mülakata Tüm Süreç"
 excerpt: >-
-  Evlilik bazlı green card başvurusunun I-130 dosyalamasından USCIS mülakatına kadar adım adım rehberi.
+  ABD vatandaşının veya green card sahibinin eşi için evlilik yoluyla green card: hangi yol uygun, hangi formlar gerekir, mülakatta ne sorulur ve seyahat neden riskli olabilir.
 category: Immigration Law
 lang: tr
 tags:
@@ -13,72 +13,92 @@ updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/evlilik-yoluyla-yesil-kart
   description: >-
-    Evlilik bazlı green card başvurusunun adım adım süreci, eşzamanlı dosyalama, mülakat hazırlığı, seyahat kuralları ve yaygın RFE'ler.
+    Evlilik yoluyla green card nasıl alınır: vatandaş ve green card sahibi eşleri için yollar, I-130 ve I-485, mülakat, seyahat kuralı ve şartlı kart.
   title: "Evlilik Yoluyla Green Card: Başvuru Rehberi"
 seo:
   description: >-
-    Evlilik bazlı green card başvurusunun adım adım süreci, eşzamanlı dosyalama, mülakat hazırlığı, seyahat kuralları ve yaygın RFE'ler.
+    Evlilik yoluyla green card nasıl alınır: vatandaş ve green card sahibi eşleri için yollar, I-130 ve I-485, mülakat, seyahat kuralı ve şartlı kart.
   canonicalOverride: https://capitollawpartners.com/tr/evlilik-yoluyla-yesil-kart
   title: "Evlilik Yoluyla Green Card: Başvuru Rehberi"
 ---
-## Evlilik Bazlı Green Card Süreci
+Bir ABD vatandaşıyla veya yasal daimi oturum sahibiyle (green card sahibi) evliyseniz, eşiniz sizin için Form I-130 dilekçesi vererek evlilik yoluyla green card (yeşil kart) sürecini başlatabilir. Sonraki adımları iki şey belirler: eşinizin vatandaş olup olmadığı ve sizin nerede bulunduğunuz. ABD'ye denetimden geçerek girmiş ve halen ABD'de olan bir vatandaş eşi genellikle ülkeden ayrılmadan başvurabilir. Yurt dışındaki eş ise süreci bir ABD konsolosluğunda tamamlar.
 
-Bir ABD vatandaşı veya yasal daimi sakinle (LPR) evliyseniz, bu ilişkiye dayalı olarak green card başvurusunda bulunabilirsiniz. Süreç, eşinizin vatandaş mı yoksa LPR mi olduğuna ve ABD'de bulunup bulunmadığınıza göre farklılık gösterir.
+## Hangi yol size uygun?
 
-ABD vatandaşlarının ABD'de yasal statüyle bulunan eşleri için en hızlı yol eşzamanlı dosyalamadır: I-130 (dilekçe) ve I-485 (statü düzeltmesi) formlarını aynı anda göndermek. Bu, I-130 onayını bekleyip sonra I-485 dosyalama gecikmesini ortadan kaldırır.
+| Durumunuz | Genel yol | Önce neye bakılır? |
+|---|---|---|
+| Eşiniz ABD vatandaşı; siz ABD'desiniz ve denetimden geçerek veya şartlı giriş izniyle (parole) girdiniz | I-130 ve I-485 birlikte sunulabilir | Giriş kaydınız ve statü geçmişiniz |
+| Eşiniz ABD vatandaşı; siz yurt dışındasınız | I-130 onayı, ardından konsoloslukta göçmen vizesi | Önceki ABD seyahatleriniz, vatandaşlığınız |
+| Eşiniz green card sahibi | I-130, ardından vize numarası için sıra (F2A kategorisi) | Öncelik tarihi; ABD'deyseniz yasal statünüz |
+| ABD'ye denetimden geçmeden girdiniz | Genellikle ABD içinden başvuru yapılamaz | Ülkeden ayrılmadan önce giriş yasakları |
 
-## Eşzamanlı Dosyalama: I-130 ve I-485 Birlikte
+Son satırdaysanız hiçbir adım atmadan, özellikle de ülkeden ayrılmadan önce bir avukatla görüşün. [Evlilik yoluyla green card](/tr/practice-area/key-services/marriage-based-green-card) sayfamız bu durumu ve istisnaları anlatır.
 
-Eşzamanlı dosyalama, yararlanıcı ABD vatandaşının eşi olduğunda ve fiziksel olarak ABD'de bulunduğunda kullanılabilir. Her iki formu birlikte gönderdiğinizde, USCIS bunları tek bir paket olarak işler. I-130 ve I-485 ile birlikte I-765 (çalışma izni) ve I-131 (seyahat belgesi) formlarını da aynı anda dosyalayabilirsiniz. Şartları karşılamak onayı garanti etmez, çünkü onay takdire bağlıdır: [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) statü düzeltmesini olağanüstü bir imkân olarak niteler; memur aile bağlarınızı ve statü geçmişinizi birlikte değerlendirir (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor).
+Her yolda evliliğin yapıldığı yerde hukuken geçerli olması ve önceki evliliklerin hukuken sona ermiş olması gerekir. Dilekçeye resmî makamların düzenlediği evlilik belgesi eklenir; yalnızca dinî nikâhınız varsa başvurudan önce bunu avukatınıza söyleyin.
 
-Çalışma izni (EAD) ve seyahat belgesi (Advance Parole) özellikle yararlıdır, çünkü onaylandıktan sonra, green card başvurunuz beklemedeyken yasal olarak çalışmanıza ve başvurunuz düşmeden yurt dışına çıkmanıza olanak tanır. Advance Parole onaylanmadan ABD'den ayrılmanın I-485 başvurunuzun terk edilmesine yol açabileceğini unutmayın. Advance Parole, geçmişte 180 günden uzun süre yasal statüsü olmadan kalmış bir eşi ise korumaz: 14 Ağustos 2026'dan bu yana ülkeden ayrılmak, [Advance Parole olsa bile üç veya on yıllık giriş yasağını başlatabilir](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility). Böyle bir süreniz varsa her seyahatten önce bir avukatla görüşün.
+## ABD içinden başvuru: hangi formlar gerekir?
 
-## Neler Dosyalanır ve Maliyetler
+Vatandaşın eşi yakın akraba (immediate relative) sayılır. Yıllık kota olmadığı için I-130 ile statü düzeltme başvurusu (adjustment of status, Form I-485) aynı pakette verilebilir:
 
-Temel paket şunları içerir:
+- **Form I-130 ve I-130A:** evlilik belgesi, eşinizin vatandaşlık kanıtı, varsa önceki evliliklerin sona erdiğini gösteren belgeler ve evliliğin gerçek olduğuna dair deliller.
+- **Form I-485:** pasaportunuz, I-94 giriş kaydınız, doğum belgeniz ve fotoğraflarınız.
+- **Form I-864 (mali destek taahhüdü):** eşinizin hane gelirinin Federal Yoksulluk Sınırı'nın en az yüzde 125'i (aktif görevdeki askerler için yüzde 100'ü) olduğunu gösteren belgeler. Gelir yetmezse ortak bir sponsor ayrı bir I-864 verebilir. Gelir şartını karşılamak, kamu yükü (public charge) değerlendirmesini tek başına çözmez.
+- **Form I-693 (sağlık muayenesi):** I-485 ile birlikte verilir; eksikse USCIS başvuruyu işleme almadan geri çevirebilir.
+- **Form I-765 ve I-131:** isterseniz çalışma izni ve advance parole (seyahat izni) için.
 
-Dosyalama ücreti ile I-130, evlilik cüzdanının kopyası, dilekçe sahibinin vatandaşlık kanıtı (pasaport, vatandaşlık belgesi veya doğum belgesi) ve evliliğin gerçek olduğuna dair kanıtlar.
+I-765 ve I-131 için ayrıca ücret ödenir. Yanlış ücretle gelen form geri çevrilir; güncel tutarlar [USCIS ücret tablosundadır](https://www.uscis.gov/g-1055). I-130 ve I-485'in posta adresleri Aralık 2026'da değişti; göndermeden önce her formun USCIS sayfasındaki adresi kontrol edin. Paketin sırasını [evlilik yoluyla statü düzeltmesi adımları](/tr/evlilik-yoluyla-statu-duzenlemesi-adimlari) yazımızda tek tek anlatıyoruz.
 
-Dosyalama ücreti ile I-485. I-485 ücreti biyometrik işlemleri kapsar. Ayrıca I-693 formunda tamamlanmış sağlık muayenesi, vesikalık fotoğraflar ve göçmenlik geçmişi belgelerinizin kopyaları (I-94, vize damgaları, önceki dilekçeler) gereklidir.
+### Şartları karşılamak onay için yeterli mi?
 
-I-864 Mali Destek Taahhütnamesi, dilekçe sahibi eşin gelir eşiğini karşıladığını göstermek için zorunludur (genellikle hane büyüklüğü için federal yoksulluk sınırının %125'i). Dilekçe sahibi eşiği karşılamıyorsa, ortak sponsor imza atabilir.
+Hayır, onay takdire bağlıdır. Denetimden geçerek girmiş bir vatandaş eşinin vize süresini aşmış olması başvuruya engel değildir, ama aleyhe değerlendirilebilir: [USCIS'in Mayıs 2026 tarihli genelgesi](https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf) statü düzeltmeyi olağanüstü bir imkân olarak niteler (genelgeye karşı açılan dava Aralık 2026 itibarıyla sürüyor). Ayrıntılar [vize süresi aşımından sonra evlilik](/tr/vize-suresi-asildiktan-sonra-evlilikle-green-card) yazımızda.
 
-## Gerçek Evlilik Kanıtları
+I-130 dilekçesi, onaylansa bile size statü vermez ve [sınır dışı edilmenizi engellemez](https://www.uscis.gov/policy-manual/volume-6-part-b-chapter-5). Başvurunuz reddedilir ve yasal statünüz kalmazsa dosyanız göçmenlik mahkemesine gidebilir. Denetimsiz giriş, ESTA ile giriş, eski bir sınır dışı etme kararı, tutuklanma veya geçmişte yanlış beyan varsa ya da halen mahkemede dosyanız bulunuyorsa, formları göndermeden önce bir avukata danışın.
 
-USCIS evliliğin gerçek olup olmadığını dikkatle inceler. Güçlü kanıtlar arasında ortak banka hesapları, ortak kira sözleşmesi veya mortgage, ortak fatura hesapları, ortak vergi beyannameleri, her iki eşi kapsayan sağlık sigortası ve zaman içindeki birlikte çekilmiş fotoğraflar yer alır. Varsa, ortak çocukların doğum belgeleri en güçlü kanıtlar arasındadır.
+## Başvuru beklerken çalışabilir ve seyahat edebilir misiniz?
 
-Yakın zamanda evlendiyseniz veya henüz kapsamlı ortak mali kayıtlarınız yoksa, diğer kanıtlarla destekleyin: iletişim kayıtları, birlikte seyahat, ilişkiyi doğrulayabilecek arkadaş ve aile üyelerinden yeminli beyanlar.
+Başka bir çalışma yetkiniz yoksa çalışma izni verilene kadar çalışamazsınız. Seyahatte ise iki ayrı tehlike vardır:
 
-## Mülakat
+- **Başvurunun düşmesi.** Advance parole onaylanmadan ABD'den ayrılırsanız genellikle I-485 başvurunuzdan vazgeçmiş sayılırsınız. Geçerli H-1B, L, K-3 ve V statüsündekiler için istisnalar vardır.
+- **Giriş yasağı.** Advance parole sizi yasa dışı bulunma (unlawful presence) yasaklarından korumaz. 14 Ağustos 2026'dan bu yana, 180 günden fazla yasa dışı bulunmanın ardından ülkeden ayrılmak [advance parole olsa bile](https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility) üç yıllık, bir yıl veya daha uzun yasa dışı bulunmada ise on yıllık giriş yasağını başlatır.
 
-USCIS biyometrik işlemleri tamamlayıp başvuruyu inceledikten sonra yerel ofiste mülakat planlar. Her iki eşin de katılması gerekir. Memur, evliliğin gerçek olduğunu doğrulamak için sorular sorar: nasıl tanıştınız, günlük rutininiz, birbirinizin aileleri hakkında bilgiler, yaşam düzeni ve gelecek planları.
+Geçmişte yasal statünüz olmadan 180 günden uzun kaldıysanız, bilet almadan önce bir avukatla görüşün.
 
-Yaygın sorular: Ne zaman ve nerede tanıştınız? Düğüne kim katıldı? Geçen hafta sonu ne yaptınız? Eşiniz yatağın hangi tarafında uyur? Ton memura göre değişir, ancak amaç her iki eşin yanıtları arasında tutarlılıktır.
+## Yurt dışındaki eş için süreç nasıl işler?
 
-Başvuruyla sunulan tüm belgelerin asıllarını ve devam eden ilişkinin yeni kanıtlarını (güncel fotoğraflar, yeni ortak hesaplar, güncellenmiş vergi beyannameleri) getirin.
+USCIS I-130'u onaylarsa dosyayı Ulusal Vize Merkezi'ne (NVC) gönderir. NVC, DS-260 başvurusunu, nüfus belgelerini ve mali destek taahhüdünü toplar; ardından konsoloslukta mülakat yapılır. Vize verilirse ABD'ye daimi oturum sahibi olarak giriş yaparsınız; I-485 gerekmez.
 
-## Evlilik Davalarında Yaygın Ek Kanıt Talepleri (RFE)
+İki güncel engel var. Ağustos 2026'dan bu yana birçok göçmen vizesi mülakatı gecikiyor. Ayrıca [10998 sayılı Başkanlık Bildirisi](https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm), listelediği ülkelerin vatandaşları için göçmen vizelerinin çoğunu askıya alıyor ve vatandaş eşlerine genel bir istisna tanımıyor. Bildirinin Aralık 2025 tarihli metninde Türkiye yok; liste değişebileceği için güncel durumu kontrol edin.
 
-RFE'ler yaygındır ve ret anlamına gelmez. Ancak RFE garanti değildir: USCIS, 5 Ağustos 2026'dan bu yana [zorunlu bir belge eksikse önce sormadan ret kararı verebilir](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards); bu nedenle paketi eksiksiz gönderin. Tipik RFE'ler şunları ister:
+Green card başvurusunu ABD'de yapma planıyla turist vizesiyle gelmek çözüm değildir: giriş amacını yanlış beyan etmek kalıcı sonuçlar doğurabilir. İki yolu [statü düzeltmesi mi, konsolosluk süreci mi](/tr/es-icin-statu-duzenlemesi-mi-konsolosluk-mu) yazımızda karşılaştırdık. Henüz evlenmediyseniz [K-1 nişanlı vizesi](/tr/practice-area/key-services/k-1-fiance-visa) de bir seçenek olabilir.
 
-Özellikle çiftin sınırlı ortak mali bağları varsa ek gerçek evlilik kanıtı. Eksik veya süresi dolmuş sağlık muayenesi sonuçları. I-864 için dilekçe sahibinin gelirinin yetersiz olması. Uygun çevirileriyle birlikte eksik resmi belgeler.
+## Eşiniz green card sahibiyse ne değişir?
 
-RFE'lere bildirimde yazan süre içinde yanıt verin; standart bir süre yoktur, süre en fazla 12 haftadır. Geç veya eksik yanıtlar ret ile sonuçlanabilir.
+F2A tercih kategorisine girersiniz ve vize numarası için sıra beklersiniz. I-130'un verildiği tarih öncelik tarihiniz olur; her ay yayımlanan Vize Bülteni (Visa Bulletin) sıranın size gelip gelmediğini gösterir. ABD içinden başvuracaksanız genellikle yasal statünüzü de korumuş olmanız gerekir. Bekleyen bir I-130 bu statünün yerine geçmez.
 
-## Koşullu ve Kalıcı Oturma İzni
+Eşiniz bu arada vatandaş olursa, geçerli dilekçeniz vatandaşlık tarihinden itibaren [yakın akraba dilekçesine dönüşür](https://www.law.cornell.edu/cfr/text/8/204.2). Çocuğunuz varsa dikkat: F2A dosyasında sizinle birlikte ilerleyen çocuk, yakın akraba dosyasında kendi I-130 dilekçesine ihtiyaç duyar.
 
-Green card onaylandığında evliliğiniz iki yıldan kısaysa, iki yıl geçerli koşullu oturma izni alırsınız. İki yıllık süre dolmadan I-751 formu ile koşulların kaldırılması başvurusu yapmanız gerekir. Hâlâ evliyseniz, eşinizle birlikte ortak başvuru yaparsınız. Boşandıysanız, evliliğin iyi niyetle yapıldığını gösteren bir muafiyetle başvurabilirsiniz.
+## Evliliğin gerçek olduğu nasıl kanıtlanır?
 
-Onay tarihinde evlilik iki yıldan eskiyse, standart 10 yıllık green card alırsınız.
+USCIS, göçmenlik hakkı almak için değil, birlikte yaşamak için evlendiğinizi görmek ister. Ortak kira sözleşmesi veya tapu, birlikte kullanılan banka hesapları, ortak vergi beyannamesi, birbirinizi kapsayan sigortalar ve varsa çocuklarınızın doğum belgeleri güçlü delillerdir. Yeni evliyseniz yazışmalar, seyahat kayıtları, farklı tarihlerden fotoğraflar ve sizi çift olarak tanıyanların yeminli beyanları dosyayı destekler. Türkçe belgelere, çevirmenin doğruluğunu onayladığı tam bir İngilizce çeviri ekleyin. Daha fazlası [gerçek evlilik kanıtları](/tr/uscis-icin-gercek-evlilik-kanitlari) yazımızda.
 
-## LPR Eşi Davaları: Farklı Bir Süre
+Delilleri baştan gönderin. USCIS, 5 Ağustos 2026'dan bu yana [zorunlu bir belge eksikse önce sormadan ret kararı verebilir](https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards). Ek delil talebi (Request for Evidence, RFE) gelirse bildirimde yazan tarihe uyun; süre en fazla 12 haftadır ve uzatılmaz.
 
-Eşiniz vatandaş yerine LPR ise, F2A tercih kategorisine girersiniz. Bu, vize müsaitliğine bağlı bir bekleme süresi olduğu anlamına gelir. Bekleme süresi doğum ülkenize göre değişir ve her ay yayımlanan Vize Bülteni'nden (Visa Bulletin) takip edilir.
+Göçmenlik amacıyla sahte evlilik yaptığı veya buna teşebbüs ettiği tespit edilen kişi için, işe dayalı olanlar dahil, sonraki göçmen dilekçeleri onaylanmaz.
 
-Bu durumdaki birçok çift, LPR eşin vatandaşlık başvurusu yapmasını tercih eder. Eş vatandaş olduğunda, yararlanıcı yakın akraba kategorisine geçer ve vize numarası beklemeden devam edebilir.
+## Evlilik mülakatında neler sorulur?
 
-Evlilik bazlı green card başvurusu planlıyorsanız ve seçeneklerinizi anlamak istiyorsanız, [Capitol Law Partners ile görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+ABD içinden yapılan başvurularda USCIS genellikle her iki eşi de mülakata çağırır. Memur formlardaki bilgileri teyit eder ve ortak hayatınızı sorar: nasıl tanıştınız, düğüne kimler katıldı, evinizin düzeni nasıl, geçen hafta sonu ne yaptınız? Şüphe duyarsa eşleri ayrı ayrı dinleyebilir. Hatırlamadığınız bir şeyi tahmin etmeyin, hatırlamadığınızı söyleyin. Belgelerin asıllarını ve başvurudan sonra oluşan yeni delilleri götürün. Avukatınız da mülakata katılabilir.
 
-*Bu makale yalnızca bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Göçmenlik yasaları ve prosedürleri sık sık değişmektedir. Durumunuza özel rehberlik için nitelikli bir göçmenlik avukatıyla görüşün.*
+## Kart iki yıllık mı, on yıllık mı olur?
 
-*Bireyler, aileler ve işletme sahipleri için net tavsiyeler.*
+Daimi oturum hakkını aldığınız gün evliliğiniz iki yıldan kısaysa iki yıllık şartlı green card, iki yıl veya daha uzunsa on yıllık kart alırsınız. Şartlı kartta, süre dolmadan önceki 90 gün içinde eşinizle birlikte Form I-751 vermeniz gerekir; vermezseniz statünüz sona erer.
+
+Varsayımsal bir örnek: 10 Mart 2025'te evlenen bir çiftin başvurusu 1 Şubat 2027'de onaylanırsa evlilik henüz iki yılını doldurmamıştır. Kart 1 Şubat 2029'da biter ve I-751 dönemi Kasım 2028'in başında açılır. Onay 10 Mart 2027'de veya daha sonra gelseydi kart on yıllık olurdu.
+
+Boşanmanız kesinleştiyse, eşiniz vefat ettiyse veya eşinizden şiddet gördüyseniz tek başınıza başvurabilirsiniz. Koşulları [I-751 ne zaman sunulur](/tr/i-751-sartlarin-kaldirilmasi-basvuru-zamani) yazımızda bulursunuz.
+
+Hangi yolun size uyduğunu ve dosyanızda önce neyin çözülmesi gerektiğini konuşmak için [görüşme planlayın](/tr/schedule).
+
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
+
+*Bu konuda yardıma mı ihtiyacınız var? [Evlilik yoluyla green card](/tr/practice-area/key-services/marriage-based-green-card) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

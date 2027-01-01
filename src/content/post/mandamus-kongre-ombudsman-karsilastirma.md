@@ -10,6 +10,7 @@ tags:
   - Immigration
 image: /images/mandamus-kongre-ombudsman-karsilastirma.jpg
 publishDate: 2026-10-23T12:00:06.730-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/mandamus-kongre-ombudsman-karsilastirma
   description: >-
@@ -55,7 +56,7 @@ Mandamus eylemi, 28 U.S.C. Bölüm 1361 kapsamında bir hâkimden USCIS'e davan�
 
 **Nasıl çalışır:** Avukat, USCIS yetkililerini davalı olarak adlandıran şikâyeti hazırlar ve federal bölge mahkemesinde dosyalar. Hükümetin yanıt vermesi için 60 günü vardır. Birçok davada, dosyalamanın kendisi USCIS'i dava ilerlemeden önce başvuru üzerinde harekete geçmeye yönlendirir.
 
-**Artıları:** Gerçek yaptırım gücüne sahip tek seçenek. Karar üretmede en yüksek başarı oranına sahiptir. "Roket etkisi" birçok davanın aylar değil haftalar içinde çözüldüğü anlamına gelir.
+**Artıları:** Gerçek yaptırım gücüne sahip tek seçenek. Mahkeme, kurumun makul sürede karar vermesine hükmedebilir; ancak hangi kararın verileceğini belirlemez ve sonuç için bir süre garanti edilemez.
 
 **Eksileri:** Maliyetlidir: avukatlık ücretleri artı mahkeme dosyalama ücretleri. Federal dava deneyimi olan avukat gerektirir. Olumlu bir karar değil, yalnızca karar verilmesini garanti eder.
 

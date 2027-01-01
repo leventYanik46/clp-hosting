@@ -11,6 +11,7 @@ tags:
   - Exchange Visitor
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-29T13:55:13.689-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "J-1'den H-1B'ye Statü Değişikliği: Zamanlama ve Engeller"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     J-1'den H-1B'ye statü değişikliği: 212(e) engeli, 30 günlük ek süre tuzağı, kota kaydı zamanlaması ve konsolosluk yolunun ne zaman daha iyi olduğu.
 ---
-J-1'den H-1B'ye statü değişikliğini (change of status) Amerika Birleşik Devletleri içinden yapabilirsiniz, ancak yalnızca iki koşul sağlanıyorsa: iki yıllık ülkeye dönüş şartına (two-year home residency requirement) tabi değilseniz (ya da onaylanmış bir muafiyetiniz varsa) ve USCIS'in dilekçe hakkında karar verdiği gün J-1 statünüz hâlâ geçerliyse. İkinci koşul, birincisinden daha fazla kişiyi zor durumda bırakır. Haziranda sona eren bir J-1 programı ile 1 Ekim'de başlayan bir H-1B, 30 günlük ek sürenin (grace period) kapsamadığı bir boşluk bırakır ve USCIS, karar verildiği anda statü dışında olan birinin statü değişikliğini onaylamaz.
+J-1'den H-1B'ye statü değişikliğini (change of status) Amerika Birleşik Devletleri içinden yapabilirsiniz, ancak yalnızca iki koşul sağlanıyorsa: iki yıllık ülkeye dönüş şartına (two-year home residency requirement) tabi değilseniz (ya da onaylanmış bir muafiyetiniz varsa) ve J-1 statünüz [dilekçe sunulduğunda sona ermemişse](https://www.law.cornell.edu/cfr/text/8/248.1) ve H-1B statüsü başlayana kadar sizi kapsıyorsa. İkinci koşul, birincisinden daha fazla kişiyi zor durumda bırakır. Haziranda sona eren bir J-1 programı ile 1 Ekim'de başlayan bir H-1B, 30 günlük ek sürenin (grace period) kapsamadığı bir boşluk bırakır. Böyle bir boşluğu kapatmak için genellikle ayrıca Form I-539 sunulması gerekir. Bu yapılmazsa USCIS dilekçeyi onaylayıp statü değişikliğini reddedebilir ve vize için yurt dışındaki bir konsolosluğa başvurmanız gerekir.
 
 ## 212(e) maddesi engeli
 
@@ -38,7 +39,7 @@ Köprü seçenekleri, kabaca tercih sırasıyla:
 - Uygun olduğunuz başka bir statüye, örneğin bir diploma programı için F-1'e veya H-1B başlangıç tarihini beklemek için B-2'ye geçmek ve ardından bu statüden H-1B'ye geçmek. Belirtilen amaç iş beklemekse USCIS, B-2'ye köprü geçişine şüpheyle bakar; bu nedenle talebin doğru ve iyi belgelenmiş olması gerekir.
 - Ülkeden ayrılıp H-1B'yi konsolosluk üzerinden işleme almak. Bu, statü boşluğunu tamamen ortadan kaldırır ve 212(e)'ye tabi olup döngünün geç bir aşamasında muafiyet alan herkes için standart yoldur.
 
-J-1 programından sonraki 30 günlük ek süre, statü değişikliği açısından bir statü sayılmaz. Bu süre içinde ülkede kalabilirsiniz, ancak çalışamazsınız; ek sürenin dolmasından sonra karara bağlanan bir dilekçe statü değişikliği olarak değil, yalnızca konsolosluk bildirimi (consular notification) için onaylanır. Kotaya tabi dilekçeyi J-1 bitiş tarihi 1 Ekim'den sonraya denk gelecek şekilde zamanlamak bu sorunun büyük bölümünü çözer; bu da sponsordan DS-2019'u birkaç ay uzatmasını istemek anlamına gelebilir.
+J-1 programından sonraki 30 günlük ek süre 1 Ekim sorununu çözmez. Bu süre içinde ülkede kalabilirsiniz, ancak çalışamazsınız; ilkbaharda veya yaz başında biten bir programdan 1 Ekim'e ulaşmak için de bu süre çok kısadır. Boşluğu kapatan bir şey yoksa USCIS dilekçeyi statü değişikliği olarak değil, yalnızca konsolosluk bildirimi (consular notification) için onaylayabilir. Kotaya tabi dilekçeyi J-1 bitiş tarihi 1 Ekim'den sonraya denk gelecek şekilde zamanlamak bu sorunun büyük bölümünü çözer; bu da sponsordan DS-2019'u birkaç ay uzatmasını istemek anlamına gelebilir.
 
 ## Kotadan muaf işverenler hesabı değiştirir
 

@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-07T14:45:42.069-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Sözleşme İhlali İhtarnamesi: Neler Yer Almalı"
   description: >-
@@ -53,19 +54,19 @@ En iyi sonucu net bir yapı verir:
 
 ## Neleri dışarıda bırakmalısınız
 
-Abartı ileride aleyhinize işler. Destekleyemeyeceğiniz zararlar talep etmeyin, karşı tarafı dayanaksız yere dolandırıcılıkla suçlamayın ve bir ödemeyi zorlamak için cezai şikâyet tehdidinde bulunmayın; pek çok yargı bölgesinde meslek kuralları avukatların bu taktiğe başvurmasını kısıtlar ve bu, gönderen tarafı sorumluluk altına sokabilir. Kendi ifanızdaki sorunlara ilişkin ikrarlardan kaçının.
+Abartı ileride aleyhinize işler. Destekleyemeyeceğiniz zararlar talep etmeyin, karşı tarafı dayanaksız yere dolandırıcılıkla suçlamayın ve bir ödemeyi zorlamak için cezai şikâyet tehdidinde bulunmayın; pek çok yargı bölgesinde meslek kuralları avukatların bu taktiğe başvurmasını kısıtlar ve tehdidin kendisi suç oluşturabilir; örneğin böyle bir tehdit [DC'de şantaj (blackmail)](https://code.dccouncil.gov/us/dc/council/code/sections/22-3252), New York'ta ise tehditle menfaat sağlama (extortion) suçu sayılabilir. Kendi ifanızdaki sorunlara ilişkin ikrarlardan kaçının.
 
-Bir uzlaşma tutarı önermek istiyorsanız, bunu ayrı bir sulh yazışmasında yapmayı düşünün. Federal Rule of Evidence 408 ve benzer eyalet kuralları, sorumluluğu veya bir talebin tutarını kanıtlamak amacıyla sunulduğunda sulh tekliflerini genellikle delil olarak kabul etmez; ancak altta yatan olguları, yalnızca bir sulh mektubunda geçiyorlar diye korumaz.
+Bir uzlaşma tutarı önermek istiyorsanız, bunu ayrı bir sulh yazışmasında yapmayı düşünün. Federal Rule of Evidence 408 ve benzer eyalet kuralları, sorumluluğu veya ihtilaflı bir talebin tutarını kanıtlamak amacıyla sunulduğunda sulh tekliflerini genellikle delil olarak kabul etmez; ancak altta yatan olguları, yalnızca bir sulh mektubunda geçiyorlar diye korumaz.
 
 ## Zamanaşımı süresine dikkat edin
 
 Bir ihtarname zamanaşımını (statute of limitations) durdurmaz. Dava açma süresi dolmak üzereyse, önce davayı açıp sonra müzakere etmeniz gerekebilir. Büromuzun faaliyet gösterdiği yargı bölgelerinde sözleşme ihlali için genel süreler şöyledir:
 
-- Virginia: yazılı sözleşmeler için beş yıl, yazılı olmayan sözleşmeler için üç yıl.
-- Washington, DC: üç yıl.
-- New York: altı yıl.
+- Virginia: dava etmek istediğiniz tarafın (veya temsilcisinin) imzaladığı yazılı sözleşmelerde [beş yıl](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/), yazılı olmayan veya bu tarafın imzalamadığı sözleşmelerde üç yıl.
+- Washington, DC: [üç yıl](https://code.dccouncil.gov/us/dc/council/code/sections/12-301); mühürlü (under seal) sözleşmelerde 12 yıl.
+- New York: [altı yıl](https://www.nysenate.gov/legislation/laws/CVP/213); ancak başka bir yerde doğan bir talep, New York'ta yerleşik biri lehine doğmuş olmadıkça, genellikle orada da süresi içinde olmalıdır.
 
-Mal satışına ilişkin sözleşmeler genellikle Uniform Commercial Code'un dört yıllık süresine tabidir ve bazı sözleşmeler talepte bulunma süresini kısaltır. Sürenin ne zaman başladığı da tartışma konusu olabilir. Bu rakamları bir başlangıç noktası olarak görün ve kendi sözleşmeniz için geçerli kuralı teyit edin.
+Mal satışına ilişkin sözleşmeler genellikle Uniform Commercial Code'un dört yıllık süresine tabidir ve bazı sözleşmeler talepte bulunma süresini kısaltır. Süre normalde ihlali öğrendiğiniz günden değil, ihlal tarihinden itibaren işler; yine de kesin tarih tartışma konusu olabilir. Bu rakamları bir başlangıç noktası olarak görün ve kendi sözleşmeniz için geçerli kuralı teyit edin.
 
 ## Gönderdikten sonra ne olur
 
@@ -75,7 +76,7 @@ Durumu tırmandırmadan önce kendi hazırlığınızı tamamlayın. Ekibiniz i�
 
 Bazen mektup doğru ilk adım değildir. İlişki değerliyse, mektup yedekte tutularak karar vericiler arasında yapılacak bir görüşme sorunu daha hızlı çözebilir. Karşı tarafın varlıklarını kaçırma veya delilleri yok etme ihtimali varsa, avukatınız doğrudan mahkemeye gitmenizi tavsiye edebilir.
 
-Başka bir işletme sizinle yaptığı sözleşmeyi ihlal ettiyse ve konumunuzu koruyan bir ihtarname istiyorsanız, Capitol Law Partners sözleşmeyi inceleyip ihtarnameyi sizinle birlikte hazırlayabilir. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
+Başka bir işletme sizinle yaptığı sözleşmeyi ihlal ettiyse ve konumunuzu koruyan bir ihtarname istiyorsanız, [Washington, DC](/tr/locations/washington-dc) veya [Herndon, Virginia](/tr/locations/herndon-va) ofisimizde yapacağınız bir görüşmede sözleşmeyi, dava açma süresini ve ihtarnamenin metnini ele alabiliriz. [Görüşme planlayın](https://capitollawpartners.com/tr/schedule).
 
 Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 

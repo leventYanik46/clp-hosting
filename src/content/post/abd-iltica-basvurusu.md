@@ -1,7 +1,7 @@
 ---
 title: "ABD'de İltica Başvurusu Nasıl Yapılır: Adım Adım Rehber"
 excerpt: >-
-  Bir yıllık başvuru süresi, olumlu ve savunma amaçlı iltica, inandırıcı korku ve hazırlanacak kanıtlar.
+  ABD'de iltica başvurusunun adımları: bir yıllık süre, Form I-589, ücretler, doğrudan ve savunma amaçlı iltica, mülakat ve karar.
 category: Immigration Law
 lang: tr
 tags:
@@ -12,70 +12,81 @@ updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: https://capitollawpartners.com/tr/abd-iltica-basvurusu
   description: >-
-    ABD iltica başvuru sürecini, bir yıllık süreyi, ücretleri, olumlu ve savunma amaçlı ilticayı ve hazırlanacak kanıtları öğrenin.
+    ABD'de iltica başvurusu nasıl yapılır: bir yıllık süre, Form I-589, ücretler, doğrudan ve savunma amaçlı iltica, mülakat, çalışma izni ve karar.
   title: "ABD'de İltica Başvurusu: Adım Adım Rehber"
 seo:
   description: >-
-    ABD iltica başvuru sürecini, bir yıllık süreyi, ücretleri, olumlu ve savunma amaçlı ilticayı ve hazırlanacak kanıtları öğrenin.
+    ABD'de iltica başvurusu nasıl yapılır: bir yıllık süre, Form I-589, ücretler, doğrudan ve savunma amaçlı iltica, mülakat, çalışma izni ve karar.
   canonicalOverride: https://capitollawpartners.com/tr/abd-iltica-basvurusu
   title: "ABD'de İltica Başvurusu: Adım Adım Rehber"
 ---
-## ABD'de İltica: Temel Bilgiler
+ABD'de iltica (sığınma) başvurusu Form I-589 ile yapılır ve form, kural olarak ABD'ye son girişinizden itibaren bir yıl içinde verilmelidir. Sınır dışı etme sürecinde değilseniz formu ABD Vatandaşlık ve Göçmenlik Hizmetleri'ne (USCIS), göçmenlik mahkemesinde dosyanız varsa mahkemeye sunarsınız. Başvurmak için ABD'de fiziksel olarak bulunmanız gerekir; form yurt dışından gönderilemez.
 
-İltica, kendi ülkelerinde ırk, din, uyruk, siyasi görüş veya belirli bir sosyal gruba üyelik nedeniyle zulme uğramış veya zulümden korkan kişilere yönelik bir koruma biçimidir. ABD'de fiziksel olarak bulunuyorsanız, nasıl girdiğinizden bağımsız olarak başvurmaya uygun olabilirsiniz. İki grubun önce bir avukata danışması gerekir. Güney sınırını 20 Ocak 2025'ten itibaren yasa dışı yoldan geçenlerin ilticasını bir başkanlık bildirisi kısıtlıyor ve konu ABD Yüksek Mahkemesi'nin önünde. Vize Muafiyet Programı (ESTA) ile girip süresini aşanların iltica talebine ise USCIS değil, göçmenlik hâkimi karar verir.
+## Kimler iltica başvurusu yapabilir?
 
-Bilmeniz gereken en önemli kural: iltica başvurunuzu ABD'ye son gelişinizden itibaren bir yıl içinde dosyalamalısınız. Bu süreyi kaçırırsanız davanız önemli ölçüde zorlaşır, ancak sınırlı istisnalar mevcuttur.
+Irkınız, dininiz, uyruğunuz, siyasi görüşünüz veya belirli bir sosyal gruba üyeliğiniz nedeniyle zulüm gördüyseniz ya da görmekten haklı olarak korkuyorsanız ilticaya uygun olabilirsiniz. Bu beş nedenden en az biri, zulmün temel nedenlerinden biri olmalıdır. Zulmeden taraf devlet ya da devletin engelleyemediği veya engellemek istemediği biri olabilir. Koşulları [doğrudan iltica başvurusu](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamızda ayrıntılı anlatıyoruz.
 
-## Bir Yıllık Başvuru Süresi
+Ülkeye nasıl girdiğiniz veya statünüzün bitmiş olması genellikle başvuruyu engellemez. Ancak şu gruplar önce bir avukata danışmalıdır:
 
-USCIS bu süreyi ciddiye alır. I-589 formunuz (İltica ve Sınır Dışı Etmenin Durdurulması Başvurusu) ABD'ye en son girişinizden itibaren bir yıl içinde alınmalıdır. Süre, sınırı en son geçtiğiniz tarihte başlar.
+- **Güney sınırını 20 Ocak 2025'ten bu yana yasa dışı yoldan geçenler.** Bir başkanlık bildirisi bu kişilerin ilticasını kısıtlıyor; konu ABD Yüksek Mahkemesi'nin önünde.
+- **Vize Muafiyet Programı (ESTA) ile girip süresini aşanlar.** Talebe USCIS değil, göçmenlik hâkimi karar verir.
+- **İkinci bir vatandaşlığı olanlar.** Göçmenlik İtiraz Kurulu (BIA) [Ekim 2026 tarihli bir kararında](https://www.justice.gov/eoir/media/1465531/dl) hâkimlere, Avrupa Birliği ülkeleri, Birleşik Krallık ve Kanada gibi ülkelerin vatandaşlarından gelen başvuruları genel olarak reddetmelerini söyledi. Karar Türkiye'yi saymıyor. Ancak o dosyadaki başvuru sahibinin de iki vatandaşlığı vardı; örneğin hem Türkiye hem Bulgaristan vatandaşıysanız karar sizi de ilgilendirir.
 
-Dar istisnalar vardır: uygunluğunuzu etkileyen değişen ülke koşulları, zamanında başvuruyu engelleyen olağanüstü koşullar (ciddi hastalık, bekleyen ilgili başvuru veya etkisiz hukuki yardım gibi) ve refakatsiz küçükleri içeren belirli durumlar. Geç başvuruyorsanız nedenini açıklamalı ve kanıtlarını formla birlikte sunmalısınız: 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e geç yapılmış bir başvuruyu mülakat yapmadan göçmenlik mahkemesine sevk etme imkânı veriyor.
+İlticayı engelleyen durumlar da vardır: başkalarına zulmetmiş olmak, bazı ağır suçlar, güvenlik gerekçeleri ve ABD'ye gelmeden önce başka bir ülkeye kalıcı olarak yerleşmiş olmak bunlar arasındadır. Koşulları karşılasanız bile iltica takdire bağlıdır.
 
-## Olumlu ve Savunma Amaçlı İltica
+## Bir yıllık süre nasıl hesaplanır?
 
-İltica için iki yol vardır ve hangisinde olduğunuz, sınır dışı etme işlemlerinde olup olmadığınıza bağlıdır.
+Süre ABD'ye son girişinizle başlar ve form bir yıl dolmadan USCIS'e veya mahkemeye ulaşmalıdır. Süresinde başvurduğunuzu açık ve ikna edici delille siz kanıtlarsınız. Örneğin 10 Haziran 2026'da girdiyseniz bir yıl Haziran 2027'de dolar; formun en geç Mayıs 2027'de ulaşmasını hedefleyin ve postaya vermek için son haftayı beklemeyin. Refakatsiz çocuklar bu süreye tabi değildir.
 
-**Olumlu iltica**, hükümet size karşı sınır dışı etme işlemleri başlatmadan önce USCIS'e proaktif olarak başvurduğunuzda geçerlidir. I-589 formunu gönderirsiniz, mülakat planlanırsa USCIS iltica ofisinde mülakata katılırsınız ve karar alırsınız. İltica verilmezse ve yasal statünüz yoksa dava göçmenlik mahkemesine sevk edilir.
+İki tür istisna vardır: iltica hakkınızı esaslı biçimde etkileyen değişen koşullar (ülkenizde yeni bir baskı dalgası gibi) ve gecikmeyle doğrudan ilgili olağanüstü koşullar (ağır hastalık, önceki avukatın etkisiz hukuki yardımı veya F-1 gibi yasal bir statüyü başvurudan makul bir süre öncesine kadar korumuş olmak gibi). Her ikisinde de makul bir süre içinde başvurmanız ve nedeni belgelemeniz gerekir. Ayrıntılar [bir yıllık iltica süresinin istisnaları](/tr/bir-yillik-iltica-suresi-istisnalari) yazımızda. İstisna yoksa geriye, ispatı daha zor ve sağladığı haklar daha dar olan [sınır dışı etmenin durdurulması ve CAT koruması](/tr/iltica-sinir-disi-etmenin-durdurulmasi-ve-cat) kalabilir.
 
-**Savunma amaçlı iltica**, göçmenlik hâkimi önünde sınır dışı etme işlemlerindeyken geçerlidir. Sınırda yakalandıysanız, olumlu iltica başvurunuz mahkemeye sevk edildiyse veya Mahkemeye Çıkma Bildirimi aldıysanız bu durum geçerlidir.
+## Doğrudan iltica ile savunma amaçlı iltica arasındaki fark nedir?
 
-## Sınırda İnandırıcı Korku
+| | Doğrudan iltica (affirmative) | Savunma amaçlı iltica (defensive) |
+|---|---|---|
+| Kimler için | Sınır dışı etme sürecinde olmayanlar | Göçmenlik hâkimi önünde dosyası olanlar |
+| Form nereye verilir | USCIS'e | Dosyaya bakan göçmenlik mahkemesine |
+| Kim karar verir | İltica memuru | Göçmenlik hâkimi |
+| Nasıl görülür | Mülakat | Devlet avukatının da katıldığı duruşma |
+| Tercüman | Siz getirirsiniz | Mahkeme sağlar |
 
-ABD giriş noktasına varıyorsanız veya sınır yakınında yakalanıyorsanız ve ülkenize dönme korkusu ifade ediyorsanız, inandırıcı korku mülakatına yönlendirilebilirsiniz. Bu, iltica uygunluğu oluşturma konusunda önemli bir olasılığınız olup olmadığını belirlemek için iltica memuru tarafından yapılan bir taramadır. Ocak 2025 tarihli başkanlık bildirisi sınırdaki iltica yolunu kısıtladığı için güncel durumu bir avukata sorun.
+USCIS'e başvurmadan önce şunu bilin: talebiniz kabul edilmezse ve yasal statünüz yoksa dosya göçmenlik mahkemesine sevk edilir ve sınır dışı etme süreci başlar. Mahkemede talebinizi hâkim yeniden değerlendirir. Hâkim, anlattıklarınız ilticaya yetmiyorsa talebi tam bir duruşma yapmadan da reddedebilir; bu nedenle formu baştan eksiksiz doldurun. Bu aşama [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) gerektirir.
 
-## İltica Başvurunuzu Hazırlamak
+## İltica başvurusu adım adım nasıl yapılır?
 
-I-589, kişisel geçmişiniz, aileniz, seyahatiniz ve talebinizin temeli hakkında ayrıntılı bilgi gerektirir. Başvurunun özü beyanınızdır: başınıza gelenleri, neden dönmekten korktuğunuzu ve size kimin zulmettiğini veya zulmedeceğini açıklayan yazılı kişisel ifade.
+1. **Formu ve beyanınızı hazırlayın.** Beyan, başınıza gelenleri tarih, yer ve kişilerle anlatır ve zararı beş korunan nedenden birine bağlar. [İltica beyanı nasıl yazılır](/tr/iltica-beyani-nasil-yazilir) yazımız yol gösterir. ABD'deki eşinizi ve 21 yaşından küçük bekâr çocuklarınızı başvurunuza dahil edebilirsiniz. İşkence korkunuz varsa formun ilk sayfasındaki CAT kutusunu da işaretleyin. Formun talimatına göre, iltica başvurusu yaptığınız bilgisi korktuğunuz ülkeye verilmez.
+2. **Delilleri formla birlikte gönderin.** Kimlik belgeleri, polis ve sağlık raporları, tehditler, tanık beyanları ve ülke koşulları raporları (örneğin ABD Dışişleri Bakanlığı'nın veya insan hakları kuruluşlarının raporları) ekleyin. İngilizce olmayan her belgeye, çevirmenin doğruluğunu imzasıyla onayladığı tam bir çeviri gerekir.
+3. **Ücretleri ödeyin.** Form için bir başvuru ücreti, dosyanın beklediği her takvim yılı için de yıllık ücret vardır; bu ücretlerden muafiyet yoktur. Yıllık ücret USCIS bildirim gönderince 30 gün içinde ödenir ve ödenmedikçe USCIS dosyayı onaylayamaz. Çalışma izni için ayrıca ücret alınır. Güncel tutarlar [USCIS ücret tablosundadır](https://www.uscis.gov/g-1055).
+4. **Parmak izi randevusuna gidin.** Adresiniz değişirse USCIS'e 10 gün, mahkemede dosyanız varsa mahkemeye 5 gün içinde bildirin.
+5. **Çalışma izni için zamanı bekleyin.** Eksiksiz başvurudan 150 gün sonra Form I-765 verebilirsiniz; izin en erken 180 gün dolunca çıkar ve sizden kaynaklanan gecikmeler sayılmaz. Bekleme süresini 365 güne çıkaran öneri Aralık 2026 itibarıyla kesinleşmedi.
+6. **Mülakata hazırlanın.** USCIS mülakat planlarsa delillerin en az [14 takvim günü önce](https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum) iltica ofisine ulaşması gerekir. Tarih, 21 Ağustos 2026'dan beri yalnızca istisnai hâllerde değiştiriliyor.
 
-Formun bir başvuru ücreti vardır; USCIS ayrıca dosyanın beklediği her takvim yılı için yıllık ücret alır. Bu ücretlerden muafiyet yoktur. Güncel tutarlar [USCIS ücret tablosundadır](https://www.uscis.gov/g-1055).
+Mülakat kesin değildir. 28 Temmuz 2026'dan beri, [halen mahkemede itiraz konusu olan bir kural](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15190.htm) USCIS'e, yasal statüsü olmayan kişilerin bazı başvurularını, örneğin geç yapılmış olanları, mülakat yapmadan mahkemeye sevk etme imkânı veriyor. Formla birlikte verdikleriniz, memurun göreceği tek şey olabilir.
 
-**Toplanacak kanıtlar:**
+## İltica mülakatında neler olur?
 
-Ayrıntılı ve spesifik kişisel beyanınız. Tarihler, isimler, yerler ekleyin ve her zulüm veya tehdit olayını tanımlayın. Zararın beş korunan gerekçeden birine nasıl bağlandığını açıklayın.
+Memur, yaşadıklarınızı ve neden dönemeyeceğinizi sorar, yanıtlarınızı formla karşılaştırır. İngilizceniz yeterli değilse [kendi tercümanınızı getirmeniz](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13) gerekir; USCIS yalnızca işaret dili tercümanı sağlar. Tercüman en az 18 yaşında olmalıdır; avukatınız, tanığınız, ülkenizin hükümeti için çalışan biri veya kendi iltica mülakatını bekleyen biri olamaz. Avukatınız da mülakata katılabilir. Günün akışını [USCIS iltica mülakatı](/tr/uscis-iltica-mulakatinda-sizi-neler-bekliyor) yazımızda anlatıyoruz.
 
-Ülke koşulları raporları. Dışişleri Bakanlığı yıllık insan hakları raporları, Human Rights Watch, Uluslararası Af Örgütü raporları.
+## Karardan sonra ne olur?
 
-Destekleyici belgeler. Polis raporları, tıbbi kayıtlar, yaralanma fotoğrafları, tehdit mektupları, tanık yeminli beyanları.
+- **Kabul:** Çalışabilir, Sosyal Güvenlik numarası için başvurabilir ve başvurunuza dahil olmayan eşiniz ve 21 yaşından küçük bekâr çocuklarınız için iki yıl içinde Form I-730 verebilirsiniz. Green card için iltica verildikten sonra ABD'de bir yıl fiziksel olarak bulunmuş olmanız gerekir; süre USCIS karar verdiğinde ölçülür. Bkz. [iltica sahibi green card'a ne zaman başvurabilir](/tr/iltica-sahibi-green-card-basvurusu-ne-zaman).
+- **Mahkemeye sevk:** Yasal statünüz yoksa talebiniz hâkimin önüne gider; formu yeniden vermeniz gerekmez.
+- **Ret niyeti bildirimi (NOID):** Hâlâ yasal statünüz varsa gerekçeler size yazılır ve yanıt için 16 gününüz olur.
 
-## İltica Mülakatı
+Sonraki adımlar [iltica mülakatından sonra ne olur](/tr/iltica-mulakatindan-sonra-ne-olur) yazımızda.
 
-Olumlu iltica mülakatları USCIS iltica ofisinde yapılır. Memur yaşadığınız veya korktuğunuz zulmü anlatmanızı ister, güvenilirliği değerlendirmek için takip soruları sorar ve talebinizin yasal tanım kapsamında olup olmadığını değerlendirir.
+## Sınırda veya gözaltında ne yapmalısınız?
 
-İngilizceniz mülakat için yeterli değilse kendi tercümanınızı getirmek zorundasınız; USCIS [yalnızca işaret dili tercümanı sağlar](https://www.uscis.gov/newsroom/alerts/affirmative-asylum-applicants-must-provide-interpreters-starting-sept-13). Tercümanınız en az 18 yaşında olmalıdır; avukatınız, tanığınız veya ülkenizin hükümet temsilcisi olamaz. Tüm kanıtlar mülakattan en az 14 takvim günü önce iltica ofisine ulaşmış olmalıdır. Avukat veya akredite temsilci de getirebilirsiniz, bu şiddetle tavsiye edilir.
+Ülkenize dönmekten korktuğunuzu hemen ve açıkça söyleyin. Hızlandırılmış sınır dışı etme (expedited removal) sürecine alınan ve korkusunu belirten kişi, bir iltica memuruyla yapılan inandırıcı korku (credible fear) mülakatına yönlendirilebilir. Sonuç olumsuzsa bir göçmenlik hâkiminin incelemesini isteyebilirsiniz. Güney sınırındaki başkanlık bildirisi bu yolu da etkileyebilir; mümkün olan en kısa sürede bir avukat isteyin. Bu süreç yalnızca sınırda uygulanmaz: [federal bir istinaf mahkemesinin 2026 tarihli kararından](https://media.cadc.uscourts.gov/opinions/docs/2026/06/25-5320-2179963.pdf) sonra hükümet onu, ülkeye resmen kabul edilmemiş, şartlı giriş izni (parole) de almamış ve iki yıldır kesintisiz ABD'de bulunduğunu gösteremeyen kişilere ülkenin her yerinde uygulayabiliyor.
 
-## Mülakatın Ardından
+## Başvurunuzu tehlikeye atan hatalar
 
-Onaylanırsa iltica statüsü alırsınız; bu size çalışma, Sosyal Güvenlik numarası başvurusu ve green card başvurusu imkânı tanır. Green card için iltica verildikten sonra ABD'de bir yıl fiziksel olarak bulunmuş olmanız gerekir; USCIS bu süreyi [karar verdiği tarihte ölçer](https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees).
+- **Seyahat etmek.** Advance parole (seyahat izni) olmadan ABD'den ayrılırsanız başvurunuzdan [vazgeçmiş sayılırsınız](https://www.law.cornell.edu/cfr/text/8/208.8). Korktuğunuz ülkeye dönmek, izinle bile olsa, zorlayıcı nedenler göstermedikçe aynı sonucu doğurur. 180 günden fazla yasa dışı bulunma süreniz varsa, 14 Ağustos 2026'dan bu yana izinle çıkmak da üç veya on yıllık giriş yasağını başlatabilir.
+- **Gerçeğe aykırı bilgi vermek.** Esaslı bir unsuru bilerek uydurulmuş bir başvuru, sizi göçmenlik haklarından kalıcı olarak yoksun bırakabilir. Bunu size bir başkasının önermiş olması sonucu değiştirmez.
+- **Randevu veya mülakatı kaçırmak.** Dosya düşürülebilir veya mahkemeye sevk edilebilir, çalışma izniniz de gecikebilir.
 
-Onaylanmazsa ve geçerli göçmenlik statünüz yoksa, davanız hâkim önünde talebinizi sunabileceğiniz göçmenlik mahkemesine sevk edilir.
+Dönmekten korkuyorsanız bir yılın dolmasını beklemeyin; talebinizi ve takviminizi değerlendirmek için [görüşme planlayın](/tr/schedule).
 
-## İltica Davalarını Zayıflatan Yaygın Hatalar
+Bu makale yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımamaktadır. Bu iletişim yoluyla avukat-müvekkil ilişkisi kurulmamaktadır.
 
-İstisnayı belgelemeden geç başvurmak. Belirsiz veya tutarsız beyan sunmak. Zararı korunan bir gerekçeye bağlamamak. Ülke koşulları kanıtı sunmamak. Mülakatı kaçırmak: USCIS, 21 Ağustos 2026'dan beri yalnızca kanıtladığınız istisnai hallerde yeni bir tarih veriyor.
-
-İltica, yüksek bahisli ve katı süreleri olan karmaşık bir süreçtir. Başvurmanız gerekiyorsa veya uygunluğunuz hakkında sorularınız varsa, [Capitol Law Partners ile görüşme planlayın](/tr/schedule).
-
-*Bu makale yalnızca bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Göçmenlik yasaları ve prosedürleri sık sık değişmektedir. Durumunuza özel rehberlik için nitelikli bir göçmenlik avukatıyla görüşün.*
-
-*Bireyler, aileler ve işletme sahipleri için net tavsiyeler.*
+*Bu konuda yardıma mı ihtiyacınız var? [Doğrudan iltica başvuruları](/tr/practice-area/key-services/affirmative-asylum-applications) sayfamıza göz atın veya [randevu alın](/tr/schedule).*

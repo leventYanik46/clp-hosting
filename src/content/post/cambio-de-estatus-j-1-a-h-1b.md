@@ -11,6 +11,7 @@ tags:
   - Exchange Visitor
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-29T13:55:13.689-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cambio de estatus de J-1 a H-1B: plazos y obstáculos"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Cambio de estatus de J-1 a H-1B: el impedimento 212(e), el riesgo del período de gracia de 30 días, el registro del cap y cuándo conviene el trámite consular.
 ---
-Puede hacer un cambio de estatus de J-1 a H-1B dentro de Estados Unidos, pero solo si se cumplen dos condiciones: no está sujeto al requisito de residencia de dos años en el país de origen (o ya tiene una exención aprobada), y su estatus J-1 sigue vigente el día en que USCIS decide la petición. La segunda condición atrapa a más personas que la primera. Un programa J-1 que termina en junio y una fecha de inicio de la H-1B el 1 de octubre dejan una brecha que el período de gracia de 30 días no cubre, y USCIS no aprobará un cambio de estatus para alguien que esté fuera de estatus en el momento de la decisión.
+Puede hacer un cambio de estatus de J-1 a H-1B dentro de Estados Unidos, pero solo si se cumplen dos condiciones: no está sujeto al requisito de residencia de dos años en el país de origen (o ya tiene una exención aprobada), y su estatus J-1 [no ha vencido cuando se presenta la petición](https://www.law.cornell.edu/cfr/text/8/248.1) y lo cubre hasta que pueda empezar el estatus H-1B. La segunda condición atrapa a más personas que la primera. Un programa J-1 que termina en junio y una fecha de inicio de la H-1B el 1 de octubre dejan una brecha que el período de gracia de 30 días no cubre. Una brecha así generalmente exige su propia presentación del Formulario I-539 para cubrirla. Sin ella, USCIS puede aprobar la petición pero negar el cambio de estatus, y usted tendría que solicitar la visa en un consulado en el extranjero.
 
 ## La barrera de la sección 212(e)
 
@@ -38,7 +39,7 @@ Las opciones de puente, en orden aproximado de preferencia:
 - Cambiar a otro estatus para el que califique, como F-1 para un programa de estudios o B-2 para esperar la fecha de inicio de la H-1B, y luego cambiar a H-1B desde ese estatus. USCIS ve con escepticismo un puente a B-2 si el propósito declarado es esperar para trabajar, por lo que la solicitud debe ser veraz y estar bien documentada.
 - Salir del país y tramitar la H-1B en un consulado. Así se evita por completo la brecha de estatus, y es la vía habitual para cualquier persona sujeta a la 212(e) que obtiene una exención tarde en el ciclo.
 
-El período de gracia de 30 días después de un programa J-1 no es un estatus a efectos del cambio de estatus. Puede permanecer en el país durante ese tiempo, pero no puede trabajar, y una petición decidida después de que venza se aprobará solo para notificación consular, no como cambio de estatus. Programar la petición sujeta al cap de modo que la fecha de término del J-1 caiga después del 1 de octubre resuelve la mayor parte de esto, lo que puede implicar pedir al patrocinador que extienda el DS-2019 por unos meses.
+El período de gracia de 30 días después de un programa J-1 no resuelve el problema del 1 de octubre. Puede permanecer en el país durante ese tiempo, pero no puede trabajar, y es demasiado corto para llegar al 1 de octubre desde un programa que termina en la primavera o a principios del verano. Si nada cubre la brecha, USCIS puede aprobar la petición solo para notificación consular, no como cambio de estatus. Programar la petición sujeta al cap de modo que la fecha de término del J-1 caiga después del 1 de octubre resuelve la mayor parte de esto, lo que puede implicar pedir al patrocinador que extienda el DS-2019 por unos meses.
 
 ## Los empleadores exentos del cap cambian el cálculo
 

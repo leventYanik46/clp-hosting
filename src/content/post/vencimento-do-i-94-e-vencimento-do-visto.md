@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-26T14:27:13.424-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Vencimento do I-94 e do Visto: Qual Data Define a Estadia"
   description: >-
@@ -34,7 +35,7 @@ A CBP deixou de emitir o cartão I-94 em papel nos aeroportos há anos. O seu re
 
 ## Duration of status para estudantes e intercambistas
 
-Não imigrantes F-1 e J-1 são admitidos por duration of status, registrado no I-94 como D/S em vez de uma data. A sua estadia dura, então, enquanto você cumprir as condições do seu programa, mais um período de tolerância: 60 dias para estudantes F-1 depois do fim do programa ou do OPT pós-conclusão, e 30 dias para intercambistas J-1. As datas que importam estão no seu Formulário I-20 ou DS-2019, e a sua escola ou o seu patrocinador precisa prorrogá-las antes que vençam. Estudantes M-1, por outro lado, recebem uma data fixa vinculada ao programa. No momento em que este texto foi escrito, o DHS havia proposto substituir o duration of status por períodos fixos de admissão, então confira a regra vigente antes de contar com o D/S. Estudantes que estão comparando categorias podem ver as diferenças no nosso artigo sobre [os vistos F-1, J-1 e M-1](/pt/diferencas-entre-vistos-f1-j1-m1), e a página do [visto F-1](/pt/practice-area/key-services/f-1-visa) trata em detalhes das regras de manutenção do status.
+Não imigrantes F-1 e J-1 são admitidos por duration of status, registrado no I-94 como D/S em vez de uma data. A sua estadia dura, então, enquanto você cumprir as condições do seu programa, mais um período de tolerância: 60 dias para estudantes F-1 depois do fim do programa ou do OPT pós-conclusão, e 30 dias para intercambistas J-1. As datas que importam estão no seu Formulário I-20 ou DS-2019, e a sua escola ou o seu patrocinador precisa prorrogá-las antes que vençam. Estudantes M-1, por outro lado, recebem uma data fixa vinculada ao programa. Uma regra do DHS de 2026 substituiria o duration of status por períodos fixos de admissão, mas um tribunal federal a [anulou em 16 de novembro de 2026](https://www.ice.gov/sevis/whats-new). No fim de dezembro de 2026, ainda cabia recurso, então confira a regra vigente antes de contar com o D/S. Estudantes que estão comparando categorias podem ver as diferenças no nosso artigo sobre [os vistos F-1, J-1 e M-1](/pt/diferencas-entre-vistos-f1-j1-m1), e a página do [visto F-1](/pt/practice-area/key-services/f-1-visa) trata em detalhes das regras de manutenção do status.
 
 ## O que acontece depois do vencimento do I-94
 

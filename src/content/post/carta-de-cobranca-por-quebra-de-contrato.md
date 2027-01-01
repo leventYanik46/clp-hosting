@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/desk-document-review.jpg
 publishDate: 2026-10-07T14:45:42.069-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Carta de cobrança por quebra de contrato: o que incluir"
   description: >-
@@ -53,19 +54,19 @@ Uma estrutura clara funciona melhor:
 
 ## O que deixar de fora
 
-O exagero prejudica você depois. Não reivindique danos que você não consegue sustentar, não acuse a outra parte de fraude sem fundamento e não ameace com denúncias criminais para pressionar um pagamento; as regras de ética profissional de muitas jurisdições restringem esse tipo de tática por advogados, e ela pode gerar responsabilidade para quem envia a carta. Evite admissões sobre problemas no seu próprio cumprimento do contrato.
+O exagero prejudica você depois. Não reivindique danos que você não consegue sustentar, não acuse a outra parte de fraude sem fundamento e não ameace com denúncias criminais para pressionar um pagamento; as regras de ética profissional de muitas jurisdições restringem esse tipo de tática por advogados, e a ameaça pode ser, por si só, um crime, por exemplo [chantagem (blackmail) em DC](https://code.dccouncil.gov/us/dc/council/code/sections/22-3252) ou extorsão em New York. Evite admissões sobre problemas no seu próprio cumprimento do contrato.
 
-Se você quiser propor um valor de acordo, considere fazê-lo em uma comunicação separada de negociação. A Federal Rule of Evidence 408 e regras estaduais semelhantes geralmente impedem que propostas de acordo sejam usadas como prova para demonstrar responsabilidade ou o valor de uma pretensão, mas não protegem os fatos subjacentes só porque eles aparecem em uma carta de acordo.
+Se você quiser propor um valor de acordo, considere fazê-lo em uma comunicação separada de negociação. A Federal Rule of Evidence 408 e regras estaduais semelhantes geralmente impedem que propostas de acordo sejam usadas como prova para demonstrar responsabilidade ou o valor de uma pretensão controvertida, mas não protegem os fatos subjacentes só porque eles aparecem em uma carta de acordo.
 
 ## Fique atento ao prazo prescricional
 
 Uma carta de cobrança não interrompe a prescrição (statute of limitations). Se o prazo para entrar com a ação estiver próximo, talvez seja preciso ajuizá-la primeiro e negociar depois. Nas jurisdições em que o escritório atua, os prazos gerais para quebra de contrato são:
 
-- Virginia: cinco anos para contrato escrito e três anos para contrato não escrito.
-- Washington, DC: três anos.
-- New York: seis anos.
+- Virginia: [cinco anos](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/) se o contrato for escrito e assinado pela parte que você pretende processar (ou por seu representante), e três anos se não for escrito ou se essa parte não o tiver assinado.
+- Washington, DC: [três anos](https://code.dccouncil.gov/us/dc/council/code/sections/12-301), ou 12 se o contrato tiver selo formal (under seal).
+- New York: [seis anos](https://www.nysenate.gov/legislation/laws/CVP/213), mas uma pretensão surgida em outro lugar em geral também precisa estar no prazo lá, a menos que tenha surgido em favor de um residente de New York.
 
-Contratos de compra e venda de mercadorias geralmente seguem o prazo de quatro anos do Uniform Commercial Code, e alguns contratos encurtam o prazo para apresentar reclamações. O momento em que o prazo começa a correr também pode ser contestado. Trate esses números como ponto de partida e confirme a regra aplicável ao seu contrato específico.
+Contratos de compra e venda de mercadorias geralmente seguem o prazo de quatro anos do Uniform Commercial Code, e alguns contratos encurtam o prazo para apresentar reclamações. O prazo normalmente corre da data do inadimplemento, e não do dia em que você o descobre, embora a data exata possa ser contestada. Trate esses números como ponto de partida e confirme a regra aplicável ao seu contrato específico.
 
 ## O que acontece depois do envio
 
@@ -75,7 +76,7 @@ Antes de escalar, coloque a sua própria casa em ordem. Implemente um [litigatio
 
 Às vezes, a carta é o primeiro passo errado. Se a relação tem valor, uma conversa entre os tomadores de decisão pode resolver a questão mais rápido, com a carta guardada na reserva. Se a outra parte puder transferir bens ou destruir provas, o advogado pode recomendar ir direto aos tribunais.
 
-Se outra empresa descumpriu o contrato com você e você quer uma carta de cobrança que proteja a sua posição, a Capitol Law Partners pode revisar o contrato e redigi-la com você. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se outra empresa descumpriu o contrato com você e você quer uma carta de cobrança que proteja a sua posição, uma consulta no nosso escritório de [Washington, DC](/pt/locations/washington-dc) ou de [Herndon, Virginia](/pt/locations/herndon-va) pode abranger o contrato, o prazo para ajuizar a ação e a redação da carta. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

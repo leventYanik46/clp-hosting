@@ -11,6 +11,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-19T10:52:33.731-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "RFE del I-140 EB-3: capacidad de pago y experiencia"
   description: >-
@@ -34,7 +35,7 @@ Dos situaciones hacen tropezar a los empleadores con frecuencia. Una empresa que
 
 El trabajador debe haber cumplido todos los requisitos del puesto certificado a la fecha de prioridad. La experiencia normalmente se prueba con cartas de empleadores anteriores. Una carta útil indica el nombre y la dirección del empleador, el nombre y el cargo de quien la firma, el puesto del trabajador, las fechas de empleo, si el trabajo era de tiempo completo y una descripción concreta de las funciones.
 
-Las cartas débiles que vemos con más frecuencia omiten fechas u horarios, describen las funciones de manera demasiado vaga para coincidir con el PERM, provienen de un compañero de trabajo en lugar de un supervisor o de recursos humanos, o cubren experiencia adquirida después de que se presentó el PERM. Los empleadores anteriores que cerraron o que no quieren cooperar son un problema aparte; las pruebas secundarias, como recibos de sueldo, registros fiscales, contratos y declaraciones de antiguos colegas, pueden ayudar, junto con una explicación de por qué no está disponible la carta principal.
+Las cartas débiles omiten fechas u horarios, describen las funciones de manera demasiado vaga para coincidir con el PERM, provienen de un compañero de trabajo en lugar de un supervisor o de recursos humanos, o cubren experiencia adquirida después de que se presentó el PERM. Los empleadores anteriores que cerraron o que no quieren cooperar son un problema aparte; las pruebas secundarias, como recibos de sueldo, registros fiscales, contratos y declaraciones de antiguos colegas, pueden ayudar, junto con una explicación de por qué no está disponible la carta principal.
 
 La experiencia adquirida con el empleador patrocinador es otra trampa. Normalmente no puede contar, a menos que el puesto anterior fuera sustancialmente distinto del que se ofrece.
 
@@ -54,7 +55,7 @@ Un aviso de intención de negar (Notice of Intent to Deny, NOID) es más grave y
 
 ## Si se niega el I-140
 
-El empleador puede presentar una moción para reabrir o reconsiderar, o una apelación ante la Oficina de Apelaciones Administrativas (Administrative Appeals Office), con el Formulario I-290B, por lo general dentro de los 30 días siguientes a la decisión. En algunos casos, presentar un nuevo I-140 es más rápido, si la certificación laboral todavía puede respaldarlo. Un I-140 negado no conserva la fecha de prioridad del trabajador, lo cual es una razón más para hacer bien la primera presentación. Para la secuencia completa de etapas, consulte nuestro [proceso de la green card EB-3 paso a paso](/es/proceso-green-card-eb-3-paso-a-paso), y para la parte del patrocinio que corresponde al empleador, nuestra página de [soluciones de inmigración empresarial y laboral](/es/practice-area/key-services/business-employment-immigration-solutions).
+El empleador puede presentar una moción para reabrir o reconsiderar, o una apelación ante la Oficina de Apelaciones Administrativas (Administrative Appeals Office), con el Formulario I-290B, por lo general dentro de los 30 días siguientes a la decisión. En algunos casos, presentar un nuevo I-140 es más rápido, si la certificación laboral todavía puede respaldarlo. Un nuevo I-140 basado en la misma certificación laboral conserva la misma fecha de prioridad, [el día en que el Departamento de Trabajo aceptó la solicitud de certificación](https://www.law.cornell.edu/cfr/text/8/204.5). Si la certificación ya no puede usarse, una nueva trae una fecha nueva y posterior, lo cual es una razón más para hacer bien la primera presentación. Para la secuencia completa de etapas, consulte nuestro [proceso de la green card EB-3 paso a paso](/es/proceso-green-card-eb-3-paso-a-paso), y para la parte del patrocinio que corresponde al empleador, nuestra página de [soluciones de inmigración empresarial y laboral](/es/practice-area/key-services/business-employment-immigration-solutions).
 
 Si su I-140 EB-3 recibió una RFE o quiere que se revise el expediente antes de presentarlo, una consulta con Capitol Law Partners puede revisar las pruebas de capacidad de pago y de experiencia. [Programe una consulta](https://capitollawpartners.com/es/schedule).
 

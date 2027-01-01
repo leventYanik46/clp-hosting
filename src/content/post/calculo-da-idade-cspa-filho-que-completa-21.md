@@ -12,6 +12,7 @@ tags:
   - CSPA
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-09-30T17:23:33.485-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Cálculo da Idade pela CSPA: Como Evitar o Age Out"
   description: >-
@@ -33,11 +34,11 @@ Um segundo congelamento se aplica quando o genitor residente permanente se natur
 
 Para todos os demais, a lei traz uma fórmula. Pegue a idade do filho na data em que um visto ficou disponível. Subtraia o número de dias em que a petição ficou pendente, da data de recebimento até a data de aprovação. Se o resultado for inferior a 21, o filho está protegido, desde que "busque obter" (seeks to acquire) a residência permanente em até um ano.
 
-A fórmula abrange os filhos F2A de residentes permanentes, os filhos derivados em casos familiares F2B, F3 e F4, os filhos derivados em casos de trabalho e os derivados do visto de diversidade (diversity visa). Um exemplo rápido: o filho tem 21 anos e 4 meses no primeiro dia do mês em que a data de prioridade fica corrente. O I-130 ficou pendente por nove meses antes da aprovação. A idade pela CSPA é de 20 anos e 7 meses, então o filho se qualifica, desde que cumpra a etapa de um ano. Em um caso de irmão, em que a espera é longa e a petição muitas vezes é aprovada em um ou dois anos, a subtração costuma ser pequena e muitos filhos ultrapassam a idade (age out); veja nosso artigo sobre [derivados em um caso de green card para irmão](/pt/green-card-para-irmao-conjuge-e-filhos-derivados).
+A fórmula abrange os filhos F2A de residentes permanentes, os filhos derivados em casos familiares F2B, F3 e F4, os filhos derivados em casos de trabalho e os derivados do visto de diversidade (diversity visa). Um exemplo rápido: o filho tem 21 anos e 4 meses no primeiro dia do mês em que a data de prioridade fica corrente. O I-130 ficou pendente por nove meses antes da aprovação. A idade pela CSPA é de 20 anos e 7 meses, então o filho se qualifica, desde que cumpra a etapa de um ano. Em um caso de irmão, a espera é longa, mas só se subtrai o tempo que o USCIS levou para aprovar a petição, por isso muitos filhos ultrapassam a idade (age out); veja nosso artigo sobre [derivados em um caso de green card para irmão](/pt/green-card-para-irmao-conjuge-e-filhos-derivados).
 
 ### Qual tabela do Visa Bulletin vale
 
-"Visto ficou disponível" é a mais tardia de duas datas: a data de aprovação da petição e o primeiro dia do mês em que o Visa Bulletin mostra a data de prioridade como corrente. Desde o início de 2023, o USCIS usa a tabela Dates for Filing para requerentes de ajuste de status (adjustment of status) nos meses em que permite que esses requerentes usem essa tabela, o que dá aos filhos uma data de disponibilidade um pouco anterior e um resultado melhor. Nos casos consulares, o Departamento de Estado em geral tem considerado a tabela Final Action Dates. Como os dois órgãos podem chegar a resultados diferentes para o mesmo filho, o lugar onde o filho conclui o caso pode fazer diferença.
+"Visto ficou disponível" é a mais tardia de duas datas: a data de aprovação da petição e o primeiro dia do mês em que a [tabela Final Action Dates](https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa) do Visa Bulletin mostra a data de prioridade como corrente. O USCIS segue essa tabela, em regra, para os pedidos de ajuste de status (adjustment of status) no I-485 protocolados desde 15 de agosto de 2025, e o Departamento de Estado a segue nos casos consulares. Do início de 2023 até essa data, o USCIS usou a tabela Dates for Filing em alguns meses, por isso orientações e calculadoras mais antigas podem mostrar um resultado melhor do que o que o seu filho vai ter. Protocolar antes, com base na tabela Dates for Filing, não congela a idade do filho.
 
 ## O prazo de um ano para buscar a residência
 

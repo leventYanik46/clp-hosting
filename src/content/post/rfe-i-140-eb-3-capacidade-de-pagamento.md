@@ -11,6 +11,7 @@ tags:
   - Green Card
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-09-19T10:52:33.731-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "RFE no I-140 do EB-3: capacidade de pagamento e experiência"
   description: >-
@@ -34,7 +35,7 @@ Duas situações costumam derrubar empregadores. Uma empresa que patrocina muito
 
 O trabalhador precisa ter atendido a todos os requisitos da vaga certificada até a data de prioridade. A experiência normalmente é comprovada por cartas de empregadores anteriores. Uma carta aproveitável informa o nome e o endereço do empregador, o nome e o cargo de quem assina, o cargo do trabalhador, as datas do emprego, se o trabalho era em tempo integral e uma descrição específica das atribuições.
 
-As cartas fracas que mais vemos não trazem datas ou carga horária, descrevem as atribuições de forma vaga demais para corresponder ao PERM, foram escritas por um colega em vez de um supervisor ou do RH, ou tratam de experiência adquirida depois do protocolo do PERM. Empregadores anteriores que fecharam ou que não colaboram são um problema à parte; provas secundárias, como holerites, registros fiscais, contratos e declarações de ex-colegas, podem ajudar, junto com uma explicação de por que a carta principal não está disponível.
+As cartas fracas não trazem datas ou carga horária, descrevem as atribuições de forma vaga demais para corresponder ao PERM, foram escritas por um colega em vez de um supervisor ou do RH, ou tratam de experiência adquirida depois do protocolo do PERM. Empregadores anteriores que fecharam ou que não colaboram são um problema à parte; provas secundárias, como holerites, registros fiscais, contratos e declarações de ex-colegas, podem ajudar, junto com uma explicação de por que a carta principal não está disponível.
 
 A experiência adquirida com o próprio empregador patrocinador é outra armadilha. Ela normalmente não pode contar, a menos que o cargo anterior fosse substancialmente diferente da vaga oferecida.
 
@@ -54,7 +55,7 @@ Uma notificação de intenção de negativa (notice of intent to deny, NOID) é 
 
 ## Se o I-140 for negado
 
-O empregador pode protocolar uma moção de reabertura ou de reconsideração, ou um recurso ao Administrative Appeals Office, pelo Formulário I-290B, em geral dentro de 30 dias da decisão. Em alguns casos, protocolar um novo I-140 é mais rápido, se a certificação trabalhista ainda puder sustentá-lo. Um I-140 negado não preserva a data de prioridade do trabalhador, o que é mais um motivo para acertar no primeiro protocolo. Para a sequência completa das fases, veja o nosso guia do [processo do green card EB-3 passo a passo](/pt/processo-green-card-eb-3-passo-a-passo) e, para o lado do empregador no patrocínio, a nossa página de [soluções de imigração empresarial e de trabalho](/pt/practice-area/key-services/business-employment-immigration-solutions).
+O empregador pode protocolar uma moção de reabertura ou de reconsideração, ou um recurso ao Administrative Appeals Office, pelo Formulário I-290B, em geral dentro de 30 dias da decisão. Em alguns casos, protocolar um novo I-140 é mais rápido, se a certificação trabalhista ainda puder sustentá-lo. Um novo I-140 com a mesma certificação trabalhista mantém a mesma data de prioridade, [o dia em que o Departamento do Trabalho aceitou o pedido de certificação](https://www.law.cornell.edu/cfr/text/8/204.5). Se a certificação não puder mais ser usada, uma nova traz uma data nova e posterior, o que é mais um motivo para acertar no primeiro protocolo. Para a sequência completa das fases, veja o nosso guia do [processo do green card EB-3 passo a passo](/pt/processo-green-card-eb-3-passo-a-passo) e, para o lado do empregador no patrocínio, a nossa página de [soluções de imigração empresarial e de trabalho](/pt/practice-area/key-services/business-employment-immigration-solutions).
 
 Se o seu I-140 do EB-3 recebeu um RFE ou você quer que o processo seja revisado antes do protocolo, uma consulta com a Capitol Law Partners pode analisar as provas de capacidade de pagamento e de experiência. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 

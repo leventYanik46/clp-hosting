@@ -25,7 +25,7 @@ Bir B-2 ziyaretçisi, USCIS F-1 statüsüne geçişi onaylayana kadar tek bir de
 
 ## ABD içinden kimler başvurabilir
 
-Ülkeye Vize Muafiyet Programı (Visa Waiver Program) kapsamında değil, B-2 ziyaretçisi olarak kabul edilmiş olmanız gerekir; çünkü Vize Muafiyet Programı ile girenler öğrenci statüsüne geçemez. I-94'ünüzün USCIS'in başvuruyu teslim aldığı gün hâlâ geçerli olması ve bu arada B-2 statünüzü korumuş olmanız gerekir: çalışmak yok, derse girmek yok. Vizesine konsoloslukta "prospective student" (muhtemel öğrenci) notu düşülmüş ziyaretçilerin işi daha kolaydır, çünkü bu not konsolosluk memurunun planı zaten bildiğini gösterir. [Statü değişikliği ve I-539 süre uzatımı](/tr/practice-area/key-services/change-and-extension-of-status) alanındaki çalışmalarımızda önce giriş kaydını inceleriz, çünkü zaten sorunlu olan bir kabul, iyi hazırlanmış bir başvuruyla düzeltilemez.
+Ülkeye Vize Muafiyet Programı (Visa Waiver Program) kapsamında değil, B-2 ziyaretçisi olarak kabul edilmiş olmanız gerekir; çünkü Vize Muafiyet Programı ile girenler öğrenci statüsüne geçemez. I-94'ünüzün USCIS'in başvuruyu teslim aldığı gün hâlâ geçerli olması ve bu arada B-2 statünüzü korumuş olmanız gerekir: çalışmak yok, derse girmek yok. [Statü değişikliği ve I-539 süre uzatımı](/tr/practice-area/key-services/change-and-extension-of-status) alanındaki çalışmalarımızda önce giriş kaydını inceleriz, çünkü zaten sorunlu olan bir kabul, iyi hazırlanmış bir başvuruyla düzeltilemez.
 
 ## B-2'den F-1'e statü değişikliği adım adım
 

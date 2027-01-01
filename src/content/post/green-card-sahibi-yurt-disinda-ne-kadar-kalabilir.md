@@ -11,6 +11,7 @@ tags:
   - Travel Documents
 image: ~/assets/images/practice-areas/globe-on-suitcase.jpg
 publishDate: 2026-09-09T15:26:14.550-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Green Card Sahibi Yurt Dışında Ne Kadar Kalabilir?"
   description: >-
@@ -34,7 +35,7 @@ Günler testin kendisi değil, kanıtıdır. Daimi oturumun terk edilmiş sayıl
 
 ## CBP havalimanında neler yapabilir
 
-Daimi oturumun terk edildiğinden şüphelenen bir memur sizi sorgulayabilir, telefonunuzu ve belgelerinizi inceleyebilir ve yasal daimi oturum statüsünden feragat kaydı olan Form I-407'yi imzalamanızı isteyebilir. İmzalamak isteğe bağlıdır. Reddetme, kartınızı elinizde tutma ve bir göçmenlik hakimine çıkarılmayı talep etme hakkına sahipsiniz. Reddederseniz CBP sizi yine de ülkeye kabul edebilir ya da bir Mahkemeye Çıkma Bildirimi (Notice to Appear) düzenleyip duruşmaya kadar ülkeye girmenize izin verebilir. Daimi oturumu terk ettiğinize yalnızca bir göçmenlik hakimi karar verebilir ve bu duruşmada terki açık, kesin ve ikna edici kanıtlarla (clear, unequivocal and convincing evidence) ispat yükü devlettedir. Baskı altında I-407'yi imzalayan daimi oturum sahipleri bu korumayı birkaç saniye içinde elden çıkarır. Size bu form uzatıldıysa süre isteyin ve duruşmadan önce [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) ekibimizle iletişime geçin.
+Daimi oturumun terk edildiğinden şüphelenen bir memur sizi sorgulayabilir, telefonunuzu ve belgelerinizi inceleyebilir ve yasal daimi oturum statüsünden feragat kaydı olan Form I-407'yi imzalamanızı isteyebilir. İmzalamak isteğe bağlıdır. Reddetme, kartınızı elinizde tutma ve bir göçmenlik hakimine çıkarılmayı talep etme hakkına sahipsiniz. Reddederseniz CBP sizi yine de ülkeye kabul edebilir ya da bir Mahkemeye Çıkma Bildirimi (Notice to Appear) düzenleyip duruşmaya kadar ülkeye girmenize izin verebilir. Bu durumda daimi oturumu terk edip etmediğinize hakim karar verir ve bu duruşmada terki açık ve ikna edici kanıtlarla (clear and convincing evidence) ispat yükü devlettedir. Baskı altında I-407'yi imzalayan daimi oturum sahipleri bu korumayı birkaç saniye içinde elden çıkarır. Size bu form uzatıldıysa süre isteyin ve duruşmadan önce [sınır dışı etme savunması](/tr/practice-area/key-services/removal-defense) ekibimizle iletişime geçin.
 
 ## Vergi tuzağı
 

@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-23T10:45:40.952-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Médiation ou arbitrage pour les litiges commerciaux"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Médiation ou arbitrage pour un litige commercial : coût, rapidité, confidentialité, recours, et quand le tribunal reste la meilleure voie pour votre entreprise.
 ---
-La médiation et l'arbitrage sont deux alternatives à l'action en justice, mais elles fonctionnent de manière opposée. En médiation, un tiers neutre aide les parties à négocier, et rien n'est décidé sans l'accord des deux. En arbitrage, un arbitre privé ou un tribunal arbitral examine les preuves et rend une sentence obligatoire que les tribunaux feront exécuter et annuleront rarement. Choisir entre médiation ou arbitrage pour un litige commercial revient donc à choisir qui garde la main : la médiation laisse l'issue entre vos mains, tandis que l'arbitrage la confie à un décideur dont la décision est difficilement contestable.
+La médiation et l'arbitrage sont deux alternatives à l'action en justice, mais elles fonctionnent de manière opposée. En médiation, un tiers neutre aide les parties à négocier, et rien n'est décidé sans l'accord des deux. En arbitrage, un arbitre privé ou un tribunal arbitral examine les preuves et rend une sentence obligatoire que les tribunaux font généralement exécuter et annulent rarement. Choisir entre médiation ou arbitrage pour un litige commercial revient donc à choisir qui garde la main : la médiation laisse l'issue entre vos mains, tandis que l'arbitrage la confie à un décideur dont la décision est difficilement contestable.
 
 Souvent, vous ne partez pas de zéro, car votre contrat impose déjà l'une de ces voies, ou les deux. Lisez d'abord la clause de règlement des différends, puis réfléchissez à la stratégie. Nos avocats en [contentieux commercial et résolution des litiges](/fr/practice-area/key-services/commercial-litigation-dispute-resolution) représentent des entreprises en médiation, en arbitrage et devant les tribunaux ; nos conseils ne penchent donc vers aucune instance en particulier.
 
 ## Le fonctionnement de la médiation
 
-Un médiateur, souvent un juge à la retraite ou un avocat d'affaires expérimenté, rencontre les deux parties, généralement lors d'une séance d'une journée entière où chaque partie occupe une salle distincte. Le médiateur fait circuler les offres, met à l'épreuve les hypothèses de chacun et souligne les risques que chaque partie sous-estime peut-être. Si vous parvenez à un accord, il est consigné dans un accord transactionnel exécutoire comme n'importe quel autre contrat. Dans le cas contraire, vous restez libre de saisir un tribunal ou un arbitre.
+Un médiateur, souvent un juge à la retraite ou un avocat d'affaires expérimenté, rencontre les deux parties, généralement lors d'une séance d'une journée entière où chaque partie occupe une salle distincte. Le médiateur fait circuler les offres, met à l'épreuve les hypothèses de chacun et souligne les risques que chaque partie sous-estime peut-être. Si vous parvenez à un accord, il est consigné dans un accord transactionnel qui, une fois signé, est exécutoire comme n'importe quel autre contrat. Dans le cas contraire, vous restez libre de saisir un tribunal ou un arbitre, tant que le délai pour agir n'est pas expiré : les discussions ne suspendent normalement pas ce délai.
 
 La médiation est relativement peu coûteuse parce qu'elle est brève, et les parties se partagent généralement les honoraires du médiateur. Ce que vous dites est en principe confidentiel en vertu des règles de médiation, de la loi ou de l'accord de médiation lui-même, mais l'étendue de cette protection varie selon les juridictions ; vérifiez-la donc avant la séance.
 
@@ -34,9 +35,9 @@ La médiation fonctionne le mieux lorsque les deux parties ont une raison de tra
 
 ## Le fonctionnement de l'arbitrage
 
-L'arbitrage est un procès privé. Les parties conviennent, dans leur contrat ou après la naissance d'un litige, de soumettre leurs demandes à un arbitre, généralement selon le règlement d'une institution comme l'American Arbitration Association ou JAMS. La procédure comprend des demandes écrites, un échange limité de documents, l'audition de témoins lors d'une audience et une sentence écrite.
+L'arbitrage est un procès privé. Les parties conviennent, dans leur contrat ou après la naissance d'un litige, de soumettre leurs demandes à un arbitre, généralement selon le règlement d'une institution comme l'American Arbitration Association ou JAMS. La procédure comprend généralement des demandes écrites, un échange limité de documents, l'audition de témoins lors d'une audience et une sentence écrite.
 
-Le Federal Arbitration Act rend exécutoires la plupart des conventions d'arbitrage commerciales, et les tribunaux ne peuvent annuler une sentence que pour des motifs étroits, comme la fraude, une partialité manifeste ou un excès de pouvoir de l'arbitre. Une erreur de droit de l'arbitre ne suffit généralement pas. Ce caractère définitif est à la fois le principal atout et le principal risque.
+Le Federal Arbitration Act rend exécutoires la plupart des conventions d'arbitrage commerciales, et, en vertu de cette loi, les tribunaux ne peuvent annuler une sentence que pour des [motifs étroits](https://www.law.cornell.edu/uscode/text/9/10), comme la fraude, une partialité manifeste ou un excès de pouvoir de l'arbitre. Une erreur de droit de l'arbitre ne suffit généralement pas. Ce caractère définitif est à la fois le principal atout et le principal risque. Les délais sont également courts : selon la loi fédérale, la demande d'annulation doit être notifiée à l'autre partie dans les [trois mois](https://www.law.cornell.edu/uscode/text/9/12) suivant la sentence, et selon les lois de DC, de Virginie et de New York, vous avez généralement 90 jours pour saisir le tribunal.
 
 L'arbitrage n'est pas toujours moins cher qu'un procès. Les parties rémunèrent les arbitres à l'heure ou à la journée et versent des frais administratifs à l'institution, des coûts qu'un tribunal ne facture pas. Les économies viennent d'une phase de découverte (discovery) plus restreinte et d'un calendrier plus court, à condition que les parties et l'arbitre s'y tiennent.
 
@@ -61,7 +62,7 @@ Le meilleur moment pour réfléchir à l'instance compétente, c'est avant qu'un
 
 Si un litige se prépare déjà, une [lettre de mise en demeure pour rupture de contrat](/fr/lettre-mise-en-demeure-rupture-contrat) bien rédigée prépare souvent une médiation productive en mettant d'abord les faits et les chiffres sur la table.
 
-Si vous hésitez entre médiation, arbitrage et tribunal pour un litige commercial, Capitol Law Partners peut examiner votre contrat et vous recommander l'instance adaptée à vos objectifs. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
+Si vous hésitez entre médiation, arbitrage et tribunal pour un litige commercial, une consultation à notre [bureau de New York](/fr/locations/new-york) permet d'examiner ce que votre contrat impose et l'instance adaptée à vos objectifs. [Prenez rendez-vous](https://capitollawpartners.com/fr/schedule).
 
 Cet article est fourni à titre informatif uniquement et ne constitue pas un avis juridique. Cette communication ne crée aucune relation avocat-client.
 

@@ -11,6 +11,7 @@ tags:
   - Exchange Visitor
 image: ~/assets/images/practice-areas/laptop-coffee-work.jpg
 publishDate: 2026-09-29T13:55:13.689-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "J-1 to H-1B Change of Status: Timing and Barriers"
   description: >-
@@ -20,7 +21,7 @@ seo:
   description: >-
     Changing from J-1 to H-1B status: the 212(e) bar, the 30-day grace period trap, cap registration timing, and when consular processing is the better route.
 ---
-You can change from J-1 to H-1B status inside the United States, but only if two conditions hold: you are not subject to the two-year home residency requirement (or you already hold an approved waiver), and your J-1 status is still valid on the day USCIS decides the petition. The second condition catches more people than the first. A J-1 program that ends in June and an H-1B start date of October 1 leaves a gap that the 30-day grace period does not cover, and USCIS will not approve a change of status for someone who is out of status when the decision is made.
+You can change from J-1 to H-1B status inside the United States, but only if two conditions hold: you are not subject to the two-year home residency requirement (or you already hold an approved waiver), and your J-1 status [has not expired when the petition is filed](https://www.law.cornell.edu/cfr/text/8/248.1) and carries you until H-1B status can begin. The second condition catches more people than the first. A J-1 program that ends in June and an H-1B start date of October 1 leaves a gap that the 30-day grace period does not cover. A gap like that generally needs its own Form I-539 filing to bridge it. Without one, USCIS can approve the petition but refuse the change of status, and you would have to apply for the visa at a consulate abroad.
 
 ## The Section 212(e) gate
 
@@ -38,7 +39,7 @@ The bridge options, in rough order of preference:
 - Change to another status that you qualify for, such as F-1 for a degree program or B-2 to await the H-1B start date, and then change to H-1B from that status. USCIS views a bridge to B-2 skeptically if the stated purpose is to wait for work, so the request must be truthful and well documented.
 - Depart and consular process the H-1B. This avoids the status gap entirely and is the standard route for anyone subject to 212(e) who obtains a waiver late in the cycle.
 
-The 30-day grace period after a J-1 program is not a status for change-of-status purposes. You can remain in the country during it, but you cannot work, and a petition decided after it expires will be approved for consular notification only, not as a change of status. Timing the cap-subject petition so that the J-1 end date falls after October 1 solves most of this, which may mean asking the sponsor to extend the DS-2019 by a few months.
+The 30-day grace period after a J-1 program does not solve the October 1 problem. You can remain in the country during it, but you cannot work, and it is too short to reach October 1 from a program that ends in the spring or early summer. If nothing bridges the gap, USCIS can approve the petition for consular notification only, not as a change of status. Timing the cap-subject petition so that the J-1 end date falls after October 1 solves most of this, which may mean asking the sponsor to extend the DS-2019 by a few months.
 
 ## Cap-exempt employers change the math
 

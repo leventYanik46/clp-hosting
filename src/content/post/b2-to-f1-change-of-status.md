@@ -25,7 +25,7 @@ A B-2 visitor may not sit in a single class until USCIS approves a change to F-1
 
 ## Who can apply from inside the United States
 
-You must have been admitted as a B-2 visitor, not under the Visa Waiver Program, because Visa Waiver entrants cannot change to student status. Your I-94 must still be valid on the day USCIS receives the application, and you must have kept B-2 status in the meantime: no work, no classes. Visitors whose visa was annotated "prospective student" at the consulate have an easier time, because the annotation shows that the consular officer already knew about the plan. Our [change of status and I-539 extension](/practice-area/key-services/change-and-extension-of-status) practice reviews the entry record first, since an admission that is already compromised cannot be fixed by a well-prepared application.
+You must have been admitted as a B-2 visitor, not under the Visa Waiver Program, because Visa Waiver entrants cannot change to student status. Your I-94 must still be valid on the day USCIS receives the application, and you must have kept B-2 status in the meantime: no work, no classes. Our [change of status and I-539 extension](/practice-area/key-services/change-and-extension-of-status) practice reviews the entry record first, since an admission that is already compromised cannot be fixed by a well-prepared application.
 
 ## The B-2 to F-1 sequence, step by step
 

@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/glass-office-towers.jpg
 publishDate: 2026-10-13T16:07:46.488-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Visa TN negada en la frontera: causas y próximos pasos"
   description: >-
@@ -24,13 +25,13 @@ Cuando se niega una visa TN en la frontera, el motivo habitual es que el oficial
 
 ## El puesto no corresponde a la profesión
 
-Los oficiales de la Oficina de Aduanas y Protección Fronteriza (CBP) leen la carta del empleador a la luz de la profesión TN que menciona. Si las funciones parecen de otro trabajo, el oficial rechazará la solicitud, incluso cuando el solicitante esté muy calificado. Nuestra lista de [profesiones de la visa TN y sus requisitos](/es/visa-tn-lista-de-profesiones) muestra lo estrechas que son algunas categorías, y nuestro equipo de [visa de trabajo TN](/es/practice-area/key-services/tn-visa) redacta la carta para que se ajuste a la categoría antes de que usted llegue a la frontera.
+Los oficiales de la Oficina de Aduanas y Protección Fronteriza (CBP) leen la carta del empleador a la luz de la profesión TN que menciona. Si las funciones parecen de otro trabajo, el oficial rechazará la solicitud, incluso cuando el solicitante esté muy calificado. Nuestra lista de [profesiones de la visa TN y sus requisitos](/es/visa-tn-lista-de-profesiones) muestra lo estrechas que son algunas categorías, y nuestra página de la [visa de trabajo TN](/es/practice-area/key-services/tn-visa) explica qué debe demostrar la carta.
 
 Las categorías que generan más rechazos son analista de sistemas de cómputo, consultor en administración, técnico científico e ingeniero. Para cada una, la carta debe describir funciones de nivel profesional que se ajusten a la definición de la categoría. Un puesto de software que consiste sobre todo en programar no debe presentarse como análisis de sistemas. Un técnico debe trabajar en apoyo directo de profesionales de una disciplina de la lista. Un ingeniero debe realizar realmente trabajo de ingeniería, no coordinación de proyectos ni ventas.
 
 ## Credenciales que no corresponden
 
-El solicitante debe cumplir el requisito específico de título o licencia de la profesión invocada, y el título debe ser de un campo relacionado con el puesto. Un título en administración de empresas no sirve para respaldar una TN de ingeniero. Un título de tres años obtenido fuera de Norteamérica quizá no equivalga a un título de licenciatura (bachelor's degree) estadounidense, y los oficiales pueden pedir una evaluación de credenciales que lo demuestre. Las profesiones que exigen licencia, como la enfermería, necesitan la licencia y, en el caso de los trabajadores de la salud, un certificado de trabajador de la salud (health care worker certificate).
+El solicitante debe cumplir el requisito específico de título o licencia de la profesión invocada, y el título debe ser de un campo relacionado con el puesto. Un título en administración de empresas no sirve para respaldar una TN de ingeniero. Un título de tres años obtenido fuera de Norteamérica quizá no equivalga a un título de licenciatura (bachelor's degree) estadounidense, y un título obtenido fuera de Estados Unidos, Canadá y México [debe ir acompañado de una evaluación de credenciales](https://www.law.cornell.edu/cfr/text/8/214.6). Las profesiones que exigen licencia, como la enfermería, necesitan la licencia y, en el caso de los trabajadores de la salud, un certificado de trabajador de la salud (health care worker certificate).
 
 Lleve los originales de su título y de su historial académico, la evaluación si su título es de otro país y cualquier licencia. La falta de originales es uno de los motivos de rechazo más simples y uno de los más fáciles de evitar.
 
@@ -46,7 +47,7 @@ En un puerto de entrada, un rechazo suele adoptar una de tres formas:
 
 - El oficial rechaza la TN y usted retira su solicitud de admisión. Es el resultado más común y no conlleva un impedimento para regresar.
 - El oficial difiere la inspección (deferred inspection) y le pide que vuelva con más documentos.
-- En casos graves, como una conclusión de tergiversación o la falta de documentos adecuados, el oficial puede ordenar la expulsión acelerada (expedited removal), que conlleva un impedimento de cinco años para regresar.
+- En casos graves, como una conclusión de tergiversación o la falta de documentos adecuados, el oficial puede ordenar la expulsión acelerada (expedited removal), que conlleva un impedimento de al menos cinco años para regresar. Una conclusión de tergiversación intencional es además [una causal de inadmisibilidad aparte](https://www.law.cornell.edu/uscode/text/8/1182), sin fecha de vencimiento, y superarla exige un perdón (waiver).
 
 Para los solicitantes mexicanos, un rechazo en el consulado suele emitirse conforme a la sección 214(b), lo que significa que el funcionario no quedó convencido de que usted califica, o conforme a la sección 221(g) cuando faltan documentos. Todo rechazo queda registrado. Presentarse en otro puerto de entrada no lo borra, y debe esperar preguntas al respecto en su próxima solicitud.
 

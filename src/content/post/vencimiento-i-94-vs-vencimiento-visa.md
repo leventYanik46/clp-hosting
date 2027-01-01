@@ -11,6 +11,7 @@ tags:
   - Change of Status
 image: ~/assets/images/practice-areas/visa-stamp.jpg
 publishDate: 2026-09-26T14:27:13.424-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Vencimiento del I-94 o de la visa: qué fecha cuenta"
   description: >-
@@ -34,7 +35,7 @@ Hace años que la CBP dejó de emitir tarjetas I-94 en papel en los aeropuertos.
 
 ## Duración del estatus para estudiantes y visitantes de intercambio
 
-Los no inmigrantes F-1 y J-1 son admitidos por la duración del estatus (duration of status), que aparece en el I-94 como D/S en lugar de una fecha. Su estadía dura entonces mientras usted cumpla las condiciones de su programa, más un período de gracia: 60 días para los estudiantes F-1 después de que termina el programa o la OPT posterior a los estudios, y 30 días para los visitantes de intercambio J-1. Las fechas que importan están en su Formulario I-20 o DS-2019, y su escuela o su patrocinador debe extenderlas antes de que se cumplan. Los estudiantes M-1, en cambio, reciben una fecha fija ligada a su programa. Al momento de escribir este artículo, el DHS ha propuesto reemplazar la duración del estatus por períodos de admisión fijos, así que confirme la regla vigente antes de confiar en el D/S. Los estudiantes que comparan categorías pueden ver las diferencias en nuestro artículo sobre las [visas F-1, J-1 y M-1](/es/diferencias-visa-f1-j1-m1-estudiantes), y la página de la [visa F-1](/es/practice-area/key-services/f-1-visa) explica en detalle las reglas para mantener el estatus.
+Los no inmigrantes F-1 y J-1 son admitidos por la duración del estatus (duration of status), que aparece en el I-94 como D/S en lugar de una fecha. Su estadía dura entonces mientras usted cumpla las condiciones de su programa, más un período de gracia: 60 días para los estudiantes F-1 después de que termina el programa o la OPT posterior a los estudios, y 30 días para los visitantes de intercambio J-1. Las fechas que importan están en su Formulario I-20 o DS-2019, y su escuela o su patrocinador debe extenderlas antes de que se cumplan. Los estudiantes M-1, en cambio, reciben una fecha fija ligada a su programa. Una norma del DHS de 2026 habría reemplazado la duración del estatus por períodos de admisión fijos, pero un tribunal federal la [anuló el 16 de noviembre de 2026](https://www.ice.gov/sevis/whats-new). A fines de diciembre de 2026 todavía era posible una apelación, así que confirme la regla vigente antes de confiar en el D/S. Los estudiantes que comparan categorías pueden ver las diferencias en nuestro artículo sobre las [visas F-1, J-1 y M-1](/es/diferencias-visa-f1-j1-m1-estudiantes), y la página de la [visa F-1](/es/practice-area/key-services/f-1-visa) explica en detalle las reglas para mantener el estatus.
 
 ## Qué pasa si se queda después del vencimiento del I-94
 

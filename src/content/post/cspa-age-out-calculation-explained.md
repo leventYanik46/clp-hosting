@@ -12,6 +12,7 @@ tags:
   - CSPA
 image: ~/assets/images/practice-areas/family-walking.jpg
 publishDate: 2026-09-30T17:23:33.485-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "CSPA Age Calculation: How Children Avoid Aging Out"
   description: >-
@@ -33,11 +34,11 @@ A second freeze applies when a permanent resident parent naturalizes while an F2
 
 For everyone else, the statute gives a formula. Take the child's age on the date a visa became available. Subtract the number of days the petition was pending, from the receipt date to the approval date. If the result is under 21, the child is protected, provided the child "seeks to acquire" permanent residence within one year.
 
-The formula covers F2A children of permanent residents, derivative children in F2B, F3 and F4 family cases, derivative children in employment-based cases, and diversity visa derivatives. A short worked example: a child is 21 years and 4 months old on the first day of the month the priority date becomes current. The I-130 was pending for nine months before approval. The CSPA age is 20 years and 7 months, so the child qualifies, as long as the one-year step is taken. In a sibling case, where the wait is long and the petition is often approved within a year or two, the subtraction is usually small and many children age out; see our post on [derivatives in a sibling green card case](/sibling-green-card-spouse-children-derivatives).
+The formula covers F2A children of permanent residents, derivative children in F2B, F3 and F4 family cases, derivative children in employment-based cases, and diversity visa derivatives. A short worked example: a child is 21 years and 4 months old on the first day of the month the priority date becomes current. The I-130 was pending for nine months before approval. The CSPA age is 20 years and 7 months, so the child qualifies, as long as the one-year step is taken. In a sibling case the wait is long, but only the time USCIS took to approve the petition is subtracted, so many children age out; see our post on [derivatives in a sibling green card case](/sibling-green-card-spouse-children-derivatives).
 
 ### Which Visa Bulletin chart counts
 
-"Visa became available" is the later of two dates: the petition approval date, and the first day of the month in which the Visa Bulletin shows the priority date as current. Since early 2023, USCIS has used the Dates for Filing chart for adjustment applicants in months when it allows adjustment applicants to use that chart, which gives children a slightly earlier availability date and a better result. For consular cases, the Department of State has generally looked to the Final Action Dates chart. Because the two agencies can reach different results for the same child, where the child completes the case can matter. Our explainer on [priority dates versus filing dates](/priority-date-vs-filing-date) covers the two charts.
+"Visa became available" is the later of two dates: the petition approval date, and the first day of the month in which the [Final Action Dates chart](https://www.uscis.gov/green-card/green-card-processes-and-procedures/child-status-protection-act-cspa) of the Visa Bulletin shows the priority date as current. USCIS follows that chart, as a rule, for I-485 applications filed since August 15, 2025, and the State Department follows it in consular cases. From early 2023 until then, USCIS used the Dates for Filing chart in some months, so older advice and calculators can show a better result than your child will get. Filing early under the Dates for Filing chart does not freeze the child's age. Our explainer on [priority dates versus filing dates](/priority-date-vs-filing-date) covers the two charts.
 
 ## The one-year seek-to-acquire deadline
 

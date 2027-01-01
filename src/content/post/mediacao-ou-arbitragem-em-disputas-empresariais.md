@@ -11,6 +11,7 @@ tags:
   - Litigation
 image: ~/assets/images/practice-areas/gavel-dark-desk.jpg
 publishDate: 2026-09-23T10:45:40.952-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "Mediação ou arbitragem em disputas empresariais"
   description: >-
@@ -20,13 +21,13 @@ seo:
   description: >-
     Mediação ou arbitragem em disputas empresariais: custo, rapidez, confidencialidade, recursos e quando o tribunal ainda é o melhor foro para sua empresa.
 ---
-A mediação e a arbitragem são alternativas a uma ação judicial, mas funcionam de maneiras opostas. Na mediação, um terceiro neutro ajuda as partes a negociar, e nada é decidido sem a concordância dos dois lados. Na arbitragem, um árbitro privado ou um painel ouve as provas e profere uma sentença arbitral (award) vinculante, que os tribunais executam e raramente anulam. Por isso, escolher entre mediação ou arbitragem em uma disputa empresarial é, na verdade, escolher quanto controle você quer manter: a mediação deixa o resultado nas suas mãos, enquanto a arbitragem o entrega a alguém cuja decisão você não consegue contestar com facilidade.
+A mediação e a arbitragem são alternativas a uma ação judicial, mas funcionam de maneiras opostas. Na mediação, um terceiro neutro ajuda as partes a negociar, e nada é decidido sem a concordância dos dois lados. Na arbitragem, um árbitro privado ou um painel ouve as provas e profere uma sentença arbitral (award) vinculante, que os tribunais em geral executam e raramente anulam. Por isso, escolher entre mediação ou arbitragem em uma disputa empresarial é, na verdade, escolher quanto controle você quer manter: a mediação deixa o resultado nas suas mãos, enquanto a arbitragem o entrega a alguém cuja decisão você não consegue contestar com facilidade.
 
 Muitas vezes você não escolhe do zero, porque o seu contrato já exige uma delas, ou as duas. Leia primeiro a cláusula de solução de disputas e só depois pense na estratégia. Nossos advogados de [contencioso comercial e resolução de disputas](/pt/practice-area/key-services/commercial-litigation-dispute-resolution) representam empresas em mediações, arbitragens e processos judiciais, de modo que a orientação não pende para nenhum foro específico.
 
 ## Como funciona a mediação
 
-Um mediador, muitas vezes um juiz aposentado ou um advogado empresarial experiente, reúne-se com os dois lados, geralmente em uma sessão de um dia inteiro, com cada parte em uma sala separada. O mediador leva e traz propostas, testa as premissas de cada lado e aponta riscos que cada parte talvez esteja subestimando. Se houver acordo, ele é formalizado em um termo de acordo exequível como qualquer outro contrato. Se não houver, as partes continuam livres para litigar ou arbitrar.
+Um mediador, muitas vezes um juiz aposentado ou um advogado empresarial experiente, reúne-se com os dois lados, geralmente em uma sessão de um dia inteiro, com cada parte em uma sala separada. O mediador leva e traz propostas, testa as premissas de cada lado e aponta riscos que cada parte talvez esteja subestimando. Se houver acordo, ele é formalizado em um termo de acordo que, depois de assinado, é exequível como qualquer outro contrato. Se não houver, as partes continuam livres para litigar ou arbitrar, desde que o prazo para ajuizar a ação não tenha vencido: as conversas normalmente não suspendem esse prazo.
 
 A mediação é relativamente barata porque é curta, e as partes normalmente dividem os honorários do mediador. O que você diz costuma ser confidencial por força das regras de mediação, de leis ou do próprio acordo de mediação, embora o alcance dessa proteção varie conforme a jurisdição, por isso confirme-o antes da sessão.
 
@@ -34,9 +35,9 @@ A mediação funciona melhor quando os dois lados têm motivos para fazer acordo
 
 ## Como funciona a arbitragem
 
-A arbitragem é um julgamento privado. As partes concordam, no contrato ou depois que a disputa surge, em submeter suas pretensões a um árbitro, geralmente segundo as regras de uma instituição como a American Arbitration Association ou a JAMS. O procedimento inclui alegações escritas, troca limitada de documentos, depoimento de testemunhas em audiência e uma sentença arbitral escrita.
+A arbitragem é um julgamento privado. As partes concordam, no contrato ou depois que a disputa surge, em submeter suas pretensões a um árbitro, geralmente segundo as regras de uma instituição como a American Arbitration Association ou a JAMS. O procedimento geralmente inclui alegações escritas, troca limitada de documentos, depoimento de testemunhas em audiência e uma sentença arbitral escrita.
 
-O Federal Arbitration Act torna exequível a maioria das convenções de arbitragem comercial, e os tribunais só podem anular uma sentença arbitral por motivos restritos, como fraude, parcialidade evidente ou um árbitro que exceda seus poderes. Um erro jurídico do árbitro geralmente não basta. Essa definitividade é, ao mesmo tempo, a principal característica e o principal risco.
+O Federal Arbitration Act torna exequível a maioria das convenções de arbitragem comercial, e, segundo essa lei, os tribunais só podem anular uma sentença arbitral por [motivos restritos](https://www.law.cornell.edu/uscode/text/9/10), como fraude, parcialidade evidente ou um árbitro que exceda seus poderes. Um erro jurídico do árbitro geralmente não basta. Essa definitividade é, ao mesmo tempo, a principal característica e o principal risco. Os prazos também são curtos: pela lei federal, a impugnação deve ser notificada à outra parte em até [três meses](https://www.law.cornell.edu/uscode/text/9/12) após a sentença arbitral, e pelas leis de DC, Virginia e New York você geralmente tem 90 dias para apresentar o pedido ao tribunal.
 
 A arbitragem nem sempre é mais barata do que o processo judicial. As partes pagam os árbitros por hora ou por dia e pagam taxas administrativas à instituição, custos que um tribunal não cobra. A economia vem de uma produção de provas (discovery) mais restrita e de um cronograma mais rápido, se as partes e o árbitro o mantiverem assim.
 
@@ -61,7 +62,7 @@ O melhor momento para pensar no foro é antes que exista uma disputa. Uma cláus
 
 Se uma disputa já está se formando, uma [carta de cobrança por quebra de contrato](/pt/carta-de-cobranca-por-quebra-de-contrato) bem redigida muitas vezes prepara o terreno para uma mediação produtiva, ao colocar primeiro os fatos e os números na mesa.
 
-Se você está decidindo entre mediação, arbitragem e processo judicial em uma disputa empresarial, a Capitol Law Partners pode revisar o seu contrato e recomendar o foro que se encaixa nos seus objetivos. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
+Se você está decidindo entre mediação, arbitragem e processo judicial em uma disputa empresarial, uma consulta no nosso [escritório de New York](/pt/locations/new-york) pode abranger o que o seu contrato exige e qual foro se encaixa nos seus objetivos. [Agende uma consulta](https://capitollawpartners.com/pt/schedule).
 
 Este artigo tem caráter meramente informativo e não constitui aconselhamento jurídico. Esta comunicação não estabelece uma relação advogado-cliente.
 

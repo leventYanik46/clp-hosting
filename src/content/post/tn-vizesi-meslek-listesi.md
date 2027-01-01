@@ -11,6 +11,7 @@ tags:
   - TN Visa
 image: ~/assets/images/practice-areas/startup-team-planning.jpg
 publishDate: 2026-09-10T09:23:52.311-04:00
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   title: "TN Vizesi Meslek Listesi: USMCA Kategorileri"
   description: >-
@@ -37,7 +38,7 @@ Birkaç kategori, diplomanın yerine veya diplomaya ek olarak deneyimi kabul ede
 
 Bilimsel teknisyen veya teknolog kategorisi farklıdır. Bu kategori kimya, biyoloji, mühendislik veya fizik gibi listede yer alan bir disiplinde teorik bilgi gerektirir ve işin o disiplindeki profesyonellere doğrudan destek niteliğinde olması gerekir. Bir kimyager veya mühendisle destek ilişkisi olmadan tek başına çalışan bir laboratuvar teknisyeni bu kategoriye uymaz.
 
-Kanada, Meksika ve Amerika Birleşik Devletleri dışından alınan diplomalar da sayılabilir, ancak ABD denkliğini gösteren bir diploma denklik değerlendirmesi (credential evaluation) getirmeniz gerekir.
+Kanada, Meksika ve Amerika Birleşik Devletleri dışından alınan diplomalar da sayılabilir, ancak [TN yönetmeliği](https://www.law.cornell.edu/cfr/text/8/214.6) bu diplomalarla birlikte bir denklik kuruluşunun hazırladığı değerlendirmeyi (credential evaluation) şart koşar.
 
 ## İşin meslekle örtüşmesi gerekir
 
