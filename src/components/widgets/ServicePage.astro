@@ -31,6 +31,10 @@ const serviceSlug = routePath.split('/').pop() ?? '';
 const breadcrumb = await getServiceBreadcrumb(serviceSlug, entry.data, lang);
 const languageAlternates = buildLanguageAlternatesForLangs(routePath, siteUrl, availableLangs, DEFAULT_SEO_LANG, false);
 const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, false);
+// Wide tables scroll inside their own box on phones instead of pushing the page sideways.
+const content = (post.content ?? '')
+  .replace(/<table(?=[\s>])/g, '<div class="overflow-x-auto" tabindex="0"><table')
+  .replace(/<\/table>/g, '</table></div>');
 ---
 
 <Layout
@@ -92,9 +96,9 @@ const ogLocaleAlternates = getAlternateOgLocalesForLangs(lang, availableLangs, f
         }
       </header>
       <div
-        class="mx-auto px-6 sm:px-6 max-w-3xl prose prose-md lg:prose-xl prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-primary prose-img:rounded-md prose-img:shadow-lg mt-8 prose-headings:scroll-mt-[80px] prose-li:my-0"
+        class="mx-auto px-6 sm:px-6 max-w-3xl prose prose-md lg:prose-xl prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-primary prose-img:rounded-md prose-img:shadow-lg mt-8 prose-headings:scroll-mt-[80px] prose-li:my-0 prose-table:min-w-[36rem]"
       >
-        <Fragment set:html={post.content} />
+        <Fragment set:html={content} />
       </div>
       {faq && faq.length > 0 && <FAQ items={faq} lang={lang} />}
     </article>
