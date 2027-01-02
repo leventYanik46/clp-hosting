@@ -103,7 +103,6 @@ post:
     <h2>EB-1B hakkında daha fazla bilgi</h2>
     <ul>
       <li><a href="/tr/amerika-birlesik-devletlerinde-yesil-kart-almanin-yollari">Amerika'da green card alma yolları ve başvuru seçenekleri</a></li>
-      <li><a href="/tr/permanent-resident-green-card-ve-gocmen-vizeleri">Green card ve göçmen vizeleri hakkında temel bilgiler</a></li>
     </ul>
 
     <h2>EB-1B dosyanızı başlatın</h2>

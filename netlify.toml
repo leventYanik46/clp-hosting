@@ -1338,3 +1338,29 @@
   from = "/small-business-%C4%B1ntellectual-property-protection-types"
   to   = "/small-business-intellectual-property-protection-types"
   status = 301
+
+# Older posts that were merged into a stronger page (January 2027)
+[[redirects]]
+  from = "/howtogetagreencard"
+  to   = "/ways-to-get-a-green-card-in-the-united-states"
+  status = 301
+
+[[redirects]]
+  from = "/understanding-the-u-s-green-card-process-a-step-by-step-guide"
+  to   = "/ways-to-get-a-green-card-in-the-united-states"
+  status = 301
+
+[[redirects]]
+  from = "/permanent-resident-green-card-and-immigrant-visas"
+  to   = "/ways-to-get-a-green-card-in-the-united-states"
+  status = 301
+
+[[redirects]]
+  from = "/immigration-law-in-the-u-s-what-you-need-to-know"
+  to   = "/how-the-united-states-immigration-system-works"
+  status = 301
+
+[[redirects]]
+  from = "/tr/permanent-resident-green-card-ve-gocmen-vizeleri"
+  to   = "/tr/amerika-birlesik-devletlerinde-yesil-kart-almanin-yollari"
+  status = 301

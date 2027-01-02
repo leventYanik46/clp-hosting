@@ -7,7 +7,7 @@ excerpt: >-
   catégories principales, les délais et les risques procéduraux.
 category: Immigration Law
 lang: fr
-translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
+translationGroup: how-the-united-states-immigration-system-works
 service: immigration-law
 image: /images/immigraiton-law.jpg
 imageWidth: 5760

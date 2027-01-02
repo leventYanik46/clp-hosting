@@ -30,7 +30,7 @@ Irkınız, dininiz, uyruğunuz, siyasi görüşünüz veya belirli bir sosyal gr
 
 - **Güney sınırını 20 Ocak 2025'ten bu yana yasa dışı yoldan geçenler.** Bir başkanlık bildirisi bu kişilerin ilticasını kısıtlıyor; konu ABD Yüksek Mahkemesi'nin önünde.
 - **Vize Muafiyet Programı (ESTA) ile girip süresini aşanlar.** Talebe USCIS değil, göçmenlik hâkimi karar verir.
-- **İkinci bir vatandaşlığı olanlar.** Göçmenlik İtiraz Kurulu (BIA) [Ekim 2026 tarihli bir kararında](https://www.justice.gov/eoir/media/1465531/dl) hâkimlere, Avrupa Birliği ülkeleri, Birleşik Krallık ve Kanada gibi ülkelerin vatandaşlarından gelen başvuruları genel olarak reddetmelerini söyledi. Karar Türkiye'yi saymıyor. Ancak o dosyadaki başvuru sahibinin de iki vatandaşlığı vardı; örneğin hem Türkiye hem Bulgaristan vatandaşıysanız karar sizi de ilgilendirir.
+- **İkinci bir vatandaşlığı olanlar.** Göçmenlik İtiraz Kurulu (BIA) [Ekim 2026 tarihli bir kararında](https://www.justice.gov/eoir/media/1465531/dl) hâkimlere, Avrupa Birliği ülkeleri, Birleşik Krallık ve Kanada gibi ülkelerin vatandaşlarından gelen başvuruları genel olarak reddetmelerini söyledi. Karar Türkiye'yi saymıyor. Ancak o dosyadaki başvuru sahibinin de iki vatandaşlığı vardı; örneğin hem Türkiye hem Bulgaristan vatandaşıysanız karar sizi de ilgilendirebilir, bu yüzden başvurmadan önce bir avukata danışın.
 
 İlticayı engelleyen durumlar da vardır: başkalarına zulmetmiş olmak, bazı ağır suçlar, güvenlik gerekçeleri ve ABD'ye gelmeden önce başka bir ülkeye kalıcı olarak yerleşmiş olmak bunlar arasındadır. Koşulları karşılasanız bile iltica takdire bağlıdır.
 

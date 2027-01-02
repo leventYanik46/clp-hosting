@@ -16,6 +16,7 @@ image: /images/green-card-capitol-law-partners.jpg
 imageWidth: 6000
 imageHeight: 4000
 publishDate: 2025-09-19T17:30:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/pt/maneiras-mais-rapidas-de-obter-o-green-card-nos-eua
@@ -33,7 +34,7 @@ seo:
 ---
 ### **Maneiras mais rápidas de obter o Green Card nos EUA**
 
-Nem todos os caminhos para a residência permanente são iguais em termos de tempo. Algumas estratégias podem levar um ou dois anos; outras podem demorar muito mais.
+Nem todos os caminhos para a residência permanente são iguais em termos de tempo. Em algumas não há espera por um número de visto; em outras a espera pode durar muitos anos.
 
 ### **1. Green Card por casamento**
 
