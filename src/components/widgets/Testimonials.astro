@@ -22,6 +22,7 @@ const {
 
 // Live Google reviews replace the copied ones as soon as the build has them.
 const { lang } = stripLangPrefix(Astro.url.pathname, DEFAULT_SEO_LANG);
+const attorney = /\/our-team\/([a-z]+)/.exec(Astro.url.pathname)?.[1] ?? '';
 const hasLiveReviews = getReviewQuotes(lang, 3).length > 0;
 const uiText = getUiText(Astro.url.pathname);
 ---
@@ -30,7 +31,7 @@ const uiText = getUiText(Astro.url.pathname);
   hasLiveReviews && (
     <WidgetWrapper id={id} containerClass={`max-w-6xl mx-auto ${classes?.container ?? ''}`} bg={bg}>
       <Headline title={uiText.googleReviews} />
-      <GoogleReviews lang={lang} max={3} />
+      <GoogleReviews lang={lang} max={3} about={attorney} />
     </WidgetWrapper>
   )
 }

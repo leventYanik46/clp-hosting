@@ -5,7 +5,7 @@ import { getUiText } from '~/utils/uiText';
  *
  * `scripts/fetch-google-reviews.mjs` runs before every build. Once the Google
  * Business Profile access is set up it writes `generated/google-reviews.json`
- * (not in git) with the live rating, the count and a few recent reviews.
+ * (not in git) with the live rating, the count and the reviews picked in `googleReviewPicks.json`.
  * Without that file the pages show the rating and count below and no quotes.
  */
 const LISTING_URL = 'https://www.google.com/maps/place/Capitol+Law+Partners/data=!4m2!3m1!1s0x0:0xdd25a8b02491aacd';
@@ -52,10 +52,16 @@ export const getReviewSummary = (lang = 'en') => ({
   countText: getUiText(lang === 'en' ? '/' : `/${lang}`).reviewCount(live?.count ?? BY_HAND.count),
 });
 
-/** Recent reviews, those written in the page's language first. Empty until the live data is connected. */
-export const getReviewQuotes = (lang = 'en', max = 2): GoogleReviewQuote[] => {
-  const all = live?.reviews ?? [];
-  const own = all.filter((review) => review.lang === lang);
-  const english = lang === 'en' ? [] : all.filter((review) => review.lang === 'en');
-  return [...own, ...english].slice(0, max);
+/**
+ * The picked reviews, those written in the page's language first. On an attorney's page, reviews that name the attorney
+ * come first within each language. Empty until the live data is connected.
+ */
+export const getReviewQuotes = (lang = 'en', max = 2, about = ''): GoogleReviewQuote[] => {
+  const plain = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').replace(/ı/g, 'i').toLowerCase();
+  const namesAttorney = (review: GoogleReviewQuote) => about !== '' && plain(review.text).includes(plain(about));
+  const inLanguage = (code: string) => {
+    const reviews = (live?.reviews ?? []).filter((review) => review.lang === code);
+    return [...reviews.filter(namesAttorney), ...reviews.filter((review) => !namesAttorney(review))];
+  };
+  return [...inLanguage(lang), ...(lang === 'en' ? [] : inLanguage('en'))].slice(0, max);
 };

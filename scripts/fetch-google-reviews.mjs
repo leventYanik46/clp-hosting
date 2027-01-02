@@ -8,6 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), '../src/data/generated/google-reviews.json');
 const API = 'https://businessprofilereviews.googleapis.com/v1alpha';
 const PER_LANGUAGE = 3;
+const PICKS = JSON.parse(fs.readFileSync(new URL('../src/data/googleReviewPicks.json', import.meta.url), 'utf8'));
 const MAX_PAGES = 20;
 
 const WORDS = {
@@ -31,19 +32,36 @@ export const detectLanguage = (text) => {
   return hits > 0 ? lang : 'other';
 };
 
-/** Newest first as Google returns them: 4 and 5 stars, long enough to say something, short enough for the box. Text is not edited. */
-export const selectReviews = (reviews) => {
-  const kept = {};
-  for (const review of reviews) {
-    const text = (review.comment ?? '').trim();
-    const name = review.reviewer?.displayName?.trim();
-    if (!name || review.starRating < 4 || text.length < 40 || text.length > 450) continue;
+const sameName = (a, b) => a.normalize('NFC').trim().toLowerCase() === b.normalize('NFC').trim().toLowerCase();
+
+/**
+ * The hand-picked reviews from googleReviewPicks.json first, in that order. A language with fewer than three picks is
+ * filled up with its newest 5 star reviews of a readable length. The text is never edited.
+ */
+export const selectReviews = (reviews, { picks = [], skipIfTextMentions = [] } = PICKS) => {
+  const usable = reviews
+    .map((review) => ({
+      name: review.reviewer?.displayName?.trim(),
+      text: (review.comment ?? '').trim(),
+      date: review.createTime,
+      stars: Number(review.starRating),
+    }))
+    .filter(({ name, text }) => name && text);
+  const kept = picks.flatMap((name) => {
+    const found = usable.find((review) => review.stars === 5 && sameName(review.name, name));
+    return found ? [{ ...found, lang: detectLanguage(found.text) }] : [];
+  });
+  const skip = skipIfTextMentions.map((word) => word.toLowerCase());
+  for (const review of usable) {
+    const { stars, text } = review;
+    if (stars !== 5 || text.length < 40 || text.length > 450) continue;
+    if (skip.some((word) => text.toLowerCase().includes(word)) || kept.some(({ name }) => name === review.name))
+      continue;
     const lang = detectLanguage(text);
-    if (lang === 'other') continue;
-    kept[lang] ??= [];
-    if (kept[lang].length < PER_LANGUAGE) kept[lang].push({ name, text, lang, date: review.createTime });
+    if (lang !== 'other' && kept.filter((other) => other.lang === lang).length < PER_LANGUAGE)
+      kept.push({ ...review, lang });
   }
-  return Object.values(kept).flat();
+  return kept.map(({ name, text, lang, date }) => ({ name, text, lang, date }));
 };
 
 const getJson = async (url, options = {}) => {
@@ -104,9 +122,11 @@ const main = async () => {
     const perLanguage = Object.keys(WORDS).map(
       (lang) => `${lang} ${data.reviews.filter((r) => r.lang === lang).length}`
     );
+    const missing = PICKS.picks.filter((name) => !data.reviews.some((review) => sameName(review.name, name)));
     console.log(
       `google-reviews: ${data.rating} from ${data.count}, ${reviews.length} read, kept ${perLanguage.join(', ')}.`
     );
+    if (missing.length > 0) console.warn(`google-reviews: picked but not found with 5 stars: ${missing.join(', ')}.`);
   } catch (error) {
     console.warn(`google-reviews: skipped, ${error.message}`);
   }

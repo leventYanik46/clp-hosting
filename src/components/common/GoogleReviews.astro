@@ -2,16 +2,18 @@
 import { getReviewQuotes, getReviewSummary } from '~/data/googleReviews';
 import { getUiText } from '~/utils/uiText';
 
-// The Google rating with a link to the listing, and recent reviews under it. Plain HTML: no script, no request to Google.
+// The Google rating with a link to the listing, and the picked reviews under it. Plain HTML: no script, no request to Google.
 export interface Props {
   lang?: string;
   max?: number;
+  /** First name of the attorney the page is about. */
+  about?: string;
   class?: string;
 }
 
-const { lang = 'en', max = 2, class: className = '' } = Astro.props;
+const { lang = 'en', max = 2, about = '', class: className = '' } = Astro.props;
 const summary = getReviewSummary(lang);
-const quotes = getReviewQuotes(lang, max);
+const quotes = getReviewQuotes(lang, max, about);
 const uiText = getUiText(Astro.url.pathname);
 const month = new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---

@@ -1,0 +1,18 @@
+{
+  "about": "Hand-picked Google reviews, best first, by the reviewer's name exactly as on Google. Each build reads their current text from Google and sorts them by the language they are written in. Change the names here to change what the site shows.",
+  "picks": [
+    "Edgar Mendoza",
+    "akif",
+    "s.white",
+    "Muhammet Turan",
+    "Göktuğ Kubilay",
+    "Harun Demir",
+    "Sayed Jalal",
+    "Volkan Aydıngöz",
+    "Emin Ismayilov",
+    "Mevlut ON",
+    "Zekeriya Kaya",
+    "Kamil BAYRAM"
+  ],
+  "skipIfTextMentions": ["Mehmet", "Türkoğlu", "Turkoglu", "Selman", "Ebrar", "Kemal"]
+}
