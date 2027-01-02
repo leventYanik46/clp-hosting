@@ -7,7 +7,7 @@ excerpt: >-
   frecuentes y la importancia de una estrategia legal adecuada.
 category: Immigration Law
 lang: es
-translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
+translationGroup: how-the-united-states-immigration-system-works
 service: immigration-law
 image: /images/immigraiton-law.jpg
 imageWidth: 5760

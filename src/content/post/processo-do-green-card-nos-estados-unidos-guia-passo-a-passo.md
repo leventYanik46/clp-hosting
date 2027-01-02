@@ -7,7 +7,7 @@ excerpt: >-
   processo.
 category: Immigration Law
 lang: pt
-translationGroup: understanding-the-u-s-green-card-process-a-step-by-step-guide
+translationGroup: ways-to-get-a-green-card-in-the-united-states
 service: immigration-law
 image: /images/img_1324.jpeg
 imageWidth: 4040

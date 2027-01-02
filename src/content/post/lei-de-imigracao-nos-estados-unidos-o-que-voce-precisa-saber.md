@@ -6,12 +6,13 @@ excerpt: >-
   guia resume as rotas mais comuns e os desafios que exigem orientação legal.
 category: Immigration Law
 lang: pt
-translationGroup: immigration-law-in-the-u-s-what-you-need-to-know
+translationGroup: how-the-united-states-immigration-system-works
 service: immigration-law
 image: /images/immigraiton-law.jpg
 imageWidth: 5760
 imageHeight: 3840
 publishDate: 2025-08-12T02:21:00.000Z
+updateDate: 2027-01-01T00:00:00.000Z
 metadata:
   canonical: >-
     https://capitollawpartners.com/pt/lei-de-imigracao-nos-estados-unidos-o-que-voce-precisa-saber
