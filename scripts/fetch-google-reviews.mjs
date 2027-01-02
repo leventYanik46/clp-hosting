@@ -8,6 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), '../src/data/generated/google-reviews.json');
 const API = 'https://businessprofilereviews.googleapis.com/v1alpha';
 const PER_LANGUAGE = 3;
+const MAX_PAGES = 20;
 
 const WORDS = {
   tr: ['ve', 'bir', 'çok', 'için', 'teşekkür', 'ile', 'bu', 'ederim', 'avukat', 'hukuk'],
@@ -51,6 +52,20 @@ const getJson = async (url, options = {}) => {
   return response.json();
 };
 
+/** Every review, newest first, 50 per answer: the newest ones alone are nearly all in English. */
+const getAllReviews = async (location, headers) => {
+  const reviews = [];
+  let pageToken = '';
+  for (let page = 0; page < MAX_PAGES; page += 1) {
+    const query = new URLSearchParams({ pageSize: '50', orderBy: 'updateTime desc', ...(pageToken && { pageToken }) });
+    const list = await getJson(`${API}/${location}/reviews?${query}`, { headers });
+    reviews.push(...(list.reviews ?? []));
+    pageToken = list.nextPageToken;
+    if (!pageToken) break;
+  }
+  return reviews;
+};
+
 const main = async () => {
   const {
     GOOGLE_BUSINESS_CLIENT_ID: clientId,
@@ -74,7 +89,7 @@ const main = async () => {
     });
     const headers = { Authorization: `Bearer ${token}` };
     const summary = await getJson(`${API}/${location}/reviewSummary`, { headers });
-    const list = await getJson(`${API}/${location}/reviews?pageSize=50&orderBy=updateTime%20desc`, { headers });
+    const reviews = await getAllReviews(location, headers);
     if (!(summary.averageRating >= 1 && summary.averageRating <= 5) || !(summary.reviewCount > 0)) {
       throw new Error('the summary has no usable rating');
     }
@@ -82,11 +97,16 @@ const main = async () => {
       fetchedAt: new Date().toISOString(),
       rating: summary.averageRating,
       count: summary.reviewCount,
-      reviews: selectReviews(list.reviews ?? []),
+      reviews: selectReviews(reviews),
     };
     fs.mkdirSync(path.dirname(OUT), { recursive: true });
     fs.writeFileSync(OUT, `${JSON.stringify(data, null, 2)}\n`);
-    console.log(`google-reviews: ${data.rating} from ${data.count}, ${data.reviews.length} reviews kept.`);
+    const perLanguage = Object.keys(WORDS).map(
+      (lang) => `${lang} ${data.reviews.filter((r) => r.lang === lang).length}`
+    );
+    console.log(
+      `google-reviews: ${data.rating} from ${data.count}, ${reviews.length} read, kept ${perLanguage.join(', ')}.`
+    );
   } catch (error) {
     console.warn(`google-reviews: skipped, ${error.message}`);
   }
