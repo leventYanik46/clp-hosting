@@ -32,17 +32,24 @@ export const detectLanguage = (text) => {
   return hits > 0 ? lang : 'other';
 };
 
+/** Google adds its English translation to other languages, before or after the original. Keep what the client wrote. */
+export const originalText = (comment = '') => {
+  const [, original] = comment.split('(Original)');
+  return (original ?? comment.split('(Translated by Google)')[0]).trim();
+};
+
 const sameName = (a, b) => a.normalize('NFC').trim().toLowerCase() === b.normalize('NFC').trim().toLowerCase();
 
 /**
  * The hand-picked reviews from googleReviewPicks.json first, in that order. A language with fewer than three picks is
- * filled up with its newest 5 star reviews of a readable length. The text is never edited.
+ * filled up with its newest 5 star reviews of a readable length. Apart from
+ * Google's translation, the text is never changed.
  */
 export const selectReviews = (reviews, { picks = [], skipIfTextMentions = [] } = PICKS) => {
   const usable = reviews
     .map((review) => ({
       name: review.reviewer?.displayName?.trim(),
-      text: (review.comment ?? '').trim(),
+      text: originalText(review.comment),
       date: review.createTime,
       stars: Number(review.starRating),
     }))
