@@ -1250,6 +1250,11 @@
   status = 301
 
 [[redirects]]
+  from = "/blog/78"
+  to   = "/blog"
+  status = 301
+
+[[redirects]]
   from = "/blog/79"
   to   = "/blog"
   status = 301
