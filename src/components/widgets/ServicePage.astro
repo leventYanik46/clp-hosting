@@ -4,6 +4,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import Image from '~/components/common/Image.astro';
 import ContactUs from '~/components/widgets/Service.astro';
 import FAQ from '~/components/widgets/FAQ.astro';
+import ServiceClosing from '~/components/widgets/ServiceClosing.astro';
 import ServiceRelatedPosts from '~/components/widgets/ServiceRelatedPosts.astro';
 import {
   buildLanguageAlternatesForLangs,
@@ -11,6 +12,7 @@ import {
   getAlternateOgLocalesForLangs,
   stripLangPrefix,
 } from '~/data/seo';
+import { getReviewSummary } from '~/data/googleReviews';
 import { getHeroImageAlt } from '~/utils/heroImageAlt';
 import { getServiceBreadcrumb } from '~/utils/relatedService';
 
@@ -53,7 +55,7 @@ const content = (post.content ?? '')
           title={contactForm.title}
           infoTitle={contactForm.infoTitle ?? contactForm.title}
           infoDescription={contactForm.infoDescription ?? contactForm.subtitle}
-          googleReview={contactForm.googleReview}
+          googleReview={getReviewSummary(lang)}
           inputs={[
             { type: 'text', name: 'name', label: contactForm.inputs?.name },
             { type: 'email', name: 'email', label: contactForm.inputs?.email },
@@ -101,6 +103,7 @@ const content = (post.content ?? '')
         <Fragment set:html={content} />
       </div>
       {faq && faq.length > 0 && <FAQ items={faq} lang={lang} />}
+      <ServiceClosing lang={lang} />
     </article>
     <ServiceRelatedPosts slug={serviceSlug} lang={lang} pinned={pinnedPosts} />
   </section>

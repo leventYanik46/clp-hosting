@@ -1,0 +1,30 @@
+---
+import GoogleReviews from '~/components/common/GoogleReviews.astro';
+import { RELATED_SERVICE_COPY, getSchedulePath } from '~/utils/relatedService';
+
+// The contact box that closes every service page.
+export interface Props {
+  lang?: string;
+}
+
+const { lang = 'en' } = Astro.props;
+const TEXT: Record<string, string> = {
+  en: 'Tell us about your situation and bring your questions to a consultation.',
+  tr: 'Durumunuzu bize anlatın, sorularınızı görüşmede birlikte ele alalım.',
+  es: 'Cuéntenos su situación y traiga sus preguntas a la consulta.',
+  pt: 'Conte-nos a sua situação e traga as suas perguntas para a consulta.',
+  fr: 'Expliquez-nous votre situation et posez vos questions lors du rendez-vous.',
+};
+const copy = RELATED_SERVICE_COPY[lang] ?? RELATED_SERVICE_COPY.en;
+---
+
+<aside class="mx-auto max-w-3xl px-6 sm:px-6 mt-12" aria-labelledby="service-closing">
+  <div class="rounded-lg border border-gray-200 bg-gray-50 p-6 sm:p-8 shadow-sm">
+    <h2 id="service-closing" class="text-2xl font-bold font-heading leading-tighter tracking-tighter">
+      {copy.primary}
+    </h2>
+    <p class="mt-2 text-muted">{TEXT[lang] ?? TEXT.en}</p>
+    <a href={getSchedulePath(lang)} class="btn-primary mt-5 justify-center">{copy.secondary}</a>
+    <GoogleReviews lang={lang} class="mt-6 border-t border-gray-200 pt-5" />
+  </div>
+</aside>
