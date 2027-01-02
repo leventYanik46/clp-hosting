@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "prebuild": "npm run validate:seo",
+    "prebuild": "npm run validate:seo && node ./scripts/fetch-google-reviews.mjs",
     "build": "astro build",
     "postbuild": "npm run check:lang-links && npm run check:hreflang",
     "preview": "astro preview",

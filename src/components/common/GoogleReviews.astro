@@ -1,0 +1,50 @@
+---
+import { getReviewQuotes, getReviewSummary } from '~/data/googleReviews';
+import { getUiText } from '~/utils/uiText';
+
+// The Google rating with a link to the listing, and recent reviews under it. Plain HTML: no script, no request to Google.
+export interface Props {
+  lang?: string;
+  max?: number;
+  class?: string;
+}
+
+const { lang = 'en', max = 2, class: className = '' } = Astro.props;
+const summary = getReviewSummary(lang);
+const quotes = getReviewQuotes(lang, max);
+const uiText = getUiText(Astro.url.pathname);
+const month = new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+<div class:list={['not-prose', className]}>
+  <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-700">
+    <span class="font-semibold text-gray-900">{summary.label}</span>
+    <span class="text-amber-400" aria-hidden="true">★★★★★</span>
+    <span><strong class="text-gray-900">{summary.rating}</strong> / 5 ({summary.countText})</span>
+    <a
+      href={summary.url}
+      target="_blank"
+      rel="noreferrer"
+      class="inline-block py-1 font-semibold text-primary hover:underline">{uiText.viewOnGoogle}</a
+    >
+  </p>
+  {
+    quotes.length > 0 && (
+      <div
+        class:list={['mt-4 grid gap-4', quotes.length > 1 && 'sm:grid-cols-2', quotes.length > 2 && 'lg:grid-cols-3']}
+      >
+        {quotes.map((review) => (
+          <figure class="rounded-lg border border-gray-200 bg-white p-4">
+            <blockquote class="text-sm text-gray-700" lang={review.lang}>
+              <p>{review.text}</p>
+            </blockquote>
+            <figcaption class="mt-3 text-sm text-gray-600">
+              <span class="font-semibold text-gray-900">{review.name}</span>, Google,{' '}
+              {month.format(new Date(review.date))}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    )
+  }
+</div>

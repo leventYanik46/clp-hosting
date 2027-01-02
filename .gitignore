@@ -24,3 +24,9 @@ pnpm-lock.yaml
 .astro
 # Local Netlify folder
 .netlify
+
+# Google review data, written at build time (may not be stored for long)
+src/data/generated/
+
+# Google sign-in files
+client_secret*.json

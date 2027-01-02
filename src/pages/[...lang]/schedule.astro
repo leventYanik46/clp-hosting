@@ -1,6 +1,7 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import GoogleReviews from '~/components/common/GoogleReviews.astro';
 import { getListPage } from "~/utils/lib/contentParser.astro";
 import { supportedLang } from "~/utils/lib/languageParser";
 
@@ -31,4 +32,6 @@ const pageHeading = metadata?.title ?? seo?.title;
   {attorneys.map((attorney) => (
     <CallToAction {...(attorney as any)} />
   ))}
+
+  <GoogleReviews lang={lang} max={3} class="mx-auto max-w-5xl px-4 sm:px-6 pb-12" />
 </Layout>

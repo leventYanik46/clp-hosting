@@ -3,6 +3,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import ContactUs from '~/components/widgets/Contact.astro';
 import Features2 from '~/components/widgets/Features2.astro';
+import GoogleReviews from '~/components/common/GoogleReviews.astro';
 import ItemGrid3 from '~/components/ui/ItemGrid3.astro';
 import { getListPage } from "~/utils/lib/contentParser.astro";
 import { supportedLang } from "~/utils/lib/languageParser";
@@ -90,6 +91,8 @@ const locationItems = Array.isArray(locations) ? locations : locations?.items ??
     disclaimer={{ label: contactForm.disclaimer }}
     description={contactForm.description}
   />
+
+  <GoogleReviews lang={lang} max={3} class="mx-auto max-w-5xl px-4 sm:px-6 pb-8" />
 
   <!-- Features2 Widget ******************* -->
   <Features2

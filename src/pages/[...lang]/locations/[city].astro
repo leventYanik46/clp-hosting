@@ -5,6 +5,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import Image from '~/components/common/Image.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import GoogleReviews from '~/components/common/GoogleReviews.astro';
 import FAQ from '~/components/widgets/FAQ.astro';
 import config from '~/config/config.json';
 import languages from '~/config/language.json';
@@ -259,6 +260,8 @@ const proseClass =
   }
 
   {hasFaq && <FAQ items={faq} lang={lang} />}
+
+  <GoogleReviews lang={lang} class="mx-auto max-w-3xl px-6 sm:px-6 mt-12" />
 
   {
     callToAction && (
